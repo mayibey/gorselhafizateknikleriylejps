@@ -4361,3 +4361,10 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Hakemlerin ortak isteği yine aynı: kanuna özel kapak resmi, kart ekranında büyük hafıza resmi, sayılı ilerleme, bir imza öğesi.
 - Yan bulgu: CMK m.8 kart görselinde terazi var (yasak ikon) — görsel genel çalışma listesine yazıldı, dokunulmadı.
 - Uygulama koduna dokunulmadı. Sıradaki adaylar: Visily, Motiff, Flowstep; UX Pilot hakkı 30 Kas ~14:20'de yenilenir.
+
+## 29 Kas 2026 — Tasarım yenileme: Flowstep turu (kod değişmedi)
+- Visily yeni kayıt almıyor, Motiff kapatılmış: ikisi elendi.
+- Flowstep'te ücretsiz hesap açıldı (kart yok), aynı tarifle üç ekran çizdirildi (1 istek).
+- Kör hakem (tur11): şimdiki uygulama 6,7 / 6,8 — Flowstep 5,9 / 5,9. 9 çıkmadı. Ölçülen sekiz kaynağın en iyisi hâlâ 7,3–7,4.
+- Flowstep'in eksiği: kart ekranında hafıza resmi yerine klasör ikonu; genel görünüm "şablon gibi".
+- Uygulama koduna dokunulmadı. Sıradaki adaylar: Sleek, Magic Patterns; UX Pilot hakkı 30 Kas ~14:20'de yenilenir.
