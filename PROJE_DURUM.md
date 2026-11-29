@@ -4347,3 +4347,10 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Tur8'de kart çerçevesine uygulamanın gerçek CMK m.8 görseli kondu (benim eklemem, kayıtta yazılı).
 - Hakemlerin ortak kalan isteği: kanuna özel kapak çizimleri, tek ikon takımı, ayırt edici imza öğe.
 - Kayıt: `tasarim-yenileme/uxpilot1`, `uxpilot2`, `hakem/tur6-8`, `hakem/anahtar-tur6-8.txt`. Uygulama kodu değişmedi.
+
+## 29 Kas 2026 — Tasarım yenileme: Uizard turu (kod değişmedi)
+- Uizard (ücretsiz hesap, ayda 3 çizim hakkı, 1'i kullanıldı) denendi. Tarif kutusu 300 harfle sınırlı.
+- Kör hakem Tur9: şimdiki uygulama 7,3 / 7,0 — Uizard 3,9 / 4,3. Uizard elendi (terazi simgesi, uydurma ad ve sayılar, üst üste binen yazı, bozuk bilgi görseli).
+- Şimdiye kadar 6 kaynak ölçüldü; en yüksek 7,3-7,4. **9 çıkmadı.**
+- Hakemlerin şimdiki uygulamada yine gördüğü hatalar: kart resminde terazi, alt menü yazıları sistem çizgisiyle kesiliyor, arama yazısı iki satır, Mevzuat başlığında boşta uçak simgesi, ana sayfa altında boş bant.
+- Kayıt: `tasarim-yenileme/uizard1`, `hakem/tur9`, `hakem/anahtar-tur9.txt`. Uygulama kodu değişmedi.
