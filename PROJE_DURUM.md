@@ -4340,3 +4340,10 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Ölçüm: şimdiki uygulama 6,2-7,0 · Stitch 4,3-6,1 · aday3 7,3/7,4 · aday4 7,3/7,4 · aday5 7,0/7,2. 9 çıkmadı; üç turdur 7,3 civarında.
 - Şimdiki uygulamada hakemlerin gördüğü hatalar: alt menü yazıları sistem çizgisiyle kesiliyor, arama yazısı iki satır, Mevzuat başlığı altında boşta uçak simgesi, kart resminde terazi.
 - Karar bekleyen: kapaklar için özel temiz görsel üretimi (içerik işi) ya da başka profesyonel araç. Uygulamaya hiçbir şey konmadı.
+
+## 29 Kas 2026 — Tasarım yenileme: Figma AI ve UX Pilot turları (kod değişmedi)
+- Başkan izni: tam ücretsiz hizmetlere üye olunabilir; para/kart yok. Figma (ücretsiz) ve UX Pilot (ücretsiz) denendi.
+- Kör hakem puanları: Tur6 Figma AI 7,2 / 7,0; Tur7 UX Pilot 7,3 / 6,9; Tur8 UX Pilot düzeltilmiş 7,3 / 7,4. Aynı turlarda şimdiki uygulama 5,2-6,3. **9 çıkmadı.**
+- Tur8'de kart çerçevesine uygulamanın gerçek CMK m.8 görseli kondu (benim eklemem, kayıtta yazılı).
+- Hakemlerin ortak kalan isteği: kanuna özel kapak çizimleri, tek ikon takımı, ayırt edici imza öğe.
+- Kayıt: `tasarim-yenileme/uxpilot1`, `uxpilot2`, `hakem/tur6-8`, `hakem/anahtar-tur6-8.txt`. Uygulama kodu değişmedi.
