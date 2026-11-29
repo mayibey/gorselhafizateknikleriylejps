@@ -4334,3 +4334,9 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Ölçüm: başkanın 81 zayıf maddesinin 69'u karta eşleşti; 12'sinin uygulamada kartı yok. Tüm kullanıcılarda 1555 kaydın 709'u eşleşiyor; 725'inin kanununun hiç kartı yok (branş kanunları), 121'inde o madde kartsız.
 - OTA: 1.0.47 grup 3ca8cbc5-a7a6-45a5-baf5-61e0fc0c79a5 · 1.0.46 grup 978c05bf-e400-4077-bc15-710bf07d7d68. Başkanın telefonunda ÖLÇÜLMEDİ.
 - "yay" gelince: `zayif-madde-kart` → uygulama_ayar.ozellik_herkes.
+
+## 29 Kas 2026 — Tasarım yenileme: kör hakem turları (kod değişmedi)
+- Başkan emri: 9'luk tasarım bulunana kadar ara, hile yok. Yöntem: `tasarim-yenileme/hakem/OLCUT.md` sabit ölçüt, iki bağımsız kör hakem, adaylar A/B.
+- Ölçüm: şimdiki uygulama 6,2-7,0 · Stitch 4,3-6,1 · aday3 7,3/7,4 · aday4 7,3/7,4 · aday5 7,0/7,2. 9 çıkmadı; üç turdur 7,3 civarında.
+- Şimdiki uygulamada hakemlerin gördüğü hatalar: alt menü yazıları sistem çizgisiyle kesiliyor, arama yazısı iki satır, Mevzuat başlığı altında boşta uçak simgesi, kart resminde terazi.
+- Karar bekleyen: kapaklar için özel temiz görsel üretimi (içerik işi) ya da başka profesyonel araç. Uygulamaya hiçbir şey konmadı.
