@@ -4354,3 +4354,10 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Şimdiye kadar 6 kaynak ölçüldü; en yüksek 7,3-7,4. **9 çıkmadı.**
 - Hakemlerin şimdiki uygulamada yine gördüğü hatalar: kart resminde terazi, alt menü yazıları sistem çizgisiyle kesiliyor, arama yazısı iki satır, Mevzuat başlığında boşta uçak simgesi, ana sayfa altında boş bant.
 - Kayıt: `tasarim-yenileme/uizard1`, `hakem/tur9`, `hakem/anahtar-tur9.txt`. Uygulama kodu değişmedi.
+
+## 29 Kas 2026 — Tasarım yenileme: Banani turu (kod değişmedi)
+- Banani'de ücretsiz hesap açıldı (kart yok), aynı tarifle üç ekran çizdirildi (2 istek).
+- Kör hakem (tur10): Banani 6,8 / 7,0 — şimdiki uygulama 6,5 / 6,3. 9 çıkmadı. Ölçülen yedi kaynağın en iyisi hâlâ 7,3–7,4.
+- Hakemlerin ortak isteği yine aynı: kanuna özel kapak resmi, kart ekranında büyük hafıza resmi, sayılı ilerleme, bir imza öğesi.
+- Yan bulgu: CMK m.8 kart görselinde terazi var (yasak ikon) — görsel genel çalışma listesine yazıldı, dokunulmadı.
+- Uygulama koduna dokunulmadı. Sıradaki adaylar: Visily, Motiff, Flowstep; UX Pilot hakkı 30 Kas ~14:20'de yenilenir.
