@@ -8,6 +8,8 @@
 > Başkan: "tasarımı baştan sona yenilemek istiyorum" → "yap bi çalışma göreyim". Kullanım ölçüldü (10 Ağu–10 Eki, 1168 etkin kişi: kart 592, müşterek deneme 306, hızlı maç 283, karma 230, kanun testi 185, branş denemesi 110, premium deneme 38, oda 15, lig 6) + ekran haritası çıkarıldı.
 > 3 yerleşim önerisi çizildi: A = 5 sekme (Deneme alt menüye döner) · B = 3 sekme, tek büyük görev · C = Çalış/Ölç/Yarış. Tavsiye: A iskeleti + B ana sayfası. Çizimler: https://claude.ai/artifact/7q4He8v7MCrxF1Rk995Yy9
 > Bulunanlar: Deneme sekmesi gizli; aynı ekrana 3 ad (Talim/Denemeler/Deneme Merkezi); ortak düğme/kart yok; 3 ekranda geri oku yok; 4 yetim ekran. BEKLEYEN: başkanın seçimi (A/B/C). Seçim gelmeden koda başlanmaz.
+> **29 Kas (devam):** Başkan çizimleri "çok boş" buldu → 8 dolu telefon ekranı görseli üretildi (A: Karargâh, Mevzuat, kart, Deneme, Oyun, Profil · B: Bugün · C: Çalış) ve başkana gönderildi. Görseller + tarif + üretim betiği: `D:/Mevzu/JSPS/tasarim-yenileme/` (repo dışı). Görseller yapay zekâ çizimi, kavram içindir; ikon/yazı ayrıntısı bağlayıcı değil.
+> Tasarım skill'leri kuruldu (draftbit mobile-taste takımı, 6 skill, yalnız talimat; kayıt PORTFOY 9667044). Seçimden sonra sadeleştirilecekler: "Hoş geldin" selamı, her satırda ikon karosu. Kod yine DEĞİŞMEDİ; başkanın A/B/C seçimi bekleniyor.
 >
 > ### ▶ 25 Kas — ÇİFT SORU KİMLİĞİ (b4cd950) — başkan "yay" → HERKESE OTA: 1.0.47 grup d65f9a3b, 1.0.46 grup f4db7dcd. Cihazda ÖLÇÜLMEDİ.
 > - Sorun: 78 soru kimliği iki kanunda ortaktı (TCK 1/67: 27, Çevre 39/143: 16, 3269 73/137: 25, 3466 74/138: 10). Uygulama kimlikten tek haritayla buluyordu, son kanun kazanıyordu → müşterek yuvada Jandarma branş TCK sorusu, branşlarda öbür klasörün kopyası çıkıyordu.
