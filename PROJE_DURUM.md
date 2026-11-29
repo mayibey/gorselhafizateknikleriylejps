@@ -4377,3 +4377,9 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Magic Patterns'in eksiği: kart ekranında hafıza resmi yerine küçük klasör çizimi; çizimlerin arkasında kirli beyaz kutu; ana ekranın altı boş.
 - Hakemler şimdiki uygulamanın bir kart resminde sancaklarda terazi gördü (yasak ikon) → görsel genel çalışmasında bakılacak.
 - Uygulama koduna dokunulmadı. Kayıt: tasarim-yenileme/magicpatterns1, hakem/tur12.
+
+## 29 Kas 2026 — Tasarım yenileme: Magic Patterns düzeltme turu + yön değişti (kod değişmedi)
+- Magic Patterns'e hakem notlarıyla ikinci istek verildi, kart ekranına sitedeki gerçek hafıza resmi kondu. Ücretsiz hak bitti; para harcanmadı.
+- Kör hakem (tur13): düzeltilmiş Magic Patterns 7,2 / 7,5 — şimdiki uygulama 6,0 / 6,3. 9 çıkmadı.
+- Başkan kararı: araç araç görsel yarışı durdu. Önce "hangi özellik hangi ekranda toplanacak" belirlenecek (ana sayfa, Mevzuat vb.). Özellik dökümü çıkarılıyor; yerleşimi başkan belirleyecek.
+- Uygulama koduna dokunulmadı.
