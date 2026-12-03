@@ -99,9 +99,24 @@ export async function otaGuncellemeUygula(
  */
 export async function otaYenidenBaslat(): Promise<boolean> {
   try {
-    await Updates.reloadAsync();
+    // Yeniden yüklenirken SİYAH KARE yerine krem zemin + logo + gösterge (expo-updates yerel
+    // yeniden yükleme ekranı). Yerel taraf bu seçeneği tanımazsa düz yeniden başlatmaya düş.
+    await Updates.reloadAsync({
+      reloadScreenOptions: {
+        backgroundColor: '#F7F3EA',
+        image: require('../../assets/images/mevzu-icon-512.png'),
+        imageResizeMode: 'center',
+        spinner: { enabled: true, color: '#0B1F3A', size: 'medium' },
+        fade: true,
+      },
+    });
     return true;
   } catch {
-    return false;
+    try {
+      await Updates.reloadAsync();
+      return true;
+    } catch {
+      return false;
+    }
   }
 }

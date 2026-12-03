@@ -28,6 +28,7 @@ import { bayatIcerikTazele } from '@/lib/bayat-icerik';
 import { istemciSurumBildir } from '@/lib/istemci-surum';
 import { tanitimTamamla, tanitimTamamMi } from '@/lib/ipuclari';
 import { UygulamaTuru } from '@/components/tanitim/uygulama-turu';
+import { OtaPerdesi } from '@/components/guncelleme/ota-perdesi';
 import { OtaYukleniyor } from '@/components/guncelleme/ota-yukleniyor';
 import { ZorunluGuncelleme } from '@/components/guncelleme/zorunlu-guncelleme';
 import { zorunluGuncellemeGerekli } from '@/lib/guncelleme';
@@ -83,6 +84,7 @@ export default function RootLayout() {
   // başlatma tetiklenirse zaten bu ekran yaşamını orada bitirir.
   // 'yok' → normal açılış · 'iniyor' → indirme sürüyor · 'hazir' → indi, kullanıcı başlatacak
   const [otaDurum, setOtaDurum] = useState<'yok' | 'iniyor' | 'hazir'>('yok');
+  const otaPerde = useKisiselOzellik('ota-perde');
   useEffect(() => {
     let iptal = false;
     void otaGuncellemeUygula(
@@ -179,7 +181,9 @@ export default function RootLayout() {
   // OTA indiriliyorken ya da indirilmiş güncelleme uygulanmayı beklerken hiçbir şeye
   // başlanmasın — yarım güncellemeyle gezilmesin. 'hazir' ekranında yeniden başlatma
   // düğmesi var; kullanıcı basmadan devam edilmiyor (başkan isteği: otomatik kapanma yok).
-  if (otaDurum !== 'yok') {
+  // YENİ PERDE (3 Ara 2026, bayrak 'ota-perde', önce yalnız başkan): uygulama ağacı sökülmez,
+  // perde üstüne örtülür → yeniden başlatma siyah ekranda kalmaz (bkz. ota-perdesi.tsx).
+  if (otaDurum !== 'yok' && !otaPerde) {
     return (
       <GestureHandlerRootView style={styles.kok}>
         <SafeAreaProvider>
@@ -206,6 +210,9 @@ export default function RootLayout() {
             </BransProvider>
           </UyelikProvider>
         </AuthProvider>
+        {otaPerde && otaDurum !== 'yok' ? (
+          <OtaPerdesi hazir={otaDurum === 'hazir'} onKapat={() => setOtaDurum('yok')} />
+        ) : null}
       </SafeAreaProvider>
     </GestureHandlerRootView>
   );
