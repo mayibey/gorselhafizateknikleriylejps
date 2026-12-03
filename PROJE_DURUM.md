@@ -4413,3 +4413,11 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Kör hakem (tur13): düzeltilmiş Magic Patterns 7,2 / 7,5 — şimdiki uygulama 6,0 / 6,3. 9 çıkmadı.
 - Başkan kararı: araç araç görsel yarışı durdu. Önce "hangi özellik hangi ekranda toplanacak" belirlenecek (ana sayfa, Mevzuat vb.). Özellik dökümü çıkarılıyor; yerleşimi başkan belirleyecek.
 - Uygulama koduna dokunulmadı.
+
+### 3 Ara 2026 — TCK kart rötuşu (uygulama değişmedi)
+- Başkan: "ufak tuşlarla düzeltebileceklerini düzelt, uygulamada değiştirme, karşılaştırma ekranı koy".
+- Araç: scratchpad/tck-rotus (ocr.py = Windows OCR ile yazı yeri; rotus.py = yanlış yazıyı siler, Bahnschrift ile doğrusunu yazar; kirp.py = kontrol görseli). Çıktılar scratchpad/tck-rotus/cikti/*.png; assets'e DOKUNULMADI.
+- 10 kart düzeltildi (görselde bakılarak doğrulandı): m.264 OTORİTESİNİ, m.265 YAPTIRMAM, m.261 ÖDEYEYİM, ayırt 247-250-252 ANLAŞIR, m.266 KULLANIR bozuk harf, ayırt 35-36 İRADEN, m.260 "GÖREVLİ 3'TEN FAZLA OLMALI" + "GÖREVLİ SAYISI", m.320 alt tanım kanun metnine göre, m.37 "ARAÇ OLARAK", m.257 "GÖREVE AYKIRI".
+- Karşılaştırma sayfası: https://claude.ai/artifact/FgspvBYnLz3njikFWSxYTu
+- Rötuşla olmayan: m.260 dosya sırtı "ZAKRARDA" (dikey, çok küçük). Diğer etiket kartları (m.1, 2, 5, 38, 39, 43, 247, 251-254, 259, 262, 318, 319, 321) henüz yapılmadı.
+- Bekleyen karar: rötuşlu kartlar uygulamaya alınsın mı (başkan onayı olmadan assets'e yazılmaz).
