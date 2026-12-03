@@ -64,3 +64,10 @@ bilerek-isteyerek, olursa-olsun, kıyafet-nişan, cebir-tehditle, mal-hizmet, un
 
 ## Ölçülmedi
 Sesler dinlenmedi. Bölüm 3'teki ifadeler görselde tek tek doğrulanmadı.
+
+## 4. Görselde doğrulama (3 Ara, ikinci tur)
+Bölüm 3'teki 35 kart görselde tek tek açıldı: anlasilirlik-dogrulama.tsv (kart, dosya, döküm, görseldeki tam yazı, karar, gerekçe).
+60 ifade: YARIM 22, GARİP-TÜRKÇE 17, SORUN YOK 14, YANILTICI 5, ANLAŞILMAZ 2. Döküm hatası 1 (m.36 "KENDİ" aslında doğru).
+Yeni bulunan yazım hataları: m.265 balon "YAPTIRGAM!" (YAPTIRMAM), ayırt 35-36 "IRADEN" (İRADEN), m.260 klasör sırtları "VATANDAAS ZAKRARDA" / "KAMU ZAKRARDA".
+Ana oturum m.260 ve m.265'i ayrıca kendi gözüyle açtı: yardımcının okuması doğru.
+Toplam doğrulanmış yazım hatası: 6 kart (m.261, 247-250-252 ayırt, m.264, m.265, 35-36 ayırt, m.260).
