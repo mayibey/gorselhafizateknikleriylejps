@@ -52,8 +52,17 @@
 - Bugün uygulama yalnız dik çalışıyor (bilerek konmuş ayar). Her ekranın yatayda düzeni ayrıca gözden geçirilecek; yeni mağaza sürümü gerekir.
 - Yakınlaştırma şikâyeti ayrıca ölçülecek (hangi ekranda sığmıyor).
 
+## 9. Kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü)
+- Başkan fikri (3 Ara 2026): kart çalışması bittikten sonra ayrı bir bölüm. En çok karıştırılan, zor öğrenilen, kritik bilgiler görsel hafıza teknikleriyle kodlanacak.
+- Başkanın verdiği örnekler: amire yalan söyleyene 4 ay durdurma → burnu uzamış, jandarma kıyafetli Pinokyo dört ayaklı sandalyede; hâkimin 48 saatte onayı → üzerinde 48 yazan hızlı araç süren hâkim.
+- Her şeye uymaz; yalnız iyi oturan, kaliteli çıkanlar konur. En uygun yerler: süreler, sayılar, cezalar, birbirine karışan kavramlar.
+- Hangi bilgilere yapılacağı tahminle değil, deneme sonuçları ve hata kayıtlarından seçilecek.
+- Sıra: önce TCK kartları (görsel + anlatım) toparlanır, sonra bu bölümün ilk örnekleri hazırlanır. Yeri ve adı başkanla belirlenecek.
+- Bağlı karar (açık): görsellerdeki "Aklına Çivile" şeridi yetersiz bulunuyor; kırpma / kaldırma / yeniden üretim TCK incelemesinden sonra kararlaştırılacak.
+
 ---
 ## Ekleme geçmişi
 - 21 Kas 2026 — liste açıldı (madde 1-6).
 - 21 Kas 2026 — madde 7 eklendi: Telegram kanalı geliştirme çalışmaları.
 - 3 Ara 2026 — madde 8 eklendi: bütün uygulama yatay da çalışsın.
+- 3 Ara 2026 — madde 9 eklendi: kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü).
