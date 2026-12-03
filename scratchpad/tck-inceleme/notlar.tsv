@@ -1,0 +1,55 @@
+kart	gorsel_puan	serit_bas	sahne	sorun	kodlama_adayi
+tck_m1_1	9	0.895	Kale, bes kule, SUC golgesi; korkan ve sevinen halk	Yok; TURLERI DUZENLER levhasi kucuk	bes deger = bes kule (hazir)
+tck_m2_1	8	0.89	Ofkeli vatandas-hakim; KANUN anahtari kasa; zincirli levhalar	Guvenlik tedbiri levhasinda carpi yaniltici (tedbir yasak degil, kanunla konur); iki ayri sahne	-
+tck_m3_1	8	0.91	Terazi: fiilin agirligi = ceza; adalet kapisi ayni olcu; ayricalik isteyen adam carpili	Yok	-
+tck_m4_1	8.5	0.875	Kizgin TCK kitabi KABUL EDILMEZ damgasi; bilmiyordum diyen kelepceli adam; hakim	Yok; tek sahne, temiz	-
+tck_m5_1	7	0.875	Agac: govde TCK genel hukumler; dallar kacakcilik teror orman trafik; ayni kok ayni su	Soyut; UYGULAMA yazili meyveler tekrar	-
+tck_m20_1	7	0.91	Dort kare: hirsiz; yanlis kisi-kolluk; hakim ceza sahsidir; sirket ceza X guvenlik tedbiri tik	Dort kareli duzen (terk edilen bicim); yabanci polis uniformasi	tuzel kisi: ceza yok tedbir var
+tck_ayirt_m21_22	9	0.87	Dort katli bina: kast, olasi kast, sinir, bilincli taksir, taksir	Yok	siralama = bina katlari (hazir)
+tck_m21_1	8.5	0.89	Iki dugme: PATLAT (bilerek isteyerek) / PATLAYABILIR (olursa olsun); indirim kutulari	Indirim kutulari kucuk yazi	olasi kast indirimi: agir muebbet->muebbet, muebbet->20-25, digerleri 1/3-1/2
+tck_m22_1	5	0.86	Muz kabugu (taksir) / ucurum levhasi (bilincli taksir)	YANLIS: bilincli taksir kutusunda ONGORDU AMA KABUL ETTI yaziyor (bu olasi kast; dogrusu ongordu ama istemedi)	bilincli taksir 1/3-1/2 artar
+tck_m23_1	7.5	0.875	Kucuk tas-cam; dev heykel devriliyor; terazi en az taksir varsa/yoksa	Alt yari sema agirlikli; heykel benzetmesi zorlama	-
+tck_ayirt_m35_36	9	0.89	Yol ayrimi: kirmizi dis el tutuyor (tesebbus) / kendi eli dur diyor (vazgecme)	Yok	durduran el kimin (hazir)
+tck_m35_1	8.5	0.895	Kirmizi el camdan giren hirsizi tutuyor; irade disi engel levhasi	14-21 ve 10-18 yil rakamlari guncel kanunla KARSILASTIRILMALI; yabanci kolluk araci	tesebbus indirimi 1/4-3/4
+tck_m36_1	8.5	0.875	Hirsiz kendi eliyle duruyor; damga tesebbusten ceza yok; yan kare tamam olan kisma ceza	Yok	-
+tck_m37_1	7	0.915	Iki hirsiz birlikte (musterek) / kuklaci (dolayli)	1/3-1/2 ARTAR seridi iki tarafi da kapsiyor gibi; yalniz kusur yetenegi olmayani arac kullanana ait	-
+tck_ozet_m37_44	6.5	0.89	Sema: katilanlar dort kutu, ictima uc kutu	Cok yogun, kucuk yazi; sahne yok, tablo; silahli kare	-
+tck_m38_1	8	0.89	Adam bos balona SUC fikri ekiyor; etiket islenen sucun cezasi	Cocugu azmettirme artirimi yok (eksik)	ustsoy-altsoy nufuzu 1/3-1/2
+tck_m39_1	8.5	0.865	Bisiklet: asil fail surer, yardim eden iter; ceza yarisi iner	Yok	8 yili gecemez; 15-20 / 10-15
+tck_m40_1	7	0.875	Ozgu suc kapisi; sifatli giriyor, digerleri kordon arkasinda	Alt serit yanlis sira: hazirlik-TESEBBUS-ICRA-netice (icra tesebbusten once baslar); konuyla bagi zayif	-
+tck_m41_1	7.5	0.88	Banka soygunu; biri geri donup kollugu ariyor; KORUNDU	POLIS yazisi iki yerde (yasak kelime; kolluk olmali)	-
+tck_m42_1	8.5	0.865	Kaynakci TEHDIT ve ALMA parcalarini kaynatiyor: tek suc (yagma); ictima carpili	Yok	-
+tck_m43_1	7.5	0.89	Suc karari halkasindan sarkan zincir; takvimler; sagda zincirleme uygulanmayan dort suc	Ayni suc derken uc farkli simge (cam, cuzdan, araba) celiskili	zincirleme yok: oldurme, yaralama, iskence, yagma
+tck_m44_1	7	0.875	Tek kursun hem adami hem kamerayi vuruyor; terazi en agir suc	Silahli sahne; alt yari sema	-
+tck_m45_1	7.5	0.875	Yol ayrimi: hapis / adli para; baska ceza turu kapisi carpili	Alt simge seridindeki ok sirasi anlamsiz	-
+tck_ayirt_m247_250_252	9	0.885	Uc sutun: cebine atar / mecbur eder / el sikisir; mal kimin, irade kimin	Yok; biraz yogun	mal kimin irade kimin (hazir)
+tck_m247_1	8	0.865	Memur kasadaki devlet malini ceketine sokuyor; 5-12 yil	Hile icin kar maskeli hirsiz simgesi uymuyor; rakamlar kanunla karsilastirilmali	5-12 yil; hile 1/2 artar; iade 1/2 iner
+tck_m248_1	8.5	0.895	Uc basamakli merdiven: sorusturmadan once 2/3, kovusturmadan once 1/2, hukumden once 1/3	Yok	2/3 - 1/2 - 1/3 merdiveni (hazir)
+tck_m249_1	7	0.895	Terazide kupa-kalem; ceza sutunu kisaliyor 1/3-1/2	Soyut, sahne zayif	-
+tck_m250_1	8	0.89	Icbar (bagiran memur) / ikna (guleryuzlu memur) / ucuncu hal hatadan yararlanma	Yogun; uc kare	icbar-ikna-hata
+tck_m251_1	8.5	0.885	Ikiye bolunmus sahne: gozunu eliyle kapatan denetci (kasten) / uyuklayan denetci (ihmal)	Yok; 3 ay-3 yil kanunla karsilastirilmali	kasten goz yuman musterek fail
+tck_m252_1	8.5	0.875	Memur ile vatandas el sikisiyor, masada muhurlu zarf; ikisinin gogsunde 4-12 yil	Yok	alan da veren de 4-12 yil (hazir)
+tck_m253_1	7.5	0.875	Dort kare: sirket binasi, kelepce carpili, guvenlik tedbiri muhru, kisi ceza alir sirket tedbir alir	Dort kareli eski bicim	tuzel kisi: ceza yok tedbir var
+tck_m254_1	8	0.875	Memur rusvet zarfini resmi makama teslim ediyor; kum saati; ceza yok	Yok; sade	makam ogrenmeden once teslim: ceza yok
+tck_m255_1	8	0.87	Araci NUFUZ VIP GECIS karti satiyor; arkada gercek memur habersiz gazete okuyor	Civi cumlesi bulanik; rakamlar kanunla karsilastirilmali	-
+tck_m256_1	8.5	0.88	Memur elinde cetvel: gerekli olcu cizgisi asilinca kirmizi; arkada cop vuran gorevli	Yok	olcu asilirsa kasten yaralama
+tck_m257_1	8	0.87	Ikiye bolunmus: muhur basan memur (aykiri islem) / kagit ucak atan memur (ihmal)	Yogun; cok yazi	6 ay-2 yil / 3 ay-1 yil
+tck_m258_1	8.5	0.89	Memur kasadan GIZLI belgeyi iki kisiye uzatiyor; sagda emekli	Yok	emekli de sorumlu
+tck_m259_1	8.5	0.875	Memur gorev masasini market tezgahina cevirmis, vatandasa mal satiyor	Yok	gorev masasi market tezgahi
+tck_m260_1	8	0.885	Memurlar topluca kapidan cikiyor, masalar bos; sayi ucten fazla olmali	Yok	ucten fazla degilse ceza yok
+tck_m261_1	8	0.885	Memur vatandasin evine ZORLA EL KOYMA muhru basiyor; vatandas para uzatiyor	Yok	karsilik odese de suc
+tck_m262_1	8	0.89	Ikiye bolunmus: koltuga kurulan yetkisiz kisi / TERK ET yazisina el kaldiran kisi	Yok	-
+tck_m264_1	7	0.895	Ceketinde RESMI KIYAFET yazan adam, cevredekiler sasirmis	Kiyafet resmi gorunmuyor, rozet kalp bicimli; sahne zayif	-
+tck_m265_1	7.5	0.895	Ofkeli adam memura yumruk kaldiriyor: YAPTIRMAM	Silah artirimi iki ayri yerde; yogun	-
+tck_m266_1	8	0.9	Memur resmi bilgisayar ve telsizle sucta; arkada kacak yukleme	Yok	arac-gerec sucta: 1/3 artar
+tck_ozet_m247_266	7.5	0.905	Adalet binasi onunde arkasi donuk memur; alti yuvarlakta alti suc; catlayan zemin	Yogun; bolumun yalniz alti sucu var	-
+tck_ayirt_m317_325	8.5	0.905	Uc sutun: savas sarti arayanlar / barista da isler / yalniz sulh	Tablo agirlikli; madalya simgesi yabanci hac bicimli	savas: 321-322-323-325; yalniz sulh: 324 (hazir)
+tck_m317_1	8	0.9	Yuzu golgede adam KOMUTA KOLTUGU na kurulmus; terk et emrine ragmen birakmaz	Muebbet kanunla karsilastirilmali	komuta koltugu: muebbet
+tck_m318_1	8.5	0.905	Adam megafonla askerlik subesi onundeki genclere YAPMAYIN KACIN diye bagiriyor	Yok	megafon: basinla yari artar
+tck_m319_1	8	0.9	Adam duduk caliyor, askerler ayaklaniyor; kirmizi isyan dudugu	Bir kat artar kanunla karsilastirilmali	isyan dudugu
+tck_m320_1	8.5	0.895	Yabanci kayit masasi: adam deftere genclerin adini yaziyor	Yok	yazan 3-6, yazilan 1-3
+tck_m321_1	8.5	0.905	Savas ortaminda adam EMIR kagidini burusturuyor	Yok	burusturulan emir; barista uygulanmaz
+tck_m322_1	8	0.905	Cephede bos kamyon, kollarini kavusturmus adam	Hile icin yine maskeli hirsiz simgesi	bos kamyon
+tck_m323_1	6.5	0.9	Adam megafon ve gazeteyle yalan haber yayiyor; direnc gostergesi dusuyor	ALT SAG KAREDE GAMALI HAC var; kaldirilmali	direnc gostergesi
+tck_m324_1	9	0.905	Memur DAHA SONRA BAKARIM diyor; seferberlik dosyasi orumcek agi tutmus	Yok	orumcek agli dosya: sulh
+tck_m325_1	6.5	0.905	Yabanci uniformali el adamin gogsune madalya takiyor	Gercek bir devletin tarihi bayragi ve demir haci cizilmis; hayali simge olmali	dusman madalyasi
