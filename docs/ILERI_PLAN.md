@@ -46,7 +46,14 @@
 - Telegram kanalıyla ilgili geliştirme çalışmaları yapılacak.
 - Ayrıntısı başkanla konuşulup belirlenecek.
 
+## 8. Bütün uygulama yatay da çalışsın
+- Başkan kararı (3 Ara 2026): uygulamanın tamamı yan çevrilince de çalışacak. Hemen değil, ilk güncellemeyle birlikte.
+- Kaynak: 3 Ara 2026 kullanıcı önerisi (yatay kullanılamıyor, okuma zor; yakınlaştırınca ekrana sığsın).
+- Bugün uygulama yalnız dik çalışıyor (bilerek konmuş ayar). Her ekranın yatayda düzeni ayrıca gözden geçirilecek; yeni mağaza sürümü gerekir.
+- Yakınlaştırma şikâyeti ayrıca ölçülecek (hangi ekranda sığmıyor).
+
 ---
 ## Ekleme geçmişi
 - 21 Kas 2026 — liste açıldı (madde 1-6).
 - 21 Kas 2026 — madde 7 eklendi: Telegram kanalı geliştirme çalışmaları.
+- 3 Ara 2026 — madde 8 eklendi: bütün uygulama yatay da çalışsın.
