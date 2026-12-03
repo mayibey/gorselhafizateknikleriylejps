@@ -18,6 +18,7 @@ import { KART_SES_YOLLARI } from '../assets/kart-sesleri';
 import { SES_BOYUT } from '../assets/ses-boyutlari';
 import { ICERIK_TABANI, IMZALI_URL_AKTIF } from '@/constants/config';
 import { icerikAnahtari } from './cihaz-anahtar';
+import { kisiselOzellikAcikMi } from './ozellik';
 import { gorselFiligran, imzaliUrller } from './imzali-url';
 import { sesTamIndiMi } from './ses-onbellek';
 import { aesSifrele, b64ToBytes, bytesToB64 } from './sifreleme';
@@ -54,6 +55,14 @@ const bekle = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
  * bunu "hata" saymak yerine ön planı bekleyip devam ederiz → indirme İPTAL olmaz, DURAKLAR.
  * (Ön plan servisi izni almadığımız için gerçek arka-plan indirmesi yok; duraklat-devam et modeli.)
  */
+// Uygulama kaç kez arka plana geçti. Bir deneme sürerken bu sayı değiştiyse hata "arka plan
+// yüzünden" sayılır (iOS kesilen isteğin hatasını çoğu zaman ön plana DÖNÜNCE verir; o an
+// currentState zaten 'active' olduğundan eski kontrol bunu gerçek hata sanıyordu).
+let arkaPlanSayaci = 0;
+AppState.addEventListener('change', (s) => {
+  if (s !== 'active') arkaPlanSayaci++;
+});
+
 function onPlanBekle(): Promise<void> {
   if (AppState.currentState === 'active') return Promise.resolve();
   return new Promise<void>((resolve) => {
@@ -152,6 +161,9 @@ export async function kanunIndir(
 ): Promise<void> {
   if (!indirmeDestekli) throw new Error('İndirme bu platformda desteklenmiyor.');
   if (!ICERIK_TABANI) throw new Error('İçerik sunucusu ayarlı değil (ICERIK_TABANI boş).');
+  // 4 Ara 2026: yeni dayanıklı indirme (sabırlı yeniden deneme + takılan dosya indirmeyi
+  // durdurmaz) önce YALNIZ başkanda — bayrak 'indirme-v2'. Kapalıyken eski davranış aynen.
+  const v2 = await kisiselOzellikAcikMi('indirme-v2').catch(() => false);
 
   const gorseller = kanunGorselleri(klasor);
   const sesler = kanunSesleri(klasor);
@@ -228,23 +240,26 @@ export async function kanunIndir(
     await FileSystem.moveAsync({ from: gecici, to: hedef });
   };
 
-  // Dayanıklı indirme: ön planı bekle → indir. Hata OLURSA ve bu sırada uygulama arka plandaysa
-  // (OS ağı kesmiştir) bunu BAŞARISIZLIK SAYMA → ön planı bekleyip yeniden dene (duraklat-devam).
-  // Yalnız uygulama ÖN PLANDAYKEN oluşan hatalar sayılır (gerçek ağ hatası) → 3 denemede pes eder.
-  // Yeniden denemeden önce bozuk/yarım kalmış dosyayı sil (temiz iner).
+  // Dayanıklı indirme: ön planı bekle → indir. Hata OLURSA ve bu deneme sırasında uygulama arka
+  // plana geçtiyse (OS ağı kesmiştir) bunu BAŞARISIZLIK SAYMA → ön planı bekleyip yeniden dene.
+  // 4 Ara 2026 (başkan: "HTTP 546, indirme yavaş"): sunucu yoğunluğu (5xx/429, ör. 546 = işlemci
+  // sınırı) geçicidir → 6 denemeye kadar artan bekleme (1,5 → 9 sn). Diğer hatalar 3 deneme.
+  const GECICI_HATA = /HTTP (429|5\d\d)/;
   const indirTekRetry = async (tip: 'gorsel' | 'ses', yol: string) => {
     const hedef = KOK + yol;
     let d = 0;
     for (;;) {
       await onPlanBekle();
+      const sayac = arkaPlanSayaci;
       try {
         return await indirTek(tip, yol);
       } catch (e) {
         await FileSystem.deleteAsync(hedef + '.part', { idempotent: true }).catch(() => {});
         // Arka plana geçtiği için düştüyse: sayma, ön planı bekleyip tekrar dene.
-        if (AppState.currentState !== 'active') continue;
-        if (d++ >= 2) throw e;
-        await bekle(600 * d);
+        if (AppState.currentState !== 'active' || (v2 && sayac !== arkaPlanSayaci)) continue;
+        const gecici = v2 && GECICI_HATA.test(e instanceof Error ? e.message : '');
+        if (d++ >= (gecici ? 5 : 2)) throw e;
+        await bekle(gecici ? 1500 * d : 600 * d);
       }
     }
   };
@@ -252,16 +267,29 @@ export async function kanunIndir(
   // PARALEL indir (eşzamanlı havuz). Sıralı çok yavaştı: sunucu filigranı görsel başına ~5sn,
   // sıralıyken her istek soğuk başlıyordu. Havuz ile sunucu çok kopya açıp aynı anda işler
   // (ölçüm: 8 paralel ≈ 5.5sn = görsel başına ~700ms, sıralının ~7 katı hız).
+  // 4 Ara 2026 canlı ölçüm (sunucu hızlı sıkıştırmaya alındıktan sonra): 6 paralel, TCK 54 görsel
+  // 54/54 başarılı, 33 sn.
   const isler: { tip: 'gorsel' | 'ses'; yol: string }[] = [
     ...gorseller.map((g) => ({ tip: 'gorsel' as const, yol: g.yol })),
     ...sesler.map((s) => ({ tip: 'ses' as const, yol: s.yol })),
   ];
   const ESZAMANLI = 6;
   let sira = 0;
+  // Bir dosya inmezse indirme DURMAZ: o dosya kenara yazılır, kalanlar inmeye devam eder;
+  // en sonda kenardakiler (sakin, tek tek) bir kez daha denenir.
+  const kalanlar: { tip: 'gorsel' | 'ses'; yol: string }[] = [];
+  let sonHata: unknown = null;
   const calisan = async () => {
     while (sira < isler.length) {
       const is = isler[sira++];
-      await indirTekRetry(is.tip, is.yol);
+      try {
+        await indirTekRetry(is.tip, is.yol);
+      } catch (e) {
+        if (!v2) throw e; // eski davranış: ilk inmeyen dosya indirmeyi durdurur
+        kalanlar.push(is);
+        sonHata = e;
+        continue;
+      }
       // İnen dosyanın cihazda kapladığı boyutu topla (MB göstergesi için). Var olanı atladıysa
       // da boyutu sayılır → devam eden indirmede toplam MB doğru görünür. Okunamzsa 0.
       const sz = await FileSystem.getInfoAsync(KOK + is.yol)
@@ -271,6 +299,30 @@ export async function kanunIndir(
     }
   };
   await Promise.all(Array.from({ length: ESZAMANLI }, () => calisan()));
+  if (kalanlar.length) {
+    await bekle(3000);
+    let inemeyen = 0;
+    for (const is of kalanlar) {
+      try {
+        // eslint-disable-next-line no-await-in-loop
+        await indirTekRetry(is.tip, is.yol);
+        // eslint-disable-next-line no-await-in-loop
+        const sz = await FileSystem.getInfoAsync(KOK + is.yol)
+          .then((b) => (b.exists && b.size ? b.size : 0))
+          .catch(() => 0);
+        ilerle(sz);
+      } catch (e) {
+        inemeyen++;
+        sonHata = e;
+      }
+    }
+    if (inemeyen) {
+      console.warn('[indirme] inemeyen dosya', inemeyen, sonHata);
+      throw new Error(
+        `${inemeyen} dosya inemedi. İnenler cihazında duruyor; tekrar denersen yalnız kalanlar iner.`,
+      );
+    }
+  }
 
   indirilmis.add(klasor);
   await durumKaydet();

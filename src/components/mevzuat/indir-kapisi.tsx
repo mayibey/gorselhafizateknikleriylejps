@@ -130,6 +130,9 @@ export function useIndirKapisi() {
                 <View style={st.bar}>
                   <View style={[st.barDolu, { width: `${yuzde}%` }]} />
                 </View>
+                <AppText variant="kucuk" color="solukMetin" style={st.ortali}>
+                  Uygulamadan çıkarsan indirme durur, geri dönünce kaldığı yerden devam eder.
+                </AppText>
                 <Pressable style={({ pressed }) => [st.btnIkincil, pressed && st.basili]} onPress={kapat}>
                   <AppText variant="kucuk" bold color="lacivert">Arka planda indir</AppText>
                 </Pressable>
