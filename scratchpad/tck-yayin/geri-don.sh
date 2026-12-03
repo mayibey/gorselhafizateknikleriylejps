@@ -6,3 +6,4 @@ git checkout tck-kart-yedek-2026-12-03 -- assets/kartlar/tck
 npm run icerik:manifest
 FORCE=1 KANUN=tck node scripts/icerik-yukle.mjs
 node scratchpad/tck-yayin/bayat-tck.mjs "$(date +%Y-%m-%d)-tck-geri"
+node scratchpad/tck-yayin/onizleme-yukle.mjs --kapat  # baskan da eskiye donsun

@@ -38,6 +38,26 @@ const KILIT = Deno.env.get('KILIT_AKTIF') !== '0';
 const UCRETSIZ_KLASOR = ['tck', 'brtck', 'oyun', 'tarama-ucretsiz']; // her zaman serbest klasörler (istemci UCRETSIZ ile hizalı)
 const ucretsizMi = (yol: string) => UCRETSIZ_KLASOR.includes(yol.split('/')[0]);
 
+// ÖNİZLEME (3 Ara 2026): yeni kart görselleri önce YALNIZ belirli hesaplara (başkan) gösterilir.
+// uygulama_ayar.icerik_onizleme = {"<user_id>": ["tck/tck_m2.webp", ...]} -> bu kişi için o yol
+// kovadaki `onizleme/<yol>` dosyasından verilir; herkes eski dosyayı görmeye devam eder.
+// Ayar yok/bozuk -> hiçbir etkisi yok. 60 sn bellek önbelleği (her istekte sorgu atmasın).
+let onizlemeOnbellek: { zaman: number; harita: Record<string, unknown> } | null = null;
+async function onizlemeYollari(admin: ReturnType<typeof createClient>, uid: string): Promise<Set<string>> {
+  if (!onizlemeOnbellek || Date.now() - onizlemeOnbellek.zaman > 60_000) {
+    let harita: Record<string, unknown> = {};
+    try {
+      const { data } = await admin.from('uygulama_ayar').select('deger').eq('anahtar', 'icerik_onizleme').maybeSingle();
+      const ham = (data as { deger?: unknown } | null)?.deger;
+      const c = typeof ham === 'string' ? JSON.parse(ham) : ham;
+      if (c && typeof c === 'object' && !Array.isArray(c)) harita = c as Record<string, unknown>;
+    } catch { /* bozuk ayar -> etkisiz */ }
+    onizlemeOnbellek = { zaman: Date.now(), harita };
+  }
+  const l = onizlemeOnbellek.harita[uid];
+  return new Set(Array.isArray(l) ? l.filter((y): y is string => typeof y === 'string') : []);
+}
+
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
   if (req.method !== 'POST') return yanit({ hata: 'POST gerekli' }, 405);
@@ -86,13 +106,19 @@ Deno.serve(async (req) => {
     .then(() => {}, () => {});
 
   // 4) service_role ile imzalı URL üret
-  const { data, error } = await admin.storage.from(BUCKET).createSignedUrls(temiz, TTL_SN);
+  //    Önizleme hesabında listedeki yollar `onizleme/<yol>`'a imzalanır; yanıttaki path ASIL yol
+  //    kalır (istemci path ile eşleştirir).
+  const onizleme = await onizlemeYollari(admin, user.id);
+  const kaynak = temiz.map((y) => (onizleme.has(y) ? 'onizleme/' + y : y));
+  const { data, error } = await admin.storage.from(BUCKET).createSignedUrls(kaynak, TTL_SN);
   if (error) {
     console.error('createSignedUrls', error.message);
     return yanit({ hata: 'İçerik hazırlanamadı' }, 500);
   }
+  const asil = new Map(kaynak.map((k, i) => [k, temiz[i]]));
+  const cikti = (data ?? []).map((s) => ({ ...s, path: s.path ? (asil.get(s.path) ?? s.path) : s.path }));
 
-  return yanit(data, 200);
+  return yanit(cikti, 200);
 });
 
 function yanit(govde: unknown, kod: number): Response {

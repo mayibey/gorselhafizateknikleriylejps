@@ -4438,3 +4438,11 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Karşılaştırma sayfası: https://claude.ai/artifact/MR5krg5S8mmm5CtejZrCzt
 - 5237-OO-004 (nüfuz ticareti sorusu): DEĞİŞMEDİ. Kanun "nüfuz sahibi olduğundan bahisle" diyor; nüfuzun gerçek olması gerekmiyor, soru doğru. Kullanıcı bildirimi (9 Eki) haksız.
 - Ses: TCK anlatım metni 51 kart, 38.268 karakter. 3 Ara ölçülen orana göre (11,8 bin karakter = 1.749 kredi) yaklaşık 5.700 kredi ≈ 2,1 dolar; eldeki kredi 103.848, yeni para çekilmez. Hesap, ölçüm değil. Ses üretilmedi.
+
+### 3 Ara 2026 (gece) — Yeni TCK kartları YALNIZ başkana açıldı (önizleme)
+- Sunucuda yeni düzen: `uygulama_ayar.icerik_onizleme` = {"<user_id>": ["tck/...webp"]}. Listedeki hesap o kartı kovadaki `onizleme/<yol>` dosyasından alır; herkes eskiyi görür. `gorsel` ve `imzali-url` fonksiyonları bu ayarı okuyor (60 sn önbellek); ayar boşsa etkisiz. Uygulamaya güncelleme gitmedi.
+- 34 yeni kart `onizleme/tck/` altına yüklendi, ayar yalnız başkan (98be2c62) için yazıldı: `node scratchpad/tck-yayin/onizleme-yukle.mjs` (kapatma: `--kapat`).
+- ÖLÇÜLDÜ (tck_m22_1): başkan hesabı → yeni dosya (sha e2278ee3), test hesabı → eski (aa83f412); değişmeyen kart (ayirt_m21_22) ikisine de aynı. Filigranlı yol da doğru (yeniye fark 1,0 / eskiye 59,7; test hesabında tersi).
+- Başkan TCK'yı telefona indirdiyse eski kopya cihazda durur → Mevzuat > TCK > "Cihazdan Sil", sonra açınca yeni gelir.
+- "yay" gelince: `yayinla.sh` (sonunda özel kanalı da kapatır). Geri dönüş: `geri-don.sh`.
+- Sonraki içerik önizlemeleri için de aynı düzen kullanılabilir (her kanun).

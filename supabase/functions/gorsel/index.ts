@@ -29,6 +29,26 @@ const BUCKET = 'icerik';
 const KILIT = Deno.env.get('KILIT_AKTIF') !== '0';
 const UCRETSIZ_KLASOR = ['tck', 'brtck'];
 const ucretsizMi = (yol: string) => UCRETSIZ_KLASOR.includes(yol.split('/')[0]);
+
+// ÖNİZLEME (3 Ara 2026): yeni kart görselleri önce YALNIZ belirli hesaplara (başkan) gösterilir.
+// uygulama_ayar.icerik_onizleme = {"<user_id>": ["tck/tck_m2.webp", ...]} -> bu kişi için o yol
+// kovadaki `onizleme/<yol>` dosyasından verilir; herkes eski dosyayı görmeye devam eder.
+// Ayar yok/bozuk -> hiçbir etkisi yok. 60 sn bellek önbelleği (her istekte sorgu atmasın).
+let onizlemeOnbellek: { zaman: number; harita: Record<string, unknown> } | null = null;
+async function onizlemeYollari(admin: ReturnType<typeof createClient>, uid: string): Promise<Set<string>> {
+  if (!onizlemeOnbellek || Date.now() - onizlemeOnbellek.zaman > 60_000) {
+    let harita: Record<string, unknown> = {};
+    try {
+      const { data } = await admin.from('uygulama_ayar').select('deger').eq('anahtar', 'icerik_onizleme').maybeSingle();
+      const ham = (data as { deger?: unknown } | null)?.deger;
+      const c = typeof ham === 'string' ? JSON.parse(ham) : ham;
+      if (c && typeof c === 'object' && !Array.isArray(c)) harita = c as Record<string, unknown>;
+    } catch { /* bozuk ayar -> etkisiz */ }
+    onizlemeOnbellek = { zaman: Date.now(), harita };
+  }
+  const l = onizlemeOnbellek.harita[uid];
+  return new Set(Array.isArray(l) ? l.filter((y): y is string => typeof y === 'string') : []);
+}
 const FONT_URL = 'https://unpkg.com/@expo-google-fonts/inter@0.4.2/400Regular/Inter_400Regular.ttf';
 const FONT_AILESI = 'Inter';
 
@@ -111,7 +131,11 @@ Deno.serve(async (req) => {
     .insert({ user_id: user.id, yol, ip: istekIp, ua: req.headers.get('user-agent'), kaynak: 'gorsel' })
     .then(() => {}, () => {});
 
-  const { data: blob, error: iHata } = await admin.storage.from(BUCKET).download(yol);
+  // Önizleme hesabıysa yeni dosya; o yoksa/inmezse eskiye düş (kart asla boş kalmaz).
+  let { data: blob, error: iHata } = (await onizlemeYollari(admin, user.id)).has(yol)
+    ? await admin.storage.from(BUCKET).download('onizleme/' + yol)
+    : { data: null, error: null };
+  if (iHata || !blob) ({ data: blob, error: iHata } = await admin.storage.from(BUCKET).download(yol));
   if (iHata || !blob) return hata('Görsel bulunamadı', 404);
   const girdi = new Uint8Array(await blob.arrayBuffer());
 
