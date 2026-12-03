@@ -55,6 +55,7 @@ const FONT_AILESI = 'Inter';
 let magickHazir = false;
 let resvgHazir = false;
 let fontBytes: Uint8Array | null = null;
+const katmanOnbellek = new Map<string, Uint8Array>();
 
 async function hazirla() {
   if (!magickHazir) {
@@ -149,15 +150,24 @@ Deno.serve(async (req) => {
 
     ImageMagick.read(girdi, (img) => {
       // resvg ile filigran katmanı (PNG, görsel boyutunda, font'lu)
-      const svg = filigranSvg(img.width, img.height, damga);
-      const png = new Resvg(svg, {
-        font: { fontBuffers: [fontBytes!], loadSystemFonts: false, defaultFontFamily: FONT_AILESI },
-      }).render().asPng();
+      // Aynı kişi + aynı boyut için katman bir kez çizilir (kanun indirirken 50+ istek aynı katmanı ister).
+      const anahtar = `${img.width}x${img.height}:${damga}`;
+      let png = katmanOnbellek.get(anahtar);
+      if (!png) {
+        png = new Resvg(filigranSvg(img.width, img.height, damga), {
+          font: { fontBuffers: [fontBytes!], loadSystemFonts: false, defaultFontFamily: FONT_AILESI },
+        }).render().asPng();
+        if (katmanOnbellek.size >= 8) katmanOnbellek.delete(katmanOnbellek.keys().next().value!);
+        katmanOnbellek.set(anahtar, png);
+      }
 
       // katmanı görselin üstüne bindir
       ImageMagick.read(png, (katman) => {
         img.composite(katman, CompositeOperator.Over);
       });
+      // 4 Ara 2026: varsayılan webp sıkıştırması (method 4) istek başına ~400 ms CPU yiyordu →
+      // 6 paralel istekte "CPU Time exceeded" / HTTP 546. method 0 ≈ 4 kat hafif, dosya ~%15 büyük.
+      img.settings.setDefine(MagickFormat.WebP, 'method', '0');
       img.write(MagickFormat.WebP, (data) => {
         cikti = data.slice();
       });
