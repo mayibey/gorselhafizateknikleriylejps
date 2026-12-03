@@ -4,6 +4,13 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 30 Ekim 2026 (Oyunlarda branş kapsamı — HERKESE AÇIK · Er Meydanı tekrar oyna 45 sn · Karargâh geri sayım yerine duyuru — bayraklı, önce başkan · Yeni PC + D diski Mevzu düzeni: proje yolu D:\Mevzu\JSPS\uygulama · İlgili kartı çalış çok kartlı maddede doğru kart · mevzujsps.com/sinavprovasi: rütbe+branşa göre prova, 5 tam deneme · 10 Ekim tahmin denemeleri Jandarma+MEBS · Mülga "ek süre" çıkmış sorusu işaretlendi · Kart madde metni denetimi + düzeltmesi · Resmî Yazışma eski yönetmelik metni düzeltmesi · Şifre sayfasına konu başlığı · Şifre SOL tek başına anlaşılırlık 2. tur 25/25 · Şifre sol kelime okunurluğu 25/25 · Şifre gece incelemesi 25/25 · Şifre mantık temizliği · Şifre yeniden yazımı 25/25 · bot dalkavukluk kilidi · Sınav dayanak künyesi · Görsel hazırlanıyor takılması + Micro geçişi · Supabase sunucu çökmesi · Karargâh paslanan liste yeri · soru kökü kimlik kayması)
 >
+> ### ▶ 4 Ara — YENİ TCK KARTLARI: TAM GENİŞLİK + YENİ SESLER (yalnız başkan)
+> - Görseller: yanlarda lacivert boşluk kaldırıldı (civi_ekle.py, 1024x1772); 13 kart yeniden üretildi, önizlemeye yüklendi (fc3921a). Kod değişmedi.
+> - Sesler: 34 yeni kartın anlatımı ElevenLabs'ta aynı ses/ayarla, bu sefer Türkçe dil ayarıyla (language_code=tr) yeniden üretildi (~34,7 bin karakter). "... deyin" önüne virgül, "A.Ş." → "Anonim Şirket". STT denemesinde fiil/içtima/payeyi/iştirakte/sulh/kanunilik/kasten doğru çıktı; "miğfer" hâlâ "mifer" gibi.
+> - Uygulama sesi kayıtlı boyuttan küçükse yarım sayıp tekrar indiriyor → 16 küçük dosyanın etiketine boş dolgu eklendi (ses aynı, süre aynı ölçüldü).
+> - Önizleme: icerik_onizleme = 34 webp + 34 mp3 (68 yol), yalnız başkan. Araçlar: scratchpad/tck-yayin/ses/ (tts.py, hepsi.py, boyut_esitle.py), onizleme-yukle.mjs. Kapatmak: `node scratchpad/tck-yayin/onizleme-yukle.mjs --kapat`.
+> - Cihazda ÖLÇÜLMEDİ: başkan TCK'yı Cihazdan Sil → yeniden indir. Kredi düşüşü ÖLÇÜLMEDİ (anahtar abonelik bilgisini vermiyor).
+>
 > ### ▶ 4 Ara — İNDİRME KESİLMESİ (HTTP 546) + YAVAŞLIK
 - Başkan: TCK'yı silip yeniden indirirken "görsel HTTP 546" ile kesildi, indirme çok yavaş.
 - **Kök neden (kayıtlardan ölçüldü):** görsel sunucusu her resme filigranı ayrı basıp webp'yi ağır ayarla sıkıştırıyordu; 6 paralel istekte işlemci sınırı aşılıyordu ("CPU Time exceeded" = 546). Son 2 saatte 139 isteğin 30'u düşmüştü.

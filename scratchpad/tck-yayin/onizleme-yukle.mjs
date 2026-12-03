@@ -10,13 +10,19 @@ const KEY = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_SERVICE_ROL
 const sb = createClient(URL, KEY, { auth: { persistSession: false } });
 const kapat = process.argv.includes('--kapat');
 const dir = 'scratchpad/tck-yayin/webp';
-const dosyalar = readdirSync(dir).filter((f) => f.endsWith('.webp')).sort();
+// 4 Ara: sesler de (ses/mp3, yeniden uretilmis anlatim) ayni onizlemeye girer.
+const sesDir = 'scratchpad/tck-yayin/ses/mp3';
+const liste = [
+  ...readdirSync(dir).filter((f) => f.endsWith('.webp')).sort().map((f) => [dir, f, 'image/webp']),
+  ...readdirSync(sesDir).filter((f) => f.endsWith('.mp3')).sort().map((f) => [sesDir, f, 'audio/mpeg']),
+];
+const dosyalar = liste.map(([, f]) => f);
 if (!kapat) {
-  for (const f of dosyalar) {
-    const { error } = await sb.storage.from('icerik').upload('onizleme/tck/' + f, readFileSync(`${dir}/${f}`), { contentType: 'image/webp', upsert: true });
+  for (const [d, f, tip] of liste) {
+    const { error } = await sb.storage.from('icerik').upload('onizleme/tck/' + f, readFileSync(`${d}/${f}`), { contentType: tip, upsert: true });
     if (error) { console.error('HATA', f, error.message); process.exit(1); }
   }
-  console.log('yuklendi', dosyalar.length);
+  console.log('yuklendi', liste.length);
 }
 const deger = kapat ? '{}' : JSON.stringify({ [BASKAN_ID]: dosyalar.map((f) => 'tck/' + f) });
 const { error } = await sb.from('uygulama_ayar').upsert({ anahtar: 'icerik_onizleme', deger }, { onConflict: 'anahtar' });
