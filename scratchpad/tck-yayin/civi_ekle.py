@@ -2,7 +2,7 @@
 import json, os
 from PIL import Image, ImageDraw, ImageFont
 Y='../../../icerik-fabrikasi/karsilastirma/yeni/'
-LACI=(0,20,50); W,H=1024,1536; SERIT=236
+LACI=(0,20,50); W=1024; SERIT=236; H=1536+SERIT  # 4 Ara: kaynak tam genislik, yanlarda bos bant YOK
 baslik=Image.open('baslik.png')
 f=ImageFont.truetype('C:/Windows/Fonts/bahnschrift.ttf',34); f.set_variation_by_name('SemiBold')
 civi=json.load(open('civi.json',encoding='utf-8'))
@@ -17,7 +17,7 @@ def sar(d,metin,gen):
 for k,metin in civi.items():
     kay=k+'__levha.png' if os.path.exists(k+'__levha.png') else Y+k+'__chatgpt-3ara.png'
     src=Image.open(kay).convert('RGB')
-    h=H-SERIT; w=round(W*h/H)
+    h=H-SERIT; w=W
     out=Image.new('RGB',(W,H),LACI)
     out.paste(src.resize((w,h),Image.LANCZOS),((W-w)//2,0))
     d=ImageDraw.Draw(out)
