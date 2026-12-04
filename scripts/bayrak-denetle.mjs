@@ -16,6 +16,7 @@ const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Bilerek herkese AÇILMAYAN bayraklar — sebebiyle birlikte.
 const KASITLI_KAPALI = {
+  'indirme-arka': 'ARKA PLANDA İNDİRME (4 Ara 2026, başkan) — kanun indirmesi başka uygulamaya geçince de sürer; iPhone telefonun kendi indiricisine sıraya verir. Yalnız başkanda; yay gelince herkese.',
   'ses-dugme': 'SES DURDUR/BAŞLAT + KALIN SARMA ÇUBUĞU (4 Ara 2026, başkan) — kart akışında Sesli Anlatım ile Madde Metni arasında yuvarlak durdur/başlat; alttaki çubuk kalın, noktalı, geçen/toplam süreli. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes.',
   'indirme-v2': 'DAYANIKLI İNDİRME (4 Ara 2026, başkan: TCK indirirken HTTP 546 ile kesildi) — sunucu yoğunluğunda sabırla yeniden dener, takılan resim indirmeyi durdurmaz (sonda tekrar denenir), arka plana alınınca ön plana dönüşte devam eder. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir. 4 Ara 2026 başkan "gönder gitsin" dedi, HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',
   'ota-perde': 'OTA GÜNCELLEME PERDESİ (3 Ara 2026, başkan: yeniden başlat siyah ekranda kalıyor) — YÖKDİL tarzı: uygulama altta kurulu, perde üstte, yüzdeli indirme + Onayla, krem yeniden yükleme ekranı. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir. 4 Ara 2026 başkan "gönder gitsin" dedi, HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',

@@ -10,7 +10,7 @@
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as FileSystem from 'expo-file-system/legacy';
-import { AppState } from 'react-native';
+import { AppState, Platform } from 'react-native';
 
 import { KANUN_BOYUT } from '../assets/kart-boyutlari';
 import { KART_GORSEL_YOLLARI } from '../assets/kart-gorselleri';
@@ -164,6 +164,12 @@ export async function kanunIndir(
   // 4 Ara 2026: yeni dayanıklı indirme (sabırlı yeniden deneme + takılan dosya indirmeyi
   // durdurmaz) önce YALNIZ başkanda — bayrak 'indirme-v2'. Kapalıyken eski davranış aynen.
   const v2 = await kisiselOzellikAcikMi('indirme-v2').catch(() => false);
+  // 4 Ara 2026 (başkan: "illa bu ekranda görünmem şart mı, arka planda devam etsin"): bayrak
+  // 'indirme-arka' açıkken dosyalar ön planı BEKLEMEDEN başlar; iPhone'da hepsi birden telefonun
+  // kendi indiricisine (arka plan oturumu) sıraya verilir → başka uygulamadayken de iner.
+  // Görselin şifrelenmesi uygulamaya dönünce yapılır. Kapalıyken eski davranış aynen.
+  const arka = await kisiselOzellikAcikMi('indirme-arka').catch(() => false);
+  const oturum = { sessionType: FileSystem.FileSystemSessionType.BACKGROUND };
 
   const gorseller = kanunGorselleri(klasor);
   const sesler = kanunSesleri(klasor);
@@ -219,7 +225,11 @@ export async function kanunIndir(
     if (tip === 'gorsel') {
       const url = filigran ? `${filigran.base}?yol=${encodeURIComponent(yol)}` : await indirUrl(yol);
       if (!url) throw new Error('görsel URL alınamadı: ' + yol);
-      const res = await FileSystem.downloadAsync(url, gecici, filigran ? { headers: filigran.headers } : undefined);
+      const res = await FileSystem.downloadAsync(
+        url,
+        gecici,
+        filigran ? { headers: filigran.headers, ...(arka ? oturum : {}) } : arka ? oturum : undefined,
+      );
       if (res.status !== 200) throw new Error(`görsel HTTP ${res.status}: ${yol}`);
       const b64 = await FileSystem.readAsStringAsync(gecici, { encoding: FileSystem.EncodingType.Base64 });
       const paket = aesSifrele(b64ToBytes(b64), anahtar);
@@ -229,7 +239,7 @@ export async function kanunIndir(
     } else {
       const url = await indirUrl(yol);
       if (!url) throw new Error('ses imzalı URL alınamadı: ' + yol);
-      const res = await FileSystem.downloadAsync(url, gecici);
+      const res = await FileSystem.downloadAsync(url, gecici, arka ? oturum : undefined);
       if (res.status !== 200) throw new Error(`ses HTTP ${res.status}: ${yol}`);
       const s = await FileSystem.getInfoAsync(gecici);
       if (!s.exists || !sesTamIndiMi(s.size ?? 0, beklenen, res.headers)) {
@@ -248,8 +258,11 @@ export async function kanunIndir(
   const indirTekRetry = async (tip: 'gorsel' | 'ses', yol: string) => {
     const hedef = KOK + yol;
     let d = 0;
+    let ilk = true;
     for (;;) {
-      await onPlanBekle();
+      // arka: ilk deneme ön planı beklemez; hata sonrası yeniden deneme yine ön planı bekler.
+      if (!(arka && ilk)) await onPlanBekle();
+      ilk = false;
       const sayac = arkaPlanSayaci;
       try {
         return await indirTek(tip, yol);
@@ -273,7 +286,8 @@ export async function kanunIndir(
     ...gorseller.map((g) => ({ tip: 'gorsel' as const, yol: g.yol })),
     ...sesler.map((s) => ({ tip: 'ses' as const, yol: s.yol })),
   ];
-  const ESZAMANLI = 6;
+  // arka + iPhone: hepsi birden sıraya (telefon aynı anda birkaçını açar, gerisini kendisi bekletir).
+  const ESZAMANLI = arka && Platform.OS === 'ios' ? Math.max(6, isler.length) : 6;
   let sira = 0;
   // Bir dosya inmezse indirme DURMAZ: o dosya kenara yazılır, kalanlar inmeye devam eder;
   // en sonda kenardakiler (sakin, tek tek) bir kez daha denenir.

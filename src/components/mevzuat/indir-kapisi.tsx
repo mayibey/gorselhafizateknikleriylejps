@@ -22,6 +22,7 @@ import { ActivityIndicator, Alert, Modal, Pressable, StyleSheet, View } from 're
 
 import { AppText } from '@/components/ui/app-text';
 import { LAW_KLASOR } from '@/db/seed';
+import { useKisiselOzellik } from '@/lib/ozellik';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { ICERIK_TABANI } from '@/constants/config';
 import {
@@ -43,6 +44,7 @@ export function useIndirKapisi() {
   // Kullanıcı "arka planda indir" derse niyet düşer; indirme bitince ekran AÇILMAZ.
   const niyetRef = useRef<(() => void) | null>(null);
   const klasorRef = useRef<string>('');
+  const arka = useKisiselOzellik('indirme-arka');
 
   const indirVeAc = useCallback((klasor: string, lawAdi: string, ac: () => void) => {
     niyetRef.current = ac;
@@ -131,7 +133,9 @@ export function useIndirKapisi() {
                   <View style={[st.barDolu, { width: `${yuzde}%` }]} />
                 </View>
                 <AppText variant="kucuk" color="solukMetin" style={st.ortali}>
-                  Uygulamadan çıkarsan indirme durur, geri dönünce kaldığı yerden devam eder.
+                  {arka
+                    ? 'Başka uygulamaya geçebilirsin, indirme arka planda sürer.'
+                    : 'Uygulamadan çıkarsan indirme durur, geri dönünce kaldığı yerden devam eder.'}
                 </AppText>
                 <Pressable style={({ pressed }) => [st.btnIkincil, pressed && st.basili]} onPress={kapat}>
                   <AppText variant="kucuk" bold color="lacivert">Arka planda indir</AppText>
@@ -142,7 +146,7 @@ export function useIndirKapisi() {
         </View>
       </Modal>
     ),
-    [durum, yuzde, ad, kapat, indirVeAc],
+    [durum, yuzde, ad, kapat, indirVeAc, arka],
   );
 
   return { kapidanGec, IndirModal };
