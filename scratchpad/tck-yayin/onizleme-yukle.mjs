@@ -12,19 +12,27 @@ const kapat = process.argv.includes('--kapat');
 const dir = 'scratchpad/tck-yayin/webp';
 // 4 Ara: sesler de (ses/mp3, yeniden uretilmis anlatim) ayni onizlemeye girer.
 const sesDir = 'scratchpad/tck-yayin/ses/mp3';
+// liste ogesi: [klasor, dosya, tip, kovadaki yol]
 const liste = [
-  ...readdirSync(dir).filter((f) => f.endsWith('.webp')).sort().map((f) => [dir, f, 'image/webp']),
-  ...readdirSync(sesDir).filter((f) => f.endsWith('.mp3')).sort().map((f) => [sesDir, f, 'audio/mpeg']),
+  ...readdirSync(dir).filter((f) => f.endsWith('.webp')).sort().map((f) => [dir, f, 'image/webp', 'tck/' + f]),
+  ...readdirSync(sesDir).filter((f) => f.endsWith('.mp3')).sort().map((f) => [sesDir, f, 'audio/mpeg', 'tck/' + f]),
 ];
-const dosyalar = liste.map(([, f]) => f);
+// 4 Ara: tek tek duzeltilen sesler (ses/ek/mp3/<kanun>/<dosya>.mp3) -> ayni yola; tck_m3_1 gibi
+// ana listede olmayan ya da baska kanuna ait (jandteskyon) dosyalar da girer.
+const ekDir = 'scratchpad/tck-yayin/ses/ek/mp3';
+for (const k of readdirSync(ekDir)) for (const f of readdirSync(`${ekDir}/${k}`).filter((x) => x.endsWith('.mp3')).sort()) {
+  const yol = `${k}/${f}`; const i = liste.findIndex((x) => x[3] === yol);
+  const oge = [`${ekDir}/${k}`, f, 'audio/mpeg', yol]; if (i >= 0) liste[i] = oge; else liste.push(oge);
+}
+const dosyalar = liste.map((x) => x[3]);
 if (!kapat) {
-  for (const [d, f, tip] of liste) {
-    const { error } = await sb.storage.from('icerik').upload('onizleme/tck/' + f, readFileSync(`${d}/${f}`), { contentType: tip, upsert: true });
+  for (const [d, f, tip, yol] of liste) {
+    const { error } = await sb.storage.from('icerik').upload('onizleme/' + yol, readFileSync(`${d}/${f}`), { contentType: tip, upsert: true });
     if (error) { console.error('HATA', f, error.message); process.exit(1); }
   }
   console.log('yuklendi', liste.length);
 }
-const deger = kapat ? '{}' : JSON.stringify({ [BASKAN_ID]: dosyalar.map((f) => 'tck/' + f) });
+const deger = kapat ? '{}' : JSON.stringify({ [BASKAN_ID]: dosyalar });
 const { error } = await sb.from('uygulama_ayar').upsert({ anahtar: 'icerik_onizleme', deger }, { onConflict: 'anahtar' });
 if (error) { console.error('ayar HATA', error.message); process.exit(1); }
 console.log('ayar yazildi', kapat ? '(kapali)' : dosyalar.length + ' yol');

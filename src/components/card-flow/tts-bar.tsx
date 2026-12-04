@@ -51,6 +51,8 @@ export function TtsBar({
   onBitti,
   otomatikSor,
   onIlerleme,
+  onCalDurHazir,
+  onOynuyor,
 }: {
   gorselYolu: string | null;
   /** Son cümle de okunup anlatım bitince çağrılır (kullanıcı durdurursa ÇAĞRILMAZ). */
@@ -60,6 +62,10 @@ export function TtsBar({
   /** İlerlemeyi dışarı bildir (akış üstteki bar). TTS cümle-tabanlı → gerçek saniye YOK
    *  (kalanSn = null; akış geri sayım göstermez, yalnız bar dolar). */
   onIlerleme?: (oran: number, kalanSn: number | null) => void;
+  /** 4 Ara (başkan): kartın altındaki durdur/başlat düğmesi için "çal/durdur" işlevi. */
+  onCalDurHazir?: (calDur: (() => void) | null) => void;
+  /** Okuyor mu — dışarıdaki düğmenin simgesi buna göre. */
+  onOynuyor?: (oynuyor: boolean) => void;
 }) {
   const metin = sesMetni(gorselYolu) ?? undefined;
   const cumleler = useMemo(() => (metin ? cumlelereBol(metin) : []), [metin]);
@@ -91,6 +97,17 @@ export function TtsBar({
       ),
     [],
   );
+
+  // Dışarıdaki durdur/başlat düğmesi: sabit sarmalayıcı, içi güncel calistirDurdur.
+  const calDurRef = useRef<() => void>(() => {});
+  useEffect(() => {
+    if (!onCalDurHazir) return;
+    onCalDurHazir(() => calDurRef.current());
+    return () => onCalDurHazir(null);
+  }, [onCalDurHazir]);
+  useEffect(() => {
+    onOynuyor?.(oynuyor);
+  }, [oynuyor, onOynuyor]);
 
   // Mount: OTOMATİK başla (kart açılınca ses kendiliğinden çalar, 0. cümleden).
   // Unmount / kart değişimi → okumayı durdur. (oynat hoisted → mount effect'te kullanılır.)
@@ -183,9 +200,10 @@ export function TtsBar({
   }
 
   function calistirDurdur() {
-    if (oynuyor) durdur();
+    if (oynuyorRef.current) durdur();
     else oynat(aktifRef.current); // durduğu cümleden devam
   }
+  calDurRef.current = calistirDurdur;
 
   // Seek: her zaman yeni CÜMLEDEN sesli oynat (kaçırılan yeri duy).
   function sar(delta: number) {

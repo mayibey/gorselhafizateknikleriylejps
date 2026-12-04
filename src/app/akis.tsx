@@ -107,6 +107,8 @@ export default function AkisScreen() {
   // ÖNİZLEME (18 Ağu): hata-bildir sağ üste + sesli anlatım ilerleme çizgisi + kalan saniye
   // geri sayımı YALNIZ başkan+Kemalettin'de; herkeste eski düzen. Onaylanınca genele açılır.
   const onIzleme = useKisiselOzellik('on-izleme');
+  // 4 Ara (başkan): iki buton arasında durdur/başlat + kalın, noktalı, süreli sarma çubuğu.
+  const sesDugme = useKisiselOzellik('ses-dugme');
   // Patika/kanun/zayıf modu = günlük kuyruk DEĞİL (mesaj/etiket bunu kullanır).
   const tekKanun = bolumModu || kanunModu || zayifModu;
   // Öğrenme modu (kanun/bölüm) → akış bitince "aktif hatırlama" mini-quiz çıkar (zayıf'ta YOK).
@@ -147,6 +149,21 @@ export default function AkisScreen() {
   // altındaki ince bar + kalan saniye geri sayımı). SesOynatici/TtsBar onIlerleme ile besler.
   const [sesOran, setSesOran] = useState(0);
   const [sesKalan, setSesKalan] = useState<number | null>(null);
+  const [sesSure, setSesSure] = useState<number | null>(null);
+  // Durdur/başlat düğmesi: oynatıcı "çal/durdur" işlevini verir, çalıyor mu bilgisini bildirir.
+  const sesCalDurRef = useRef<(() => void) | null>(null);
+  const [sesCalDurVar, setSesCalDurVar] = useState(false);
+  const [sesOynuyor, setSesOynuyor] = useState(false);
+  const calDurHazir = useCallback((f: (() => void) | null) => {
+    sesCalDurRef.current = f;
+    setSesCalDurVar(f != null);
+    if (f == null) setSesOynuyor(false);
+  }, []);
+  const sesIlerlemeAl = useCallback((o: number, k: number | null, sure?: number | null) => {
+    setSesOran(o);
+    setSesKalan(k);
+    setSesSure(sure ?? null);
+  }, []);
   // Alttaki ince çubuktan sarma (30 Ağu). Sarma işlevini SesOynatici veriyor; süre bilinmeden
   // null gelir → çubuk o ana kadar sadece gösterge kalır (yanlış yere atlama olmaz).
   const sesSarRef = useRef<((oran: number) => void) | null>(null);
@@ -747,11 +764,10 @@ export default function AkisScreen() {
                       sesYolu={queue[index].gorsel_yolu}
                       onBitti={() => setAnlatimBitti(true)}
                       otomatikSor={geceKarari}
-                      onIlerleme={(o, k) => {
-                        setSesOran(o);
-                        setSesKalan(k);
-                      }}
+                      onIlerleme={sesIlerlemeAl}
                       onSarHazir={sarHazir}
+                      onCalDurHazir={calDurHazir}
+                      onOynuyor={setSesOynuyor}
                     />
                   ) : (
                     <TtsBar
@@ -759,10 +775,9 @@ export default function AkisScreen() {
                       gorselYolu={queue[index].gorsel_yolu}
                       onBitti={() => setAnlatimBitti(true)}
                       otomatikSor={geceKarari}
-                      onIlerleme={(o, k) => {
-                        setSesOran(o);
-                        setSesKalan(k);
-                      }}
+                      onIlerleme={sesIlerlemeAl}
+                      onCalDurHazir={calDurHazir}
+                      onOynuyor={setSesOynuyor}
                     />
                   )
                 ) : null}
@@ -853,6 +868,25 @@ export default function AkisScreen() {
                 Sesli Anlatım
               </AppText>
             </Pressable>
+            {sesDugme ? (
+              <Pressable
+                disabled={!ogrenebilir || !sesCalDurVar}
+                onPress={() => sesCalDurRef.current?.()}
+                style={({ pressed }) => [
+                  styles.calDurBtn,
+                  (!ogrenebilir || !sesCalDurVar) && styles.btnPasif,
+                  pressed && styles.pressed,
+                ]}
+                hitSlop={6}
+                accessibilityRole="button"
+                accessibilityLabel={sesOynuyor ? 'Sesli anlatımı durdur' : 'Sesli anlatımı başlat'}>
+                <MaterialCommunityIcons
+                  name={sesOynuyor ? 'pause' : 'play'}
+                  size={26}
+                  color={Palette.lacivert}
+                />
+              </Pressable>
+            ) : null}
             <Pressable
               disabled={!ogrenebilir}
               onPress={() => setAcikPanel((p) => (p === 'madde' ? 'yok' : 'madde'))}
@@ -875,7 +909,35 @@ export default function AkisScreen() {
             </Pressable>
           </View>
 
-          {onIzleme ? (
+          {onIzleme && sesDugme ? (
+            /* 4 Ara (başkan): kalın çubuk + sürüklenebilir nokta + "geçen / toplam" süre. */
+            <View style={styles.sesIlerleme}>
+              <AppText variant="etiket" bold color="kartMetinAcik" style={styles.sesSureMetin}>
+                {sesSure != null ? bicimSure(sesOran * sesSure) : '—'}
+              </AppText>
+              <View
+                style={styles.sesDokunmaAlaniKalin}
+                onLayout={(e) => setSesBarW(e.nativeEvent.layout.width)}
+                onStartShouldSetResponder={() => sesSarRef.current != null}
+                onMoveShouldSetResponder={() => sesSarRef.current != null}
+                onResponderGrant={(e) => sesSar(e.nativeEvent.locationX)}
+                onResponderMove={(e) => sesSar(e.nativeEvent.locationX)}
+                hitSlop={{ top: 12, bottom: 12, left: 6, right: 6 }}
+                accessibilityRole="adjustable"
+                accessibilityLabel="Sesli anlatımda ileri/geri sar">
+                <View style={styles.sesTrackKalin}>
+                  <View style={[styles.sesFill, { width: `${Math.round(sesOran * 100)}%` }]} />
+                </View>
+                <View
+                  pointerEvents="none"
+                  style={[styles.sesNokta, { left: Math.max(0, sesOran * sesBarW - 8) }]}
+                />
+              </View>
+              <AppText variant="etiket" bold color="kartMetinIkincil" style={styles.sesSureMetin}>
+                {sesSure != null ? bicimSure(sesSure) : sesKalan != null ? bicimSure(sesKalan) : '—'}
+              </AppText>
+            </View>
+          ) : onIzleme ? (
             /* ÖNİZLEME: sesli anlatım ilerlemesi — ince sarı bar + en SAĞDA kalan saniye GERİ
                SAYIMI (başkan, 18 Ağu; hata-bildir sağ üste taşındı, çizgi onun yerine geldi).
                Panel kapalıyken de görünür (onIlerleme mount kaldıkça besler); ses yoksa —. */
@@ -1128,6 +1190,42 @@ const styles = StyleSheet.create({
     height: '100%',
     borderRadius: 3,
     backgroundColor: Palette.altinAcik2,
+  },
+  // 4 Ara: kalın çubuk + nokta (ses-dugme bayrağı).
+  sesDokunmaAlaniKalin: {
+    flex: 1,
+    height: 28,
+    justifyContent: 'center',
+  },
+  sesTrackKalin: {
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: Palette.kartKenarKoyu,
+    overflow: 'hidden',
+  },
+  sesNokta: {
+    position: 'absolute',
+    top: 6,
+    width: 16,
+    height: 16,
+    borderRadius: 8,
+    backgroundColor: Palette.altinAcik2,
+    borderWidth: 2,
+    borderColor: Palette.beyaz,
+  },
+  sesSureMetin: {
+    minWidth: 34,
+    textAlign: 'center',
+    fontVariant: ['tabular-nums'],
+  },
+  // İki buton arasındaki yuvarlak durdur/başlat.
+  calDurBtn: {
+    width: 46,
+    height: 46,
+    borderRadius: 23,
+    backgroundColor: Palette.altinAcik2,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   sesKalanMetin: {
     minWidth: 34,

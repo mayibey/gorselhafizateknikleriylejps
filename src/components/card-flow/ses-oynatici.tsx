@@ -38,6 +38,8 @@ export function SesOynatici({
   otomatikSor,
   onIlerleme,
   onSarHazir,
+  onCalDurHazir,
+  onOynuyor,
 }: {
   /** Ses anahtarı = kartın gorsel_yolu (KART_SESLERI ile aynı namespace). */
   sesYolu: string | null;
@@ -47,10 +49,14 @@ export function SesOynatici({
   otomatikSor?: boolean;
   /** İlerleme dışarı (akış header/satırı) taşınsın diye: oran 0..1, kalanSn = biten saniye
    *  geri sayımı (mp3 gerçek süre). Panel kapalıyken de mount kaldığı için sürekli akar. */
-  onIlerleme?: (oran: number, kalanSn: number | null) => void;
+  onIlerleme?: (oran: number, kalanSn: number | null, sureSn?: number | null) => void;
   /** Dışarıdaki ince ilerleme çubuğunun sesi sarabilmesi için "şu orana git" işlevini verir.
    *  (30 Ağu, başkan: "insan videoyu geri alır gibi almak istiyor ama çalışmıyor.") */
   onSarHazir?: (sar: ((oran: number) => void) | null) => void;
+  /** 4 Ara (başkan): kartın altındaki durdur/başlat düğmesi için "çal/durdur" işlevi. */
+  onCalDurHazir?: (calDur: (() => void) | null) => void;
+  /** Çalıyor mu — dışarıdaki düğmenin simgesi (durdur/başlat) buna göre. */
+  onOynuyor?: (oynuyor: boolean) => void;
 }) {
   useImzaliTazele(); // web imzalı modda mp3 URL'i gelince yeniden çiz (native no-op)
   const kaynak = sesKaynak(sesYolu);
@@ -67,7 +73,7 @@ export function SesOynatici({
 
   // İlerlemeyi dışarı bildir (akış ekranı üstteki ince bar + geri sayımı buradan çizer).
   useEffect(() => {
-    onIlerleme?.(oran, sure > 0 ? Math.max(0, Math.ceil(sure - an)) : null);
+    onIlerleme?.(oran, sure > 0 ? Math.max(0, Math.ceil(sure - an)) : null, sure > 0 ? sure : null);
   }, [oran, sure, an, onIlerleme]);
 
   // Mount'ta OTOMATİK başla (kart açılınca; akis key=card.id → her kartta yeniden mount).
@@ -151,6 +157,18 @@ export function SesOynatici({
     return () => onSarHazir(null);
   }, [onSarHazir, player, sure]);
 
+  // Dışarıdaki durdur/başlat düğmesi: sabit sarmalayıcı verilir, içi her render güncel
+  // calistirDurdur'u çağırır (oynuyor/sure/an değiştikçe effect sökülüp kurulmasın).
+  const calDurRef = useRef<() => void>(() => {});
+  useEffect(() => {
+    if (!onCalDurHazir) return;
+    onCalDurHazir(() => calDurRef.current());
+    return () => onCalDurHazir(null);
+  }, [onCalDurHazir]);
+  useEffect(() => {
+    onOynuyor?.(oynuyor);
+  }, [oynuyor, onOynuyor]);
+
   // Unmount / kart değişince sesi durdur (web'de auto-release kesmiyordu).
   useEffect(
     () => () => {
@@ -183,6 +201,7 @@ export function SesOynatici({
       player.play();
     }
   }
+  calDurRef.current = calistirDurdur;
 
   function sar(delta: number) {
     let hedef = an + delta;
