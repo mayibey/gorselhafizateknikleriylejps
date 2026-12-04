@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 30 Ekim 2026 (Oyunlarda branş kapsamı — HERKESE AÇIK · Er Meydanı tekrar oyna 45 sn · Karargâh geri sayım yerine duyuru — bayraklı, önce başkan · Yeni PC + D diski Mevzu düzeni: proje yolu D:\Mevzu\JSPS\uygulama · İlgili kartı çalış çok kartlı maddede doğru kart · mevzujsps.com/sinavprovasi: rütbe+branşa göre prova, 5 tam deneme · 10 Ekim tahmin denemeleri Jandarma+MEBS · Mülga "ek süre" çıkmış sorusu işaretlendi · Kart madde metni denetimi + düzeltmesi · Resmî Yazışma eski yönetmelik metni düzeltmesi · Şifre sayfasına konu başlığı · Şifre SOL tek başına anlaşılırlık 2. tur 25/25 · Şifre sol kelime okunurluğu 25/25 · Şifre gece incelemesi 25/25 · Şifre mantık temizliği · Şifre yeniden yazımı 25/25 · bot dalkavukluk kilidi · Sınav dayanak künyesi · Görsel hazırlanıyor takılması + Micro geçişi · Supabase sunucu çökmesi · Karargâh paslanan liste yeri · soru kökü kimlik kayması)
 >
+> ### ▶ 4 Ara (7) — TCK 54 KART ORTA YOL SES METNİ + ÜCRETSİZ DENEME SESİ (9417c6f)
+> - Başkan: "bu mantıkla TCK'yi baştan sona yap." 54 kartın ses metni orta yol üslupla yazıldı: "Komutanım, bu kartta … öğreneceğiz" girişi, sahne gündelik dille, görseldeki söz/yazı DOLAYLI, unsurlar tam, "Kısacası …" kapanışı. denetle.py 0 bulgu.
+> - Ses: edge-tts (ücretsiz, AhmetNeural), 54 dosya, toplam ~49 dk ölçüldü. ElevenLabs harcanmadı.
+> - Dinleme sayfası (görsel + ses + metin): claude.ai/artifact/DxLere6AojcgtC1WnqACWW. Dosyalar: scratchpad/tck-yayin/ses/uslup3/ucretsiz/metinler-tck54.json, orta2/*.mp3.
+> - Yalnız deneme; uygulamaya girmedi. Başkanın dinleyip karar vermesi bekleniyor (asıl seslendirme hangi sesle, hangi kartlar düzelecek).
+>
 > ### ▶ 4 Ara (6) — TCK 54 KART GÖRSELİ NİHAİ: HEPSİNE TAM CÜMLE ÇİVİ + RÖTUŞ (yalnız başkan)
 > - Başkan: "nihai halini oluştur, o seviyeye getir." 41 kartın "AKLINA ÇİVİLE" satırı tam Türkçe cümleyle yeniden yazıldı (civi.json artık 54 kart). Kanun metnine göre yazıldı, kartta olmayan sayı eklenmedi.
 > - Yazı rötuşu (tck-rotus/s_son.json): m39 (AĞ. MÜEBBET → AĞIRLAŞTIRILMIŞ MÜEBBET, etiketler), m247 (DEVLET MALIDIR → EMANET MAL), m252 (MEMUR/GÖREVİ KÖTÜYE KULLANAN → KAMU GÖREVLİSİ/İŞ KARŞILIĞI ALAN).
