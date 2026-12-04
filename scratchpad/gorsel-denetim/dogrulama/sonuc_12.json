@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_pvsk_m16_3_1",
+  "okunan": "sıra bozulmaz / Arada atlama yok.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Polis, yedinci fıkranın (c) bendi kapsamında silah kullanmadan önce kişiye duyabileceği şekilde \"dur\" çağrısında bulunur. Kişinin bu çağrıya uymayarak kaçmaya devam etmesi halinde, önce uyarı amacıyla silahla ateş edilebilir.",
+  "gerekce": "Sıra (dur, uyarı atışı, yakalama atışı) kanunda tam böyle ve yalnız kaçan şüpheli için; panel 3 de koşan şüpheliyi gösteriyor. Silahlı saldırı ve meşru savunma istisnası bu görselin konusu değil, hata değil eksik kapsam yorumu."
+ },
+ {
+  "id": "r_pvsk_m5_2_0",
+  "okunan": "belge başvurusu / vatandaşlık",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Polis; a) Gönüllü, b) Her çeşit silah ruhsatı, sürücü belgesi, pasaport veya pasaport yerine geçen belge almak için başvuruda bulunan, c) ... ç) Türk vatandaşlığına başvuruda bulunan, d) Sığınma talebinde bulunan ... e) Gözaltına alınan, kişilerin parmak izini alır.",
+  "gerekce": "Görselde 6 figür ve 6 simge var, 4 etiket iki yerde iki hâli birleştiriyor; vatandaşlık simgesi (küre) etiket olarak sığınma/gözaltı bölümünün üstüne denk geliyor, eşleşme biraz karışık. Altı hâl ÇİVİLE'de sayılıyor ve hukuken yanlış değil; öğreticilik zayıflığı zevk/okunurluk sınırında."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x1_0",
+  "okunan": "acil hâkim onayına bağlı",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "Görselde yazan doğru (acilde EGM emri, hâkim onayına bağlı). Süreler ve suç listesi başka kartlarda (ek7x2, ek7x4) var; bu kartta bulunmaması hata değil, eksiklik iddiası."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x2_0",
+  "okunan": "24 SAAT hâkime / 48 SAAT karar / 3 AY + en çok 3 uzatma / 10 GÜN imha; ÇİVİLE: 24 saatte hâkime, 48 saatte karar, en çok 3 ay, bitince 10 günde imha.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "Süreler kanunla uyumlu; ancak 24 saat yalnız gecikmesinde sakınca bulunan hâllerdeki yazılı emir için ve 10 gün 'en geç', görselde bu nitelemeler yok. Kısaltma sınırında; öğretici bir sadeleştirme mi eksik mi, karar gerektirir."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x3_0",
+  "okunan": "kuruluşlarla İŞBİRLİĞİ",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Devletin diğer istihbarat kuruluşlarıyla işbirliği yapar.",
+  "gerekce": "Görselde 'kuruluşlarla işbirliği' yazıyor, kanunda 'Devletin diğer istihbarat kuruluşlarıyla'. 'İstihbarat' niteleyicisi düşmüş; anlam hafif genişliyor ama kartın konusu istihbarat faaliyeti olduğundan bağlamdan çıkarılabiliyor."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x4_0",
+  "okunan": "İLETİŞİM DENETİMİ: KAPSAM VE SUÇ (son harf Ç, görsel kenarında çengeli kesik)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık sağ kenara dayanmış; 'SUÇ' sözcüğünün Ç harfinin çengeli kenarda kırpılıyor. Okunabiliyor ama taşma/kırpılma var, başlığın sığdırılması gerekir."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x4_2",
+  "okunan": "acilde EGM emri (altında: EGM / İSTİHBARAT DAİRESİ BAŞKANI / BİLİŞİMDE İLGİLİ DAİRE BAŞKANI)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "Etiket 'acilde' diyor, yani istisna olarak sunuyor; emri verenler üçlü olarak yazılmış ve kanunla uyumlu. Hâkim kutusu ile anahtarın aynı hatta olması yorum/tasarım zevki, yanlış bilgi değil."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x5_1",
+  "okunan": "10 GÜN iptalde imha",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Uygulanan tedbirin sona ermesi halinde, dinlemenin içeriğine ilişkin kayıtlar en geç on gün içinde yok edilir.",
+  "gerekce": "Kanunda imha, tedbirin sona ermesi (süre dolması veya hâkimin aksine kararı) halinde en geç on gün; 'iptalde' ve 'en geç' yazmaması kapsamı biraz daraltıyor ama 'derhal kaldırma' kolunun yanında konduğundan yanlış demek zor."
+ },
+ {
+  "id": "r_pvsk_ozet_ek7x5_2",
+  "okunan": "emir 24 saatte onaya",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "Görselde 'YAZILI EMİR' kâğıdından 24 saat okuna bağlı; ÇİVİLE 'emir 24 saatte onaya' kanunun aynısı. 'Gecikmesinde sakınca' koşulu kısaltmada düşmüş, hata değil; imha/tutanak başka satır."
+ },
+ {
+  "id": "r_pvsk_ozet_ozet_0",
+  "okunan": "Parmak izi 10-80 yıl, çocuk bir artı bir ay, dinleme 24-48 saat üç ay.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Sisteme kayıtlı olan parmak izi ve fotoğraflar, kişinin ölümünden itibaren on yıl ve her halde kayıt tarihinden itibaren seksen yıl geçtikten sonra sistemden silinir.",
+  "gerekce": "10 ve 80 sayıları doğru ve çocuk 1+1 ay, dinleme 24/48 saat ve 3 ay da kanunla uyumlu; ama '10-80 yıl' tire ile aralık gibi okunuyor, oysa biri ölümden sonra, öbürü kayıttan itibaren üst sınır. Yanlış değil ama yanıltıcı özet."
+ },
+ {
+  "id": "r_pvsk_ozet_ozet_1",
+  "okunan": "parmak izi 10-80 yıl",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Sisteme kayıtlı olan parmak izi ve fotoğraflar, kişinin ölümünden itibaren on yıl ve her halde kayıt tarihinden itibaren seksen yıl geçtikten sonra sistemden silinir.",
+  "gerekce": "Sayılar doğru; hangi sayının neye bağlı olduğu (ölümden 10 yıl, kayıttan 80 yıl) yazılı değil. Eksik açıklama, doğrudan yanlış hüküm değil."
+ },
+ {
+  "id": "r_pvsk_ozet_ozet_2",
+  "okunan": "zor kademeli, silah 4 hâl",
+  "karar": "DOGRU",
+  "kanun_alinti": "Zor kullanma yetkisi kapsamında, direnmenin mahiyetine ve derecesine göre ve direnenleri etkisiz hale getirecek şekilde kademeli olarak artan nispette bedenî kuvvet, maddî güç ve kanunî şartları gerçekleştiğinde silah kullanılabilir.",
+  "gerekce": "Kanunda iki zor kademesi var (bedenî kuvvet, maddî güç) sonra silah; görselde merdiven 1 el, 2 kelepçe, 3 pazı (yine kuvvet simgesi) şeklinde üç basamak ve basamaklar adlandırılmamış, kademe sırası kanundaki gibi değil. '4 hâl' sayısı 16/7 (a-b-c-d) ile uyumlu."
+ },
+ {
+  "id": "r_pvsk_ozet_ozmakamxayirt_0",
+  "okunan": "çocuk acil: MÜLKİ AMİR → SULH CEZA HÂKİMİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kaybolan çocukların bulunması amacıyla, polis, sulh ceza hâkiminin veya gecikmesinde sakınca bulunan hallerde mülki idare amirinin yazılı veya sonradan yazılı hale getirilmek üzere sözlü emri ile ... Mülki idare amirinin kararı, derhal mahkemenin onayına sunulur.",
+  "gerekce": "Madde aynı fıkrada asıl yetkiyi sulh ceza hâkimi olarak veriyor; onay merciini 'mahkeme' diye yazıyor. Görselin 'mülki amir → sulh ceza hâkimi' okunuşu kanunla çelişmiyor, aksine asıl yetki hâkimde ÇİVİLE'siyle uyumlu."
+ },
+ {
+  "id": "r_pvsk_ozet_ozmakamxayirt_1",
+  "okunan": "dinleme acil: EGM-İST. DAİRESİ → ANKARA AĞIR CEZA HÂKİMİ (üstte: EGM / İSTİHBARAT DAİRESİ BAŞKANI)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "...hâkim kararı veya gecikmesinde sakınca bulunan hallerde Emniyet Genel Müdürünün, Emniyet Genel Müdürlüğü İstihbarat Dairesi Başkanının veya bilişim suçlarıyla sınırlı olmak üzere bilişim suçları ile ilgili daire başkanının yazılı emriyle...",
+  "gerekce": "Kanundaki üç makamdan EGM ve İstihbarat Dairesi Başkanı görselde var, bilişim daire başkanı bu kartta yok (ek7x4'te var). Bu bir ayırt kartı, kısaltma yanlış bilgi değil; Ankara ağır ceza hâkimi de kanunla uyumlu."
+ },
+ {
+  "id": "r_pvsk_ozet_surexayirt_0",
+  "okunan": "10/80 YIL (ÇİVİLE: on-seksen yıl parmak izi)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Sisteme kayıtlı olan parmak izi ve fotoğraflar, kişinin ölümünden itibaren on yıl ve her halde kayıt tarihinden itibaren seksen yıl geçtikten sonra sistemden silinir.",
+  "gerekce": "Sayılar doğru; ölümden 10 yıl ve kayıttan 80 yıl ayrımı yazılı değil, 'on-seksen yıl' aralık gibi anlaşılabilir. Yanıltıcı olabilir ama kanuna aykırı bir cümle yok."
+ },
+ {
+  "id": "r_pvsk_ozet_surexayirt_1",
+  "okunan": "24s ≠ 48s (altında: 24 SAAT MAHKEME ONAYI HÂKİME SUNMA; 48 SAAT HÂKİM KARARI)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "24 saat (hâkime sunma) ve 48 saat (hâkimin karar süresi) kanunla uyumlu. 'Mahkeme onayı hâkime sunma' ifadesi özensiz ama anlam yanlış değil; 13/A'daki 24 saatlik mahkeme karar süresi bu kartta yok."
+ },
+ {
+  "id": "r_resmiyazisma_ayirt_m3_0",
+  "okunan": "olağanüstü durum teknik/afet mecburiyetidir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "n) Olağanüstü durum: Gerçekleşmesi hâlinde devleti veya kurumları olumsuz etkileyerek güvenlik zafiyeti oluşturabilecek veya uzun süreli elektrik kesintileri, donanım ve yazılım sorunları gibi teknik gerekçelerle EBYS’nin uzun süreli olarak çalışmamasından dolayı belgenin fiziksel ortamda hazırlanması gereken durumları,",
+  "gerekce": "İddia yanlış: yönetmelik m.3/n olağanüstü durumu tanımlıyor (teknik gerekçelerle EBYS çalışmaması dahil). Yalnız 'afet' sözcüğü metinde geçmiyor, küçük bir yorum farkı; kavram uydurma değil."
+ },
+ {
+  "id": "r_resmiyazisma_ayirt_m3_1",
+  "okunan": "Zorunlu hâl mevzuat ister; (ÇİVİLE devamı: olağanüstü durum teknik/afet mecburiyetidir.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "t) Zorunlu hâl: İlgili mevzuattaki özel hükümlere göre belgenin fiziksel ortamda hazırlanması gereken hâlleri,",
+  "gerekce": "'Mevzuat ister' tanımın özü ve doğru; fiziksel ortam panel 1'de zaten var. Ortak sonucun (el yazısı, iki nüsha) görselde olmaması eksiklik iddiası, hata değil; ayırt kartının konusu fark."
+ },
+ {
+  "id": "r_resmiyazisma_m15_1_0",
+  "okunan": "20.03.2021 tarihli ve 789 sayılı yazımız (yuvarlak 3 numarası)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Sıralamada, Türk alfabesinde yer alan bütün küçük harfler, kendilerinden sonra kapama parantez işareti “)” konularak kullanılır (Örnek 7).",
+  "gerekce": "Görselde ilgiler 1, 2, 3, 4 rakamlarıyla (yuvarlak) sıralanmış; yönetmelik m.15/5 a), b), c) gibi küçük harf ve kapama parantezi ister. Biçim yanlış öğretiliyor."
+ },
+ {
+  "id": "r_resmiyazisma_m15_1_1",
+  "okunan": "01.01.2018 tarihli ve 123 sayılı yazımız (sonunda nokta yok)",
+  "karar": "DOGRU",
+  "kanun_alinti": "İlgide, “… tarihli ve … sayılı …” ibaresi kullanılır ve ilginin sonuna nokta (.) işareti konulur (Örnek 7).",
+  "gerekce": "Panel 4'teki listede 1., 2. ve 3. ilginin sonunda nokta yok, yalnız son satırda var (panel 3'te de yalnız son vagonda). m.15/7 ilginin sonuna nokta der, kart kendi içinde de tutarsız."
+ }
+]

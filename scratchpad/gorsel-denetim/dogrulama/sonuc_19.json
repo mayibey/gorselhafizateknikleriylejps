@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_trafik_ozet_ozet_1",
+  "okunan": "Sağ panoda başlık 'VALİ / KAYMAKAM'; altında CANKURTARAN, İTFAİYE, ZABITA kutuları, her birinin sağında ok; en altta VALİ ve KAYMAKAM mühürleri.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Özel amaçlı taşıt: Özel amaçla insan veya eşya taşımak için imal edilmiş olan ve itfaiye, Cankurtaran, cenaze, radyo, sinema, televizyon, kütüphane, araştırma araçları ile ... özel işlerde kullanılan motorlu araçtır.",
+  "gerekce": "Kanun dosyasında cankurtaran/itfaiye/zabıta ile vali-kaymakam arasında bir yetki bağı bulunamadı (vali/kaymakam yalnız trafik komisyonu başkanlığı vb. geçiyor); okların neyi anlattığı görselde de yazılı değil. Kanun dosyasında yok, ama yönetmelikte olabilir, bu yüzden kesin hata denemez."
+ },
+ {
+  "id": "r_trafik_ozet_ozet_2",
+  "okunan": "100 → 2 AY → 4 AY → İPTAL (başlık: 'puan 100→2-4 AY→İPTAL'); 'bir yıl içinde' ve 1./2./3. kez ifadesi yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Trafik suçunun işlendiği tarihten geriye doğru bir yıl içinde toplam 100 ceza puanını dolduran sürücülerin sürücü belgeleri 2 ay süre ile geri alınır ... Aynı yıl içinde ikinci defa 100 puanı dolduran sürücülerin sürücü belgeleri 4 ay süre ile geri alınarak ... Bir yıl içinde üç defa 100 ceza puanını dolduran sürücülerin sürücü belgeleri süresiz olarak iptal edilir.",
+  "gerekce": "Basamaklar (2 ay, 4 ay, iptal) kanunla uyumlu ama görselde 'bir yıl içinde' koşulu ve 'kaçıncı kez 100 puan' ayrımı hiç yok; sınavda sorulan çekirdek unsur eksik. Küçük ama gerçek bir eksiklik."
+ },
+ {
+  "id": "r_tufekler_m14_1_0",
+  "okunan": "a-h panosunda (g): '6136 m.12-13-14-15 suçları veya m.4 yasak aletle suç / 6 AY ceza'.",
+  "karar": "DOGRU",
+  "kanun_alinti": "g) 6136 Sayılı ... Kanunun 12,13,14 ve 15 inci maddelerinde belirtilen suçlardan dolayı 6 aydan fazla hürriyeti bağlayıcı cezaya mahkum olanlar ile aynı Kanunun 4 üncü maddesinde yazılı yasak aletlerden birini kullanmak suretiyle suç işleyen ve bu suçtan dolayı hapis ve/veya ağır para cezasına mahkum olanlar,",
+  "gerekce": "Kanunda 6 ay eşiği ('6 aydan fazla') yalnız m.12-15 suçları için; m.4 yasak aletle suçta eşik yok. Görsel '6 AY ceza' diyerek eşiği ikisine birden bağlıyor ve 'fazla' demiyor."
+ },
+ {
+  "id": "r_tufekler_m14_2_1",
+  "okunan": "Sağ üst kutu: 'MAHKÛMİYET KESİNLEŞMİŞ OLMALI — Kesinleşmemiş mahkûmiyet bu kategoriye girmez.' (ı-i-j başlıklı panonun yanında, okla bağlı).",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu madde de belirtilen mahkumiyet, kesinleşmiş mahkumiyettir.",
+  "gerekce": "Kanun metni görseldeki cümleyi aynen destekliyor ve kutu ayrıca 'TCK m.7 — a-h' ile bağlanıyor; alt bantta da 'KESİNLEŞMİŞ mahkûmiyet (a-h)' diye ayrılmış. Yerleşim karışık olabilir ama yanlış hüküm yok, zevk meselesi."
+ },
+ {
+  "id": "r_tutunalkol_m8_1_0",
+  "okunan": "Çivi satırı: 'İzinsiz tesis suçtur: hapis ve adlî para birlikte iner.' Başlık: '... M.8 — İzinsiz Tesis — İZİNSİZ TESİS KURMA SUÇU' (son harf sağ kenarda kırpık).",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı düzgün, yazım hatası yok. Üst başlığın son harfi (SUÇU) görsel kenarında hafif kırpılıyor ama okunuyor; bu yazım değil dizgi taşması."
+ },
+ {
+  "id": "r_tutunalkol_m8_1_1",
+  "okunan": "İzinsiz tesis suçtur: hapis ve adlî para birlikte iner.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "...Gıda, Tarım ve Hayvancılık Bakanlığından tesis kurma ve faaliyet izni almadan; ... fabrika, tesis veya imalathane kuran ve işletenler bir yıldan üç yıla kadar hapis ve beşbin günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "Hapis (1-3 yıl) ve adlî para (5.000-10.000 gün) kanunla birebir, 'birlikte' doğru. Şahsi tüketim istisnası aynı serinin m8_2 kartında ayrıca anlatılıyor; bu kartta anlatılmaması hata değil kapsam tercihi."
+ },
+ {
+  "id": "r_tutunalkol_m8_10_0",
+  "okunan": "'Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ: TOPTAN / PERAKENDE.'",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Bölgedeki yazıda yazım hatası yok. Başlıktaki 'Satış Belgesiz Satış' tekrarı serinin ortak başlık biçimi, yazım sorunu değil."
+ },
+ {
+  "id": "r_tutunalkol_m8_10_1",
+  "okunan": "Belgesiz satış sabit ceza: toptan 50.000 TL, perakende 5.000 TL.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "g) Gıda, Tarım ve Hayvancılık Bakanlığından satış belgesi almadan tütün mamulleri, makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkilerin toptan satışını yapanlara ellibin Yeni Türk Lirası; perakende satışını yapanlara ise beşbin Yeni Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Tutarlar ve toptan/perakende eşleşmesi kanunla birebir doğru. Ancak bunlar kanundaki ilk tutarlar; aynı serinin m8_12 kartında 5.000 TL için 151.192 TL güncel tutar veriliyor, yani güncel tutar ayrıca doğrulanmalı. 'İdarî para' kelimesinin çivide olmaması küçük bir eksik."
+ },
+ {
+  "id": "r_tutunalkol_m8_12_0",
+  "okunan": "Orta kat: 'dökme alkol / otomat-bahis', '6.051.949 TL', 'SABİT', 'nominal 200.000'.",
+  "karar": "DOGRU",
+  "kanun_alinti": "e) ... dökme alkollü içkileri piyasaya arz eden, sevkiyatını yapan veya izin verilen yerlerden farklı yerlerde depolayanlara ikiyüzbin Yeni Türk Lirası idarî para cezası verilir. | n) Tütün mamulleri (…); otomatik satış makinesi ile satanlara veya bahis oynatmak veya ödül vermek gibi yollarla verenlere ... ellibin Yeni Türk Lirasından ikiyüzellibin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Sabit 200.000 yalnız (e) dökme alkol için; otomat/bahis (n) 50.000-250.000 aralıktır. Görsel ikisini tek sabit tutara bağlıyor ve (n) bendini slot makinesi resmiyle gösteriyor, oysa konu tütün mamulünün otomatla satışı/bahisle verilmesi."
+ },
+ {
+  "id": "r_tutunalkol_m8_12_1",
+  "okunan": "'1.512.926- 15.129.934 TL' (nominal 50.000-500.000); ayrıca 6.051.949 (200.000), 30.138-302.484, 907.711, 151.192.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Alt/üst oran 10 katına çok yakın (15.129.934 / 1.512.926 = 10,0005) ve her tutar kanun nominalinin yaklaşık 30,26 katı; fark yıllık yeniden değerleme yuvarlamasından gelebilir. Oranlar tutarsız denecek kadar farklı değil; güncel tutar kanun dosyasında yok, ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_tutunalkol_m8_12_2",
+  "okunan": "AĞIR katta kırık 'DENETİM KAPISI' ve kırık 'KAÇAK ÜRETİM' kolisi; yazı 'büyük üretim/denetim ihlali'.",
+  "karar": "DOGRU",
+  "kanun_alinti": "...Gıda, Tarım ve Hayvancılık Bakanlığından tesis kurma ve faaliyet izni almadan; ... fabrika, tesis veya imalathane kuran ve işletenler bir yıldan üç yıla kadar hapis ve beşbin günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "İzinsiz/kaçak üretim kanunda hapis+adlî para suçudur; kat ise (a), (c), (d) idarî para bentlerini (bilgi vermeme/incelemeye açmama, ambalaj-girdi değişikliği, tadilat-nakil) gösteriyor. 'Kaçak üretim' etiketi idarî para katına yanlış fiil yerleştiriyor."
+ },
+ {
+  "id": "r_tutunalkol_m8_12_3",
+  "okunan": "Not kutusu: '(h) mülga · (m) AYM iptali — yürürlük 9/9/2026'.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Anayasa Mahkemesinin 22/7/2025 tarihli ve E.: 2024/54, K.: 2025/163 sayılı Kararı ile bu fıkranın ikinci, üçüncü, dördüncü, beşinci ve altıncı cümleleri iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (9/9/2026) yürürlüğe gireceği hüküm altına alınmıştır.",
+  "gerekce": "Mehaz metninde (m) bendi altında bu AYM iptali ve 9/9/2026 tarihi dipnot olarak aynen var; görsel mehazı doğru yansıtıyor. (h) bendinin mülga olması da metinde var."
+ },
+ {
+  "id": "r_tutunalkol_m8_12_4",
+  "okunan": "Alt not ve çivi: 'Diğer bentler idarî para (2026): büyük ihlal 15.129.934'e, açık satış 302.484'e, kimi tutar sabit.' Haritada a,c,d,e,n,j,l,m,ı var; b, p, r, s, ö yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Üreticiden satın aldıkları tütünleri satış merkezlerine veya Gıda, Tarım ve Hayvancılık Bakanlığına tescil ettirmeyenlere ... onbin Yeni Türk Lirasından ellibin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "'Diğer bentler' haritasında (b), (p), (r), (s), (ö) yok ve serinin başka kartlarında da tutarları yok; (f), (g), (k), (o) ise kendi kartlarında var, yani iddia kısmen abartılı. Çivi de yalnız iki rakam veriyor. Eksik gerçek."
+ },
+ {
+  "id": "r_tutunalkol_m8_2_0",
+  "okunan": "'Ticari amaç yoksa 50 kg veya 350 L dahil üretim suç değil.' Panolar: 'tütün kapısı ≤ 50 kg (dahil)', 'içki kapısı ≤ 350 L (dahil)'.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ticari amaç olmaksızın, kendi ürettiği ürünleri kullanarak şahsi tüketimi için elli kilogramı aşmayan sarmalık kıyılmış tütün elde eden veya üçyüzelli litreyi aşmayan fermente alkollü içki imal edenler haricinde, ... izni almadan; ... kuran ve işletenler ... cezalandırılır.",
+  "gerekce": "Kanunda istisna yalnız 'sarmalık kıyılmış tütün' ve 'fermente alkollü içki' için; görselde yalnız 'tütün' ve 'içki' yazıyor, 'her üretim suç değil' damıtık içkiyi de kapsıyormuş gibi okunur. Eşikler (50 kg, 350 L, dahil/aşmayan) doğru."
+ },
+ {
+  "id": "r_tutunalkol_m8_3_0",
+  "okunan": "'Piyasada izinli izinsiz herkes idarî yaptırım defterine tabidir.' Panolar: 'tek Bakanlık defteri', 'izinli olmak muaf kılmaz', üretim/ithalat-ihracat/pazarlama/alım-satım.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Tütün, tütün mamulleri, etil alkol, metanol ve alkollü içkiler piyasasında Gıda, Tarım ve Hayvancılık Bakanlığından gerekli izinleri alarak veya almadan mal veya hizmet üreten, işleyen, ihraç veya ithal eden, pazarlayan, alan veya satan gerçek ve tüzel kişilere aşağıda yazılı idarî yaptırımlar uygulanır:",
+  "gerekce": "Görsel hükmü doğru anlatıyor (izinli/izinsiz herkes; üretim, ithalat-ihracat, pazarlama, alım-satım); çivi dilbilgisi olarak tam cümle. 'Defter' benzetmesi öğretici bir mecaz, hata değil; ürün listesinin olmaması kapsam tercihi."
+ },
+ {
+  "id": "r_tutunalkol_m8_4_0",
+  "okunan": "Çivi: 'Sarmalık tütün cezası kiloyla basamaklanır — 2026: 6.052-12.196-36.709-73.530-122.660 TL.' Basamaklar 50, 100, 250, 500, 500+ kg; nominal 250/500/1.500/3.000/5.000.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "o) ... Ticari amaçla sarmalık kıyılmış tütün üretenler ile satan veya satışa arz edenlere ... 50 kilograma kadar (50 kilogram dâhil) olması halinde 250 TL. 50 kilogramdan 100 kilograma kadar (100 kilogram dâhil) olması halinde 500 TL. 100 kilogramdan 250 kilograma kadar (250 kilogram dâhil) olması halinde 1.500 TL. 250 kilogramdan 500 kilograma kadar (500 kilogram dâhil) olması halinde 3.000 TL. 500 kilogramdan fazla olması halinde 5.000 TL.",
+  "gerekce": "Nominaller ve basamaklar doğru; 'ticari amaçla üretenler/satanlar' ve 'kadar (dâhil)' görselde yok, bu küçük bir eksik. 2026 tutarları kanunda yok (oranlar 24,2-24,5 arası hafif oynuyor, yuvarlama olabilir) ve ayrıca doğrulanmalı; kesin hata denemez."
+ },
+ {
+  "id": "r_tutunalkol_m8_5_0",
+  "okunan": "'Tekrarda ceza iki katı; beş yılda üçüncü ihlal belgeyi iptal eder.' Panel: ×2, 5 YIL, 3. KEZ, belge İPTAL, 2 YIL yeni belge yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Beşinci fıkranın (c) bendinde sayılan fiillerin tekrarı halinde ayrıca ihlale konu ürünün piyasaya arzının bir yıla kadar durdurulmasına; (a), (b), (d), (e), (f), (j), (k), (1), (m), (n), (o), (p), (r) ve (s) bentlerinde sayılan fiillerin, ilk fiilin işlenmesinden sonraki beş yıl içinde üçüncü defa işlenmesi halinde ise belgelerin iptaline karar verilir.",
+  "gerekce": "Belge iptali yalnız sayılan bentler için; (c) bendinde ürünün arzı durdurulur, (g) ve (ı) iptal listesinde de yok. Çivi bunu ayırmadan genel söylüyor ve 2 yıllık yeni belge yasağı (yalnız satış belgesi iptalinde) çivide yok; genelleme yanıltıcı."
+ },
+ {
+  "id": "r_tutunalkol_m8_6_0",
+  "okunan": "Pano 'SATIŞ BENTLERİ → MÜLKÎ AMİR': f, g, h(mülga), ı, j, n, o, p, r, s; çivi: 'Satış bentlerinde mülkî amir, kalanında Bakanlık, karar 15 günde iletilir.'",
+  "karar": "DOGRU",
+  "kanun_alinti": "Beşinci fıkranın (f), (g), (h), (ı), (j), (n), (o), (p), (r) ve (s) bentlerinde yazılı fiiller hakkında idarî yaptırım uygulamaya ve bu fiillerin konusunu oluşturan her türlü eşyanın mülkiyetinin kamuya geçirilmesi kararını vermeye mahalli mülkî amirler, diğer bentlerde yazılı fiiller hakkında idarî para cezası vermeye Gıda, Tarım ve Hayvancılık Bakanlığı yetkilidir.",
+  "gerekce": "Bent listesi doğru ama 'satış bentleri' adı yanlış: (r) ve (s) makaron/sigara üretim tesislerinde deneme üretimi ve imha, (p) etil alkol bulundurma, (n) otomat/bahis; görselin kendi simgeleri de bunu gösteriyor. Çivideki 'satış bentlerinde' genellemesi kanundaki on bendin gerçek kapsamıyla uyuşmuyor."
+ },
+ {
+  "id": "r_tutunalkol_m8_8_0",
+  "okunan": "'KAÇAKÇILIK VE VERGİ SUÇU DOSYASI' → 'KESİNLEŞMİŞ MAHKÛMİYET' damgası; çivi: 'Kesinleşen mahkûmiyette belge iptal, soruşturma-kovuşturmada yalnızca askıya alınır.'",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu Kanuna, 4250 sayılı Kanuna, 213 sayılı Kanunun 359 uncu maddesinin (d) fıkrasına veya 21/3/2007 tarihli ve 5607 sayılı Kaçakçılıkla Mücadele Kanununun 3 üncü maddesinin onuncu, onaltıncı, onyedinci, onsekizinci, yirminci ve yirmibirinci fıkralarına aykırı fiillerden dolayı haklarında kesinleşmiş mahkûmiyet kararı olanlara, bu Kanun kapsamında yürütülen faaliyetlere ilişkin hiçbir belge verilmez, verilmiş olanlar ... iptal edilir.",
+  "gerekce": "Kanun yalnız 4733, 4250, VUK m.359/(d) ve 5607 m.3'ün sayılı fıkralarına aykırılığı sayıyor; görsel ve çivi 'kaçakçılık ve vergi suçu' diye genel bırakıyor, her kaçakçılık/vergi suçu belge iptaline yol açar gibi okunuyor. Kapsam eksik ve genelleyici."
+ },
+ {
+  "id": "r_tutunalkol_m8_9_0",
+  "okunan": "Çivi: 'İnternetten tütün-alkol satışı idarî para artı erişim engeli getirir.' Panelde İDARÎ PARA 20.000-100.000 TL; 'AYRICA ERİŞİM ENGELİ (TEDBİR)'; 'internet/TV/posta satış sistemi'.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Satışın internet ortamında yapılması halinde, 4/5/2007 tarihli ve 5651 sayılı ... Kanunda öngörülen usullere göre erişimin engellenmesine karar verilir ve bu karar hakkında da anılan Kanun hükümleri uygulanır.",
+  "gerekce": "Çivi zaten 'İnternetten' diyerek erişim engelini internetle sınırlıyor, tutar (20.000-100.000) kanunla aynı ve 'ayrıca tedbir' kanundaki ek cümleye uygun; 'para kişiye, engel yayına' ayrımı da panelde var. Fiil/ürün ayrıntısı kapsam tercihi, hata değil."
+ }
+]

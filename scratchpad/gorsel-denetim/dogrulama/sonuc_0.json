@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_ataturk_m2_1_0",
+  "okunan": "UMUMİ YER (alt şeritte ve asılı etikette; ÇİVİLE: 'Toplu, umumi yer ya da basınla yarı')",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.",
+  "gerekce": "Görsel 'umumi yer' diye kısaltıyor; yanlış bir hüküm yazmıyor, 'umuma açık mahal' ve 'iki kişi' ayrıntısı özetlemede düşmüş. Yarı/bir misli oranları ve kapsam doğru."
+ },
+ {
+  "id": "r_bilgiedinme_m2_1_0",
+  "okunan": "Köy hariç herkes çatı altında; TCMB ve üniversite dâhil.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Madde 2 - Bu Yönetmelik; merkezi idare kapsamındaki kamu idareleri ile bunların bağlı, ilgili veya ilişkili kuruluşlarının, köyler hariç olmak üzere mahalli idareler ve bunların bağlı ve ilgili kuruluşları ile birlik veya şirketlerinin, T.C. Merkez Bankası ve üniversiteler de dahil olmak üzere kamu tüzel kişiliğini haiz olarak enstitü, teşebbüs, teşekkül, fon ve sair adlarla kurulmuş olan bütün kamu kurum ve kuruluşlarının ve kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır.",
+  "gerekce": "Yönetmelik yalnız kamu idareleri/kamu tüzel kişileri ve kamu kurumu niteliğindeki meslek kuruluşlarını kapsar; 'herkes' ifadesi özel kişi ve şirketleri de içeriyormuş gibi yanlış öğretir, 'köy hariç' de yalnız mahalli idareler için geçerli."
+ },
+ {
+  "id": "r_bilgiedinme_m2_1_1",
+  "okunan": "MESLEK KURULUŞLARI (BARO/ODA)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "... ve kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır.",
+  "gerekce": "Verilen örnekler (baro/oda) kamu kurumu niteliğindeki kuruluşlardır, etiket yanlış bir şey söylemiyor; 'kamu kurumu niteliğindeki' ibaresi kısalmış ama zevk/sadeleştirme düzeyinde (asıl sorun ÇİVİLE'deki 'herkes' ifadesi, ayrı kayıtta)."
+ },
+ {
+  "id": "r_bilgiedinme_m4_1_0",
+  "okunan": "KURUM/KURULUŞ · BAŞVURU SAHİBİ (1. fanusun altında; 2. fanusta başvuru sahibi görseli var, etiketsiz)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) Kurum ve kuruluş: ... b) Başvuru sahibi: 4982 sayılı Kanun ve bu Yönetmelik kapsamında bilgi edinme hakkını kullanarak kurum ve kuruluşlara başvuran gerçek ve tüzel kişileri,",
+  "gerekce": "Fanuslar ayrı; iki tanım ortak bir etiketle verilmiş, her biri kendi resmine sahip. Okunurluk zevk meselesi, hukuki ya da öğretici hata yok."
+ },
+ {
+  "id": "r_bilgiedinme_m4_1_1",
+  "okunan": "KURUL = BEDK · KANUN = 4982 (6. ve 7. fanusun altında aynı etiket iki kez)",
+  "karar": "DOGRU",
+  "kanun_alinti": "f) Kurul: Bilgi Edinme Değerlendirme Kurulunu,",
+  "gerekce": "Aynı alt etiket iki fanusta harfi harfine tekrar ediyor; 7. fanus yalnız kanunu gösterirken etiket 'Kurul = BEDK' da diyor. 'BEDK' kısaltması yönetmelik metninde yok ama yaygın. Düşük önemli dizgi/öğreticilik kusuru."
+ },
+ {
+  "id": "r_bilgiedinme_m5_1_0",
+  "okunan": "Herkes bilgi edinir; yabancıya ikamet ve karşılıklılık şartı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Türkiye'de ikamet eden yabancılar ile Türkiye'de faaliyette bulunan yabancı tüzel kişiler, isteyecekleri bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesi çerçevesinde, Kanun ve bu Yönetmelik hükümlerinden yararlanırlar. Bu kapsamdaki başvurular Türkçe olarak yapılır.",
+  "gerekce": "Görselde 'yalnız kendisi/faaliyetiyle ilgili' şartı iki yerde (sağ üst kutu ve sağ alt kutu) yer alıyor, yani iddia yanlış; ÇİVİLE tek cümlelik özet. 'Türkçe başvuru' ayrıntısı yok ama bu bir eksiklik, yanlış hüküm değil."
+ },
+ {
+  "id": "r_brtck_m155_1_0",
+  "okunan": "temel 6 ay-2 yıl · meslek 1-7 yıl",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyedliği kendisine devredilmiş olan mal üzerinde, ... zilyedliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.",
+  "gerekce": "Süreler doğru; yanlış bilgi yok. Temel suçun şikâyete bağlı olduğu (f.1) görselde yazmıyor; bu önemli bir eksik ama içerik politikası kararı (adli para cezası düşmesi ise önemsiz)."
+ },
+ {
+  "id": "r_brtck_m156_1_0",
+  "okunan": "ÖDENDİ = BEDELSİZ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bedelsiz kalmış bir senedi kullanan kimseye, şikayet üzerine, altı aydan iki yıla kadar hapis ve adlî para cezası verilir.",
+  "gerekce": "Ödenmiş senet bedelsiz kalmanın tipik örneğidir; görsel ve ÇİVİLE 'ödenmiş (bedelsiz)' diyor, yanlış hüküm yok. '=' işareti sadeleştirme; kanun süre/şikâyet bilgisi görselle uyumlu."
+ },
+ {
+  "id": "r_brtck_m158_1_0",
+  "okunan": "ALT SINIR 4 YIL (BİLİŞİM, SAHTE MEMUR, KAMU ZARARINA); sigorta poliçesi simgesi 3-10 yıl dalında; ÇİVİLE: 'Sahte memur, bilişim veya din istismarıyla dolandırıcılık 3-10 yıl.'",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.",
+  "gerekce": "Alt sınırı 4 yıl olan beş hâlden (e,f,j,k,l) yalnız üçü yazılı; sigorta (k) 3-10 yıl dalına konmuş, kredi (j) hiç yok. ÇİVİLE sahte memur ve bilişim için '3-10 yıl' diyor, oysa bunlarda alt sınır 4 yıl; kartın kendi içinde çelişkisi var."
+ },
+ {
+  "id": "r_brtck_m159_1_0",
+  "okunan": "6 AY-1 YIL (şikâyete bağlı)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Dolandırıcılığın, bir hukuki ilişkiye dayanan alacağı tahsil amacıyla işlenmesi halinde, şikayet üzerine, altı aydan bir yıla kadar hapis veya adlî para cezasına hükmolunur.",
+  "gerekce": "Süre ve şikâyete bağlılık doğru. Adli para cezasının 'veya' ile seçimlik olması yazılmamış ama bu düşük önemli bir eksik; yanlış hüküm yok."
+ },
+ {
+  "id": "r_brtck_m159_1_2",
+  "okunan": "BORCUNU ÖDEME VAKTİ! UNUTMUŞSUN GALİBA.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Dolandırıcılığın, bir hukuki ilişkiye dayanan alacağı tahsil amacıyla işlenmesi halinde, şikayet üzerine, altı aydan bir yıla kadar hapis veya adlî para cezasına hükmolunur.",
+  "gerekce": "Sahne hileli tahsili değil olağan bir alacak talebini gösteriyor, bu doğru; hile terazide ve alttaki 'HİLEYLE TAHSİL' kutusunda anlatılıyor. Sahne seçimi zevk/öğreticilik tercihi, hukuki hata değil."
+ },
+ {
+  "id": "r_brtck_m160_1_0",
+  "okunan": "Bulduğun veya yanlışlıkla gelen eşyayı sahiplenmek suç; 1 yıla kadar.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "iade etmeksizin veya yetkili mercileri durumdan haberdar etmeksizin, malik gibi tasarrufta bulunan kişi, şikayet üzerine, bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.",
+  "gerekce": "Görselin bilgi kutusu 'malik gibi tasarruf' ve 'iade et / yetkiliye haber ver' unsurlarını yazıyor; ÇİVİLE kısa özet. Süre ve şikâyete bağlılık doğru, adli para cezası eksikliği önemsiz."
+ },
+ {
+  "id": "r_brtck_m163_1_0",
+  "okunan": "OTOMAT → 2-6 AY",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Otomatlar aracılığı ile sunulan ve bedeli ödendiği takdirde yararlanılabilen bir hizmetten ödeme yapmadan yararlanan kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.",
+  "gerekce": "Üç fıkranın süreleri (2-6 ay, 6 ay-2 yıl, 1-3 yıl) kanunla birebir. Seçimlik adli para cezası yazılmamış ama yanlış bir bilgi değil, düşük önemli eksik."
+ },
+ {
+  "id": "r_brtck_m168_1_0",
+  "okunan": "KISMÎ geri verme/azminde etkin pişmanlık için ayrıca (okunan: 'azminde'; 't' harfi bozuk/eksik)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(4) Kısmen geri verme veya tazmin halinde etkin pişmanlık hükümlerinin uygulanabilmesi için, ayrıca mağdurun rızası aranır.",
+  "gerekce": "Büyütülmüş kesitte 'verme/…azminde' yazıyor, 't' harfi bozuk; doğrusu 'tazminde'. Gerçek yazım/üretim hatası."
+ },
+ {
+  "id": "r_brtck_m168_1_1",
+  "okunan": "Zararı giderince pişmanlık: kovuşturmadan önce 2/3, sonra 1/2 indirim.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "verilecek cezanın üçte ikisine kadarı indirilir. / (2) Etkin pişmanlığın kovuşturma başladıktan sonra ve fakat hüküm verilmezden önce gösterilmesi halinde, verilecek cezanın yarısına kadarı indirilir.",
+  "gerekce": "Kanun 'kadarı' diyor; ÇİVİLE 'kadar'ı düşürüyor, ama görselin büyük başlıkları '2/3'E KADAR' ve '1/2'YE KADAR' diyor. Düşük/orta önemli sadeleştirme, içerik sahibinin kararı."
+ },
+ {
+  "id": "r_brtck_m168_1_2",
+  "okunan": "Zararı giderince pişmanlık: kovuşturmadan önce 2/3, sonra 1/2 indirim.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(1) Hırsızlık, mala zarar verme, güveni kötüye kullanma, dolandırıcılık, hileli iflâs, taksirli iflâs (…) suçları tamamlandıktan sonra ve fakat bu nedenle hakkında kovuşturma başlamadan önce, failin, azmettirenin veya yardım edenin bizzat pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme veya tazmin suretiyle tamamen gidermesi halinde, verilecek cezanın üçte ikisine kadarı indirilir.",
+  "gerekce": "Kapsam listesi ve 'aynen geri verme/tazmin' ayrıntısı yazılı değil ama görselde yanlış bilgi yok; yağma (1/2, 1/3), kısmi iade (rıza) ve karşılıksız yararlanma hükümleri doğru verilmiş. Eksiklik, hata değil."
+ },
+ {
+  "id": "r_brtck_m170_1_0",
+  "okunan": "Yangın, çökme veya silahla ateş ile genel güvenliği kasten tehlikeye sokmak: 1–5 yıl.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlikeli olacak biçimde ya da kişilerde korku, kaygı veya panik yaratabilecek tarzda; a) Yangın çıkaran, b) Bina çökmesine, toprak kaymasına, çığ düşmesine, sel veya taşkına neden olan, c) Silahla ateş eden veya patlayıcı madde kullanan, kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Süre, toplu yerde yarı artış ve ses/gaz fişeği 6 ay-3 yıl kanunla uyumlu; sahnede panik görülüyor. Ancak metinde 'korku/panik/tehlikeli olacak biçimde' unsuru ve 'patlayıcı madde', 'toprak kayması/çığ' fiilleri yok; eksik ama yanlış değil."
+ },
+ {
+  "id": "r_brtck_m188_1_0",
+  "okunan": "fail tabip/ eczacı/ sağlık mensubu ise → +1/2",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(8) Bu maddede tanımlanan suçların tabip, diş tabibi, eczacı, kimyager, veteriner, sağlık memuru, laborant, ebe, hemşire, diş teknisyeni, hastabakıcı, sağlık hizmeti veren, kimyacılıkla veya ecza ticareti ile iştigal eden kişi tarafından işlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+  "gerekce": "İddia yanlış: 188. maddenin 8. fıkrası tabip, eczacı, sağlık memuru vb. failler için cezanın yarı oranında artırılmasını açıkça düzenliyor. (Mehaz cümlesi m.190(3)'te de aynen var.)"
+ },
+ {
+  "id": "r_brtck_m190_1_0",
+  "okunan": "yer/donanım sağlama · yöntem öğretme (ÇİVİLE: '(yer/donanım/yöntem)')",
+  "karar": "DOGRU",
+  "kanun_alinti": "a) Özel yer, donanım veya malzeme sağlayan, b) Kullananların yakalanmalarını zorlaştıracak önlemler alan, c) Kullanma yöntemleri konusunda başkalarına bilgi veren, Kişi, beş yıldan on yıla kadar hapis ve bin günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "Birinci fıkradaki üç fiilden (b) 'yakalanmayı zorlaştıracak önlemler alma' görselde ve ÇİVİLE'de hiç yok; liste kapalıymış gibi duruyor, bütün bir fiil eksik."
+ },
+ {
+  "id": "r_brtck_m191_1_0",
+  "okunan": "KULLANMAK İÇİN KÜÇÜK MİKTAR BULUNDURMA",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran ya da uyuşturucu veya uyarıcı madde kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Kanun metninde 'küçük miktar' ölçütü yok; ölçüt kullanma amacıdır (miktar yargı içtihadında bir göstergedir). Görsel bunu suç unsuru gibi sunuyor, uydurma/yanıltıcı."
+ }
+]

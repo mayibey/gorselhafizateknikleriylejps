@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_kabahatler_ozet_ozetxyetki_0",
+  "okunan": "MÜLKİ AMİR etiketi altında zar (kumar) simgesi",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk görevlileri, mülkiyetin kamuya geçirilmesine mülkî amir karar verir.",
+  "gerekce": "Kanun m.34(2) kumarda mülkî amire gerçekten yetki veriyor (kamuya geçirme); görsel para cezasını mülkî amire bağlayan bir yazı içermiyor, simge eşlemesi hatalı değil."
+ },
+ {
+  "id": "r_kabahatler_ozet_ozetxyetki_1",
+  "okunan": "Kim ne keser: kolluk, zabıta, mülkî amir, vali, mahkeme, savcı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Öğreticilik/zevk itirazı; görselde yanlış hüküm yok, yalnız ayrıntı az. Hata sayılmaz."
+ },
+ {
+  "id": "r_kimlikbildirme_m10_1_0",
+  "okunan": "YATABİLİR: SAHİP + ÇALIŞAN",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kahvehane, oyun salonu, kulüp, lokal ve benzeri yerlerde ve bu Kanunun kapsamına giren diğer yatısız iş yerlerinde, özel kanunları müsaade ettiği takdirde, ancak sahipleri ve çalıştırdıkları kimseler yatabilir, başkaları kalamazlar.",
+  "gerekce": "Kanundaki 'özel kanunları müsaade ettiği takdirde' şartı görselin hiçbir yerinde yok; yatma koşulsuz görünüyor. Düşük şiddetli ama gerçek eksik."
+ },
+ {
+  "id": "r_kimlikbildirme_m15_1_0",
+  "okunan": "işyeri / yurt / göç / yatma / yönetici bildirimleri yapılmadı",
+  "karar": "DOGRU",
+  "kanun_alinti": "6, 7, 9, 10 ve 11 inci maddelerdeki hükümlere aykırı hareket edenlere yirmi Türk Lirası; kimlik bildirme belgesinde gerçeğe uymayan bilgi verenlere yüz Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Kademeler doğru (m.17: 20 TL / 100 TL; m.15: 250 TL), ama m.9 (kimliksiz kişiyi barındırma/çalıştırma yasağı) ve m.10 (yatma yasağı) 'bildirim yapılmadı' değil; fiil tarifi kısmen yanlış."
+ },
+ {
+  "id": "r_kimlikbildirme_m15_1_1",
+  "okunan": "M.3-4 ihlali: en ağır",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "3 ve 4 üncü maddelerdeki yükümlülüklerden her birine aykırı hareket edenlere ikiyüzelli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Sıralama kanunla uyumlu (250 > 100 > 20); tutar yazılmaması hata değil, yalnız kademe öğretiliyor."
+ },
+ {
+  "id": "r_kimlikbildirme_m1_1_0",
+  "okunan": "ASKERİ TESİS · ORDU EVİ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Askeri konaklama, dinlenme ve kamp tesisleri ile ordu evleri bu Kanunun kapsamı dışındadır.",
+  "gerekce": "Kanun yalnız askeri konaklama, dinlenme ve kamp tesisleri ile ordu evlerini hariç tutar; görsel ve çivile 'askeri tesis hariç' diyerek kapsamı genelleştiriyor."
+ },
+ {
+  "id": "r_kimlikbildirme_m3_1_0",
+  "okunan": "açılmadan önce: işletici bildir",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İkinci maddede sayılan tesislerin sorumlu işleticilerinin kimlikleri, tesis açılmadan evvel müessesenin sahibi veya kanuni temsilcisi tarafından örneğine uygun şekilde, en yakın kolluk örgütüne bildirilir.",
+  "gerekce": "Çivile 'İşletici tesis açılmadan bildirilir' edilgen ve kanunla uyumlu (işleticinin kimliği bildirilir); etiket belirsiz ama yanlış değil, zevk meselesi."
+ },
+ {
+  "id": "r_kimlikbildirme_m7_1_1",
+  "okunan": "Misafir bu eşiği geçince saat başlar.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Konutlarda 30 günden fazla kalacak misafir için aile reisi; ... örneğine uygun bildirim, Üç gün içinde kolluk örgütüne verilir.",
+  "gerekce": "Kanun 3 günlük sürenin ne zaman başladığını yazmıyor; görselin 'eşiği geçince başlar' yorumu metinden çıkmıyor ('kalacak' ifadesi gelecekteki niyeti gösterir) ama kesin yanlış da denemez."
+ },
+ {
+  "id": "r_kimlikbildirme_m7_1_2",
+  "okunan": "Konutta 30 günden fazla misafir ve mevsimlik göçte 3 günde bildirim.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Üç gün içinde kolluk örgütüne verilir.",
+  "gerekce": "Tek cümlelik özet; içerdiği süreler doğru. Aile reisi ve mevsimlik tarım işçisi ek fıkrası ayrı ayrıntı, eksiklik yanıltıcı değil."
+ },
+ {
+  "id": "r_kimlikbildirme_mek1_2_0",
+  "okunan": "TEKR?? DA (iki harf bozuk, 'TEKRƎƎDA' gibi ayna harfli; alt şerit 'Tekrarda ruhsat 2 kat')",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Alt şeritteki 'Tekrarda' kelimesi görselde bozuk harflerle çıkmış; doğrusu 'TEKRARDA'. (Çivile satırındaki 'tekrarda' düzgün.)"
+ },
+ {
+  "id": "r_kimlikbildirme_mek1_2_1",
+  "okunan": "TEKRARDA RUHSAT 2 KAT",
+  "karar": "DOGRU",
+  "kanun_alinti": "...tekrarı halinde en son kesilen para cezasının iki katı uygulanır, ayrıca sayılan fiillerin işlendiği takvim yılı içinde dördüncü defa işlenmesi halinde işletme ruhsatları iptal edilir.",
+  "gerekce": "Alt şerit 'ruhsat 2 kat' diyor; kanunda iki kat olan para cezasıdır, ruhsat 4. ihlalde iptal edilir. Etiket yanlış hüküm öğretiyor."
+ },
+ {
+  "id": "r_kimlikbildirme_mek1_2_2",
+  "okunan": "TEKRAR İHLAL: CEZA İKİYE KATLANIR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu maddede sayılan fiillerin işlendiği takvim yılı içinde tekrarı halinde en son kesilen para cezasının iki katı uygulanır",
+  "gerekce": "3. panelde 'aynı takvim yılı' şartı yok (yalnız 4. panelde 'AYNI YIL' var); okuyan her tekrarda ikiye katlanır sanabilir. Düşük şiddet."
+ },
+ {
+  "id": "r_kimlikbildirme_ozet_surexayirt_1",
+  "okunan": "konutta bu süreyi AŞARSA bildirim gerekir",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Hüküm yanlış değil (iddia sahibi de kabul ediyor); sütun düzeni öğreticilik/zevk meselesi."
+ },
+ {
+  "id": "r_kulturtabiat_ayirt_m3_0",
+  "okunan": "SİT / ÖREN; çivile: 'geniş alan-nokta'",
+  "karar": "DOGRU",
+  "kanun_alinti": "\"Ören yeri\"; ... kültür varlıkları ile tabiat varlıklarının birleştiği alanlardır.",
+  "gerekce": "Kanun ören yerini de 'alan' olarak tanımlar, 'nokta' diye bir ayrım yoktur; görsel ve çivile 'geniş alan-nokta' ayrımını kanundan olmayan biçimde öğretiyor."
+ },
+ {
+  "id": "r_kulturtabiat_ayirt_m3_1",
+  "okunan": "İLKE / UYGULAMA (YÜKSEK KURUL / BÖLGE KURULU)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(2) \"Koruma Yüksek Kurulu\"; Kültür Varlıklarını Koruma Yüksek Kurulunu,",
+  "gerekce": "Verilen mehaz dosyası yalnız seçili maddeleri içeriyor; m.3 sadece kısaltma tanımlıyor, ilke/uygulama ayrımı için kurulların görev maddesi dosyada yok. Doğrulanamadı."
+ },
+ {
+  "id": "r_kulturtabiat_ayirt_m66_0",
+  "okunan": "m.24 ihlali: 1-3 YIL",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Bu Kanunun 24 üncü maddesine aykırı hareket edenler bir yıldan üç yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılırlar.",
+  "gerekce": "Yıl aralığı kanunla uyumlu (m.70); 'hapis' ve adlî para cezası yazılmamış ama bu eksiklik hata mı sadece özet mi karar gerektirir."
+ },
+ {
+  "id": "r_kulturtabiat_ayirt_m72_0",
+  "okunan": "öncelikkli (alt çivile satırı: 'görevli personel kararları öncelikkli incelenir')",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Alt çivile satırında 'öncelikkli' yazıyor (fazladan k); doğrusu 'öncelikli'. Kutudaki 'ÖNCELİKLİ' ise doğru."
+ },
+ {
+  "id": "r_kulturtabiat_ayirt_m72_1",
+  "okunan": "m.73: m.26/m.30 ihlali → 3 AY-1 YIL",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Bu Kanunun 26 ve 30 uncu maddelerine aykırı davrananlara, suç daha ağır bir cezayı gerektirmiyorsa üç aydan bir yıla kadar hapis ve adlî para cezası verilir.",
+  "gerekce": "Süre kanunla uyumlu; ceza türü, adlî para ve 'daha ağır ceza gerektirmiyorsa' şartı yok. Yanıltıcılık düzeyi kararlıya bağlı."
+ },
+ {
+  "id": "r_kulturtabiat_m16_1_0",
+  "okunan": "Korunan varlık ve korunma alanında ruhsatsız inşaat kesinlikle yasaktır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Korunması gerekli taşınmaz kültür ve tabiat varlıkları ile bunların korunma alanlarında ruhsatsız olarak inşaat yapmak yasaktır.",
+  "gerekce": "Hüküm doğru (yasak); 'kesinlikle' vurgu, 'taşınmaz' ve yaptırım eksikliği özet düzeyinde, yanlış değil."
+ },
+ {
+  "id": "r_kulturtabiat_m26_1_0",
+  "okunan": "Askeri müze Genelkurmaya aittir,",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Devlet müzeleri içerisinde özel bir ihtisas ve araştırma müzeleri olan askeri müzelerin kurulması, yaşatılması, malzemenin ve uğraş konularının tayin ve tespiti Genelkurmay Başkanlığına aittir.",
+  "gerekce": "Görsel kanunun kendi 'aittir' ifadesini kullanıyor; mülkiyet çağrışımı zevk meselesi, yönetmelik ayrıntısı özet dışı kalmış, hata değil."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p0_disiplin_m10_1_2",
+  "okunan": "Basamaklarda 1, 2, 3, 4 rakamları; üstte CEZA levhası, 'ZARAR büyür → bir üst derece' etiketi",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Basamaklar 'bir üst derece' fikrini görselleştiren süs; kartta etiketli ve özet cümlesi var. Öğreticilik zevk meselesi, hukuki hata yok."
+ },
+ {
+  "id": "p0_disiplin_m11_1_0",
+  "okunan": "Kontrol en çok 24 saat; 12'de aileye ve üst komutana haber ver; ceza bir üst.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bunlar hakkında disiplin cezası uygulamasında, eyleminin karşılığı olan cezanın üst sınırı ceza üst sınırdaysa veya cezanın üst sınırı yok ise bir üst ceza uygulanır.",
+  "gerekce": "Kanun bir üst cezayı koşula bağlıyor (üst sınır ceza üst sınırdaysa ya da sınır yoksa); kart 'ceza bir üst' diye koşulsuz yazıyor."
+ },
+ {
+  "id": "p0_disiplin_m11_1_1",
+  "okunan": "24 SAATTE SONUNDA KAPI OTOMATİK AÇILIR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kontrol altında bulundurma, ... yirmidört saati geçmeyecek şekilde uygulanır.",
+  "gerekce": "'Otomatik açılır' 24 saat sınırının mecazı; kanun süreyi aşılamaz diyor, görsel buna aykırı bir şey söylemiyor."
+ },
+ {
+  "id": "p0_disiplin_m11_1_2",
+  "okunan": "Kontrol en çok 24 saat",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Jandarma Genel Komutanlığının terörle mücadele harekatı kapsamındaki operasyonlarında ve Sahil Güvenlik Komutanlığının seyir halindeki gemi ve botlarında, bunların komutanları, ... geçici olarak kontrol altına almaya veya aldırmaya yetkilidir.",
+  "gerekce": "Kartın sol üstünde 'JGK operasyon / SGK seyir' kapsamı yazılı; a-b-c sebeplerinin özet cümlesine sığmaması eksiklik değil sadeleştirme. 'Terörle mücadele' kelimesi yok ama kapsam verilmiş."
+ },
+ {
+  "id": "p0_disiplin_m12_1_0",
+  "okunan": "1 yıl 20p/12; 5 yıl 40p/25; iki farklı amir → çıkarma.",
+  "karar": "DOGRU",
+  "kanun_alinti": "En son alınan disiplin cezasının kesinleştiği tarihten geriye doğru son bir yıl içinde yirmi disiplin cezası puanı veya en az iki farklı disiplin amirinden toplam oniki defa veya daha fazla disiplin cezası almak.",
+  "gerekce": "İki farklı amir şartı yalnız ceza sayısı koluna ait; kart bunu ayrı kutu ve özette ayrı madde yaparak puan koluna da gerekiyormuş gibi gösteriyor."
+ },
+ {
+  "id": "p0_disiplin_m12_1_1",
+  "okunan": "HER BİR DİSİPLİN CEZASI BİR TAŞTIR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Aynı disiplin dosyası kapsamında birden fazla disiplin cezası verilmesi halinde en yüksek olanın puanı değerlendirmeye esas alınır.",
+  "gerekce": "Taş benzetmesi sayı koluna uygun (her ceza bir defa); aynı kartta 'puan VEYA sayı' kutusu var. Puan farkları ve tarih ayrıntısı özet sınırı, hata değil."
+ },
+ {
+  "id": "p0_disiplin_m12_cetvel2_1",
+  "okunan": "20 ve 40",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Aynı görselde 'SON 1 YILDA 20 PUAN VEYA 12 KEZ' ve 'SON 5 YILDA 40 PUAN VEYA 25 KEZ' açıkça yazılı; 12/25 verilmiyor iddiası yanlış. Tek kadran gösterimi zevk meselesi."
+ },
+ {
+  "id": "p0_disiplin_m12_cetvel4_1",
+  "okunan": "UYARMA / KINAMA HER AMİR VEREBİLİR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "(4) sayılı çizelge kanun dosyasında yok (yalnız m.13/2 ona atıf yapıyor), yetki sayıları (3/10/15) ve rütbe grupları doğrulanamadı. 'Her amir' ile 'erbaş hiç ceza veremez' çelişmez: erbaş amir değil ama çizelge metni olmadan kesin konuşulamaz."
+ },
+ {
+  "id": "p0_disiplin_m14_1_0",
+  "okunan": "NERDEYSE SAVCI KADAR YETKİ (E harfinin üstünde garip işaret)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Yazı 'NERDEYSE' diye okunuyor; standart yazım 'NEREDEYSE'. Ayrıca E üzerinde bozuk işaret var. Küçük bir dizgi/yazım kusuru."
+ },
+ {
+  "id": "p0_disiplin_m14_1_1",
+  "okunan": "Soruşturmacı savcı kadar yetkili: ifade-tanık-bilirkişi-keşif-kriminal; eş ve hısım giremez.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Disiplin soruşturmacıları ve heyeti, kendilerini görevlendiren disiplin amiri adına disiplin soruşturmasıyla ilgili bilgi ve belgeleri toplama, ifade alma, tanık dinleme, bilirkişi görevlendirme, keşif yapma, hâkim veya savcı kararı gerektirmeyen durumlarda kriminal inceleme yaptırma da dahil olmak üzere her türlü inceleme yapma ve ilgili makamlarla yazışma yetkisini haizdir.",
+  "gerekce": "Kanun yetkiyi disiplin amiri adına yapılan inceleme ve hâkim/savcı kararı gerektirmeyen işlemlerle sınırlıyor; 'savcı kadar yetkili' abartı. Ayrıca 'boşanmış olsalar dahi' ve kayın hısım unsuru kartta yok."
+ },
+ {
+  "id": "p0_disiplin_m15_1_0",
+  "okunan": "EŞ/HİSİMDA ÜST AMİR",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde 'HİSİMDA' yazıyor; doğrusu 'HISIMDA' (hısım). Aynı kartın altındaki yazı da 'HISIM' yerine 'Hısımda' diyor, yani sadece bu etiket yanlış noktalı."
+ },
+ {
+  "id": "p0_disiplin_m20_21_0",
+  "okunan": "Yüzbaşı-altı il kurulu; albay-general Bakanlık YDK; çıkarmada Bakan mührü.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Genel Komutanlık merkez teşkilatı, asayiş kolordu komutanlıkları, ... kadrolarında bulunan binbaşı ve yarbay rütbelerindeki subaylara meslekten çıkarma cezasını,",
+  "gerekce": "Binbaşı-yarbay grubu ve onların çıkarma yetkilisi (JGK Yüksek Disiplin Kurulu) kartta hiç yok; ayrıca albayın çıkarma dışı cezaları JGK YDK'da, özet 'albay-general Bakanlık YDK' bunu atlıyor."
+ },
+ {
+  "id": "p0_disiplin_m28_1_0",
+  "okunan": "CEZA HAFİEETİLDİ DERHAL KALKAR",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde 'HAFİEETİLDİ' yazıyor; doğrusu 'HAFİFLETİLDİ'. Net yazım hatası."
+ },
+ {
+  "id": "p0_disiplin_m29_1_0",
+  "okunan": "DOLUNCA YETKİ DÜŞER CEZA VERİLEMEZ",
+  "karar": "DOGRU",
+  "kanun_alinti": "disiplin soruşturmasına başlanmadığı takdirde disiplin cezası verme yetkisi zamanaşımına uğrar.",
+  "gerekce": "1 ay ve 6 ay, öğrenmeden itibaren soruşturmaya BAŞLAMA süresi; kart 'öğrenince hafif 1 ay, çıkarma 6 ay' diyerek bunu doğrudan ceza verme süresi gibi gösteriyor, 'soruşturmaya başlanmadığı takdirde' koşulu yok. 2 yıl kısmı doğru."
+ },
+ {
+  "id": "p0_disiplin_m31_1_0",
+  "okunan": "BU SÜREDEN AZ SAVUNMA ALINIRSA KİŞİ SAVUNMA HAKKINDAN VAZGEÇMİŞ SAYILIR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Savunma için verilen süre yedi günden az olamaz. Süresi içinde savunmasını yapmayan personel, savunma hakkından vazgeçmiş sayılır.",
+  "gerekce": "Vazgeçmiş sayılma, verilen süre içinde savunma yapılMAMASINA bağlı; kartın cümlesi 7 günden kısa süre verilirse vazgeçmiş sayılırmış gibi okunuyor, kanuna aykırı ve yanıltıcı."
+ },
+ {
+  "id": "p0_disiplin_m32_1_0",
+  "okunan": "AÇIK DENİZDEYKEN DAVA SÜRESİ DURUR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak Sahil Güvenlik Komutanlığının seyir halindeki gemi ve botlarında verilen cezalarda dava açma süresi, geminin bağlı bulunduğu üsse veya limana dönmesiyle başlar.",
+  "gerekce": "Kanun süre 'durur' demiyor, dönüşle 'başlar' diyor. 'Durur' işlemekte olan sürenin kesilmesi gibi anlaşılır; aynı kartta 'dönüşle başlar' da yazması çelişki yaratıyor."
+ },
+ {
+  "id": "p1_disiplin_m8_2x02_0",
+  "okunan": ": SİCİL AMİRİ (üçüncü basamakta; '3.' yerine bozuk ':' işareti)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Üçüncü basamak levhasında '3.' rakamı bozulmuş, yerine silik nokta/iki nokta çıkmış; diğer basamaklar '1.' ve '2.' yazıyor. Büyütülmüş kesitte doğrulandı (verilen kırpma yanlış yeri gösteriyor ama görselde hata gerçek)."
+ },
+ {
+  "id": "p1_disiplin_m8_2x03_0",
+  "okunan": "NÖBETTEN GEÇ DÖNME",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Nöbeti teslimden sonra görev yerine özürsüz olarak geç dönmek.",
+  "gerekce": "'Nöbetten geç dönme' kanundaki fiilin doğru kısa adı; 'özürsüz' ve 'teslimden sonra' özet sadeleştirmesi. Sahne (koşan nöbetçi) biraz muğlak ama etiket kanuna aykırı değil."
+ },
+ {
+  "id": "p1_disiplin_m8_2x04_0",
+  "okunan": "İzinsiz takı ve rozet kınamalık.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mevzuat veya talimatlarla taşınmasına veya bulundurulmasına izin verilmiş olanlar dışında, mesleğin ciddiyeti ile bağdaşmayacak biçimde yüzük, bilezik, kolye, madalyon, rozet ve benzeri şeyleri takmak.",
+  "gerekce": "Kartta başlık 'izinsiz takı', yüzük-kolye-bilezik-rozet ayrı ayrı çizili ve 'mesleğin ciddiyetiyle bağdaşmaz' yazılı; iddia edilen eksiklik kartta var. Rozetin özette anılması hata değil."
+ },
+ {
+  "id": "p1_disiplin_m8_2x08_0",
+  "okunan": "Sorumluluktan kaçmak savsaklamak kınamalık.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu fıkrada disiplinsizlik olarak saptanan eylem, işlem, tutum ve davranışlar dışında herhangi bir biçimde görevin takdir ve yerine getirilmesinde müsamaha ve savsaklama göstermek.",
+  "gerekce": "Kartta imtina ve müsamaha/savsaklama ayrı ayrı açıklanmış (kaçınma, gevşek ve ihmalkâr yürütme); kanuna aykırı bir şey yok. Kavram açıklama eksikliği öğreticilik zevk meselesi."
+ }
+]

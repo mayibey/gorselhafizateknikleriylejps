@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_sozlesmeliyon_m22_1_0",
+  "okunan": "AYRILINCA ➔ ÜÇ SAAT / SÜRE",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı harf harf düzgün: 'ÜÇ SAAT / SÜRE'. Yazım hatası yok; 'saat' büyük olasılıkla üç saat (kadran) gösterimi, anlam bulanıklığı olsa da dizgi hatası değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m22_1_2",
+  "okunan": "İdare 10, kişi 5; sağlık feshinde 12 ay yüzde 66 yani 2/3 yardım.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Sözleşmeli subay ve sözleşmeli astsubaylardan; a) Kendi kusurları olmaksızın idare tarafından sözleşmeleri yenilenmeyenler ... Türk Silahlı Kuvvetlerinde sözleşmeli subay ve sözleşmeli astsubay olarak hizmet edilen süre kadar ve en çok on yılı, b) Sözleşme süresi sonunda kendi istekleriyle sözleşmeleri yenilenmeyenler ... hizmet edilen sürenin yarısı kadar ve en çok beş yılı geçmemek üzere muayene ve tedavi hizmetleri ... ücretsiz olarak verilmeye devam edilir.",
+  "gerekce": "Kanun süreyi 'hizmet süresi kadar ve en çok 10 yıl / yarısı kadar ve en çok 5 yıl' diye bağlıyor; görselde 'EN ÇOK' ve '≈2 KAT' var ama 'hizmet süresi kadar' yok, özet satırı da 'en çok' demiyor. Eksiklik gerçek ama özet sadeleştirmesi mi hata mı olduğu zevke bağlı."
+ },
+ {
+  "id": "r_sozlesmeliyon_m23_1_0",
+  "okunan": "subay 4608 astsubay 1468",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında (hem utf8 hem UTF-16 asıl dosya) m.23-25 ve 4608/1468 sayıları yok; kanun dosyasında yok, doğrulanamıyor. Sayıların birimi/anlamı görselde de etiketsiz."
+ },
+ {
+  "id": "r_sozlesmeliyon_m23_1_1",
+  "okunan": "9. yıldan önce ayrılan / m.15 fesihte GERİ ALINIR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında m.23-25 yok (tabanca hükmü aranan iki dosyada da bulunamadı); kanun dosyasında yok, doğrulanamıyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_m26_1_0",
+  "okunan": "Sözleşmeliye muvazzaf disiplini, adaylara aday disiplini uygulanır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sözleşmeli subay ve sözleşmeli astsubaylar hakkında muvazzaf subay ve astsubaylara uygulanan disiplin ve ceza hükümleri, sözleşmeli subay adayları hakkında yedek subay adaylarına uygulanan disiplin ve ceza hükümleri; sözleşmeli astsubay adayları hakkında ise astsubay naspedilmek üzere temel askerlik eğitimine tabi tutulan adaylara uygulanan disiplin ve ceza hükümleri tatbik edilir.",
+  "gerekce": "Görselin gövdesi subay adayı=yedek subay adayı, astsubay adayı=temel eğitimdeki aday ve J:2803 ayrımını açıkça veriyor; çivile satırı bunun kısa özeti ve kanuna aykırı değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m30_1_0",
+  "okunan": "ŞAĞLIK RAPORU (damgada ilk harf halkayla örtüşmüş; S/Ş seçilemiyor, ilk bakışta 'AĞLIK RAPORU')",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Damgadaki 'SAĞLIK RAPORU' yazısının ilk harfi damga halkasıyla örtüşüp bozuk; ilk bakışta 'AĞLIK' okunuyor. Yan etiket doğru, ama damga dizgisi bozuk."
+ },
+ {
+  "id": "r_sozlesmeliyon_m30_1_1",
+  "okunan": "Müracaat, testler ve mülakat, OLUR raporu; geçenle ön sözleşme yapılır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yapılacak değerlendirmeler sonucunda başarılı olanlardan tam teşekküllü askeri hastanelerden sınıfında \"Sözleşmeli Subay veya Astsubay Olur\" kararlı sağlık raporu alanlardan ihtiyaç kadarı ile ön sözleşme yapılır",
+  "gerekce": "Görselde 'İHTİYAÇ KADARI' levhası ve 'OLUR sağlık raporu' kutusu var; 'geçen aday' ifadesi başarılı olanı anlatıyor. Hastane ayrıntısı eksik ama özet sadeleştirmesi, hata değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m32_1_2",
+  "okunan": "Terfi-kademe nasbı için 30 Ağustos itibar; yenileme tarihi ilk imza günüdür.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu personelin subaylık/astsubaylık nasıpları hangi tarihte olursa olsun, kademe ilerlemesi veya üst rütbeye yükselmelerine esas olacak nasıplarında kararname takvim yılının 30 Ağustos'u itibar olunur. ... Ancak sözleşme yenileme tarihleri için ilk sözleşme imzaladıkları tarih esas alınır.",
+  "gerekce": "Çivile kanunun iki ana kuralını doğru veriyor; görseldeki takvimde farklı nasıp günleri (12 Mayıs, 03 Temmuz...) 'hangi tarih olursa olsun' fikrini taşıyor. 'Maaş farkı ödenmez' ayrıntısı yok ama yanlış bilgi değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m5_1_0",
+  "okunan": "Subay 27 lisansüstü 32, astsubay 27 veya 24;",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "yirmi yedi yaşını, lisansüstü eğitimini tamamlamış olanlardan otuz iki yaşını bitirmemiş olanlar",
+  "gerekce": "Kanun 'yaşını bitirmemiş olmak' diyor; görsel yalnız '27/32/24' yazıyor, 'bitirmemiş' vurgusu yok. Kısaltma olarak savunulabilir ama tam 27 yaşındakinin alınıp alınmadığı belirsiz kalıyor; hata mı özet mi kararsız."
+ },
+ {
+  "id": "r_sozlesmeliyon_m5_1_1",
+  "okunan": "ilişiği kesilen GİREMEZ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Askerî okullardan ve Türk Silahlı Kuvvetlerinden her ne sebeple olursa olsun ilişikleri kesilen personel, Türk Silahlı Kuvvetlerine sözleşmeli subay veya sözleşmeli astsubay olarak alınmaz.",
+  "gerekce": "Görselde 'ilişiği kesilen GİREMEZ' yazıyor ve kanun da aynısını söylüyor. Kanundaki 'ancak' istisnası ilişiği kesilenler için değil, askerliğini yedek subay/kısa dönem erbaş-er olarak yapanlar içindir; görsel yanlış öğretmiyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_ozet_ozet_0",
+  "okunan": "30 AĞUSTOS",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "nasıplarında kararname takvim yılının 30 Ağustos'u itibar olunur.",
+  "gerekce": "Kanunda 30 Ağustos yalnız nasıp itibarı (m.32) için geçiyor; görselde takvim etiketsiz ve 'Geçiş şartları' anahtarlarının hemen altında duruyor, geçiş şartı gibi okunabilir. Yanıltıcı yerleşim olabilir ama kasıtlı bir yanlış ifade değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_ozet_ozet_1",
+  "okunan": "YENİLEME 6 AY BİTER 3 AY (M.14)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Her sözleşme süresinin sona erme tarihinden en az 3 ay önce taraflar sözleşmeyi yenileyeceklerine dair yazılı bildirimde bulunmadıkları taktirde sözleşme kendiliğinden sona erer.",
+  "gerekce": "6 ay ve 3 ay sayıları kanunla uyumlu (m.14/a ve d), 'BİTER' kendiliğinden sona ermeyi anlatıyor. Kısa ama yanlış değil; öğreticilik zevki."
+ },
+ {
+  "id": "r_tebligat_m2_1_0",
+  "okunan": "özel hâl",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Diğer kanunlarda özel hüküm bulunması halinde veya tehirinde zarar umulan işlerde veya aynı yerde bulunan 1 inci maddede yazılı daire ve müesseseler arasında veya bu daire ve müesseselerde bulunan şahıslara yapılacak tebligat, kendi memurları veya mahalli mülkiye amirinin emriyle zabıta vasıtasıyla yaptırılır.",
+  "gerekce": "'özel hâl' kanundaki üç halin kısa genel adı; 'tehirinde zarar' ayrıca yazılı ve zabıta/mülki amir akışı doğru. Aynı yerdeki daire arası hali yok ama bu özet sadeleştirmesi, yanlış bilgi değil."
+ },
+ {
+  "id": "r_tebligat_m3_1_0",
+  "okunan": "DAVA TEBLİGATI 110,00 ₺ / İCRA-İFLAS TEBLİGATI 85,00 ₺ / İHTARNAME 70,00 ₺ / DİĞER TEBLİGATLAR 55,00 ₺",
+  "karar": "DOGRU",
+  "kanun_alinti": "Posta ve Telgraf Teşkilatı Genel Müdürlüğünin bu Kanuna göre yapacağı işlerden dolayı alacağı ücretler, bu işletme tarafından ayrı bir tarife ile tespit ve tayin edilir.",
+  "gerekce": "Kanun hiçbir tutar vermiyor, 'ayrı tarife' diyor; görseldeki dört TL tutarının kaynağı, yılı ve 'örnek' ibaresi yok. Kaynaksız tutar, projenin uydurma sayı yasağına aykırı."
+ },
+ {
+  "id": "r_tebligat_ozet_ozet_0",
+  "okunan": "Önce muhataba, yoksa muhtar ve kapı, yerine 18 üstü ehil,",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine ... teslim eder",
+  "gerekce": "Kanuna göre muhtara ancak muhatap ve yerine tebligat yapılabilecek kişilerin (18+ ehil dahil) hiçbiri yoksa gidilir (m.21, m.22). Görselde hem üst şeritte hem çivilede muhtar+kapı, 18+ ehilden önce sıralanmış; sıra yanlış."
+ },
+ {
+  "id": "r_tebligat_ozet_ozet_1",
+  "okunan": "yerine 18 üstü ehil",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır.",
+  "gerekce": "Kanun '18'den aşağı olmamak' diyor (18 dahil); 'üstü' tam 18'i dışarıda bırakıyormuş gibi okunabilir ama günlük dilde '18 üstü' çoğu kez 18'i de kapsar ve kutularda '18+' var. Küçük bir kesinlik sorunu, kesin hata değil."
+ },
+ {
+  "id": "r_tebligat_ozet_ozet_2",
+  "okunan": "TEHİRİNDE ZARAR (mülki amir mührüyle zabıta)",
+  "karar": "DOGRU",
+  "kanun_alinti": "tehirinde zarar umulan işlerde ... tebligat, kendi memurları veya mahalli mülkiye amirinin emriyle zabıta vasıtasıyla yaptırılır.",
+  "gerekce": "İddianın 'hüküm dosyada yok' kısmı yanlış, hüküm m.2'de var. Ama görsel 'mülki amir mührüyle' yazıyor, kanun 'emriyle' diyor (kanunda mühür yok); ayrıca 'PTT / MÜHÜR' ilk basamak kafa karıştırıyor. 'mührüyle' kelimesi düzeltilmeli."
+ },
+ {
+  "id": "r_trafik_ayirt_m3_0",
+  "okunan": "Hak öncelik üstünlük görevde, tutanak trafik zabıtasının adli yön genelin.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır. Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.",
+  "gerekce": "Çivile satırı tam cümle değil, kelime yığını; 'adli yön genelin' anlamsız. Kanundaki tanımlardan (hak=öncelik, üstünlük=kısıtlamalara bağlı olmama) hiçbiri okunamıyor."
+ },
+ {
+  "id": "r_trafik_ayirt_m3_1",
+  "okunan": "DURMA DURAKLAMA PARK",
+  "karar": "DOGRU",
+  "kanun_alinti": "Durma: Her türlü trafik zorunlulukları nedeni ile aracın durdurulmasıdır. Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır. Park etme: Araçların, durma ve duraklaması gereken haller dışında bırakılmasıdır.",
+  "gerekce": "Ayırt kartında üç kavram yalnız adla ve ikonla veriliyor, ayırt edici ölçüt (zorunluluk / kısa süre / bırakma) hiçbir yerde yazılı değil. Park için araçtan inen yaya ikonu da duraklamadaki 'indir-bindir' tanımını andırıyor."
+ },
+ {
+  "id": "r_trafik_ayirt_m3_2",
+  "okunan": "HAK ÜSTÜNLÜK",
+  "karar": "DOGRU",
+  "kanun_alinti": "Geçiş hakkı: ... öncelik hakkıdır. Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.",
+  "gerekce": "Kartta yalnız 'HAK' ve 'ÜSTÜNLÜK' yazıyor; 'geçiş' kelimesi ve tanımlar yok, ikonlar (yaya grubu, ışıklı kasket) ölçütü anlatmıyor. Ayırt kartının asıl işi yapılmamış."
+ }
+]

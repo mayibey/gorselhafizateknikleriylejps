@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p18_jandarmakanun_ozet_ekx09x1_1",
+  "okunan": "Çivi: \"Ödül 2-5 kat, kahramanlık 6-24 kat; 3 madalyayı Bakan verir.\"",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Olağanüstü durumlarda yaşamını ortaya koyarak büyük yararlıklar gösterenler, fiilen almakta oldukları aylık tutarlarının altı katından yirmidört katına kadar,",
+  "gerekce": "6-24 kat kanunda yaşamı ortaya koymaya bağlı para ödülüdür, madalyaya değil; çivideki 'kahramanlık' etiketi kanun metninde b bendinde değil madalya fıkrasında geçer. Yanıltıcı olabilir ama kesin hata sayılmadı; görselde iddia edilen 'PARA MÜKÂFAT MADALYASI' etiketi görülmedi."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx12x16x18_0",
+  "okunan": "Alt bant: \"İÇİŞLERİ BAKANI → 60'a UZATIR\" / \"uzatma = BAKAN\"; çivi: \"İki tablo: uzman jandarma 55, astsubaydan subay 60.\"",
+  "karar": "DOGRU",
+  "kanun_alinti": "Emsalleri arasında temayüz etmiş, hizmetine ihtiyaç duyulduğu tespit edilen ve sicil notu ortalaması, sicil tam notunun %90’ının (dâhil) üzerinde olan istekli astsubay kıdemli başçavuşların yaş haddi, Jandarma Genel Komutanlığının teklifi üzerine veya resen İçişleri Bakanı tarafından 60 yaşına kadar uzatılabilir.",
+  "gerekce": "Görselde uzatma şartları (kıdemli başçavuş, temayüz, sicil %90 üstü) yok; 'uzatma = BAKAN' ifadesi 55 tablosuyla yan yana durup herkese uzatma izlenimi veriyor."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx14x17_0",
+  "okunan": "15 yıl temel; çarklar uzatır, çatlak sözleşme katlayarak ödetir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Çivi bir mnemonik özettir; 15 yıl temel, çarklarda süre ekleri ve sözleşmede 2/4 kat tazminat görselde ve kanunda mevcut, yanlış bir hüküm içermiyor. Üslup zevk meselesi."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx14x17_1",
+  "okunan": "ÇIKARMA 4 KAT",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "15 inci madde kapsamında ilişiği kesilenler ile ... 7068 sayılı ... Kanun kapsamında meslekten veya Devlet memurluğundan çıkarılanlar ise belirlenen masrafların dört katını yükümlülük sürelerinin eksik kalan kısmı ile orantılı olarak kanuni faizi ile birlikte tazminat olarak öderler.",
+  "gerekce": "'Çıkarma 4 kat' kanunla uyumlu. Kanun m.15 ilişik kesmeyi de 4 kata bağlar; ana görseldeki 'istifa/ilişik 2 kat' yazısı bu açıdan eksik olabilir ama iddia edilen bölge doğru, tazminatın eksik süreyle orantılı olduğu ayrıntısı kısaltılmış."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_gecx01x3x5x7_0",
+  "okunan": "Köprüde dört durak: Tüzük, Saha, Er, Anlaşma.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı düzgün, yazım hatası yok; dört durak (Geçici 1, 3, 5, 7) görselle uyumlu."
+ },
+ {
+  "id": "p2_disiplin_m8_4ax07_0",
+  "okunan": "TACKI / BACİZ (oklar üzerinde): iki okta \"TACKI\", bir okta \"BACİZ\"",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Oklardaki 'TACKI' ve 'BACİZ' yazıları bozuk; doğrusu 'TACİZ'. Yan okta doğru yazılmış 'TACİZ' de var, yani tutarsız."
+ },
+ {
+  "id": "p2_disiplin_m8_4bx01_0",
+  "okunan": "ALIŞKANLIK HALİNE GELDİĞİNDE DİSİPLİN SUÇUDUR! (BUGÜN ALDIN / YARIN YİNE ALDIN / BORCUN BİRİKTİ / ÖDEMEDİN / ALIŞKANLIK OLDU)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kabul edilebilir mücbir sebepler haricinde borçlanıp ödememeyi alışkanlık haline getirmek.",
+  "gerekce": "Alışkanlık şartı yalnız borçlanıp ödememede var; hediye veya borç almak tek başına suç ('Doğrudan veya aracı eliyle astlarından ya da iş sahiplerinden hediye veya borç almak.'). Tabela borç-ödememe listesiyle birlikte ve kartta ayrı doğru tabela da var, bu yüzden kesin hata denmedi."
+ },
+ {
+  "id": "p2_disiplin_m8_4bx02_1",
+  "okunan": "TELSİZİ KÖTÜYE KULLANMA GÖREVDEN UZAKLAŞTIRIR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kısa süreli durdurma: Personelin bulunduğu kademede ilerlemesinin dört, altı veya on ay süre ile durdurulmasıdır. / Görevde kullanılan telsiz haberleşme araçlarıyla görevle ilgili olmayan veya saygısızca konuşmalar yapmak ya da anlaşılmaz sesler çıkarmak.",
+  "gerekce": "Madde 8/4-b-3 cezası kademe ilerlemesinin durdurulmasıdır (m.7), görevden uzaklaştırma değil; kart aynı yerde 'KADEMEN DURUR 6 AY' diyerek kendi içinde de çelişiyor."
+ },
+ {
+  "id": "p2_disiplin_m8_4bx03_0",
+  "okunan": "KİŞİSEL KUSUR HİZMETTEN AYRILABİLİR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Teslim aldığı her çeşit motorlu araç, makine, cihaz ve teçhizatta ağır kusur veya hizmetten ayrılabilen kişisel kusurla hasara sebep olmak.",
+  "gerekce": "Kanundaki 'hizmetten ayrılabilen kişisel kusur' bir kusur türüdür; tabela kişinin hizmetten ayrılabileceği gibi okunuyor, 'ayrılabilen' olmalı."
+ },
+ {
+  "id": "p2_disiplin_m8_4bx06_0",
+  "okunan": "BAŞLAMAYI SÜREKLİ GECİKTİRMEK DİSİPLİN SUÇUDUR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bir görevin kendisine tevdi edildiğini öğrendikten sonra mazeretler ileri sürmek suretiyle göreve başlamayı geciktirmek.",
+  "gerekce": "Kanunda 'sürekli' şartı yok; mazeret ileri sürerek başlamayı geciktirmek yeterli."
+ },
+ {
+  "id": "p2_disiplin_m8_5bx01_0",
+  "okunan": "Devlet silahını ihmalle kaybetmek onaltı ay durdurur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Devlet malı motorlu araçları, muhabere araçlarını, silah veya mühimmatı ihmal nedeniyle kaybetmek.",
+  "gerekce": "Çivi kısaltma; sağ simgelerde araç, muhabere ve mühimmat de yer alıyor, yanlış bir hüküm yok."
+ },
+ {
+  "id": "p2_disiplin_m8_5cx01_0",
+  "okunan": "9 GÜNÜ AŞAN DEVAMSIZLIK FİRAR SAYILIR VE AYRI REJİME TABİDİR!",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "İzinsiz veya kurumca kabul edilebilir özrü olmaksızın kesintisiz olarak beş günden fazla ve dokuz güne kadar (dokuzuncu gün dahil) görevine gelmemek.",
+  "gerekce": "Kanun dosyasında yok: 7068'de 'firar' ve ayrı rejim ifadesi geçmiyor; başka kanundan gelebilir ama bu dosyada doğrulanamadı."
+ },
+ {
+  "id": "p2_disiplin_m8_5cx02_0",
+  "okunan": "İhmalle tutuklunun kaçması yirmi ay durdurur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Muhafazası veya sevkiyle yükümlü bulunduğu şüpheli, sanık, tutuklu veya hükümlünün uyanık davranmamak ya da önlem almamak yüzünden kaçmasına neden olmak ya da yakalama görevini savsaklamak.",
+  "gerekce": "Çivi kısaltmadır; tutuklu örnek olarak verilmiş, yanlış hüküm içermiyor ve sağ simgeler muhafaza/sevki gösteriyor."
+ },
+ {
+  "id": "p2_disiplin_m8_5cx03_0",
+  "okunan": "Kitap sırtında \"5442 SAYILI İL K.\"",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynamak.",
+  "gerekce": "7068 m.8/5-c-3 5442 sayılı İl İdaresi Kanunu'na atıf yapmıyor ve 5442 dosyasında bahis/şans oyunu hükmü bulunmadı; bağ kurulamıyor."
+ },
+ {
+  "id": "p20_hizmetesas_m10_1_0",
+  "okunan": "AYKIRI: yazıyla yapılır; BİLDİR üst âmire bildir; sorumluluk VERENDE; YAZILI EMİR; SUÇ EMRİ asla",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Emrin yerine getirilmesinden doğacak sorumluluk emri verene aittir. Ancak, durum emri veren âmirin bir üst âmirine bildirilir.",
+  "gerekce": "Üst âmire bildirim m.10/3 son cümleyle uyumlu; emri verene bildirme adımı görselde yok ama bu sadeleştirmedir, yanlış değil."
+ },
+ {
+  "id": "p20_hizmetesas_m10_1_1",
+  "okunan": "sorumluluk VERENDE",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Emrin yerine getirilmesinden doğacak sorumluluk emri verene aittir.",
+  "gerekce": "Yazılı yinelenen emirde sorumluluk emri verene aittir; suç emri ayrıca 'asla' diye görselde yer alıyor."
+ },
+ {
+  "id": "p20_hizmetesas_m11_1_0",
+  "okunan": "Boşlukta Devlet Memurlarının Şikâyet ve Müracaatları Hakkında Yönetmelik uygulanır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu maddede hüküm bulunmayan hallerde, 28/11/1982 tarihli ve 8/5743 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Devlet Memurlarının Şikâyet ve Müracaatları Hakkında Yönetmelik hükümleri uygulanır.",
+  "gerekce": "Yazı düzgün, yazım hatası yok; içerik m.11/5 ile uyumlu."
+ },
+ {
+  "id": "p20_hizmetesas_m15_1_0",
+  "okunan": "KİMLİK HER ZAMAN ÜSTTE / Sadece görevde değil, her an taşınır",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Personel, güvenlik ve istihbarata karşı koyma gibi çeşitli istisnai durumlar dışında, kimlik kartını resmî ve sivil olarak her zaman üzerinde bulundurmak zorundadır.",
+  "gerekce": "Kanun da 'her zaman' der; istisna ayrıntısı kısaltılmış, yanlış değil."
+ },
+ {
+  "id": "p20_hizmetesas_m15_1_1",
+  "okunan": "YÜZÜK YASAK",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Resmî kıyafet ile nişan, evlilik ve devre yüzüğü dışında yüzük, bileklik ve kolye kullanılmaz.",
+  "gerekce": "Bileklik ve kolyenin anılmaması eksiklik ama yanlış değil; yüzük yasağı kanunla uyumlu."
+ },
+ {
+  "id": "p20_hizmetesas_m19_1_0",
+  "okunan": "TAVIR VE HAREKET",
+  "karar": "DOGRU",
+  "kanun_alinti": "Tavır ve hareket: Personelin değerini arttıracak, kendisini tanıtacak ve sevdirecek en büyük vasfı ahlaklı, vakarlı, ciddi ve itaatli olmasıdır.",
+  "gerekce": "Yazı doğru; ancak halkada m.19'daki göreve hazırlık, iyi geçinmek, emel ve fikir birliği vasıfları görünmüyor, liste tam değil (düşük önem)."
+ }
+]

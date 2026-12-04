@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_trafik_m66_1_1",
+  "okunan": "ÇİVİLE: Ayrı yol varsa taşıt yolu yasak, bir şeritte en çok iki yan yana; e-skuter otoyol ve elli üstü yollarda ve akrobasi yasak.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ayrı bisiklet yolu veya bisiklet şeridi varsa, bisiklet ve elektrikli skuterlerin taşıt yolunda,",
+  "gerekce": "Yazılan hiçbir şey kanuna aykırı değil; taşıt yolu yasağı sol panelde bisiklet üzerinden anlatılıyor, motosiklete bağlanmıyor. Kaldırım, yolcu/yük ve 46.000 TL yaptırımın yer almaması kapsam tercihi, yanlış bilgi değil."
+ },
+ {
+  "id": "r_trafik_m66_1_2",
+  "okunan": "③ E-SKUTER YASAK YOLLAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Bölgede yazı düzgün: 'E-SKUTER YASAK YOLLAR', önünde ③ rozeti var; yazım ya da dizgi hatası görünmüyor."
+ },
+ {
+  "id": "r_trafik_m69_1_0",
+  "okunan": "BAASBS: BIRAKIP / 3 AY HAFİF HAPİS / KAZAYA SEBEP (damganın üst yayı)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Damganın üst yayındaki ilk kelime bozuk üretilmiş ('BAASBS:' gibi okunuyor, ilk harfler birbirine geçmiş); doğrusu 'BAŞIBOŞ' olmalı. Verilen kırpma başka yeri (ÇİVİLE) gösteriyor ama tam görselde damga gözle okunabiliyor ve bozuk."
+ },
+ {
+  "id": "r_trafik_m69_1_1",
+  "okunan": "KURALA UYMADAN HAYVAN SÜRMEK YASAK",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yerleşim birimleri dışındaki karayolunda, taşıt yolu üzerinde zorunlu haller dışında hayvan bulundurmak,",
+  "gerekce": "Görseldeki cümle kanunun 'trafik kurallarına uymadan sürmek' kısmıyla uyuşuyor, yanlış bir şey söylemiyor. İlk yasağın (yerleşim dışı, zorunlu haller) ve 'yeteneksize verme'nin yazılmaması kapsam eksikliği, hata değil."
+ },
+ {
+  "id": "r_trafik_m69_1_2",
+  "okunan": "yarışta belge iki yıl geri alınır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yarış yapan motorlu araç sürücülerine 46.000 Türk lirası idari para cezası uygulanır ve sürücü belgeleri iki yıl süreyle geri alınır.",
+  "gerekce": "Kanun yarış yapan sürücü için iki yıl geri almayı açıkça yazıyor; görsel bununla uyuşuyor. 'İzinli yarışta da alınır' kaygısı kanunda da aynı şekilde (ayrım yok); 46.000 TL ve menedilme eksikliği hata sayılmaz."
+ },
+ {
+  "id": "r_trafik_m6_1_0",
+  "okunan": "Trafik zabıtası acil halde genele, genel zabıta trafik yokken trafiğe geçer.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde sorumluluk bölgesine göre genel zabıta ilgili mevzuatta belirtilen esas ve usullere uygun olarak trafiği düzenlemeye ve trafik suçlarına el koymaya görevli ve yetkilidir.",
+  "gerekce": "'Yeterli olmadığı' hali gerçekten yok ve 'trafik yokken' sözü 'trafik zabıtası yokken' diye belirsiz kalıyor; ama 'acil/zorunlu' anahtarı panelde var ve yazılan yanlış değil. Eksiklik mi sadeleştirme mi, karar başkanın."
+ },
+ {
+  "id": "r_trafik_m71_1_0",
+  "okunan": "Sıra önce cankurtaran sonra itfaiye sonra zabıta, hep sesli ışıklı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) Cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar,",
+  "gerekce": "İlk üç sıra kanunla birebir uyuşuyor (a cankurtaran, b itfaiye, c zabıta). Görsel 'listenin tamamı' demiyor; sonraki sıraların (d-g) yer almaması kapsam tercihi."
+ },
+ {
+  "id": "r_trafik_m74_1_0",
+  "okunan": "Yaya veya okul geçidinde yaya varsa sürücü yavaşlar ve durur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sürücüler, görevli bir kişi veya ışıklı trafik işareti bulunmayan ancak trafik işareti veya levhalarıyla belirlenmiş kavşak giriş ve çıkışları ile yaya veya okul geçitlerine yaklaşırken yavaşlamak, varsa buralardan geçen veya geçmek üzere bulunan yayalara durarak ilk geçiş hakkını vermek zorundadırlar.",
+  "gerekce": "Yaya/okul geçidinde yavaşla ve dur kuralı kanunla uyuşuyor; 'ışıklı işaret veya görevli yok' şartı üst panelde yazılı. Kavşak giriş-çıkışlarının kapsam dışı kalması eksiklik, yanlış bilgi değil."
+ },
+ {
+  "id": "r_trafik_m81_1_0",
+  "okunan": "kimlik/belge/ sigorta GÖSTER (2. kutu); ÇİVİLE: ...kimlik ve belgeni göster...",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "c) Kazaya karışan kişiler tarafından istendiği takdirde kimliğini, adresini, sürücü ve tescil belgesi ile sigorta poliçe tarih ve numarasını bildirmek ve göstermek,",
+  "gerekce": "Kanunda gösterme yükümlülüğü 'istendiği takdirde' şartına bağlı; görsel bu şartı yazmadan koşulsuz gösteriyor. Küçük bir sadeleştirme mi gerçek hata mı net değil."
+ },
+ {
+  "id": "r_trafik_m82_1_0",
+  "okunan": "AKARYAKIT İSTASYONU / SAHİBİ / İŞLETENİ HER AN HAZIR İLK YARDIM MALZEMESİ BULUNDURUR",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Şehirlerarası akaryakıt istasyonlarında, sahipleri veya işletenleri, belirlenen standartlara uygun ilk yardım malzemesini her an kullanılabilir durumda bulundurmaya,",
+  "gerekce": "Kanun yalnız 'şehirlerarası' akaryakıt istasyonlarını kapsıyor; görsel ve ÇİVİLE 'akaryakıt istasyonu' diyerek her istasyonu kapsıyormuş gibi öğretiyor, kapsam yanlış genişlemiş."
+ },
+ {
+  "id": "r_trafik_m82_1_1",
+  "okunan": "SUÇ BELİRTİSİ / KAZA İZİ OLAN ARAÇ GELİNCE",
+  "karar": "DOGRU",
+  "kanun_alinti": "Tamirhane, servis istasyonu, garaj sahip ve sorumluları; tesislerine, ölüm veya yaralanma ile sonuçlanan bir kaza geçirmiş olduğu belli olan veya üzerinde suç belirtisi bulunan bir araç gelince gecikmeksizin zabıtaya haber vermeye ve bunları bir deftere işlemeye,",
+  "gerekce": "Kanun 'ölüm veya yaralanma ile sonuçlanan kaza geçirmiş olduğu belli olan' araç diyor; görselde sadece 'kaza izi olan araç' yazıyor, bu her küçük hasarlı aracı kapsıyormuş gibi yanlış genişletiyor."
+ },
+ {
+  "id": "r_trafik_m83_1_0",
+  "okunan": "Adli yön genel zabıtada tespit tutanağı trafik zabıtasında, savcı gecikirse yol açılır. (+ C. SAVCISI GECİKİRSE ... BARİYER AÇ, YOLU TRAFİĞE AÇ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Karayolunun trafiğe kapanmasına ölümlü ve hayati tehlike yaratan yaralanmalı kazalar neden olmuş ve bu kaza can, mal ve trafik güvenliğini etkiliyor ve başka bir yoldan geçiş verilemiyorsa Cumhuriyet savcısının gecikeceğinin anlaşılması halinde, gerekli işaretlemeler yapılıp araç ve ölüler kenara alınarak durum bir tutanakla tespit edildikten sonra yol trafiğe açılır.",
+  "gerekce": "Savcı gecikmesi kuralı yalnız ölümlü/hayati yaralanmalı, güvenliği etkileyen ve alternatif yol olmayan kazalar için; görsel bu şartları vermeden genel kural gibi sunuyor. Genel kuralda (iz-delil işaretlenince) zabıta yolu savcıdan bağımsız açabiliyor."
+ },
+ {
+  "id": "r_trafik_m83_1_1",
+  "okunan": "YER İŞARETLE SİLÜET + ARAÇ KONTURU AL",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "gerekli işaretlemeler yapılıp araç ve ölüler kenara alınarak durum bir tutanakla tespit edildikten sonra yol trafiğe açılır.",
+  "gerekce": "Kanun yalnız 'gerekli işaretleme' diyor; silüet ve araç konturu çizmek kanunda yok ama işaretlemenin makul bir örneği olabilir. 'Kenara alma' ve 'tutanak' adımları da bu kutuda eksik; hata mı örnek mi net değil."
+ },
+ {
+  "id": "r_trafik_m84_1_0",
+  "okunan": "BU HALLERDE DOĞRUDAN ASLİ KUSUR VARDIR !",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Ancak, kazada bu hareketlerden herhangi biri, kazaya karışan araç sürücülerinden birden fazlası tarafından yapılmış veya kaza bu hareketler dışında kurallarla, yasaklamalara, kısıtlamalara ve talimatlara uyulmaması nedenlerinden doğmuşsa, karayolunu kullananlar için kusur oranı yönetmelikte belirtilen esaslara göre tespit edilir.",
+  "gerekce": "Ana kural (asli kusurlu sayılırlar) doğru, ama 'doğrudan ... vardır' mutlak ifadesi kanundaki 'ancak birden fazla sürücü yapmışsa oran yönetmeliğe göre' istisnasını gizliyor. Vurgu mu hata mı net değil."
+ },
+ {
+  "id": "r_trafik_m84_1_1",
+  "okunan": "Kırmızı ışık arkadan çarpma yasakta geçme kavşakta yol vermeme asli kusurdur. (bölgedeki 'yol verme' görselde 'yol vermeme' yazıyor)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) Kırmızı ışıklı trafik işaretinde veya yetkili memurun dur işaretinde geçme,",
+  "gerekce": "Görsel 'bu dört hal listenin tamamıdır' demiyor; kartın devamı (m84_2) kalan bentleri veriyor, dört hal kanunla uyuşuyor. 'Yasakta geçme' = geçme yasağı olan yerlerde geçme (e bendi), uyuşuyor."
+ },
+ {
+  "id": "r_trafik_m84_2_0",
+  "okunan": "Karşı yön şeride girme, yanlış manevra, şeride tecavüz, dar yolda önceliğe uymama ve kurallı park etmiş araca çarpma da asli kusurdur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "l) Park için ayrılmış yerlerde veya taşıt yolu dışında kurallara uygun olarak park edilmiş araçlara çarpma,",
+  "gerekce": "Satırdaki beş hal kanunla uyuşuyor; j ve k bentleri kutularda (5 ve 6) var, özet cümlede yok. Özetin kısa tutulması tasarım tercihi, yazılan hiçbir şey yanlış değil."
+ },
+ {
+  "id": "r_trafik_mek16_1_0",
+  "okunan": "Belediyenin kurduğu elektronik sistem ihlal tespitinde kullanılırsa cezanın yüzde otuzu sistem kullanım bedeli olarak belediyeye ödenir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "trafik idari para cezasının % 30’u oranındaki tutar, izleyen ayın sonuna kadar Emniyet Genel Müdürlüğü bütçesinden ilgili belediyelere sistem kullanımı hizmet bedeli olarak ödenir.",
+  "gerekce": "Ana kural (kendi bütçesiyle kuran belediyeye %30) kanunla uyuşuyor; hasılat paylaşımı (%30 sonra %15) ayrı bir istisna ve kartta yazılmaması kapsam eksikliği, yazılan yanlış değil."
+ },
+ {
+  "id": "r_trafik_mek4_1_0",
+  "okunan": "Ölümlü kazada kusurlu sürücü, plaka ve otobüs işleticisi unvanının basında ilanı sırrın ifşaı veya ticari itibar ihlali sayılmaz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "televizyon ve basın organları aracılığı ile kamuoyuna görüntülü ve yazılı olarak, kusur oranlarından söz edilmeksizin ilanı, sırrın ifşaı ve ticari itibarın ihlali sayılmaz.",
+  "gerekce": "Görsel 'basında ilan' diyor, kanun 'basın organları' diyor; sahnede kamera (televizyon) ve 'kusur oranı yok' kutusu da var. Pano yalnız örnek çizim; yazılan bilgi yanlış değil."
+ },
+ {
+  "id": "r_trafik_mek6_1_0",
+  "okunan": "+ BELGE İPTAL (kırmızı pano); ÇİVİLE: ...iki-altı ay hafif hapis ve belge iptali.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ayrıca belgeleri iptal edilir.",
+  "gerekce": "Kanun görevi kötüye kullanan fahri trafik müfettişi için hafif hapse ek olarak 'Ayrıca belgeleri iptal edilir' diyor; görsel kanunla uyuşuyor, iddia yanlış."
+ },
+ {
+  "id": "r_trafik_ozet_ozet_0",
+  "okunan": "Promil hız puan sayıları ve kim yapar mühürleri tek panoda kilitlenir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "ÇİVİLE satırı hiçbir hüküm öğretmiyor ('kim yapar mühürleri' anlamsız, üretim bozukluğu gibi); panoda 0,50/0,21 ve 90-110-120 hangi araca/yola ait diye yazılmadan çıplak rakam duruyor. Öğretici değeri gerçekten zayıf."
+ }
+]

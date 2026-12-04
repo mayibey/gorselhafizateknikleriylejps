@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p6_brtck_m99_1_1",
+  "okunan": "Üç panel: 1 ÇOCUK DÜŞÜRTME (m.99) 5-10 YIL; 2 ÇOCUK DÜŞÜRME (m.100) 1 YILA KADAR HAPİS / ADLİ PARA; 3 KISIRLAŞTIRMA (m.101) 3-6 YIL",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Rızası olmaksızın bir kadının çocuğunu düşürten kişi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Görseldeki cezalar ve koşullar (5-10 yıl, 10 hafta, 2-4 yıl, 1 yıla kadar, 1/3 artar, 1-3 yıl) kanunla uyumlu ve yazı okunaklı; m.99'un diğer fıkralarının bulunmaması tek görselde sadeleştirme tercihi, hata değil."
+ },
+ {
+  "id": "p7_kabahatler_ayirt_m33_34_0",
+  "okunan": "1.764 TL (2026) ve 11.604 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir. / Kumar oynayan kişiye, bin Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Tutarlar yeniden değerleme sonucu olabilir (m.17/7); oranlar farklı (x35,28 ve x11,6) ama m.34'te 'yüz' ibaresi 2019'da 'bin' yapılmış, bu fark makul. Güncel 2026 tutarı ayrıca doğrulanmalı; hata diye kesinleştirilemez."
+ },
+ {
+  "id": "p7_kabahatler_m16_1_0",
+  "okunan": "KABAHATTE TEK MEŞRU YAPTIRIM (altında iki kapı: İDARİ PARA CEZASI ve İDARİ TEDBİR; çivi: İki yaptırım var: idari para ve tedbir; hapis yok.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kabahatler karşılığında uygulanacak olan idarî yaptırımlar, idarî para cezası ve idarî tedbirlerden ibarettir.",
+  "gerekce": "Üst tabela 'tek yaptırım' diyor, görselin kendisi ve çivi satırı ile kanun iki yaptırım türü (idari para cezası + idari tedbir) sayıyor; tek/iki çelişkisi öğrenciyi karıştırır."
+ },
+ {
+  "id": "p7_kabahatler_m17_3_0",
+  "okunan": "TAKSİT: PEŞİN + 4; basamaklarda PEŞİN (ilk taksit) ve ayrıca 1-2-3-4 EŞİT TAKSİT; çivi: İlk taksit peşin, kalanı bir yılda dört eşit taksit.",
+  "karar": "DOGRU",
+  "kanun_alinti": "idarî para cezasının, ilk taksitinin peşin ödenmesi koşuluyla, bir yıl içinde ve dört eşit taksit halinde ödenmesine karar verilebilir.",
+  "gerekce": "Kanunda ilk taksit peşin ödenir ve toplam dört eşit taksit vardır (peşin olan ilki dahil); görsel peşin + 4 ayrı basamak, yani 5 ödeme gösteriyor, çivi de 'kalanı dört taksit' diyor. Bu sınavda yanlış öğretir."
+ },
+ {
+  "id": "p7_kabahatler_m17_3_1",
+  "okunan": "Görselde taksit için ekonomik durum şartına dair hiçbir yazı yok; yalnız PEŞİN + 4 taksit merdiveni, bütçe kuralı ve kalan tamamı tahsil.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kişinin ekonomik durumunun müsait olmaması halinde, idarî para cezasının, ilk taksitinin peşin ödenmesi koşuluyla, bir yıl içinde ve dört eşit taksit halinde ödenmesine karar verilebilir.",
+  "gerekce": "Taksit hakkı otomatik değil; ekonomik durumun müsait olmaması şartı ve 'karar verilebilir' (takdir) ibaresi görselde yok, taksit kesin bir hak gibi okunuyor. Eksik unsur gerçek."
+ },
+ {
+  "id": "p7_kabahatler_m18_1_0",
+  "okunan": "ALKOK (şişe etiketi)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada şişe etiketinde açıkça ALKOK yazıyor; doğrusu ALKOL. Yazım hatası gerçek (küçük ama görünür)."
+ },
+ {
+  "id": "p7_kabahatler_m18_1_1",
+  "okunan": "AÇIK HÜKÜM YOKSA → DEVLET (kutu: Kabahatin konusu veya elde edilen eşya Devlete geçer.); çivi: Kanun açıkça derse mülk kamuya, aksi halde Devlete geçer.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kabahatin konusunu oluşturan veya işlenmesi suretiyle elde edilen eşyanın mülkiyetinin kamuya geçirilmesine, ancak kanunda açık hüküm bulunan hallerde karar verilebilir.",
+  "gerekce": "Açık hüküm yoksa kamuya geçirme kararı hiç verilemez (m.18/1); 'Devlete geçer' yalnız açık hüküm olup kime geçeceği belirtilmemişse (m.18/4: açık hüküm varsa ilgili kuruma, aksi takdirde Devlete). Görsel 'açık hüküm yoksa Devlete geçer' diyerek bunu ters öğretiyor."
+ },
+ {
+  "id": "p7_kabahatler_m18_2_0",
+  "okunan": "BU KOŞULLARDAN BİRİ YERİNE GETİRİLDİĞİNDE, MÜLKİYETİN KAMUYA GEÇİRİLMESİ BELLİ SÜRE GECİKTİRİLİR. (ayrıca: KOŞULLARDAN BİRİ GERÇEKLEŞİNCE GEÇİRME ERTELENİR)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Belirlenen süre zarfında koşulun yerine getirilmemesi halinde eşyanın mülkiyetinin kamuya geçirilmesine karar verilir.",
+  "gerekce": "Kanunda geciktirme isteğe bağlıdır ('geciktirilebilir'), karar koşulun yerine getirilmesine bağlanır ve süre içinde yerine getirilmezse mülkiyet geçer; görsel 'koşul yerine getirilince ertelenir' diye sonucu tersine çeviriyor ve geçişin gerçekleşeceği ikinci kısmı vermiyor."
+ },
+ {
+  "id": "p7_kabahatler_m20_1_0",
+  "okunan": "8 ÖZEL KANUN (1111 Askerlik, 2918 Trafik vb.): takip eden takvim yılının son günü → tebliğ yoksa DÜŞER; nispî → 8",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ancak, 89 uncu maddesi hariç olmak üzere 1111 sayılı Askerlik Kanunu, 2839 sayılı Milletvekili Seçimi Kanunu, 2918 sayılı Karayolları Trafik Kanunu, 2972 sayılı Mahalli İdareler ile Mahalle Muhtarlıkları ve İhtiyar Heyetleri Seçimi Hakkında Kanun, 3376 sayılı Anayasa Değişikliklerinin Halkoyuna Sunulması Hakkında Kanun, 4925 sayılı Karayolu Taşıma Kanunu, 5490 sayılı Nüfus Hizmetleri Kanunu ve 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanunda",
+  "gerekce": "Kanun gerçekten sekiz kanun sayıyor (1111, 2839, 2918, 2972, 3376, 4925, 5490, 6001) ve nispide süre sekiz yıl; rakamlar doğru. Aynı rakamın iki yerde geçmesi hata değil, zevk meselesi."
+ },
+ {
+  "id": "p7_kabahatler_m22_1_0",
+  "okunan": "Piramit: ÜST YÖNETİCİ / DAİRE BAŞKANI / ŞUBE MÜDÜRÜ / MEMUR / GÖREVLİ; üstte EN ÜST AMİR mührü",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kanunda açık hüküm bulunmayan hallerde ilgili kamu kurum ve kuruluşunun en üst amiri bu konuda yetkilidir.",
+  "gerekce": "Piramit yalnızca hiyerarşiyi göstermek için çizilmiş; hiçbir basamağa yetki yüklenmiyor, yetkili olarak yalnız 'en üst amir' vurgulanıyor. Kanunla çelişen bir hüküm yok, uydurma sayılmaz."
+ },
+ {
+  "id": "p7_kabahatler_m23_1_0",
+  "okunan": "AÇIK HÜKÜM YOKSA SAVCININ BU YETKİSİ YOKTUR. KARAR VEREMEZ. (altta: Suç soruşturmasında kabahat öğrenirse: bildirir veya kendisi karar verir, yetki kanundan gelir)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Soruşturma konusu fiilin kabahat oluşturduğunun anlaşılması halinde Cumhuriyet savcısı bu nedenle idarî yaptırım kararı verir.",
+  "gerekce": "Üstteki mutlak ifade m.23/1 için doğru; ancak m.23/2-3'te açık hüküm aranmadan savcı karar verebiliyor ve m.23/3 görselde yok. Alttaki bölüm m.23/2'yi veriyor, çelişki yoruma bağlı; kesin hata denemez."
+ },
+ {
+  "id": "p7_kabahatler_m25_1_0",
+  "okunan": "5326 sayılı Kanun m.32'ye aykırı olarak seyyar satış yapılması.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yetkili makamlar tarafından adlî işlemler nedeniyle ya da kamu güvenliği, kamu düzeni veya genel sağlığın korunması amacıyla, hukuka uygun olarak verilen emre aykırı hareket eden kişiye yüz Türk Lirası idarî para cezası verilir.",
+  "gerekce": "5326 m.32 emre aykırı davranış kabahatidir; seyyar satış bu maddenin konusu değil. Örnek tutanaktaki madde atfı yanlış."
+ },
+ {
+  "id": "p7_kabahatler_m25_2_0",
+  "okunan": "YANLIŞ EVRAK DEĞİL!",
+  "karar": "DOGRU",
+  "kanun_alinti": "İdarî yaptırım kararına ilişkin tutanakta; a) Hakkında idarî yaptırım kararı verilen kişinin kimlik ve adresi, b) İdarî yaptırım kararı verilmesini gerektiren kabahat fiili, c) Bu fiilin işlendiğini ispata yarayacak bütün deliller, d) Karar tarihi ve kararı veren kamu görevlilerinin kimliği, Açık bir şekilde yazılır.",
+  "gerekce": "Sabıka kaydı kanundaki tutanak unsurları arasında yok (içerik doğru), ama kutuya yazılan 'YANLIŞ EVRAK DEĞİL!' düz okunuşla 'sabıka kaydı yanlış evrak değildir' anlamına gelir, kastedilenin tersini söyler; öğreticilik hatası."
+ },
+ {
+  "id": "p7_kabahatler_m26_1_0",
+  "okunan": "7201'E GÖRE TEBLİĞ: Elektronik Tebligat Yönetmeliği hükümlerine göre e-tebligat yapılır.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Elektronik ortamda yapılan tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır.",
+  "gerekce": "Kanun dosyasında (5326 ve 7201 metinlerinde) 'Elektronik Tebligat Yönetmeliği' atfı yok; m.26/4 213 sayılı K. 107/A altyapısı ve protokolü anar. Beşinci gün kuralı doğru; yönetmelik atfı kanun dosyasında doğrulanamadı."
+ },
+ {
+  "id": "p9_cmk_m100_1_0",
+  "okunan": "Tutuklama nedeni kaçma ya da delil tanık karartmadır, iki yıl ve altı suçta tutuklama yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Sadece adlî para cezasını gerektiren suçlarda veya vücut dokunulmazlığına karşı kasten işlenenler hariç olmak üzere hapis cezasının üst sınırı iki yıldan fazla olmayan suçlarda tutuklama kararı verilemez.",
+  "gerekce": "Kanun iki yıl kuralına açık istisna koyuyor (vücut dokunulmazlığına karşı kasten işlenen suçlar); görsel ve çivi bunu vermeyip mutlak yasak gibi öğretiyor, sınavda yanlış cevaba götürür."
+ },
+ {
+  "id": "p9_cmk_m101_1_0",
+  "okunan": "SAVCI SADECE İSTER (SAVCI TEK BAŞINA KARAR VEREMEZ; kovuşturma → MAHKEME, İSTEM oku savcıdan mahkemeye)",
+  "karar": "DOGRU",
+  "kanun_alinti": "kovuşturma evresinde sanığın tutuklanmasına Cumhuriyet savcısının istemi üzerine veya re'sen mahkemece karar verilir.",
+  "gerekce": "Kovuşturmada mahkeme savcı istemi olmadan re'sen de tutuklayabilir; görsel ve çivi 'savcı ister, mahkeme verir' diyerek re'sen yolunu yok sayıyor. Soruşturma kısmı doğru."
+ },
+ {
+  "id": "p9_cmk_m119_1_0",
+  "okunan": "KOLLUK AMİRİ BASAMAĞI GEÇERSİZ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Görselde yazı düzgün: BASAMAĞI doğru yazılmış (OCR 'BAŞAMAĞI' diye yanlış okumuş). Yazım hatası yok."
+ },
+ {
+  "id": "p9_cmk_m161_1_0",
+  "okunan": "EMİR NORMALLY YAZILI; ACELE HÂLDE SÖZLÜ (SONRA YAZIYA DÖKER)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Türkçe cümlenin ortasında İngilizce 'NORMALLY' yazıyor; doğrusu 'NORMALDE'. Gerçek yazım/dil hatası."
+ },
+ {
+  "id": "p9_cmk_m161_1_1",
+  "okunan": "ADLÎ KOLLU (K harfinden sonra kelime yarım, KOLLUK eksik)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Birinci panelde ceket üzerindeki yazı 'ADLÎ KOLLU' diye bitiyor (son K yok); doğrusu KOLLUK. Diğer panellerde tam yazıldığı için tutarsız ve kesik; gerçek dizgi hatası."
+ },
+ {
+  "id": "p9_cmk_m161_2_0",
+  "okunan": "ÖZEL YETKİ: DEVLETİN GÜVENLİĞİ / ANAYASAL DÜZEN SUÇLARI (302, 309, 311-316) SAVCI DOĞRUDAN SORUŞTURUR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Türk Ceza Kanununun 302, 309, 311, 312, 313, 314, 315 ve 316 ncı maddelerinde düzenlenen suçlar hakkında, görev sırasında veya görevinden dolayı işlenmiş olsa bile Cumhuriyet savcılarınca doğrudan soruşturma yapılır.",
+  "gerekce": "Madde numaraları m.161/8 ile birebir uyuyor (311-316 aralığı 311,312,313,314,315,316'yı kapsar); katalog suç listeleriyle karışıklık yok."
+ }
+]

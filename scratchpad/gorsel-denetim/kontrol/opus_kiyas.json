@@ -1,0 +1,524 @@
+[
+ {
+  "gorsel": "aileuyg/aileuyg_m42_46xkume",
+  "opus_puan": 8,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Masraf-harç alınmaz; rücu 1 ayda 6183'le.",
+    "aciklama": "Rücu 1 ayda yapılmaz: şiddet uygulayana tebliğ tarihinden itibaren 1 ay ödeme süresi verilir, ödenmezse 6183 sayılı Kanuna göre vergi dairesince takip edilir. ÇİVİLE bunu 'rücu 1 ayda 6183'le' diye süreyi yanlış işleme bağlıyor.",
+    "mehaz": "tebliğ tarihinden itibaren bir ay içinde ödenmesi hususu şiddet uygulayana tebliğ edilir. Ödemenin süresinde yapılmaması halinde bu tutar, 6183 sayılı ... Kanun hükümlerine göre ilgili vergi dairesi tarafından takip ve tahsil edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m28_1",
+  "opus_puan": 8,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m6_1",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_6",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "15 SAĞİR-DİLSİZ",
+    "mehaz": "",
+    "aciklama": "Başlıkta 'SAĞIR' kelimesi noktalı İ ile 'SAĞİR' yazılmış; OCR da aynı bozukluğu gösteriyor."
+   }
+  ],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ekx01x04x1",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "ataturk/ataturk_ozet_ozet",
+  "opus_puan": 8,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yonisyeri/yonisyeri_m8_1",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Yenileme-intibak 3 ay, mirasçı 6 ay, gecikme tespitinde 15 gün ek, sonunda iptal.",
+    "mehaz": "Ruhsatın yenilenmesi veya intibakı gereken hallerde yetkili idareye en geç üç ay içinde müracaat edilmesi zorunludur. Bu süre mirasçılar için altı ay olarak uygulanır.",
+    "aciklama": "3 AY - 6 AY - 15 GÜN merdiveni ardışık süreler gibi görünüyor; oysa 6 ay mirasçıya özel alternatif süredir. 15 gün ise sürenin kaçırıldığının tespit tarihinden başlar."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x6",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "tck/tck_m1_1",
+  "opus_puan": 8,
+  "sonnet_puan": 8.5,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_ayirt_m6",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x12",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "cmk/cmk_m231_1",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Ceza 2 yıl veya az ise hüküm açıklanmaz, 5 yıl denetim uygulanır.",
+    "mehaz": "mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.",
+    "aciklama": "HAGB zorunlu değil, mahkemenin takdirindedir ve üç şart birlikte aranır; görseldeki 'açıklanmaz' ifadesi otomatik sonuç gibi okunuyor. Doğrusu: 'açıklanması geri bırakılabilir'."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İki yıl ya da az cezada hüküm açıklanmaz, beş yıl denetim gelir.",
+    "mehaz": "hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.",
+    "aciklama": "ÇİVİLE satırı kesin hüküm gibi yazılmış ('açıklanmaz', 'gelir'); oysa ceza sınırı yalnız ön koşuldur, karar mahkemeye aittir. Ayrıca 3 şartı ve 'verilebilir' kaydını içermiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_m8_10",
+  "opus_puan": 9,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ: TOPTAN / PERAKENDE.",
+    "mehaz": "",
+    "aciklama": "Başlıkta konu adı iki kez art arda yazılmış ('Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ'), ikinci satır 'PERAKENDE.' diye noktayla bitiyor; şablon birleştirme hatası gibi okunuyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Belgesiz satış sabit ceza: toptan 50.000 TL, perakende 5.000 TL.",
+    "mehaz": "g) Gıda, Tarım ve Hayvancılık Bakanlığından satış belgesi almadan tütün mamulleri, makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkilerin toptan satışını yapanlara ellibin Yeni Türk Lirası; perakende satışını yapanlara ise beşbin Yeni Türk Lirası idari para cezası verilir.",
+    "aciklama": "Tutarlar kanundaki ilk tutarlarla aynı ve doğru ilişkilendirilmiş (toptan 50.000, perakende 5.000); ancak 'idari para cezası' olduğu ve belgenin Gıda, Tarım ve Hayvancılık Bakanlığından alınan satış belgesi olduğu yazılmamış, 'ceza' hapis/adli para gibi okunabilir. Tutarlar her yıl yeniden değerlemeyle artar (şüpheli güncellik)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m63_1",
+  "opus_puan": 9,
+  "sonnet_puan": 8.5,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yonozelguv/yonozelguv_m29_1",
+  "opus_puan": 9,
+  "sonnet_puan": 6,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "25 → 30",
+    "mehaz": "Fişek miktarı Komisyonun kararı ve valinin onayı ile görev yeri ve niteliğine göre arttırılabilir.",
+    "aciklama": "Mehazda artırma miktarı belirtilmiyor; 30 uydurma bir sayı ve 'artış 30'dur' diye ezberlenebilir."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "eğitim fişeği sınırsız",
+    "mehaz": "Bulundurulmasına ve taşınmasına izin verilen her silah için yirmi beş adet fişek alınmasına izin verilir.",
+    "aciklama": "Mehaz dosyasında eğitim fişeğinin 'sınırsız' / 'sınır dışı' olduğuna dair hüküm yok (atış eğitiminde ek fişek istihkakı m.33'te geçiyor). 'sınırsız' ifadesi ve ÇİVİLE'deki 'sınır dışı' doğrulanamadı; ikisi ayrıca birbirinden farklı sözcük."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontrafik/yontrafik_m109_1",
+  "opus_puan": 8,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "brtck/brtck_m87_1",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "(3. fıkra hâlinde 6 yıldan)",
+    "mehaz": "üçüncü fıkrasına giren hallerde",
+    "aciklama": "Kastedilen m.86/3; m.87 başlığı altında ve '3' numaralı basamakta verildiği için m.87/3 sanılabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sonuç ağırsa ceza bir-iki kat, kemikte yarıya, ölümde 10-18 yıl olur.",
+    "mehaz": "birinci fıkrasına giren hallerde on yıldan ondört yıla kadar, üçüncü fıkrasına giren hallerde ise ondört yıldan onsekiz yıla kadar",
+    "aciklama": "Ölüm hâlindeki iki ayrı aralık (10-14 ve 14-18) tek '10-18 yıl' olarak birleştirilmiş."
+   }
+  ],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m3_2",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İKRAMİYE TOPLAM",
+    "mehaz": "ilgili Yönetmeliğine göre takdir edilecek bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında eşit olarak paylaştırılır.",
+    "aciklama": "%80 ve %40 oranlarının takdir edilecek bedel üzerinden hesaplandığı görselde ve ÇİVİLE satırında yok; 'ikramiye toplam' ifadesi oranın neye uygulandığını belirsiz bırakıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontrafik/yontrafik_m152_1",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m61_1",
+  "opus_puan": 7,
+  "sonnet_puan": 7,
+  "yalniz_opus": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Asayişi iligilendiren",
+    "mehaz": "",
+    "aciklama": "'ilgilendiren' yanlış yazılmış; OCR da aynı."
+   }
+  ],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m6_1",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m57a_1",
+  "opus_puan": 8,
+  "sonnet_puan": 7.5,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m4_1",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m24_1",
+  "opus_puan": 8,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "suurunleri/suurunleri_m36_2",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x1",
+  "opus_puan": 8,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "acil hâkim onayına bağlı",
+    "mehaz": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+    "aciklama": "Onay süreleri (24 saat içinde hâkime sunulur, hâkim 48 saat içinde karar verir) görselde ve ÇİVİLE'de yok; sınavda sayısal soru gelebilir. Dinlemenin yalnız sayılı suçlar (CMK m.250/1 a-b-c ve bilişim suçları) için olduğu da belirtilmemiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliyon/sozlesmeliyon_m13_1",
+  "opus_puan": 7,
+  "sonnet_puan": 6,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "MUVAZZAFLA AYNI BEKLEME SÜRESİ",
+    "mehaz": "Sözleşmeli subaylar için emsallerinin harp okulu öğrenim süresinden ... yıl olarak daha fazla okudukları süreler ve muvazzaf askerlik hizmet süreleri rütbe bekleme sürelerinden düşülmez.",
+    "aciklama": "Süre muvazzafla aynıdır ama fazla öğrenim ve muvazzaf hizmet sürelerinin düşülmeme/düşülme kuralları görselde yok; 'aynı süre' mutlak sanılabilir. Ayrıca 926 sayılı kanunun adı (Türk Silahlı Kuvvetleri Personel Kanunu) yazılmamış."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_5",
+  "opus_puan": 9,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "çevre düzenleme projesi ören yerini ziyarete açmaktır.",
+    "mehaz": "\"Çevre düzenleme projesi\"; ören yerlerinin arkeolojik potansiyelini koruyacak şekilde, denetimli olarak ziyarete açmak, tanıtımını sağlamak, mevcut kullanım ve dolaşımdan kaynaklanan sorunlarını çözmek ... 1/500, 1/200 ve 1/100 ölçekli düzenleme projeleridir.",
+    "aciklama": "Çevre düzenleme projesi bir 'proje'dir (ölçekli plan), 'açmaktır' denmesi eylemle karıştırıyor; 'arkeolojik potansiyeli koruyacak şekilde, denetimli' şartı eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "ililaresi/ililaresi_ozet_ekx01x1",
+  "opus_puan": 7,
+  "sonnet_puan": 6,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "UYARMA / KINAMA (KEŞİN, SİCİLE GEÇER)",
+    "aciklama": "KESİN kelimesi KEŞİN yazılmış (S yerine Ş); OCR da aynı bozukluğu veriyor (KEŞİN, SİCİLE)."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "MÜLKİ İDARE AMİRİ GÜNLÜK KOORDİNASYONU ÜSTLENİR; VALİNİN GÖZETİMİ SÜRER.",
+    "mehaz": "Vali, yetkilerinin tamamını veya bir kısmını görevlendirdiği mülki idare amirine devredebilir. Bu yerlerde hizmet veren kuruluşlar, görevli mülki idare amirine karşı sorumludur.",
+    "aciklama": "Günlük koordinasyon ve valinin gözetimi sürer ifadeleri mehazda yok; kanundan yorumlanmış eklemeler. Uyarma/kınamanın kesin olduğu ve sicile geçtiği de Ek m.1'de yazmıyor (m.31'den aktarılmış olabilir)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ARAMA (ÜST / ARAÇ / EŞYA)",
+    "mehaz": "Aramanın kimler tarafından yapılacağı kaydını da taşıyan arama emri yazılı olarak verilir. İvedi durumlarda sözlü olarak verilen emir derhal yerine getirilir ve en kısa zamanda yazılı olarak teyit edilir.",
+    "aciklama": "Arama yetkisinin genel güvenlik ve kamu düzeni için gerekli görülen hâllerde ve yazılı emirle kullanılabildiği görselde yok; sınırsız arama yetkisi gibi görünüyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "MAN",
+    "aciklama": "2. panelde LİMAN levhası, 3. panelde SİVİL HAVAALANI levhası figürlerin başı ve kırmızı yazı tarafından kapanıyor (MAN, Sİ HAVA); başlık şeridi de sıkışık."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ozet_ozetx1",
+  "opus_puan": 7,
+  "sonnet_puan": 7,
+  "yalniz_opus": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bildir 3-10, yetkiyi mühürle ayır, 80-40 paylaş, kaçırma 5-12, son durak müze.",
+    "mehaz": "",
+    "aciklama": "Sayılar neye bağlı belli değil (3 gün kim, 10 gün kim, 15 gün koleksiyoncu); 'yetkiyi mühürle ayır' ve BUL/KORU/PAYLAŞ/ENGELLE ikonları içeriksiz."
+   }
+  ],
+  "yalniz_sonnet": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BİLDİR 3-10-15",
+    "mehaz": "Koleksiyoncular, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığına haber vermek şartı ile kendi aralarında değiştirebilir veya satabilirler.",
+    "aciklama": "3 gün (bulan/malik, m.4) ve 10 gün (muhtar/mülki amirin Bakanlığa bildirimi, m.4) bildirim süreleridir; 15 gün ise koleksiyonerin satış/değişim öncesi haber verme süresidir. Görsel üçünü aynı bildirim zincirine koyup 'BİLDİRİM' etiketi veriyor, yanıltıcı."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m139_1",
+  "opus_puan": 6,
+  "sonnet_puan": 8,
+  "yalniz_opus": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "örgütlü uyuşturucu ticareti",
+    "mehaz": "Örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın uyuşturucu veya uyarıcı madde imal ve ticareti (madde 188),",
+    "aciklama": "Kanun uyuşturucu ticaretini örgütlü olup olmadığına bakmaksızın kapsıyor; 'örgütlü' kaydı sınavda yanlış öğretir."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Gizli soruşturmacıyı hâkim atar, yalnız örgüt ve kaçakçılık suçlarında olur.",
+    "mehaz": "c) Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü maddelerinde tanımlanan suçlar.",
+    "aciklama": "Katalog yalnız örgüt ve kaçakçılık değil; örgütsüz uyuşturucu ticareti ve 2863 m.68/74 suçlarını da içeriyor (soldaki etiket de aynı hatayı yapıyor)."
+   }
+  ],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "brtck/brtck_m141_1",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x19",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m24_1",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_mek1_1",
+  "opus_puan": 9,
+  "sonnet_puan": 8.5,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_m8_3",
+  "opus_puan": 8,
+  "sonnet_puan": 7,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Piyasada izinli izinsiz herkes idarî yaptırım defterine tabidir.",
+    "mehaz": "Tütün, tütün mamulleri, etil alkol, metanol ve alkollü içkiler piyasasında Gıda, Tarım ve Hayvancılık Bakanlığından gerekli izinleri alarak veya almadan mal veya hizmet üreten, işleyen, ihraç veya ithal eden, pazarlayan, alan veya satan gerçek ve tüzel kişilere aşağıda yazılı idarî yaptırımlar uygulanır:",
+    "aciklama": "Özün (izinli veya izinsiz herkes, üretim-ithalat-ihracat-pazarlama-alım-satım) doğru ama 'idarî yaptırım defteri' ve 'tek Bakanlık defteri' kanunda olmayan, anlamsız bir benzetme; çivi satırı tam, öğretici bir cümle değil. Kapsama giren ürünler (tütün, tütün mamulü, etil alkol, metanol, alkollü içki) de görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_5",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m9_0",
+  "opus_puan": 9,
+  "sonnet_puan": 9,
+  "yalniz_opus": [],
+  "yalniz_sonnet": []
+ },
+ {
+  "gorsel": "yonozelguv/yonozelguv_m33_2",
+  "opus_puan": 9,
+  "sonnet_puan": 8,
+  "yalniz_opus": [],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "silahlıya HER YIL 25 fişek",
+    "mehaz": "Silahlı görev yapan özel güvenlik görevlilerine ... her yıl en az 25 fişek üzerinden hizmet içi eğitim atışı yaptırılır.",
+    "aciklama": "Hükümde 'en az 25 fişek' denir; görsel ve çivi cümlesi 'en az' kelimesini düşürüyor (başarıda 'en az 15' var ama yıllık atışta yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m51_1",
+  "opus_puan": 8,
+  "sonnet_puan": 8,
+  "yalniz_opus": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "yerleşim içi = dışı: aynı kademe",
+    "mehaz": "a) Yerleşim yeri içinde; ... 7) 46-55 km/s aşanlara ... b) Yerleşim yeri dışında; ... 7) 51-60 km/s aşanlara",
+    "aciklama": "Gün kademeleri aynı ama tetikleyen aşım aralıkları farklı (içi 46-55/56-65/66+, dışı 51-60/61-70/71+); hiçbir km eşiği verilmediği için 'aynı kademe' yanıltabilir."
+   }
+  ],
+  "yalniz_sonnet": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "en üst 3 dilim: 30/60/90 GÜN",
+    "mehaz": "a) (7) numaralı alt bendinin ihlali halinde her seferinde 30 gün, b) (8) numaralı alt bendinin ihlali halinde her seferinde 60 gün, c) (9) numaralı alt bendinin ihlali halinde ise her seferinde 90 gün",
+    "aciklama": "Hangi aşımın hangi dilim olduğu yok (yerleşim içi 46-55 / 56-65 / 66+; dışı 51-60 / 61-70 / 71+ km/s). 'En üst 3 dilim' ezberlenir ama aşım miktarları ve para cezaları öğretilmiyor."
+   }
+  ]
+ }
+]

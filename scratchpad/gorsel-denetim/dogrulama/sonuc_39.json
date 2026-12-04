@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p34_karaavciligi_m5_1_0",
+  "okunan": "AÇIK (takvimde Eylül-Ekim-Kasım AÇIK, Aralık-Mart KAPALI)",
+  "karar": "DOGRU",
+  "kanun_alinti": "avlanma sürelerinin başlama ve bitiş tarihleri ile populasyon durumuna göre avlanma günleri ve av miktarlarını tespit etmeye",
+  "gerekce": "Kanunda hiçbir ay yazılı değil, tarihleri komisyon belirliyor; görseldeki tür bazlı AÇIK/KAPALI takvimi 'örnek' denmeden gerçek sezon gibi sunuluyor."
+ },
+ {
+  "id": "p34_karaavciligi_m5_1_2",
+  "okunan": "AÇ (damga ile kısmen örtülen hücrelerde); kırpmadaki hücrede AÇIK tam okunuyor",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmadaki çerçeveli hücrede AÇIK tam ve net okunuyor; damganın kapattığı hücreler bilinçli sahne örtüşmesi, bilgi (açık/kapalı) zaten tablodan anlaşılıyor."
+ },
+ {
+  "id": "p34_karaavciligi_m6_1_0",
+  "okunan": "Belge artı izinle avlan, hazne iki fişek, zehir ve havalı silah yasak.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Haznesi iki fişek alacak şekilde sınırlandırılmamış otomatik, yarı otomatik, pompalı ve benzeri yivsiz av tüfekleri ile havalı tüfek ve tabancalar avda kullanılamaz.",
+  "gerekce": "Görsel 'HAZNE: 2 FİŞEK' sınırını ayrı gösteriyor, havalı silah yasağı kanundaki havalı tüfek ve tabancayı karşılıyor; iddia incelik/zevk düzeyinde, açık bir hukuki yanlış yok."
+ },
+ {
+  "id": "p34_karaavciligi_ozet_ayirtx1_0",
+  "okunan": "Sezon komisyon, saha bakanlık, kamuya mülki amir, ceza bölge müdürü.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu Kanuna göre verilecek idarî para cezaları Genel Müdürlük bölge müdürü veya yetki verdiği personeli ile 31.10.1985 tarihli ve 3234 sayılı Orman Genel Müdürlüğünün Kuruluş ve Görevleri Hakkında Kanunda yer alan orman işletme şefi tarafından verilir.",
+  "gerekce": "ÇİVİLE tam cümle değil, telgraf üslubu; görselde olan orman işletme şefi ve özel/örnek avlak-Genel Müdürlük satırda yok, panelde 'CB' kısaltması da açıklanmamış (kutuda Cumhurbaşkanı yazıyor)."
+ },
+ {
+  "id": "p34_karaavciligi_ozet_ayirtx2_0",
+  "okunan": "5 YIL İÇİNDE TEKRAR → x3",
+  "karar": "DOGRU",
+  "kanun_alinti": "23 üncü maddede yazılı cezalara konu fiillerin tekrarı hâlinde, ayrıca faillerin avcılık belgeleri iptal edilir ve kendilerine iki yıl süre ile avcılık belgesi verilmez.",
+  "gerekce": "x3 yalnız m.24 için ('Bu maddede yazılı cezaya konu fiillerin beş yıl içinde tekrarı halinde ceza üç katı'); ok tüm merdiveni kapsıyor, 10.000 'yasak avlak' (m.23) basamağı da okun altında; düzeltme etiketi yalnız en üst basamakta."
+ },
+ {
+  "id": "p34_karaavciligi_ozet_ozet_1",
+  "okunan": "Belge izinle gir, komisyon sezonu çizer, kolluk elkoyar, ceza basamak basamak artar.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Özet satırı doğası gereği kısa; hapis (2-5 yıl, 1-3 yıl), m.3, m.4 zaten panoramada panel olarak var, satırda hukuki yanlış yok; iddia zevk/ayrıntı meselesi."
+ },
+ {
+  "id": "p35_orman_m17_2_0",
+  "okunan": "Orman içinde bina-ağıl, tarla açma-ekme ve yerleşim yasak, otlatma çevirmeleri serbest.",
+  "karar": "DOGRU",
+  "kanun_alinti": "otlatma planı yapılan alanlarda yıllık otlatma süresi dâhilinde hayvanların planlı otlatılmasını sağlayan, gecelemesini emniyet altına alan ve dağılmalarını engelleyen geçici çevirmeler şeklinde düzenlemeler dışında",
+  "gerekce": "Kanunda istisna otlatma planı, yıllık otlatma süresi ve geçici çevirme şartlarına bağlı; ÇİVİLE'deki koşulsuz 'serbest' bu şartları siliyor."
+ },
+ {
+  "id": "p35_orman_m17_4_0",
+  "okunan": "Kamu yararı iznini Bakanlık verir, ilk 49 yıl, şartına uygun faaliyette 99 yıla uzar.",
+  "karar": "DOGRU",
+  "kanun_alinti": "İzin amaç ve şartlarına uygun olarak faaliyet gösteren hak sahiplerinin izin süreleri; yer, bina ve tesislerin rayiç değeri üzerinden belirlenecek yıllık bedelle doksandokuz yıla kadar uzatılabilir.",
+  "gerekce": "Kanun 'doksandokuz yıla kadar uzatılabilir' ve yıllık bedele bağlı diyor, ayrıca izin 'kırkdokuz yılı geçemez'; kart 'uzar' diyerek otomatik ve tam 99 yıl izlenimi veriyor, bedel şartı yok."
+ },
+ {
+  "id": "p35_orman_m17_4_1",
+  "okunan": "ÇEVRE VE ORMAN BAKANLIĞI (iki panelde mühür)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Çevre ve Orman Bakanlığınca izin verilebilir.",
+  "gerekce": "Mehaz metin bu eski adı aynen kullanıyor, yani görsel mehazla uyumlu; ancak güncel kurum adının ne olduğu bu dosyadan doğrulanamaz ve seri içi tutarsızlık var, bu bir ad güncelleme kararı."
+ },
+ {
+  "id": "p35_orman_m18_1_0",
+  "okunan": "Ocak-balık-arkeoloji iznini OGM verir, en çok 29 yıl; 2 yıl işletmezsen iptal.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ancak saha tesliminden itibaren iki yıl içinde tesislerin işletmeye alınmaması hâlinde izin iptal edilir.",
+  "gerekce": "Kart ana kuralı (OGM, 29 yıla kadar, 2 yılda işletmeye alınmazsa iptal) doğru aktarıyor; başlangıç anının yazılmaması ve ocak sözcüğü sahnede fırın olarak çizildiği için kabul edilebilir kısaltma."
+ },
+ {
+  "id": "p35_orman_m41_1_0",
+  "okunan": "SERBEST GEÇİŞ (sepette SERBEST)",
+  "karar": "DOGRU",
+  "kanun_alinti": "hepsi üzerinden hacmen yüzde on ve ağırlığının yüzde onbeşine kadar çıkacak fazlalık için taşıma belgesinde yazılı satış bedeli üzerinden tutarı ve bu tutarın yüzde on fazlası alınarak serbest bırakılır.",
+  "gerekce": "Toleranstaki fazlalık bedelsiz geçmiyor, satış bedeli artı yüzde on ödenerek serbest bırakılıyor; panel ve ÇİVİLE ödemeyi söylemediği için 'SERBEST' yanıltıcı."
+ },
+ {
+  "id": "p35_orman_m68_1_0",
+  "okunan": "ACİL ARAMA 112 (telefon ekranı; alt panelde 112'den dört daireye ok)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ormanların içinde veya yakınında ateş ve yangın belirtisi görenler bunu derhal orman idaresine veya en yakın muhtarlığa, jandarma dairelerine veya mülkiye amirlerine haber vermeye mecburdurlar.",
+  "gerekce": "Kanun metninde 112 ya da telefon numarası yok; ihbar muhatapları orman idaresi, muhtarlık, jandarma, mülki amir; 112'yi kaynak gibi gösterip bu dört merciye bağlamak mehazda yok."
+ },
+ {
+  "id": "p35_orman_m68_1_1",
+  "okunan": "PTT yoksa JANDARMA SANTRALİ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yangın ihbarında Devlete ait her türlü askeri ve mülki haberleşme vasıtalarından derhal ve parasız olarak faydalanılır.",
+  "gerekce": "Kanunda 'PTT yoksa jandarma santrali' diye bir ikame kuralı yok; mehaz yalnız Devlete ait haberleşme vasıtalarının ücretsiz kullanılmasını ve PTT/istasyon telgraflarının ücretsizliğini söylüyor."
+ },
+ {
+  "id": "p35_orman_m77_1_0",
+  "okunan": "6831 ORMAN KANUNU · M.77 — ORMAN MEMURU = KOLLUK + SİLAH",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Orman teşkilatında her sınıf, derece ve vazifede çalışan memurlardan, Çevre ve Orman Bakanlığınca ve Orman Genel Müdürlüğünce lüzum görülecek olanlar, Cumhurbaşkanınca seçilecek silahla teçhiz olunurlar.",
+  "gerekce": "Başlık eşitliği her memurun silahlı ve kolluk olduğu izlenimi verebilir, ancak ÇİVİLE 'suç görevinde kolluk' diyerek sınırı koyuyor ve hiçbir yerde 'hepsi silahlıdır' yazmıyor; yanıltıcılık derecesi yoruma bağlı."
+ },
+ {
+  "id": "p35_orman_m78_1_0",
+  "okunan": "Silah ancak meşru savunma-zorunlulukta ve saldırı başka türlü önlenemediğinde son çaredir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "A) (Değişik: 23/1/2008-5728/192 md.) Türk Ceza Kanununda düzenlenen hakkın kullanılması, meşru savunma veya zorunluluk hallerinde;",
+  "gerekce": "A bendinde hakkın kullanılması da var ve 'başka şekilde def'ine imkan olmaması' şartı yalnız B ve C bentlerinde; kart ve görseldeki 'BAŞKA ÇARE YOK' anahtarı bu şartı A'ya da yayıyor, 'ancak' ile daraltıyor."
+ },
+ {
+  "id": "p35_orman_m79_1_0",
+  "okunan": "savcı yoksa: İŞLETME ŞEFİ yazılı emir (sol alt panel, boş orman yolu; aynı bilgi sağ üstte de var)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ayrıca, orman muhafaza memurları Ceza Muhakemesi Kanunu hükümlerine göre şüphelileri yakalama yetkisine sahiptir.",
+  "gerekce": "Sol alt panelde figür yok, yalnız boş yol ve sağ üstteki bilgiyi tekrar eden etiket var; başlıktaki YAKALAMA yalnız küçük bir kelepçe resmiyle geçiyor, hiçbir etiket kanundaki yakalama yetkisini anlatmıyor."
+ },
+ {
+  "id": "p35_orman_m79_1_1",
+  "okunan": "Memur tutanak tutup el koyar; savcı yoksa işletme şefinin yazılı emri, jandarma yardıma mecbur.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ayrıca, orman muhafaza memurları Ceza Muhakemesi Kanunu hükümlerine göre şüphelileri yakalama yetkisine sahiptir.",
+  "gerekce": "Başlıkta 'YAKALAMA' var, kanunda orman muhafaza memurlarına yakalama yetkisi tanınıyor, ancak ÇİVİLE satırı yakalamadan hiç söz etmiyor."
+ },
+ {
+  "id": "p35_orman_m83_1_0",
+  "okunan": "ağırlığına göre asliye-ağır ceza",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "110 uncu maddenin üçüncü fıkrasında gösterilen suçlara ilişkin davalar asliye ceza mahkemesinde; dördüncü fıkrasında gösterilen suçlara ilişkin davalar ağır ceza mahkemesinde",
+  "gerekce": "'Ağırlığına göre' kısaltması hatalı değil, çünkü m.110'un fıkraları suçun ağırlığına göre ayrılıyor; kural sulh ceza ve davaların acele sayılması da doğru; m.110 atfının yazılmaması kısaltma meselesi."
+ },
+ {
+  "id": "p35_orman_m88_1_0",
+  "okunan": "ASİL ANAHTAR",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde noktalı 'İ' ile 'ASİL' yazıyor; 'asil' soylu demektir, kastedilen 'asıl' (aynı görselde 'asıl: SAVCI' diye doğru yazılmış)."
+ },
+ {
+  "id": "p35_orman_m88_1_1",
+  "okunan": "asıl: SAVCI",
+  "karar": "DOGRU",
+  "kanun_alinti": "Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler.",
+  "gerekce": "Mehaz m.88 aramayı CMK'ya bağlıyor; CMK m.119/1 (mehaz klasöründeki CMK dosyasından okundu) aslî yetkiyi hâkim kararına, savcıyı gecikmede sakıncaya veriyor; 'asıl: SAVCI' hâkim kararı esasını gizliyor."
+ }
+]

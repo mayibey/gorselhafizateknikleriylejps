@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_trafik_ayirt_m3_3",
+  "okunan": "TESPİT TUTANAĞI ↔ ADLİ YÖN; üstte TRAFİK ZABITASI / GENEL ZABITA; çivile: tutanak trafik zabıtasının, adli yön genelin",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Adli yönden gereği yapılmak üzere mahalli genel zabıtaca, b) Kazanın oluş nedenlerini, iz ve delillerini belirleyerek trafik kaza tespit tutanağı düzenlemek üzere de trafik zabıtasınca el konulur.",
+  "gerekce": "Madde 83 tam bu ayrımı yapıyor: adli yön genel zabıtada, tespit tutanağı trafik zabıtasında. Görsel kanunu destekliyor, uydurma yok."
+ },
+ {
+  "id": "r_trafik_m107_1_0",
+  "okunan": "ÇALINTI OLDUĞUNU BİLEN SÜRÜCÜ MÜTESELSİL SORUMLU",
+  "karar": "DOGRU",
+  "kanun_alinti": "Aracın çalınmış veya gasbedilmiş olduğunu bilen veya gereken özen gösterildiği takdirde öğrenebilecek durumda olan aracın sürücüsü de onunla birlikte müteselsilen sorumludur.",
+  "gerekce": "Görselde yalnız 'bilen' sürücü var; kanundaki 'öğrenebilecek durumda olan' ikinci hâli hiçbir yerde yok, sorumluluk alanı daralıyor."
+ },
+ {
+  "id": "r_trafik_m114_1_0",
+  "okunan": "Tutanağı Emniyet-Jandarma-Ulaştırma-Karayolları personeli düzenler",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "yetki sınırları içinde Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı personeli ile Ulaştırma ve Altyapı Bakanlığının ve Karayolları Genel Müdürlüğünün ilgili birimlerinin il ve ilçe kuruluşlarında görevli ve yetkili kılınmış personelince tutanak düzenlenir.",
+  "gerekce": "Dört kurumun sayıldığı doğru ve yanlış bir şey yazılmıyor; 'yetki sınırları içinde' şartının atlanması özet cümlede sadeleştirme, hukuki hata değil."
+ },
+ {
+  "id": "r_trafik_m12_1_0",
+  "okunan": "İle vali ilçeye kaymakam başkanlık eder, yürürlük vali onayıyla başlar.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Cümle 'İle vali' diye başlıyor; 'İlde vali' (ya da 'İlde'nin') olmalı, 'ile' bağlaç gibi okunuyor ve cümle bozuk. Gerçek yazım hatası."
+ },
+ {
+  "id": "r_trafik_m12_1_1",
+  "okunan": "yürürlük: VALİ onayı",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İl Trafik Komisyonu kararları valinin onayı ile yürürlüğe girer. ... İlçe Trafik Komisyonu kararları, İl Trafik Komisyonunca incelenip vali tarafından onaylandıktan sonra yürürlüğe girer.",
+  "gerekce": "'Yürürlük vali onayıyla' kanuna uygun; ilçeden ile giden zarf oku görselde var. Ara adımın etiketlenmemesi sadeleştirme, yanlış öğretmiyor."
+ },
+ {
+  "id": "r_trafik_m20_1_0",
+  "okunan": "Yeni araç üç ay hurda bir ay, satış devir noter olmadan geçersiz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "satın alma veya gümrükten çekme tarihinden itibaren üç ay içinde tescili için; bunların hurda durumuna gelmesi hâlinde ise bir ay içinde tescilin silinmesi için",
+  "gerekce": "Süreler (3 ay, 1 ay) ve noter şartı kanuna uygun; sürelerin neye bağlı olduğu kesik yazılmış ama yanlış bilgi yok, görselde 'YENİ/İTHAL' ve 'HURDA' etiketleri bağlamı veriyor."
+ },
+ {
+  "id": "r_trafik_m20_3_0",
+  "okunan": "mirasçılar vefattan itibaren doksan gün içinde tescil almalı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "vefat tarihinden itibaren doksan gün içerisinde ilgili tescil kuruluşuna müracaat etmek ve adlarına tescil belgesi almak zorundadırlar.",
+  "gerekce": "Cümle kanuna uygun (90 gün, vefattan itibaren). Panelde ceza fişi ve MEN de var; sürücüye 3.000 TL ve vefat tarihli tescil ayrıntısı atlanmış ama yanlış bir şey yok."
+ },
+ {
+  "id": "r_trafik_m22_1_0",
+  "okunan": "Askeri araç TSK, iş makinesi oda, motorsuz belediye;",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kamu kuruluşlarına ait olanlar ilgili kuruluşlarınca, ... Özel veya tüzelkişilere ait olanlardan; tarım kesiminde kullanılanlar ziraat odalarınca, ... ticaret, sanayi veya ticaret ve sanayi odalarınca,",
+  "gerekce": "Çivile 'iş makinesi oda' diyor; kamu iş makineleri odaya değil ilgili kuruluşa tescil olur. Üst pano ve kutuda 'kuruluş' var ama çivile cümlesi tek başına yanlış öğretiyor."
+ },
+ {
+  "id": "r_trafik_m23_1_0",
+  "okunan": "KÜÇÜK CEZA / Yanlış/eksik plaka kullanımı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yönetmelikte belirtilen nitelik veya ölçülere aykırı plaka takan, öngörülen sayıda plaka takmayan sürücülere 4.000 Türk lirası idari para cezası verilir. Bu araçlar plakaları uygun duruma getirilene kadar trafikten menedilir.",
+  "gerekce": "Yanlış yere takma (92 TL) ile eksik plaka (4.000 TL + men) tek sütunda 'küçük ceza' diye birleşmiş; men yaptırımı sütunda yok ve eksik plaka için 'küçük' yanıltıcı."
+ },
+ {
+  "id": "r_trafik_m23_1_1",
+  "okunan": "Belge 30 GÜN geri alınır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Tescilli aracı plakasız kullanan sürücülere 46.000 Türk lirası idari para cezası uygulanarak sürücü belgeleri otuz gün süreyle geri alınır ve araç otuz gün süre ile trafikten menedilir.",
+  "gerekce": "Yazılan doğru; sütunun üstünde MEN etiketi de var. Tutarların yazılmaması tasarım tercihi, yanlış bilgi içermiyor."
+ },
+ {
+  "id": "r_trafik_m23_1_2",
+  "okunan": "TCK 204 kapsamında suçtur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ayrıca bu kişiler Türk Ceza Kanununun 204 üncü maddesi hükmüne göre cezalandırılır.",
+  "gerekce": "İfade doğru; kanun da TCK 204'ü 'ayrıca' uyguluyor. İdari yaptırımların bu sütunda yer almaması eksik anlatım ama yanlış bilgi değil."
+ },
+ {
+  "id": "r_trafik_m31_1_0",
+  "okunan": "17+ koltuk (altta: 3.500 kg üstü + 17+ koltuk → TAKOGRAF)",
+  "karar": "DOGRU",
+  "kanun_alinti": "sürücüsü dahil oturma yeri on yediden fazla olan motorlu taşıtlarda takograf",
+  "gerekce": "Kanun 'on yediden fazla' (en az 18) der; '17+' günlük kullanımda 17 ve üstü okunur, 17 koltuğu da kapsıyormuş gibi. Çivile satırındaki 'on yedi üstü' doğru, etiketler tutarsız."
+ },
+ {
+  "id": "r_trafik_m31_1_1",
+  "okunan": "HIZ SINIRI 90 km/h",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Özellikleri, model yılları ve cinsleri yönetmelikte belirtilen araçlarda hız sınırlayıcı,",
+  "gerekce": "Kanun metninde 90 km/h yok, kanun hız değerini yönetmeliğe bırakıyor; cihaz ekranında örnek değer olarak duruyor. Değerin doğru ya da yanlış olduğu kanun dosyasında doğrulanamadı."
+ },
+ {
+  "id": "r_trafik_m31_1_2",
+  "okunan": "MÜDAHALE EDEN YASAL İŞLEM GÖRÜR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Birinci fıkra kapsamına giren araçlardaki takograf, taksimetre ve hız sınırlayıcılara müdahalede bulunarak yanlış veri üretecek duruma getirmek veya bu durumdaki cihazları kullanmak yasaktır.",
+  "gerekce": "Müdahalenin yasak olduğu ve yaptırım gördüğü doğru; cümle genel ama yanlış değil. Tutarların yazılmaması tasarım tercihi."
+ },
+ {
+  "id": "r_trafik_m32_1_0",
+  "okunan": "bildirmeyen işletene ceza",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu fıkra hükmüne uymayan işletenlere 1.000 Türk lirası idari para cezası uygulanır.",
+  "gerekce": "Bildirmeyen işletene ceza verildiği kanunda var; yazı doğru. Tutarın görselde olmaması tasarım tercihi, hata değil."
+ },
+ {
+  "id": "r_trafik_m32_1_1",
+  "okunan": "işletilmeyen veya aykırı değişik araç trafikten men edilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Üzerinde mevzuata uygun olarak teknik değişiklik yapılan araçlar, ... araç tescil belgesine/kayıtlarına işletilinceye kadar trafikten menedilir. ... mevzuata aykırı şekilde değişiklik yapılması halinde ... araç mevzuata uygun duruma getirilinceye kadar trafikten menedilir.",
+  "gerekce": "Her iki men hâli de kanunda var ve cümle ikisini doğru sayıyor. 'Aykırı değişik' ifadesi biraz kısa ama anlam bozulmuyor."
+ },
+ {
+  "id": "r_trafik_m34_1_0",
+  "okunan": "EMNİYETSİZ = MEN + İSTASYON (2. KAPI)",
+  "karar": "DOGRU",
+  "kanun_alinti": "İzin verilen süre sonunda, muayenesi yapılmadan veya muayene sonucunda emniyetsiz raporu verilen araçların trafiğe çıkarılması hâlinde, araç sahibine 488 Türk lirası idari para cezası verilir. Bu araçlar trafikten men edilir ve en yakın muayene istasyonuna gönderilirler.",
+  "gerekce": "Men ve istasyon izin süresi sonunda muayenesiz kalan araca da uygulanır; görselde 2. kapı yalnız 'emniyetsiz'e bağlanmış, muayenesiz-izin-bitti hâli eksik ve yanıltıcı."
+ },
+ {
+  "id": "r_trafik_m34_1_1",
+  "okunan": "Muayenesiz araç cezalı, emniyetsiz raporlu trafikten men edilip istasyona yollanır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Muayenesi yapılmamış bir araçla trafiğe çıkılması hâlinde, araç sahibine 235 Türk lirası idari para cezası verilir.",
+  "gerekce": "Cümle kanunla uyumlu; kanunda tutarlar yeniden değerlemeyle her yıl artar, görselde tutar verilmemesi bilinçli sadelik. Yanlış bilgi yok."
+ },
+ {
+  "id": "r_trafik_m36_1_0",
+  "okunan": "anahtarı veren İZİN VEREN cezalı",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ayrıca, bu fıkra kapsamında motorlu araçların sürülmesine izin veren işletene de tescil plakası üzerinden 40.000 Türk lirası idari para cezası verilir.",
+  "gerekce": "Kanunda cezalı olan 'izin veren işleten'dir; görselde 'anahtarı veren' diye genelleniyor, sıradan biri anahtar verse cezalıymış gibi okunuyor, 'işleten' unsuru eksik."
+ },
+ {
+  "id": "r_trafik_m36_1_1",
+  "okunan": "geçici/iptal halde sürmek ayrı ceza",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mahkemelerce veya Cumhuriyet savcılıklarınca ya da bu Kanunda belirtilen yetkililerce sürücü belgesi geçici olarak ya da tedbiren geri alındığı halde motorlu araçları kullananlara 200.000 Türk lirası, c) Sürücü belgesi iptal edildiği halde motorlu araçları kullananlara 200.000 Türk lirası,",
+  "gerekce": "Belgesiz sürmeden ayrı, daha ağır bir ceza basamağı olduğu kanunda doğru; 'ayrı ceza' ifadesi yanlış değil, yalnızca tutar verilmemiş."
+ }
+]

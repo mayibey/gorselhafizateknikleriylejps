@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_cmk_m22_1_1",
+  "okunan": "Akrabalık veya önceki görev hâkimi otomatik çekilir,",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hâkim; ... c) Şüpheli, sanık veya mağdurun kan veya kayın hısımlığından üstsoy veya altsoyundan biri ise, ... g) Aynı davada Cumhuriyet savcılığı, adlî kolluk görevi, şüpheli veya sanık müdafiliği veya mağdur vekilliği yapmışsa, h) Aynı davada tanık veya bilirkişi sıfatıyla dinlenmişse, Hâkimlik görevini yapamaz.",
+  "gerekce": "Görselde yazılan hiçbir şey kanuna aykırı değil: akrabalık ve önceki rol (savcı, tanık, bilirkişi) m.22 ile uyumlu. Derece ve m.23 ayrıntısının olmaması kısaltmadır, yanlış bilgi değil."
+ },
+ {
+  "id": "r_cmk_m231_1_0",
+  "okunan": "Ceza 2 yıl veya az ise hüküm açıklanmaz, 5 yıl denetim uygulanır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.",
+  "gerekce": "Kanunda HAGB mahkemenin takdirindedir ('karar verilebilir') ve m.231/6'daki üç şart birlikte aranır; satır ceza sınırını otomatik sonuç gibi veriyor. Görselin üst bölümünde 3 şart var ama bu satır tek başına kesin hüküm gibi okunuyor."
+ },
+ {
+  "id": "r_cmk_m231_1_1",
+  "okunan": "İki yıl ya da az cezada hüküm açıklanmaz, beş yıl denetim gelir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.",
+  "gerekce": "ÇİVİLE satırı da aynı şekilde kesin sonuç gibi yazılmış; 'verilebilir' (takdir) ve şartlar yok. Öğrenci 2 yıl altında HAGB'nin kendiliğinden olduğunu sanabilir."
+ },
+ {
+  "id": "r_cmk_m234_1_0",
+  "okunan": "SAĞIR-DİLSİZ /",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Görselde 'SAĞIR-DİLSİZ /' harf harf doğru yazılmış; yazım hatası yok. OCR'ın bozuk okuması hata sayılmaz."
+ },
+ {
+  "id": "r_cmk_m234_1_1",
+  "okunan": "AVUKAT İSTEME",
+  "karar": "DOGRU",
+  "kanun_alinti": "Vekili bulunmaması halinde, cinsel saldırı, çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına karşı işlenen kasten yaralama, işkence veya eziyet suçlarında ve alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlarda, baro tarafından kendisine avukat görevlendirilmesini isteme,",
+  "gerekce": "Soruşturma panelinde 'AVUKAT İSTEME' koşulsuz hak gibi duruyor; kanunda yalnız vekili yoksa ve sayılı ağır suçlarda baro görevlendirmesi istenebilir. Alttaki 'KYOK'a itiraz, avukat iste' satırı da aynı hatayı tekrarlıyor."
+ },
+ {
+  "id": "r_cmk_m253_1_0",
+  "okunan": "Uzlaştırma şikâyete bağlı ve sayılı suçlarda olur, cinsel suçlarda olmaz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) Soruşturulması ve kovuşturulması şikâyete bağlı suçlar. b) Şikâyete bağlı olup olmadığına bakılmaksızın, Türk Ceza Kanununda yer alan;",
+  "gerekce": "'şikâyete bağlı ve sayılı suçlarda' Türkçede iki grubun toplamı olarak okunur (şikâyete bağlılar + sayılılar); görselde de hırsızlık, dolandırıcılık gibi şikâyete bağlı olmayan sayılı suçlar sol panelde uzlaşmaya dahil gösteriliyor. Kanunla çelişen bir ifade yok."
+ },
+ {
+  "id": "r_cmk_m253_1_1",
+  "okunan": "ŞİKÂYETE BAĞLI + KANUNDA SAYILI SUÇLAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) Soruşturulması ve kovuşturulması şikâyete bağlı suçlar. b) Şikâyete bağlı olup olmadığına bakılmaksızın, Türk Ceza Kanununda yer alan;",
+  "gerekce": "Başlıktaki '+' iki grubu birlikte kapsama alır (toplama), altındaki liste de sayılı suçları gösterir. 'Hem şikâyete bağlı hem sayılı' diye okumak zorlama; kanunun a ve b bentleriyle uyumlu."
+ },
+ {
+  "id": "r_cmk_m253_1_2",
+  "okunan": "UZLAŞTIRMA ŞİKÂYETE BAĞLIDIR (ZARARIN İSTEMİ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Şikâyete bağlı olup olmadığına bakılmaksızın, Türk Ceza Kanununda yer alan;",
+  "gerekce": "Alt şeritteki genel cümle 'uzlaştırma şikâyete bağlıdır' diyor; oysa sayılı suçlarda şikâyete bakılmaz (m.253/1-b), yani genel kural değil. '(Zararın istemi)' ifadesinin de kanunda karşılığı yok."
+ },
+ {
+  "id": "r_cmk_m268_1_0",
+  "okunan": "SULH CEZA HÂKİMLİĞİ KARARI → NUMARAYI İZLEYEN SULH CEZA HÂKİMLİĞİ",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "a) ... Sulh ceza hâkimliği kararlarına yapılan itirazların incelenmesi, o yerde birden fazla sulh ceza hâkimliğinin bulunması hâlinde, numara olarak kendisini izleyen hâkimliğe ... b) ... Sulh ceza hâkimliğinin tutuklama ve adli kontrole ilişkin verdiği kararlara karşı yapılan itirazların incelenmesi, yargı çevresinde bulunduğu asliye ceza mahkemesi hâkimine aittir.",
+  "gerekce": "Görseldeki satır m.268/3-a'nın genel kuralı olarak doğru; tutuklama/adli kontrol istisnası (3-b) yok. Yanlış değil ama en sık sorulan istisna eksik; öğretim tercihi."
+ },
+ {
+  "id": "r_cmk_m272_1_0",
+  "okunan": "5 YIL/az → temyiz YOK TEMYİZ EDİLEMEZ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak; a) İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları, b) İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararları,",
+  "gerekce": "Temyiz yasağı m.286/2'de yalnız sayılı BAM kararları için (esastan ret, cezayı artırmayan) vardır; görseldeki bariyer 5 yıl ve altı için mutlak yasak gibi yazılmış. BAM'ın ilk kez mahkûmiyet verdiği hâller ayrıdır."
+ },
+ {
+  "id": "r_cmk_m2_1_0",
+  "okunan": "İDDİANAME",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "e) Soruşturma: ... suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi, f) Kovuşturma: İddianamenin kabulüyle başlayıp, hükmün kesinleşmesine kadar geçen evreyi,",
+  "gerekce": "Kapıda yalnız 'İDDİANAME' yazıyor; 'düzenlenince' ya da başka bir yanlış zamanlama yazılmamış. İddianame soruşturma-kovuşturma sınırının simgesi olarak makul; iddia yoruma dayanıyor."
+ },
+ {
+  "id": "r_cmk_m2_1_1",
+  "okunan": "SUÇÜSTÜ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "j) Suçüstü: 1. İşlenmekte olan suçu, 2. Henüz işlenmiş olan fiil ile fiilin işlenmesinden hemen sonra kolluk, suçtan zarar görenler veya başkaları tarafından takip edilerek yakalanan kimsenin işlediği suçu, 3. Fiilin pek az önce işlendiğini gösteren eşya veya delille yakalanan kimsenin işlediği suçu",
+  "gerekce": "Kutuda yalnız başlık ve çanta kapma sahnesi var; yanlış bilgi yok. Üç hâlin yazılmaması bir eksiklik (resimle sınırlı), hata değil."
+ },
+ {
+  "id": "r_cmk_m38a_1_0",
+  "okunan": "UYAP e-İMZA GEÇERLİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Elektronik imzalı belgenin elle atılan imzalı belgeyle çelişmesi halinde UYAP’ta kayıtlı olan güvenli elektronik imzalı belge geçerli kabul edilir.",
+  "gerekce": "Görsel kural olarak doğrusunu veriyor (UYAP'taki e-imzalı belge elle imzalıya üstün). 'Güvenli' sözcüğünün düşmesi terim kısaltmasıdır; kanuna aykırı bir iddia yok."
+ },
+ {
+  "id": "r_cmk_m39_1_0",
+  "okunan": "son gün tatilse ertesi gün biter (kırmızı ok TATİL 25'ten 27'ye)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(4) Son gün bir tatile rastlarsa süre, tatilin ertesi günü biter.",
+  "gerekce": "Takvimde 25 TATİL, 26 CMT, 27 PAZ; ok 27'de bitiyor ama 27 pazar yani yine tatil. Süre ancak 28 pazartesi biter; ok yanlış güne gidiyor. (Ayrıca ilk satırda CMT hücresi boş, 6 PAZ sütununda: takvim kayması var.)"
+ },
+ {
+  "id": "r_cmk_m39_1_1",
+  "okunan": "PZT SAL ÇAR PER CUM CMT PAZ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Gün kısaltmaları görselde doğru ve eksiksiz yazılmış; yazım hatası yok."
+ },
+ {
+  "id": "r_cmk_m43_1_0",
+  "okunan": "çağrı kâğıdı → gelmezse ZORLA GETİRME",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Usulüne uygun olarak çağrılıp da mazeretini bildirmeksizin gelmeyen tanıklar zorla getirilir",
+  "gerekce": "Esas kural m.44'te; 'mazeretsiz' ve 'usulüne uygun çağrı' görselde yok ama özetin özü doğru. m.43/2 (telefonla çağrıda sonuç uygulanmaz) ayrı bir ayrıntı. Kısaltma mı hata mı konusunda emin değilim."
+ },
+ {
+  "id": "r_cmk_m43_1_1",
+  "okunan": "EŞ NİŞANLI HISIM",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "d) Şüpheli veya sanığın üçüncü derece dahil kan veya ikinci derece dahil kayın hısımları.",
+  "gerekce": "Üç kutu etiketi kısa ve doğru (eş, nişanlı, hısım); derece ve üstsoy/altsoy ayrıntısı kapıda yok ama yanlış yazılmış bir şey yok. Kısaltma, hata değil."
+ },
+ {
+  "id": "r_cmk_m75_1_0",
+  "okunan": "SADECE HEKİM YAPAR",
+  "karar": "DOGRU",
+  "kanun_alinti": "(3) İç beden muayenesi veya vücuttan kan veya benzeri biyolojik örnekler alınması, ancak tabip veya sağlık mesleği mensubu diğer bir kişi tarafından yapılabilir.",
+  "gerekce": "Görselde 'SADECE HEKİM YAPAR' yazıyor; kanun hekimle sınırlamıyor, sağlık mesleği mensubu diğer kişiye de izin veriyor. 'Sadece' sözcüğü yanlış."
+ },
+ {
+  "id": "r_cmk_m75_1_1",
+  "okunan": "kadını kadın hekim muayene eder",
+  "karar": "DOGRU",
+  "kanun_alinti": "Madde 77 – (1) Kadının muayenesi, istemi halinde ve olanaklar elverdiğinde bir kadın hekim tarafından yapılır.",
+  "gerekce": "Kanun kuralı kadının istemine ve olanakların elverişine bağlıyor; görsel kayıtsız şartsız yazmış. Kesin kural gibi öğretiyor."
+ },
+ {
+  "id": "r_cmk_m75_1_2",
+  "okunan": "2 yıl altı suçta YASAK (ÇİVİLE: iki yıl altı suçta yasaktır.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(5) Üst sınırı iki yıldan daha az hapis cezasını gerektiren suçlarda, kişi üzerinde iç beden muayenesi yapılamaz;",
+  "gerekce": "'2 yıl altı' ifadesi 'iki yıldan daha az' ile aynı anlamda; iki yıl dahil değil, doğru. 'Üst sınır' sözcüğünün olmaması kısaltmadır."
+ }
+]

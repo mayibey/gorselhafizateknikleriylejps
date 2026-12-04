@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p24_kacakcilik_m22_1_0",
+  "okunan": "SIRA ATLANMAZ! BASAMAK ATLAMAK YASAKTIR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak silâhla karşılığa yeltenilmesi ve sair surette meşru müdafaa durumuna düşülmesi halinde, yetkili memurlar saldırıyı etkisiz kılacak oranda doğrudan hedefe ateş edebilir.",
+  "gerekce": "Kanun, silahlı karşılık/meşru müdafaada havaya ateş basamağını beklemeden doğrudan hedefe ateşe izin veriyor; görseldeki genel 'basamak atlamak yasaktır' bu istisnayla çelişiyor (3. basamakta istisna yazılı olsa da). 'Etkisiz kılacak oranda' sınırı da görselde yok."
+ },
+ {
+  "id": "p24_kacakcilik_m23_1_0",
+  "okunan": "ihbarsız → tamamı elkoyma (sağdaki paranın üzerinde: %50 ELKOYMA)",
+  "karar": "DOGRU",
+  "kanun_alinti": "İhbarsız yakalama olaylarında ikramiyenin tamamı elkoyma ikramiyesine hak kazananlara ödenir.",
+  "gerekce": "Sağdaki para 'tamamı elkoyma' diyen okun ucunda ama üzerinde %50 ELKOYMA yazıyor; kanuna göre ihbarsızda pay %100 olmalı, rakam kendi içinde çelişiyor."
+ },
+ {
+  "id": "p24_kacakcilik_m3_1_0",
+  "okunan": "Gümrükten kaçırmak suçtur; kapı dışından geçersen ceza ⅓'ten yarıya artar.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır.",
+  "gerekce": "Görseldeki artırım oranı kanunla birebir doğru; temel cezanın yazılmaması bir kısaltma, yanlış bilgi değil."
+ },
+ {
+  "id": "p24_kacakcilik_m4_2_0",
+  "okunan": "Göz yuman görevli müşterek fail; devlet güvenliğini bozan eşyada ceza 10 yıldan az olamaz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kaçakçılık fiillerini önlemek, izlemek ve araştırmakla görevli olup da bu Kanunda tanımlanan suçların işlenmesine kasten göz yuman kişi, işlenen suçun müşterek faili olarak sorumlu tutulur.",
+  "gerekce": "Yazılanlar kanuna aykırı değil; 'kasten' ve çevre/toplum sağlığı ayrıntıları kısaltma olarak düşmüş, 'göz yuman' zaten bilinçli davranışı anlatıyor. Eksiklik var ama yanlışlık yok."
+ },
+ {
+  "id": "p24_kacakcilik_m5_3_0",
+  "okunan": "Parayı ödese bile mükerrir ve örgüt failine etkin pişmanlık indirimi yok.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İkinci fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde uygulanmaz.",
+  "gerekce": "Cümle 'parayı ödese bile' diye para ödeme indirimiyle sınırlanmış; görsel başlığı da m.5/3 istisnası ve ×2 bedel indirimini gösteriyor. 5/1 haber verme indirimi anlatılmıyor ama yok da denmiyor."
+ },
+ {
+  "id": "p24_kacakcilik_ozet_ozet_0",
+  "okunan": "Kim görevli, hangi mahkeme, 30 gün teminat, 6/1 ay tasfiye, ikramiye yarı yarıya.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Özet kartı bir hatırlatma listesi; telgraf üslubu ve bağlamsız sayılar zevk/öğreticilik meselesi, yanlış bilgi içermiyor."
+ },
+ {
+  "id": "p25_yabancilar_m3_2_0",
+  "okunan": "ÖZEL İHTİYAÇ = çocuk-engelli-yaşlı-hamile-mağdur",
+  "karar": "DOGRU",
+  "kanun_alinti": "Özel ihtiyaç sahibi: Başvuru sahibi ile uluslararası koruma statüsü sahibi kişilerden; refakatsiz çocuk, engelli, yaşlı, hamile, beraberinde çocuğu olan yalnız anne ya da baba veya işkence, cinsel saldırı ya da diğer ciddi psikolojik, bedensel ya da cinsel şiddete maruz kalmış kişiyi,",
+  "gerekce": "Kanunda 'çocuk' değil 'refakatsiz çocuk' geçiyor; görselde her çocuk özel ihtiyaç sahibi gibi yazılmış ve başvuru sahibi/statü sahibi sınırı yok."
+ },
+ {
+  "id": "p25_yabancilar_m3_2_2",
+  "okunan": "Göç düzenli-düzensiz, destekleyici masrafı üstlenir, refakatsiz çocuk yetişkinsiz gelen çocuk.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı okunaklı ve tanımlar kanunla uyumlu; yoğunluk bir tasarım tercihi, hata değil."
+ },
+ {
+  "id": "p25_yabancilar_m4_1_0",
+  "okunan": "Hayatı tehdit altındaki yere hiç kimse gönderilemez: geri gönderme yasağı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu Kanun kapsamındaki hiç kimse, işkenceye, insanlık dışı ya da onur kırıcı ceza veya muameleye tabi tutulacağı veya ırkı, dini, tabiiyeti, belli bir toplumsal gruba mensubiyeti veya siyasi fikirleri dolayısıyla hayatının veya hürriyetinin tehdit altında bulunacağı bir yere gönderilemez.",
+  "gerekce": "Görsel hükmün özünü (hiç kimse, işkence, hayat tehdidi) doğru veriyor; sebepler ve 'hürriyet' ayrıntısı kısaltılmış. 'Ölüm riski' ifadesi hayatın tehdidinin özeti sayılır, yanlış değil."
+ },
+ {
+  "id": "p25_yabancilar_m53_1_0",
+  "okunan": "kararı VALİLİK verir",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sınır dışı etme kararı, Genel Müdürlüğün talimatı üzerine veya resen valiliklerce alınır.",
+  "gerekce": "Karar her durumda valilikçe alınıyor; talimat Genel Müdürlükten gelse de kararı veren valilik. Görsel doğru, 7 gün ve 15 gün de kanunla uyumlu."
+ },
+ {
+  "id": "p25_yabancilar_m54_1_0",
+  "okunan": "UK DOSYASI",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "i) Uluslararası koruma başvurusu reddedilen, uluslararası korumadan hariçte tutulan, başvurusu kabul edilemez olarak değerlendirilen, başvurusunu geri çeken, başvurusu geri çekilmiş sayılan, uluslararası koruma statüleri sona eren veya iptal edilenlerden haklarında verilen son karardan sonra bu Kanunun diğer hükümlerine göre Türkiye’de kalma hakkı bulunmayanlar",
+  "gerekce": "'UK' kısaltması açıklanmamış ama bu bir öğreticilik tercihi; içerik (son karardan sonra kalma hakkı yok, b-d-k her aşamada) kanunla uyumlu."
+ },
+ {
+  "id": "p25_yabancilar_m55_1_0",
+  "okunan": "İşkence riski, ciddi hastalık-yaş-hamilelik, insan ticareti mağduruna sınır dışı alınmaz.",
+  "karar": "DOGRU",
+  "kanun_alinti": "ç) Mağdur destek sürecinden yararlanmakta olan insan ticareti mağdurları",
+  "gerekce": "Kanunda insan ticareti mağduru için 'mağdur destek sürecinden yararlanmakta olan', şiddet mağduru için 'tedavileri tamamlanıncaya kadar' koşulu var; görsel ve ÇİVİLE bunu koşulsuz koruma gibi yazıyor (d bendi: 'Tedavileri tamamlanıncaya kadar, psikolojik, fiziksel veya cinsel şiddet mağdurları')."
+ },
+ {
+  "id": "p25_yabancilar_m57_2_0",
+  "okunan": "Gözaltı Kararı",
+  "karar": "DOGRU",
+  "kanun_alinti": "Hakkında sınır dışı etme kararı alınanlardan; kaçma ve kaybolma riski bulunan, Türkiye’ye giriş veya çıkış kurallarını ihlal eden, sahte ya da asılsız belge kullanan, kabul edilebilir bir mazereti olmaksızın Türkiye’den çıkmaları için tanınan sürede çıkmayan, kamu düzeni, kamu güvenliği veya kamu sağlığı açısından tehdit oluşturanlar hakkında valilik tarafından idari gözetim kararı alınır",
+  "gerekce": "Belgede 'Gözaltı Kararı' yazıyor (net okunuyor); kanundaki kavram 'idari gözetim kararı'. Gözaltı CMK terimi, yanlış terim."
+ },
+ {
+  "id": "p25_yabancilar_m57a_1_0",
+  "okunan": "Gözetim yerine adres, bildirim, teminat, elektronik izleme; süre 24 ayı geçmez.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yabancıya birinci fıkradaki yükümlülüklerden bir ya da birkaçının getirilmesi durumunda, bu süre yirmi dört ayı geçemez.",
+  "gerekce": "Görseldeki dört yükümlülük ve 24 ay sınırı kanunla uyumlu; yedi maddenin yalnız dördünün gösterilmesi eksiklik, yanlışlık değil."
+ },
+ {
+  "id": "p25_yabancilar_m59_1_0",
+  "okunan": "Merkezde acil sağlık ücretsiz, avukat-konsolosluk-BMMYK erişimi, çocuğa eğitim sağlanır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "a) Yabancı tarafından bedeli karşılanamayan acil ve temel sağlık hizmetleri ücretsiz verilir,",
+  "gerekce": "Kanunda ücretsizlik yalnız yabancının bedelini karşılayamadığı acil ve temel sağlık hizmetleri için; görselde 'ÜCRETSİZ' üç yerde koşulsuz yazılmış."
+ },
+ {
+  "id": "p25_yabancilar_m61_1_0",
+  "okunan": "Mülteci Avrupa kaynaklı, şartlı mülteci Avrupa dışı, ikincil koruma ölüm-işkence-çatışma.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Avrupa ülkelerinde meydana gelen olaylar nedeniyle; ırkı, dini, tabiiyeti, belli bir toplumsal gruba mensubiyeti veya siyasi düşüncelerinden dolayı zulme uğrayacağından haklı sebeplerle korktuğu için",
+  "gerekce": "Görsel ayırt edici ölçütü (Avrupa/Avrupa dışı, 3. ülkeye kadar kalma, ikincil korumanın üç hâli) doğru veriyor; zulüm korkusu unsurunun yazılmaması eksiklik, yanlışlık değil."
+ },
+ {
+  "id": "p25_yabancilar_m6_1_0",
+  "okunan": "SONUÇ BEKLEME ALANI (altında: İŞLEMLER BİTENE KADAR BEKLE)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yabancı, bu süre içerisinde her an ülkesine dönebileceği gibi dört saatlik süreyle sınırlı kalmaksızın ülkeye kabulle ilgili işlemlerin sonuçlanmasını da bekleyebilir.",
+  "gerekce": "Kanun m.6/5 yabancının isteğiyle işlemler bitene kadar beklemesine izin veriyor; 'GERİ DÖN' kapısı da her an dönebilme hakkını gösteriyor. Görsel kanunla uyumlu."
+ },
+ {
+  "id": "p25_yabancilar_m7_1_0",
+  "okunan": "Belgesiz, sahte ya da pasaportu 60 günden az geçerli yolcu geri çevrilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "b) Vize, vize muafiyeti veya ikamet izin süresinin bitiminden itibaren en az altmış gün süreli pasaport veya pasaport yerine geçen belgesi olmayanlar",
+  "gerekce": "Görselde 'vize/ikamet bitiş tarihi + 60 gün' takvimi açıkça var; ÇİVİLE cümlesi kısaltma ama yanlış değil."
+ },
+ {
+  "id": "p25_yabancilar_ozet_ozetx1_0",
+  "okunan": "Sınır dışı valilikte itiraz mahkemede 7 gün, gözetim valilikte itiraz hâkimde 5 gün.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sulh ceza hâkimi incelemeyi beş gün içinde sonuçlandırır.",
+  "gerekce": "Metin net ve okunaklı, yazım hatası yok; 7 gün idare mahkemesi (m.53/3) ve 5 gün sulh ceza hâkimi (m.57/6) kanunla uyumlu."
+ },
+ {
+  "id": "p25_yabancilar_ozet_ozetx2_0",
+  "okunan": "48 SAAT karar + nakil",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Değerlendirme ve karar süresi kırk sekiz saati geçemez.",
+  "gerekce": "Üç kutu etiketli (karar+nakil, idari gözetim, alternatif tavan) ve değerleri kanunla uyumlu; bağlantı noktalarının yerleşimi tasarım tercihi, yanlış bilgi değil."
+ }
+]

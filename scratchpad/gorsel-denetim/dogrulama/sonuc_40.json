@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p35_orman_ozet_ozet_0",
+  "okunan": "JANDARMA = YARDIMA MECBUR (dev mühür yazısı); kutu 5: JANDARMA / MUHTAR'A BİLDİR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Talep vukuunda polis, jandarma, köy muhtar ve bekçileri orman memurlarına yardıma mecburdurlar.",
+  "gerekce": "Kanunda yardım yükümlüleri polis, jandarma, köy muhtarı ve bekçilerdir; görsel yalnız jandarmayı öne çıkarıyor ama yazılan şey yanlış değil, eksik anlatım (jandarma sınavı için özet). Yangın ihbarı m.68'de orman idaresi, muhtarlık, jandarma, mülkiye amiri sayılır; kutudaki 'jandarma/muhtar' bunlardan ikisi, yanlış değil."
+ },
+ {
+  "id": "p35_orman_ozet_ozmakamxayirt_0",
+  "okunan": "orman memurunun silahla teçhizini belirleme (CUMHURBAŞKANI kürsüsünün altında)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Tespit edilen bu alanlardan uygun görülenler Cumhurbaşkanı kararı ile yayla alanı olarak ilan edilir.",
+  "gerekce": "Yayla ilanı kanunda gerçekten var ama kart bütün yetkileri saymayı iddia etmiyor; atlanan bilgi hata değil, kapsam tercihi. Kartta yazılanların hiçbiri kanuna aykırı değil."
+ },
+ {
+  "id": "p35_orman_ozet_surexayirt_0",
+  "okunan": "2 YIL iptal (üst etiket '2 YIL iptal'; kum saatinde 2 YIL); %10 HACİM / %15 AĞIRLIK etiketli",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "hepsi üzerinden hacmen yüzde on ve ağırlığının yüzde onbeşine kadar çıkacak fazlalık için taşıma belgesinde yazılı satış bedeli",
+  "gerekce": "Rakamlar kanunla uyumlu; %10 hacim, %15 ağırlık ve 49/99/29 yıl etiketli. '2 yıl iptal' neyin iptali olduğu belirtilmemiş, bu öğreticilik tercihidir, hukuki hata yok."
+ },
+ {
+  "id": "p36_suurunleri_m19_1_0",
+  "okunan": "Patlayıcı zehir elektrikle avlanmak yasak; denizde oltayla çıkarmada elektroşok izinsiz serbest.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bomba, torpil, dinamit, kapsül ve benzeri patlayıcı maddeler öldürücü veya uyuşturucu maddeler, sönmemiş kireç ve Tarım Orman ve Köyişleri Bakanlığının müsaadesi alınmaksızın elektrik cereyanı, elektroşok ve hava tazyiki ile su ürünleri avlanması yasaktır.",
+  "gerekce": "Kanunda elektrik/elektroşok/hava tazyiki yalnız müsaade alınmadan yasak; çivile cümlesi 'elektrikle avlanmak yasak' diyerek izin şartını düşürüyor ve resimdeki 'İZİNLE' kapısıyla çelişiyor."
+ },
+ {
+  "id": "p36_suurunleri_m21_1_0",
+  "okunan": "Yabancı avcılığı yasak; istisnası izinli turist ve araştırmacıdır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak, 3 üncü maddenin 7 nci bendinde yazılı yabancı turistler ile Tarım Orman ve Köyişleri Bakanlığının müsaadesi gereğince 14 üncü maddede gösterilen etüt ve araştırma işlerinde çalışacak yabancılar bu hükümden müstesnadır.",
+  "gerekce": "Bakanlık müsaadesi şartı yalnız etüt ve araştırmada çalışacak yabancılar için var; turist doğrudan müstesna. Görsel ve çivile 'izinli turist' diyerek turisti de izne bağlıyor."
+ },
+ {
+  "id": "p36_suurunleri_m22_1_0",
+  "okunan": "20 M üstü → geçit VEYA alternatif",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak yüksekliği yirmi metreden fazla olan su yapılarında, masrafları müteşebbisçe karşılanmak üzere Tarım ve Orman Bakanlığınca yapılacak veya yaptırılacak bilimsel araştırma ve inceleme sonucu balık geçitlerinin işlevsiz olacağının anlaşılması halinde balık geçidi dışında farklı göç yapıları, asansörle taşıma, yapay ortamda üretilip kaynağa bırakma gibi tedbirler alınabilir.",
+  "gerekce": "Kanunda balık geçidi esastır; alternatif ancak 20 m üstünde ve bilimsel inceleme geçidin işlevsiz olacağını gösterirse mümkün. 'VEYA' serbest seçim izlenimi veriyor, şartı gizliyor."
+ },
+ {
+  "id": "p36_suurunleri_m22_1_1",
+  "okunan": "İzinsiz akarsu engeli yasak balık geçidi şart; 20 metre üstü alternatif teknik DSİ'de.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu madde kapsamındaki balık geçidi, balık asansörü ve diğer yapılara ilişkin projenin onayı, kontrollüğü ve kabulü inşaat tekniği açısından Devlet Su İşleri Genel Müdürlüğü tarafından yapılır veya yaptırılır.",
+  "gerekce": "Kanun, balık asansörü ve 'diğer yapıların' inşaat tekniği açısından onay/kontrolünü DSİ'ye veriyor; 'alternatif teknik DSİ'de' bunu kabaca yansıtıyor. Bilimsel incelemeyi Bakanlık yapar ama cümle bunu DSİ'ye vermiyor; kesin hata sayılmaz."
+ },
+ {
+  "id": "p36_suurunleri_m2_2_0",
+  "okunan": "1380 SÜ ÜRÜNLERİ KANUNU",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlıkta 'SU' yerine 'SÜ' yazılmış (kırpmada ve tam görselde açıkça 'SÜ ÜRÜNLERİ'); doğrusu 'SU ÜRÜNLERİ'."
+ },
+ {
+  "id": "p36_suurunleri_m33_1_0",
+  "okunan": "KOLLUK: JANDARMA / SAHİL GÜVENLİK / GÜMRÜK / ORMAN / ZABITA (alt kutuda 'jandarma/emniyet yoksa: MUHTAR')",
+  "karar": "DOGRU",
+  "kanun_alinti": "Tarım ve Orman Bakanlığı teşkilatında ve Bakanlığa bağlı su ürünleri ile ilgili teşekküllerde su ürünlerinin, deniz ve içsuların koruma ve kontrolü ile görevlendirilen personel ile emniyet, jandarma, sahil güvenlik, gümrük ve orman muhafaza teşkilatları mensupları, belediye zabıtası amir ve mensupları, kamu tüzel kişilerine bağlı muhafız, bekçi ve korucular ile emniyet ve jandarma teşkilatının bulunmadığı yerlerde köy muhtarı ve ihtiyar heyeti üyeleri",
+  "gerekce": "Kanundaki liste Bakanlık görevlileri ile emniyeti de sayar; üst kutuda emniyet yok ama alt kutuda 'jandarma/emniyet' geçiyor, görsel kendi içinde tutarsız. Muhtarla birlikte ihtiyar heyeti üyeleri de yetkili, görselde yok."
+ },
+ {
+  "id": "p36_suurunleri_m36_1_0",
+  "okunan": "YANDA 2 YIL DOLMADAN AYNI KİŞİ YENİDEN İHLAL",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Etiket 2. sahnede 'YANDA 2 YIL DOLMADAN...' diye yazıyor; 'YANDA' anlamsız, yazım/dizgi hatası (üstteki sağ etikette doğru ifade 'tespitten 2 yıl içinde'). Kaldırılmalı ya da düzeltilmeli."
+ },
+ {
+  "id": "p36_suurunleri_m36_3_0",
+  "okunan": "taban tutar — her yıl yeniden değerlenir (Ceza Tarifesi başlığının sağ üst köşesi)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yeniden değerleme cümlesi yok; genel kural Kabahatler K. m.17/7 olsa da bu dosyadan doğrulanamadı. Kanun dosyasında yok; görsel tutarlar m.36'daki tutarlarla uyuşuyor, hata olduğuna dair kanıt yok."
+ },
+ {
+  "id": "p36_suurunleri_m36_3_1",
+  "okunan": "Ruhsatsız avcılık en düşük; yabancı ve trol ağır, patlayıcı ile satışta el koyma da var.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "i) 21 inci maddenin birinci fıkrasına aykırı hareket edenlere yirmi bin Türk lirası idarî para cezası verilir ve istihsal ettikleri su ürünleri ile bunların istihsalinde kullanılan istihsal vasıtalarına el konularak mülkiyetin kamuya geçirilmesine karar verilir.",
+  "gerekce": "Cümle 'el koyma da var' diyor, 'yalnız' demiyor; söylenenler kanuna aykırı değil (görselde yabancıda da EL KOYMA yazıyor). Tutarlar (1.000-5.000/5.000-50.000, 10.000, 20.000, trol 10.000/20.000, 5.000/10.000) m.36 ile uyumlu; bu bir eksik anlatım, hata değil."
+ },
+ {
+  "id": "p36_suurunleri_m3_1_0",
+  "okunan": "1380 SÜ ÜRÜNLERİ KANUNU · M.3 — RUHSAT TEZKERESİ ZORUNLULUĞU (BAKANLIK",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlıkta 'SU' yerine 'SÜ' yazılmış ve başlık sağ kenarda '(BAKANLIK' diye yarım kesilmiş (parantez kapanmıyor)."
+ },
+ {
+  "id": "p36_suurunleri_m3_1_1",
+  "okunan": "Ticari avcılık ya da yetiştiricilik gemisi için ruhsat Bakanlıktan alınır, istenince gösterilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ticari amaçlı su ürünleri avcılık faaliyetinde bulunacak gerçek ve tüzel kişiler ile ticari amaçlı su ürünleri avcılık ya da yetiştiricilik faaliyetinde kullanılacak gemiler ve diğer su vasıtaları için Tarım ve Orman Bakanlığından ruhsat tezkeresi veya izin alınması zorunludur.",
+  "gerekce": "Çivile gemiyi söylüyor, kişileri söylemiyor; söylediği şey kanuna aykırı değil, yalnızca kısaltılmış. Görselde 'gemi + vasıtası' etiketi de var."
+ },
+ {
+  "id": "p36_suurunleri_ozet_ek3x1_0",
+  "okunan": "15 GÜN → DAVA İDARE MAHKEMESİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İdarî yaptırımlara karşı tebliğ tarihinden itibaren onbeş gün içerisinde yetkili idare mahkemesinde dava açılabilir.",
+  "gerekce": "Ek 3 dosyada mevcut ve görseli doğruluyor: 15 gün, idare mahkemesi; 1 ay ödeme de aynı maddede. Mülki amirin ceza yetkisini m.33 görevlilerine devredebilmesi de Ek 3'te var, görsel bunu gösteriyor."
+ },
+ {
+  "id": "p36_suurunleri_ozet_ek3x1_1",
+  "okunan": "ALT KORİDOR — MÜLKİYET (KÜÇÜK YAN BEAT)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı düzgün, harf hatası yok. 'BEAT' İngilizce kelime ama yazım hatası değil, üslup tercihi."
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozet_0",
+  "okunan": "yasaklar (m.4-32)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında Bölüm IV 'Yasaklar ve Zabıta Hükümleri' m.19'da başlıyor, m.4-18 dosyada yok (Bölüm III eksik); bu yüzden m.4-32 aralığını dosyadan doğrulayamıyorum. Kanun dosyasında yok."
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozet_1",
+  "okunan": "Tanımla ruhsatla yasakla kontrol et el koy; mülkiyeti Vali geçirir cezayı mülki amir keser.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "36 ncı maddede yer alan idarî para cezaları mahallin en büyük mülki amiri ile Sahil Güvenlik Komutanlığının yetki ve sorumluluk alanlarında Sahil Güvenlik Komutanlığı tarafından görevlendirilen personel tarafından uygulanır.",
+  "gerekce": "Ek 3 ana kuralı olarak cezayı mülki amir/Sahil Güvenlik'e, mülkiyetin kamuya geçirilmesini Vali'ye bırakıyor; m.33 kolluğa 'Ek 3 çerçevesinde' ceza yetkisi verdiği için çelişki yok, yetki devri zaten Ek 3'te."
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozmakamxayirt_0",
+  "okunan": "MÜLKİ AMİR / SAHİL GÜVENLİK → İDARİ PARA CEZASI",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mülki amirler idarî para cezası verme yetkilerini 33 üncü maddede belirtilen görevlilere devredebilir.",
+  "gerekce": "Ek 3'e göre ceza yetkisi mülki amir ve Sahil Güvenlik'te, devri m.33 görevlilerine yapılabilir; görselin eşleştirmesi doğru. Muhtar m.33'te gerçekten yetkili sayılıyor (kolluk yoksa)."
+ },
+ {
+  "id": "p36_suurunleri_ozet_sucxcezaxayirt_0",
+  "okunan": "Normalde idari yaptırım; ağır fiilin 2 yıl içinde tekrarında iş hapse ve müsadereye döner.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Cümlede 'tekrarında iş hapse' var; 'iş' fazladan/anlamsız bir kelime, doğrusu 'hapse ve müsadereye' (veya 'adli cezaya'). Yazım/dizgi hatası."
+ }
+]

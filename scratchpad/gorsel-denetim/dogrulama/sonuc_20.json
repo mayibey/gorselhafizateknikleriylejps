@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_tutunalkol_m8_ayirtxsucxidari_0",
+  "okunan": "YOLLAR KESİŞMEZ (orta tabela); yanında ENGELLEMEZ mührü ve 'biri diğerini engellemez'",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu Kanuna göre idari para cezalarının veya idari yaptırımların uygulanması, bu Kanunun diğer hükümlerinin ve diğer kanunlarda yer alan ceza ve tedbirlerin uygulanmasına engel teşkil etmez.",
+  "gerekce": "Kanun idari yaptırımın diğer ceza ve tedbirleri engellemediğini söylüyor, görsel de aynısını yazıyor. 'Yollar kesişmez' fiil türlerinin (suç / idari) ayrı yollara girdiğini anlatan bir metafor; hukuki hata yok, en fazla anlatım zevki."
+ },
+ {
+  "id": "r_tutunalkol_m8_ayirtxsucxidari_1",
+  "okunan": "MÜLKİ AMİR (madalyon üzerinde, düzgün yazılmış)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada ve tam görselde 'MÜLKİ AMİR' doğru yazılmış (Ü, K, İ, A, M, İ, R); yazım hatası yok. Madalyonun alt kısmındaki bozuk yazı süs şeridi, aranan bölge değil."
+ },
+ {
+  "id": "r_tutunalkol_ozet_m8_0",
+  "okunan": "Bakanlık tezgâhı altında 'İLETİM SÜRESİ 15 GÜN (KARAR BAKANLIĞA)'; mülkî amir tezgâhı altında 'DAVA SÜRESİ 15 GÜN (İDARE MAHKEMESİ)'",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mahalli mülkî amirlerce uygulanan idarî yaptırımlar onbeş gün içinde Gıda, Tarım ve Hayvancılık Bakanlığına iletilir.",
+  "gerekce": "Yazı kanunla uyumlu: 15 günlük iletim, mülkî amirin kararını Bakanlığa iletmesi; '(KARAR BAKANLIĞA)' notu da bunu açıkça söylüyor. Süre kutusunun hangi tezgâhın altına konduğu yerleşim tercihi; yazılı bir hukuki hata yok."
+ },
+ {
+  "id": "r_tutunalkol_ozet_m8_1",
+  "okunan": "TÜTÜN CEZA MERDİVENİ; basamaklar 250 TL, 500 TL, 1.500 TL, 3.000 TL, 5.000 TL (kg aralığı yazısı yok)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "50 kilograma kadar (50 kilogram dâhil) olması halinde 250 TL.",
+  "gerekce": "Tutarlar ve sıra kanunla birebir aynı (250/500/1.500/3.000/5.000). Kilo aralıkları ve 'ticari amaçla sarmalık kıyılmış tütün' kaydı görselde yok, bu bir eksiklik; ama yanlış bilgi vermiyor, ders değeri takdir meselesi. Güncel yeniden değerlemeli tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_yoncocuktedbir_ayirt_m8_0",
+  "okunan": "Kovuşturma yoksa çocuk hâkimi, kovuşturma varsa o mahkeme; eşgüdüm valide.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hakkında kovuşturma başlatılmış olan çocuklar için koruyucu ve destekleyici tedbir kararı kovuşturmanın yapıldığı mahkemece alınır.",
+  "gerekce": "Ana kural doğru. Aile/asliye hukuk istisnası ayrıntı, sadeleştirme hata değil. 'Eşgüdüm valide' de doğru (m.20/1: vali başkanlığında); görsel yalnız m.8'i değil kartın alt şeridinde m.7 ve m.20'yi de özetliyor."
+ },
+ {
+  "id": "r_yoncocuktedbir_m12_1_0",
+  "okunan": "Danışmanlık ne para ne yuvadır; çocuğa ve aileye yol gösteren rehberliği MEB, ASP ve yerel yönetim yürütür.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Danışmanlık tedbiri, çocuğun bakımından sorumlu olan kimselere çocuk yetiştirme konusunda; çocuklara da eğitim ve gelişimleri ile ilgili sorunlarının çözümünde yol göstermeye yönelik rehberlik tedbirleridir.",
+  "gerekce": "'Ne para ne yuva' bir hafıza kalıbı, yönetmelik hükmü olarak sunulmuyor. İçerik m.12/1 ve m.12/7 ile uyumlu (rehberlik tedbiri; MEB, ASP Çocuk Hizmetleri Gn. Md. ve yerel yönetimler yürütür). Uydurma hüküm yok."
+ },
+ {
+  "id": "r_yoncocuktedbir_m13_1_0",
+  "okunan": "15 altı → eğitime devam; 15 üstü → meslek edinme",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Onbeş yaşını doldurmuş çocuk hakkında, iş ve meslek edinmesi amacıyla bir meslek veya sanat edinme kursuna gitmesine",
+  "gerekce": "Kanundaki eşik '15 yaşını doldurmuş' (15 dahil); '15 üstü' sözü tam 15 yaşındakini dışarıda bırakır gibi okunabilir. Günlük dilde '15 ve üstü' anlamında da anlaşılabilir, bu yüzden kesin hata demedim. Ayrıca iki kol kesin ayrım değil (eğitim her yaşta olabilir); '15 ve üstü' yazmak daha güvenli."
+ },
+ {
+  "id": "r_yoncocuktedbir_m13_1_1",
+  "okunan": "On beş altı eğitime devam, on beş üstü meslek edinme; uygulayan MEB ile ÇSGB.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Eğitim tedbiri, Millî Eğitim Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının ilgili birimleri tarafından yerine getirilir.",
+  "gerekce": "Yönetmelik m.13/8 uygulayıcı olarak tam bu iki bakanlığı sayıyor, çivi cümlesi buna uyuyor. İŞKUR m.13/6'da ÇSGB'nin yerine getirme yolu olarak geçer; ayrı uygulayıcı olarak eklenmemesi hata değil."
+ },
+ {
+  "id": "r_yoncocuktedbir_m14_1_0",
+  "okunan": "ASP yerleştirir (üst ipucu rozeti; sahnede ASP Müdürlüğü, 'önce sağlık kontrolü sonra teslim')",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "tarafından çocuğun resmî veya özel bakım yurduna yerleştirilmesi ya da koruyucu aile hizmetlerinden",
+  "gerekce": "'ASP yerleştirir' doğru: bakım tedbirini ASP il/ilçe müdürlükleri yerine getirir (m.14/1, 14/7); önce sağlık kontrolü kuralı da m.14/4'te var. Seçeneklerin hepsini sıralamamak sadeleştirme, yanlış bilgi değil."
+ },
+ {
+  "id": "r_yoncocuktedbir_m15_1_0",
+  "okunan": "barınacak yeri olmayana çatı (ve çivide: Barınma yeri olmayana çatı verilir)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Barınma tedbiri, yaşamını devam ettirmek için yeterli ve sağlıklı bir barınma yeri olmayan çocuklu kimselere veya hayatı tehlikede olan hamile kadınlar ile bunların çocuklarına uygun barınma yeri sağlamaya yönelik tedbirlerdir.",
+  "gerekce": "Kanun kapsamı 'çocuklu kimseler' ve hayatı tehlikede hamile kadınlarla sınırlı; görsel 'barınacak yeri olmayana' diyerek her barınaksızı kapsıyormuş gibi genelliyor. Hedef grup ne rozette ne çivide var."
+ },
+ {
+  "id": "r_yoncocuktedbir_m16_1_0",
+  "okunan": "kural: sağlık kurulu raporu (sol panel); çivi: 'kararı sağlık kurulu raporu kurar'",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Akıl hastalığı veya madde bağımlılığı sebebiyle sağlık tedbirine hükmetmeye ve kısıtlamaya resmî sağlık kurulu raporu üzerine karar verilir.",
+  "gerekce": "Panelde 'kural:' deniyor, kural olarak doğru (m.16/4). 'Açıkça belli ise rapor alınmadan da' istisnası yok ama bu bir ayrıntı eksikliği, yanlış değil. Not: çivi cümlesi istisnasız yazılmış, istenirse 'kural olarak' eklenebilir."
+ },
+ {
+  "id": "r_yoncocuktedbir_m17_1_0",
+  "okunan": "Bakım ve barınmada kolluktan istenen yardım geciktirilmeksizin yerine getirilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bakım ve barınma tedbirlerinin yerine getirilmesi sırasında ihtiyaç duyulan kolluk hizmetleri ilgili birimlerden talep edilir. Kolluk birimleri, bu talepleri geciktirmeksizin yerine getirir.",
+  "gerekce": "Çivi cümlesi m.17/1'in doğru özeti. Görseldeki MEB / SAĞLIK / DİĞER KAMU rozetleri m.17/2'ye gönderme yapıyor; İçişleri ayrıca yazılmasa da kolluk figürüyle temsil ediliyor. Yanlış hüküm yok, kapsam seçimi."
+ },
+ {
+  "id": "r_yoncocuktedbir_m18_1_0",
+  "okunan": "denetim 3 ayda bir (üst rozet ve saatte '3 AY'); çivide: denetim 3 ayda bir",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Tedbir kararını veren mahkeme veya çocuk hâkimi, tedbir kararlarının uygulanmasını, tedbirden beklenen gayenin gerçekleşip gerçekleşmediğini, uygulanan tedbirin çocuğun gelişimini hangi yönde etkilediğini en geç üçer aylık sürelerle incelettirir.",
+  "gerekce": "Görselde 'ayda bir' yok, '3 ayda bir / 3 AY' yazıyor. Kanundaki 'en geç üçer aylık' ifadesinin kısa özeti; 'en geç' eksik ama anlam bozulmuyor. Sosyal çalışma görevlisi ayrıntısı eksik, hata değil."
+ },
+ {
+  "id": "r_yoncocuktedbir_m20_1_0",
+  "okunan": "İLLERDE KOORDİNASYON VALİDE",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Başlıkta yazı düzgün: 'İLLERDE KOORDİNASYON VALİDE'. Harf bozukluğu, eksik veya fazla harf yok."
+ },
+ {
+  "id": "r_yoncocuktedbir_m26_1_0",
+  "okunan": "tek anahtar: AVUKAT (üst panel); herkese kapalı; çivi: bu kapının tek anahtarı çocuğun avukatındadır",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Çocuklara ilişkin koruyucu ve destekleyici tedbir kararlarının alınması ile uygulanmasına ilişkin tüm süreçlerde çocuğun avukatı hariç olmak üzere çocuğun kimliği, adresi, fotoğrafları, yaşadığı travmalar gibi çocuğa ve yakınlarına ait her türlü bilgi ve bu bilgilerin yer aldığı rapor ve belgeler ile kayıtlar gizli tutulur.",
+  "gerekce": "Kanun gizlilikten yalnız avukatı hariç tutuyor, görsel bunu aynen yansıtıyor. Ama 'tek anahtar / herkese kapalı' sözü, kararı veren hâkimin ve tedbiri uygulayan kurumun da bilgiye ihtiyaç duyduğu gerçeğini yok sayan abartılı bir okuma; kanun metni bu kişileri açıkça saymıyor, bu yüzden kesin hata demedim. 'Yazışmalar gizlilik ilkesine uygun yapılır' hükmü de yok."
+ },
+ {
+  "id": "r_yoncocuktedbir_m8_2_0",
+  "okunan": "12 ALTI (basamak etiketi, yanında sonuç yazısı yok); çivi: 'On iki altı, on iki-on beş idrak sınanan, on sekizde çocukluk biter.'",
+  "karar": "DOGRU",
+  "kanun_alinti": "Fiili işlediği sırada oniki yaşından küçük çocuklar ile onbeş yaşını doldurmamış sağır ve dilsizler hakkında mahkemece, 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 31 inci maddesinin birinci fıkrası ile 33 üncü maddesi uyarınca çocuklara özgü güvenlik tedbirleri uygulanabilir.",
+  "gerekce": "Görselde '12 ALTI' basamağının hiçbir sonucu yazmıyor, çivi de fiilsiz kalmış cümle. Kanundaki sonuç (ceza sorumluluğu yok, yalnız çocuklara özgü güvenlik tedbiri) görselden çıkarılamıyor; öğretici değer eksik."
+ },
+ {
+  "id": "r_yoncocuktedbir_m8_3_0",
+  "okunan": "Hâkimin yelpazesindeki beş kart: DANIŞMANLIK VE DESTEK, EĞİTİM TEDBİRİ, SAĞLIK TEDBİRİ, KORUMA TEDBİRİ, BAŞKA TEDBİR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Koruyucu ve destekleyici tedbirler, çocuğun yararı göz önünde bulundurularak, öncelikle kendi aile ortamında korunmasının sağlanması ile yaşına ve gelişimine uygun eğitim ve öğreniminin desteklenmesini, kişiliğinin ve toplumsal sorumluluğunun geliştirilmesini sağlamaya yönelik; a) Danışmanlık, b) Eğitim, c) Bakım, d) Sağlık, e) Barınma, tedbirleridir.",
+  "gerekce": "Yönetmelik m.5 beş tedbiri sayıyor: danışmanlık, eğitim, bakım, sağlık, barınma. Görseldeki 'Koruma tedbiri' ve 'Başka tedbir' kartları kanunda böyle tedbir olarak yok; bakım ve barınma kartları ise eksik. Aynı serideki özet görselle de çelişiyor."
+ },
+ {
+  "id": "r_yoncocuktedbir_m9_1_0",
+  "okunan": "Bakım → ASP / Eğitim → Millî Eğitim (sağ liste, tek satırda)",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Eğitim tedbiri kararı, ilgisine göre il millî eğitim müdürlüklerine veya Çalışma ve Sosyal Güvenlik Bakanlığı bölge müdürlüklerine,",
+  "gerekce": "Eğitim tedbiri kararı 'ilgisine göre' MEB il müdürlüklerine veya ÇSGB bölge müdürlüklerine gider; görsel yalnız Millî Eğitim yazıyor ve ikinci muhatabı göstermiyor. Düşük önemli ama yanlış kapsamlı bir eşleme. Satır okunaklı, okunurluk sorunu yok."
+ },
+ {
+  "id": "r_yoncocuktedbir_ozet_ozet_0",
+  "okunan": "5-3-30 SÜRE; üç dişlide '5 SAAT', '3 SAAT', '30 SAAT'; çivi: 5-3-30 saati",
+  "karar": "DOGRU",
+  "kanun_alinti": "Acil korunma kararının alınması için Kurum tarafından çocuğun Kuruma geldiği tarihten itibaren en geç beş gün içinde çocuk hâkimine müracaat edilir. Hâkim tarafından, üç gün içinde talep hakkında karar verilir.",
+  "gerekce": "Kanunda süreler gündür (5 gün, 3 gün, en fazla 30 gün); görselde dişlilerde ve çivide 'SAAT' yazıyor. Birim yanlış."
+ },
+ {
+  "id": "r_yoncocuktedbir_ozet_ozet_1",
+  "okunan": "30 SAAT (sağdaki dişli, '30 SAAT')",
+  "karar": "DOGRU",
+  "kanun_alinti": "Acil korunma kararı en fazla otuz günlük süre ile sınırlı olmak üzere verilebilir.",
+  "gerekce": "Acil korunma kararı en fazla otuz gün; görselde 'SAAT' yazıyor, bu yanlış birim."
+ }
+]

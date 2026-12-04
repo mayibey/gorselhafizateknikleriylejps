@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p28_yonatesli_m8_1_0",
+  "okunan": "VALİ / mülki idare (4. panelde sarı ok vali simgesinden asaleten bilekliği takan kişiye iniyor, vekile kırmızı X)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu madde ve 9 uncu madde uyarınca taşıma ruhsatlarının verilmesinde kişinin görevinde asaleten bulunmuş olması şartı aranır.",
+  "gerekce": "Görselin hukuki içeriği doğru: hakim-savcı ve vali taşıma verilenlerdir, şart asaleten görevde bulunmaktır, vekil dışlanıyor. Okun yönü bir okuma tercihi; hüküm yanlış öğretmiyor."
+ },
+ {
+  "id": "p28_yonatesli_m8_2_0",
+  "okunan": "muhtar: 2972 SEÇİLMİŞ",
+  "karar": "DOGRU",
+  "kanun_alinti": "1 – Köy ve mahalle muhtarlarına (demirbaşa kayıtlı veya aldırılacak zati silahları için),",
+  "gerekce": "Muhtar için demirbaş yanında zati silah da var ve yer sınırı yazılmıyor; görselde muhtarın silahı da zincirle 'DEMİRBAŞ · GÖREV YERİNDE / MESKUN DIŞI' sınırına bağlanmış. Meskun dışı şartı hükümde yalnız enterkonnekte/telekom gibi gruplarda, bekçide ise 'görev yerinin dışına çıkarmamak' var."
+ },
+ {
+  "id": "p28_yonatesli_m8_3_0",
+  "okunan": "Vezne-tahsil ve özellik arzeden görevliye taşıma; seçilmişte 2972, hepsinde asaleten şartı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Birinci fıkranın (b) bendinin (1) numaralı alt bendi ile (e) bendinin (9) numaralı alt bendinde belirtilen görevliler için, 2972 sayılı Mahalli İdareler ile Mahalle Muhtarlıkları ve İhtiyar Heyetleri Seçimi Hakkında Kanun hükümlerine göre seçimle bu görevlere gelmiş olma şartı aranır.",
+  "gerekce": "Çivi cümlesi hükümle uyumlu (seçilmişte 2972, hepsinde asaleten). Sahnede '2972' yazısı olmaması ve kürsüyle bağın kurulmaması hata değil, anlatım eksikliği; hukuki yanlış yok."
+ },
+ {
+  "id": "p28_yonatesli_m9_2_0",
+  "okunan": "Arıcıda en az 100 kovan, işverende 50 işçi, şirkette 2 ortak.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "En az elli sigortalı işçi çalıştıran ve fiilen ve bizzat bu işle iştigal eden iş sahiplerine, şirket ise sorumlu ortaklardan en fazla iki kişiye",
+  "gerekce": "Sahnedeki etiketler 'en az 50 işçi' ve 'EN FAZLA 2 ortak' diyor, doğru. Alt cümlede 'en az/en fazla' kısaltılmış ama sahne tamamlıyor; 'sigortalı' ve 'sorumlu' ayrıntısı eksik fakat yanlış bilgi yok."
+ },
+ {
+  "id": "p28_yonatesli_m9_3_0",
+  "okunan": "çoğu işbaşında demirbaş. (yedi kişinin hepsinde İŞYERİ İŞBAŞI DEMİRBAŞ etiketi)",
+  "karar": "DOGRU",
+  "kanun_alinti": "o) ... eski eserlerin, anıtların korunmasıyla görevli, sigorta primleri ödenen bekçilere (işyerinde ve işbaşında demirbaşa kayıtlı silahlarını taşıyabilirler),",
+  "gerekce": "Hükümde 'işyerinde ve işbaşında demirbaş' şartı yalnız bekçi/veznedar/akaryakıt adına satış yapan gibi gruplarda var; depo/imalathane/tamirhane sahibi, müteahhit (j), sorumlu ortak, oda başkanı (t) için yok. Görselde yedisinin hepsine bu etiket asılmış, bu fazla genelleme."
+ },
+ {
+  "id": "p28_yonatesli_ozet_ozetxsayilar_0",
+  "okunan": "M. 28 (iki rozet: 2 ortak ve 50 işçi/100 kovan yanında)",
+  "karar": "DOGRU",
+  "kanun_alinti": "m) ... En az elli sigortalı işçi çalıştıran ... şirket ise sorumlu ortaklardan en fazla iki kişiye ... / ö) Meskun yerler dışında en az 100 adet fenni arılı kovan ile gezginci olarak bilfiil arıcılık yapan yetiştiricilere,",
+  "gerekce": "Kanun dosyasında 100 kovan, 50 işçi ve en fazla 2 ortak eşikleri Madde 9'da (m, ö, k bentleri); dosyada Madde 28 yok. Rozet yanlış madde numarası gösteriyor."
+ },
+ {
+  "id": "p28_yonatesli_ozet_ozetxsayilar_1",
+  "okunan": "M. 6136 (1 YIL HAPİS SINIRI yanında)",
+  "karar": "DOGRU",
+  "kanun_alinti": "c) Taksirli suçlar hariç bir yıldan fazla hapis cezasına mahkum olanlara.",
+  "gerekce": "6136 kanun numarasıdır (yönetmelik başlığında 'Dayandığı Kanun No: 6136'), madde numarası değil; hapis sınırı Madde 16(c) hükmüdür."
+ },
+ {
+  "id": "p28_yonatesli_ozet_ozetxsayilar_2",
+  "okunan": "M. 71 (6 AY YENİLEME dilimine bitişik rozet)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ruhsatlar verilirken ruhsatın geçerlilik süresi ve süre bitiminden itibaren en geç altı ay içinde ruhsatın yenilenmesi gerektiği kişiye tebliğ edilir.",
+  "gerekce": "6 ay yenileme süresi Madde 3 hükmü; Madde 71'de ise tamir yeri ruhsatı için 3 ay geçer. Rozet ile sayı eşleşmesi yanlış. (21 yaş için M.6 ve 5 yıl bekleme için M.6 da m.4/16 ile uyuşmuyor.)"
+ },
+ {
+  "id": "p28_yonatesli_ozet_ozetxsayilar_3",
+  "okunan": "3 AY TAMİR İZNİ (rozet M.70)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Geçerlilik süresi sona eren ruhsatın yenilenmesi için yapılacak yazılı tebligata rağmen idarece kabul edilebilir zorunlu bir mazereti bulunmadığı halde, en geç üç ay içinde müracaat etmeyenler, ruhsatları yenileninceye kadar valilikçe faaliyetten menedilirler.",
+  "gerekce": "3 ay, tamir yeri açma ruhsatının yenilenmesi için başvuru süresidir ve Madde 71'dedir; 'tamir izni süresi' denmesi yanıltıcı, M.70 rozeti de yanlış (m.70 tamir/tadilat izni)."
+ },
+ {
+  "id": "p28_yonatesli_ozet_ozetxsayilar_4",
+  "okunan": "5 yıl ruhsat, 6 ay yenileme, 21 yaş, 1 yıl hapis, 5 yıl bekleme, 100-50-2, 3 ay tamir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "c) Taksirli suçlar hariç bir yıldan fazla hapis cezasına mahkum olanlara.",
+  "gerekce": "Hüküm 'bir yıldan fazla' hapis; '1 yıl hapis' tam bir yıl için de engel gibi okunur. '100-50-2' en az/en az/en fazla ayrımını kaybediyor. 'AF YETMEZ' yalnız (e) bendi için (ikinci fıkra), diğerlerinde 5 yıl sonra işlem yapılabiliyor; ikisi yan yana tutarsız."
+ },
+ {
+  "id": "p28_yonatesli_ozet_tasimaxayirt_0",
+  "okunan": "Bulundurma dört duvar içinde, taşıma yanında; biten taşıma bulundurmaya düşer.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Süresi biten taşıma ruhsatı, yenisi verilinceye kadar bulundurma ruhsatı yerine geçerlidir.",
+  "gerekce": "Hüküm 'biten taşıma, yenisi verilinceye kadar bulundurma yerine geçer' der; 'bulundurmaya düşer' bunun yaygın kısaltması, görselde saat ve geri dönüş oku da süreyi gösteriyor. Esas olarak doğru."
+ },
+ {
+  "id": "p29_yonozelguv_m17_1_0",
+  "okunan": "5 yıl sonra ayrılan: muaf",
+  "karar": "DOGRU",
+  "kanun_alinti": "en az beş yıl fiilen bu görevlerde çalıştıktan sonra kendi istekleri ile görevlerinden ayrılmış olanlarda, özel güvenlik temel eğitim şartı ve Kanunun 10 uncu maddesinin birinci fıkrasının (b) bendinde belirtilen eğitim şartı aranmaz.",
+  "gerekce": "Muafiyet 'kendi isteğiyle' ayrılana tanınıyor; görseldeki '5 yıl sonra ayrılan: muaf' bu şartı düşürüyor, ihraç gibi ayrılanlar da muaf sanılabilir."
+ },
+ {
+  "id": "p29_yonozelguv_m22_1_0",
+  "okunan": "komisyon onaylar",
+  "karar": "DOGRU",
+  "kanun_alinti": "Özel güvenlik şirketlerince kullanılacak üniforma ve üniformayı tamamlayan unsurlar ile teçhizat Bakanlıkça onaylanır.",
+  "gerekce": "Komisyon onayı yalnız özel güvenlik birimleri için ('Komisyonun onayına sunulur'); şirket üniformasını Bakanlık onaylar. Görsel ayrım yapmadan 'komisyon onaylar' diyor."
+ },
+ {
+  "id": "p29_yonozelguv_m29_1_0",
+  "okunan": "25 → 30",
+  "karar": "DOGRU",
+  "kanun_alinti": "Fişek miktarı Komisyonun kararı ve valinin onayı ile görev yeri ve niteliğine göre arttırılabilir.",
+  "gerekce": "Madde 29 artış miktarını belirtmiyor; '30' uydurma bir rakam, 25→30 diye ezberletiyor."
+ },
+ {
+  "id": "p29_yonozelguv_m29_1_1",
+  "okunan": "eğitim fişeği sınırsız (ve ÇİVİLE'de 'eğitim fişeği sınır dışı')",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ateşli silah eğitiminde kullanılacak fişekler bu sınırlamaya tabi değildir.",
+  "gerekce": "Hüküm Madde 29'un kendisinde var: eğitim fişekleri 25 fişek sınırına tabi değil. 'Sınırsız/sınır dışı' bunun kısa anlatımı; iddia dosyada aramayı m.33'te yapıp yanılmış."
+ },
+ {
+  "id": "p29_yonozelguv_m30_1_0",
+  "okunan": "Altı ayda devretmezsen iki ayda ruhsat al; almazsan müsadere için adli makama.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Altı ay içinde devir gerçekleştirilmez ise, takip eden iki ay içerisinde silahın ait olduğu kişi veya kurum 6136 sayılı Kanuna göre ruhsat başvurusunda bulunmak zorundadır. Süresi içerisinde ruhsatlandırılmayan silahlar müsadere edilmek üzere adli makamlara intikal ettirilir.",
+  "gerekce": "Yükümlülük başvurudur ama müsadere 'süresi içerisinde ruhsatlandırılmayan' silaha bağlanıyor; çivideki 'ruhsat al; almazsan müsadere' bu ikinci cümleyle uyumlu, panel 2'de de 'ruhsat başvur' yazıyor."
+ },
+ {
+  "id": "p29_yonozelguv_m33_2_0",
+  "okunan": "silahlıya HER YIL 25 fişek",
+  "karar": "DOGRU",
+  "kanun_alinti": "Silahlı görev yapan özel güvenlik görevlilerine, istihdam edildikleri kurum/kuruluş veya şirket tarafından her yıl en az 25 fişek üzerinden hizmet içi eğitim atışı yaptırılır.",
+  "gerekce": "Hükümde 'en az 25 fişek' var; görsel etiketi ve çivi cümlesi 'en az'ı düşürüp 25'i kesin sayı gibi veriyor (başarıda 'en az 15' korunmuş, burada yok)."
+ },
+ {
+  "id": "p29_yonozelguv_m34_1_0",
+  "okunan": "SİLAT / SİLAH / VE ATIŞ (panel 3, kırmızı kitabın üzerinde)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Kırmızı kitap üzerinde 'SİLAT' diye anlamsız bir kelime ve ardından 'SİLAH VE ATIŞ' yazıyor; 'SİLAT' görsel üretim hatası, yazım/dizgi hatasıdır."
+ },
+ {
+  "id": "p29_yonozelguv_m34_1_1",
+  "okunan": "yenileme: 60 SAAT",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yenileme eğitimi (Ek ibare:RG-4/7/2025-32946) en az altmış ders saatinden oluşur. ... Bir ders saati kırk dakikadır",
+  "gerekce": "Hüküm 'en az 60 DERS saati' (1 ders saati 40 dk); görselde 'SAAT' ve 'en az' yok, 8 için de 'saat' yazıyor. 60 saat ezberi yanlış birime bağlıyor."
+ },
+ {
+  "id": "p29_yonozelguv_m36_1_0",
+  "okunan": "gözlemci/komisyon: VALİLİKÇE",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bakanlıkça belirlenen sayıda yazılı sınav gözlemcisi ve illerde yapılacak uygulamalı sınav komisyonlarında görevlendirilecek personel valilik tarafından belirlenir.",
+  "gerekce": "Gözlemci ve komisyon personelini valilik belirler; yalnız gözlemci SAYISI Bakanlıkça belirlenir. Görsel kişileri belirleme açısından doğru, iddia sayı ile kişiyi karıştırıyor."
+ }
+]

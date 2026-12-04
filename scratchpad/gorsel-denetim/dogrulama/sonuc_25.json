@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p1_disiplin_m8_3ax03_0",
+  "okunan": "Aracıyla öncelik koparmak maaştan keser. (sahnede ARACI yazılı dosya taşıyan sivil, jandarma onu öne itiyor)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Özlük hakları ile ilgili veya başka bir kişisel menfaat temini için başkalarını aracı koyup öncelik ve ayrıcalık talep etmek.",
+  "gerekce": "Madde başkasını aracı koyup öncelik istemeyi cezalandırır; sahnede jandarma başka birini ARACI diye öne sürüyor, 'kişisel menfaat' ve 'öncelik-ayrıcalık' kutuları da var. Çivi cümlesi kısa ama görsel öyle okutuyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax06_0",
+  "okunan": "TUTANAK VE RAPOR İŞLEMLERİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı tam okunuyor, hiçbir harf kesik ya da örtülü değil; tabelanın son satırı olması okunurluğu bozmuyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax08_0",
+  "okunan": "7068 DİSİPLİN · AYLIKTAN KESME — İL DIŞI VE ARAÇ KÖTÜYE",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazım doğru, harf hatası yok. (Not: başlık 'ARAÇ KÖTÜYE' diye yarım kalmış, 'kullanma' eksik; bu yazım değil anlatım eksiği.)"
+ },
+ {
+  "id": "p1_disiplin_m8_3ax08_1",
+  "okunan": "İzinsiz il dışı ve aracı özele kullanmak maaştan keser.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Emrinde çalışanları veya Devletin araç ve gereçlerini idarece kabul edilebilir bir mazereti olmaksızın özel işlerinde kullanmak.",
+  "gerekce": "Çivi cümlesindeki 'aracı özele kullanmak' bozuk Türkçe ve 'emrindeki çalışanlar' unsuru özetten düşmüş; kart a.8 ile a.9'u birleştiriyor. Paralardaki '1 1 1' ise süsleme, ayrı hata sayılmaz."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax09_0",
+  "okunan": "Kimlik kartını kaybetmek maaştan keser.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kendisine verilmiş olan personel kimlik kartını kabul edilebilir bir neden olmaksızın kaybetmek.",
+  "gerekce": "Görselde sol üstte ve sağ altta 'Kabul edilebilir geçerli neden olmadan kayıp disiplin suçudur' panoları var; koşul görselde veriliyor, yalnız kısa çivi cümlesinde yok."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax10_0",
+  "okunan": "SAHTE HASTALIK DİSİPLİN SUÇUDUR!",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bazı isteklerini yerine getirmek, kişisel bir menfaat sağlamak, görev veya sorumluluktan kaçmak gibi amaçlarla hastalığını abartmak veya olmadığı halde bir rahatsızlığı varmış gibi göstererek günlük mesainin bir kısmına katılmamayı alışkanlık haline getirmek.",
+  "gerekce": "Aynı görselde 'ALIŞKANLIK HALİ DİSİPLİN SUÇUDUR!', 'Mesai kaçırma alışkanlığı' ve alışkanlık ikonu var; alışkanlık unsuru görselde bulunuyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax10_1",
+  "okunan": "Hastalığı bahane edip mesai kaçırmak maaştan keser.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bazı isteklerini yerine getirmek, kişisel bir menfaat sağlamak, görev veya sorumluluktan kaçmak gibi amaçlarla hastalığını abartmak veya olmadığı halde bir rahatsızlığı varmış gibi göstererek günlük mesainin bir kısmına katılmamayı alışkanlık haline getirmek.",
+  "gerekce": "Çivi cümlesi alışkanlığı söylemiyor ama görselde alışkanlık iki panoda, kutuda ve tabelada vurgulu; hata değil kısaltma."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax12_0",
+  "okunan": "GÖR EV DİSİP LİNİ (kırmızı çatlak R ile E ve P ile L arasından geçiyor)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Bütün harfler var ve okunuyor; çatlak bilinçli tasarım efekti, 'GÖREV DİSİPLİNİ' rahat okunuyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3ax12_1",
+  "okunan": "Savsaklama selamlama protokol kusuru maaştan keser.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Görevdeyken, yetkili makamlar tarafından izin verilen durumlar haricinde görev veya hizmetle ilgisi olmayan işlerle uğraşmak.",
+  "gerekce": "Kanunda 'görev dışı iş' bendi (17) var, dört kutudan biri olarak görselde de yer alıyor ama çivi cümlesinde yok; cümle virgülsüz, telgraf gibi ve 'protokol kurallarına aykırı davranış' yerine dar 'protokol kusuru' diyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx01_0",
+  "okunan": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kendisi ile aynı rütbede çalışanlara, astlarına veya mesai arkadaşlarına karşı onur kırıcı söz söylemek, davranışta bulunmak veya söz, yazı ya da eylemle hakaret etmek.",
+  "gerekce": "b.1 bendinde böyle bir koşul yok; onur kırıcı söz/hakaret koşulsuz suç. Panel kanunda olmayan koşul ekliyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx02_0",
+  "okunan": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN KAYIP DİSİPLİN SUÇUDUR! (iki ayrı panoda)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Resmi belge veya göreve ilişkin evrakı kaybetmek.",
+  "gerekce": "Resmi belge/evrak kaybı bendinde koşul yok; koşul yalnız mühür/berat bendinde (b.6). Görsel her ikisine birden uyguluyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx03_0",
+  "okunan": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Önlem almamak veya tedbirli davranmamak yüzünden Devlet malı eşyanın hasar görmesine veya kaybolmasına neden olmak.",
+  "gerekce": "b.3 bendi 'önlem almamak veya tedbirli davranmamak yüzünden' der, 'kabul edilebilir neden' koşulu içermez; panel koşul ekliyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx04_0",
+  "okunan": "İzinli yer dışında oyun oynamak dört-on gün keser.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İzinli olduğu zamanlarda resmi kıyafetle, izinli olmadığı zamanlarda görevli olmaksızın resmi veya sivil kıyafetle, personelin girmesine veya oturup eğlenmesine izin verilen yerler dışındaki kahvehane, lokal, kulüp veya benzeri yerlerde oyun oynamak.",
+  "gerekce": "'İzinli yer dışı' kanundaki 'izin verilen yerler dışındaki' ifadesinin kısaltması; tatille karışma iddiası zayıf. Kıyafet/izin ayrıntısı eksik ama çivi için kabul edilebilir sadeleştirme."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx05_0",
+  "okunan": "İZİNLİ YER DIŞI (alt kutular: izinli yer dışı, oyun oynama, kahvehane/lokal/kulüp)",
+  "karar": "DOGRU",
+  "kanun_alinti": "İzinsiz veya kurumunca kabul edilebilir bir özrü olmaksızın yirmidört saatten fazla ve iki güne kadar (ikinci gün dahil) göreve gelmemek.",
+  "gerekce": "b.5 gelmeme süresiyle ilgili; görselin alt üç kutusu b.4 (yerde oyun) kartından kalma ve gelmemeyle ilgisiz, öğrenciyi yanıltır."
+ },
+ {
+  "id": "p1_disiplin_m8_3bx06_0",
+  "okunan": "2) tamamlanamazsa süresinde",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yükümlü bulunduğu devir ve teslim işlemlerini tamamlamadan ya da devir ve teslim işleri tamamlanamadığı takdirde ilgili mevzuatında belirtilen süre dolmadan görev yerinden ayrılmak.",
+  "gerekce": "Yazım doğru, harf hatası yok. (Not: 'süresinde' yerine 'süre dolmadan' demeliydi, anlam kayması var; ama bu yazım hatası değil.)"
+ },
+ {
+  "id": "p1_disiplin_m8_3cx03_0",
+  "okunan": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Amir ve üstlerine iletilmesi gereken olay, bilgi ve emirleri zamanında iletmemek.",
+  "gerekce": "c.3 bendinde 'kabul edilebilir neden' koşulu yok; yalnız 'zamanında iletmemek' der. Panel koşul ekliyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3cx03_1",
+  "okunan": "Olayı zamanında iletmemek en ağır kesmedir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Cümle eksiksiz okunuyor, yazısı kutuya çarpmıyor veya kesilmiyor; yan kutuya yakın ama okunurluk sorunu yok."
+ },
+ {
+  "id": "p1_disiplin_m8_3cx04_0",
+  "okunan": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Görev sırasında kişilere karşı onur kırıcı söz söylemek veya davranışta bulunmak.",
+  "gerekce": "c.4 bendinde 'kabul edilebilir geçerli neden' koşulu yok; görev sırasında kişiye onur kırıcı söz koşulsuz suç. Panel koşul ekliyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3cx04_1",
+  "okunan": "Görevde kişiye onur kırıcı söz en ağır kesmedir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Cümle bütün olarak okunuyor, kesik ya da örtülü değil; yanındaki '11-15 GÜN KESME' kutusuyla çakışmıyor."
+ },
+ {
+  "id": "p1_disiplin_m8_3cx05_0",
+  "okunan": "Soruşturmayı uzatmak eksik bırakmak en ağır kesmedir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Denetleme ve soruşturmaları uzatmak, denetleme raporları ve soruşturma raporlarını süresinde ilgili yerlere vermemek veya göndermemek ya da kabul edilebilir bir neden olmadan soruşturmayı eksik bırakmak.",
+  "gerekce": "Kanunda 'kabul edilebilir bir neden olmadan' koşulu yalnız soruşturmayı eksik bırakmaya bağlı; görselde bu koşul hiç yok, denetleme de geçmiyor ve çivi cümlesinden 'rapor vermeme' düşmüş. Öğrenci eksik bırakmanın her hâlde suç olduğunu sanır."
+ }
+]

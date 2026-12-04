@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_kabahatler_m40_1_1",
+  "okunan": "İDARİ PARA CEZASI VE YETKİSİ ZABITA (rozette: ZABITA YETKİLİ; makbuzda: YETKİLİ: ZABITA)",
+  "karar": "DOGRU",
+  "kanun_alinti": "bu görevli tarafından elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Kanun cezayı soran kamu görevlisine veriyor; görsel yetkiyi yalnız zabıtaya bağlıyor, jandarma/polis gibi diğer görevliler yok. Sınavda yanıltıcı daraltma."
+ },
+ {
+  "id": "r_kabahatler_m40_1_2",
+  "okunan": "KİŞİ GÖZALTINA ALINIR (öncesinde: KİMLİĞİ BELİRLENEMEZSE → CUMHURİYET SAVCISINA HABER VERİLİR)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu kişi, kimliği açık bir şekilde anlaşılıncaya kadar gözaltına alınır ve gerekirse tutuklanır.",
+  "gerekce": "Gözaltı görselde koşullu: 'kimliği belirlenemezse' oku ve savcıya haber adımı var. Süre ve 3. fıkra ayrıntısı özet kartta sadeleştirilmiş, yanlış bir hüküm yok."
+ },
+ {
+  "id": "r_kabahatler_m41_1_0",
+  "okunan": "İDARİ PARA CEZASI 564 TL (2026) (üç yerde: bilet, alt panel, çivi)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Evsel atık ve artıkları, bunların toplanmasına veya depolanmasına özgü yerler dışına atan kişiye, yirmi Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Aynı '(2026)' damgalı kartlarda 50 TL -> 1.764 TL (x35,28) iken 20 TL -> 564 TL (x28,2): oranlar tutarsız. 564 x ~1,25 = yaklaşık 708 olmalı; 564 büyük olasılıkla bir önceki yılın tutarı. Güncel tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_m41_1_1",
+  "okunan": "Çöpü yere atana 564 lira, içeride zabıta dışarıda kolluk keser.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu kabahatler dolayısıyla idarî para cezasına belediye sınırları içerisinde belediye zabıta görevlileri, belediye sınırları dışında kolluk görevlileri karar verir.",
+  "gerekce": "Kart m.41/1 (evsel atık) ve yetkiyi (7. fıkra) doğru veriyor; kartın başlığında evsel atık yazıyor. Diğer fıkraların yokluğu özet sadeleştirmesi. (564 tutarı ayrı bulguda ele alındı.)"
+ },
+ {
+  "id": "r_kabahatler_m42_1_0",
+  "okunan": "İzinsiz afişe 3.705 ila 115.021 lira, aynı afiş tek fiil.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "yüz Türk Lirasından üçbin Türk Lirasına kadar idarî para cezası verilir. Aynı içerikteki afiş ve ilânlar, tek fiil sayılır.",
+  "gerekce": "Kanunda 100-3.000 TL; görselde yıl damgalı katlar (x37,05 ve x38,34) ve oran farkı küçük tutarlarda yıllık yuvarlamayla açıklanabilir. Güncel tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_m42_1_1",
+  "okunan": "RIZA / İZİN YOK (KAMUYA AİT DUVAR / ALAN · RIZA / İZİN YOK · AFİŞ / İLAN ASMAK = KABAHAT)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Birinci fıkra hükmü, yetkili makamlardan alınan açık ve yazılı izne dayalı olarak asılan afiş ve ilânlar açısından uygulanmaz.",
+  "gerekce": "Görsel ana kuralı veriyor (rıza/izin olmadan asmak yasak). İzin süresi, toplatma ve masraf ayrıntıları özet kartta yok ama yanlış bir şey söylenmiyor."
+ },
+ {
+  "id": "r_kabahatler_m43_1_0",
+  "okunan": "SİLAHINI GİZLİ TAŞIMAN YASAK DEĞİLDİR. SORUN, GÖRÜNÜR TAŞIMADIR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yetkili makamlardan ruhsat almaksızın kanuna göre yasak olmayan silahları park, meydan, cadde veya sokaklarda görünür bir şekilde taşıyan kişiye, kolluk tarafından elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Madde yalnız görünür taşımaya idari para cezası koyuyor; 'gizli taşımak yasak değildir' hükmü maddede yok ve kartın kendi 'RUHSATSIZ' vurgusuyla çelişiyor. Sınavda yanlış öğretir."
+ },
+ {
+  "id": "r_kabahatler_m43_1_1",
+  "okunan": "6136 SAYILI KANUNDA YASAKLANMAYAN SİLAH",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yetkili makamlardan ruhsat almaksızın kanuna göre yasak olmayan silahları park, meydan, cadde veya sokaklarda görünür bir şekilde taşıyan kişiye",
+  "gerekce": "'Kanuna göre yasak olmayan' atfı silah mevzuatını (6136) kastediyor; görseldeki açıklama içerik olarak doğru. Gerekçe cümleleri (kamu düzeni vb.) hüküm değil açıklayıcı süs, yanlış değil."
+ },
+ {
+  "id": "r_kabahatler_m4_2_0",
+  "okunan": "fiil tanımı: yönetmelik dolabilir",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hangi fiillerin kabahat oluşturduğu, kanunda açıkça tanımlanabileceği gibi; kanunun kapsam ve koşulları bakımından belirlediği çerçeve hükmün içeriği, idarenin genel ve düzenleyici işlemleriyle de doldurulabilir.",
+  "gerekce": "Kural özünde doğru: fiil tanımı idare işlemiyle doldurulabilir, yaptırım türü/süre/miktar yalnız kanunla. 'Çerçeve hüküm' şartı kısaltılmış; yanlış hüküm değil."
+ },
+ {
+  "id": "r_kabahatler_m5_1_0",
+  "okunan": "Davranış anında işlenir, netice beklenmez, infaz derhaldir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ancak, kabahatler karşılığında öngörülen idarî yaptırımlara ilişkin kararların yerine getirilmesi bakımından derhal uygulama kuralı geçerlidir.",
+  "gerekce": "Kanun infaz bakımından derhal uygulama kuralını söylüyor; 'infaz derhaldir' bunun kısa ifadesi ve sınav cümlesiyle örtüşüyor. Anlam kayması iddiası zevk meselesi."
+ },
+ {
+  "id": "r_kabahatler_m5_1_1",
+  "okunan": "işlenme = davranış anı",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kabahat, failin icraî veya ihmali davranışı gerçekleştirdiği zaman işlenmiş sayılır. Neticenin oluştuğu zaman, bu bakımdan dikkate alınmaz.",
+  "gerekce": "Görsel 2. fıkrayı doğru veriyor; 1. fıkra (TCK zaman hükümleri) kartın başlığı 'Zaman: davranış anı' olduğu için konu dışı bırakılmış. Eksik ama yanlış değil."
+ },
+ {
+  "id": "r_kabahatler_m8_1_0",
+  "okunan": "YAPTIRIM HEPSİNİ BAĞLAR; DAYANAK İŞLEM GEÇERSİZ OLSA BİLE SORUMLULUK SÜRER",
+  "karar": "DOGRU",
+  "kanun_alinti": "tüzel kişi hakkında da idarî yaptırım uygulanabilir.",
+  "gerekce": "Kanun 'uygulanabilir' (zorunlu değil, imkân) diyor; görsel ve çivi 'bağlar/uzanır', panel 4'te 'UYGULANIR' diyerek otomatik ve kesin sorumluluk izlenimi veriyor. Sınavdaki 'uygulanabilir' ayrımı kayboluyor."
+ },
+ {
+  "id": "r_kabahatler_m8_1_1",
+  "okunan": "SORUMLULUK ZİNCİRİ: FAİL → İŞ SAHİBİ → TÜZEL KİŞİ (DE)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Gerçek kişiye ait bir işte çalışan kişinin bu faaliyeti çerçevesinde işlemiş bulunduğu kabahatten dolayı, iş sahibi kişi hakkında da idarî yaptırım uygulanabilir.",
+  "gerekce": "Kanunda iki ayrı yol var (organ/temsilci -> tüzel kişi, 1. fıkra; çalışan/temsilci -> iş sahibi/temsil edilen gerçek kişi, 2. fıkra). Tek sıralı 'fail -> iş sahibi -> tüzel kişi' zinciri bunları birleştiriyor; iş sahibinden tüzel kişiye geçiş kanunda yok."
+ },
+ {
+  "id": "r_kabahatler_m9_1_0",
+  "okunan": "YANLIŞLIKLA (taksir)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kabahatler, kanunda açıkça hüküm bulunmayan hallerde, hem kasten hem de taksirle işlenebilir.",
+  "gerekce": "'Yanlışlıkla' taksirin gündelik karşılığı olarak ezber kancası; kanunla çelişmiyor. 'İşlenir/işlenebilir' farkı çok ince, karar vermeyi etkilemiyor."
+ },
+ {
+  "id": "r_kabahatler_ozet_42ax1_0",
+  "okunan": "18.823 TL ((2026), 112 MEŞGUL: 1.882 TL)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "onbeşbin Türk Lirası idari para cezası verilir.",
+  "gerekce": "Kanunda 1.500 ve 15.000 TL; görseldeki 1.882 ve 18.823 aynı çarpanla (x1,2549) büyütülmüş, kart içinde tutarlı. Güncel tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_ozet_43ax1_0",
+  "okunan": "270.097 TL – 474.089.433 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "tüzel kişiye onbin Türk Lirasından elli milyon Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Kanunda 10.000 - 50.000.000 TL. Alt ve üst farklı çarpan (x27 / x9,5) görünüyor ama üst sınır 2020'de değişmiş olabileceğinden bu fark doğal olabilir. Güncel tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_ozet_43ax1_2",
+  "okunan": "ORGAN / TEMSİLCİNİN İŞLEDİĞİ BELİRLİ AĞIR SUÇLAR ŞİRKET YARARINA İŞLENİRSE...",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Daha ağır idarî para cezasını gerektiren bir kabahat oluşturmadığı hallerde, bir tüzel kişinin organ veya temsilcisi ya da organ veya temsilci olmamakla birlikte bu tüzel kişinin faaliyeti çerçevesinde görev üstlenen bir kişi tarafından;",
+  "gerekce": "Görsel 'organ/temsilci', 'belirli suçlar' ve 'şirket yararına' unsurlarını veriyor; suç listesi tek görsele sığmayan sayım. Özet sadeleştirmesi, yanlış değil."
+ },
+ {
+  "id": "r_kabahatler_ozet_43bx1_0",
+  "okunan": "İDARİ PARA CEZASI 22.194 – 111.263 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "bin Türk Lirasından beşbin Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Kanunda 1.000 - 5.000 TL; görseldeki alt/üst yaklaşık aynı katta (x22,19 / x22,25) ve tutarlı. Güncel tutar ayrıca doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_ozet_43bx1_1",
+  "okunan": "Sahte para tespit edildiğinde derhal kolluğa bildirir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "5237 sayılı Kanunun 278 inci maddesinde düzenlenen bildirim yükümlülüğü yerine getirilmediği takdirde",
+  "gerekce": "TCK 278 'yetkili makamlara' bildirimi söylüyor; kolluk yetkili makamlardan biri, ifade makul sadeleştirme. Kapsam ve koşul eksikleri özet kartta kabul edilebilir."
+ },
+ {
+  "id": "r_kabahatler_ozet_ozetxtutar_0",
+  "okunan": "Hafiften ağıra: çöp, standart, emir, kumar, asılsız ihbar, tüzel kişi.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "yirmi Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Kart bilerek 'her yıl aynı sıra, tutarlar değişir' diyor ve sırayı öğretiyor; tutar yazmaması tasarım tercihi, hata değil. Sıra kanun tutarlarıyla uyumlu."
+ }
+]

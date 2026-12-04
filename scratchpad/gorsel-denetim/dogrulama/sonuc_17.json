@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_trafik_m37_1_0",
+  "okunan": "Bisiklet on bir motorsuz on üç elektrikli on beş, belge yok yaş şart.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bisiklet kullananların 11, elektrikli bisiklet ve elektrikli skuter kullananların 15, motorsuz taşıtları kullananlar ile hayvan sürücülerinin 13 yaşını bitirmiş olmaları, bedensel ve ruhsal bakımdan sağlıklı bulunmaları zorunludur.",
+  "gerekce": "Yaşlar (11/13/15) kanunla birebir doğru; kartın başlığı yalnız yaş konusunu işliyor, sağlık şartının yazılmaması hata değil kapsam tercihi."
+ },
+ {
+  "id": "r_trafik_m3_1_0",
+  "okunan": "= görevde yasak üstü",
+  "karar": "DOGRU",
+  "kanun_alinti": "Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.",
+  "gerekce": "Tanımın şartı olan can ve mal güvenliğini tehlikeye sokmama görselde hiç yok; çivi cümlesi 'yasakların üstüne çıkmaktır' diyerek koşulsuz yetki gibi öğretiyor."
+ },
+ {
+  "id": "r_trafik_m3_1_1",
+  "okunan": "= sırada öncelik",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır.",
+  "gerekce": "'Sırada öncelik' kanundaki 'kullanmak sırasındaki öncelik hakkı' ifadesinin kısaltması; kuyruk sahnesi mecaz tercihi, hukuken yanlış değil."
+ },
+ {
+  "id": "r_trafik_m3_2_0",
+  "okunan": "DURAKLAMA = kısa süre",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır.",
+  "gerekce": "'Kısa süre' kanunda geçen unsurdur; amaç sahnede koli indiren sürücüyle gösteriliyor, yazının kısa tutulması hata değil."
+ },
+ {
+  "id": "r_trafik_m3_2_1",
+  "okunan": "Zorunluluk durma, kısa süre duraklama, geri kalanı park etmedir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Park etme: Araçların, durma ve duraklaması gereken haller dışında bırakılmasıdır.",
+  "gerekce": "'Geri kalanı park' kanundaki 'durma ve duraklama dışında bırakılma' tanımının doğru özeti; cümle telgraf üslubunda ama hukuki hata yok."
+ },
+ {
+  "id": "r_trafik_m3_3_0",
+  "okunan": "2,55 m (gabari kutusunda 2,55 m / 4,00 m / 16,50 m; dingil terazisinde 6500 kg)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında bu sayılar yok (yalnız gabari ve dingil ağırlığı tanımları var); sayılar yönetmelikten olabilir, güncel yönetmelikle ayrıca doğrulanmalı. Kanun dosyasında yok."
+ },
+ {
+  "id": "r_trafik_m3_3_1",
+  "okunan": "hafif römork 750 kg (üstte 'RÖMORK / YARI / HAFİF 750 kg', çivi: hafif römork 750 kg)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hafif römork: Azami yüklü ağırlığı 750 Kg'ı geçmeyen römork veya yarı römorkdur.",
+  "gerekce": "750 kg sayısı kanunla uyumlu; 'geçmeyen' ayrıntısı kısaltılmış, römork ve yarı römork etiketleri görselde var, çelişki yok."
+ },
+ {
+  "id": "r_trafik_m46_1_0",
+  "okunan": "trafik SAĞDAN akar (sağa dönük mavi ok)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Karayollarında trafik sağdan akar.",
+  "gerekce": "Yazı kanun cümlesinin aynısı; okun yönü araçların gidiş yönünü gösteriyor, yorum/zevk meselesi."
+ },
+ {
+  "id": "r_trafik_m46_1_1",
+  "okunan": "sol şerit geçiş için",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "d) Gidişe ayrılan en soldaki şeridi sürekli olarak işgal etmemek,",
+  "gerekce": "Kart (a) ve (d) bentlerini işliyor; sol şeridi geçiş için kullanma bu bentle uyumlu. (b), (c), (e) bentlerinin yazılmaması eksiklik ama hata değil."
+ },
+ {
+  "id": "r_trafik_m46_2_0",
+  "okunan": "EN SAĞDAKİ İKİ ŞERİTTEN DIŞINA ÇIKAMAZ. GEÇME/DÖNME DIŞINDA SOL ŞERİT YASAK!",
+  "karar": "DOGRU",
+  "kanun_alinti": "2) İkiden fazla şeridi bulunan yollarda geçme dışında sağdan ikinci şeridi kullanmamak, 3) İkiden fazla şeridi bulunan yollarda sola dönme dışında en sağdaki iki şerit dışındaki şerit/şeritleri kullanmamak,",
+  "gerekce": "Kanunda çok şeritli yolda geçme yalnız sağdan ikinci şeride, sola dönme ise daha soldaki şeritlere izin verir; görsel 'geçme/dönme'yi birleştirip ilk cümleyle çelişen, geçmeyle sol şeritlere girilebilirmiş izlenimi veriyor."
+ },
+ {
+  "id": "r_trafik_m46_2_2",
+  "okunan": "Otomobil-motosiklet-kamyonet-panelvan-minibüs-otobüs dışındaki araçlar geçme veya dönme dışında sol şeritleri kullanamaz, sağda kalır.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "1) İki şeridi bulunan yollarda geçme ve dönme dışında soldaki şeridi kullanmamak,",
+  "gerekce": "Özet cümle iki şeritli yol kuralıyla birebir uyuyor; çok şeritli ayrımı yok ama bu bir özet kısalığı. Panel yazısındaki asıl karışıklık ayrı öğede (r_trafik_m46_2_0) ele alındı."
+ },
+ {
+  "id": "r_trafik_m48_1_0",
+  "okunan": "alkol ilk → 6 AY, tekrar → 2 YIL / 5 YIL",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "ikinci defasında 50.000 Türk lirası idari para cezası verilir ve sürücü belgeleri iki yıl süreyle, üç veya üçten fazlasında ise, 150.000 Türk lirası idari para cezası verilir ve sürücü belgeleri her seferinde beşer yıl süreyle geri alınır.",
+  "gerekce": "6 ay / 2 yıl / 5'er yıl kanunla doğru; 0,50 ve 0,21 eşikleri aynı maddenin ayrı kartında (m48_2) işleniyor, bu kart yaptırım sırasını anlatıyor."
+ },
+ {
+  "id": "r_trafik_m48_2_0",
+  "okunan": "Hususi otomobilde 0,50 diğerlerinde 0,21, ölçüme direnen beş yıl kaybeder.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yapılan tespit sonucunda, 0.50 promilin üzerinde alkollü olarak araç kullandığı tespit edilen sürücüler hakkında,",
+  "gerekce": "Eşik değerleri (0,50 ve alt sınır 0,21) ve ölçüme direnmede beş yıl geri alma kanunla uyumlu; başlık 'eşikleri' dediği için 'üzeri' kelimesinin yazılmaması ve para cezasının yer almaması hata değil."
+ },
+ {
+  "id": "r_trafik_m50_1_0",
+  "okunan": "çift yönlü 90 km/s (çivi: Çift yönlü doksan bölünmüş yüz on otoyol yüz yirmi; İçişleri otomobiller için yirmi artırabilir.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "şehirlerarası çift yönlü karayollarında 90 km/s, bölünmüş yollarda 110 km/s, otoyollarda 120 km/s hızı geçmemek üzere yönetmelikte belirlenir.",
+  "gerekce": "Kanundaki 90 sınırı 'şehirlerarası' çift yönlü yollar içindir; görselde bu nitelik hiçbir yerde yok, genel 'çift yönlü 90' olarak öğretiliyor."
+ },
+ {
+  "id": "r_trafik_m51_1_0",
+  "okunan": "en üst 3 dilim: 30/60/90 GÜN",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) (7) numaralı alt bendinin ihlali halinde her seferinde 30 gün, b) (8) numaralı alt bendinin ihlali halinde her seferinde 60 gün, c) (9) numaralı alt bendinin ihlali halinde ise her seferinde 90 gün,",
+  "gerekce": "30/60/90 gün hem yerleşim içi hem dışı için kanunla birebir doğru; aşım miktarlarının yazılmaması kart kapsamı tercihi, hata değil."
+ },
+ {
+  "id": "r_trafik_m57_1_0",
+  "okunan": "GEÇİŞ ÜSTÜNLÜĞÜ OLAN ARAÇ HERKES ONA YOL VERİR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Trafik zabıtası veya trafik işaret levhası veya ışıklı trafik işaret cihazları bulunmayan kavşaklarda; 1. Bütün sürücüler geçiş üstünlüğüne sahip olan araçlara,",
+  "gerekce": "Kart tüm yol verme sıralamasını kavşak türü ayrımı olmadan öğretiyor; kanunda bu sıra (b) bendinde zabıtasız, levhasız, ışıksız kavşak için, soldaki-sağdan gelen kuralı ise (c) bendinde kollar işaretle farklı belirlenmemişse geçerli. Şartlar görselde yok."
+ },
+ {
+  "id": "r_trafik_m57_1_1",
+  "okunan": "SONRA SOLDAKi SAĞDAN GELENE (alt şeritte 'SOLDAKi' küçük noktalı i ile)",
+  "karar": "DOGRU",
+  "kanun_alinti": "2. Motorlu araçlardan soldaki sağdan gelen araca,",
+  "gerekce": "Görselde 'SOLDAKi' büyük harflerin arasında küçük noktalı i ile dizilmiş, doğrusu SOLDAKİ; dizgi hatası gerçek. (Sıralama iddiası ayrıca tartışmalı, karar yazım hatasına dayanıyor.)"
+ },
+ {
+  "id": "r_trafik_m5_1_0",
+  "okunan": "Tescil belge denetim ve kaza tutanağının tek çatısı İçişleri'dir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Trafik zabıtasının görevli olmadığı veya bulunmadığı karayollarında meydana gelen kazalarda trafik kaza tespit tutanağı mahalli genel zabıtaca düzenlenir ve bir örneği o yerin trafik zabıtasına gönderilir.",
+  "gerekce": "Kanun m.5 İçişleri'nin görevlerini sayıyor ama 'tek' demiyor; m.4(b) diğer kuruluş ve belediyeleri de yetkili kılıyor ve kaza tutanağını bazı hâllerde mahalli genel zabıta düzenliyor. 'Tek çatı' kesinlik katıyor."
+ },
+ {
+  "id": "r_trafik_m5_1_1",
+  "okunan": "Tescil belge denetim ve kaza tutanağının tek çatısı İçişleri'dir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "h) Ülke çapında taşıtların ve sürücülerin sicillerini tutmak, bunlara ilişkin teknik ve hukuki değişiklikleri işlemek, işlettirmek, istatistiksel bilgileri toplamak ve değerlendirmek.",
+  "gerekce": "Sicil, istatistik gibi bentlerin görselde olmaması eksiklik ama yazılanlar yanlış değil; kart dört ana görevi seçmiş."
+ },
+ {
+  "id": "r_trafik_m66_1_0",
+  "okunan": "BİSİKLET 1 EL (ELEKTRİKLİ SKUTER 2 EL, MOTORLU BİSİKLET 2 EL, MOTOSİKLET DEVAMLI 2 EL)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "b) Bisiklet sürenlerin en az bir elleri, elektrikli skuter ve motorlu bisiklet sürenlerin manevra için işaret verme hali dışında iki elleri ve motosiklet sürenlerin devamlı iki eller ile taşıtlarını sürmeleri ve yönetmelikte belirtilen güvenlik şartlarına uymaları zorunludur.",
+  "gerekce": "1/2/2/devamlı 2 dağılımı kanunla doğru; 'en az' ve manevra istisnası kısaltılmış, bisiklette el kaldıran sürücü sahnesi bunu da gösteriyor; çelişki yok."
+ }
+]

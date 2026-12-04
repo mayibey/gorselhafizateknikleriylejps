@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p29_yonozelguv_m43_46x1_0",
+  "okunan": "Denetim her zaman jandarma ve emniyet; eksiklik 7 gün; ceza ilçede kaymakam, ilde vali. (panellerde '7 GÜN', 'eksiklik/savunma: 7 GÜN')",
+  "karar": "DOGRU",
+  "kanun_alinti": "eksiklikleri gidermesi için eksikliğin niteliğine göre asgari yedi gün süre verilir.",
+  "gerekce": "Madde 45 ve 46 'asgari/en az yedi gün' diyor; görselde ve çivide 'en az' yok, 7 gün sabit süre gibi öğretiliyor."
+ },
+ {
+  "id": "p29_yonozelguv_ozet_ozet_0",
+  "okunan": "Karar komisyon izin vali; süreler 10 iş günü-15-30 gün 6+2 ay 5 yıl; eğitim 120/60, fişek 25/5.",
+  "karar": "DOGRU",
+  "kanun_alinti": "personelin göreve başladığı tarihten itibaren on beş gün içinde",
+  "gerekce": "Sayılar mehazda var ama çivi sayı yığını; hangi süre neyin (sigorta 15 gün, güvenlik planı 30 gün, silah devri 6+2 ay vb.) görselde hiçbir yerde yazılı değil, öğretici değil."
+ },
+ {
+  "id": "p29_yonozelguv_ozet_ozmaddexayirt_0",
+  "okunan": "Komisyon karar verir vali izin verir; 120/20 temel, 60/8 yenileme; 25 eğitim, 5 sınav fişeği.",
+  "karar": "DOGRU",
+  "kanun_alinti": "hizmetin başladığı tarihten itibaren en geç otuz gün içinde hazırlayarak",
+  "gerekce": "Orta sütunda 10 iş günü/15 gün/30 gün, 6+2 ay, 5 yıl oklarla zincir gibi dizilmiş ama birbirinden ilgisiz süreler (sigorta, plan, silah devri, kimlik); hiçbiri etiketsiz. Ayırt kartı için eşleştirme eksik."
+ },
+ {
+  "id": "p3_disiplin_m8_6x09_0",
+  "okunan": "SUÇU İZLEMEME",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Görev sırasında yardım isteyen güvenlik görevlilerine haklı bir neden yokken yardımdan kaçınmak veya bildiği ya da gördüğü bir suçun izlenmesi ve suçlunun yakalanması için gerekli girişimde bulunmamak.",
+  "gerekce": "Etiket mehazın kendi sözcüğünü ('izlenmesi') kullanıyor ve 'bildiği ya da gördüğü suç' ifadesi zaten görmezden gelmeyi kapsıyor; zevk/üslup meselesi, hata değil."
+ },
+ {
+  "id": "p3_disiplin_m8_6x11_0",
+  "okunan": "Görevde veya üniformayla alkol kapı dışarı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Resmi kıyafetle umuma açık yerlerde alkollü içki içmek veya resmi kıyafetli olarak gizlenemeyecek derecede sarhoş görünmek.",
+  "gerekce": "Çivi 'üniformayla alkol' diye genelliyor; hüküm yalnız resmi kıyafetle umuma açık yerde içki/sarhoş görünmedir ve 'göreve sarhoş gelme' ayağı çivide yok (görselin içinde var)."
+ },
+ {
+  "id": "p3_disiplin_m8_6x15_0",
+  "okunan": "Yasak kazanç ve kaynaksız servet kapı dışarı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Geliri ile uygun sayılmayacak biçimde yaşadığı ve aşırı harcamada bulunduğu kanıtlanmış olmak ve bunun haklı kaynağını gösterememek.",
+  "gerekce": "Mehaz 'servet' değil gelirle uyumsuz yaşam ve aşırı harcamadan söz ediyor; çivideki 'kaynaksız servet' farklı bir kavram (görseldeki etiket 'kaynaksız aşırı harcama' doğru)."
+ },
+ {
+  "id": "p3_disiplin_m8_6x15_1",
+  "okunan": "İÇKİ/KUMAR/ MENFAAT DÜŞKÜNÜ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Görevine, sosyal ve aile yaşantısına zarar verecek derecede menfaatine, içkiye, kumara ve benzeri kötü alışkanlıklara düşkün olmak.",
+  "gerekce": "Etikette 'DÜŞKÜNÜ' yazıyor, başlık 'MADDİ DÜŞKÜNLÜK'; iddianın 'düşkünlük yok' kısmı yanlış. 'Zarar verecek derecede' şartı yok ama bu ayrıntı etiket düzeyinde zorunlu eksik sayılmaz."
+ },
+ {
+  "id": "p3_disiplin_m8_6x17_0",
+  "okunan": "İZİNSİZ DERNEK/VAKIF (alt: 'Yasak sendika-dernek-vakıf bağı kapı dışarı.')",
+  "karar": "DOGRU",
+  "kanun_alinti": "Dernek kurmak ya da spor dernekleri dışındaki derneklere üye olmak. / Vakıf kurmak veya Bakanlıkça belirlenmiş vakıflardan başka vakıfların organlarında görev almak.",
+  "gerekce": "Mehaz izne bağlamıyor; dernek kurmak/üye olmak ve vakıf kurmak doğrudan yasak. 'İZİNSİZ' sözcüğü izinle serbest izlenimi veriyor."
+ },
+ {
+  "id": "p3_disiplin_m8_6x18_0",
+  "okunan": "İletişimi sabote etmek veya amiri yaymak kapı dışarı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde yazı 'amiri yaymak' diye okunuyor; 'yaymak' yanlış sözcük, doğrusu 'yermek' (amir hakkında olumsuz eleştiri). Cümle anlamsız."
+ },
+ {
+  "id": "p3_disiplin_m8_6x22_0",
+  "okunan": "Gayri tabii fiil ve fuhuş aracılığı kapı dışarı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Fuhşa teşvik eden, bunun yolunu kolaylaştıran ya da fuhuş için aracılık eden veya yer temin eden kişilerle bilerek ilişki kurmak.",
+  "gerekce": "Hüküm fuhuş aracılığı yapmayı değil, aracılık edenlerle bilerek ilişki kurmayı sayıyor; çivi ve ortadaki kapı fiili yanlış tanımlıyor (alt etiket ve ikon doğru)."
+ },
+ {
+  "id": "p30_ililaresi_m11_2_0",
+  "okunan": "Vali en çok 15 gün giriş-çıkışı, dolaşmayı, aracı ve silahı kısıtlayabilir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak veya kesintiye uğratacak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde on beş günü geçmemek üzere ildeki belirli yerlere girişi ve çıkışı kamu düzeni ya da kamu güvenliğini bozabileceği şüphesi bulunan kişiler için sınırlayabilir;",
+  "gerekce": "Yetkinin şartı (ciddi bozulma belirtisi) ve giriş-çıkışın yalnız belirli yerler/şüpheli kişiler için olduğu hiçbir yerde yok; genel yasak gibi öğretiyor. Silah için mehaz 'yasaklayabilir' diyor, çivi 'kısıtlayabilir'."
+ },
+ {
+  "id": "p30_ililaresi_m11_6_0",
+  "okunan": "sınır ötesi / kaçan kişi takibinde",
+  "karar": "DOGRU",
+  "kanun_alinti": "mahdut hedefli sınır ötesi harekat planlayıp icra edebilir.",
+  "gerekce": "Sınır ötesi harekât D fıkrasında; J fıkrasında yalnız kaçan kişilerin izlenirken konuta girilmesi var. Görsel başlığı M.11/J iken kutuda iki fıkra karışmış."
+ },
+ {
+  "id": "p30_ililaresi_m11_6_1",
+  "okunan": "Kolluğu aşan terörde İçişleri teklif eder, CB kararıyla TSK görevlendirilir, komuta en kıdemli komutanda.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Askeri birliklerin belirli görevleri genel kolluk kuvvetleriyle birlikte yapması hâlinde komuta, sevk ve idare askeri birliklerin en kıdemli komutanı tarafından üstlenilir.",
+  "gerekce": "En kıdemli komutanın komuta alması 'belirli görevleri kolluk ile birlikte yapması hâlinde' şartına bağlı; çivi ve 'komuta = en kıdemli askeri komutan' etiketi bu şartı vermeden genel kural gibi yazıyor."
+ },
+ {
+  "id": "p30_ililaresi_m18_1_0",
+  "okunan": "Vali; muavin, kaymakam, şube başkanı ve kolluk amirinin birinci derece sicil amiridir. (sağ altta küçük etiket: 'muhakemat müdürü')",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Valiler, vali muavini ile kaymakamların, il idare şube başkanlarının ve il ve bölge muhakemat müdürlerinin, genel ve özel kolluk amirlerinin birinci derecede, diğer memurların ikinci derecede sicil amiridirler.",
+  "gerekce": "Muhakemat müdürü görselde etiket olarak var (kolluk amiri kartında ve alt şeritte); yalnız çivi cümlesi kısa. Yanlış bilgi yok, kısaltma düzeyinde."
+ },
+ {
+  "id": "p30_ililaresi_m2_1_0",
+  "okunan": "İl ve ilçe kanunla, bucak ve sınır CB onayıyla, köy işleri İçişleriyle kurulur.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "C) Yeniden köy kurulması veya yerinin değiştirilmesi Bayındırlık ve Sağlık ve Sosyal Yardım Bakanlıklarının mütalaası alınmak suretiyle;",
+  "gerekce": "Görseldeki etiket doğru (köy adı, birleştirme → İçişleri, Ç bendi). Ama çivideki 'köy işleri ... kurulur' gevşek: köy kurulması C bendine göre Bayındırlık/Sağlık mütalaasıyla; kesin yanlış mı yoksa kısaltma mı belirsiz."
+ },
+ {
+  "id": "p30_ililaresi_m31_1_0",
+  "okunan": "İZİN: 8 GÜN / 1 AY",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kaymakam, ilçe idare şube başkanlarına acele hallerde (8 güne kadar) ve tayini kendisine ait memurlara, Memurlar Kanunundaki yıllık izin, süresine mahsup edilmek üzere bir aya kadar izin verebilir.",
+  "gerekce": "Mehazda 8 güne kadar (şube başkanı, acele hâl) ve bir aya kadar (tayini kaymakama ait memur) ayrımı var; görselde kime hangi süre ve 'kadar' yok, çivi cümlesinde izin hiç geçmiyor."
+ },
+ {
+  "id": "p30_ililaresi_m8_1_0",
+  "okunan": "LİSE/ORTAOKUL MÜDÜR-ÖĞRETMEN",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: mehaz dosyasında 8. madde bulunmuyor (Madde 4'ten 9'a atlıyor) ve nakil/öğretmen/mütehassıs hekim ifadesi geçmiyor; doğrulanamadı."
+ },
+ {
+  "id": "p30_ililaresi_ozet_ekx01x1_0",
+  "okunan": "UYARMA / KINAMA (KEŞİN, SİCİLE GEÇER)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde 'KEŞİN' yazıyor; doğrusu 'KESİN'. Büyütülmüş kesitte Ş açıkça okunuyor, yazım hatası."
+ },
+ {
+  "id": "p30_ililaresi_ozet_ekx01x1_1",
+  "okunan": "Sınır kapısı, liman ve havaalanında vali yetkili; mülki idare amiri görevlendirir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "İçişleri Bakanlığının uygun göreceği bu yerlerde vali tarafından mülki idare amiri görevlendirilir.",
+  "gerekce": "Mehaz: vali mülki idare amirini görevlendirir. Çivi cümlesi 'mülki idare amiri görevlendirir' diyerek özneyi ters okutuyor; İçişleri'nin uygun göreceği yerler şartı da yok."
+ },
+ {
+  "id": "p30_ililaresi_ozet_ekx01x1_2",
+  "okunan": "MÜLKİ İDARE AMİRİ GÜNLÜK KOORDİNASYONU ÜSTLENİR; VALİNİN GÖZETİMİ SÜRER.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Vali, yetkilerinin tamamını veya bir kısmını görevlendirdiği mülki idare amirine devredebilir.",
+  "gerekce": "Ek m.1'de 'günlük koordinasyon' ve 'valinin gözetimi sürer' ifadeleri yok; yalnız yetki devri ve kuruluşların amire karşı sorumluluğu var. Eklenmiş yorum."
+ }
+]

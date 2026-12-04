@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_kabahatler_m28_10_0",
+  "okunan": "On beş bin liraya kadar verilen kararlar kesindir.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Onbeşbin Türk Lirası dahil idarî para cezalarına karşı başvuru üzerine verilen kararlar kesindir.",
+  "gerekce": "Görselde 'idari para cezası' sözü hiç geçmiyor, yalnız 'tutara kadar verilen kararlar' deniyor; bu bir eksiklik ama yanlış hüküm değil, 15.000 TL ve kesinlik doğru. Ders niteliğinde eksik kalıyor, kesin hata saymadım."
+ },
+ {
+  "id": "r_kabahatler_m28_3_0",
+  "okunan": "1. DİLEKÇE KURUMA TEBLİĞ EDİLİR.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) Başvurunun usulden kabulü halinde mahkeme dilekçenin bir örneğini ilgili kamu kurum ve kuruluşuna tebliğ eder.",
+  "gerekce": "Metin edilgen ('tebliğ edilir') ve kanuna uygun; kart m.28(3)'ün 15 günlük cevap süresini anlatıyor, usulden kabul adımı başka fıkrada. Sahnedeki elden verme resmi zevk/anlatım meselesi."
+ },
+ {
+  "id": "r_kabahatler_m29_1_0",
+  "okunan": "ÜST MERCİ (İSTİNAF MAHKEMESİ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Mahkemenin verdiği son karara karşı, Ceza Muhakemesi Kanununa göre itiraz edilebilir.",
+  "gerekce": "Kanun merci adı vermeyip CMK'ya yolluyor; 'İstinaf Mahkemesi' yazısı mehazda yok. Sulh ceza kararına itirazı CMK m.268 gereği numara olarak izleyen sulh ceza hâkimliği inceler (bu hüküm 5326 dosyasında yok, CMK bilgisine dayanıyor); istinaf yazısı yanlış merci öğretiyor."
+ },
+ {
+  "id": "r_kabahatler_m29_1_1",
+  "okunan": "KARAR VERİLİR (TARİH BİLDİRİLMEZ)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) İtirazla ilgili karar, dosya üzerinden inceleme yapılarak verilir.",
+  "gerekce": "Dosya üzerinden inceleme = duruşma yok, dolayısıyla duruşma tarihi verilmez; kanuna aykırı bir şey söylenmiyor, makul çıkarım."
+ },
+ {
+  "id": "r_kabahatler_m30_1_0",
+  "okunan": "BİR DAHA BAŞVURAMAZ.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Vazgeçme halinde bir daha aynı konuda başvuruda bulunulamaz.",
+  "gerekce": "Kanunda yasak 'aynı konuda' başvuruyla sınırlı; görselde bu sınır yok, 'bir daha başvuramaz' genel yasak gibi okunuyor (hem kırmızı mühür hem alt metin). Sınavda yanıltıcı."
+ },
+ {
+  "id": "r_kabahatler_m32_1_0",
+  "okunan": "3.705 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Yetkili makamlar tarafından adlî işlemler nedeniyle ya da kamu güvenliği, kamu düzeni veya genel sağlığın korunması amacıyla, hukuka uygun olarak verilen emre aykırı hareket eden kişiye yüz Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 100 TL; 3.705 TL yılı damgalı yeniden değerlemeli tutar olabilir, ama bu sitede doğrulanamadı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m32_1_1",
+  "okunan": "GENELDE MÜLKİ AMİR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu cezaya emri veren makam tarafından karar verilir.",
+  "gerekce": "Kanun yalnız 'emri veren makam' diyor; adli işlem, kamu güvenliği vb. çeşitli makamlar emir verebilir. 'Genelde mülki amir' kanunda yok, kartın kendi eklemesi; sınavda yanlış genelleme öğretir."
+ },
+ {
+  "id": "r_kabahatler_m33_1_0",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL. Küçük taban tutarlarda yıllık yuvarlama etkisiyle katsayı taban tutara göre değişir (50 TL x35,3; 1.000 TL x38,2 gibi), tutarsızlık sayılmaz. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m34_1_0",
+  "okunan": "11.604 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kumar oynayan kişiye, bin Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 1.000 TL (2019'da 100'den çıkarıldı); 2020 sonrası yeniden değerleme oranlarıyla 11.604 TL makul, ancak resmi tabloyla doğrulanmadı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m35_1_0",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Sarhoş olarak başkalarının huzur ve sükununu bozacak şekilde davranışlarda bulunan kişiye, kolluk görevlileri tarafından elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; 1.764 TL, aynı 50 TL tabanlı diğer kartlarla (m.33, 37, 38, 39, 40) tutarlı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m36_1_0",
+  "okunan": "38.246 – 191.867 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "bin Türk Lirasından beşbin Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 1.000-5.000 TL. Alt/üst oranı tam 5 değil (5,02) ve katsayı taban tutara göre artıyor (50 TL x35,3; 100 TL x37,1; 500 TL x38,0; 1.000 TL x38,2; 5.000 TL x38,4); bu düzgün artış yıllık yuvarlamanın etkisine benziyor, bariz tutarsızlık değil. Resmi tabloyla doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_m36_1_1",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Başkalarının huzur ve sükununu bozacak şekilde gürültüye neden olan kişiye, elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; 1.764 TL diğer 50 TL'lik kartlarla tutarlı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m37_1_0",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Mal veya hizmet satmak için başkalarını rahatsız eden kişi, elli Türk Lirası idarî para cezası ile cezalandırılır.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; kart içinde tutar her yerde aynı (1.764). Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m38_1_0",
+  "okunan": "3.705 – 18.991 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "yüz Türk Lirasından beşyüz Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 100-500 TL. Alt/üst oranı 5,13; ancak katsayılar taban tutarla düzgün artıyor (x35,3 / x37,1 / x38,0), yuvarlama etkisiyle açıklanabilir, kesin hata değil. Resmi tabloyla doğrulanmalı."
+ },
+ {
+  "id": "r_kabahatler_m38_1_1",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "belediye zabıta görevlileri tarafından elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; 1.764 TL tutarlı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m39_1_0",
+  "okunan": "Toplu taşıma aracında cezayı kolluk keser.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kabahatin özel hukuk kişileri tarafından işletilen toplu taşıma araçlarında işlenmesi halinde bu ceza ilk başvurulan kolluk birim yetkilileri tarafından verilir. Kamuya ait toplu taşıma araçlarında işlenmesi halinde idarî para cezası verme yetkisi bakımından birinci fıkra hükmü uygulanır.",
+  "gerekce": "Kolluk yetkisi yalnız özel hukuk kişilerinin işlettiği araçlar için; kamuya ait araçta yetkili, idari birim amirinin yetkili kıldığı kamu görevlisi. Kart 'toplu taşımada kolluk' diye genelliyor, ayrım yok; sınavda yanlış öğretir."
+ },
+ {
+  "id": "r_kabahatler_m39_1_1",
+  "okunan": "KAPALI ALAN: KAMU BİNASI VEYA TOPLU TAŞIMA ARACI",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(2) Toplu taşıma araçlarında tütün mamulü tüketen kişiye, elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Kanunda 'kapalı alan' ölçütü yalnız kamu binası (1. fıkra) ve özel hukuk binaları (3. fıkra) için; toplu taşımada yok, ama araç zaten kapalı sayılır, pratikte zarar vermeyen sadeleştirme. Tütün için ayrılmış alan istisnası ve 3. fıkra kartta yok; eksiklik mi sadeleştirme mi kesin değil."
+ },
+ {
+  "id": "r_kabahatler_m39_1_2",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; 1.764 TL tutarlı. Kartta tutar yıl damgalı (2026) ve yeniden değerleme sonucu; kanundaki ilk tutardan farklı olması tek başına hata değil."
+ },
+ {
+  "id": "r_kabahatler_m3_1_0",
+  "okunan": "Genel hükümler tüm idari para ve mülkiyet fiillerine uygulanır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "b) Diğer genel hükümleri, idarî para cezası veya mülkiyetin kamuya geçirilmesi yaptırımını gerektiren bütün fiiller hakkında,",
+  "gerekce": "Satır (b) bendini doğru veriyor; (a) bendi sahnede 'kanun yolu: aksine hüküm yoksa' diye ayrıca yer alıyor. Eksik anlatım ama yanlış değil."
+ },
+ {
+  "id": "r_kabahatler_m40_1_0",
+  "okunan": "1.764 TL (2026)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınan veya gerçeğe aykırı beyanda bulunan kişiye, bu görevli tarafından elli Türk Lirası idarî para cezası verilir.",
+  "gerekce": "Güncel tutar ayrıca doğrulanmalı. Kanunda 50 TL; m.41'deki 20 TL'nin 564 TL olması tutarsızlık değil, küçük taban tutarda yuvarlama etkisi daha büyük (katsayı tabanla artıyor). Not: kanun yetkiliyi 'bu görevli' diye genel bırakıyor, kart 'zabıta' yazıyor (iddia konusu değil)."
+ }
+]

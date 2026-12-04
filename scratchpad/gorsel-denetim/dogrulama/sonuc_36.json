@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p30_ililaresi_ozet_ekx01x1_3",
+  "okunan": "AMİR YETKİLERİ: ARAMA (ÜST / ARAÇ / EŞYA) | UYARMA / KINAMA (KEŞİN, SİCİLE GEÇER)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "genel güvenlik ve kamu düzeni bakımından gerekli gördüğü hallerde, sivil hava meydanlarında, limanlarda ve sınır kapılarında, binaları, uçakları, gemileri ve her türlü deniz ve kara taşıtlarını, giren çıkan yolcular ile buralarda görevli kamu kuruluşları ve özel kuruluşlar personelinin üstlerini, araçlarını ve eşyalarını aratabilir. Aramanın kimler tarafından yapılacağı kaydını da taşıyan arama emri yazılı olarak verilir.",
+  "gerekce": "Görsel arama yetkisini ve kapsamını (üst/araç/eşya) kanuna uygun gösteriyor; şart ve yazılı emir kartta yok ama yanlış hüküm de yok, özet sadeleştirmesi. Sınırsız arama dediği görselde yazmıyor."
+ },
+ {
+  "id": "p30_ililaresi_ozet_ekx01x1_4",
+  "okunan": "MAN (panel 2'de LİMAN tabelasının başı vali figürüyle örtülmüş; panel 3'te SİVİL HAVA... da kesik)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada tabela yalnız 'MAN' okunuyor, 'Lİ' figürün başı altında kalmış; panel 3'te de 'SİV/HAVA' kesik. Gemi simgesi bağlamı veriyor ama yazı gerçekten kesik, hafif okunurluk kusuru."
+ },
+ {
+  "id": "p30_ililaresi_ozet_ozetxdisiplinxayirt_1",
+  "okunan": "VALİ (m.13) UYARMA KINAMA AYLIKTAN KESME 5 GÜNE KADAR; KAYMAKAM UYARMA KINAMA; BUCAK MÜDÜRÜ UYARMA; SAVUNMA ALINIR · RE'SEN KESİN · SİCİLE GEÇER",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kaymakamlarca re'sen verilen cezalar kesindir.",
+  "gerekce": "Kanun dosyasında vali için m.13 ve aylıktan kesme/5 gün hükmü yok (dosya yalnız m.2,4,9,11,18,27,31,32,42,43,57,58 ve ek m.1 içeriyor). Kaymakam uyarma+kınama (m.31/I) ve bucak müdürü uyarma (m.42/E) dosyada doğrulandı; vali kısmı güncel metinden ayrıca doğrulanmalı."
+ },
+ {
+  "id": "p31_toplantigosteri_m12_1_0",
+  "okunan": "SORUMLULLUK",
+  "karar": "DOGRU",
+  "kanun_alinti": "Düzenleme kurulunun sorumluluğu, topluluk toplantı yerinden tamamen dağılıncaya kadar sürer,",
+  "gerekce": "Kırpmada altın şeritte 'SORUMLULLUK' (çift L) yazıyor; doğrusu SORUMLULUK. Gerçek yazım hatası."
+ },
+ {
+  "id": "p31_toplantigosteri_m14_19_0",
+  "okunan": "bütün: 1 ay (5. basamak: BÖLGE VALİSİ / VALİ — 1 AY)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: m.14-19 dosyada bulunmuyor (m.13-21 atlanmış), süre ve makam eşleştirmeleri doğrulanamadı. Yalnız m.23/i bu maddelere atıf yapıyor."
+ },
+ {
+  "id": "p31_toplantigosteri_m14_19_2",
+  "okunan": "Kurul 24 saat önce en çok 48 saat bir kez geri bırakır; vali/bölge 10 gün erteler; belirli veya bütün toplantı 1 ay, açık-yakın tehlikede yasak.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Basamak numaraları ve YASAK damgası ayrı gösterilmiş; 'kademeli yükselme' yorumu zevk meselesi. Yoğunluk da hukuki hata değil; içerik ayrıca (m.14-19 dosyada yok) doğrulanamadı."
+ },
+ {
+  "id": "p31_toplantigosteri_m23_1_0",
+  "okunan": "Bildirim, zaman, yer, amaç ya da yasak eşya bozulursa yürüyüş kırmızıya döner.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yapılan toplantılar veya gösteri yürüyüşleri Kanuna aykırı sayılır.",
+  "gerekce": "m.23'te a-l arası 12 hâl var, görsel bunları 5 başlıkta özetliyor (eksik ama 'yalnız bu 5' demiyor). Beş başlık a,b,c,d,e,h bentleriyle uyumlu; yanlış hüküm yok, özet sadeleştirmesi."
+ },
+ {
+  "id": "p31_toplantigosteri_m24_1_0",
+  "okunan": "Önce ilan, sonra mülki amir kararı, sonra ihtar; dağılmayan zorla dağıtılır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Birinci fıkrada düzenlenen durumlarda güvenlik kuvvetlerine karşı fiili saldırı veya mukavemet veya korudukları yerlere ve kişilere karşı fiili saldırı hali mevcutsa, ihtara gerek olmaksızın zor kullanılır.",
+  "gerekce": "Zincir ve çivi cümlesi ihtarı her durumda zorunlu gösteriyor; kanun fiili saldırı/mukavemette ihtarsız zor kullanımını açıkça düzenliyor ve kartta bu istisna yok. Ayrıca m.24/b'ye göre mülki amir adımı yalnız kurul görevini yapmazsa devreye giriyor, kart bunu koşulsuz sıralıyor."
+ },
+ {
+  "id": "p31_toplantigosteri_m25_1_0",
+  "okunan": "m.24 emir-ihtar gerekmez",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Topluluk içinde suç işleyenleri ve suçluları yakalamak için 24 üncü maddede belirtilen emir ve ihtarların yapılmasına gerek yoktur.",
+  "gerekce": "Kutu kırmızı (yakalama tarafı) renkte, kırmızı okla çarpılı İHTAR'a bağlı ve içerik m.25'e uygun; mavi yolun ucuna denk gelmesi yerleşim/zevk meselesi, hukuki hata yok."
+ },
+ {
+  "id": "p31_toplantigosteri_m29_34_0",
+  "okunan": "m.29 engelleme/ihlal 9 AY – 1,5 YIL; m.30 1,5–3 YIL; m.31 6 AY–1 YIL / 1,5–3 YIL / 3–5 YIL; m.32 6 AY–3 YIL; m.33 2,5–4 YIL / 6 AY–3 YIL; m.34 1,5–4 YIL / 3–5 YIL",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: m.28-34 dosyada bulunmuyor, ceza miktarları doğrulanamadı. Not: kartın kendi içinde tutarsızlık var; çivi cümlesi 'engelleme 9 ay-1 yıl' diyor, kutu '9 AY – 1,5 YIL' yazıyor (güncel metinle ayrıca kontrol edilmeli)."
+ },
+ {
+  "id": "p31_toplantigosteri_m29_34_1",
+  "okunan": "m.31 propaganda / teşvik-tahrik: 6 AY – 1 YIL, 1,5 – 3 YIL, 3 – 5 YIL (üç satır etiketsiz); m.33: 2,5–4 YIL, 6 AY–3 YIL; m.34: 1,5–4 YIL, 3–5 YIL",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde m.31, m.33 ve m.34 kutularında 2-3 ceza aralığı hiçbir etiket olmadan alt alta yazılı; hangisinin hangi fiile ait olduğu anlaşılmıyor. Öğreticilik kusuru gerçek (hüküm doğruluğu ayrıca doğrulanamadı)."
+ },
+ {
+  "id": "p31_toplantigosteri_m3_1_0",
+  "okunan": "Vatandaş izin almadan, yabancıya 48 saat önce bildirim şart.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yabancıların bu Kanun hükümlerine göre toplantı ve gösteri yürüyüşü düzenlemeleri, İçişleri Bakanlığının iznine bağlıdır. Yabancıların bu Kanuna göre düzenlenen toplantı ve gösteri yürüyüşlerinde topluluğa hitap etmeleri, afiş, pankart, resim, flama, levha, araç ve gereçler taşımaları, toplantının yapılacağı mahallin en büyük mülkî idare amirliğine toplantıdan en az kırksekiz saat önce yapılacak bildirimle mümkündür.",
+  "gerekce": "Kanun yabancının düzenlemesini İçişleri Bakanlığı iznine bağlıyor; 48 saatlik bildirim yalnız hitap ve afiş/pankart taşıma için. Başlık ve çivi cümlesi yabancıya yalnız bildirimi yeterli gösteriyor, İçişleri izni hiç geçmiyor."
+ },
+ {
+  "id": "p31_toplantigosteri_m3_1_1",
+  "okunan": "yabancı: 48 saat önce bildirim (ok mülki idare amirliğine gidiyor)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(Yabancıların) ... topluluğa hitap etmeleri, afiş, pankart, resim, flama, levha, araç ve gereçler taşımaları, toplantının yapılacağı mahallin en büyük mülkî idare amirliğine toplantıdan en az kırksekiz saat önce yapılacak bildirimle mümkündür.",
+  "gerekce": "Sahnedeki kutu 48 saat bildirimi yabancının toplantısının genel şartı gibi gösteriyor; kanunda bu bildirim hitap/afiş-pankart taşıma içindir, düzenleme ise İçişleri iznine bağlı. Aynı eksiklik sahnede de var."
+ },
+ {
+  "id": "p31_toplantigosteri_m4_1_0",
+  "okunan": "devlet konuşması = kapsam dışı",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanların Devlet (…) işleri hakkındaki toplantı ve konuşmaları ile Türkiye Büyük Millet Meclisi üyelerinin halk ile yapacakları sohbet niteliğindeki görüşmeler.",
+  "gerekce": "Kanunun 'Devlet işleri hakkındaki toplantı ve konuşmaları' ifadesinin kısaltması; yanlış hüküm değil. Konuşan kişi sınırı (CB, yardımcıları, bakanlar) kartta yok ama kısa etiket için kabul edilebilir sadeleştirme."
+ },
+ {
+  "id": "p31_toplantigosteri_m6_1_0",
+  "okunan": "görüş danışmandan, KARAR mülki amir; Görüş danışmandan, karar mülki amirden; değişiklik 15 gün sonra geçerli.",
+  "karar": "DOGRU",
+  "kanun_alinti": "...Türkiye Büyük Millet Meclisinde grubu bulunan siyasi partilerin il ve ilçe temsilcileri ile güzergâhın geçeceği ilçe ve il belediye başkanlarının, en çok üyeye sahip üç sendikanın ve kamu kurumu niteliğindeki meslek kuruluşlarının il ve ilçe temsilcilerinin görüşleri alınarak mahallin en büyük mülki amiri tarafından belirlenir.",
+  "gerekce": "Kanunda 'danışman' diye bir makam yok; görüş parti, belediye başkanı, sendika ve meslek kuruluşlarından alınıyor. 'danışmandan' bunları 'danışmandan gelen görüş' gibi okutuyor (doğrusu 'danışılarak/görüş alınarak'); çivi cümlesinde de yanıltıcı ifade."
+ },
+ {
+  "id": "p31_toplantigosteri_m9_1_0",
+  "okunan": "diplomat: X (kırmızı çarpı) / ... diplomat üye olamaz",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: m.9-10 dosyada bulunmuyor (m.8'den m.11'e geçiyor); 18 yaş, fiil ehliyeti, diplomat yasağı ve tüzel kişi organ kararı doğrulanamadı. Yalnız m.11'de 'başkan dahil en az yedi kişi' geçiyor."
+ },
+ {
+  "id": "p31_toplantigosteri_ozet_ozet_0",
+  "okunan": "SÜRE: GÜNEŞ DOĞUŞU – BATIŞI (altta; üstte 'GÜNEŞ DOĞUŞU BAŞLAMA SINIRI', 'GÜNEŞ BATIŞI ÇAĞRI SINIRI')",
+  "karar": "DOGRU",
+  "kanun_alinti": "Toplantı ve yürüyüşlere ve bu amaçla toplanmalara güneş doğmadan başlanamaz. (Değişik ikinci fıkra: 25/7/2018-7145/9 md.) (İptal: Anayasa Mahkemesi’nin 30/6/2022 tarihli ve E.: 2018/137, K.: 2022/86 sayılı Kararı ile.)",
+  "gerekce": "Alt şeritteki genel 'SÜRE: güneş doğuşu – batışı' kutusu toplantı süresi gibi okunuyor; m.7'de yalnız doğmadan başlanamaz kuralı kaldı, batış sınırı (ikinci fıkra) AYM ile iptal. Batış yalnız çağrı için geçerli (m.26/3); üstteki 'çağrı sınırı' etiketi doğru ama alt kutu bunu belirtmiyor."
+ },
+ {
+  "id": "p32_yonisyeri_m30_1_1",
+  "okunan": "karayoluna 200 m; okula 100 m; kamu-güvenlik / mabet-sanat / maden-inşaat-gaz / otogar yanında; Hükümet-mabet-otogar yanında, karayoluna 200 okula 100 metrede içkili yer bölgesi olmaz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Konaklama yerleri hariç olmak üzere, otoyolları ve karayollarının her iki tarafında sınır çizgisine ikiyüz metreden yakın mesafe içinde,",
+  "gerekce": "200 m ve 100 m kuralları kanunla uyumlu; 'konaklama yerleri hariç' ve yurt/anaokulu kapsamı özet kartta yok ama yanlış hüküm içermiyor, sadeleştirme."
+ },
+ {
+  "id": "p32_yonisyeri_m32_1_0",
+  "okunan": "İZİN VERİLDİ (iki damga) -> oklar KOLLUK'a; sınır içi → BELEDİYE, kolluk görüşü 7 GÜN, başvuru 1 AY",
+  "karar": "DOGRU",
+  "kanun_alinti": "İl özel idaresi ve belediyeler, umuma açık istirahat ve eğlence yeri ruhsatını vermeden önce kolluk kuvvetinin görüşünü alır.",
+  "gerekce": "Görselde 'İZİN VERİLDİ' damgalarından oklar kolluğa gidiyor; bu sıra izinden sonra kolluk görüşü alındığı izlenimi veriyor. Kanuna göre kolluk görüşü izin/ruhsattan ÖNCE alınır."
+ },
+ {
+  "id": "p32_yonisyeri_m32_3_0",
+  "okunan": "okul tatil dönemlerinde geçerlidir; 100 M ŞARTI ARANMAZ; çivi: Okula 100 metre, özel eğitim ve turizm tatilinde aranmaz",
+  "karar": "DOGRU",
+  "kanun_alinti": "Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde yukarıda belirtilen işyerleri ile okullar arasında yüz metre şartı aranmaz.",
+  "gerekce": "Kanunda istisna yalnız turizmin yoğun olduğu yörelerdeki okulların tatilinde; görsel 'okul tatil dönemlerinde' diyerek bölge şartını atlıyor, çivi cümlesindeki 'turizm tatilinde' de belirsiz ve her okul tatilinde mesafe aranmaz gibi anlaşılıyor."
+ }
+]

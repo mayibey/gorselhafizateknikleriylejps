@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_jandteskyon_m18_1_0",
+  "okunan": "Silah-tüfek izin belgesini vali verir, jandarma kesintisiz denetler.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Sorumluluk alanında olmak kaydıyla aşağıdaki işlemler jandarma tarafından yürütülür.",
+  "gerekce": "Maddenin asıl hükmü jandarmanın izin belgesine ilişkin işlemleri yürütmesi ve bunun sorumluluk alanı kaydına bağlı olmasıdır; görsel ve çivi satırı yalnız 'vali verir, jandarma denetler' diyor, işlem yürütme ve sorumluluk alanı kaydı yok."
+ },
+ {
+  "id": "r_jandteskyon_m18_1_1",
+  "okunan": "İZİN BELGESİNİ VALİ VERİR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "b) 10/3/1982 tarihli ve 17629 sayılı Resmi Gazetede yayımlanan 2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelik uyarınca verilecek izin belgelerine ilişkin işlemler.",
+  "gerekce": "Ateşli silah bendinde 'valiler tarafından verilecek' yazıyor; 2521 bendinde veren makam yazılı değil. Av tüfeği için vali damgası bu mehazdan doğrulanamıyor, 2521 yönetmeliğinden ayrıca bakılmalı."
+ },
+ {
+  "id": "r_jandteskyon_m19_1_0",
+  "okunan": "Jandarma eğlence ruhsatına 7 günde görüş verir;",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Jandarma görüşünü genel güvenlik ve asayiş açısından yedi gün içinde verir.",
+  "gerekce": "Görselde 'ruhsatı vermez' açıkça yazıyor ve 7 gün görüş hükmü doğru; ruhsatı belediye/il özel idaresi verir ama görsel aksini söylemiyor, yalnız kısa özet."
+ },
+ {
+  "id": "r_jandteskyon_m21_1_0",
+  "okunan": "24.00 SONRASI GÜRÜLTÜ MEN",
+  "karar": "DOGRU",
+  "kanun_alinti": "jandarma tarafından menolunur",
+  "gerekce": "Harf hatası yok ama kelime yarım kesilmiş: 'MEN' tek başına anlamsız, 'menedilir/menolunur' olmalı; kesik kelime dizgi eksikliği."
+ },
+ {
+  "id": "r_jandteskyon_m21_1_1",
+  "okunan": "SAAT 24.00 SONRASI GÜRÜLTÜ YASAKTIR!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Mesken içinde ve dışında saat yirmidörtten sonra her ne suretle olursa olsun civar halkının rahat ve huzurunu bozacak surette gürültü yapanlar jandarma tarafından menolunur.",
+  "gerekce": "Madde her gürültüyü değil yalnız civar halkının rahat ve huzurunu bozacak gürültüyü men ediyor; görsel kayıtsız 'gürültü yasaktır' diyerek hükmü genelliyor."
+ },
+ {
+  "id": "r_jandteskyon_m24_1_0",
+  "okunan": "İÇERİ GİREMEZ!",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ceza infaz kurumlarının içinde burada görevli olanlarca bastırılamayacak genel bir hareket ve kargaşa meydana geldiğinde ceza infaz kurumlarının müdürü veya vekili veya infaz koruma memurlarının başvurusu üzerine jandarma olaya müdahale ederek sükûnu sağlar.",
+  "gerekce": "Madde jandarmanın iç işlere karışmasını yasaklıyor ama genel kargaşada başvuru üzerine müdahalesini açıkça öngörüyor; görsel mutlak 'içeri giremez' diyor ve bu istisna hiçbir yerde yok."
+ },
+ {
+  "id": "r_jandteskyon_m25_1_0",
+  "okunan": "FİRARDA BAŞKA ÇARE YOKSA SİLAH KULLANILIR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Bu ihtara uymayarak firara teşebbüs etmeleri durumunda firarın başka şekilde önlenmesine imkân bulunmazsa silah kullanılır.",
+  "gerekce": "Görseldeki cümle yanlış değil ama devriye komutanının önceden silah kullanılacağını ihtar etme şartı yok; eksiklik gerçek, ancak kısa özet olarak kabul edilebilir mi bir tercih meselesi."
+ },
+ {
+  "id": "r_jandteskyon_m39_1_0",
+  "okunan": "YAKIT (JGK ARACI)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "söz konusu taşıta ait yakıt ve benzeri masraflar Jandarma Genel Komutanlığı bütçesinden ödenir.",
+  "gerekce": "Etiket zaten 'JGK aracı' koşulunu yazıyor ve alttaki kutu 'JGK aracı yakıtı bütçeden' diyor; yeme-içme-nakil için 'adli makama çıkana kadar' kutusu ayrı. Hata yok."
+ },
+ {
+  "id": "r_jandteskyon_m3_2_1",
+  "okunan": "KAPALI YER=konut+işyeri/eklenti+çitli alan",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "j) Kapalı yerler: Konut, işyerleri ve eklentileri ile bunların dışında olsa bile zilyedinin rızası bulunmadıkça girilmemesi gerektiğini belirtir şekilde etrafı çit, parmaklık, duvar ve benzeri engellerle çevrili yerleri",
+  "gerekce": "'Çitli alan' için zilyet rızası koşulu ve örnekler yok; '+' işaretleri 've' diye okunabilir ama üçü birden gerekmez. Öğretici bir kısaltma, yanıltıcılığı okura bağlı."
+ },
+ {
+  "id": "r_jandteskyon_m3_3_0",
+  "okunan": "KONUŞ = BARINMA / EĞİTİM YERİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "k) Konuş: Birlik ve kurumların, hizmet barınma, eğitim, tatbikat ve harekata hazırlanma bakımından bulunduğu yeri,",
+  "gerekce": "Etiket iki ölçütü yazıyor ama hemen altındaki çadırda barınma, eğitim, tatbikat ve harekata hazırlanma dört simgesi birlikte yazılı; görsel bütünü tanımı eksiksiz veriyor."
+ },
+ {
+  "id": "r_jandteskyon_m41_1_0",
+  "okunan": "SEFERBERLİK / SAVAŞTA BİR BÖLÜK KUVVET KOMUTANLIĞINA GEÇER",
+  "karar": "DOGRU",
+  "kanun_alinti": "Jandarma birlikleri; seferberlik ve savaş hallerinde, Bakanlar Kurulu kararıyla belirlenecek bölümleriyle kuvvet komutanlıkları emrine girer, kalan bölümüyle normal görevlerine devam eder.",
+  "gerekce": "Görselde 'BÖLÜK' yazıyor, maddede 'bölüm' var; bölük askerî birlik adıdır, kelime yanlış. Ayrıca belirleyen merci (Bakanlar Kurulu kararı) görselde yok."
+ },
+ {
+  "id": "r_jandteskyon_m41_1_1",
+  "okunan": "illerde askeri görev vali onayıyla.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Jandarma birlikleri; Genelkurmay Başkanlığının talebi üzerine Bakanın, illerde ise garnizon komutanının talep etmesi halinde valinin onayıyla kendilerine verilen askeri görevleri de yapar.",
+  "gerekce": "Çivi satırı kısa özet ve yanlış bir şey söylemiyor; garnizon talebi ve Genelkurmay-Bakan yolu aynı görselin büyük kutusunda ve alt şeritte doğru yazılı."
+ },
+ {
+  "id": "r_jandteskyon_m42_1_0",
+  "okunan": "Jandarma polisin yetkisine sahip, aykırı emir yazılı tekrarla, suç emri asla.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ancak, amir emrinde ısrar eder ve bu emrini yazılı olarak tekrar ederse emir yerine getirilir.",
+  "gerekce": "Bu görselin söylediği hüküm doğru; sözlü emir istisnaları (13 hal) ayrı kart olan M.42/2'de var, bu kartın konusu değil."
+ },
+ {
+  "id": "r_jandteskyon_m42_2_0",
+  "okunan": "SORUMLJLUK",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu hallerde emrin yerine getirilmesinden doğabilecek sorumluluk emri verene aittir.",
+  "gerekce": "Kırpmada ve alt şeritte açıkça 'SORUMLJLUK' yazıyor; doğrusu 'SORUMLULUK'. Gerçek yazım hatası."
+ },
+ {
+  "id": "r_jandteskyon_m45_1_0",
+  "okunan": "18 yaş altı içkili-oyun-kıraathane-internet yerine giremez çalıştırılamaz; veli olsa da.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak 12/3/1982 tarihli ve 2634 sayılı Turizmi Teşvik Kanunu çerçevesinde belgeli turizm işletmesi olarak belirlenen yerlere ilişkin hükümler saklıdır.",
+  "gerekce": "Madde hem girişte belgeli turizm işletmesi istisnasını hem çalıştırmada 'kanuni istisnalar saklı' kaydını koyuyor; görsel ve çivi mutlak yasak gibi yazıyor, istisna yok."
+ },
+ {
+  "id": "r_jandteskyon_m46_1_0",
+  "okunan": "MÜLKİ AMİRİN GÖREVLENDİRDİĞİ KOLLUK AMİRİ",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "usulüne göre verilmiş sulh ceza hakiminin kararı veya bu sebeplere bağlı olarak gecikmesinde sakınca bulunan hallerde mülki amirin vereceği yazılı emirle",
+  "gerekce": "Mehazın m.46 ve m.47'sinde 'kolluk amiri', '24 saatte hâkim' zinciri yok; m.47/1 arama için mülki amirin yazılı emrini istiyor. Başka mevzuattan geliyor olabilir, 2559 metni dosyada eksik olduğundan doğrulanamadı."
+ },
+ {
+  "id": "r_jandteskyon_m46_1_1",
+  "okunan": "acelede sözlü",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "usulüne göre verilmiş sulh ceza hakiminin kararı veya bu sebeplere bağlı olarak gecikmesinde sakınca bulunan hallerde mülki amirin vereceği yazılı emirle",
+  "gerekce": "Mehazda 'acelede sözlü' yok, m.47/1 yazılı emir diyor (çelişir gibi); ancak başka bir kanundan gelip gelmediği bu dosyalarla doğrulanamadı."
+ },
+ {
+  "id": "r_jandteskyon_m47_1_0",
+  "okunan": "KİŞİYE GEREKÇELİ BELGE VERİLİR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(8) Önleme aramasının sonucu, arama kararı veya emri veren merci ya da makama bir tutanakla bildirilir.",
+  "gerekce": "'Gerekçeli belge' ifadesi mehazda hiçbir yerde geçmiyor; maddede yalnız sonucun emri veren makama tutanakla bildirilmesi var. Başka mevzuattan olabilir, doğrulanamadı."
+ },
+ {
+  "id": "r_jandteskyon_m47_1_1",
+  "okunan": "KİMLİĞİ BELİRLENEMEYEN KİŞİ TUTULARAK",
+  "karar": "DOGRU",
+  "kanun_alinti": "(9) Kişilerin kimliğini ispatlayan belgesinin bulunmaması, açıklamada bulunmaktan kaçınması veya gerçeğe aykırı beyanda bulunması dolayısıyla ya da sair surette kimliği belirlenemeyen kişi tutularak durumdan derhal Cumhuriyet savcısı haberdar edilir.",
+  "gerekce": "Bu hüküm M.46/9'da (durdurma ve kimlik sorma); M.47 önleme araması maddesinde yok, kart yanlış maddeye ait bilgi taşıyor."
+ },
+ {
+  "id": "r_jandteskyon_m4_1_0",
+  "okunan": "İÇİŞLERİ BAKANIĞI",
+  "karar": "DOGRU",
+  "kanun_alinti": "Jandarma Genel Komutanlığı Bakanlığa bağlıdır. Jandarma Genel Komutanı, Bakana karşı sorumludur.",
+  "gerekce": "Binadaki tabelada 'İÇİŞLERİ BAKANIĞI' yazıyor, L harfi eksik; doğrusu 'BAKANLIĞI'. Gerçek yazım hatası."
+ }
+]

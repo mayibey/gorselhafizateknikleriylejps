@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p12_tck_m322_1_0",
+  "okunan": "Savaşta tedarik yükümünü yapmayana 3–10 yıl; hile ağırlaştırır. (görselde ayrıca: 3/4'e KADAR İNER; YÜKÜMLÜLÜK YERİNE GETİRİLMEDİ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Yükümlülüklerin kısmen veya tamamen yerine getirilmemesi taksirden ileri gelmişse, cezanın dörtte üçüne kadarı indirilebilir.",
+  "gerekce": "Kanun taksirde indirimi 'indirilebilir' (takdirî) yapar, görsel kesin 'İNER' diyor; ayrıca madde 'sözleşmedeki yükümlülükler'i kapsıyor ama görselde 'sözleşme' hiç geçmiyor."
+ },
+ {
+  "id": "p12_tck_m323_1_0",
+  "okunan": "Savaşta direnci kıran yalan haber 5–10 yıl; düşmanla ise müebbet.",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Eğer fiil; a) Propagandayla, b) Askerlere yönelik olarak, c) Bir yabancı ile anlaşma neticesi, İşlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.",
+  "gerekce": "Görselde 10–20 yıllık ağırlaşmış hâl yok, 5–10'dan doğrudan müebbete atlanıyor; çivide de 'düşmanla anlaşma neticesi' yerine yalnız 'düşmanla ise' yazıyor, anlam daralıyor."
+ },
+ {
+  "id": "p12_tck_m323_1_1",
+  "okunan": "DÜŞMANLA ANLAŞMAYLA / CEZASI / MÜEBBET",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.",
+  "gerekce": "Panel yazısı net ve okunaklı, kontrastı yeterli; içerik de m.323/3 ile uyumlu."
+ },
+ {
+  "id": "p12_tck_m325_1_1",
+  "okunan": "SAVAŞ HÂLİNDEKİ DEVLET",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Görselde yazı düzgün: 'SAVAŞ HÂLİNDEKİ DEVLET', şapkalı â ile doğru yazılmış; OCR'ın yanlış okuması hata değildir."
+ },
+ {
+  "id": "p12_tck_m36_1_0",
+  "okunan": "Gönüllü vazgeçende teşebbüs cezası yok; tamam olan kısma ceza var.",
+  "karar": "DOGRU",
+  "kanun_alinti": "fakat tamam olan kısım esasen bir suç oluşturduğu takdirde, sadece o suça ait ceza ile cezalandırılır.",
+  "gerekce": "Kanun yalnız tamam olan kısım başlı başına suç oluşturuyorsa ve sadece o suçun cezasını öngörür; görsel koşulsuz 'tamam olan kısma ceza var' diyor ve çekmeceden eşya alan sahne tam hırsızlık gibi okunuyor. 'Kendi çabasıyla önleme' hâli de yok."
+ },
+ {
+  "id": "p12_tck_m37_1_0",
+  "okunan": "⅓–½ ARTAR (altın bant, kesikli çizgilerle hem müşterek hem dolaylı faillik sütununa bağlı)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kusur yeteneği olmayanları suçun işlenmesinde araç olarak kullanan kişinin cezası, üçte birden yarısına kadar artırılır.",
+  "gerekce": "Artırım yalnız kusur yeteneği olmayanı araç kullananlar için; görselde bant kesikli çizgilerle iki sütuna da bağlı ve 'İKİSİ DE FAİLDİR' ile birlikte okunuyor, birlikte işleyenlerin cezası da artıyormuş izlenimi veriyor."
+ },
+ {
+  "id": "p12_tck_m37_1_1",
+  "okunan": "DOLAYLI FAİLLİK / BAŞKASINI ARAÇ KULLANAN; araç kullanan = FAİL; alt etiket: BAŞKASINI ARAÇ OLARAK KULLANIR; çivi: başkasını araç kullanan da faildir",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Suçun işlenmesinde bir başkasını araç olarak kullanan kişi de fail olarak sorumlu tutulur.",
+  "gerekce": "Başlıkta, 'araç kullanan = FAİL' kutusunda ve çivide 'olarak' düşmüş; Türkçede 'araç kullanan' sürücü gibi okunabiliyor. Yalnız alt etikette doğru ifade var, bu yüzden öğretici hata gerçek."
+ },
+ {
+  "id": "p12_tck_m38_1_0",
+  "okunan": "AZMETTİRENİ ORTAYA ÇIKARANA CEZA İNDİRİMİ  m.38/3",
+  "karar": "DOGRU",
+  "kanun_alinti": "(3) Azmettirenin belli olmaması halinde, kim olduğunun ortaya çıkmasını sağlayan fail veya diğer suç ortağı hakkında ağırlaştırılmış müebbet hapis cezası yerine yirmi yıldan yirmibeş yıla kadar, müebbet hapis cezası yerine onbeş yıldan yirmi yıla kadar hapis cezasına hükmolunabilir.",
+  "gerekce": "İndirim 'hükmolunabilir/yapılabilir' niteliğinde, yalnız azmettiren belli değilse ve ortaya çıkaran fail ya da suç ortağıysa geçerli; görselde bu şartlar yok, 'ortaya çıkarana ceza indirimi' kesin ve herkes için gibi okunuyor."
+ },
+ {
+  "id": "p12_tck_m40_1_0",
+  "okunan": "SIFATI TAŞIYAN TEK KİŞİ FAİL OLUR.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(2) Özgü suçlarda, ancak özel faillik niteliğini taşıyan kişi fail olabilir.",
+  "gerekce": "Kanun sayı sınırı koymaz ve özel sıfatlı birden çok kişi fail olabilir; ancak görselde 'tek kişi' sıfatlı kişi ile sıfatsız diğerlerini karşılaştırmak için kullanılmış olabilir (tek tik / üç çarpı ikonu). Kasıt belirsiz, yanıltıcı olup olmadığı zevke bağlı."
+ },
+ {
+  "id": "p12_tck_m40_1_1",
+  "okunan": "Özgü suçta sıfatı olan faildir; ötekiler azmettiren ya da yardım eden.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(1) Suça iştirak için kasten ve hukuka aykırı işlenmiş bir fiilin varlığı yeterlidir.",
+  "gerekce": "1. fıkra görselde gerçekten yok; ancak kartın başlığı açıkça 'Bağlılık kuralı (özgü suç)' diye kapsamı daraltıyor ve 2. ile 3. fıkra doğru anlatılmış. Eksiklik var ama yanlış bilgi yok, hata mı kapsam seçimi mi belirsiz."
+ },
+ {
+  "id": "p12_tck_m43_1_0",
+  "okunan": "AYNI SUÇ / AYNI MAĞDUR (üç halkada)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bir suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri, aynı suç sayılır.",
+  "gerekce": "Pencere, cüzdan ve araç camı sahneleri hırsızlığın farklı biçimleri olarak okunabilir; kanun da nitelikli hâlleri aynı suç sayar. Metin hukuka aykırı değil, simge seçimi zevk meselesi."
+ },
+ {
+  "id": "p12_tck_ozet_m247_266_0",
+  "okunan": "KASADAN ÇALAR, DEVLET MALINI KENDİNE GEÇİRİR",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Zimmetin ayırt edici unsuru malın görevi nedeniyle failin elinde olması; 'kasadan çalar' bunu vermiyor ve hırsızlık gibi okunuyor, 'kamu görevlisi' ve 'zilyetlik' ifadesi de yok."
+ },
+ {
+  "id": "p12_tck_ozet_m37_44_0",
+  "okunan": "SUÇ 1 (Daha Hafif) / SUÇ 2 (Daha Ağır); SUÇ 1: vücut dokunulmazlığına karşı, SUÇ 2: mala karşı suç",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır.",
+  "gerekce": "Aynı setteki m.44 kartında SUÇ 1 (vücut) 'EN AĞIR', SUÇ 2 (mal) 'DAHA HAFİF'; özet kartta tam tersi yazılı, iki kart birbiriyle çelişiyor. Madde hangisinin ağır olduğunu söylemez ama insana ateş etmeyi kamera zararından hafif göstermek makul değil, tutarsızlık gözle doğrulandı."
+ },
+ {
+  "id": "p13_yontrafik_ayirt_m3_0",
+  "okunan": "Üstünlük yetki durma zorunluluk, hak sıra duraklama kısa park bırakmaktır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "15) Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır.",
+  "gerekce": "Çivi tam cümle değil, kopuk kelime dizisi ('park bırakmaktır' bile bozuk); tanımı öğretmiyor, anımsatma kodu gibi. Panel içi açıklamalar doğru ama özet satırı öğretici değil."
+ },
+ {
+  "id": "p13_yontrafik_m102_1_0",
+  "okunan": "takip mesafesi hızın yarısı yani 2 saniyedir (kutuda: HIZIN YARISI (metre) = 2 SANİYE)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu mesafe, kendi araçlarının kilometre cinsinden saatteki hızının en az yarısı kadar metredir. Takip mesafesi, takip eden aracın 2 saniyede katedeceği yol uzunluğu kadar da olabilir.",
+  "gerekce": "İki ölçü birbirine eşitlenmiş; mehazda biri 'en az hızın yarısı kadar metre', öteki 'da olabilir' diye alternatif. Tehlikeli madde için 50 m görselde var (o kısım iddiası yanlış), ama eşitleme hatası gerçek."
+ },
+ {
+  "id": "p13_yontrafik_m109_1_0",
+  "okunan": "dönele geleni içindekine yol verir. (görselde etiket: DÖNELE GELEN İÇİNDEKİNE)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "6)Dönel kavşağa gelen sürücüler, dönel kavşak içindeki araçlara,",
+  "gerekce": "Harfler düzgün, dizgi hatası yok; ancak 'dönele' 'dönel kavşağa' ifadesinin bozuk kısaltması, standart Türkçe değil. Yazım hatası mı üslup kısaltması mı belirsiz."
+ },
+ {
+  "id": "p13_yontrafik_m11_1_0",
+  "okunan": "C.L. BAŞSAVCILIĞI (mühürde, terazi ve hilal-yıldız altında)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Büyütülmüş kesitte mühür yazısı 'C.L. BAŞSAVCILIĞI' diye okunuyor; doğrusu 'C. BAŞSAVCILIĞI' (Cumhuriyet Başsavcılığı). Aynı kartta alttaki madalyonda doğru yazılmış, 'L' fazlalığı üretim hatası."
+ },
+ {
+  "id": "p13_yontrafik_m150_1_0",
+  "okunan": "Kask, gözlük, eldiven ve kemer zorunlu; park manevrasında 25 km/s altı kemer muaf.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "a) ... sürücülerin koruma başlığı ve koruma gözlüğü ... b) ... motosiklet sürücülerinin ve taşınmaları halinde yolcuların koruyucu eldiven takmaları,",
+  "gerekce": "Mehazda gözlük ve eldiven var, iddianın 'gözlük göremedim' kısmı yanlış. Kemer muafiyetinin diğer hâlleri (ambulans görevlisi) görselde var, geri kalanı özet kısalığı; küçük sapma: kanun '25 km/s geçmeyen' diyor, çivi 'altı' diyor."
+ },
+ {
+  "id": "p13_yontrafik_m157_1_0",
+  "okunan": "Kırmızı ışık, arkadan çarpma ve geçiş önceliğine uymama asli kusurdur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yukarıda sayılan hal ve hareketlerde bulunan sürücüler asli (esas) kusurlu sayılırlar.",
+  "gerekce": "Çivide üç örnek verilmesi yanlış bilgi değil, seçmeli özet; görselde 6 hâl ve 'İSTİSNA: başkasının ihlali zorladıysa asli kusur sayılmaz' kutusu zaten var, 'ikinci cümle eksik' iddiası görselle çürüyor."
+ },
+ {
+  "id": "p13_yontrafik_m17_1_0",
+  "okunan": "İlde vali, ilçede kaymakam başkanlık eder; karar oy çokluğu ve vali onayıyla yürürlüğe girer.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İlçe trafik komisyonu kararları, il trafik komisyonunca incelenip vali tarafından onaylandıktan sonra yürürlüğe girer.",
+  "gerekce": "Cümle yanlış değil: ilçe kararları da sonunda vali onayıyla yürürlüğe giriyor. 'Vali yardımcısı' ve il komisyonu incelemesi atlanmış, bu özet kısalığı; öğrenciyi yanıltmaz."
+ }
+]

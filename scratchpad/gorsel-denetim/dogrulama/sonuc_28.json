@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p14_yontrafik_m3_6_0",
+  "okunan": "AZAMİ DİNGİL/TOPLAM (altında) DİNGİL / AZAMİ TOPLAM AĞIRLIK; ekranlarda 2860 kg ve 5620 kg",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "30) Azami Dingil Ağırlığı: Araçların karayolu yapılarında güvenle ve yapıya zarar vermeden geçebilmeleri için saptanan dingil ağırlığıdır.",
+  "gerekce": "Biri başlık, biri alt başlık; ikisi de dingil ve toplam ağırlık kavramlarını anıyor, kart hiçbir hüküm iddia etmiyor. Kg değerleri tartı gösterge süsü, hukuki sayı gibi sunulmamış; yalnız alt başlıkta 'azami' sözü bir yerde eksik, bu zevk/üslup meselesi."
+ },
+ {
+  "id": "p14_yontrafik_mek3_1_0",
+  "okunan": "Aday sürücü 2 yıldır; 0,20 promil, 75 ceza puanı veya 3 ihlal belgeyi iptal ettirir, kurs baştan.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "e) Koruyucu tertibatın kullanılması ile ilgili 78 inci maddesinin üç kez ihlal edilmesi hallerinden herhangi birinin gerçekleşmesi veya araç cinsine bakılmaksızın 0,20 promilin üzerinde alkollü olarak araç kullanıldığının tespit edilmesi veya toplam 75 ceza puanının aşılması durumunda sürücü belgesi trafik görevlilerince iptal edilir. // Belgesi iptal edilenlerin tekrar sürücü belgesi alabilmeleri için; sürücü kurslarına devam etmeleri ve yapılan sınavlarda başarılı olarak motorlu taşıt sürücüsü sertifikası almaları gerekir.",
+  "gerekce": "Görselde 2 yıl, 0,20 promil, 75 puan, 'belirli kuralların 3 kez ihlali' ve 'iptal -> kurs baştan' açıkça yazıyor ve hepsi Ek m.3 ile uyumlu. Üç ihlalin hangi maddeler olduğunun sayılmaması özetleme tercihi, hata değil."
+ },
+ {
+  "id": "p14_yontrafik_ozet_ozetx1_0",
+  "okunan": "1 YILDA 100 / 2/4 AY → MAHKEME (başlık 'ceza puanı' kadranı, altında PUAN)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Trafik kuralının ihlal edildiği tarihten geriye doğru bir yıl içinde; // a) Toplam 100 ceza puanını aştığı tespit edilen sürücülerin, sürücü belgeleri 2 ay süre ile geri alınır. // b) Toplam 100 ceza puanını ikinci defa aştığı tespit edilen sürücülerin sürücü belgeleri 4 ay süre ile geri alınarak, // c) Toplam 100 ceza puanını üçüncü defa aştığı tespit edilen sürücüler bu konuda düzenlenecek bir tutanakla sulh ceza hakimliklerine sevk edilir ve mahkeme kararına göre işlem tesis edilir.",
+  "gerekce": "Yönetmelik m.167 'bir yıl içinde' 100 ceza puanı, 2 ay, 4 ay, üçüncüde sulh ceza hakimliğine sevk diyor; görsel bunu doğru özetliyor. Yalnız kısaltma sıkışık ama yanlış değil."
+ },
+ {
+  "id": "p14_yontrafik_ozet_ozetx2_0",
+  "okunan": "Sayıları kadrandan, yetkiyi mühürden oku; hepsi can ve mal güvenliği için. (kadranda: ceza puanı: 1 YILDA 100 → 2/4 AY → MAHKEME)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Trafik kuralının ihlal edildiği tarihten geriye doğru bir yıl içinde; // a) Toplam 100 ceza puanını aştığı tespit edilen sürücülerin, sürücü belgeleri 2 ay süre ile geri alınır.",
+  "gerekce": "'1 yılda 100' şüphesi kanunla çürüyor (m.167). İki kartın aynı konuyu farklı çizimle vermesi ürün tercihi; görselin kendisinde hukuki ya da yazım hatası yok."
+ },
+ {
+  "id": "p18_jandarmakanun_m12_13_0",
+  "okunan": "205 / JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ KANUNU (kitap sırtında, 657 ve 926 ile 4857 arasında)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Jandarma Genel Komutanlığı personeli hakkında, Türk Silahlı Kuvvetlerinde karşılığı olan rütbe ve kıdem üzerinden aynı şartlarla, 3/1/1961 tarihli ve 205 sayılı Ordu Yardımlaşma Kurumu Kanunu uygulanır.",
+  "gerekce": "Kanun metninde 205 sayılı kanun Ordu Yardımlaşma Kurumu Kanunu; görselde 205 numarası 'Jandarma Teşkilat, Görev ve Yetkileri Kanunu' diye yazılmış (o kanun 2803). Yanlış kanun adı."
+ },
+ {
+  "id": "p18_jandarmakanun_m15_15a_0",
+  "okunan": "Suça göre kapı seç; 1 yılda ilişik düşer; eve girme. (görselde ayrıca: 1 YILDA İLİŞİK KESİLİR, 1 YILDA ilişik kesilir)",
+  "karar": "DOGRU",
+  "kanun_alinti": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olan Jandarma Genel Komutanlığında görevli subay, astsubay ve uzman jandarmaların Komutanlıkla ilişikleri İçişleri Bakanının onayı ile kesilir.",
+  "gerekce": "Kanunda ilişik, bir yıl veya daha fazla hapis cezasına mahkûm olmaya bağlı ve Bakan onayıyla kesilir; '1 yılda ilişik kesilir/düşer' ise süre dolmasıyla kendiliğinden ilişik düşüyormuş gibi okunuyor, ayrıca 'kesilir' ile 'düşer' tutarsız. Çivi yanıltıcı."
+ },
+ {
+  "id": "p18_jandarmakanun_m15_15a_1",
+  "okunan": "KONUTTA ARAMA YASAK",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Konutta ve yerleşim yerinde ve eklentilerinde önleme araması yapılamaz.",
+  "gerekce": "Etiket, m.15/A (erbaş-er araması) panelinde duruyor; kanundaki yasak da bu madde kapsamındaki önleme aramasına ait. Genel arama yasağı gibi okunması kısaltma kaynaklı, panel bağlamı yanlış bir hüküm vermiyor."
+ },
+ {
+  "id": "p18_jandarmakanun_m18_19x20x22x24_0",
+  "okunan": "MİLLİ SAVUNMA (kol bandında)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada kol bandındaki yazı 'MİLLİ SAVUNMA' diye düzgün ve okunaklı; 'ŞAVUNWA' görselde yok, OCR hatası."
+ },
+ {
+  "id": "p18_jandarmakanun_m21_1_0",
+  "okunan": "KESİNTİLER: VERGİ, SGK, DİĞER KESİNTİLER üzerinde kırmızı çarpı; DAMGA yanında yeşil tik",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu tazminattan damga vergisi hariç herhangi bir vergi ve kesinti yapılmaz.",
+  "gerekce": "Kanun damga vergisi dışında hiçbir vergi ve kesinti yapılmayacağını söylüyor; SGK primi de kesintidir, görsel (vergi, SGK, diğer kesintiler çarpılı, damga tikli) kanunla birebir uyumlu. Etiketler okunaklı."
+ },
+ {
+  "id": "p18_jandarmakanun_m4_5x6_0",
+  "okunan": "savaşta KONUŞ-KURULUŞ-KADRO için GÖRÜŞ (resimde KUVVET KOMUTANLIKLARI bayrağından konuş+kuruluş+kadro için GÖRÜŞ balonuna kesikli çizgi)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak seferberlik ve savaşta Kuvvet Komutanlıkları emrine girecek birliklerin kuruluş ve kadrolarıyla konuş yerlerinin düzenlenmesinde Genelkurmay Başkanlığının görüşü alınır.",
+  "gerekce": "Kanunda görüşü veren makam Genelkurmay Başkanlığı; görselde görüş balonu Kuvvet Komutanlıkları bayrağına bağlanmış ve Genelkurmay hiç geçmiyor, yani görüş makamı yanlış gösteriliyor. Kuvvet Komutanlıkları yalnız birliklerin emrine gireceği makam."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_13ax2_0",
+  "okunan": "Yaş 27-32, yeterlilik sınavı nasbeder, istifa masrafı iki katlar. (görselde ayrıca: 27 fakülte/yüksekokul, 32 lisansüstü, OCAK 1 yaşı bitirmemiş; İSTİFA = MASRAF x2 + kanuni faiz)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "düzeltilmemiş nüfus kaydına göre müracaat yapılan yılın ocak ayının ilk günü itibarıyla yirmi yedi yaşını, lisansüstü öğrenimi tamamlamış olanlar ise otuz iki yaşını bitirmemiş olmak // eğitime başladıklarının ilk eğitim-öğretim yılının son gününe kadar öğretim masraflarının iki katını kanuni faizi ile birlikte tazminat olarak ödemek suretiyle istifa edebilirler.",
+  "gerekce": "Görsel iki saatte 27 (fakülte/yüksekokul) ve 32 (lisansüstü) diye ayırıyor, 'OCAK 1 yaşı bitirmemiş' yazıyor; yalnızca alt çivi satırı kısaltılmış. İstifa x2 + kanuni faiz doğru; 'ilk öğretim yılının son günü' sınırının yazılmaması eksik detay ama yanlış bilgi değil."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_13ax3_0",
+  "okunan": "çıkarma halleri sıralı / ÖĞRENİME SON / NORMAL x2 / DİSİPLİNSİZLİK x4",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmadaki yazılar (çıkarma halleri sıralı, ÖĞRENİME SON, NORMAL x2 / DİSİPLİNSİZLİK x4) net ve okunaklı; OCR'ın verdiği bozuk dizi görselde yok."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_13ax3_1",
+  "okunan": "Çıkışta tazminat iki kat, disiplinsizlikte dört kat; şehit-malul muaf. (görselde kalkanda: ŞEHİT / VAZİFE MALULÜ eş-çocuk: akademik başarısızlıkta TAZMİNAT YOK)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "akademik başarısızlık sebebiyle ilişiklerinin kesilmesi hallerinde tazminat yükümlülüğünden muaf tutulurlar.",
+  "gerekce": "Görseldeki kalkan muafiyeti doğru sınırlıyor: şehit/vazife malulü eş-çocuk ve yalnız akademik başarısızlıkta. Alt çivi kısaltması genel görünse de resim kanunu doğru veriyor; 'sağlık sebebi hariç' notunun olmaması küçük bir eksik, hata değil."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx03x3_0",
+  "okunan": "GEÇİCİ HASTALIK | KANSER · VEREM BÖBREK · RUH SAĞLIĞI | İKLİM DEĞİŞİKLİĞİ GEREKTİREN HASTALIKLAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada bu üç etiket de net, bozulmamış, okunaklı yazıyor (açık renk yazı koyu zeminde); okunurluk sorunu yok."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx03x4_0",
+  "okunan": "PASAPORT İŞLEMLERİNDE KOLAYLIK SAĞLANIR",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "ç) Bu fıkra kapsamında verilen izinlerde özlük hakları aynen verilir.",
+  "gerekce": "Kanun dosyasında yok: Ek m.3 yurt dışı izni bendinde ve 2803 dosyasının hiçbir yerinde 'pasaport' sözü geçmiyor; yalnız 'özlük hakları aynen verilir' ve yetki devri var. Görseldeki pasaport kolaylığı kutusu kanunda olmayan bilgi."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx03x5_0",
+  "okunan": "INTERNATIONAL ORGANIZATION",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Binadaki tabela 'INTERNATIONAL ORGANIZATION' diye doğru İngilizce yazılmış; noktalı İ yok, OCR'ın 'INTERNATİONAL' okuması hata."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx05x1_0",
+  "okunan": "Emir 24, karar 48; 3 ayı 3 kez uzat; terörde müteaddit uzatma. (görselde ayrıca: YAZILI EMİR, CASUSLUK HARİÇ, 24 SAAT, 48 SAAT, 3 AY x 3 DEFA, 10 GÜN)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.",
+  "gerekce": "Tüm sayılar (24 saat, 48 saat, 3 ay x 3 uzatma, terörde müteaddit uzatma, casusluk hariç, 10 gün) kanunla uyumlu. 'Gecikmesinde sakınca' koşulunun yazılmaması özet kartın kısalığından, yanlış bilgi vermiyor."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx08x1_0",
+  "okunan": "KANTİNDE YAPILAN ALIŞVERİŞLER GÖREVLE İLGİLİ MASRAF OLARAK KABUL EDİLİR.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(Ek fıkra:21/11/2024-7533/22 md.) Kiraya verilen veya üçüncü şahıslara işlettirilen kısımları hariç olmak üzere kantinlerin elektrik, su ve yakacak giderleri genel bütçeden karşılanır.",
+  "gerekce": "Kanun dosyasında yok: Ek m.8'de ve dosyanın başka yerinde kantin alışverişinin görevle ilgili masraf sayılacağına dair hüküm yok ('alışveriş' sözü hiç geçmiyor); kantinle ilgili tek gider hükmü elektrik-su-yakacağın genel bütçeden karşılanması. Kutudaki cümle kanunda olmayan bilgi."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx08x1_1",
+  "okunan": "Kantin hasılatının yüzde 1'i genel bütçeye; tesisler karşılıklı. (görselde: KANTİN GAYRİSAFİ HASILATININ %1'İ, GENEL BÜTÇE)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Özel, yerel ve kış eğitim merkezleri ile birlik dışındaki kantinlerin aylık gayrisafi hasılatının %1’i her ay genel bütçeye gelir kaydedilmek üzere ilgili muhasebe birimine yatırılır.",
+  "gerekce": "Kanunda %1 yalnız özel/yerel/kış eğitim merkezleri ile birlik dışındaki kantinler için; görsel ve çivi 'kantin hasılatının yüzde 1'i' diyerek bütün kantinlere uyguluyor, sınır yok."
+ },
+ {
+  "id": "p18_jandarmakanun_ozet_ekx09x1_0",
+  "okunan": "YABANCI ÜLKE MADALYASI (TESCİL BEKLİYOR) ve ayrı kutuda 1 KEZ / TEK SEFERLİK PARA MÜKÂFATI",
+  "karar": "DOGRU",
+  "kanun_alinti": "Verilen madalyaların imalatı ve bunların muhafazalarının temin giderleri bir defaya mahsus olmak üzere bütçeden karşılanır.",
+  "gerekce": "Kanunda 'bir defaya mahsus' madalya imalat ve muhafaza giderine ait; para ödülü için tek seferlik denmiyor (a: 2-5 kat, b: 6-24 kat para verilir). Görsel 'tek seferlik' ve '1 kez' damgasını para mükâfatına bağlıyor, yani kavram karışmış. Yabancı madalyanın tescilden sonra takılması ayrı bir kutuda doğru verilmiş."
+ }
+]

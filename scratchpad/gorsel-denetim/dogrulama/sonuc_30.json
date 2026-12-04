@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p20_hizmetesas_m23_1_0",
+  "okunan": "SİLAH / PATLAYICI, ALKOL / UYUŞTURUCU, İZİNSİZ CİHAZ / KAMERA, YASAK YAYIN / MATERYAL",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "c) Yasak edilen malzemelerin kışlaya sokulmasını engeller.",
+  "gerekce": "Mehaz yalnız 'yasak edilen malzemeler' der, dört maddelik sayma kanun dosyasında yok; örnekleme amaçlı görünüyor, kanunla çelişmiyor ama kaynağı doğrulanamadı."
+ },
+ {
+  "id": "p20_hizmetesas_m23_1_1",
+  "okunan": "(RÜTBE DEĞİL, KIDEM ÖLÇÜTÜ)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Birden fazla birliğin aynı kışla içinde bulunduğu yerlerde en kıdemli birlik komutanı, karargâh veya kurum âmiri kışla komutanıdır.",
+  "gerekce": "'En kıdemli' ölçütü mehazla uyumlu; ancak 'rütbe değil' vurgusu mehazda yok ve m.4 kıdemi rütbe içinde sıralama olarak tanımlıyor, yani ifade yarım doğru. Kesin hata demek zor."
+ },
+ {
+  "id": "p20_hizmetesas_m26_1_0",
+  "okunan": "BAŞLAMA 08:00 12:00 16:00 20:00 24:00 / BİTİŞ 12:00 16:00 20:00 24:00 08:00 / SÜRE 4 SAAT x4, 8 SAAT",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "belli bir sıra ve süreyle; personel tarafından yerine getirilmesini sağlamak maksadıyla nöbet görevi ihdas edilir.",
+  "gerekce": "Mehazda nöbet saatleri yok, çizelge örnek niteliğinde; 'örnek' diye işaretlenmemiş ama kuralla çelişmiyor. Kanun dosyasında yok, hata mı örnek mi kesin değil."
+ },
+ {
+  "id": "p20_hizmetesas_m26_1_1",
+  "okunan": "DİKKAT! (iki daire içinde 2 ve 5, ikisi de kırmızı çizili) EN AZ 3 KİŞİ OLMALIDIR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu kıt’anın kuvveti en az üç kişiden birliğin tamamına kadar olabilir.",
+  "gerekce": "Yazı okunaklı, iddia edilen okunurluk sorunu yok; ama 5 rakamı da çizili gösterilmiş ve 'en az 3' ile çelişiyor (5 kişi de geçerli, kuvvet birliğin tamamına kadar çıkabilir). Öğretici açıdan yanıltıcı gerçek bir kusur var."
+ },
+ {
+  "id": "p20_hizmetesas_m5_1_0",
+  "okunan": "Türkiye Cumhuriyeti Devletine, Anayasaya ve kanunlara sadakatle bağlı kalacağıma;",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Personel, yetkili âmirlerin huzurunda mevzuatta belirtildiği şekilde ant içerek göreve başlar. Ant içme töreninin icrasına yönelik hususlar yönerge ile düzenlenir.",
+  "gerekce": "Ant metni kanun dosyasında yok (yönergeye bırakılmış); görseldeki metin doğrulanamadı, yanlış olduğu da kanıtlanamadı."
+ },
+ {
+  "id": "p20_hizmetesas_m6_1_0",
+  "okunan": "SÖZLEŞMELİ ERBAŞ (merdivende uzman erbaşın altında, yükümlü erbaşın üstünde)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(4) Uzman erbaşlar, subay, astsubay ve uzman jandarmaların astı, emsal rütbedeki sözleşmeli erbaşların ve 7179 sayılı Kanuna göre askerlik yükümlüsü olan emsal rütbedeki erbaşların üstüdür.",
+  "gerekce": "Merdiven sırası (subay, astsubay, uzman jandarma, uzman erbaş, sözleşmeli, yükümlü) mehazla uyumlu; 'emsal rütbe' ayrıntısı özet merdivende yok ama yanlış bir şey söylenmiyor."
+ },
+ {
+  "id": "p20_hizmetesas_ozet_ozet_0",
+  "okunan": "UZSUBAY (basamak yazısı bozuk, ilk harfler 'ИZ' gibi çıkıyor; ASTSUBAY ile UZMAN JANDARMA arasında)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(3) Uzman jandarmalar, subay ve astsubayların astı, diğer rütbeli personelin üstüdür.",
+  "gerekce": "Basamak etiketi bozuk harfli ve anlamsız bir kelime (UZSUBAY); mehazda böyle bir statü yok, sıra subay-astsubay-uzman jandarma. Yazım/uydurma hatası gerçek."
+ },
+ {
+  "id": "p22_personelyon_m35_1_0",
+  "okunan": "Toplu eylem, grev, ticaret yasak; ailesi yasak işteyse 15 günde bildir.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(3) Eşleri, reşit olmayan veya mahcur olan çocukları, yasaklanan faaliyetlerde bulunan personel, bu durumu onbeş gün içinde bağlı oldukları kuruma bildirmekle yükümlüdürler.",
+  "gerekce": "'Aile' mehazdaki eş + reşit olmayan/mahcur çocuktan geniş bir kısaltma; görselde eş ve küçük çocuk resmedilmiş. Küçük sapma, ciddi hata sayılmaz ama dar da değil."
+ },
+ {
+  "id": "p22_personelyon_m42_1_0",
+  "okunan": "Nöbet 24 saati aşmaz; hamile, doğum 2 yıl ve engelliye gece nöbeti yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak kadın memurlara; tabip raporlarında belirtilmesi halinde hamilelik boyunca ve doğumdan sonraki iki yıl süreyle gece nöbeti ve gece vardiyası görevi verilemez. Engelli memurlara da isteği dışında gece nöbeti ve gece vardiyası görevi verilemez.",
+  "gerekce": "Özet satır 'tabip raporu' şartını hiç vermiyor ve 'isteği dışında' kaydını düşürüyor (görselin gövdesinde engelli için 'isteği dışında' var, rapor şartı hiçbir yerde yok); mutlak muafiyet gibi okunuyor."
+ },
+ {
+  "id": "p22_personelyon_m7_1_0",
+  "okunan": "SUBAY: Jandarma, İstihkâm, Muhabere, Uçak-helikopter teknisyeni...",
+  "karar": "DOGRU",
+  "kanun_alinti": "a) Subaylar 1) Jandarma 2) İstihkâm 3) Muhabere 4) Pilot",
+  "gerekce": "Jandarma subay branşlarında 'Uçak ve helikopter teknisyeni' yok (4. sırada Pilot); bu yalnız astsubay branşı. Görselde subay çekmecesinde yer alıyor."
+ },
+ {
+  "id": "p22_personelyon_m7_1_1",
+  "okunan": "SAHİL GÜVENLİK SUBAY: Güverte, Makine, Uçak bakım...",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Sahil Güvenlik Komutanlığında bulunan branşlar şunlardır: a) Subaylar 1) Sahil güvenlik 2) İkmal 3) Mühendis 4) (Ek:RG-28/5/2020-31138-C.K-2580/1 md.) Hukuk b) Astsubaylar 1) Güverte 2) Makine 3) İkmal 4) Uçak bakım",
+  "gerekce": "Güverte, Makine, Uçak bakım Sahil Güvenlikte astsubay branşı; subay listesi Sahil güvenlik, İkmal, Mühendis, Hukuk. Kart subay çekmecesine astsubay branşlarını koymuş."
+ },
+ {
+  "id": "p22_personelyon_ozet_ozet_0",
+  "okunan": "nüfusu 1.000.000’u aşan il hariç",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Personel, belediye sınırları içindeki nüfusu 1.000.000’u aşan ilçeler hariç, kendileri ve eşlerinin evlenmeden önceki nüfusa kayıtlı olduğu ilçelere atanmaz.",
+  "gerekce": "Mehaz 'il' değil 'ilçe' diyor ve nüfus ölçüsü belediye sınırları içindeki nüfus; kart 'il hariç' yazıyor, kapsam yanlış (soldaki 'memleket ilçesi' ile de çelişiyor)."
+ },
+ {
+  "id": "p22_personelyon_ozet_ozet_1",
+  "okunan": "1234 5678 9012 3456",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Asayiş tazminatı kartının üstündeki sahte banka kartı numarası süs/örnek öğesi; hukuki bir iddia taşımıyor, öğrenciyi yanıltacak bir bilgi değil."
+ },
+ {
+  "id": "p22_personelyon_ozet_yasakxayirt_0",
+  "okunan": "SOL: TARAFSIZLIK (altında m.19); SAĞ: KAZANÇ YASAKLARI (m.37-40); sol grupta siyasi parti, toplu eylem, grev, ticaret/esnaflık",
+  "karar": "DOGRU",
+  "kanun_alinti": "MADDE 37- (1) Personel, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununa göre tacir veya esnaf sayılmalarını gerektirecek bir faaliyette bulunamaz,",
+  "gerekce": "Gruplama atıflarıyla tutarsız: ticaret/esnaflık m.37 olduğu halde 'm.37-40 kazanç' grubunda değil sol grupta; toplu eylem (m.35) ve grev (m.36) 'tarafsızlık m.19' altına konmuş; gizli bilgi (m.41) kazanç grubunda. Mehazda böyle bir ayrım yok."
+ },
+ {
+  "id": "p23_yonyakalama_m14_1_0",
+  "okunan": "Toplu suçta savcı üç gün, OHAL’de hâkimle yedi gün.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Toplu olarak işlenen suçlarda, delillerin toplanmasında güçlük veya şüpheli sayısının çokluğu nedeniyle Cumhuriyet savcısı gözaltı süresini her defasında bir günü geçmemek üzere, üç gün süreyle uzatılmasına yazılı olarak emir verebilir.",
+  "gerekce": "Görsel 3 günü uzatma tavanı, 7 günü ise 'ayrı kulvar, en çok' diye ayırıyor ve takvimde 4 gün tabanı gösteriyor; iki sayı aynı türmüş gibi sunulmuyor. Zevk/öğreticilik tartışması, hata değil."
+ },
+ {
+  "id": "p23_yonyakalama_m14_1_1",
+  "okunan": "YALNIZCA OHAL’DE AÇILIR",
+  "karar": "DOGRU",
+  "kanun_alinti": "5271 sayılı Ceza Muhakemesi Kanununun 250 nci maddesinin birinci fıkrasında yer alan suçlara bakmakla görevli olan ağır ceza mahkemelerinin görev alanına giren suçlardan; Anayasanın 120 nci maddesi gereğince olağanüstü hâl ilân edilen bölgelerde yakalanan kişiler hakkında,",
+  "gerekce": "7 günlük süre yalnız CMK 250/1 kapsamındaki ağır ceza suçları ve OHAL bölgesinde yakalananlar için geçerli; görselde bu suç şartı yok, OHAL'de her gözaltı için açılıyormuş gibi görünüyor."
+ },
+ {
+  "id": "p23_yonyakalama_m15_1_0",
+  "okunan": "YAKIN AKRABASI",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yakalama, gözaltına alma işlemine veya gözaltı süresinin uzatılmasına ilişkin Cumhuriyet savcısının yazılı emrine karşı, yakalanan kişi, müdafi veya kanunî temsilcisi, eşi ya da birinci veya ikinci derecede kan hısımı hemen serbest bırakılmasını sağlamak için sulh ceza hâkimine başvurabilir.",
+  "gerekce": "Kanun 'birinci veya ikinci derecede kan hısmı' diyor; 'yakın akraba' belirsiz ve daha geniş, kanunî temsilci de görselde yok. Başvuranlar listesi eksik ve yumuşatılmış."
+ },
+ {
+  "id": "p23_yonyakalama_m19_1_0",
+  "okunan": "On iki altı suçtan yakalanamaz, on iki on sekiz kelepçesiz başsavcılığa sevk.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "10) Çocuklara kelepçe ve benzeri aletler takılamaz. Ancak, zorunlu hâllerde çocuğun kaçmasını, kendisinin veya başkalarının hayat veya beden bütünlükleri bakımından doğabilecek tehlikeleri önlemek için kolluk tarafından gerekli önlemler alınır.",
+  "gerekce": "Kelepçe yasağı metinde 12-18 yaş (b bendi) altında yer alıyor, yani 'tüm çocuklar' iddiası desteklenmiyor; zorunlu hâl istisnası tek satırlık özette düşmüş, bu basitleştirme kabul edilebilir."
+ },
+ {
+  "id": "p23_yonyakalama_m19_1_1",
+  "okunan": "12 altı: suçtan yakalanamaz",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "1) Suç nedeni ile yakalanamaz ve hiçbir suretle suç tespitinde kullanılamaz.",
+  "gerekce": "Etiket mehazın 1. alt bendiyle aynen uyumlu; kimlik tespiti amaçlı yakalama ayrıca görselde kimlik tutan çocukla ima ediliyor. Eksik ayrıntı hata değil."
+ },
+ {
+  "id": "p23_yonyakalama_m20_1_0",
+  "okunan": "18 YAŞ ALTI / ENGELLİ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Şüpheli veya sanık onsekiz yaşını doldurmamış ya da sağır veya dilsiz veya kendisini savunamayacak derecede malûl olur ve bir müdafiî de bulunmazsa talebi aranmaksızın bir müdafi görevlendirilir.",
+  "gerekce": "Kanun 'engelli' demiyor; sağır, dilsiz veya kendini savunamayacak derecede malûl olanları sayıyor. 'Engelli' fazla geniş, yanlış genelleme; sağır-dilsiz-malûl ayrımı kartta yok."
+ }
+]

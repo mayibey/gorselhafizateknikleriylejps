@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p25_yabancilar_ozet_ozmakamxayirt_0",
+  "okunan": "İDARİ GÖZETİM KARARI sütunu Valilik'te; alttaki ok Genel Müdürlük sütunundan 'GÖZETİM KARARI' kutusuna iniyor, Valilik sütunundan ok yalnız 'SINIR DIŞI KARARI' kutusuna gidiyor",
+  "karar": "DOGRU",
+  "kanun_alinti": "hakkında valilik tarafından idari gözetim kararı alınır ya da 57/A maddesi uyarınca idari gözetime alternatif yükümlülükler getirilir.",
+  "gerekce": "6458 m.57/2 idari gözetim kararını valiliğe verir; görselde Genel Müdürlük sütunu 'GÖZETİM KARARI' kutusuna bağlanıyor, Valilik sütunu ise yalnız sınır dışı kutusuna. Ok yönü kanuna ters ve görselin kendi Valilik yazısıyla çelişiyor."
+ },
+ {
+  "id": "p25_yabancilar_ozet_ozmakamxayirt_1",
+  "okunan": "GENEL MÜDÜRLÜK / TALİMAT / SON KARAR / + / SEYAHAT MASRAFI",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sınır dışı etme kararı, Genel Müdürlüğün talimatı üzerine veya resen valiliklerce alınır.",
+  "gerekce": "Talimat (m.53/1), seyahat masrafını Genel Müdürlüğün karşılaması (m.60/3-b) ve 'son karar' tanımı (m.3/ö) kanunda var; sütun içeriği kanuna uyuyor. Kırmızı okun karışıklığı hukuki hata değil, tasarım/zevk meselesi."
+ },
+ {
+  "id": "p26_cocukkoruma_m18_1_0",
+  "okunan": "kapı sadece zorunlu hâlde aralanır",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Çocuklara zincir, kelepçe ve benzeri aletler takılamaz. Ancak; zorunlu hâllerde çocuğun kaçmasını, kendisinin veya başkalarının hayat veya beden bütünlükleri bakımından doğabilecek tehlikeleri önlemek için kolluk tarafından gerekli önlem alınabilir.",
+  "gerekce": "Kapı metaforu kanundaki 'zorunlu hâlde gerekli önlem' istisnasını (kaçma/can güvenliği) doğru yansıtıyor; yasak kutusu ve kırmızı çarpı kelepçenin takılamayacağını açıkça gösteriyor. Metafor tercihi zevk meselesi."
+ },
+ {
+  "id": "p26_cocukkoruma_m19_1_0",
+  "okunan": "erteleme süresi: 3 yıl",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmadaki levha net ve rahat okunuyor; yazım/okunurluk sorunu yok. (Sağ alt panelde aynı levhanın alt kenarı alt şeritle kırpılmış ama iddia edilen bölge bu değil.)"
+ },
+ {
+  "id": "p26_cocukkoruma_m19_1_1",
+  "okunan": "15 yaş altı → üst sınır 5 yıl (altında: koşullar CMK'ya göre)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ceza Muhakemesi Kanununun 171 inci maddesinin ikinci fıkrasında belirtilen hapis cezasının üst sınırı, on beş yaşını doldurmamış çocuklar bakımından beş yıl olarak uygulanır.",
+  "gerekce": "Kanundaki 5 yıl, CMK 171/2'deki hapis cezasının üst sınırıdır; görselde ve ÇİVİLE'de neyin üst sınırı olduğu hiç yazılmıyor. Rakam doğru ama eksik unsur gerçek (küçük)."
+ },
+ {
+  "id": "p26_cocukkoruma_m20_1_0",
+  "okunan": "5395 ÇOCUK KORUMA KANUNU · M.20 — ADLİ KONTROL: ÖNCE TEDBİR, TUTUKLAMA SON ÇAR(E) — son harf E görselin sağ kenarında kesik",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık sağ kenara taşıyor, 'ÇARE' kelimesinin son harfi kırpılmış. Okunabiliyor ama dizgi/kırpma kusuru gerçek."
+ },
+ {
+  "id": "p26_cocukkoruma_m45_1_0",
+  "okunan": "Her tedbirin sahibi ayrı bakanlık, ipini Adalet Bakanlığı koordine eder.",
+  "karar": "DOGRU",
+  "kanun_alinti": "(a) ve (e) bentlerinde yazılı danışmanlık ve barınma tedbirleri Milli Eğitim Bakanlığı, Sosyal Hizmetler ve Çocuk Esirgeme Kurumu ve yerel yönetimler,",
+  "gerekce": "m.45/1'e göre danışmanlık-barınmayı MEB, Kurum ve yerel yönetimler; bakımı Kurum yürütür. Yani her tedbirin sahibi 'ayrı bakanlık' değil; ÇİVİLE cümlesi yanlış genelleme. Koordinasyonun Adalet Bakanlığında olması (m.45/3) doğru."
+ },
+ {
+  "id": "p26_cocukkoruma_ozet_ozetx1_0",
+  "okunan": "5395 çocuk hâkiminin mührü, beş tedbir şemsiyesi, kolluğun ayrı korumalı eli.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "ÇİVİLE cümlesi gerçekten bulanık ('korumalı eli' hüküm vermiyor) ve '15 / 5' ile '3 AY' açıklanmamış; 15/5 m.21'den çıkıyor ama '3 ay'ın dayanağını kanun dosyasında bulamadım. Panorama özet olduğundan eksik sayılar hata mı zevk mi, emin değilim."
+ },
+ {
+  "id": "p27_yonaramalar_m25_1_0",
+  "okunan": "SIKIYÖNETİM KOMU?ANI — 'Ş' yerine bozuk/ters 9 benzeri glif",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada ve tam görselde 'KOMUŞANI' yerine Ş harfi bozuk bir işaretle çizilmiş; belirgin yazım/glif hatası."
+ },
+ {
+  "id": "p27_yonaramalar_m28_1_0",
+  "okunan": "Üst araması aynı cinsiyetten göreviiyle, olduğu yerde, görünmez tarzda yapılır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Arama, aynı cinsiyetten görevliler tarafından yapılır; arama işlemi kimsenin görmemesini sağlayacak tedbirler alınarak gerçekleştirilir.",
+  "gerekce": "ÇİVİLE satırında 'göreviiyle' yazıyor; doğrusu 'görevliyle' (l harfi eksik/yanlış). Net yazım hatası."
+ },
+ {
+  "id": "p27_yonaramalar_m4_1_0",
+  "okunan": "Gece batıştan 1 saat sonra başlar, doğuştan 1 saat önce biter.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gece vakti: Güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat evvele kadar devam eden süreyi,",
+  "gerekce": "Satır kanuna birebir uyuyor. Kadrandaki 18-05 sayıları örnek ölçek olup etiketler '+1 saat sonra / -1 saat önce biter' diye göreli yazıyor; sabit saat dayatmıyor."
+ },
+ {
+  "id": "p28_yonatesli_m11_1_0",
+  "okunan": "Emekli asker-jandarma-sahil güvenliğe silah iznini valilik değil kendi komutanlığı verir.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: yönetmelik dosyası m.10'dan m.16'ya atlıyor, m.11 yok. Mevcut m.10 yalnız emekli emniyet/MİT vb. için valiliğe başvuruyu söylüyor; emekli asker/jandarma hükmünü dosyadan doğrulayamadım."
+ },
+ {
+  "id": "p28_yonatesli_m16_1_0",
+  "okunan": "6284 TEDBİR (kapıdaki yazılar: silahla suç / 21 yaş altı / 6284 TEDBİR; kartta 1 yıldan fazla hapis, 21 yaş yok, 6284 tedbir)",
+  "karar": "DOGRU",
+  "kanun_alinti": "n) (Ek:RG-11/9/2021-31595-CK-4503/8 md.) 8/3/2012 tarihli ve 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun kapsamında haklarında tedbir kararı verilenlere tedbir kararı süresince.",
+  "gerekce": "6284 engeli yalnız 'tedbir kararı süresince' geçerli; görsel onu kalıcı engellerle aynı kapıya koyup 'iptal' diyor ve süre sınırını göstermiyor. Eksik unsur gerçek."
+ },
+ {
+  "id": "p28_yonatesli_m16_2_0",
+  "okunan": "diğerleri: HAK İADESİ + infaz sonu + 5 YIL (kapı: DİĞER BENTLER)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Aynı fıkranın (a), (b), (c), (d), (f), (g), (h) ve (i) bentleri kapsamına girenler için yasaklanmış hakların geri verilmesi kararı alması ve mahkûm olunan cezanın infazının tamamlandığı tarihten itibaren beş yıl geçmesi halinde silah taşıma veya bulundurma ruhsat işlemleri yapılabilir.",
+  "gerekce": "Hak iadesi + 5 yıl yalnız sayılan bentler için; (ı) bendinde idari para cezası ödenince tekrar ruhsat verilir, (j)-(n) için bu kural yok. 'DİĞER BENTLER / diğerleri' etiketi hepsini kapsıyormuş gibi okunuyor; ÇİVİLE'deki 'sayılı bentlerde' ise doğru."
+ },
+ {
+  "id": "p28_yonatesli_m16_3_0",
+  "okunan": "Kovuşturma sürerken silah emanette; engel mahkumiyet kesinleşmiş olandır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Birinci fıkranın (a), (b), (d), (e) ve (h) bentlerinde belirtilen suçlardan dolayı hakkında kovuşturma yapılan kişiye kovuşturma sonuçlanıncaya kadar, milli güvenliğe tehdit oluşturan terör örgütlerine aidiyeti, iltisakı veya irtibatı nedeniyle görevden uzaklaştırılan kişiye ise tekrar göreve iade edilinceye kadar silah ruhsatı verilmesine ve yenilenmesine ilişkin işlemler bekletilir ve silah ilgili birimce emanete alınır.",
+  "gerekce": "Emanet yalnız (a),(b),(d),(e),(h) bentlerindeki suçlardan kovuşturmada; ayrıca terör nedeniyle görevden uzaklaştırma ve 6284 tedbiri (tedbir kalkana kadar emanet) var. Görsel/ÇİVİLE 'kovuşturma sürerken' diye her kovuşturmaya genelliyor."
+ },
+ {
+  "id": "p28_yonatesli_m3_2_0",
+  "okunan": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.3 — İstisna — SÜRE KAYDI ARANMAYANLAR (ASALET — başlık sağ kenarda kesik",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık sağ kenarda '(ASALET' ile kesiliyor; 'ASALETEN)' tamamlanmıyor. Net kırpma/okunurluk hatası."
+ },
+ {
+  "id": "p28_yonatesli_m3_2_1",
+  "okunan": "üst makam: SÜRE YOK ; diğerleri: kum akar",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Jandarma Genel Komutanı ile Sahil Güvenlik Komutanı ve bu görevlerde asaleten bulunmuş olanların ruhsatlarında süre kaydı aranmaz.",
+  "gerekce": "Makam adlarının yazılmaması bilinçli sadeleştirme olabilir; ama 'diğerleri: kum akar' emekli ve görev süresince geçerli gruplar süre kaydına tabi olmadığı için fazla genel. Kısmen haklı, kısmen tasarım tercihi."
+ },
+ {
+  "id": "p28_yonatesli_m3_3_0",
+  "okunan": "ruhsat/belge HARÇSIZ (ÇİVİLE: ruhsat harçsız)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kanunun 7 nci maddesinin birinci fıkrasının (1), (2), (3) ve (4) numaralı bentleri kapsamına giren kişilerin taşıyacakları veya bulunduracakları ateşli silahların",
+  "gerekce": "Harç muafiyeti yalnız Kanun m.7/1 (1)-(4) bentlerindeki kişiler için (tam cümle: '...ruhsatlar harca tabi değildir'); görsel ve ÇİVİLE bunu belirtmeden 'ruhsat harçsız' diye genelliyor."
+ },
+ {
+  "id": "p28_yonatesli_m3_3_1",
+  "okunan": "emekli: SÜRE YOK (yanında SÜRE KAYDI YOK; '5 yılda araştırma' yalnız görev süresince panelinde)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak, bu şahısların silah taşıma ve bulundurma şartlarını koruyup korumadıkları hususu her beş yılda bir araştırılır.",
+  "gerekce": "Kanun emekli için de süre kaydı olmadığını söylüyor ama şartların korunup korunmadığı 5 yılda bir araştırılır; görsel 5 yıllık araştırmayı yalnız görevdeki için gösteriyor, emekli için eksik."
+ },
+ {
+  "id": "p28_yonatesli_m71_1_0",
+  "okunan": "KOLLUK TAHKİKATI SONRA (3 AY çanının altyazısı)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Silah Tamir Yeri Açma Ruhsatları beş yıl geçerli olup, gerekli şartların varlığı halinde her beş yılda bir valilikçe yenilenebilir. Geçerlilik süresi sona eren ruhsatın yenilenmesi için yapılacak yazılı tebligata rağmen idarece kabul edilebilir zorunlu bir mazereti bulunmadığı halde, en geç üç ay içinde müracaat etmeyenler, ruhsatları yenileninceye kadar valilikçe faaliyetten menedilirler.",
+  "gerekce": "3 ay yenileme başvurusu gecikmesiyle ilgili; tahkikat ise ruhsat verilmeden önce yapılır (m.71/1). Panel 3 altyazısı 'KOLLUK TAHKİKATI SONRA' sayıyı yanlış olaya bağlıyor; panel 1'le de çelişiyor."
+ }
+]

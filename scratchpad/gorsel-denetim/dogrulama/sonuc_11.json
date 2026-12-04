@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_kulturtabiat_m74_1_2",
+  "okunan": "korunan yer DEĞİLSE → -1/3 (kutu); çivi: korunan yer değilse üçte bir iner.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kültür varlıkları bulmak amacıyla, izinsiz olarak kazı veya sondaj yapan kişi, iki yıldan beş yıla kadar hapis cezasıyla cezalandırılır. Ancak, kazı veya sondajın yapıldığı yerin, sit alanı veya bu Kanuna göre korunması gerekli başka bir yer olmaması halinde, verilecek cezanın üçte biri indirilir.",
+  "gerekce": "Kanunda üçte bir indirim yalnız kazı/sondaj fıkrası için; define fıkrasında yok. Görselde kutu ayrı duruyor ve çivi cümlesi indirimi define sonrasına koyuyor, ama açıkça defineye bağlamıyor; yanıltıcı olabilir, kesin hata denemez. Teslim/ihbar indirimleri ayrı kartta (m74_2) var, bu kartta eksik sayılmaz."
+ },
+ {
+  "id": "r_kulturtabiat_m74_2_0",
+  "okunan": "M.74 — DEFİNE ETKİN PİŞMANLIK (TESLİM  (başlık sağ kenarda kesik, parantez kapanmıyor)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık şeridi sağ kenara taşıyor: '(TESLİM' son harften sonra görüntü bitiyor, kapanış parantezi ve devamı yok. Okunurluk/dizgi hatası gerçek."
+ },
+ {
+  "id": "r_kulturtabiat_m74_2_1",
+  "okunan": "Soruşturmadan önce teslim üçte iki indirir, azmettireni ihbar cezayı sıfırlayabilir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kişinin bu maddede tanımlanan suçları işlemek suretiyle bulduğu kültür varlığını soruşturma başlamadan önce mahallî mülkî amire teslim etmesi hâlinde, mahkeme verilecek cezada üçte ikisine kadar indirim yapabilir.",
+  "gerekce": "Kanun 'üçte ikisine kadar' ve 'indirim yapabilir' (takdir) diyor; çivi 'üçte iki indirir' diye kesin söylüyor (kutuda 'kadar' var, çivide yok). Ayrıca 'azmettireni' kanunda geçmiyor; kanundaki ifade cihaz temin ederek sevk eden kişiler."
+ },
+ {
+  "id": "r_kulturtabiat_m74_2_2",
+  "okunan": "cihaz temin edeni KOVUŞTURMADAN önce ihbar → indirim veya CEZA YOK",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "İzinsiz olarak define araştıran kişinin, hakkında kovuşturma başlayıncaya kadar, kendisini bu fiili işlemeye gerekli cihazları temin etmek suretiyle sevk eden kişilerin kimliklerini açıklaması ve yakalanmasını sağlaması hâlinde, mahkeme verilecek cezada indirim yapabileceği gibi, ceza verilmesine yer olmadığına da karar verebilir.",
+  "gerekce": "Kanunda şart kimliği açıklama ve yakalanmasını sağlama; görselde yalnız 'ihbar' var, bu makul bir kısaltma olabilir. 'İndirim veya ceza yok' takdir yapısı doğru; ihbar edenin define araştıran, edilenin cihaz temin eden olduğu görselde (parmakla gösterme) anlaşılıyor. Kesin hata denemez."
+ },
+ {
+  "id": "r_kulturtabiat_m75_1_0",
+  "okunan": "Suç nedeniyle elkonulan varlıklar mutlaka müzeye teslim edilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu Kanun kapsamında kalan suçlar nedeniyle elkonulan taşınır kültür ve tabiat varlıkları müzeye teslim edilir.",
+  "gerekce": "Kanun emredici ('teslim edilir'); 'mutlaka' bunun vurgusu. 'Taşınır' görselde yazmıyor ama elkoyma zaten taşınır eşyada olur ve görsel taşınır heykel gösteriyor; anlamı bozan bir hata yok."
+ },
+ {
+  "id": "r_kulturtabiat_ozet_ozetx1_0",
+  "okunan": "BİLDİR 3-10-15 (3 GÜN / 10 GÜN / 15 GÜN, altında BİLDİRİM)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Koleksiyoncular, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığına haber vermek şartı ile kendi aralarında değiştirebilir veya satabilirler.",
+  "gerekce": "3 gün (m.4 bulan/malik) ve 10 gün (mülki amir) kanunda var; 15 gün ise koleksiyoncunun satış öncesi haber süresi, aynı zincirde gösterilmesi yanıltıcı. Sayılar kanunda gerçekten var ve hepsi 'haber verme' süresi; çivi ise yalnız 3-10 diyor. Kesin yanlış değil, tutarsız ve yanıltıcı."
+ },
+ {
+  "id": "r_kulturtabiat_ozet_ozetx2_0",
+  "okunan": "1. BİLDİR / BİLDİR 3-10-15 (3, 10, 15 GÜN)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Koleksiyoncular, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığına haber vermek şartı ile kendi aralarında değiştirebilir veya satabilirler.",
+  "gerekce": "Aynı durum: 15 gün başka bir haber verme süresi, '1. BİLDİR' altında tek zincir gibi görünüyor. Sayılar kanunda var, çivi 3-10 diyor; yanıltıcı ama kesin hata değil."
+ },
+ {
+  "id": "r_kulturtabiat_ozet_ozetx2_1",
+  "okunan": "İKRAMİYE PAYI: terazide %80 ve %40 (koşul yazısı yok)",
+  "karar": "DOGRU",
+  "kanun_alinti": "b) Bulunan varlık başkasının mülkü içinde ise Kültür ve Turizm Bakanlığınca varlığın değeri dikkate alınarak, takdir olunacak bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında yarı yarıya paylaştırılır.",
+  "gerekce": "Görselde %80 ve %40 hiçbir koşula bağlanmamış (başkasının mülkü / Devlet arazisi yazmıyor), %80'in bulan ile mülk sahibi arasında paylaşıldığı da yok. Kanun m.64 b ve c bentleri koşulu açıkça ayırıyor; bu eksiklik sayıları anlamsız bırakıyor."
+ },
+ {
+  "id": "r_kvksilme_ayirt_m8_0",
+  "okunan": "M.8-10 — Ayırt — AYIRT: SİLME / YOK ETME / ANONİM HALE GETİRME",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı harf harf düzgün, yazım hatası yok. 'Ayırt' kelimesinin başlıkta iki kez geçmesi üslup tekrarıdır, yazım hatası değildir."
+ },
+ {
+  "id": "r_kvksilme_m11_1_0",
+  "okunan": "politikası YOK: 3 AY içinde (ve 'politikam yok' balonu)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kişisel veri saklama ve imha politikası hazırlama yükümlülüğü olmayan veri sorumlusu, kişisel verileri silme, yok etme veya anonim hale getirme yükümlülüğünün ortaya çıktığı tarihi takip eden üç ay içinde, kişisel verileri siler, yok eder veya anonim hale getirir.",
+  "gerekce": "Kanun 3 ayı 'politika hazırlama yükümlülüğü olmayan' veri sorumlusuna bağlıyor; görsel 'politikası YOK' diyor, yükümlü olup hazırlamayanı ayırmıyor. Bu eksik bir basitleştirme, ama yükümlü olup hazırlamayan için maddede ayrı hüküm de görünmüyor; kesin hata denemez."
+ },
+ {
+  "id": "r_kvksilme_ozet_ozet_0",
+  "okunan": "politika yoksa (3 AY İÇİNDE)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kişisel veri saklama ve imha politikası hazırlama yükümlülüğü olmayan veri sorumlusu, kişisel verileri silme, yok etme veya anonim hale getirme yükümlülüğünün ortaya çıktığı tarihi takip eden üç ay içinde, kişisel verileri siler, yok eder veya anonim hale getirir.",
+  "gerekce": "'Politika yoksa' ifadesi kanundaki 'yükümlülüğü olmayan' nitelemesini düşürüyor; basitleştirme. Sayı (3 ay) doğru. Kesin hata değil, nitelik eksikliği."
+ },
+ {
+  "id": "r_kvksilme_ozet_ozet_1",
+  "okunan": "İmha üç yöntem silme, yok etme, anonim; periyodik en çok 6 ay, politikasız 3 ay, Kurul kısaltabilir.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Periyodik imhanın gerçekleştirileceği zaman aralığı, veri sorumlusu tarafından kişisel veri saklama ve imha politikasında belirlenir. Bu süre her halde altı ayı geçemez.",
+  "gerekce": "Çivideki 'periyodik en çok 6 ay' ve 'Kurul kısaltabilir' kanunla uyumlu. 'Politikasız 3 ay' yükümlülüğü olmayan nitelemesini düşürüyor (basitleştirme). Noktalama iddiası zevk meselesi. Kesin hata denemez."
+ },
+ {
+  "id": "r_mera_m19_1_0",
+  "okunan": "3091 / 2886-75 ile el koyma",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu makamlarca 3091 sayılı Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun veya 2886 sayılı Devlet İhale Kanununun 75 inci maddesi uyarınca gerekli işlemler yapılır.",
+  "gerekce": "Kanun 'gerekli işlemler yapılır' diyor, 'el koyma' ifadesi hiçbir yerde yok. Görsel ve çivi ('el koyar') işlemin niteliğini kanunda olmayan bir terimle yazıyor."
+ },
+ {
+  "id": "r_mera_m19_1_1",
+  "okunan": "muhtar derhâl bildirir",
+  "karar": "DOGRU",
+  "kanun_alinti": "Muhtarlar ve belediye başkanları, mera, yaylak ve kışlaklara tecavüz olduğu takdirde durumu derhal Bakanlık il veya ilçe müdürlüğüne, il ve ilçe müdürlükleri de valilik veya kaymakamlığa bildirmekle yükümlüdürler.",
+  "gerekce": "Kanunda bildirim yükümlüsü 'muhtarlar ve belediye başkanları'; görselde ve çivide yalnız muhtar var, belediye başkanı eksik."
+ },
+ {
+  "id": "r_mera_m20_1_0",
+  "okunan": "valilik izniyle geçici",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Yaylak ve kışlaklarda, 442 sayılı Köy Kanununda öngörülen inşaatlar ile valiliklerden izin alınmak suretiyle imar mevzuatına göre yapılacak kullanma amacına uygun mandıra, suluk, sundurma ve süreklilik göstermeyen barınak ve ağıllar ile Turizm Bakanlığının talebi üzerine turizme açılması uygun görülen bölgelerde ahşap yapılar dışında, ev, ahır ve benzeri inşaatlar yapılamaz.",
+  "gerekce": "'Süreklilik göstermeyen' sözü cümle yapısına göre yalnız 'barınak ve ağıllar'ı ya da hepsini niteliyor olabilir, metin açık değil. Görsel 'geçici'yi dört yapıya yayıyor; ağıl ve 'imar mevzuatına göre' şartı yok. Kesin hata denemez."
+ },
+ {
+  "id": "r_mera_m22_1_0",
+  "okunan": "tahsis dışı/göçen (kapıda çarpı; kapı levhası: BAŞKA YERE GÖÇEN)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Başka yere yerleşme amacı ile bulundukları yeri terkeden çiftçi aileleri, yararlanma hakkını kaybeder. Ancak, bunların sürekli ikamet amacıyla geri dönmeleri halinde, bu hak komisyon kararı ile tanınabilir.",
+  "gerekce": "Genel kural (hak kaybı) görselle uyumlu; geri dönüşte komisyon kararıyla hak tanınması istisnası yok. Etiketteki 'göçen' kelimesi 'göçerler' (m.22/4, yararlanır) ile karışabilir. Kesin hata mı eksik özet mi, belirsiz."
+ },
+ {
+  "id": "r_mera_ozet_ozet_0",
+  "okunan": "Devletin merasını 11 kişilik komisyon tespit-tahdit-tahsis eder,",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Mera, yaylak ve kışlakların tespit, tahdit ve tahsisi Gıda, Tarım ve Hayvancılık Bakanlığınca yapılır. Bu amaçla valinin görevlendireceği bir vali yardımcısı başkanlığında;",
+  "gerekce": "m.6 yapma işini Bakanlığa veriyor, komisyon 'bu amaçla' kurulur; çivi komisyonu özne yapıyor. Öte yandan kanun başka maddelerde 'komisyonun tahsis kararı'ndan söz ediyor ve 11 sayısı doğru. Lafız farkı var, öğretici açıdan kesin hata denemez."
+ },
+ {
+  "id": "r_mera_ozet_ozet_1",
+  "okunan": "6 ay ikamet ×3 ihlal 7–30 gün.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu alanlarda otlatma hakkının üstünde hayvan otlatılamaz, otlatma haklarından fazla hayvan otlatanlardan bu ücret, fazla her hayvan sayısı için üç katı olarak tahsil edilir.",
+  "gerekce": "Çivide '×3' ve '7–30 gün' neye bağlı olduğu yazılmadan art arda sıralanmış ve 'ihlal' kelimesi ikisini birleştiriyor. Kanunda ×3 fazla otlatma ücreti (m.26), 7-30 gün ise 26. maddeye uymayanın hakkının geçici durdurulması (m.27); görselden bu ayrım okunamıyor, sayılar anlamsız kalıyor."
+ },
+ {
+  "id": "r_pvsk_m16_1_0",
+  "okunan": "3) SİLAH = KANUNÎ ŞART",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Zor kullanma yetkisi kapsamında, direnmenin mahiyetine ve derecesine göre ve direnenleri etkisiz hale getirecek şekilde kademeli olarak artan nispette bedenî kuvvet, maddî güç ve kanunî şartları gerçekleştiğinde silah kullanılabilir.",
+  "gerekce": "Görsel kanunun lafzını aynen yansıtıyor ('kanunî şartları gerçekleştiğinde silah'). Bu kart kademe sırasını öğretiyor; şartların listesi (7. fıkra) kartın konusu dışında, hata değil."
+ },
+ {
+  "id": "r_pvsk_m16_3_0",
+  "okunan": "2) UYARI ATIŞI (havaya)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kişinin bu çağrıya uymayarak kaçmaya devam etmesi halinde, önce uyarı amacıyla silahla ateş edilebilir.",
+  "gerekce": "Kanun uyarı ateşinin yönünü söylemiyor, 'havaya' ibaresi kanunda yok. Ancak kanunla çelişmiyor ve uyarı atışı pratikte böyle anlaşılıyor; kanun dosyasında dayanağı görmediğim için DOGRU demiyorum, kesin hata da denemez."
+ }
+]

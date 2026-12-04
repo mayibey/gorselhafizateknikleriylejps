@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p48_terorle_m22_1_0",
+  "okunan": "TEDAVİ etiketli altın akış SYDT FONU'ndan çıkıp yaralı kişiye (tekerlekli sandalye, ilk yardım çantası) iniyor; yanda CAN-MAL YARDIMI ve ŞEHİT ÇOCUĞU ÖĞRENİM (ilk-orta). Çivi: Vatandaşa SYDT Fonu; ölçüyü Fon Kurulu belirler.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Terör eylemlerinden dolayı yaralananların tedavileri Devlet tarafından yapılır.",
+  "gerekce": "Kanuna göre tedaviyi Devlet yapar, fon ise can-mal yardımı ve şehit çocuklarının öğrenim masrafı içindir; görselde tedavi de fondan akıyor, bu kanuna aykırı."
+ },
+ {
+  "id": "p48_terorle_m7_1_0",
+  "okunan": "TERÖR ÖRGÜTLERİ VE PROPAGANDA: TCK 314 / 1-5 YIL.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Terör örgütünün; cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da bu yöntemlere başvurmayı teşvik edecek şekilde propagandasını yapan kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Başlıkta 'ÖRGÜTLERİ VE PROPAGANDA' sırasıyla 'TCK 314 / 1-5 YIL' geliyor; 314 örgüt, 1-5 yıl propaganda için ve ikisi de kanuna uygun. Karışma ihtimali üslup meselesi, hata değil."
+ },
+ {
+  "id": "p48_terorle_ozet_ekx02_0",
+  "okunan": "Sahnede ANAHTAR 1 (TESLİM OL'A İTAATSİZLİK) ile ANAHTAR 2 (SİLAHA DAVRANMA) anahtarlarının arasında kırmızı '+' işareti var; çivi: Teslim olmaz ya da silaha davranırsa.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Terör örgütlerine karşı icra edilecek operasyonlarda \"teslim ol\" emrine itaat edilmemesi veya silah kullanmaya teşebbüs edilmesi halinde kolluk görevlileri, tehlikeyi etkisiz kılabilecek ölçü ve orantıda, doğrudan ve duraksamadan hedefe karşı silah kullanmaya yetkilidirler.",
+  "gerekce": "Kanunda iki durum 'veya' ile bağlı (biri yeter); iki anahtar arasındaki '+' ikisinin birlikte arandığı izlenimi veriyor ve çivi satırındaki 'ya da' ile çelişiyor."
+ },
+ {
+  "id": "p48_tutunzarar_m2_1_0",
+  "okunan": "Kapalı bina, taşıt ve okulda tüketilemez; ev hariç.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "d) Özel hukuk kişilerine ait olan lokantalar ile kahvehane, kafeterya, birahane gibi eğlence hizmeti verilen işletmelerde,",
+  "gerekce": "Satır yanlış bir şey söylemiyor; lokanta/kahvehane de 'kapalı özel bina' kapsamına girer (m.2/1-b ve d). Ayrıntının satırda anılmaması hata değil, kısaltma."
+ },
+ {
+  "id": "p48_tutunzarar_m2_2_0",
+  "okunan": "OLUŞTURULABİİEN (başlıkta, sondan üçüncü harf 'L' yerine 'İ' gibi çizilmiş: ...LABİİEN)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Doğrusu OLUŞTURULABİLEN; görselde 'L' harfi yerine 'İ' yazılmış, başlıkta yazım hatası var."
+ },
+ {
+  "id": "p48_tutunzarar_m3_1_0",
+  "okunan": "REKLAM, TANITIM VE ÖZENDİRME YASAKLA (başlık sağ kenarda kesiliyor)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık sağ kenarda 'YASAKLA' diye kesik bitiyor (YASAKLARI/YASAKLAR olmalı); son harfler görünmüyor."
+ },
+ {
+  "id": "p48_tutunzarar_ozet_sayixayirt_0",
+  "okunan": "15 gün bilgi: Sağlık + Tütün-Alkol Kurumu plakasından çıkan iki ok: biri Tarım ve Orman Bakanlığı rozetine, biri Tütün-Alkol Kurumu rozetine iniyor; Sağlık rozetine bu plakadan ok yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "(6) Tütün ürünleri sektöründe faaliyet gösteren firmalar, ürün, üretim, pazarlama ve diğer aktiviteleri ile ilgili her türlü bilgiyi istenildiği takdirde onbeş gün içerisinde Sağlık Bakanlığına ve Tütün, Tütün Mamulleri ve Alkollü İçkiler Piyasası Düzenleme Kurumuna vermek zorundadır.",
+  "gerekce": "Kanunda 15 gün bilgi Sağlık Bakanlığı ve Kuruma verilir; görselde plakanın bir oku Tarım ve Orman rozetine gidiyor, Sağlık'a gitmiyor. Oklar yanlış eşleşiyor."
+ },
+ {
+  "id": "p49_uyusturucu3298_m4_4_0",
+  "okunan": "izinsiz ham afyon üreten de denetimi savsaklayan muhtar veya kolluk da TCK ile cezalanır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu maddede tanımlanan suçların ekim bölgesi içinde işlenmesi halinde, 21/3/2007 tarihli ve 5607 sayılı Kaçakçılıkla Mücadele Kanununun 23 üncü maddesi hükümleri uygulanmaz.",
+  "gerekce": "Çivi cümlesi m.4'ün ham afyon ve muhtar/kolluk hükümlerine uygun. Ekim bölgesi istisnası sahnede 'EKİM BÖLGESİ 5607 m.23 UYGULANMAZ' etiketiyle zaten var; özet cümleden çıkması hata değil."
+ },
+ {
+  "id": "p49_uyusturucumurakabe_m20_4_0",
+  "okunan": "Köpek eğitimi maddesi ilgili bakanın talebiyle İçişleri TSK Gümrükler Muhafaza'ya teslim edilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İçişleri Bakanının talebi üzerine, İçişleri Bakanlığının ilgili bağlı kuruluşlarına; Millî Savunma Bakanının talebi üzerine Türk Silahlı Kuvvetlerine; Gümrük ve Ticaret Bakanının talebi üzerine Gümrükler Muhafaza Genel Müdürlüğüne;",
+  "gerekce": "Mehazla uyumlu: İçişleri, TSK ve Gümrükler Muhafaza ilgili bakanın talebiyle teslim alır. Telgraf üslubu zevk meselesi; sahnede her kurumun talebi ayrı gösteriliyor."
+ },
+ {
+  "id": "p49_uyusturucumurakabe_m23_4_0",
+  "okunan": "ESRAR AMAÇLI EKİM / 4-12 YIL HAPİS / + 500-10.000 GÜN ADLÎ PARA (okunuyor; ocr '4-11' yanlış okumuş)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Esrar elde etmek amacıyla kenevir ekimi yapan kişi dört yıldan on iki yıla kadar hapis ve beşyüz günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "Yazı net okunuyor ve rakamlar (4-12 yıl, 500-10.000 gün) kanunla birebir; '4-11' makine okuma hatası."
+ },
+ {
+  "id": "p50_yonsesgaz_m14_2_0",
+  "okunan": "AV BAYİI (son 'İ' harfi tabelada çift; yanında mühür var)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Tabelada 'AV BAYİ' yerine 'AV BAYİI' yazılmış; fazladan bir 'I' harfi var, yazım hatası."
+ },
+ {
+  "id": "p50_yonsesgaz_ozet_ozet_0",
+  "okunan": "KURUSIKKI",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Doğrusu KURUSIKI; görselde 'K' harfi iki kez yazılmış."
+ },
+ {
+  "id": "p50_bayrak_m7_1_0",
+  "okunan": "Bayrak yıpranmış kullanılamaz basılan yere konulamaz elbise yapılamaz hakaret edilemez.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Türk Bayrağı, yırtık, sökük, yamalı, delik, kirli, soluk, buruşuk veya layık olduğu manevi değeri zedeleyecek herhangi bir şekilde kullanılamaz.",
+  "gerekce": "Çivi satırı kanunun fiillerini doğru özetliyor; 'yıpranmış' yırtık/sökük/soluk gibi halleri toplayan kısaltma. Noktalama ve diyagram düzeni zevk meselesi, hukuki ya da yazım hatası yok."
+ },
+ {
+  "id": "p50_ohal_m23_1_0",
+  "okunan": "3/b'de teslim olmayana duraksamadan ateş, soruşturma tutuksuz. (Sahnede 'NORMAL OHAL: kanun gerektiriyorsa', '3/b ŞİDDET OHAL'i', TESLİM OL megafonu, VALİ/EMİR İLAN EDİLİR.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Olağanüstü halin, bu Kanunun 3 üncü maddesinin (b) bendi gereğince ilan edilmesi halinde, silah kullanma yetkisini sahip bulunan güvenlik kuvvetlerinin teslim ol emrine itaat edilmemesi veya silahla mukabeleye yeltenilmesi veya güvenlik kuvvetlerinin meşru müdafaa durumuna düşmeleri halinde görevli güvenlik kuvvetleri mensupları doğruca ve duraksamadan hedefe ateş edebilirler.",
+  "gerekce": "Satır '3/b'de' diye kapsamı sınırlıyor ve 'teslim olmayana' kanundaki koşullardan biri; mutlak yetki izlenimi verilmiyor. Silahla mukabele/meşru müdafaa koşulları kısaltmadır, yanlış değil."
+ },
+ {
+  "id": "p50_eimza_m5_1_0",
+  "okunan": "Islak imzayla eşdeğer; banka mektubu ve kefalet senedi yasak dışı. (Sahnede BANKA TEMİNAT MEKTUBU ve TR SİGORTA KEFALET SENEDİ tam yazılı; alt kutularda HARİÇ: BANKA MEKTUBU / KEFALET SENEDİ.)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kanunların resmî şekle veya özel bir merasime tabi tuttuğu hukukî işlemler ile banka teminat mektupları ve Türkiye’de yerleşik sigorta şirketleri tarafından düzenlenen kefalet senetleri dışındaki teminat sözleşmeleri, güvenli elektronik imza ile gerçekleştirilemez.",
+  "gerekce": "Kanun metni görselle uyumlu (banka teminat mektubu ve sigorta şirketi kefalet senedi e-imzayla yapılabilir). Alt kutu ve çivide 'teminat' ve 'sigorta şirketi' kelimeleri kısaltılmış, sahnede tam; bunun hata mı kısaltma mı sayılacağı yazı tercihine bağlı."
+ },
+ {
+  "id": "p50_kvkk_m28_1_0",
+  "okunan": "TAM (f.1): KVKK HİÇ uygulanmaz; kapıların altında AİLE OCAĞI, ANONİM İSTATİSTİK, SANAT-BİLİM-İFADE, KALKANLI DEVRİYE, ADALET TERAZİSİ. Çivi: Tamda Kanun hiç uygulanmaz...",
+  "karar": "DOGRU",
+  "kanun_alinti": "c) Kişisel verilerin millî savunmayı, millî güvenliği, kamu güvenliğini, kamu düzenini, ekonomik güvenliği, özel hayatın gizliliğini veya kişilik haklarını ihlal etmemek ya da suç teşkil etmemek kaydıyla, sanat, tarih, edebiyat veya bilimsel amaçlarla ya da ifade özgürlüğü kapsamında işlenmesi.",
+  "gerekce": "m.28/1-a (üçüncü kişiye verilmemek ve veri güvenliği kaydı) ve c bendinin kayıtları görselde yok; 'HİÇ uygulanmaz' koşulsuz görünüyor. Kısmî istisnada 'ölçülü + amaca uygun kaydıyla' verildiği halde tam istisnada kayıt verilmemiş."
+ },
+ {
+  "id": "p6_brtck_m29_1_0",
+  "okunan": "Haksız fiilin doğurduğu öfkeyle suç işleyene ceza 1/4-3/4 indirilir. (Görselde 1/4-3/4 İNDİRİM.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir.",
+  "gerekce": "Kanunda ağırlaştırılmış müebbet (18-24 yıl) ve müebbet (12-18 yıl) için indirim değil sabit aralık var; 1/4-3/4 yalnız 'diğer hallerde'. Görselde bu ayrım yok, indirim herkese uygulanıyormuş gibi."
+ },
+ {
+  "id": "p6_brtck_m32_1_0",
+  "okunan": "Tam akıl hastasına ceza yok, güvenlik tedbiri var; kısmîde ceza indirilir. (Sahnede KISMÎ: ceza + İNDİRİM, 'altıda bir', 1/6.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Birinci fıkrada yazılı derecede olmamakla birlikte işlediği fiille ilgili olarak davranışlarını yönlendirme yeteneği azalmış olan kişiye, ağırlaştırılmış müebbet hapis cezası yerine yirmibeş yıl, müebbet hapis cezası yerine yirmi yıl hapis cezası verilir. Diğer hallerde verilecek ceza, altıda birden fazla olmamak üzere indirilebilir.",
+  "gerekce": "Kanunda indirim 'altıda birden fazla olmamak üzere' (en çok 1/6) ve 'indirilebilir' (isteğe bağlı); görsel kesin 'altıda bir' diyor. Müebbet için 25/20 yıl sabit cezalar da yok."
+ },
+ {
+  "id": "p6_brtck_m79_1_0",
+  "okunan": "ZAMANAŞIMI İŞLEMEZ (altın levhada, hourglass simgesiyle); çivi: Menfaat için göçmen kaçakçılığı 5-8 yıl ve adli para; teşebbüs bile tamamlanmış sayılır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kişi, beş yıldan sekiz yıla kadar hapis ve bin günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "m.79'da zamanaşımı işlemez hükmü yok. 'Bu suçlardan dolayı zamanaşımı işlemez' ifadesi yalnız soykırım, insanlığa karşı suçlar ve örgüt (m.76-78) maddelerinde geçiyor; göçmen kaçakçılığına genel zamanaşımı uygulanır."
+ },
+ {
+  "id": "p6_brtck_m99_1_0",
+  "okunan": "RIZALI AMA YETKİSİZ → 1-3 YIL (KISIRLAŞTIRMA m.101 sütununda; yanında YETKİSİZ KİŞİ YAPARSA → 1/3 ARTAR ve 3-6 YIL)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) Rızaya dayalı olsa bile, kısırlaştırma fiilinin yetkili olmayan bir kişi tarafından işlenmesi halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.",
+  "gerekce": "TCK m.101/2 tam olarak bu hükmü içeriyor: rızalı olsa bile yetkisiz kişi yaparsa 1-3 yıl. Uydurma değil; 3-6 yıl ve 1/3 artırım da m.101/1'e uygun."
+ }
+]

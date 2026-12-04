@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_resmiyazisma_m6_1_0",
+  "okunan": "fizikselde üst yazı tek yüz, ek çift yüz",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Zorunlu hâllerde veya olağanüstü durumlarda hazırlanacak belgelerin üst yazıları için kâğıdın bir yüzü kullanılır. Ancak üst yazının ekleri için kâğıdın her iki yüzü de kullanılabilir.",
+  "gerekce": "Kanun da fiziksel (zorunlu/olağanüstü) ortamda üst yazıya tek yüz, eke çift yüz diyor; 'kullanılabilir' sadeleştirilmiş ama görsel dizisinde fiziksel=zorunlu hâl zaten işleniyor. Yanlış öğretmiyor."
+ },
+ {
+  "id": "r_resmiyazisma_m8_1_0",
+  "okunan": "1. panelde sol, sağ ve üst oklarına ek olarak alt kenarda da 1,5 cm oku var; alt etiket 'kenar 1,5 cm'",
+  "karar": "DOGRU",
+  "kanun_alinti": "Belgenin yazı alanı sayfanın üst, sol ve sağ kenarından 1,5 cm boşluk bırakılarak düzenlenir.",
+  "gerekce": "Görselde sayfanın alt kenarında da 1,5 cm ölçü oku açıkça var; kanun yalnız üst, sol ve sağ kenarı sayıyor, alt kenar yok."
+ },
+ {
+  "id": "r_resmiyazisma_ozet_ozet_0",
+  "okunan": "KAREKOD İLE GÖNDERİM (alt etiket: DOĞRULAMA VE GÖNDERİM)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Belge doğrulama işlemi, doğrulama kodu ve karekod ile Dijital Türkiye (e-Devlet) üzerinden sağlanır.",
+  "gerekce": "8. adımın başlığı karekodu gönderim aracı yapıyor; kanunda karekod belge doğrulama içindir, gönderim m.30'da ayrı düzenlenmiş."
+ },
+ {
+  "id": "r_resmiyazisma_ozet_sonxhukumler_0",
+  "okunan": "SÜRESİNDE CEVAP VERİLMEYEN YAZIYA İKİNCİ KEZ TEKİT YAZISI YAZILIR. (zarfta TEKİT 2. KEZ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Belgeye süresi içinde cevap verilmemesi durumunda muhataba tekit yazısı yazılabilir (Örnek 24).",
+  "gerekce": "Kanun 'yazılabilir' diyor (isteğe bağlı) ve 'ikinci kez' kavramı yok; görsel 'yazılır' ve 'ikinci kez' ile hem zorunlu yapıyor hem uyduruyor."
+ },
+ {
+  "id": "r_resmiyazisma_ozet_sonxhukumler_1",
+  "okunan": "UYGUN YAZILMAYAN BELGE ÖNCE UYARILIR; ISRAR EDİLİRSE GÖNDERENE İADE EDİLİR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Söz konusu durumun devam etmesi hâlinde, süreli belgeler hariç müteakip belgeler gerekçesi belirtilerek iade edilebilir.",
+  "gerekce": "Kanunda uyarı da iade de 'edilebilir' (isteğe bağlı), iade yalnız 'müteakip belgeler' için ve süreli belgeler hariç; görsel zorunlu ve istisnasız yazıyor."
+ },
+ {
+  "id": "r_resmiyazisma_ozet_sonxhukumler_2",
+  "okunan": "BU YÖNETMELİK YÜRÜRLÜĞE GİRİNCEYE KADAR YAPILAN ATIFLAR BU YÖNETMELİĞE SAYILIR.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Diğer mevzuatta, birinci fıkrada belirtilen mülga yönetmeliğe yapılan atıflar bu Yönetmeliğe yapılmış sayılır.",
+  "gerekce": "Cümle 'mülga yönetmeliğe yapılan' kısmını söylemiyor ve zaman sınırı koyuyor, ama paneldeki mülga 2014/7074 kitabı ve oklar bağlamı veriyor; kesin hata mı sadeleştirme mi net değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_ayirt_m6_0",
+  "okunan": "Subay hep 4 yıl üniversite,",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "en az 4 yıl süreli fakülte veya yüksekokul mezunu olmak.",
+  "gerekce": "Üst panel 'EN AZ 4 YIL fakülte/yüksekokul' diyor; çivi cümlesindeki 'hep' astsubayla (branşa göre okul) karşıtlık kuruyor. Zevk/sadeleştirme meselesi."
+ },
+ {
+  "id": "r_sozlesmeliyon_ayirt_m6_1",
+  "okunan": "yaş 27 ya da 24.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Düzeltilmemiş nüfus kaydına göre müracaat yapılan yılın Ocak ayının ilk günü itibariyle yirmi yedi yaşını, lisansüstü öğrenimlerini tamamlamış olanlar için otuz iki yaşını bitirmemiş olmak.",
+  "gerekce": "Panellerde subay 27 / lisansüstü 32, astsubay 4+yıl→27 / az→24 doğru ve ayrı gösterilmiş; çivi cümlesi iki sınıfı özetleyen kısa hatırlatma, tutarlar kanunla uyumlu."
+ },
+ {
+  "id": "r_sozlesmeliyon_ayirt_m8_0",
+  "okunan": "Subay 7, astsubay 4; ikisi 12 bitmeden yüzde 90 ister.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Yedinci fiili hizmet yılına başlamış veya on ikinci fiili hizmet yılını bitirmemiş olmak.",
+  "gerekce": "Sayılar kanunla uyumlu (7./4. yıla başlamış, 12. yılı bitirmemiş, sicil %90); birimler sahnede 'yıl', '%90 SİCİL' anahtarı, EK-C ve sınav ile gösterilmiş. Kısa çivi cümlesi, hata değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m12_1_0",
+  "okunan": "KOMUTANLIK ARALIKTA AYARLAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Kuvvet Komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sözleşme sürelerini azami ve asgari sözleşme sınırlarını aşmamak kaydıyla her sınıf ve branşa göre çıkaracakları yönergelerde ayrıca belirleyebilirler.",
+  "gerekce": "Kanun komutanlıkların 3-9 yıl aralığında yönergeyle belirleyebileceğini söylüyor; görsel bunu sadeleştirmiş, yanlış değil. Rozet 'JANDARMA KOMUTANLIĞI' kısaltma, hukuki hata sayılmaz."
+ },
+ {
+  "id": "r_sozlesmeliyon_m13_1_0",
+  "okunan": "Rütbe bekleme süresi muvazzafla aynı; kadro yoksa derece ilerler.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Sözleşmeli subaylardan üst rütbede kadro açığı bulunmadığı için terfi edemeyenler, terfi şartlarını haiz olmak kaydıyla sözleşme süresinin sonuna kadar derece ilerlemesi yaparlar.",
+  "gerekce": "Kanunda derece ilerlemesi yalnız sözleşmeli subaylar için ve 'terfi şartlarını haiz olmak kaydıyla'; görsel ve çivi bunu astsubayı da kapsayacak biçimde, şartsız genelliyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_m13_1_2",
+  "okunan": "MUVAZZAFLA AYNI BEKLEME SÜRESİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Sözleşmeli subayların ve astsubayların rütbe bekleme süreleri hakkında, 27/07/1967 tarihli ve 926 sayılı Türk Silahlı Kuvvetleri Personel Kanununda muvazzaf subaylar ve astsubaylar için belirlenen süreler uygulanır.",
+  "gerekce": "Kanunun ana kuralı tam olarak bu: muvazzaflar için belirlenen süreler uygulanır. Fazla öğrenim istisnaları ayrıntı; 926 ayrıca 'SAYILI KANUN' olarak görselde yazılı."
+ },
+ {
+  "id": "r_sozlesmeliyon_m14_1_0",
+  "okunan": "3 AY KALA bildirim yoksa biter",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Her sözleşme süresinin sona erme tarihinden en az 3 ay önce taraflar sözleşmeyi yenileyeceklerine dair yazılı bildirimde bulunmadıkları taktirde sözleşme kendiliğinden sona erer.",
+  "gerekce": "Kanun 'en az 3 ay önce yazılı bildirim yoksa kendiliğinden sona erer' diyor; görsel aynı sonucu kısa veriyor. 'Yazılı/taraflar' ayrıntısı sadeleştirme, yanlış öğretmiyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_m14_1_1",
+  "okunan": "YURTDIŞI 6 AY + ÖĞRENİM → 2 KATI UZATMA",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "yabancı memleketlere 6 ay veya daha uzun süreli öğrenim, staj, kurs, ihtisas veya görgü ve bilgilerini artırmak maksadıyla gidenlerin sözleşme süreleri, gidiş ve dönüş tarihleri arasında geçen sürenin iki katı kadar",
+  "gerekce": "Kanun yurtdışı 6 ay veya daha uzun öğrenim vb. için süreyi iki katı uzatıyor; görsel bunu doğru veriyor. Yurtiçi 1 kat görselde hiç iddia edilmiyor, eksik ayrıntı hata değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m15_1_0",
+  "okunan": "ÖN SÖZLEŞME DÜŞER",
+  "karar": "DOGRU",
+  "kanun_alinti": "Sözleşmeli subay veya sözleşmeli astsubay adaylarının ön sözleşmeleri, aşağıdaki nedenlerle süresinin bitiminden önce feshedilebilir:",
+  "gerekce": "Kanun ön sözleşmenin 'feshedilebileceğini' (idare takdiri) söylüyor, kendiliğinden düşmesini değil; görselde damga ve çivi 'düşer' diyerek hükmü kesinleştiriyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_m15_1_1",
+  "okunan": "Askerî eğitimin 1/3'üne katılmaz veya şartları yitirirse",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "ç) Askerî eğitimin üçte birine çeşitli nedenlerle katılmamak.",
+  "gerekce": "Yazılan iki neden kanunda var; görsel seçilmiş örnek veriyor ve tam liste serideki m.15 fesih sebepleri görselinde ayrıca işleniyor. Kapsam tercihi, hata değil."
+ },
+ {
+  "id": "r_sozlesmeliyon_m15_2_0",
+  "okunan": "3) NİTELİK/SAĞLIK kaybı",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "g) Sözleşmeli subay veya sözleşmeli astsubay olmak için gerekli nitelik ve şartlardan herhangi birini taşımadığı sonradan anlaşılmak veya sözleşme süresi içinde bu niteliklerinden herhangi birini kaybetmek.",
+  "gerekce": "Yazılı madde kanunda var ve doğru; eksik sebepler (yetersizlik, ahlak, siyasi faaliyet) aynı konunun m.15 öteki görselinde geçiyor. Liste 'tüm sebepler' diye sunulmuyor."
+ },
+ {
+  "id": "r_sozlesmeliyon_m16_1_0",
+  "okunan": "eubay 15. yıl /",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Görselde 'subay' yerine 'eubay' yazıyor (baştaki 's' eksik/bozuk, kırpmada ve tam görselde okunuyor). Doğrusu 'subay'."
+ },
+ {
+  "id": "r_sozlesmeliyon_m16_1_1",
+  "okunan": "net maaşın 2 KATI × hizmet yılı",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: m.16-19 verilen mehaz dosyalarında bulunmuyor (en son madde m.15, sonra m.22); tazminat katı, 9 yıl ve 'yurtdışı masrafın 4 katı' bu kaynaktan doğrulanamadı."
+ },
+ {
+  "id": "r_sozlesmeliyon_m16_1_2",
+  "okunan": "subay adayı 9/1 (astsubay adayı 11/1)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında yok: m.16-17 mehaz dosyalarında bulunmuyor; 9/1, 11/1 ve emsal aylık 15./18. yıl ifadesi bu kaynaktan doğrulanamadı."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_cevre_m20_1_0",
+  "okunan": "HAPİS YOK (kırmızı etiket); alt şeritte: \"Madde yirmi baştan sona idari para cezasıdır, hapis değildir.\"",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İdarî nitelikteki cezalar şunlardır:",
+  "gerekce": "Kart yalnız m.20 için konuşuyor ve m.20 baştan sona idari para cezası bentlerinden oluşuyor, hapis içermiyor. Diğer kanunların cezası m.27 ile saklı ve aynı seride ayrı kartta anlatılıyor; mutlak ifade m.20 ile sınırlı olduğundan yanıltıcı değil."
+ },
+ {
+  "id": "r_cevre_m20_1_1",
+  "okunan": "her ihlal ayrı makbuz",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İdarî nitelikteki cezalar şunlardır:",
+  "gerekce": "Yazı, üç ayrı fiilin (duman, tehlikeli atık, gürültü) her birine ayrı ceza bendi bağlandığını anlatan görsel bir benzetme. m.20 her fiile kendi bendinde ayrı tutar bağlıyor; kanunda \"makbuz\" sözü yok ama anlam kanuna aykırı değil."
+ },
+ {
+  "id": "r_cevre_m20_1_2",
+  "okunan": "CEZASI (başlıktaki \"İDARİ PARA CEZASI REJİMİ\" içinde); kırpmadaki yazı net ve tam",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpma başlık şeridindeki CEZASI kelimesini gösteriyor; harfler net ve zıtlık yeterli. (Bilet üstündeki büyük \"CEZASI\" sözcüğünün baş harfi C başparmakla kısmen örtülüyor ama kırpılan bölge o değil ve sözcük bağlamdan okunuyor.)"
+ },
+ {
+  "id": "r_cevre_m20_1_3",
+  "okunan": "Madde yirmi baştan sona idari para cezasıdır, hapis değildir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İdarî nitelikteki cezalar şunlardır:",
+  "gerekce": "Bu kart m.20 serisinin giriş kartı; tutar, artırım ve kat katsayıları aynı seride m.20 için ayrı kartlarda (deniz kirliliği, tehlikeli atık, ÖÇK/kurum/CB) veriliyor. Tek kartta her unsurun bulunmaması hata değil, kapsam tercihi."
+ },
+ {
+  "id": "r_cevre_m20_2_0",
+  "okunan": "100 GROSTON (terazide ağırlık; sol altta 1 / 10 / 100 GROSTON ağırlıkları)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Petrol ve petrol türevleri (ham petrol, akaryakıt, sintine, slaç, slop, rafine ürün, yağlı atık vb.) tahliyesi veya deşarjı yapan tankerlerden, bin (dahil) grostona kadar olanlar için groston başına 400 Türk lirası (5.752,34 TL), bin ilâ beşbin (dahil) groston arasında olanlara, bu miktar ve ilave her groston başına 100 Türk lirası (1.438,13 TL), beşbin grostondan fazla olanlara ise, yukarıdaki miktarlar ve ilave her groston başına 10 Türk lirası (143,75 TL),",
+  "gerekce": "Ağırlıklar yalnız \"ceza grostona göre artar\" fikrini görselleştiriyor; görselde eşik ya da tutar iddiası yok, 100 groston ayrıca kanundaki gerçek eşiklerden biri. Ceza gerçekten groston büyüklüğüne göre kademeli artıyor, görsel bununla çelişmiyor."
+ },
+ {
+  "id": "r_cevre_m20_2_1",
+  "okunan": "Deniz cezası grostona göre artar, tehlikeli madde deşarjında on kat olur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Tehlikeli madde ve atıkların deşarjı durumunda uygulanacak idarî para cezaları, petrol ve türevleri kategorisi esas alınarak on katı verilir.",
+  "gerekce": "Cümle kanundaki hükmü doğru özetliyor: tehlikeli madde/atık deşarjında ceza, petrol ve türevleri kategorisi esas alınarak on kat. Kanundaki yüz bin groston sınırı groston hesabına ilişkin ve bu on katın ayrı bir üst sınırı değil; tutarın verilmemesi kapsam tercihi."
+ },
+ {
+  "id": "r_cevre_m20_4_0",
+  "okunan": "Tehlikeli atığı ülkeye sokmak, bildirimsiz ihraç ve transit en ağır cezadır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "t) Tehlikeli atıkların her ne şekilde olursa olsun ülkeye girişini sağlayanlara ayrı ayrı 2.000.000 Türk Lirası (69.937.946 TL) idarî para cezası verilir. u) Tehlikeli atıkları ilgili mercilere ön bildirimde bulunmadan ihraç eden veya transit geçişini yapanlara 2.000.000 Türk Lirası (69.937.946 TL) idarî para cezası verilir.",
+  "gerekce": "Hüküm doğru: t) bendi ülkeye girişe, u) bendi önbildirimsiz ihraç ve transite 2.000.000 TL idari para cezası veriyor (m.20 içindeki sabit tutarların en yükseği). \"Ayrı ayrı\" iki fiil ayrı bentte ayrı ceza aldığı için sonuçta yanlış değil; tutarın yazılmaması kapsam tercihi."
+ },
+ {
+  "id": "r_cevre_m20_5_0",
+  "okunan": "ÖÇK iki kat kurum üç kat, on kata artırma yalnız Cumhurbaşkanında. (bölgede: ×10 yalnız CUMHURBAŞKANI, \"artırma kolu KİLİTLİ\")",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir.",
+  "gerekce": "Kanun Cumhurbaşkanına cezaları \"on katına kadar\" artırma yetkisi veriyor (üst sınır); kartta \"×10\" ve \"on kata artırma\" sabit çarpan gibi yazılmış, \"kadar\" kaybolmuş. ÖÇK iki kat ve kurum üç kat (yalnız sayılı bentler) doğru. Hata küçük ama sınavda \"on katına kadar\" tuzak olabilir."
+ },
+ {
+  "id": "r_cevre_m27_1_0",
+  "okunan": "ikisi birlikte uygulanır (alt cümle: Çevre idari cezası diğer kanun cezasını engellemez, ikisi birlikte uygulanır.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Madde 27 – Bu Kanunda yazılı fiiller hakkında verilecek idari nitelikteki cezalar, bu fiiller için diğer kanunlarda yazılı cezaların uygulanmasına engel olmaz.",
+  "gerekce": "Kanun \"engel olmaz\" diyor; kart \"biri ötekini engellemez\" diyor, anlam aynı. \"İkisi birlikte uygulanır\" sade anlatım için kısaltma; bilet simgelerindeki TL işareti yalnız sembol, diğer kanun cezasının hapis olabileceğini dışlamıyor. Ayrıntı/zevk meselesi."
+ },
+ {
+  "id": "r_cevre_ozet_ozet_0",
+  "okunan": "ÖÇK ×2 / kurum ×3 / CB ×10 (m.20 kutusunda)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir.",
+  "gerekce": "m.20 kartıyla aynı sorun: Cumhurbaşkanı için kanun \"on katına kadar\" diyor, özet kutuda \"CB ×10\" sabit çarpan gibi. Ek olarak \"kurum ×3\" burada \"yalnız sayılı bentler\" kaydı olmadan veriliyor ve ÖÇK kısaltması açıklanmıyor; asıl hata CB ×10 (düşük önem, kısaltma kısıtı)."
+ },
+ {
+  "id": "r_cmk_m168_1_0",
+  "okunan": "Kolluk olay yerinde engel olanı men eder, her işlem tutanağa bağlanır. (etiket: KOLLUK: ENGEL OLANI MEN EDER (GEREKİRSE ZOR))",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Madde 168 – (1) Olay yerinde görevine ait işlemlere başlayan adlî kolluk görevlisi, bunların yapılmasına engel olan veya yetkisi içinde aldığı tedbirlere aykırı davranan kişileri, işlemler sonuçlanıncaya kadar ve gerektiğinde zor kullanarak bundan men eder.",
+  "gerekce": "Görselde üniformalarda \"ADLİ KOLLUK\" yazıyor, yani adli kolluk görevlisi gösteriliyor; özet cümlede \"kolluk\" demek sade anlatım. \"Tedbirlere aykırı davrananlar\" ayrıntısı eksik ama engel olanı men etmek hükmün özü; yanlış bilgi yok."
+ },
+ {
+  "id": "r_cmk_m168_1_1",
+  "okunan": "Her soruşturma işlemi tutanağa geçer. (altında YER, TARİH, BAŞLAMA - BİTİŞ SAATİ, KATILANLAR; imzadan kaçınırsa NEDENİ YAZILIR)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) Her soruşturma işlemi tutanağa bağlanır. Tutanak, adlî kolluk görevlisi, Cumhuriyet savcısı veya sulh ceza hâkimi ile hazır bulunan zabıt kâtibi tarafından imza edilir.",
+  "gerekce": "Tutanak içeriği ve imzadan kaçınmada nedenin yazılması m.169 ile uyumlu; sahnede zabıt katibi de gösteriliyor. Kimin imzaladığı ve okutma ayrıntısı eksik ama bu eksiklik yanlış bilgi vermiyor."
+ },
+ {
+  "id": "r_cmk_m170_1_0",
+  "okunan": "KYOK'a 2 HAFTA sulh ceza hâkimliğine itiraz",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Madde 173 – (1) Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren iki hafta içinde, bu kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir.",
+  "gerekce": "Süre (iki hafta) ve merci (sulh ceza hâkimliği) m.173/1 ile birebir tutuyor. İtiraz edenin suçtan zarar gören olduğu ve sürenin tebliğden başladığı yazılmamış; bu eksiklik yazılanı yanlış yapmıyor."
+ },
+ {
+  "id": "r_cmk_m170_1_1",
+  "okunan": "M.170-174 (başlık: 5271 CEZA MUHAKEMESİ KANUNU · M.170-174 — SORUŞTURMA SONU: İDDİANAME VE KYOK.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Mahkeme tarafından, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş gün içinde soruşturma evresine ilişkin bütün belgeler incelendikten sonra, eksik veya hatalı noktalar belirtilmek suretiyle; a) 170 inci maddeye aykırı olarak düzenlenen, b) (Değişik:17/10/2019-7188/20 md.) Suçun sübûtuna doğrudan etki edecek mevcut bir delil toplanmadan düzenlenen, c) (Değişik:17/10/2019-7188/20 md.) Önödemeye veya uzlaştırmaya ya da seri muhakeme usulüne tâbi olduğu soruşturma dosyasından açıkça anlaşılan işlerde önödeme veya uzlaştırma ya da seri muhakeme usulü uygulanmaksızın düzenlenen, d) (Ek:17/10/2019-7188/20 md.) Soruşturma veya kovuşturma yapılması izne veya talebe bağlı olan suçlarda izin alınmaksızın veya talep olmaksızın düzenlenen, İddianamenin Cumhuriyet Başsavcılığına iadesine karar verilir.",
+  "gerekce": "Başlık m.170-174 diyor ama kartta m.174 (iddianamenin iadesi, 15 gün) hiç yok ve ayrı bir m.174 kartı da yok (klasörde cmk_m174 bulunmuyor). Başlık kapsamı içerikten geniş; yazılan bilgiler yanlış değil, düşük-orta önem. m.172/2 eksikliği kapsam tercihi."
+ },
+ {
+  "id": "r_cmk_m175_1_0",
+  "okunan": "GELMEZSEN ZORLA GETİRİLİRSİN! (çağrı kâğıdı üzerinde)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "(2) Tutuklu olmayan sanığa tebliğ olunacak çağrı kâğıdına mazereti olmaksızın gelmediğinde zorla getirileceği yazılır.",
+  "gerekce": "Kanun, tutuklu olmayan sanığa tebliğ edilen çağrı kâğıdına \"mazereti olmaksızın gelmediğinde zorla getirileceği\" yazılmasını ister; kâğıttaki kısa yazıda \"mazeretsiz\" kaydı yok. Sınavda önemli olabilecek bir ayrıntı ama kâğıt üzerindeki slogan kısaltması olarak da okunabilir."
+ },
+ {
+  "id": "r_cmk_m175_1_1",
+  "okunan": "İddianamenin kabulüyle kovuşturma başlar, sanığa çağrı en az bir hafta önce.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Madde 175 – (1) İddianamenin kabulüyle, kamu davası açılmış olur ve kovuşturma evresi başlar.",
+  "gerekce": "Cümle m.175/1 (kabulle kovuşturma başlar) ve m.176/4 (çağrı kâğıdı tebliği ile duruşma arası en az bir hafta) ile uyumlu. \"Kamu davası açılmış olur\" ve iddianamenin çağrı kâğıdıyla birlikte tebliği ayrıntıları eksik ama kartta çağrı kâğıdının tebliği ayrıca gösteriliyor; hata yok."
+ },
+ {
+  "id": "r_cmk_m182_1_0",
+  "okunan": "SANIKSIZ DURUŞMA YOK (alt kutuda: SANIKSIZ DURUŞMA YAPILAMAZ)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(1) Kanunun ayrık tuttuğu hâller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılmaz. Gelmemesinin geçerli nedeni olmayan sanığın zorla getirilmesine karar verilir.",
+  "gerekce": "Sanıksız duruşma yapılmaması m.193/1 genel kuralı; ayrık haller (m.195, m.196, m.193/2) kanunda ayrıca saklı. Kartta bağışıklık (m.196) zaten gösteriliyor, \"genel kural\" olarak anlatım yanıltıcı değil; tüm istisnaların tek kartta olması gerekmez."
+ },
+ {
+  "id": "r_cmk_m182_1_1",
+  "okunan": "SORGUSU YAPILMIŞ SANIK BAĞIŞIK / İSTİNABE (ALT SINIR 5 YIL+ HARİÇ)",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.",
+  "gerekce": "m.196/1 uyarınca bağışık tutma mahkemenin takdiridir ve \"5 yıl\" istisnası yoktur; \"alt sınırı beş yıl ve daha fazla hapis\" istisnası yalnız istinabe yoluyla sorguya aittir (196/2). Kutuda iki kural \"/\" ile birleştirilip tek parantezli istisnayla bitiyor; okuyan bağışıklığın da 5 yıl+ suçlarda olmadığını sanabilir."
+ },
+ {
+  "id": "r_cmk_m182_1_2",
+  "okunan": "Duruşma herkese açıktır, ahlak ya da çocuk sanıkta kapalı yapılır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) Genel ahlâkın veya kamu güvenliğinin kesin olarak gerekli kıldığı hâllerde, duruşmanın bir kısmının veya tamamının kapalı yapılmasına mahkemece karar verilebilir.",
+  "gerekce": "Kartın üstünde kamu güvenliği de yazılı (\"GENEL AHLÂK / KAMU GÜVENLİĞİ\"), 18 yaş altı için \"ZORUNLU KAPALI\" (m.185) ayrı bayrakta gösteriliyor; ihtiyari ve zorunlu kapalılık ayrılmış. Alt cümle kısaltma; hükmün kapalı açıklanması ayrıntısı eksik ama yanlış değil."
+ },
+ {
+  "id": "r_cmk_m22_1_0",
+  "okunan": "sorguya kadar sonradan öğrenme: 7 GÜN",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Sonradan ortaya çıkan veya öğrenilen sebeplerle duruşma veya inceleme bitinceye kadar da hâkimin reddi istenebilir. Ancak bu istemin, ret sebebinin öğrenilmesinden itibaren yedi gün içinde yapılması şarttır.",
+  "gerekce": "Sonradan öğrenilen ret sebebinde 7 gün, öğrenmeden itibaren işler ve duruşma/inceleme bitinceye kadar istenebilir (m.25/2); \"sorguya kadar\" kuralı ise tarafsızlığı şüpheye düşüren sebeplerin süresidir (m.25/1). Kart iki ayrı süreyi karıştırıyor."
+ }
+]

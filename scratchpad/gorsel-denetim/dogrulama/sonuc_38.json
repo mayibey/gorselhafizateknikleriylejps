@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p33_yonsucesyasi_m3_1_1",
+  "okunan": "KAZANÇ = menfaat",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "ğ) Kazanç: Suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddî menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan yahut bunların karşılığını oluşturan ekonomik malvarlığı değerlerini,",
+  "gerekce": "Tanımın çekirdeği maddî menfaattir; kısa etiket sadeleştirmedir, yanlış bir şey söylemiyor. Eksik ayrıntı zevk/sadeleştirme meselesi."
+ },
+ {
+  "id": "p33_yonsucesyasi_m5_2_0",
+  "okunan": "24 saatte onaya sun, hâkim 48 saatte karar vermezse elkoyma kalkar.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hâkim kararı olmaksızın yapılan elkoyma işlemi yirmi dört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırk sekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.",
+  "gerekce": "Kartın söylediği kanunla uyumlu; 'onaya sun' ifadesi zaten hâkim kararı olmayan durumu çağrıştırıyor. Ön koşulun yazılmaması sadeleştirme, yanlış hüküm değil."
+ },
+ {
+  "id": "p33_yonsucesyasi_m5_3_0",
+  "okunan": "SUÇ EŞYASI YÖNETMELİĞİ · M.5 — MAĞDURA BİLDİRİM + ZİLYET TALEBİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Başlık görselde düzgün yazılmış, yazım/dizgi hatası yok; OCR'daki bozukluk makine hatası."
+ },
+ {
+  "id": "p33_yonsucesyasi_m7_1_0",
+  "okunan": "Mühürsüz ve ambalajsız eşya emanete giremez.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Emanet memuru, 5 inci maddedeki usule göre ambalajlanmamış veya mühürlenmemiş olan suç eşyasını teslim alamaz.",
+  "gerekce": "Kanun 'veya' diyor (biri eksikse bile teslim alınmaz); kartın 've' bağlacı ikisinin birlikte eksikliğini şart gibi gösteriyor. Sınavda tuzak olabilecek bir ayrım."
+ },
+ {
+  "id": "p33_yonsucesyasi_ozet_ozet_0",
+  "okunan": "Başsavcılık gözetiminde: doğru süre, doğru mühür, doğru kapı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "MADDE 4 - (1) Suç eşyası ile ilgili işlemler, Cumhuriyet başsavcılığının sürekli gözetim ve denetimi altında emanet bürosunca yürütülür.",
+  "gerekce": "Özet kartın çivi satırı sloganlaşmış ama yanlış değil; içeriğin yetersizliği öğreticilik/zevk meselesi, hata değil. Gözetim, süre ve kapı kanundaki unsurlarla uyumlu."
+ },
+ {
+  "id": "p33_yonsucesyasi_ozet_surexayirt_0",
+  "okunan": "ocak şub mar nis EXL(may?) MAZ(haz?) AĞU TEM EĞU EYL EKİ — çark üzerindeki ay kısaltmaları",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Çarkta ay adları bozuk: 'EXL' (MAY olmalı), 'MAZ' (HAZ), 'EĞU' (anlamsız) ve 'AĞU/ÂĞU'; sıra da karışık (AĞU, TEM, EĞU). Gerçek yazım hatası."
+ },
+ {
+  "id": "p33_yonsucesyasi_ozet_surexayirt_1",
+  "okunan": "SUÇ EŞYASI YÖNETMELİĞİ · Süreler — Ayırt — YÖNETMELİĞİN SÜRELERİ BİR ARADA (çerçevede 'her süre kendi mercii.' balonu da var)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlık düzgün, ancak çerçevenin içindeki konuşma balonunda 'mercii' yazıyor (doğrusu 'merci'). Hata başlıkta değil balonda."
+ },
+ {
+  "id": "p33_yonsucesyasi_ozet_surexayirt_2",
+  "okunan": "24-48 saat hâkim, 3 ay sorgu, 1 yıl takip, 1 ay al 2 ay sat.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Mahkemelerce, emanet eşyasının müsaderesine veya sahibine iadesine ilişkin kesinleşen karar örneklerinden biri, dosyadaki emanet makbuzu ve kesinleşme şerhi ile birlikte bir hafta içerisinde UYAP'tan Cumhuriyet başsavcılığına gönderilir.",
+  "gerekce": "Kart 'süreleri bir arada' diyor ama m.16 (iki gün) ve m.17 (bir hafta) yok; üstelik karttaki '3 ay → merci' süresi yönetmelik metninde hiç geçmiyor (kanun dosyasında yok)."
+ },
+ {
+  "id": "p34_karaavciligi_m15_1_0",
+  "okunan": "Acente av turizmi izin belgesi, turist geçici avcılık belgesi alır, eti ve hatırayı götürebilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Avcı turistler, avladıkları ve onaylanmış geçici avcılık belgelerine kayıtlı av hayvanlarının etlerini ve hatıra değeri taşıyan parçalarını, Türkiye'nin taraf olduğu uluslararası sözleşmelerdeki taahhütlerini dikkate almak kaydıyla başka bir izne bağlı olmadan yurt dışına beraberlerinde çıkarabilirler",
+  "gerekce": "Çivi satırı kısa özet; yanlış söylemiyor. Uluslararası sözleşme kaydı görselde 'ULUSLARASI SÖZLEŞME' mührüyle verilmiş; 'belgeye kayıtlı' şartının yazılmaması sadeleştirme."
+ },
+ {
+  "id": "p34_karaavciligi_m20_2_0",
+  "okunan": "Fahri müfettiş tutanağı bir haftada verir, suç işlerse ceza iki kat belge iptal.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu Kanunda belirtilen yasak fiillerin fahri av müfettişleri tarafından işlenmesi halinde verilecek cezalar iki misli uygulanır. Yasak avlanma fiilini işleyen veya gerçeğe aykırı tutanak düzenleyen fahri av müfettişlerinin belgeleri iptal edilir ve kendilerine bir daha fahri av müfettişliği görevi verilmez.",
+  "gerekce": "Ceza iki misli her yasak fiil için, belge iptali ise yalnız yasak avlanma veya gerçeğe aykırı tutanak için; kart 'suç işlerse ... belge iptal' diye ikisini genelliyor."
+ },
+ {
+  "id": "p34_karaavciligi_m20_2_1",
+  "okunan": "GEÇ TESLİM (kırmızı X ve kesikli okla x2 İKİ MİSLİ / İPTAL sahnesine bağlanıyor)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Fahri av müfettişleri; bu Kanuna göre yasak avlanma sayılan fiilleri işleyenler hakkında işlem yapılması amacıyla Genel Müdürlükçe kendilerine verilen tutanağı düzenleyerek en geç bir hafta içinde en yakın Genel Müdürlük taşra birimine teslim etmek mecburiyetindedir.",
+  "gerekce": "Görselde 'GEÇ TESLİM' kesikli okla doğrudan x2/İPTAL sahnesine bağlanıyor; kanunda geç teslime bağlanmış ceza veya iptal yok (iki misli ve iptal başka fiillere bağlı)."
+ },
+ {
+  "id": "p34_karaavciligi_m21_1_0",
+  "okunan": "Ortamı zehirleme veya türü yok etme iki ila beş yıl hapis.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Avlanmak suretiyle, bir canlı türünün yok olması tehlikesine ya da ekolojik dengenin bozulması tehlikesine neden olunması halinde, failler hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur.",
+  "gerekce": "Kanun yok etmeyi değil, avlanma yoluyla türün yok olması veya ekolojik dengenin bozulması TEHLİKESİNE neden olmayı cezalandırıyor; 'türü yok etme' sonucu varmış gibi anlatıyor, tehlike suçu niteliği kayıp."
+ },
+ {
+  "id": "p34_karaavciligi_m24_1_0",
+  "okunan": "Zehirle avlanma suçtur, belgesiz on bin izinsiz beş bin lira, tekrar üç kat.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Zehirle avlananlar, bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezası ile cezalandırılır. Ayrıca, faillerin avcılık belgesi iptal edilir ve bir daha belge verilmez.",
+  "gerekce": "Hapis ve adlî para cezası görselde var (1-3 yıl, ≥50 gün); çivi satırı kısa özet. Belge iptalinin yazılmaması eksiklik ama yanlış hüküm değil; tutarlar (10.000/5.000) m.24/3 ile uyumlu."
+ },
+ {
+  "id": "p34_karaavciligi_m25_1_0",
+  "okunan": "GEÇİCİ AV İZİN BELGESİ (yaka kartı: 'GEÇİCİ AV İZİN BELGESİ / KAYITLI TÜR VE YER')",
+  "karar": "DOGRU",
+  "kanun_alinti": "Avcı turistlere ise geçici avcılık belgesi verilir.",
+  "gerekce": "Kanundaki ad 'geçici avcılık belgesi'; görselde 'geçici av izin belgesi' yazıyor, kavram karışıyor (av turizmi izin belgesi ayrı bir belge)."
+ },
+ {
+  "id": "p34_karaavciligi_m25_1_1",
+  "okunan": "İzin belgesiz tur veya aracılık on bin, belge dışı avlanan yabancı beş bin lira.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Av turizmi izin belgesi almadan av turu, fotoğraf ve film çekimleri ile av ve yaban hayvanları gözlem turları yaptıran veya yabancıların geçici avcılık belgesi olmadan avlanmasına aracılık eden kişi, kuruluş ve acentelere onbin Türk Lirası",
+  "gerekce": "Kanunda iki ayrı fiil var: izin belgesiz tur yaptırma ve yabancıların belgesiz avlanmasına aracılık; kart 'izin belgesiz aracılık' diye birleştiriyor. Görseldeki 'DANIŞMANLIK' ibaresi de kanunda yok."
+ },
+ {
+  "id": "p34_karaavciligi_m26_1_0",
+  "okunan": "Ticaret yasağına uymama beş yüz ila iki bin beş yüz, sergi ithali üç bin lira.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yurt içinde sergilenmek üzere veya gösteri amaçlı olarak uluslararası sözleşmeler çerçevesinde ithalatına Bakanlıkça izin verilen yaban hayvanları satılamaz.",
+  "gerekce": "18/3 yasağı ithali değil, sergi/gösteri için ithali izinli hayvanların satılmasını yasaklıyor (ceza m.26/2: 'üçbin Türk Lirası'); 'sergi ithali' ifadesi yanlış yönlendiriyor."
+ },
+ {
+  "id": "p34_karaavciligi_m26_1_1",
+  "okunan": "18/1-2 + 19. md: 500-2.500 ₺ (madalyon, etiket ve alt şeritte tekrar)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "18 inci maddenin birinci ve ikinci fıkraları ve 19 uncu madde gereğince Genel Müdürlüğün koyacağı esaslara uymayanlara, beşyüz Türk Lirasından ikibinbeşyüz Türk Lirasına kadar idarî para cezası verilir.",
+  "gerekce": "Tutar ve fıkra eşlemesi doğru; tekrar etme ve yasağın içeriğinin yazılmaması tasarım/öğreticilik tercihi, hukuki hata değil."
+ },
+ {
+  "id": "p34_karaavciligi_m29_1_0",
+  "okunan": "m.21/23/24 TEKRAR = BELGE İPTALİ",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "24 üncü maddenin birinci fıkrasında yazılı cezaya konu; 6 ncı maddenin ikinci fıkrasındaki fiillerin tekrarı hâlinde faillerin avcılık belgeleri iptal edilir ve kendilerine iki yıl süre ile avcılık belgesi verilmez.",
+  "gerekce": "m.21/1, m.23 ve m.24/1'in bazı fiilleri için belge iptali doğru; belgesiz avlanma (m.24/3) tekrarında yalnız üç kat var. Kartın sol yarısı m.24 tekrarını para x3 olarak da veriyor; genelleme eksik ama kısmen doğru, kesin yanlış denemez."
+ },
+ {
+  "id": "p34_karaavciligi_m29_1_1",
+  "okunan": "Tekrar para cezasını üç katlar ama belgeyi iptal eder iki yıl verilmez.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "21 inci maddenin birinci fıkrasında yazılı cezaya konu fiillerin tekrarı hâlinde ayrıca faillerin avcılık belgeleri iptal edilir ve kendilerine iki yıl süre ile avcılık belgesi verilmez.",
+  "gerekce": "Cümledeki 'ama' bir dışlama değil iki ayrı sonucu sıralıyor; üç kat ve iki yıl belge yasağı kanunda da yer alıyor ve birlikte uygulanabilir. Rozetin muğlaklığı zevk meselesi."
+ },
+ {
+  "id": "p34_karaavciligi_m4_1_0",
+  "okunan": "Üreme göç ve kış uykusu kutsal; zarar veya hastalıkta Genel Müdürlük avlattırabilir.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yaban hayvanları üreme, tüy değiştirme ve göç dönemlerinde rahatsız edilemez, yavru ve yumurtaları toplanamaz, yuvaları dağıtılamaz ve memeliler kış uykusunda rahatsız edilemez.",
+  "gerekce": "Kanun üç dönemi sayıyor (üreme, tüy değiştirme, göç); tüy değiştirme hem çivi satırında hem görselde yok. 'Kutsal' hukuki ifade değil; avlattırma izni de koruma altında OLMAYAN hayvanlar için (görseldeki ortak rapor ibaresi doğru)."
+ }
+]

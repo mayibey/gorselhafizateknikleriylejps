@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p44_yoncocukusul_m16_2_0",
+  "okunan": "ŞÜPHELİ YAKINA BİLGİ YOK (başlık); sahnede DERHÂL: VELİ/VASİ, ÇOCUK BİRİMİ, BARO",
+  "karar": "DOGRU",
+  "kanun_alinti": "Ancak, çocuğu suça azmettirdiğinden veya istismar ettiğinden şüphelenilen yakınlarına bilg",
+  "gerekce": "Görselde 'ŞÜPHELİ YAKİN' yazıyor (kırpmada İ, doğrusu YAKIN); büyütmede noktalı büyük İ görünüyor, yazım hatası gerçek."
+ },
+ {
+  "id": "p44_yoncocukusul_m16_4_0",
+  "okunan": "KOLLUKTA YANINDA YAKINI BULUNUR; ŞÜPHELİ YAKIN HARİÇ.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Özette 'şüpheli yakın hariç' ifadesi var, yani şüphelenilen kişiler dışarıda bırakılıyor; hüküm genişlemiyor. Mehaz dosyası UTF-8 ve okunuyor, bozuk değil."
+ },
+ {
+  "id": "p44_yoncocukusul_m16_5_0",
+  "okunan": "BAKIM/GÖZETİM YETERSİZ -> SHÇEK; DERHAL; KOLLUK, ÇOCUK BİRİMİ",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Mehaz dosyasında m.16/6-7 hükmü bu iddiayı kesin doğrulayacak ya da çürütecek biçimde bulunamadı; teslim izlenimi kesin değil."
+ },
+ {
+  "id": "p44_yoncocukusul_m5_1_0",
+  "okunan": "SORUŞTURMAYI SAVCI BİZZAT YAPAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Büyütmede 'BİZZAT YAPAR' doğru yazılmış; OCR kelimeleri birleştirip yanlış okumuş."
+ },
+ {
+  "id": "p44_yoncocukusul_m5_3_0",
+  "okunan": "TIP / EĞİTİM / PSİKOLOJİ / PSİKİYATRİ; BİLİRKİŞİ",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "'TIP /' etiketi doğru yazılmış, yazım hatası yok; OCR yanlış okumuş."
+ },
+ {
+  "id": "p44_ailekoruma_m5_1_0",
+  "okunan": "VELAYET - KAYYIM - NAFAKA",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Büyütmede 'KAYYIM' doğru (Y'ler bitişik); OCR 'KAYIM' diye yanlış okumuş. Yazım hatası yok."
+ },
+ {
+  "id": "p44_ailekoruma_m5_1_1",
+  "okunan": "ASLA YAKLAŞMAMA; ELEKTRONİK İZLEME; kolluk ilk 4 listesi",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) Gecikmesinde sakınca bulunan hâllerde birinci fıkranın (a), (b), (c) ve (d) bentlerinde yer alan tedbirler, ilgili kolluk amirlerince de alınabilir.",
+  "gerekce": "Kanun m.5/1'de 'elektronik izleme' bendi yok; 'asla yaklaşma' yerine 'yaklaşmaması' tedbiri var. Kolluk (a)-(d) bentlerini alabilir, kartın listesi bununla tam örtüşmüyor."
+ },
+ {
+  "id": "p44_ailekoruma_ozet_ozet_0",
+  "okunan": "tek yol: tedbir, itiraz, ihlal; adımlar 1,2,4,5,6",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Bu Kanun hükümlerine göre verilen kararlara karşı tefhim veya tebliğ tarihinden itibaren iki hafta içinde ilgililer tarafından aile mahkemesine itiraz edilebilir.",
+  "gerekce": "Kanunda itiraz 'edilebilir' (isteğe bağlı); kart itirazı zorunlu adım gibi sıralıyor ve numara 3 atlanıyor."
+ },
+ {
+  "id": "p45_mera_m6_1_0",
+  "okunan": "9 kurum + muhtar + kolluk; başkan vali yardımcısı; 11 Kişi",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bu amaçla valinin görevlendireceği bir vali yardımcısı başkanlığında; Bakanlık il müdürü, Bakanlık il müdürlüğünden konu uzmanı bir ziraat mühendisi, Devlet Su İşleri Genel Müdürlüğü yetkili temsilcisi, Orman Genel Müdürlüğü yetkili temsilcisi, ilgili köy veya mahalle muhtarı, defterdarlıktan veya bulunamaması halinde vali tarafından görevlendirilecek bir hukukçu, Milli Emlak Müdürlüğünden bir temsilci, Kadastro Müdürlüğünden bir teknik eleman, Ziraat Odası Başkanlığından bir temsilci ve ilgisine göre genel kolluk biriminde görevli bir temsilci olmak üzere on bir kişiden oluşan bir komisyon kurulur.",
+  "gerekce": "Kanunda 11 kişi sayılıyor (vali yardımcısı, muhtar ve hukukçu dahil); kartta hukukçu etiketi okunmuyor ve '9 kurum' sayımı muğlak, öğreticilik zayıf."
+ },
+ {
+  "id": "p45_sozlesmeliasb_ayirt_m7_0",
+  "okunan": "%85",
+  "karar": "DOGRU",
+  "kanun_alinti": "Türk Silahlı Kuvvetlerinde istihdam edilenler ile yedek astsubay ve uzman erbaşların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+  "gerekce": "Kanunda %85 şartı yalnız belirli gruplar için; kart genel şart gibi sunuyor."
+ },
+ {
+  "id": "p45_sozlesmeliasb_m13_1_0",
+  "okunan": "hürriyeti bağlayıcı ceza",
+  "karar": "DOGRU",
+  "kanun_alinti": "e) Taksirli suçlar hariç olmak üzere adli veya askeri mahkemeler tarafından bir ay ve daha fazla süreli hürriyeti bağlayıcı bir cezaya mahkum olmak.",
+  "gerekce": "Kanunda taksirli suç istisnası ve bir ay alt sınırı var; kartta ikisi de okunmuyor."
+ },
+ {
+  "id": "p45_sozlesmeliasb_m17_23_0",
+  "okunan": "ÇEŞİTLİ HAKLAR VE YÜKÜMLÜLÜKLER",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında m.17-23 yok; doğrulanamadı."
+ },
+ {
+  "id": "p45_sozlesmeliasb_m18_1_0",
+  "okunan": "TAZMİNAT VE İKRAMİYE",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Kanun dosyasında m.18 yok; doğrulanamadı."
+ },
+ {
+  "id": "p45_sozlesmeliasb_m4_1_0",
+  "okunan": "%85",
+  "karar": "DOGRU",
+  "kanun_alinti": "Türk Silahlı Kuvvetlerinde istihdam edilenler ile yedek subay ve yedek astsubay olarak askerlik hizmetini yapanlar veya yapmakta olanların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+  "gerekce": "%85 şartı yalnız adı geçen gruplar için; kart genel şart gibi gösteriyor."
+ },
+ {
+  "id": "p45_sozlesmeliasb_m8_1_0",
+  "okunan": "%85",
+  "karar": "DOGRU",
+  "kanun_alinti": "Türk Silahlı Kuvvetlerinde istihdam edilenler ile yedek astsubay ve uzman erbaşların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+  "gerekce": "%85 şartı yalnız adı geçen gruplar için; kart genel şart gibi gösteriyor."
+ },
+ {
+  "id": "p45_yardimtoplama_m10_1_0",
+  "okunan": "SÜRE (1 YIL TAVANI); tavan geçilemez; haklı sebeple AYNI makam uzatır",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Bu süre bir yılı geçemez. Ancak, haklı sebeplerin bulunması halinde verilen süre, izin veren makamca",
+  "gerekce": "Kartta uzatma imkânı da var; ama dipnota göre AYM 27/6/2024 kararıyla 'bir yılı geçmemek üzere' ibaresi iptal edilmiş, güncellik net değil."
+ },
+ {
+  "id": "p45_yardimtoplama_m13_1_0",
+  "okunan": "özel kolluk",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kutuda 'özel kolluk' doğru yazılmış; alt satırda ikinci 'l' hafif renk bozulmalı ama 'kolluk' okunuyor. 'koluk' okuması yanlış."
+ },
+ {
+  "id": "p45_yardimtoplama_m13_1_1",
+  "okunan": "ayrım yok: hepsi çalışamaz",
+  "karar": "DOGRU",
+  "kanun_alinti": "Kamu görevlileri, vali veya kaymakamdan izin almadıkça yardım toplama faaliyetlerinde çalışamazlar.",
+  "gerekce": "Kamu görevlisi izinle çalışabilir; yalnız asker, hâkim-savcı, güvenlik ve özel kolluk çalışamaz. 'Hepsi çalışamaz' etiketi yanıltıcı."
+ },
+ {
+  "id": "p45_yardimtoplama_ozet_ozet_0",
+  "okunan": "2 AY, 1 YIL, 10 GÜN, 3 KİŞİ (yanında konu etiketi yok)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Gerçek kişiler, yardım toplama faaliyeti için en az üç kişiden ibaret sorumlu kurul oluşturmak zorundadırlar.",
+  "gerekce": "Sayılar birimle yazılmış ama neyin süresi/sayısı olduğu belirtilmemiş; öğreticilik zayıf."
+ },
+ {
+  "id": "p45_yardimtoplama_ozet_surexayirt_0",
+  "okunan": "2025",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Yıl takvim süsünde; kanunda yok ve kartta hukuki iddia taşımıyor, ama bugün için bayat kalabilir."
+ }
+]

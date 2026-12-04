@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_resmiyazisma_m16_1_0",
+  "okunan": "Üste arz, alta rica; yön asıl makama göre, kim imzalarsa imzalasın.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Belge, imza yetkisini devreden makam adına imzalandığında, yetkiyi devreden makamın hiyerarşik durumu dikkate alınarak arz veya rica ibarelerinden uygun olanı ile bitirilir.",
+  "gerekce": "Görselde yazı bu; kanun m.16/12-d yönü asıl (yetki devreden) makama bağlıyor. İdari İşler Başkanı örneği (ç) bunun özel hâli, 4. panel zaten gösteriyor; çelişki yok."
+ },
+ {
+  "id": "r_resmiyazisma_m16_1_1",
+  "okunan": "İdari İşler Başkanı a.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Belgeyi imza yetkisi devredilen makam imzaladığında, imzalayanın adı ve soyadı birinci satıra, yetki devreden makamı gösteren “Bakan a.”, “İdari İşler Başkanı a.”, “Vali a.”",
+  "gerekce": "Yazı görselde böyle. Kanunun kendisi a. ibaresine örnek olarak 'İdari İşler Başkanı a.' veriyor; aynı kişiyle iki panel örneklemek öğretici tercih, hukuki hata değil."
+ },
+ {
+  "id": "r_resmiyazisma_m17_1_0",
+  "okunan": "Cumhurbaşkanlığı ile yazışmayı bakan / ilgili bakan yardımcısı imzalar.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bakanlıklar ile bunlara bağlı, ilgili ve ilişkili kurum ve kuruluşların Cumhurbaşkanlığı ile yapacakları yazışmalar, belgenin mahiyeti ve aciliyet durumu değerlendirilerek bakan veya ilgili bakan yardımcısı tarafından imzalanır. Cumhurbaşkanlığına bağlı kurum ve kuruluşların Cumhurbaşkanlığı ile yapacakları yazışmalar ise en üst yönetici tarafından imzalanır.",
+  "gerekce": "Not, kapsamı belirtmeden genelliyor; kanun m.17/8 bakan kuralını yalnız bakanlıklar ve bağlı/ilgili/ilişkili kuruluşlar için koyuyor, Cumhurbaşkanlığına bağlı kuruluşlarda en üst yönetici imzalar."
+ },
+ {
+  "id": "r_resmiyazisma_m17_1_1",
+  "okunan": "a. = adına (asıl makam koltukta)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Belgeyi imza yetkisi devredilen makam imzaladığında, imzalayanın adı ve soyadı birinci satıra, yetki devreden makamı gösteren",
+  "gerekce": "Kanun a. ibaresini yetki devrine bağlıyor, asıl makamın koltukta olması ölçütünü anmıyor; 'koltukta/boş' bir ezber benzetmesi. Uydurma sayılıp sayılmayacağı karar işi; a./V. satır yeri bilgisi de görselde yok."
+ },
+ {
+  "id": "r_resmiyazisma_m19_1_0",
+  "okunan": "Dağıtımda gereği işi yapar, bilgi sadece haberdar olur.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Belgenin gereğini yerine getirme durumunda olanlar “Gereği:” kısmına, belgenin içeriği hakkında bilgi sahibi olması istenenler ise “Bilgi:” kısmına yazılır.",
+  "gerekce": "Kartın konusu Gereği/Bilgi ayrımı ve kanun bunu destekliyor; dağıtımın yeri başka bir bilgi, kartın kapsamı dışında. Yanlış bir şey öğretmiyor."
+ },
+ {
+  "id": "r_resmiyazisma_m21_1_0",
+  "okunan": "Strateji Uzmanı A.Y.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Paraf bölümünde tarih, unvan, ad ve soyad bilgileri kısaltma kullanılmadan ast-üst ilişkisine uygun olarak belirtilir.",
+  "gerekce": "Görselde üstveri paraf listesinde unvanın yanında A.Y., M.K., H.T. baş harfleri var; kanun m.21/1 paraf bilgilerinin kısaltmasız yazılmasını istiyor."
+ },
+ {
+  "id": "r_resmiyazisma_m21_1_1",
+  "okunan": "e-imza yoksa: elektronik onay",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Elektronik onay: Güvenli elektronik imza kullanılmayan durumlarda paraf yerine geçecek kaydın elektronik ortamda alınmasını,",
+  "gerekce": "Kanunun tanımı (m.3/e) elektronik onayı tam olarak 'güvenli elektronik imza kullanılmayan durumlarda' paraf yerine geçen kayıt diye veriyor; görsel buna uyuyor."
+ },
+ {
+  "id": "r_resmiyazisma_m22_1_0",
+  "okunan": "YERİNE GEÇMEZ, İMZA YETKİSİ VERMEZ.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "İdare içinde birden fazla birimin iş birliği ile hazırlanan ve yetkili makamın imzasına sunulan belgelerde, belgeyi hazırlayan birime ait paraf hiyerarşisinden sonra “Koordinasyon” seçimi yapılır ve iş birliğine dâhil olan ilgililerin unvanları, adları ve soyadları belirtilir (Örnek 20).",
+  "gerekce": "Kanunda 'yerine geçmez / imza yetkisi vermez' diye bir cümle yok, görsel bunu ekliyor; ama koordinasyon zaten imzalayana sunulan belgede iş birliği kaydı, mantıkla çelişmiyor. Ek yorum kabul edilir mi sahibinin kararı."
+ },
+ {
+  "id": "r_resmiyazisma_m25_1_0",
+  "okunan": "ÖZEL / ÇOK ÖZEL",
+  "karar": "DOGRU",
+  "kanun_alinti": "“Hizmete Özel” gizlilik derecesi bulunan belgelerin hazırlanması, kaydedilmesi, saklanması, gönderilmesi, alınması ve diğer işlemleri elektronik ortamda gerçekleştirilir.",
+  "gerekce": "Panodaki kaşede 'HİZMETE ÖZEL / ÖZEL / ÇOK ÖZEL' yazıyor; 'Çok Özel' diye bir derece kanunda yok (m.3/m ve m.25'te Hizmete Özel, Özel, Çok Gizli geçer)."
+ },
+ {
+  "id": "r_resmiyazisma_m26_1_0",
+  "okunan": "İBARELER SAYFANIN SAĞ ÜST KÖŞESİNDE YER ALIR.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "“ACELE” veya “GÜNLÜDÜR” ibaresi yazı alanının sağ üst köşesinde kırmızı renkli olarak belirtilir",
+  "gerekce": "Sayfada sağ üst köşe kuralı (m.26/3) yalnız ACELE/GÜNLÜDÜR için; KİŞİYE ÖZEL'in sağ üst yeri kanunda zarf için geçiyor (m.31/2), sayfa için yer belirtilmiyor. Görsel genelliyor ama kesin yanlış denemez."
+ },
+ {
+  "id": "r_resmiyazisma_m29_1_0",
+  "okunan": "O KAPIDAN GEÇEN FİZİKSEL ÖRNEĞE YETKİLİ GÖREVLİ “ASLI GİBİDİR” MÜHRÜ + İMZA BASAR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "çoğaltılan belgenin uygun bir yerine “ASLI GİBİDİR” ibaresi konulur ve yetkilendirilmiş görevli tarafından ad, soyad, unvan ve tarih belirtilmek suretiyle imzalanır.",
+  "gerekce": "Kanun m.29/2 ad, soyad, unvan ve tarih belirtilerek imzalamayı şart koşuyor; görselde yalnız mühür + imza var, bu unsurlar hiçbir yerde yok."
+ },
+ {
+  "id": "r_resmiyazisma_m2_1_0",
+  "okunan": "5442 / BAKANLAR KURULU KARARI",
+  "karar": "DOGRU",
+  "kanun_alinti": "15/12/2014 tarihli ve 2014/7074 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+  "gerekce": "Eski yönetmeliğin dayanağı Bakanlar Kurulu Kararı 2014/7074; 5442 ise İl İdaresi Kanunu (m.10/3, başlıkla ilgili). '5442 / Bakanlar Kurulu Kararı' birleşimi yanlış eşleme ve kafa karıştırıcı."
+ },
+ {
+  "id": "r_resmiyazisma_m31_1_0",
+  "okunan": "HAVALE / TALİMAT DA AYNI GELEN KAŞESİYLE BELGE ÜZERİNDE GÖSTERİLİR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Birime fiziksel ortamda gelen belgelerle ilgili havale, talimat ve benzeri işlemler, üst yazının ilk sayfasının ön veya arka yüzüne kaşe basılarak belge üzerinde gösterilebilir. Bu kaşenin şekli ilgili birimler tarafından belirlenir.",
+  "gerekce": "Kanun m.31/6 havale kaşesinin şeklini birimlere bırakıyor ve 'gösterilebilir' diyor; 'aynı GELEN kaşesiyle' ve zorunlu 'gösterilir' ifadesi kanunda yok, panel 3 de havale için GELEN kaşesi basıyor."
+ },
+ {
+  "id": "r_resmiyazisma_m33_1_0",
+  "okunan": "Belge 5, bilgi/görüş 15 iş günü; e-belge reddi 2 iş günü.",
+  "karar": "DOGRU",
+  "kanun_alinti": "İdareler, ilgili mevzuattaki özel hükümler saklı kalmak kaydıyla süre belirtilmeyen belge taleplerini, talebin kendilerine ulaşmasından itibaren en geç beş iş günü; süre belirtilmeyen bilgi ve görüş taleplerini ise talebin kendilerine ulaşmasından itibaren en geç on beş iş günü içinde yerine getirir.",
+  "gerekce": "Kanuna göre 5 ve 15 gün yalnız süre belirtilmeyen taleplerde ve 'en geç' olarak geçerli, özel hükümler saklı; görsel bu koşulları vermeden her talebe geçerliymiş gibi gösteriyor."
+ },
+ {
+  "id": "r_resmiyazisma_m33_1_1",
+  "okunan": "TEKNİĞE UYMAYAN E-BELGE REDDİ: 2. İŞ GÜNÜ SONU",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu durumda, kendisine iletilen belgeyi reddeden idare, gönderen idareye bu durumu sebepleriyle birlikte belgenin kendisine ulaştığı tarihi takip eden ikinci iş gününün sonuna kadar bildirir.",
+  "gerekce": "Süre (ikinci iş gününün sonu) ve sebebiyle bildirme kanunla uyumlu; 'tekniğe uymayan' kısaltma, yanlış değil. Eksik ayrıntı öğreticilik/zevk meselesi."
+ },
+ {
+  "id": "r_resmiyazisma_m3_1_0",
+  "okunan": "Üstveri = barkod",
+  "karar": "DOGRU",
+  "kanun_alinti": "Üstveri: Bir belgeyi tanımlayan gönderici, konu, tarih, sayı ve benzeri tüm bilgileri,",
+  "gerekce": "Kanun üstveriyi belgeyi tanımlayan bilgiler olarak tanımlıyor, barkod bunun içinde yok; görselin etiketi ve ÇİVİLE satırı üstveriyi barkoda eşitliyor."
+ },
+ {
+  "id": "r_resmiyazisma_m3_1_1",
+  "okunan": "Belge delil değerli kayıt, üst yazı ek hariç ana dosya,",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Üst yazı: Belgenin, varsa ek veya ekleri hariç kısmını,",
+  "gerekce": "Üst yazının 'ek hariç' kısım olduğu doğru, 'ana dosya' sade bir benzetme; belge için 'delil + imza + kayıt' özeti kanunun tanımına ters değil, yalnız kısaltılmış."
+ },
+ {
+  "id": "r_resmiyazisma_m3_2_0",
+  "okunan": "elektronik onay = paraf yerine e-kayıt",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Elektronik onay: Güvenli elektronik imza kullanılmayan durumlarda paraf yerine geçecek kaydın elektronik ortamda alınmasını,",
+  "gerekce": "Çekirdek tanım (paraf yerine geçen elektronik kayıt) doğru; 'e-imza kullanılmayan durumlarda' koşulu çivide yok ama yanlış öğretmiyor, kısaltma düzeyinde."
+ },
+ {
+  "id": "r_resmiyazisma_m3_2_1",
+  "okunan": "arşiv imza = periyodik saat damgası",
+  "karar": "DOGRU",
+  "kanun_alinti": "Arşiv imza: Kriptografik metodların zaman içerisinde koruyucu özelliğini yitirmesine karşı, periyodik olarak alınan zaman damgası ile korunan elektronik imzayı,",
+  "gerekce": "Kanun arşiv imzayı zaman damgasıyla korunan elektronik imza olarak tanımlıyor ve terim 'zaman damgası'; görsel etiketi 'saat damgası' yazıp imzayı damganın kendisi gibi gösteriyor."
+ },
+ {
+  "id": "r_resmiyazisma_m4_1_0",
+  "okunan": "fiziksel = istisna",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Zorunlu hâllerde veya olağanüstü durumlarda resmî yazışmalar, el yazısıyla imzalanan belgelerle yapılır.",
+  "gerekce": "Kanun bu hâllerde fiziksel yazışmayı meşru kılıyor; çivi ve etiket doğru, ama patikadaki kırmızı çarpılı bariyer 'yasak' gibi okunabilir. Hata mı sadece görsel belirsizlik mi, sahibine bırakıldı."
+ }
+]

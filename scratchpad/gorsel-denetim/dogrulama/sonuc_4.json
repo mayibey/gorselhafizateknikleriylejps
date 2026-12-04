@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_cmk_m79_1_0",
+  "okunan": "fizik kimliği iki yıl üstü suçta savcı emreder",
+  "karar": "DOGRU",
+  "kanun_alinti": "Üst sınırı iki yıl veya daha fazla hapis cezasını gerektiren bir suçtan dolayı şüpheli veya sanığın, kimliğinin teşhisi için gerekli olması halinde, Cumhuriyet savcısının emriyle fotoğrafı, beden ölçüleri, parmak ve avuç içi izi, ... kayda alınarak (m.81/1)",
+  "gerekce": "Kanun 'iki yıl veya daha fazla' diyor (iki yıl dahil); ÇİVİLE'deki 'iki yıl üstü' tam iki yılı dışarıda bırakıyor. Panel 3'teki '2 yıl+' doğru, ÇİVİLE satırı sınırda yanıltıcı."
+ },
+ {
+  "id": "r_cmk_m79_1_1",
+  "okunan": "sonuçlar beraatte savcı huzurunda yok edilir.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "beraat veya ceza verilmesine yer olmadığı kararı verilip kesinleşmesi hâllerinde söz konusu kayıtlar Cumhuriyet savcısının huzurunda derhâl yok edilir (m.81/2; m.80/2 benzer)",
+  "gerekce": "Görseldeki cümle yanlış bir şey söylemiyor: beraat gerçekten yok etme hâllerinden biri ve savcı huzurunda yapılıyor. Diğer hâllerin yazılmaması kısaltma, 'yalnız beraatte' denmiyor."
+ },
+ {
+  "id": "r_cmk_m83_1_0",
+  "okunan": "ŞÜPHELİ HAZIR BULUNDURULMAZ. (üstte: ŞÜPHELİ VEYA MAĞDURUN VARLIĞI TANIĞI ETKİLEYEBİLİR.)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Mağdur, şüpheli veya sanığın huzuru, tanıklardan birinin gerçeğe uygun tanıklık etmesine engel olabilecekse, o işte şüpheli veya sanığın bulunmamasına karar verilebilir. (m.84/3)",
+  "gerekce": "Kanun kural olarak hazır bulunma hakkı tanıyor (m.84/1) ve bulunmamasına ancak 'karar verilebilir' diyor. Görsel bunu kesin yasak gibi ve karar şartı olmadan yazmış; 'karar verilebilir' ibaresi yok."
+ },
+ {
+  "id": "r_cmk_m85_1_0",
+  "okunan": "otopsi savcı huzurunda iki hekimle yapılır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Otopsi, Cumhuriyet savcısının huzurunda biri adlî tıp, diğeri patoloji uzmanı veya diğer dallardan birisinin mensubu veya biri pratisyen iki hekim tarafından yapılır. (m.87/1)",
+  "gerekce": "Cümle kanunun ana kuralıyla aynı. Zorunlu hâlde tek hekim istisnası görselde yok ama bu kısaltma; yazılan şey yanlış değil."
+ },
+ {
+  "id": "r_cmk_m8_1_0",
+  "okunan": "Bağlantılı davalar birleşince yüksek görevli mahkemede görülür.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Bağlantılı suçlardan her biri değişik mahkemelerin görevine giriyorsa, bunlar hakkında birleştirilmek suretiyle yüksek görevli mahkemede dava açılabilir. (m.9/1)",
+  "gerekce": "Cümle m.9-10 ile çelişmiyor ama 'farklı görevli mahkemeler' koşulunu ve takdir (açılabilir) niteliğini söylemiyor. Kesin hata mı kısaltma mı, ölçüt belirsiz; öğretici açıdan eksik."
+ },
+ {
+  "id": "r_cmk_m8_1_1",
+  "okunan": "kayırma / delil karartma",
+  "karar": "DOGRU",
+  "kanun_alinti": "Suçun işlenmesinden sonra suçluyu kayırma, suç delillerini yok etme, gizleme veya değiştirme fiilleri de bağlantılı suç sayılır. (m.8/2) — Madde 16: ... yetkili mahkemelerden herhangi birisinde birleştirilerek görülebilir.",
+  "gerekce": "Kırmızı halka m.8(2)'yi doğru gösteriyor. Ancak başlık M.8-9-16 diyor ve görselde m.16 (farklı yetkili mahkemelerde birleştirme / uyuşmazlıkta ortak yüksek görevli mahkeme) hiç yok; iddia doğru, küçük bir eksik unsur."
+ },
+ {
+  "id": "r_cmk_m90_1_0",
+  "okunan": "Suçüstünde herkes yakalar, kolluk savcıya ulaşılamayan acil hâlde yakalar.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan hâllerde; Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler. (m.90/2)",
+  "gerekce": "Satır yanlış değil ama 'yakalamayı gerektiren hâl' ve 'âmirler' koşulları ile herkesin yakalamasının 'geçici' olması yok. Kısaltma mı yanıltıcı eksik mi, emin olunamadı."
+ },
+ {
+  "id": "r_cmk_m91_1_0",
+  "okunan": "Gözaltı 24 saat, gönderme süresi sayılmaz, toplu suçta savcı 3 güne uzatır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Cumhuriyet savcısı gözaltı süresinin, her defasında bir günü geçmemek üzere, üç gün süreyle uzatılmasına yazılı olarak emir verebilir. (m.91/3)",
+  "gerekce": "Kanun 24 saate ek olarak 3 gün uzatmadan söz ediyor (toplam 4 gün). 'Savcı 3 güne uzatır' toplam gözaltı 3 gün gibi okunuyor. Panel 3 '+3 GÜN' doğru, ÇİVİLE ve panel 4'teki büyük '3 GÜN' yanıltıcı."
+ },
+ {
+  "id": "r_cmk_m94_1_0",
+  "okunan": "taahhüt bozana 1.000 TL (büyük CEZA damgası; ÇİVİLE: ...taahhüdünü bozana 1.000 TL ceza.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Taahhüdünü yerine getirmeyen kişiye, yakalama emrinin düzenlendiği yer Cumhuriyet savcısı tarafından bin Türk lirası idari para cezası verilir. (m.94/3)",
+  "gerekce": "Tutar kanundakiyle aynı, 'ceza' genel söylem olarak yanlış değil. 'İdari' kelimesinin yazılmaması kısaltma; kanunda da cezayı savcı veriyor. Güncel tutar ayrıca yeniden değerlemeyle doğrulanmalı."
+ },
+ {
+  "id": "r_cmk_m95_1_0",
+  "okunan": "5271 CEZA MUHAKEMESİ KANUNU · M.95-97 — YAKALAMANIN BİLDİRİLMESİ VE TUTANAĞI",
+  "karar": "DOGRU",
+  "kanun_alinti": "Soruşturma ve kovuşturması şikâyete bağlı olan suç hakkında 90 ıncı maddenin üçüncü fıkrasına göre şikâyetten önce şüpheli yakalanmış olursa şikâyete yetkili olan kimseye ve bunlar birden fazla ise hiç olmazsa birine yakalama bildirilir. (m.96/1)",
+  "gerekce": "Görselde m.95 (yakın, konsolosluk) ve m.97 (yakalama tutanağı) var; başlıkta geçen m.96 (şikâyete yetkili kişiye bildirim) görselde hiç yok. Eksik unsur iddiası doğru."
+ },
+ {
+  "id": "r_cmk_m98_1_0",
+  "okunan": "KOLLUK AMİRİ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Yakalanmış iken kolluk görevlisinin elinden kaçan şüpheli veya sanık ya da tutukevi veya ceza infaz kurumundan kaçan tutuklu veya hükümlü hakkında Cumhuriyet savcıları ve kolluk kuvvetleri de yakalama emri düzenleyebilirler. (m.98/2)",
+  "gerekce": "Kanun 'kolluk kuvvetleri' diyor, yetkiyi amirle sınırlamıyor. Mühürdeki 'KOLLUK AMİRİ' yetkiyi yalnız amire daraltıyor; ÇİVİLE satırında ise sadece 'kolluk' yazıyor, görsel kendi içinde de tutarsız."
+ },
+ {
+  "id": "r_cmk_m98_1_1",
+  "okunan": "Yakalama emrini sulh ceza hâkimi verir, kaçan kişide savcı ve kolluk da düzenler.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Yakalanmış iken kolluk görevlisinin elinden kaçan şüpheli veya sanık ya da tutukevi veya ceza infaz kurumundan kaçan tutuklu veya hükümlü hakkında Cumhuriyet savcıları ve kolluk kuvvetleri de yakalama emri düzenleyebilirler. (m.98/2) — Kovuşturma evresinde kaçak sanık hakkında yakalama emri re'sen veya Cumhuriyet savcısının istemi üzerine hâkim veya mahkeme tarafından düzenlenir. (m.98/3)",
+  "gerekce": "'Kaçan kişi' tek başına geniş: çağrıya gelmeyen şüpheli ve kovuşturmada kaçak sanık için yetki hâkim/mahkemede. Panellerde 'FİRAR' ve 'kovuşturmada kaçak: hâkim/mahkeme' ayrımı var, ÇİVİLE satırında yok; kesin hata mı kısaltma mı belirsiz."
+ },
+ {
+  "id": "r_cmk_ozet_ozet_0",
+  "okunan": "Şüpheden soruşturma yakalama gözaltı arama ifade tutuklama, iddianameyle kovuşturma başlar.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Satırda virgül ve bağlaç yok, kelime dizisi gibi okunuyor (dizgi/noktalama eksiği; projenin tam cümle çivi kuralına da aykırı). 'Hep bu sırayla zorunlu' kısmı abartı ama asıl iddia (tam cümle değil) görselde doğrulandı."
+ },
+ {
+  "id": "r_cmk_ozet_surelerxayirt_0",
+  "okunan": "Bütün süreleri tek panoda topla, gözaltı suçüstü elkoymada 24 saat çapadır.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Çapa fikri (24 saat) uydurma değil ama suçüstü 24/48 ve elkoymada hâkim 48 saat görselin kendisinde var; satır virgülsüz sayım ve genelleme içeriyor. Yanıltıcı mı zevk mi, emin olunamadı."
+ },
+ {
+  "id": "r_cmk_ozet_surelerxayirt_1",
+  "okunan": "SAAT CİNSİNDEN SÜRELER (24, 12, 48) ÜST KATTA",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kutu 'saat cinsinden süreler üst katta, gün cinsinden süreler alt katta' diye yerleşim kancası veriyor ve süreler tabloda ayrıca işlemlere bağlı yazılı; bu bir tasarım/zevk tercihi, hata değil. Başlıktaki 'Ayırt' kart türü etiketi."
+ },
+ {
+  "id": "r_izinyon_m5_1_0",
+  "okunan": "il dışı izinsiz ❌ (mahsup edilmez)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Personel görev yaptığı ilin dışına izinsiz çıkamaz. ... il dışına izin verilebilir. Bu izinler kanuni izinlerden mahsup edilmez. (m.5/1-j; dosyada Türkçe karakterler bozuk, ayrıştırma elle düzeltildi)",
+  "gerekce": "'Mahsup edilmez' talep üzerine VERİLEN il dışı izinler için; izinsiz çıkışla ilgisi yok. Etiket 'izinsiz çıkış mahsup edilmez' gibi okunuyor, hukuken yanlış bağ kuruyor."
+ },
+ {
+  "id": "r_izinyon_m5_1_1",
+  "okunan": "yurt dışı 48 SAAT",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Yurt dışında izinde bulunup, yurda dönme kararı kendisine tebliğ edilen personel, 48 saat içerisinde, en kısa yoldan ve en seri vasıta ile dönüşe geçer. Mücbir sebeplerden dolayı bu süre uzatılabilir. (m.5/1-i; dosyada Türkçe karakterler bozuk, elle düzeltildi)",
+  "gerekce": "48 saat doğru ama neye bağlandığı (tebliğ) ve mücbir sebep istisnası yazılmamış; sayı tek başına anlaşılmıyor. Yanlış değil, eksik; ne kadar eksik olduğu zevk sınırında."
+ },
+ {
+  "id": "r_jandteskyon_ayirt_m8_0",
+  "okunan": "Mülki suç öncesi önleme, adli işlenmiş suç, askeri seferberlik-savaşta kuvvet komutanlığı emrinde.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Askeri görevler: Seferberlik ve savaş hallerinde Bakanlar Kurulunun uygun gördüğü bölümleriyle kuvvet komutanlıkları emrinde görev icra etmek ile Genelkurmay Başkanının talebi üzerine Bakanın, illerde ise garnizon komutanının talebi ve valinin onayıyla verilen askeri görevleri icra etmek. (m.8/1-c)",
+  "gerekce": "ÇİVİLE satırı yalnız savaş kolunu yazıyor ama yazdığı doğru; barış kolu görselde panel olarak (Genelkurmay talebi, Bakan, garnizon komutanı talebi + vali onayı) tam veriliyor. Kısaltma, hata değil."
+ },
+ {
+  "id": "r_jandteskyon_ayirt_m8_1",
+  "okunan": "MÜLKİ = suç İŞLENMEDEN (ve alt etiket MÜLKİ=ÖNLEME)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Mülki görevler: ... kaçakçılığı men, takip ve tahkik etmek, suç işlenmesini önlemek için gerekli tedbirleri almak ve uygulamak ... (m.8/1-a)",
+  "gerekce": "Mülki görevde 'suç işlenmesini önleme' var ama kaçakçılığı 'takip ve tahkik' de var; 'mülki = suç işlenmeden' keskin ayrım bire bir doğru değil. Yaygın ders kitabı basitleştirmesi olduğu için kesin hata demek zor."
+ },
+ {
+  "id": "r_jandteskyon_ayirt_m8_2",
+  "okunan": "BAKAN, illerde GARNİZON KOMUTANI talebi + VALİ onayı (üstünde: GENELKURMAY talebi üzerine)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kırpmada yazı net ve harf harf okunuyor; kontrast yeterli. Punto küçük olabilir ama okunaksız değil, kanuna uygun içerik de doğru aktarılmış."
+ }
+]

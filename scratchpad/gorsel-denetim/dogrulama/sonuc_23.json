@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_yontutunsatis_ozet_ozet_1",
+  "okunan": "çocuk oyun alanları (hem TÜTÜN hem ALKOL sütununda, alt sırada simge+yazı)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Aşağıda sayılan yerlerde faaliyet gösteren işyerlerinde alkollü içki satışı veya sunumu yapılamaz: a) Öğrenci yurtlarında; b) Sağlık hizmeti verilen yerlerde; c) Spor müsabakası yapılan stadyum ve kapalı spor salonlarında. ç) Her türlü eğitim ve öğretim kurumlarında; d) Kahvehane, kıraathane, pastane, bezik ve briç salonları ile akaryakıt istasyonlarında. (Yönetmelik m.10/3)",
+  "gerekce": "Görselde iki sütunda da 'çocuk oyun alanları' yazıyor. Yönetmelik m.10/3 listesinde çocuk oyun alanı yok; m.9 tütün satış yasağı da yalnız sağlık/eğitim/kültür/spor yerleri. 4207 m.2'de de ayrıca çocuk oyun alanı geçmiyor; 'oyun alan' ifadesi mehaz klasöründe hiçbir dosyada yok. Alkol sütununda dayanağı yok."
+ },
+ {
+  "id": "r_yontutunsatis_ozet_ozet_2",
+  "okunan": "toplu taşıma araçları (TÜTÜN yasak yerleri sütunu, 3. satır)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Hususi araçların sürücü koltukları ile taksi hizmeti verenler dâhil olmak üzere karayolu, demiryolu, denizyolu ve havayolu toplu taşıma araçlarında, ... tüketilemez. (4207 m.2/1-c)",
+  "gerekce": "Panodaki sütun başlığı genel 'yasak yerleri'; toplu taşıma araçları ve kamu binaları tütün tüketim yasağıdır ve mehazda (4207 m.2) yazılı. Satış/tüketim ayrımı panoda açık yapılmamış ama yazılan yer yanlış değil; hukuki hata yok."
+ },
+ {
+  "id": "r_yontutunsatis_ozet_ozet_3",
+  "okunan": "turizm belgeli = MUAF",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mesafe şartı turizm belgeli işletmeler için uygulanmaz. (Yönetmelik m.10/5)",
+  "gerekce": "Muafiyet kanunda gerçekten var ve mühür 100 m göstergesinin hemen altında duruyor; 18 yaş ve 22:00-06:00 için muaf demiyor. Çivilenin muafiyetin neye ait olduğunu açıkça yazmaması öğreticilik/zevk tartışması, hukuki hata değil."
+ },
+ {
+  "id": "r_yonvatandaslik_ayirt_m22_0",
+  "okunan": "M.22 — AYIRT — AYIRT: Yeniden Kazanmada İkamet Şartı.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Harfler doğru yazılmış ama başlıkta 'AYIRT' kelimesi iki kez art arda geçiyor ('AYIRT — AYIRT:'); dizgi tekrarı hatası."
+ },
+ {
+  "id": "r_yonvatandaslik_ayirt_m3_0",
+  "okunan": "Türk Vatandaşlığı Yönetmeliği · M.3 — Ayırt — AYIRT: YABANCI / GÖÇMEN",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlıkta 'Ayırt' ile 'AYIRT' art arda tekrarlanmış (üstelik biri küçük, biri büyük harf); yazım doğru ama dizgi tekrarı var."
+ },
+ {
+  "id": "r_yonvatandaslik_ayirt_m3_1",
+  "okunan": "Bağ yoksa yabancı, Türk soyu yerleşme ve İskân Kanunu varsa göçmen.",
+  "karar": "DOGRU",
+  "kanun_alinti": "g) Göçmen: Türk soyundan ve Türk kültürüne bağlı olup yerleşmek amacıyla tek başına veya toplu halde Türkiye’ye gelip 5543 sayılı İskân Kanunu uyarınca göçmen olarak kabul edilen kişiyi, (Yönetmelik m.3/1-g)",
+  "gerekce": "Tanım dört unsurlu (soy, kültür, yerleşme amacı, İskân Kanunu'na göre kabul); çivilede 'Türk kültürü' atlanmış, cümle de virgülsüz kesik. Panoda üç kutu var, eksik yalnız çivilede; küçük ama gerçek bir eksik."
+ },
+ {
+  "id": "r_yonvatandaslik_m22_1_0",
+  "okunan": "14 → 3 YIL ikamet",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(2) Kanunun 14 üncü maddesinde belirtilen kişiler ise millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak ve Türkiye’de üç yıl ikamet etmek şartıyla Türk vatandaşlığını yeniden kazanabilirler. (Yönetmelik m.22/2)",
+  "gerekce": "Mehaz dosyasında m.22 var; 13/43'te ikamet aranmaz, 14'te üç yıl ikamet şartı görseldekiyle birebir uyuyor. '29/34 ile kaybedenler' ifadesi 5901 sayılı Kanun metni olmadığı için doğrulanamadı ama iddia edilen bölgede hata yok."
+ },
+ {
+  "id": "r_yonvatandaslik_m22_1_1",
+  "okunan": "On üç kırk üç ikametsiz, on dört üç yıl, millî güvenlik engeli yok.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "İçerik m.22 ile uyumlu ama çivile madde numaralarını sayı sözcükleri olarak art arda diziyor; tam cümle değil, telgraf üslubu ('on üç kırk üç', 'on dört üç yıl'). Projenin tam cümle çivi kuralına aykırı, okuyana anlamsız."
+ },
+ {
+  "id": "r_yonvatandaslik_m3_1_0",
+  "okunan": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — MAKAMLAR — MAKAMLAR: BAKANLIK / GENEL MÜDÜRLÜK / KOMİSYON",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Başlıkta 'MAKAMLAR' kelimesi iki kez art arda geçiyor ('MAKAMLAR — MAKAMLAR:'); yazım doğru ama dizgi tekrarı hatası."
+ },
+ {
+  "id": "r_yonvatandaslik_m3_3_0",
+  "okunan": "Yabancı bağı yok, göçmen Türk soyu yerleşme İskân Kanunu, Mavi Kart yirmi sekiz.",
+  "karar": "DOGRU",
+  "kanun_alinti": "l) Mavi Kart: Kanunun 28 inci maddesi kapsamına girenlere verilen kartı, (Yönetmelik m.3/1-l)",
+  "gerekce": "Çivile fiilsiz kelime yığını ('göçmen Türk soyu yerleşme İskân Kanunu', 'Mavi Kart yirmi sekiz'); tam cümle değil, Mavi Kart'ın 5901 m.28'e bağlı olduğu söylenmiyor. Panodaki 'bağ yok' ile çivideki 'bağı yok' farkı küçük."
+ },
+ {
+  "id": "r_yonvatandaslik_m3_5_0",
+  "okunan": "dış temsilcilik (alt kutuda yalnız 'dış temsilcilik' yazıyor)",
+  "karar": "DOGRU",
+  "kanun_alinti": "d) Dış temsilcilik: Türkiye Cumhuriyetinin yabancı ülkelerde bulunan büyükelçiliğini, başkonsolosluğunu veya konsolosluğunu, (Yönetmelik m.3/1-d)",
+  "gerekce": "Diğer dört kutuda 'X = tanım' var, dış temsilcilik kutusunda yalnız terim tekrar ediliyor, tanım (büyükelçilik/başkonsolosluk/konsolosluk) yok; eksik unsur gerçek."
+ },
+ {
+  "id": "r_yonvatandaslik_m3_5_1",
+  "okunan": "İl müdürlüğü il, nüfus müdürlüğü ilçe, idari birim mahalle-köy, mutad mesken yerleşim yeri.",
+  "karar": "DOGRU",
+  "kanun_alinti": "ı) İl müdürlüğü: İl nüfus ve vatandaşlık müdürlüğünü, ... ö) Nüfus müdürlüğü: İlçe nüfus müdürlüğünü, (Yönetmelik m.3/1)",
+  "gerekce": "Çivile fiilsiz telgraf listesi; ikamet, çok vatandaşlık ve dış temsilcilik tanımlarını hiç içermiyor ve 'il müdürlüğü il' hukuki adı vermiyor. Panoda her kutuda büyük etiket + alt şerit aynı bilgiyi tekrar ediyor (görselde doğrulandı)."
+ },
+ {
+  "id": "r_yonvatandaslik_ozet_ozet_0",
+  "okunan": "Makamlar İçişleri-NVİ-Komisyon, sayılar on sekiz on bir altı ay üç yıl, yol doğumla veya sonradan.",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Dört sayı neye ait olduğu söylenmeden art arda sıralanmış; çivile tam cümle değil, telgraf üslubu. Sayıların kendisi mehazla uyumlu (çocuk 18, kimlik 11 rakam, yabancı kimlik 6 ay, m.22'de 3 yıl)."
+ },
+ {
+  "id": "r_yonvatandaslik_ozet_ozet_1",
+  "okunan": "İçişleri · NVİ · Komisyon (üst şerit) ve çivide 'İçişleri-NVİ-Komisyon'",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "f) Genel Müdürlük: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü, (Yönetmelik m.3/1-f)",
+  "gerekce": "NVİ, Nüfus ve Vatandaşlık İşleri'nin yaygın kısaltması ve mehazdaki Genel Müdürlük tanımıyla aynı kurum; mühürde tam ad yazılı, uydurma değil. '3 YIL' de mehazda var (m.22/2), iddianın ikinci kısmı yanlış."
+ },
+ {
+  "id": "p0_disiplin_m8_1x02_0",
+  "okunan": "Kamu kaynağını israf etmek uyarmalık.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "b) Yetkili makamlarca belirlenmiş tasarruf tedbirlerine riayet etmemek veya kullanımına sunulan kamu kaynaklarının kullanılmasında gösterilmesi gereken makul seviyedeki özeni göstermemek. (7068 m.8/1-b, uyarma)",
+  "gerekce": "Uyarma cezası tam olarak kamu kaynağı kullanımında makul özeni göstermemeye bağlı; 'israf' bunun günlük dil karşılığı ve sahne de özensiz kullanımı gösteriyor. Hukuki hata yok, en fazla sadeleştirme."
+ },
+ {
+  "id": "p0_disiplin_m8_1x04_0",
+  "okunan": "Nezaketsiz kaba tavır uyarmalık.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "e) Nezaket kurallarına aykırı tavır ve davranışlarda bulunmak. (7068 m.8/1-e, uyarma)",
+  "gerekce": "Hukuk doğru (nezaket kurallarına aykırı tavır uyarma). Ancak sahnede amir vatandaşa avuç içi uzatmış, karşıdaki geri çekiliyor; 'saygısız jest' etiketine rağmen itme/tokat izlenimi verebilir. Bu bir yorum meselesi, kesin hata demedim."
+ },
+ {
+  "id": "p0_disiplin_m8_1x06_0",
+  "okunan": "→ HAKTIR, YAPILIR. (Kanunsuz emre itiraz serbesttir; disiplinsizlik değildir.)",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "(Amir tarafından karar verilene kadar astın fikrini savunması veya emrin kanunsuz olduğu hususundaki kanaatini belirtmek için amire yaptığı itiraz bu kapsamda disiplinsizlik teşkil etmez.) (7068 m.8/1-g)",
+  "gerekce": "Kutunun söylediği (kanunsuz olduğu kanaatiyle amire itiraz disiplinsizlik değil) kanunla uyuşuyor. Kart başlığı 'alenen eleştirme' olduğu için 'yapılamayacağını beyan etmek'i örnek seçmesi bir sadeleştirme; yanlış hüküm yok."
+ },
+ {
+  "id": "p0_disiplin_m8_2x01_0",
+  "okunan": "JANDARMA DİSİPLİN KANUNU (masadaki panoda liste satırı)",
+  "karar": "DOGRU",
+  "kanun_alinti": "GENEL KOLLUK DİSİPLİN HÜKÜMLERİ HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN KABUL EDİLMESİNE DAİR KANUN, Kanun Numarası: 7068",
+  "gerekce": "Panodaki listede 'Jandarma Disiplin Kanunu' yazıyor; mehazdaki kanunun adı Genel Kolluk Disiplin Hükümleri, 'Jandarma Disiplin' ifadesi mehaz klasöründe geçmiyor. Kanun adı yanlış."
+ },
+ {
+  "id": "p0_disiplin_m10_1_0",
+  "okunan": "Zarar büyüdükçe ceza bir basamak yükselir; SG karasuları dışında bir üst.",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Amirin emrinin yapılmaması fiilinin neticesinde, Devlet ya da kişiler zarara uğratılmış ya da hizmetin gecikmesine ya da durmasına neden olunmuşsa doğan zararın derecesine ya da durumun ağırlığına göre meslekten çıkarma cezası uygulanabilir. (7068 m.10/1)",
+  "gerekce": "m.10 genel 'bir basamak yükselir' kuralı koymuyor; fiile göre doğrudan 'meslekten çıkarma uygulanabilir' (takdirî) diyor, m.10/12'de ise 4 ay kısa süreli durdurma var. Görseldeki genelleme kanuna uymuyor."
+ },
+ {
+  "id": "p0_disiplin_m10_1_1",
+  "okunan": "SG karasuları dışında bir üst.",
+  "karar": "DOGRU",
+  "kanun_alinti": "(13) ... sahil güvenlik personelince yurtdışı liman ziyaretlerinde veya Türk karasuları dışında işlenmesi halinde, uyarma ve kınama cezası gerektiren fiillerde ... aylıktan kesme, kısa veya uzun süreli durdurma cezası; aylıktan kesme, kısa veya uzun süreli durdurma cezası gerektiren fiillerde ise ... meslekten çıkarma cezası verilebilir. (7068 m.10/13)",
+  "gerekce": "Kanun 'verilebilir' diyor (takdirî), liman ziyaretini de sayıyor ve uyarma/kınamadan aylıktan kesme ile durdurma arasında seçenek veriyor; 'bir üst' bunu aşırı basitleştirip kesin kural gibi gösteriyor, liman ziyareti eksik."
+ }
+]

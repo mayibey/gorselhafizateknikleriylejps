@@ -1,0 +1,142 @@
+[
+ {
+  "id": "p23_yonyakalama_m22_1_0",
+  "okunan": "Müdafi soruşturmada dosyayı inceler, iddianameden sonra tüm belge ve delilleri alır.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Müdafi, Cumhuriyet başsavcılığınca iddianamenin mahkemeye verildiği tarihten itibaren dosya içeriğini ve muhafaza altına alınmış delilleri inceleyebilir; bütün tutanak ve belgelerin örneklerini harçsız olarak alabilir.",
+  "gerekce": "Kanun delilleri yalnız İNCELEME hakkı verir, örnek alma tutanak ve belgeler içindir. Görselin 'delilleri alır' ve 'tüm belge+delil HARÇSIZ' ifadesi delil alınabilirmiş gibi öğretir."
+ },
+ {
+  "id": "p23_yonyakalama_m26_1_0",
+  "okunan": "DIŞ HALKA: nezarethaneleri, ifade odalarını,",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı kırmızı şerit üzerinde altın renkte, eğik ama net okunuyor; yazım hatası ve okunmazlık yok."
+ },
+ {
+  "id": "p23_yonyakalama_m4_1_0",
+  "okunan": "Önce yakalama an, sonra gözaltı kanunî süre, muhafaza teslime kadar.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Yakalama: Kamu güvenliğine, kamu düzenine veya kişinin vücut veya hayatına yönelik var olan bir tehlikenin giderilmesi için denetim altına alınması gereken veya suç işlediği yönünde hakkında kuvvetli iz, eser, emare ve delil bulunan kişinin gözaltına veya muhafaza altına alma işlemlerinden önce",
+  "gerekce": "Tanımlar doğru (yakalama an, gözaltı kanunî süre, muhafaza teslime kadar); ancak aynı çocuğun üç kapıdan sırayla geçmesi muhafazayı gözaltının devamı gibi gösterebilir. Kanun 'gözaltına veya muhafazaya' diyor; etkisi hafif, hata mı sadelik mi net değil."
+ },
+ {
+  "id": "p23_yonyakalama_m4_2_0",
+  "okunan": "SUÇÜSTÜ = taze delil",
+  "karar": "DOGRU",
+  "kanun_alinti": "Suçüstü: İşlenmekte olan suçu, henüz işlenmiş olan fiil ile fiilin işlenmesinden hemen sonra kolluk, suçtan zarar gören veya başkaları tarafından takip edilerek yakalanan kişinin işlediği suçu, fiilin pek az önce işlendiğini gösteren eşya veya delille yakalanan kimsenin işlediği suçu,",
+  "gerekce": "Suçüstü üç hâli kapsar (işlenmekte olan suç, takip edilerek yakalanma, taze eşya/delille yakalanma); 'SUÇÜSTÜ = taze delil' eşitliği yalnız sonuncuyu verip tanımı yanlış daraltır, ÇİVİLE'de de geçmiyor."
+ },
+ {
+  "id": "p23_yonyakalama_m5_1_0",
+  "okunan": "Savcıya ulaşılamayan acil ve suçüstü hâlde kolluk beklemeden yakalar.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "a) Gecikmesinde sakınca bulunan ve Cumhuriyet savcısına veya derhâl âmirlerine müracaat imkânı olmayan hâllerde; hakkında yakalama emri düzenlenmesi veya tutuklama kararı verilmesi gereken kişileri ya da suçüstü hâlinde veya gecikmesinde sakınca bulunan diğer hâllerde suç işlendiğine veya suça teşebbüs edildiğine dair haklarında kuvvetli iz, eser, emare ve delil bulunan şüphelileri",
+  "gerekce": "Madde metnindeki şart ('savcıya veya âmire müracaat imkânı olmayan') cümlenin tamamına mı yoksa yalnız ilk kısma mı bağlı, lafızdan kesin çıkmıyor; 'acil ve suçüstü' okuması savunulabilir. Görselde âmir ifadesi eksik ama kesin hata denemez."
+ },
+ {
+  "id": "p23_yonyakalama_m5_2_0",
+  "okunan": "süre dolunca bırakılır",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "aranan kişilerden olup olmadıkları anlaşılıncaya veya gerçek kimliği ortaya çıkıncaya kadar yirmidört saati geçmemek üzere",
+  "gerekce": "Görsel zaten 'EN ÇOK 24 SAAT' ve 'en çok 24 saat tutulabilir' diyor; üst sınır doğru verilmiş, 'süre dolunca bırakılır' bununla çelişmiyor. Erken bitişin yazılmaması hata değil, sadelik."
+ },
+ {
+  "id": "p23_yonyakalama_m5_3_0",
+  "okunan": "Suç işlerken rastlanır veya takipte kaçma kimlik yoksa herkes yakalar.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Kelimeler doğru yazılmış, harf hatası yok; cümle telgraf üslubunda ama yazım hatası değil."
+ },
+ {
+  "id": "p23_yonyakalama_m5_4_0",
+  "okunan": "direnen • emirli",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "",
+  "gerekce": "Yazı net ve yazımı doğru; hata yok."
+ },
+ {
+  "id": "p23_yonyakalama_m5_4_1",
+  "okunan": "Kolluk; direneni, emirliyi, uyuşturucu ve sarhoşu, tehlikeliyi ve kaçağı yakalar.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "d) Haklarında yetkili mercilerce verilen yakalama emri, yakalama ve tutuklama kararı bulunanları veya kanunla istenilen bir mükellefiyeti yerine getirmedikleri için yakalanması gerekenleri,",
+  "gerekce": "'Kaçak' kelimesi kanunda yok; muhtemelen yakalama emri bulunan veya usulsüz giren yabancı kastedilmiş. Görselin alt etiketlerinde huzur bozan, çocuk kararı ve usulsüz yabancı var, yalnız ÇİVİLE cümlesi kısaltılmış; kesin uydurma denemez."
+ },
+ {
+  "id": "p23_yonyakalama_ozet_ozet_0",
+  "okunan": "5 KİŞİ nezarethane",
+  "karar": "DOGRU",
+  "kanun_alinti": "Nezarethanede zarurî hâller dışında beşten fazla kişi bir arada bulundurulmaz.",
+  "gerekce": "Kanun 'beşten fazla bulundurulmaz' (üst sınır) ve nezarethane 'en az 7 metrekare' (alt sınır) diyor; özet kartı sayıları 'en çok/en az' belirtmeden veriyor, 3 müdafi de 'en çok'. Nitelik eksik olduğu için ters okunabilir."
+ },
+ {
+  "id": "p23_yonyakalama_ozet_ozet_1",
+  "okunan": "Savcı emreder ve uzatır, hâkim bırakır, sayıları panodan çivile.",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "yedi güne kadar uzatılabilir",
+  "gerekce": "Kanunda gözaltı uzatmayı normalde savcı yapar (m.14/1), OHAL'de hâkim kararı gerekir; savcı da bırakılmasını emredebilir (m.13). Cümle bir özet sloganı olarak eksik genelleme, ama açık bir yanlış değil."
+ },
+ {
+  "id": "p24_kacakcilik_ayirt_m10_0",
+  "okunan": "ELKOYMA = eşyayı tutar / ALIKOYMA = taşıtı bekletir",
+  "karar": "DOGRU",
+  "kanun_alinti": "(1) Bu Kanunda tanımlanan suçların işlenmesinde kullanılan taşıtlara, Ceza Muhakemesi Kanununun 128 inci maddesinin dördüncü fıkrası hükmüne göre elkonulur.",
+  "gerekce": "Kanun taşıtlara da elkoyma yapar (m.10/1); alıkoyma ise yalnız belirli hâllerde (13/1-a, sicilsiz, tekrar kullanım) elkonulan taşıt için uygulanır (m.10/2). 'Elkoyma eşya, alıkoyma taşıt' ayrımı elkoymayı yanlışlıkla eşyaya sınırlar."
+ },
+ {
+  "id": "p24_kacakcilik_ayirt_m10_1",
+  "okunan": "TASFİYE = eritir",
+  "karar": "DOGRU",
+  "kanun_alinti": "(2) (Değişik: 28/3/2013-6455/58 md.) Satılarak tasfiye edilen eşya veya taşıtların satış bedeli emanet hesabına alınır.",
+  "gerekce": "Kanunda tasfiye Gümrük Kanunu hükümlerine göre yapılır (m.16/4), satış bedeli emanete alınır; eritme diye bir yöntem yok. 'Tasfiye = eritir' hükmü öğretmez, yanlış çağrışım yapar."
+ },
+ {
+  "id": "p24_kacakcilik_ayirt_m16_0",
+  "okunan": "Tasfiyeyi hâkim veya mahkeme, davayı asliye ya da ağır ceza belirler.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Bu Kanun kapsamına giren suçlar dolayısıyla açılan davalar, Adalet Bakanlığının teklifi üzerine Hakimler ve Savcılar Yüksek Kurulunca belirlenen asliye ceza mahkemelerinde görülür. Ancak bu suçlarla bağlantılı olarak resmî belgede sahtecilik suçunun işlenmesi halinde, görevli mahkeme ağır ceza mahkemesidir.",
+  "gerekce": "ÇİVİLE cümlesi kısa özet; teslim (gümrük, il özel idaresi/YİKOB) ve pişmanlık ihtarı (savcı/hâkim) sütunları görselde ayrıca ve doğru var. Hukuki hata yok."
+ },
+ {
+  "id": "p24_kacakcilik_m10_1_0",
+  "okunan": "Alıkonan taşıtta 30 gün teminat, alıkonmayanda 90 gün teslim yoksa tasfiye.",
+  "karar": "DOGRU",
+  "kanun_alinti": "gümrük idaresince yapılacak tebligattan itibaren doksan gün içinde muhafaza ve diğer masraflar karşılanmak suretiyle sahibi tarafından teslim alınmaması halinde",
+  "gerekce": "Kanunda 90 gün, sahibinin taşıtı TESLİM ALMASI içindir; görsel yalnız 'teslim' diyor ve tarafı ters okutuyor (30 günlük teminat teslimi gibi). Teslim eden/alan karışıyor."
+ },
+ {
+  "id": "p24_kacakcilik_m10_1_1",
+  "okunan": "ALIKONMUŞ",
+  "karar": "DOGRU",
+  "kanun_alinti": "13 üncü maddenin birinci fıkrasının (a) bendi kapsamına girmesi, Türkiye’de sicile kayıtlı olmaması ya da soruşturma ve kovuşturma devam ederken, kaçakçılık suçunun işlenmesinde tekrar kullanılması halinde, elkonulan taşıt, elkoyma kararı veren mercilerce alıkonulur.",
+  "gerekce": "Alıkoymanın üç şartı görselde hiçbir yerde yok; 'taşıt alıkonur' koşulsuz genelleme yapıyor ve her elkonulan taşıt alıkonurmuş izlenimi veriyor (alıkonmayan ayrımı yalnız 90 gün için var)."
+ },
+ {
+  "id": "p24_kacakcilik_m11_2_0",
+  "okunan": "aşan eşya → KAYMAKAM / VALİ",
+  "karar": "DOGRU",
+  "kanun_alinti": "Muhafazası özel tesis ve tertibatı gerektiren veya gümrük idaresinin depolama kapasitesini aşan eşya, özelliklerine göre doğrudan ilgili idarelere, bunun mümkün olmaması halinde büyükşehirler dahil ilçelerde kaymakam, illerde valinin uygun göreceği yerlere konulur.",
+  "gerekce": "Eşya kaymakama/valiye değil, onların uygun göreceği yerlere konur; ayrıca önce 'doğrudan ilgili idareler' basamağı var. Görsel makamı hedef gibi gösterip bu basamağı atlıyor."
+ },
+ {
+  "id": "p24_kacakcilik_m13_1_0",
+  "okunan": "BİRİ YETER → MÜSADERE",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "Ancak kaçak eşya taşımasında bilerek kullanılan veya kullanılmaya teşebbüs edilen her türlü taşıma aracının müsadere edilebilmesi için aşağıdaki koşullardan birinin gerçekleşmesi gerekir:",
+  "gerekce": "Kanun 'birinin gerçekleşmesi gerekir' diyor; 'biri yeter' bununla örtüşüyor. Ancak 'bilerek kullanılma' unsuru görselde yok ve 'müsadere edilebilir' yerine kesin müsadere ima ediliyor; hata mı sadelik mi net değil."
+ },
+ {
+  "id": "p24_kacakcilik_m16_1_0",
+  "okunan": "HÂKİM",
+  "karar": "DOGRU",
+  "kanun_alinti": "el koyma tarihinden itibaren altı ay, ancak eşyanın zarara uğraması veya değerinde esaslı ölçüde kayıp meydana gelme tehlikesinin varlığı veya muhafazasının ciddi külfet oluşturması halinde bir ay içinde, gerekli tespitler yaptırılarak soruşturma aşamasında hâkim, kovuşturma aşamasında mahkeme tarafından tasfiye kararı verilir.",
+  "gerekce": "Süre eşyanın türüne (normal 6 ay, bozulacak 1 ay), hâkim/mahkeme ise aşamaya bağlı. Görselde kesikli çizgiler hâkimi 6 AY, mahkemeyi 1 AY kum saatine bağlıyor; bu yanlış eşleşme öğretir (alttaki etiketler doğru olsa da)."
+ },
+ {
+  "id": "p24_kacakcilik_m20_1_0",
+  "okunan": "1 TARİH-YER-DÜZENLEYEN + HÂKİM KARARI",
+  "karar": "DOGRU",
+  "kanun_alinti": "a) Tarih, yer, düzenleyenlerin unvan ve isimleri, hâkim kararının tarih ve sayısı ile Cumhuriyet savcısının yazılı emri ile yapılması durumunda emrin tarih ve sayısını,",
+  "gerekce": "Kanun bu unsurda Cumhuriyet savcısının yazılı emrinin tarih ve sayısını da sayıyor; görsel yalnız hâkim kararını yazıyor, savcı emri eksik."
+ }
+]

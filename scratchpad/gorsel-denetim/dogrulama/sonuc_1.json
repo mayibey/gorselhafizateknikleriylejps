@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r_brtck_m204_1_0",
+  "okunan": "BELGE, AKSİ SABİT OLANA KADAR GEÇERLİ (RESMÎ SENET) İSE",
+  "karar": "DOGRU",
+  "kanun_alinti": "Resmi belgenin, kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli olan belge niteliğinde olması halinde, verilecek ceza yarısı oranında artırılır.",
+  "gerekce": "Kanun 'sahteliği sabit oluncaya kadar' der; görselde 'aksi sabit olana kadar' yazıyor ve '(RESMÎ SENET)' ibaresi kanunda yok. Ayırt edici ifade değişmiş."
+ },
+ {
+  "id": "r_brtck_m206_1_0",
+  "okunan": "BU SUÇTA SUÇLU, YALAN BEYANDA BULUNAN SİVİLDİR. MEMUR DÜRÜSTÇE YAZAR.",
+  "karar": "DOGRU",
+  "kanun_alinti": "Bir resmi belgeyi düzenlemek yetkisine sahip olan kamu görevlisine yalan beyanda bulunan kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.",
+  "gerekce": "Kanun faili 'kişi' olarak tanımlar, sivil şartı yok; görsel faili 'sivil' ile daraltıyor (başka bir kamu görevlisi de fail olabilir)."
+ },
+ {
+  "id": "r_brtck_m207_1_0",
+  "okunan": "SÖZLLŞME (E harfi bozuk, SÖZELŞME/SÖZLŞME gibi)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Belge üstündeki başlıkta harf bozuk ve eksik; doğrusu SÖZLEŞME. Gerçek dizgi hatası, OCR yanılgısı değil."
+ },
+ {
+  "id": "r_brtck_m207_1_1",
+  "okunan": "MÜHÜR VAR/YOK ONAY YETKİSİ VAR/YOK FARKLIDIR! (özel belge mühürsüz, resmî mühür yok)",
+  "karar": "BELIRSIZ",
+  "kanun_alinti": "",
+  "gerekce": "Mehaz özel/resmî belge ayrımını tanımlamıyor; ayrım doktrinde görev gereği kamu görevlisince düzenlenmeye bağlı. Görsel mührü ölçüt gibi sunuyor, bu öğretici açıdan yanıltıcı olabilir ama madde metniyle doğrudan çelişmiyor."
+ },
+ {
+  "id": "r_brtck_m220_1_0",
+  "okunan": "Suç örgütü en az 3 kişi; kuran/yöneten 5-10 yıl, üye 2-5 yıl, silahlıysa +½.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Ancak, örgütün varlığı için üye sayısının en az üç kişi olması gerekir. / (2) Suç işlemek amacıyla kurulmuş olan örgüte üye olanlar, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Yazılan her şey m.220/1-3 ile uyumlu; m.220/4 ve 'elverişlilik' şartı özet satırında yok ama bu hata değil, kısaltma. Görselde 220/7-8 ayrıca var."
+ },
+ {
+  "id": "r_brtck_m226_1_0",
+  "okunan": "BASIN / YAYIN İLE YAYMA 6 AY–3 YIL",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "Görseldeki ceza m.226/2 ile birebir uyuyor. 5. fıkranın olmaması eksiklik, yanlış beyan değil."
+ },
+ {
+  "id": "r_brtck_m226_1_1",
+  "okunan": "ÜRETİMDE ÇOCUK KULLANMA 5–10 YIL",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "5-10 yıl m.226/3 ile doğru. 4. fıkra ve adli para görselde yok ama yazılan bilgi yanlış değil."
+ },
+ {
+  "id": "r_brtck_m227_1_0",
+  "okunan": "CEBİR / HİLE / ÇARESİZLİK (+½ İLA 2 KAT; alt şeritte CEBİR/HİLE +½–2 KAT)",
+  "karar": "DOGRU",
+  "kanun_alinti": "Cebir veya tehdit kullanarak, hile ile ya da çaresizliğinden yararlanarak bir kimseyi fuhşa sevk eden veya fuhuş yapmasını sağlayan kişi hakkında yukarıdaki fıkralara göre verilecek ceza yarısından iki katına kadar artırılır.",
+  "gerekce": "Kanundaki artırım nedenleri cebir veya tehdit, hile, çaresizlik; görselde 'tehdit' hiçbir yerde yok, alt şeritte ayrıca çaresizlik de düşmüş. Sayılan nedenler eksik sunuluyor (küçük ama gerçek eksik)."
+ },
+ {
+  "id": "r_brtck_m24_1_0",
+  "okunan": "Konusu suç olan emir hiçbir surette yapılmaz; yaparsan ikiniz de sorumlusunuz.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.",
+  "gerekce": "Cümle m.24/3'ü doğru özetliyor; 24/1 ve 24/4 yok ama yazılan yanlış değil."
+ },
+ {
+  "id": "r_brtck_m25_1_0",
+  "okunan": "Meşru savunma haksız saldırıya, zorunluluk tehlikeye karşı; ikisi de orantılı olmalı.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.",
+  "gerekce": "Özet satırı kanunla çelişmiyor, orantı şartı doğru. Zorunluluğun ayrıntılı şartlarının olmaması kısaltma, hata değil."
+ },
+ {
+  "id": "r_brtck_m267_1_0",
+  "okunan": "= İĮFTERA (m.268) (İ sonrası harf bozuk, 'E' ile yazılmış)",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Etiket 'İFTİRA' yerine bozuk harfli 'İ?FTERA' okunuyor (ikinci İ yerine E benzeri bozuk glif). Gerçek dizgi hatası."
+ },
+ {
+  "id": "r_brtck_m267_1_1",
+  "okunan": "delil uydurursa YARI ARTAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Fiilin maddî eser ve delillerini uydurarak iftirada bulunulması halinde, ceza yarı oranında artırılır.",
+  "gerekce": "Görseldeki artırım m.267/2 ile birebir uyuyor. Diğer fıkraların yokluğu eksiklik, hata değil."
+ },
+ {
+  "id": "r_brtck_m271_1_0",
+  "okunan": "3 YILA KADAR",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İşlenmediğini bildiği bir suçu, yetkili makamlara işlenmiş gibi ihbar eden ya da işlenmeyen bir suçun delil veya emarelerini soruşturma yapılmasını sağlayacak biçimde uyduran kimseye üç yıla kadar hapis cezası verilir.",
+  "gerekce": "'3 yıla kadar' kanunla uyumlu; ceza türünün belirtilmemesi yanlış değil, görsel sahnesi ihbar/delil uydurmayı gösteriyor."
+ },
+ {
+  "id": "r_brtck_m272_1_0",
+  "okunan": "Yetkili önünde yalan tanıklık suçtur; mahkeme/yemin önünde ceza ağırlaşır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "Mahkeme huzurunda ya da yemin ettirerek tanık dinlemeye kanunen yetkili kişi veya kurul önünde gerçeğe aykırı olarak tanıklık yapan kimseye bir yıldan üç yıla kadar hapis cezası verilir.",
+  "gerekce": "Cümle ve 4 ay-1 yıl / 1-3 yıl aralıkları m.272/1-2 ile uyumlu; ağır suç ve diğer fıkralar yok ama yanlış bilgi yok."
+ },
+ {
+  "id": "r_brtck_m277_1_0",
+  "okunan": "Hâkimi, bilirkişiyi veya tanığı hukuka aykırı etkilemeye çalışmak suçtur (2-4 yıl).",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "2-4 yıl ana hüküm olarak m.277/1'e uygun; iltimas derecesindeki 6 ay-2 yıl istisnası yok ama yazılan yanlış değil."
+ },
+ {
+  "id": "r_brtck_m278_1_0",
+  "okunan": "mağdur ÇOCUK/ ENGELLİ/ HAMİLE ise YARI ARTAR",
+  "karar": "DOGRU",
+  "kanun_alinti": "Mağdurun onbeşyaşını bitirmemiş bir çocuk, bedensel veya ruhsal bakımdan engelli olan ya da hamileliği nedeniyle kendisini savunamayacak durumda bulunan kimse olması halinde, yukarıdaki fıkralara göre verilecek ceza, yarı oranında artırılır.",
+  "gerekce": "Kanun 15 yaş sınırı koyuyor; görselde 'ÇOCUK' yaş sınırsız (18 sanılır), engelli/hamilede 'savunamayacak durumda' koşulu da yok. Sınavda yanlış cevaba götürebilir."
+ },
+ {
+  "id": "r_brtck_m278_1_1",
+  "okunan": "işlenmekte olan suç",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "İşlenmekte olan bir suçu yetkili makamlara bildirmeyen kişi, bir yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "Etiket m.278/1 ile doğru; 278/2 ve 278/4'ün yokluğu eksiklik, yanlış beyan değil."
+ },
+ {
+  "id": "r_brtck_m280_1_0",
+  "okunan": "Sağlıkçı, gördüğü suç belirtisini bildirmezse 1 yıla kadar ceza alır.",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "bir yıla kadar hapis cezası ile cezalandırılır.",
+  "gerekce": "1 yıla kadar m.280/1 ile doğru; 'hapis' sözcüğünün ve 'gecikme'nin olmaması kısaltma."
+ },
+ {
+  "id": "r_brtck_m281_1_0",
+  "okunan": "OLAY YERİ GO GİRİLMEZ",
+  "karar": "DOGRU",
+  "kanun_alinti": "",
+  "gerekce": "Şeritteki yazıda 'YERİ' ile 'GİRİLMEZ' arasında anlamsız 'GO' harfleri var; doğrusu OLAY YERİ GİRİLMEZ. Gerçek dizgi hatası."
+ },
+ {
+  "id": "r_brtck_m282_1_0",
+  "okunan": "Suç gelirini meşru göstermek ya da yurt dışına çıkarmak aklamadır (3-7 yıl).",
+  "karar": "YANLIS_ALARM",
+  "kanun_alinti": "üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.",
+  "gerekce": "3-7 yıl ve adli para m.282/1 ile uyumlu (görselde '+ adli para' da var); 2. ve 3. fıkralar yok ama yazılan yanlış değil."
+ }
+]

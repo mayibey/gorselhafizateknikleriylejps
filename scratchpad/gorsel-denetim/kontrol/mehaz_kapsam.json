@@ -1,0 +1,434 @@
+{
+ "4733": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 0
+ },
+ "ailekoruma": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   17,
+   18
+  ],
+  "kart": 12
+ },
+ "aileuyg": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 19
+ },
+ "ataturk": {
+  "kod": "cp1254",
+  "bozuk": 1,
+  "eksik": [],
+  "kart": 3
+ },
+ "atesli": {
+  "kod": "cp1254",
+  "bozuk": 53,
+  "eksik": [],
+  "kart": 7
+ },
+ "bayrak": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 7
+ },
+ "bilgiedinme": {
+  "kod": "cp1254",
+  "bozuk": 2,
+  "eksik": [],
+  "kart": 4
+ },
+ "brtck": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 100
+ },
+ "cevre": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 6
+ },
+ "cmk": {
+  "kod": "cp1254",
+  "bozuk": 389,
+  "eksik": [],
+  "kart": 54
+ },
+ "cocukkoruma": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 21
+ },
+ "disiplin": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   1,
+   25
+  ],
+  "kart": 24
+ },
+ "eimza": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 4
+ },
+ "hayvankoruma": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 15
+ },
+ "hizmetesas": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 26
+ },
+ "ililaresi": {
+  "kod": "cp1254",
+  "bozuk": 28,
+  "eksik": [
+   8,
+   66
+  ],
+  "kart": 13
+ },
+ "izinyon": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 2
+ },
+ "jandarmakanun": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 10
+ },
+ "jandteskyon": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 34
+ },
+ "kabahatler": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 38
+ },
+ "kacakcilik": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 15
+ },
+ "karaavciligi": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 18
+ },
+ "kimlikbildirme": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 10
+ },
+ "kulturtabiat": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 14
+ },
+ "kvkk": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 6
+ },
+ "kvksilme": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 2
+ },
+ "mera": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 9
+ },
+ "ohal": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 7
+ },
+ "orman": {
+  "kod": "cp1254",
+  "bozuk": 22,
+  "eksik": [],
+  "kart": 16
+ },
+ "ozelguvenlik": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 8
+ },
+ "personelyon": {
+  "kod": "cp1254",
+  "bozuk": 21,
+  "eksik": [],
+  "kart": 27
+ },
+ "pvsk": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "resmiyazisma": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 25
+ },
+ "sozlesmeliasb": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   17,
+   18
+  ],
+  "kart": 12
+ },
+ "sozlesmeliyon": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   16,
+   23
+  ],
+  "kart": 15
+ },
+ "spordasiddet": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 4
+ },
+ "suurunleri": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 13
+ },
+ "tck": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 48
+ },
+ "tebligat": {
+  "kod": "cp1254",
+  "bozuk": 15,
+  "eksik": [],
+  "kart": 5
+ },
+ "terorizmfin": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 16
+ },
+ "terorle": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 10
+ },
+ "toplantigosteri": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   9,
+   10,
+   14,
+   29
+  ],
+  "kart": 19
+ },
+ "trafik": {
+  "kod": "cp1254",
+  "bozuk": 193,
+  "eksik": [],
+  "kart": 34
+ },
+ "tufekler": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "tutunalkol": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 1
+ },
+ "tutunzarar": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "uyusturucu3298": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "uyusturucumurakabe": {
+  "kod": "cp1254",
+  "bozuk": 12,
+  "eksik": [],
+  "kart": 3
+ },
+ "yabancilar": {
+  "kod": "cp1254",
+  "bozuk": 21,
+  "eksik": [],
+  "kart": 19
+ },
+ "yardimtoplama": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 9
+ },
+ "yonadlikolluk": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 7
+ },
+ "yonaramalar": {
+  "kod": "cp1254",
+  "bozuk": 15,
+  "eksik": [],
+  "kart": 21
+ },
+ "yonatesli": {
+  "kod": "cp1254",
+  "bozuk": 29,
+  "eksik": [
+   11
+  ],
+  "kart": 13
+ },
+ "yonbeden": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 5
+ },
+ "yoncocuktedbir": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 17
+ },
+ "yoncocukusul": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "yonikramiye": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 3
+ },
+ "yonisyeri": {
+  "kod": "cp1254",
+  "bozuk": 2,
+  "eksik": [],
+  "kart": 13
+ },
+ "yonkimlik": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 12
+ },
+ "yonkumcakil": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [
+   10
+  ],
+  "kart": 8
+ },
+ "yonozelguv": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 18
+ },
+ "yonsesgaz": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 5
+ },
+ "yonsucesyasi": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 16
+ },
+ "yontrafik": {
+  "kod": "cp1254",
+  "bozuk": 162,
+  "eksik": [],
+  "kart": 34
+ },
+ "yontutunsatis": {
+  "kod": "cp1254",
+  "bozuk": 2,
+  "eksik": [],
+  "kart": 6
+ },
+ "yonvatandaslik": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 5
+ },
+ "yonyakalama": {
+  "kod": "cp1254",
+  "bozuk": 20,
+  "eksik": [],
+  "kart": 21
+ },
+ "zilyetlik": {
+  "kod": "utf8",
+  "bozuk": 0,
+  "eksik": [],
+  "kart": 11
+ }
+}
