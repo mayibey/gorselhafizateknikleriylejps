@@ -4,6 +4,13 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 30 Ekim 2026 (Oyunlarda branş kapsamı — HERKESE AÇIK · Er Meydanı tekrar oyna 45 sn · Karargâh geri sayım yerine duyuru — bayraklı, önce başkan · Yeni PC + D diski Mevzu düzeni: proje yolu D:\Mevzu\JSPS\uygulama · İlgili kartı çalış çok kartlı maddede doğru kart · mevzujsps.com/sinavprovasi: rütbe+branşa göre prova, 5 tam deneme · 10 Ekim tahmin denemeleri Jandarma+MEBS · Mülga "ek süre" çıkmış sorusu işaretlendi · Kart madde metni denetimi + düzeltmesi · Resmî Yazışma eski yönetmelik metni düzeltmesi · Şifre sayfasına konu başlığı · Şifre SOL tek başına anlaşılırlık 2. tur 25/25 · Şifre sol kelime okunurluğu 25/25 · Şifre gece incelemesi 25/25 · Şifre mantık temizliği · Şifre yeniden yazımı 25/25 · bot dalkavukluk kilidi · Sınav dayanak künyesi · Görsel hazırlanıyor takılması + Micro geçişi · Supabase sunucu çökmesi · Karargâh paslanan liste yeri · soru kökü kimlik kayması)
 >
+> ### ▶ 4 Ara (4) — TCK 54 KART SES-GÖRSEL-KANUN SON DENETİMİ (yalnız başkan)
+> - 54 kartın hepsinde görsel, ses ve kanun metni karşılaştırıldı (eski 20 kartın sesi yazıya dökülüp görselle tek tek eşlendi).
+> - Düzeltilen sesler: m1, m38, m317, m319, m322, m325 (yeni-metinler.json), m252 (rüşveti ALAN görevli de aynı ceza; eskiden "sağlayan" diyordu), m4 (kanunu bilmemek tek başına cezayı kaldırmaz/indirmez; kaçınılmaz hukuki hata m.30 ayrı). m252/m4 ek/metinler.json üzerinden.
+> - m255 görselinin alt "AKLINA ÇİVİLE" satırı rolleri karıştırıyordu → yeniden yazıldı: "Kamu görevlisi üzerinde nüfuzu olduğunu söyleyip haksız iş gördürmek için menfaat temin eden kişi nüfuz ticareti suçunu işler." (eski: webp-eski/).
+> - Yeni 8 ses yazıya dökülüp metinle eşlendi (m4 "bağlayıcılığı" telaffuzu için bir kez yeniden üretildi).
+> - Önizleme 72 yol yüklendi. Cihazda ÖLÇÜLMEDİ. Kalıcı yayın "yay" onayı bekliyor.
+>
 > ### ▶ 4 Ara (2) — YENİ GÖRSELLERE YENİ SES METİNLERİ (yalnız başkan)
 > - 34 kartın metni yeni görsele göre yazıldı: scratchpad/tck-yayin/ses/yeni-metinler.json (temel: anlatim-ornek/kalip_tum.json). Sahnesi yeniden yazılanlar: m2, m22, m40, m41, m42, m255, m261, m322, m323; m22/m255/m322'ye görseldeki eksik kural eklendi (kanunda yazılıysa taksir cezalanır; aracı müşterek fail; aracı ve temsilci aynı ceza). Diğerleri aynı kaldı, "miğfer" yok.
 > - Denetçi: 0 kural ihlali (5 "süre" uyarısı "beş bin güne kadar" gibi tam yazımlar, yanlış alarm).
