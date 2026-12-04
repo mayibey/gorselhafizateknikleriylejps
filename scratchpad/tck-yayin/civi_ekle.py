@@ -15,9 +15,18 @@ def sar(d,metin,gen):
         else: s.append(a); a=k
     return s+[a]
 for k,metin in civi.items():
-    kay=k+'__levha.png' if os.path.exists(k+'__levha.png') else Y+k+'__chatgpt-3ara.png'
-    src=Image.open(kay).convert('RGB')
-    h=H-SERIT; w=W
+    R='../tck-rotus/cikti/'+k+'.png'; KP='../tck-inceleme/kirpik/'+k+'.webp'
+    if os.path.exists(k+'__levha.png'): src=Image.open(k+'__levha.png').convert('RGB'); h=H-SERIT
+    elif os.path.exists(Y+k+'__chatgpt-3ara.png'): src=Image.open(Y+k+'__chatgpt-3ara.png').convert('RGB'); h=H-SERIT
+    else:
+        kp=Image.open(KP).convert('RGB')
+        if os.path.exists(R):  # rotuslu kart: eski seridi kirpik yuksekliginden kes
+            r=Image.open(R).convert('RGB'); assert r.width==kp.width,(k,r.size,kp.size)
+            src=r.crop((0,0,kp.width,kp.height))
+        else: src=kp
+        a=src.height/src.width; h=round(W*a)
+        h=H-SERIT if h>H-SERIT else min(H-SERIT,round(W*a*1.06))  # en cok %6 esneme/ezme
+    w=W
     out=Image.new('RGB',(W,H),LACI)
     out.paste(src.resize((w,h),Image.LANCZOS),((W-w)//2,0))
     d=ImageDraw.Draw(out)
