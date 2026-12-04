@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 30 Ekim 2026 (Oyunlarda branş kapsamı — HERKESE AÇIK · Er Meydanı tekrar oyna 45 sn · Karargâh geri sayım yerine duyuru — bayraklı, önce başkan · Yeni PC + D diski Mevzu düzeni: proje yolu D:\Mevzu\JSPS\uygulama · İlgili kartı çalış çok kartlı maddede doğru kart · mevzujsps.com/sinavprovasi: rütbe+branşa göre prova, 5 tam deneme · 10 Ekim tahmin denemeleri Jandarma+MEBS · Mülga "ek süre" çıkmış sorusu işaretlendi · Kart madde metni denetimi + düzeltmesi · Resmî Yazışma eski yönetmelik metni düzeltmesi · Şifre sayfasına konu başlığı · Şifre SOL tek başına anlaşılırlık 2. tur 25/25 · Şifre sol kelime okunurluğu 25/25 · Şifre gece incelemesi 25/25 · Şifre mantık temizliği · Şifre yeniden yazımı 25/25 · bot dalkavukluk kilidi · Sınav dayanak künyesi · Görsel hazırlanıyor takılması + Micro geçişi · Supabase sunucu çökmesi · Karargâh paslanan liste yeri · soru kökü kimlik kayması)
 >
+> ### ▶ 4 Ara (5) — ESKİ 20 KARTIN SESİ YENİ ÜSLUPTA (yalnız başkan) — TCK 54/54 NİHAİ
+> - Başkan: "54'ünü de seslendir, nihai hale getir." Eski 20 kartın (ayırt 21-22, m3, m4, m5, m20, m21, m23, m35, m36, m43, m44, m45, m247, m248, m249, m250, m252, m256, m258, m324) görseline tek tek bakıldı, kanun metniyle eşlendi, yeni üslupta (konu → görselde ne var → kurallar → "Sınavda ... şık yanlıştır") yeniden yazıldı: ses/ek/metinler.json.
+> - 20 ses üretildi, hepsi yazıya dökülüp metinle karşılaştırıldı. Yeniden üretilen: m4, m324 ("barış" → "varış"), m5 ("TCK" açık okundu), m248 ("kovuşturmadan" ve "kasasına" cümlesi değiştirildi). Kalan farklar yalnız küçük yazım farkı.
+> - Önizleme 89 yol yüklendi. Cihazda ÖLÇÜLMEDİ. Kalıcı yayın "yay" onayı bekliyor.
+>
 > ### ▶ 4 Ara (4) — TCK 54 KART SES-GÖRSEL-KANUN SON DENETİMİ (yalnız başkan)
 > - 54 kartın hepsinde görsel, ses ve kanun metni karşılaştırıldı (eski 20 kartın sesi yazıya dökülüp görselle tek tek eşlendi).
 > - Düzeltilen sesler: m1, m38, m317, m319, m322, m325 (yeni-metinler.json), m252 (rüşveti ALAN görevli de aynı ceza; eskiden "sağlayan" diyordu), m4 (kanunu bilmemek tek başına cezayı kaldırmaz/indirmez; kaçınılmaz hukuki hata m.30 ayrı). m252/m4 ek/metinler.json üzerinden.
