@@ -1,0 +1,20 @@
+# Başkanın kart turu notları (4 Ara 2026 akşamı başladı)
+Başkan bütün kanunları gezip not veriyor; notlar bitince TOPLU halledilecek. Tek tek hemen düzeltme.
+
+## TCK
+- m.4: Sesin sonundaki "kaçınılmaz hukuki hata 30. maddededir, karıştırmayın" uyarısı ne kadar gerekli? (Başkan merak etti; gerekirse kaldırılacak. Benim görüşüm: sınavda bilinen bir tuzak, kalabilir; karar başkanın.)
+- m.21: Ses bugün yeniden üretilen ses (16:48). Başkan: "çok keskin konuşuyor, açıklayıcı değil." Ölçüm: cümleler ortalama 8 kelime, örnek yok, kast tanımı kanun diliyle okunuyor. Aynı kusur genel: bugün seslendirilen 20 kartın 16'sında örnek yok; öbür 34 kartın 24'ünde örnek yok. Tüm ses metinleri tek tek, örnekli ve akıcı anlatımla elden geçirilmeli (başkan kararı bekleniyor).
+- m.21 görseli: alttaki "KAST / OLASI KAST / 1/3-1/2" şeridi iki kez tekrar ediyor (üst üste iki satır). Biri silinmeli.
+- ayirt m.21-22 (ve GENEL ÜSLUP KURALI): Ses, ekranda görüneni anlatıyor ("bir adam düğmeye basıyor, bomba var, olursa olsun diyor"). Başkan istemiyor: insanlar zaten görüyor. Anlatım görüntünün ANLAMINI izah etmeli: "Adamın 'olursa olsun' demesi, sonucu öngördüğü hâlde umursamadığı anlamına gelir; işte olası kast budur." Yani: "şunu yapması şunu ifade eder / bu durum şu anlama gelir". Tüm 54 ses metni bu üslupla yeniden yazılmalı (başkan kararı bekleniyor).
+- m.23: Aynı kusur — "ekranda şurada şu var" diye tarif ediyor ("köre mi anlatıyorsun"). Doğrusu: "Üzerinde 'en az taksir' yazan terazi, şunu ifade ediyor…" diye ANLAM.
+- GENEL: Her sesin sonundaki "Sınavda … diyen şık yanlıştır" cümlesi saçma bulundu → HEPSİNDEN kaldırılacak (başkan eğilimi: komple kaldır).
+
+## İnceleme (4 Ara gece) — 54 TCK ses metni, m.21 v2 derslerine göre
+Ölçüm (betikle, ses/ek/metinler.json + ses/yeni-metinler.json):
+- 54/54: "Bu sahne bize şunu anlatır" kalıbı → önce sahneyi tarif, sonra kanunu okuma. Hepsi aynı hata.
+- 48/54: ikinci cümle "Görselde/Görselin solunda…" ile tarif başlıyor.
+- 54/54: "Sınavda … şık yanlıştır" var → kaldırılacak.
+- 45/54: kuralın NEDENİ (neden/çünkü/bu yüzden) hiç yok.
+- 6/54: kural kısmında "-iyor" (geniş zaman olmalı).
+- 2/54 iki nokta, 1/54 25+ kelimelik cümle (m.258).
+Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
