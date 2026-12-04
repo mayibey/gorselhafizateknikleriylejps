@@ -4473,3 +4473,5 @@ Başkan emri: "önce bi ekibi kur". Ekip `D:\Mevzu\ortak\karargah\ekip\` altınd
 - Başkan TCK'yı telefona indirdiyse eski kopya cihazda durur → Mevzuat > TCK > "Cihazdan Sil", sonra açınca yeni gelir.
 - "yay" gelince: `yayinla.sh` (sonunda özel kanalı da kapatır). Geri dönüş: `geri-don.sh`.
 - Sonraki içerik önizlemeleri için de aynı düzen kullanılabilir (her kanun).
+
+> ▶ 4 Ara (3) — YENİ TCK KARTLARI EKRANA TAM OTURDU (yalnız başkan önizlemesi). Çivi şeritli 13 kart 1024x1772 idi, ekranda daralıyordu. civi_ekle.py artık 1024x1536 (diğer kartlarla aynı): kaynak dikeyde hafif basılır, 212 px şerit içerde. Önizlemeye yüklendi (68 yol), sunucuda m22 boyutu ölçüldü (206028 bayt). Eski uzun hâller: scratchpad/tck-yayin-yedek-uzun. Başkan TCK'yi indirmişse "Cihazdan Sil" + yeniden indir gerekir. Bekleyen: ses durdur/başlat düğmesi + kaydırma çubuğu (kod, onay bekliyor); m.3 "bana ayrıcalık" + jandteskyon m.42 ses düzeltmesi (onay bekliyor).

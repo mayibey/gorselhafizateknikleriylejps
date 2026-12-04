@@ -2,7 +2,7 @@
 import json, os
 from PIL import Image, ImageDraw, ImageFont
 Y='../../../icerik-fabrikasi/karsilastirma/yeni/'
-LACI=(0,20,50); W=1024; SERIT=236; H=1536+SERIT  # 4 Ara: kaynak tam genislik, yanlarda bos bant YOK
+LACI=(0,20,50); W=1024; SERIT=212; H=1536  # 4 Ara (2): tum kartlar 2:3 standart; kaynak dikeyde hafif basilir, serit icinde
 baslik=Image.open('baslik.png')
 f=ImageFont.truetype('C:/Windows/Fonts/bahnschrift.ttf',34); f.set_variation_by_name('SemiBold')
 civi=json.load(open('civi.json',encoding='utf-8'))
