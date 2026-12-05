@@ -18,3 +18,10 @@ Başkan bütün kanunları gezip not veriyor; notlar bitince TOPLU halledilecek.
 - 6/54: kural kısmında "-iyor" (geniş zaman olmalı).
 - 2/54 iki nokta, 1/54 25+ kelimelik cümle (m.258).
 Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
+
+## 5 Ara — m.1 (kale) başkan notu
+- Başkan: "İşte o kale…" cümlesinden itibaren bağlam bozuluyor; kuleler/koruma değerleri gölgeyi itiyor gibi anlatılıyor, "korunan şeyler suçu nasıl engelliyor?" Tasvirde de sorun var.
+- Teşhis: metafor rolleri karışmış. Görselde değer adları yazılı kuleler suça ışık atıyor → "değerler suçu önler" gibi okunuyor. Doğrusu: KORUYAN kanundur (suç ve cezayı önceden yazarak); değerler KORUNANDIR. Alttaki "TÜRLERİ DÜZENLER" tabelası tek başına anlamsız.
+- Görsel düzeltme önerisi: kale = kanun; beş değer kalenin İÇİNDEKİ kasabada (ev/meydan etiketleri); suçu durduran kalenin surları/kapısı ("SUÇ VE CEZA ÖNCEDEN YAZILI"). Üretilmedi, başkan kararı.
+- Yeni metin taslağı: ornek-yeni-uslup-m1.txt (başkan onayı bekliyor).
+- Genel ders (54 metin için): metaforda KORUYAN ile KORUNAN, ARAÇ ile AMAÇ karışmasın; benzetme kuralın mantığıyla birebir örtüşmeli.
