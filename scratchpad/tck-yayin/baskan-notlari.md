@@ -34,3 +34,4 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - (devam) Alttaki 4 açıklama kutusu + çivi şeridi kaldırıldı, ChatGPT temiz yeniden çizdi: m1-temiz.png (aileler tam boy). Bundan sonraki kartlar kutusuz ve şeritsiz istenecek.
 - (devam) Başkan: kale TCK olduğu belli olsun, suça karşı kalkan olsun → m1-kalkan.png (suç ile kale arasında TCK yazılı kalkan, pençeler kalkana çarpıyor). Metin kalkana göre güncellendi.
 - (devam) Başkan: kalkandan sonra korkan aile anlamsız → kaldırıldı, sevinen aile ortada: m1-kalkan2.png.
+- 5 Ara — m.1 TAMAM (başkan): nihai/ klasöründe görsel (kalkanlı, korkan aile yok), metin (virgül eklendi), ses (ElevenLabs, 37 sn). Uygulamaya konmadı. Dersler hafızada: tck-kart-duzeltme-tarzi.
