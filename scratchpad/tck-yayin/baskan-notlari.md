@@ -35,3 +35,4 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - (devam) Başkan: kale TCK olduğu belli olsun, suça karşı kalkan olsun → m1-kalkan.png (suç ile kale arasında TCK yazılı kalkan, pençeler kalkana çarpıyor). Metin kalkana göre güncellendi.
 - (devam) Başkan: kalkandan sonra korkan aile anlamsız → kaldırıldı, sevinen aile ortada: m1-kalkan2.png.
 - 5 Ara — m.1 TAMAM (başkan): nihai/ klasöründe görsel (kalkanlı, korkan aile yok), metin (virgül eklendi), ses (ElevenLabs, 37 sn). Uygulamaya konmadı. Dersler hafızada: tck-kart-duzeltme-tarzi.
+- (devam) Başkan: TCK 'teeceka' okunsun → ses metninde 'Te Ce Ka' (nihai/tck_m1_1.ses.txt); cümle: 'Türk Ceza Kanununu simgeleyen kale ve önündeki TCK kalkanı … değerleri korur'. Yeni ses: nihai/tck_m1_1-v2.mp3.
