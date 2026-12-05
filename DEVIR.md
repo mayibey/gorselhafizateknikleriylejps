@@ -1,0 +1,40 @@
+# DEVİR NOTU — Mevzu JSPS (5 Ara 2026)
+
+> Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
+
+## 1. Hedef
+Kart görsellerinin kalitesini ölçmek ve iyileştirmek. TCK'nin 54 kartında ses ve anlatım metni işi var. Başkanın sözleri: "Adam gibi denetim mekanizması kur, kanıtıyla." Kartlar "nihai hal" seviyesine getirilecek; "nihai hal" = başkanın bakınca düzeltecek bir şey bulamayacağı hâl.
+
+## 2. Son durum
+- 5 Ara: 1522 kart görseli denetimi bitti (yalnız ölçüm). Ortalama 8,0. 68 ağır + 325 orta kesin hata, 24 bulgu elle bakılacak. Rapor: claude.ai/artifact/481untH8RC4BxkPxraGksR
+- TCK 54 kart: görseller nihai (yalnız başkan önizlemesinde). Ses metinleri 5 Ara'da kanuna göre düzeltildi, 26 ses edge-tts ile yenilendi. Uygulamaya kalıcı olarak YAYINLANMADI.
+- 4 Ara 21:24 başkan: "kartları orijinal hâline döndür". Uygulamadaki kartlar orijinal hâlinde.
+
+## 3. İlgili dosyalar
+- scratchpad/gorsel-denetim/rapor/rapor.json: denetimin bütün sonuçları (kesin hatalar, elle bakılacaklar, kanun puanları)
+- scratchpad/gorsel-denetim/rapor_derle.py, rapor_html.py: raporu üreten betikler
+- scratchpad/tck-yayin/ses/uslup3/ucretsiz/metinler-tck54.json: TCK ses metinleri
+- PROJE_DURUM.md: seyir defteri
+
+## 4. Ne değişti
+- 0f79b83: denetim kaydı (içerik değişmedi)
+- 2e52512: TCK ses metni düzeltmeleri
+
+## 5. Reddedilen / tutmayan yollar
+- "Orta yol" TCK ses metni + edge-tts sesi → 4 Ara: "çok kötü… samimiyetsiz ruh gibi… mevcut hâlleri bile daha iyi". Sorun ses değil, anlatımın düz olması. Çöpe atıldı; başkanın beğendiği tarzdan ilerlenecek.
+- Görseli tarif eden anlatım ("ekranda şurada şu var") → "köre mi anlatıyorsun". Görselin ne ANLAMA geldiğini anlat.
+- Kanunu kitaptan okur gibi anlatmak ("şu hâllerde şu verilir") → öğretici değil.
+- "Hâkim şunu söyler: …" diye doğrudan aktarma → yasak; dolaylı anlatılır.
+- Not üslubu, kesik ve telgraf cümle → yasak; tam Türkçe cümle.
+- Her şeye örnek bulmaya çalışmak → zorunlu değil.
+- "Haklısınız" deyip geri çekilmek → yasak; katılmıyorsan gerekçesiyle söyle.
+- Kendi çizdiğim tasarım ve görsel → mevcuttan kötü çıktı; araç sorulursa araç getir.
+- Uzun rapor → "okumaya üşeniyorum": 2-3 satır sonuç ver.
+
+## 6. Sıradaki adım
+Başkan, denetimde bulunan hatalardan hangilerinin düzeltileceğine karar verecek. Öneri: önce 68 ağır hata.
+
+## 7. Başkan kararı bekleyenler
+- Hangi kartlar yeniden üretilecek ya da düzeltilecek (denetim raporu)
+- TCK 54 kartın sesi: hangi sesle seslendirilecek, yayın için "yay" onayı
+- TCK kalite analizi ve müşterek kalite analizi düzeltmeleri (beklemede)
