@@ -31,3 +31,4 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - Görsel: kuleler savunan yerdir, değer adları kulelerde olunca "değerler savunuyor" gibi okunuyor. ŞİMDİLİK DOKUNULMAYACAK (m.1 çıkmış sorularda yok). Kart bir gün baştan çizilirse: kuleler isimsiz, beş isim avludaki bayraklara/evlere.
 - Müze vitrini denemesi reddedildi ("bok gibi").
 - (devam) Başkan görseli şimdi düzeltmek istedi: ChatGPT'ye yeniden çizdirildi (m1-sancakli.png). Kuleler isimsiz, beş değer avludaki sancaklarda, teraziler + "CEZA TÜRLERİNİ DÜZENLER" tabelası kalktı, kutu "5 KORUNAN DEĞER". Metin "kalenin içindeki beş sancak" diye güncellendi. Uygulamaya konmadı.
+- (devam) Alttaki 4 açıklama kutusu + çivi şeridi kaldırıldı, ChatGPT temiz yeniden çizdi: m1-temiz.png (aileler tam boy). Bundan sonraki kartlar kutusuz ve şeritsiz istenecek.
