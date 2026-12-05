@@ -8,22 +8,26 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--zemin:#0E1A2C;--kart:#16253B;--kenar:#2A3B55;--metin:#EDE6D6;--soluk:#B6A98C;--lacivert:#EDE6D6;--altin:#E0B84A;--altinYuzey:#3A3220;--tus:#E0B84A;--tusYazi:#0E1A2C;color-scheme:dark}}
 :root[data-theme="dark"]{--zemin:#0E1A2C;--kart:#16253B;--kenar:#2A3B55;--metin:#EDE6D6;--soluk:#B6A98C;--lacivert:#EDE6D6;--altin:#E0B84A;--altinYuzey:#3A3220;--tus:#E0B84A;--tusYazi:#0E1A2C;color-scheme:dark}
 body{background:var(--zemin);color:var(--metin);font-family:var(--govde);font-size:17px;line-height:1.7}
-main{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px 110px;display:grid;gap:14px}
+main{max-width:1400px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:12px 90px;display:grid;gap:12px}
+.govde{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:start}
+.govde .metin{max-height:calc(100vh - 190px);overflow:auto}
+#gorsel{max-height:calc(100vh - 190px);width:auto;max-width:min(52vw,720px)}
+@media (max-width:760px){.govde{grid-template-columns:1fr}.govde .metin{max-height:none}#gorsel{max-width:100%;width:100%;max-height:none}}
 .ust{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .sayac{font-weight:700;font-variant-numeric:tabular-nums;color:var(--soluk);font-size:.9rem}
 .secici{display:flex;border:1px solid var(--kenar);border-radius:99px;overflow:hidden}
 .secici button{font:inherit;font-size:.8rem;font-weight:700;border:none;background:var(--kart);color:var(--metin);padding:6px 12px;cursor:pointer}
 .secici button[aria-pressed="true"]{background:var(--tus);color:var(--tusYazi)}
 .secici button:disabled{opacity:.4;cursor:default}
-h1{font-family:var(--baslik);color:var(--lacivert);font-size:1.5rem;line-height:1.25;margin:0;text-wrap:balance}
-#gorsel{width:100%;border-radius:10px;display:block;border:1px solid var(--kenar);background:var(--kart)}
+h1{font-family:var(--baslik);color:var(--lacivert);font-size:1.35rem;line-height:1.25;margin:0;text-wrap:balance}
+#gorsel{border-radius:10px;display:block;border:1px solid var(--kenar);background:var(--kart)}
 .metin{background:var(--kart);border:1px solid var(--kenar);border-radius:10px;padding:16px 18px;display:grid;gap:8px}
 .metin h2{margin:0;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--altin)}
 .metin p{margin:0}
 .not{font-size:.85rem;color:var(--soluk);background:var(--altinYuzey);padding:6px 10px;border-radius:6px}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--zemin);border-top:1px solid var(--kenar);
  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
-nav div{max-width:640px;margin:0 auto;display:flex;gap:10px;align-items:center}
+nav div{max-width:900px;margin:0 auto;display:flex;gap:10px;align-items:center}
 nav button{font:inherit;font-weight:800;flex:1;border:none;border-radius:10px;padding:12px;background:var(--tus);color:var(--tusYazi);cursor:pointer}
 nav button:disabled{opacity:.35;cursor:default}
 nav select{font:inherit;font-size:.85rem;flex:1.3;min-width:0;padding:10px;border-radius:10px;border:1px solid var(--kenar);background:var(--kart);color:var(--metin)}
@@ -33,8 +37,8 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--altin);outline
 <div class="ust"><span class="sayac" id="sayac"></span>
 <div class="secici" role="group" aria-label="Sürüm"><button id="sEski" type="button" aria-pressed="true">Uygulamadaki</button><button id="sYeni" type="button" aria-pressed="false">Yeni hâli</button></div></div>
 <h1 id="ad"></h1>
-<img id="gorsel" alt="">
-<div class="metin"><h2 id="metinBaslik">Sesli anlatım metni</h2><p id="metin"></p><p class="not" id="not" hidden></p></div>
+<div class="govde"><div class="metin"><h2 id="metinBaslik">Sesli anlatım metni</h2><p id="metin"></p><p class="not" id="not" hidden></p></div>
+<img id="gorsel" alt=""></div>
 </main>
 <nav><div><button id="geri" type="button">‹ Önceki</button><select id="liste" aria-label="Karta git"></select><button id="ileri" type="button">Sonraki ›</button></div></nav>
 <script>
