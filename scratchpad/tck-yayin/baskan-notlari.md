@@ -25,3 +25,8 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - Görsel düzeltme önerisi: kale = kanun; beş değer kalenin İÇİNDEKİ kasabada (ev/meydan etiketleri); suçu durduran kalenin surları/kapısı ("SUÇ VE CEZA ÖNCEDEN YAZILI"). Üretilmedi, başkan kararı.
 - Yeni metin taslağı: ornek-yeni-uslup-m1.txt (başkan onayı bekliyor).
 - Genel ders (54 metin için): metaforda KORUYAN ile KORUNAN, ARAÇ ile AMAÇ karışmasın; benzetme kuralın mantığıyla birebir örtüşmeli.
+
+## 5 Ara — m.1 sonuç
+- Metin: başkanın kalıbıyla bitti (ornek-yeni-uslup-m1.txt). Kalıp: maddenin söylediği → görseldeki neyi simgeler → pratikte ne demek. Kesin iddia ("cezayı bilen suçtan uzak durur") YASAK.
+- Görsel: kuleler savunan yerdir, değer adları kulelerde olunca "değerler savunuyor" gibi okunuyor. ŞİMDİLİK DOKUNULMAYACAK (m.1 çıkmış sorularda yok). Kart bir gün baştan çizilirse: kuleler isimsiz, beş isim avludaki bayraklara/evlere.
+- Müze vitrini denemesi reddedildi ("bok gibi").
