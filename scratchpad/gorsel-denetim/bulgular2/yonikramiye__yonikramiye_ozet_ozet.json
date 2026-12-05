@@ -1,0 +1,7 @@
+{"gorsel":"yonikramiye/yonikramiye_ozet_ozet","acildi":true,"baslik":"TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ · ÖZET — BULUŞTAN İKRAMİYEYE ZİNCİR",
+"puan":{"dogruluk":9,"yazim":8,"ogreticilik":7,"genel":8},
+"ozet":"Beş sütunlu zincirde 3 günlük haber verme (müze, muhtar, mülki amir), mülkiyete göre %80/%40, iade belgesi ve 1 yıl, beş kademeli oran ve ikramiye ödenmeyen haller tek panoda özetlenir.",
+"bulgular":[
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"MÜZE","mehaz":"","aciklama":"Müze simgesinin üzerindeki küçük rozet yazısı bulanık ve anlamsız harflerle (okunamayan bir yazı) çıkıyor; yan etiket 'MÜZE' doğru."},
+{"tur":"okunurluk","agirlik":"orta","kesinlik":"kesin","alinti":"5/25/50/100 bin → 30-25-15-10-7,5 ayrı ayrı","mehaz":"c) 50.000 liraya kadar (25.000 liradan yukarı olan kısmı için) % 15,","aciklama":"Çok küçük, sıkışık yazı ve dilim mantığı (yalnızca üst dilim için o oran) görsel olarak belirsiz; 'ayrı ayrı' ifadesi haber veren/yakalayan ayrımı mı yoksa dilim ayrımı mı olduğunu karıştırıyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Üç günde haber; kendi mülkünde yok, yüzde seksen eşit, yüzde kırk bulana;","mehaz":"ilgili Yönetmeliğine göre takdir edilecek bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında eşit olarak paylaştırılır.","aciklama":"Oranların 'takdir edilecek bedel' üzerinden hesaplandığı ve gizlenmiş sayılmanın 3 gün içinde haber verilmemesinden doğduğu özet satırında belirtilmiyor; '3 gün' sütun 1'de haber verme olarak yer alıyor ama sonucu bağlanmıyor."}]}

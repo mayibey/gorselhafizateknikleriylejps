@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m25_1","acildi":true,"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.25-35 — TUTUKLU/HÜKÜMLÜ SEVK VE NAKİL",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Yolla ilerleyen beş numaralı adım tabelasıyla sevk sürecini (yazılı istem, infaz kurumu aracı, gündüz varış, kadın-erkek ayrı, kadın görevli) ve hastalık/ölüm/firar durumlarını anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"FİRARDA BAŞKA ÇARE YOKSA SİLAH KULLANILIR","mehaz":"böyle bir harekete kalkıştıklarında silah kullanılacağı ihtar edilir. Bu ihtara uymayarak firara teşebbüs etmeleri durumunda firarın başka şekilde önlenmesine imkân bulunmazsa silah kullanılır.","aciklama":"Silah kullanmadan önce devriye komutanınca ihtar edilmesi şartı yok; yalnız 'başka çare yoksa' yazılı. Sınavda ihtar basamağı atlanır."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AŞAĞIDAKİ HALLERDE AYRI PROTOKOL","mehaz":"","aciklama":"'Protokol' sözcüğü yönetmelikte yok; hastalık (m.30), ölüm (m.31), firar (m.32) için ayrı hükümler var ama ne yapılacağı (en yakın jandarma birliğine götürme, savcılığa bildirme) görselde yazılı değil, yalnız üç uyarı simgesi var."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Sevk yazılı istemle, infaz kurumu aracıyla (jandarma aracı değil), gündüz, kadın-erkek ayrı.","mehaz":"İştirak halinde suç işlemiş olanlar ile kanunen önemli ilişki sayılacak derecede yakınlığı olanlar dışında; erkek ve kadın tutuklu ya da hükümlüler, birlikte sevk edilemez.","aciklama":"Ana kutuda istisna (iştirak/yakınlık) var ama ÇİVİLE satırında düşmüş; ayrıca uçakla sevk ve özel taşıtın yasak oluşu yok."}
+]}

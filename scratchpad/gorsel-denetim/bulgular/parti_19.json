@@ -1,0 +1,514 @@
+[
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_ayirt_m3",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.3 - AYIRT - ZORUNLU HÂL / OLAĞANÜSTÜ DURUM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zorunlu hâl ile olağanüstü durumu iki yan yana senaryoyla ayırıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m10_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.10 - ANTET (T.C. BAŞLIK)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Antetin ortalı yazılışını T.C., idare adı ve birim adıyla gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m11_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.11-12 - SAYI (E/Z/O) + TARİH",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sayının E/Z/O önekiyle başlayıp DETSİS, dosya kodu, kayıt no ile sürdüğünü gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m13_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.13-14 - KONU + MUHATAP",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konunun kısa ve noktasız, muhatabın idare/kişi/dağıtım olarak yazılışını gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m15_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.15 - İLGİ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İlgi belgelerini vagon metaforuyla eskiden yeniye sıralıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "İLGİ 0 01.01.2018 tarihli ve 123 sayılı yazımız (sıralama rakam/madde işaretiyle)",
+    "mehaz": "Sıralamada, Türk alfabesinde yer alan bütün küçük harfler, kendilerinden sonra kapama parantez işareti “)” konularak kullanılır",
+    "aciklama": "Birden fazla ilgi harfle (a), b), c)) sıralanır; görselde harf yerine rakam/işaret kullanılmış. Sıra yönü (eskiden yeniye) doğru."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m16_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.16 — ARZ / RİCA / ARZ VE RİCA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Arz, rica ve arz-rica ibarelerinin imza makamına göre kullanımını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Üste arz, alta rica; yön asıl makama göre, kim imzalarsa imzalasın.",
+    "mehaz": "mehazda doğrulanamadı",
+    "aciklama": "Sahne kalabalık ve etiketler küçük; özet cümle mehazla ayrıca doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m16_2",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.16 — METİN ALANI: YAZIM KURALLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Metin alanı yazım kurallarını (boşluk, 1,25 cm paragraf, hizalama) listeliyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İLGİ VARSA ı SATIR YOKSA 2 SATIR",
+    "mehaz": "mehazda doğrulanmadı",
+    "aciklama": "Çok sayıda küçük etiket üst üste; sahne yoğun ve okunması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m17_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.17 - İMZA: A. (ADINA)/ V. (VEKÂLETEN] + MAVİ KALEM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 5,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "a. ve V. imza biçimlerini, mavi kalemi ve bakan imzası kuralını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "aşıl makam",
+    "mehaz": "",
+    "aciklama": "Doğrusu 'asıl makam'; görselde ve OCR'da bozuk yazılmış ('ağıl makam')."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m18_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.18/20 - EK / OLUR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ekin imzadan sonra solda yazılışı, Olur belgesi ve ara makam kuralı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m19_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.19 - DAĞITIM: GEREĞİ / BİLGİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dağıtımda gereği (işi yapar) ile bilgi (haberdar olur) ayrımı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m21_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.21 - PARAF",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Parafın üstveride tutulup muhataba gitmediği; e-imza yoksa elektronik onay.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m22_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.22 - KOORDİNASYON",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Koordinasyonun paraf zincirinden sonra yazılması, imza yetkisi vermemesi.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Koordinasyon paraf zincirinden sonra iş birliği birimlerini yazar.",
+    "mehaz": "mehazda doğrulanmadı",
+    "aciklama": "Sahne uydurma adlı kişiler/birimlerle dolu; maddeyi örnekle anlatıyor ama dizgi kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m23_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.23 - BELGE DOĞRULAMA: KAREKOD",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Güvenli e-imza ibaresi, doğrulama kodu ve karekodun yeri; e-Devlet doğrulaması.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Doğrulama Kodu: 3F7A-9B2C-4D6E-8GIH",
+    "mehaz": "",
+    "aciklama": "Örnek doğrulama kodunda harf karışıklığı ('8GIH'); önemsiz ama dizgi bozuk."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m24_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.24 - İLETİŞİM BİLGİLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sayfa sonu iletişim bölümü: solda idare, sağda bilgi alınacak kişi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m25_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.25 - GİZLİLİK: HİZMETE / ÖZEL",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 5,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Hizmete Özel elektronik, Özel ve üstü fiziksel ortamda işlenir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "ÖZEL / ÇOK ÖZEL",
+    "mehaz": "“Özel” ve üstü gizlilik dereceli belgelerin hazırlanması ... fiziksel ortamda gerçekleştirilir.",
+    "aciklama": "'ÇOK ÖZEL' diye bir gizlilik derecesi yok (Türkiye'de Çok Gizli); mehazda 'Özel ve üstü' geçer. Mühür yazısı bozuk, OCR 'ÖlELlCOKd1EL' okudu."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m26_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.26 - SÜRELİ + KİŞİYE ÖZEL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "ACELE/GÜNLÜDÜR ibareleri ve kişiye özel zarfın açılmadan ilgilisine verilmesi.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İBARELER SAYFANIN SAĞ ÜST KÖŞESİNDE YER ALIR.",
+    "mehaz": "“ACELE” veya “GÜNLÜDÜR” ibaresi yazı alanının sağ üst köşesinde kırmızı renkli olarak belirtilir",
+    "aciklama": "Kırmızı renk şartı belirtilmemiş; küçük eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m27_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.27 - İLETİŞİM BİLGİLERİNİN ALTI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sayfa numarasının iletişim bilgilerinin altında, ortada, kaçıncı/toplam yazılışı.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YANLIŞ: SAĞDA",
+    "mehaz": "mehazda doğrulanmadı",
+    "aciklama": "Doğru/yanlış örnekleri çok küçük ve yoğun; karşılaştırma zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m29_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ ÇOĞALTMA: ASLI GİBİDİR",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "E-belge çıktısının karekodla doğrulanması; 'Aslı gibidir' mührünün sınırlı kullanımı.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "E-belge karekodla doğrulanır; ASLI GİBİDİR yalnız fiziksel örnekte.",
+    "mehaz": "mehazda doğrulanamadı",
+    "aciklama": "'Aslı gibidir' mührünün yalnız zorunlu/olağanüstü veya eski fiziksel belgede kullanılacağı ifadesi mehazla doğrulanamadı; kesin ifade riskli."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m2_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.2 - DAYANAK: 1 SAYILI CBK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yönetmeliğin dayanağı: 1 sayılı CBK madde 6 ve 7.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Dayanak 1 sayılı CBK madde 6 ve 7.",
+    "mehaz": "MADDE 2- (1) Bu Yönetmelik, 1 sayılı Cumhurbaşkanlığı Teşkilat",
+    "aciklama": "Madde numaraları (6, 7) bu mehaz kopyasında doğrulanamadı; sahnede '5442' ve 'Bakanlar Kurulu Kararı' gibi karışık etiketler var."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m31_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.31 - FİZİKSEL GÖNDERME: KAŞE / HAVALE + DİLEKÇE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gelen kaşesi, havale ve dilekçenin 'saygılarımla' ile bitmesi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m32_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ M.32 - BELGENİN İADE EDİLMESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Muhatabı değilsen elektronikte gönderene bilgi, fizikselde iade; belliyse ilet.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "FİZİKSEL BELGEDE MUHATABI ANLAŞILAMIYORSA: BELGEYİ GÖNDERENE İADE EDERSİN.",
+    "mehaz": "mehazda m.32 metni bağlamda tam doğrulanmadı",
+    "aciklama": "Fiziksel kolun ayrıntısı (suretini çekip aslını postalama) mehazla birebir karşılaştırılmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m33_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.30/33 - İŞ GÜNÜ SÜRELERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Belge talebi 5, bilgi/görüş talebi 15 iş günü; e-belge reddi 2. iş günü sonu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m3_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.3-I — TANIMLAR I: BELGE / ÜST YAZI / ÜSTVERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Belge, üst yazı, üstveri tanımlarını sandık, dosya, barkod metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "üstveri = barkod",
+    "mehaz": "mehazda tanım bağlamda doğrulanmadı",
+    "aciklama": "Üstveri belge hakkındaki tanımlayıcı veridir; barkod yalnızca bir göstergedir. Metafor basitleştirme, tanımı daraltıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m3_2",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.3-II — TANIMLAR II: AİDİYET ZİNCİRİ / ARŞİV İMZA / ELEKTRONİK ONAY",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Aidiyet zinciri, arşiv imza ve elektronik onay tanımları.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Aidiyet zinciri doğuştan tasfiyeye yaşam; arşiv imza periyodik zaman damgası; elektronik onay paraf yerine geçer.",
+    "mehaz": "mehazda tanım bağlamda doğrulanmadı",
+    "aciklama": "Soyut tanımlar için sahne (gülen belge, çöp kutusu) kavramı açıklamıyor; öğreticilik zayıf."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m4_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.4 - ORTAMLAR: ELEKTRONİK ESAS",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Elektronik ortam esas, fiziksel ortam zorunlu hâl/olağanüstü durumda istisna.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m5_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.5 - NÜSHA SAYISI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Güvenli e-imzalı belge tek nüsha; zorunlu/olağanüstü hâlde en az iki nüsha.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m6_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.6-7 - A4 + YAZI TİPİ VE PUNTO",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "A4, Times 12/Arial 11, daralınca yazı alanı 9 iletişim 8 punto.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_m8_1",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.8-9 - YAZI ALANI 1,5 CM + LOGO",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kenar boşluğu 1,5 cm, logo varsa üst 0,5 cm, en fazla iki logo.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "en fazla 2 logo",
+    "mehaz": "Logo, tek kullanıldığında belgenin en üst orta kısmında “T.C.” ibaresini ortalayacak şekilde",
+    "aciklama": "En fazla iki logo kuralı bu mehaz alıntısında doğrulanmadı (m.9'un devamı okunmadı). Ayrıca 4. karede üç logo ve 'BAŞKA KURUM' etiketi var."
+   }
+  ]
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_ozet_ozet",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ ÖZET - BELGE YOLCULUĞU (YÜRÜRLÜK GÖMÜLÜ)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Antetten karekoda belge yolculuğu ve yürürlük tarihi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "resmiyazisma/resmiyazisma_ozet_sonxhukumler",
+  "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.34-35-37-GEÇİCİ 1 - ÇEŞİTLİ VE SON HÜKÜMLER",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Tekit, uyarı/iade, mülga 2014/7074, EBYS 6 ay ve hesap 3 ay.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SÜRESİNDE CEVAP VERİLMEYEN YAZIYA İKİNCİ KEZ TEKİT YAZISI YAZILIR.",
+    "mehaz": "Belgeye süresi içinde cevap verilmemesi durumunda muhataba tekit yazısı yazılabilir (Örnek 24).",
+    "aciklama": "Mehazda tekit 'yazılabilir' (isteğe bağlı); 'ikinci kez' ve 'yazılır' yok, uydurma ve kesinleştirilmiş."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "UYGUN YAZILMAYAN BELGE ÖNCE UYARILIR; ISRAR EDİLİRSE GÖNDERENE İADE EDİLİR.",
+    "mehaz": "Söz konusu durumun devam etmesi hâlinde, süreli belgeler hariç müteakip belgeler gerekçesi belirtilerek iade edilebilir.",
+    "aciklama": "'Süreli belgeler hariç' istisnası yok; iade de zorunlu değil 'edilebilir'."
+   }
+  ]
+ }
+]

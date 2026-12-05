@@ -1,0 +1,8 @@
+{"gorsel":"pvsk/pvsk_ozet_ek7x3","acildi":true,"baslik":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) · EK M.7 — İSTİHBARAT FAALİYETİ VE GÖREVİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Masadaki Türkiye haritası üzerinde çalışan polisle Ek m.7 birinci fıkradaki istihbarat görevini (topla, değerlendir, yetkiliye ulaştır, işbirliği) anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"kuruluşlarla İŞBİRLİĞİ","mehaz":"Devletin diğer istihbarat kuruluşlarıyla işbirliği yapar.","aciklama":"Kanun işbirliğini 'Devletin diğer istihbarat kuruluşlarıyla' kurar; görselde 'istihbarat' nitelemesi yok, her kuruluşla işbirliği izlenimi veriyor. ÇİVİLE satırı da aynı genellemeyi yapıyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Polis bilgi toplar, değerlendirir, yetkiliye ulaştırır; kuruluşlarla işbirliği yapar.","mehaz":"ülke seviyesinde ve sanal ortamda istihbarat faaliyetlerinde bulunur, bu amaçla bilgi toplar, değerlendirir, yetkili mercilere veya kullanma alanına ulaştırır.","aciklama":"Faaliyetin amacı (bölünmez bütünlük, Anayasa düzeni, genel güvenlik) ve 'ülke seviyesinde ve sanal ortamda' alanı yazıyla verilmemiş; yalnız kalkan simgesi var."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) · EK M.7 — İSTİHBARAT FAALİYETİ VE GÖREVİ","mehaz":"","aciklama":"Başlık şeridi tek satıra sıkıştırılmış, iki kenara neredeyse değiyor; yazı küçük ve kesilmeye yakın."}
+]}

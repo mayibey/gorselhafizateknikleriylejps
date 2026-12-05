@@ -1,0 +1,421 @@
+[
+ {
+  "gorsel": "yonaramalar/yonaramalar_m10_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.10 — TESADÜFİ DELİL: 24 / 48",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hâkim kararsız el koymada 24 saat onay, 48 saat karar süresini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Onaya 24 saat, hâkim kararına 48 saat, geçerse el koyma kendiliğinden kalkar.",
+    "mehaz": "Hâkim kararı olmaksızın elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırksekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.",
+    "aciklama": "Satır 24 saatin onaya SUNULMA süresi, 48 saatin elkoymadan itibaren karar süresi olduğunu belirtmiyor; yanlış değil ama belirsiz."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "sandık etiketi ve hâkim yazısında bozuk harf/aksan",
+    "mehaz": "",
+    "aciklama": "Görseldeki sandık etiketi ile hâkim yazısında aksan/harf bozulması görüldü; OCR ile tam doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m11_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.11-12 — ARAMA TUTANAĞI VE BELGE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Arama tutanağı ve talep hâlinde verilen belgeyi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m13_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği M.13-14 — AVUKAT BÜROSU + ASKERÎ MAHAL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Avukat bürosu ve askerî mahalde aramada özel usulü anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Avukat bürosu mahkeme-savcı-baro ister; askerî mahali savcı katılımıyla askerî makam arar.",
+    "mehaz": "",
+    "aciklama": "Baro başkanı/temsilcisi ayrıntısı satırda yok; mehaz bu madde için ayrıca doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m15_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.15 — EL KOYMA / KORUMA ALTINA ALMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Rızayla koruma altına alma ile el koyma ayrımını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m16_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.16-17 — BELGE/KÂĞITLAR VE BİLGİSAYAR.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Belge ve bilgisayarda aramayı anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Belgeyi savcı-hâkim inceler; şifre çözülmezse bilgisayara el konur, çözülünce iade edilir.",
+    "mehaz": "",
+    "aciklama": "Madde 17 bilgisayar fıkrasının yürütmesi Danıştay kararıyla durdurulmuş; görsel bunu belirtmiyor, içerik mehazla uyumlu."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m18_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.18 — KENDİLİĞİNDEN DENETİMLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ayrı karar gerektirmeyen denetimleri anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m19_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.19 — ÖNLEME ARAMASI: YETKİ VE YER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Önleme emrini mülki âmirin verdiğini, konut ve özel işyerinde yapılamayacağını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "şehir dışındaki yerleşim yeri",
+    "mehaz": "Yerleşim yerlerinin giriş ve çıkışlarında",
+    "aciklama": "\"Şehir dışındaki\" ifadesi mehazda yok; mehaz yerleşim yerlerinin giriş-çıkışlarından söz ediyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m20_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.20 — ÖNLEME ARAMASI KARAR ZİNCİRİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kolluk-mülki âmir-hâkim karar zincirini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m21_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği ◦ M.21 — ÖZEL GÜVENLİK KONTROL YETKİLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Özel güvenliğin arama değil kontrol yetkisini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Özel güvenlik arar değil kontrol eder; yalnız afet ve imdatta konuta girebilir.",
+    "mehaz": "",
+    "aciklama": "Kimlik sorma gibi diğer yetkiler satırda yok; mehaz m.21 tam doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m25_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.25 — KARAR GEREKMEYEN ÖNLEME ARAMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Karar gerekmeyen altı önleme araması hâlini sıralıyor; içerik mehaz m.25 a-f ile uyumlu.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SIKIYÖNETİM KOMUŞANI (Ş yerine bozuk glif)",
+    "mehaz": "d) 1402 sayılı Sıkıyönetim Kanununun 3 üncü maddesi kapsamında ... sıkıyönetim komutanının emriyle aranmasında",
+    "aciklama": "Sandık etiketinde KOMUTANI yerine bozuk harfli KOMU?ANI yazıyor; doğrusu SIKIYÖNETİM KOMUTANI."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m27_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.27 — DURDURMA: UMMA DERECESİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Durdurma için umma derecesinde makul şüphe ve yoklama kontrolünü anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m28_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.28 — ÜST ARAMASI USULÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 5,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Üst aramasının aynı cinsiyetten görevliyle yapılmasını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Üst araması aynı cinsiyetten göreviiyle, olduğu yerde, görünmez tarzda yapılır.",
+    "mehaz": "Üst araması, kişinin cinsiyetinde bulunan görevli tarafından yapılır.",
+    "aciklama": "\"göreviiyle\" bozuk; doğrusu \"görevliyle\"."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m29_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.29 — ARAÇLARDA ARAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üst aramasında başka yere götürülemeyeceğini, araçta detaylı incelemede götürülebileceğini ayırıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m30_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.30 — KONUTTA ARAMANIN İCRASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konutta kapı çalma, hazır bulunacaklar ve avukat hakkını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m31_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.31 — ARAMANIN ZAMANI: GECE YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konutta gece adli arama yasağı ve istisnaları anlatıyor; mehaz m.31 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m4_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.4 — TANIMLAR: GECE / GECİKME / SUÇÜSTÜ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gece, gecikme ve suçüstü tanımlarını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Gece batıştan 1 saat sonra başlar, doğuştan 1 saat önce biter.",
+    "mehaz": "Güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat evvele kadar devam eden süre",
+    "aciklama": "Satır doğru; ancak kadranda sabit saat (18-05) görünüyorsa mehaz güneşe bağlı olduğundan yanıltıcıdır."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m5_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.5 — ADLİ ARAMA NEDİR (GEÇMİŞE BAKAR)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Adli aramanın geçmişe bakan niteliğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m6_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.6 — MAKUL ŞÜPHE (SOMUT OLGU)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Makul şüphenin somut olguya dayanması gerektiğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m7_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.7 — KİM KARAR VERİR (MÜHÜR MERDİVENİ)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Karar yetkisi hiyerarşisini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m7_2",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.7 — NÖBETÇİ SAVCI 24 SAAT.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Nöbetçi savcının 24 saat ulaşılabilirliğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m7_3",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.7 — ARAMA EMRİNDE ZORUNLU İÇERİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Arama emrindeki zorunlu unsurları anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Arama emrinde dört şey yazılır:  neden, kişi/adres, süre, el koyma.",
+    "mehaz": "",
+    "aciklama": "Satırda çift boşluk var; küçük dizgi kusuru."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m8_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.8 — KARAR GEREKMEYEN ADLİ ARAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Karar gerekmeyen adli arama hâllerini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_m9_1",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · M.9 — OLAY YERİ İNCELEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Olay yeri incelemede karar gerekip gerekmediğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_ozet_ozet",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · ÖZET — ARAMALAR YÖNETMELİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yönetmeliğin genel özeti.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Karar hâkimde, acele emir savcı veya mülki âmir, gece-konut yasağı unutulmaz.",
+    "mehaz": "Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle",
+    "aciklama": "Adlide acele emirde kolluk âmiri de yetkilidir; satırda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_ozet_ozmaddexayirt",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · AYIRT — ADLİ VS ÖNLEME ARAMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Adli ve önleme aramasını amaç farkıyla ayırıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonaramalar/yonaramalar_ozet_ozmakamxayirt",
+  "baslik": "Adlî ve Önleme Aramaları Yönetmeliği · KARAR — AYIRT — KİM KARAR / KİM EMİR VERİR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Karar ve acele emir makamlarını ayırıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Karar hep hâkim, acele emir adlide savcı önlemede mülki âmirdir.",
+    "mehaz": "Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle",
+    "aciklama": "Adlide savcıya ulaşılamazsa kolluk âmirinin yazılı emri de var; satır yalnız savcı diyor."
+   }
+  ]
+ }
+]

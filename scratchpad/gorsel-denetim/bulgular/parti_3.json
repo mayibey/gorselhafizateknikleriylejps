@@ -1,0 +1,630 @@
+[
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx08",
+  "baslik": "7068 DİSİPLİN  •  UZUN DURDURMA – BELGE/VERİ TAHRİBİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Jandarmanın görev belgesini parçalayıp verileri sildiği sahne; 24 ay durdurma doğru bağlanmış.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Belge ve veriyi kasıtlı yok etmek yirmidört ay durdurur.",
+    "mehaz": "Göreve ilişkin her türlü yazılı kağıt, belge, mikrofilm aslı veya kopyalarını kasıtlı olarak yok etmek, ortadan kaldırmak ya da belge niteliği taşıyan bilgisayar programlarını, dosyalarını, verilerini hukuka aykırı olarak ele geçirmek",
+    "aciklama": "Madde metnindeki 'hukuka aykırı ele geçirmek, başkasına zarar vermek üzere kullanmak, değiştirmek, sistemin işlemesine engel olmak' unsurları görselde yalnız 'veri/program ele geçirme' ve 'tahrip/değiştir/sil' olarak özetlenmiş; ÇİVİLE yalnız 'yok etmek'i veriyor, ele geçirme/kullanma eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx09",
+  "baslik": "7068 DİSİPLİN  •  UZUN DURDURMA – KRİPTO KAYBINI GİZLEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kriptolu cihaz kaybını derhal bildirmeyen jandarma; 24 ay durdurma doğru.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "UZUN DURDURMA – KRİPTO KAYBINI GİZLEME",
+    "mehaz": "Kriptolu telsiz cihazının ve her türlü kriptolu cihazın kaybını veya çalındığını, idarece kabul edilebilir bir mazereti olmaksızın ilgili birime derhal bildirmemek.",
+    "aciklama": "Başlıkta 'gizleme' deniyor; madde fiili 'gizleme' değil, mazeretsiz derhal bildirmemektir. Küçük anlam kayması (ÇİVİLE doğru)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx10",
+  "baslik": "7068 DİSİPLİN  •  UZUN DURDURMA – ARAÇLA KAZADA ÖLÜM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Ağır kusurlu hizmet aracı kazasında ölüm; 24 ay durdurma doğru.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Hizmet aracıyla kazada ölüm yirmidört ay durdurur.",
+    "mehaz": "Hizmet aracıyla ağır kusuru veya hizmetten ayrılabilen kişisel kusuruyla trafik kazası sonucu ölüme sebebiyet vermek.",
+    "aciklama": "ÇİVİLE 'kazada ölüm' diyor; madde yalnız ağır kusur veya hizmetten ayrılabilen kişisel kusur şartıyla uygulanır. Şart satırı sahnede var ama ÇİVİLE'de yok; sade 'her kazada ölüm' izlenimi verebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x01",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: AYRIMCILIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Hizmet noktasında vatandaşlara engel koyup ayrım yapan jandarma; dil, ırk, cinsiyet, din, siyasi ve felsefi ayrım sayılmış.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x02",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: GÖREVE ÇIKMAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Göreve çıkma propagandası ve toplu direniş sahnesi; propaganda, toplu direniş ve engelleme üç ayak olarak verilmiş.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x03",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: NÜFUZU KÖTÜYE KULLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Teraziyle çıkar, dostluk ve kin kefeleri; yetkiyi çıkar veya kin/dostlukla kötüye kullanma anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x04",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: BELGE SIZDIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Gizli dosyayı gölge figüre veren jandarma; yetkisizlere verme ve açıklama.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Gizli belgeyi yetkisize sızdırmak kapı dışarı.",
+    "mehaz": "Hizmetle ilgili her türlü dosya, kayıt, resmi evrak veya belgeyi ya da örneklerini yetkisiz kişilere vermek, verilmesini emretmek, verilmesine göz yummak.",
+    "aciklama": "Madde iki ayrı fiil: (d) hizmetle ilgili dosya/kayıt/evrakı yetkisizlere vermek, göz yummak; (e) gizli bilgi ve belgeleri yetkisizlere açıklamak. ÇİVİLE yalnız gizli belgeyi söylüyor; gizli olmayan resmi evrakı vermek de aynı cezadadır."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x05",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: TUTUKLUYU KAÇIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Nezaret kapısını açan göz kırpan jandarma; bilerek ve isteyerek kaçmasına imkân verme.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Tutuklunun kaçmasına bile bile imkân kapı dışarı.",
+    "mehaz": "Muhafazası veya sevkiyle görevli olduğu şüpheli, sanık, tutuklu veya hükümlünün kaçmasına bilerek ve isteyerek imkân vermek.",
+    "aciklama": "Madde şüpheli, sanık, tutuklu veya hükümlüyü kapsar; görsel ve ÇİVİLE yalnız 'tutuklu'yu söylüyor, zemindeki tabela 'GÖZALTI' yazıyor. Ayrıca 'uyanık davranmamak yüzünden kaçırma' ayrı ve daha hafif (20 ay durdurma) olduğundan 'bilerek-isteyerek' vurgusu doğru."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x06",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: DELİL KARARTMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Delili yakan, parçalayan, parmak izi silen jandarma; yok etme, silme, gizleme, değiştirme.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x07",
+  "baslik": "7068 DİSİPLİN · M.8 — MESLEKTEN ÇIKARMA: DEVLET MALI/SİLAH",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Devlet malı sandığı, bir yanda satış/mal edinme, diğer yanda kimlik-silahı başkasına verme.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Devlet silahını satmak veya başkasına vermek kapı dışarı.",
+    "mehaz": "Devlet malı araç, gereç, hayvan, silah, mermi ve mühimmatı satmak veya mal edinmek, personel kimlik kartını, araç, gereç, hayvan, silah ve mühimmatı başkalarının kullanımına vermek.",
+    "aciklama": "Madde araç, gereç, hayvan, silah, mermi ve mühimmatı kapsar ve personel kimlik kartını başkasının kullanımına vermeyi de içerir; ÇİVİLE yalnız silahı söylüyor, kimlik kartı ve 'mal edinme' dışarıda kalmış (sahnede var)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x08",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: SAHTE TUTANAK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Gerçek olayla çelişen tutanak yazıp imzalatma; kasıtlı gerçek dışı rapor veya tutanak.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x09",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: YARDIMDAN KAÇINMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yerde yardım isteyen görevliye sırtını dönen jandarma; haksız yardımdan kaçınma ve suçu izlememe.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SUÇU İZLEMEME",
+    "mehaz": "ı) Görev sırasında yardım isteyen güvenlik görevlilerine haklı bir neden yokken yardımdan kaçınmak veya bildiği ya da gördüğü bir suçun izlenmesi ve suçlunun yakalanması için gerekli girişimde bulunmamak.",
+    "aciklama": "Maddede 'suçun izlenmesi ve suçlunun yakalanması için gerekli girişimde bulunmamak' var; 'izleme' burada takip etme anlamında. Görseldeki göz-çizili ikon ve 'SUÇU İZLEMEME' ifadesi 'seyretmeme/görmezden gelme' gibi okunuyor, anlam kayıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Yardım isteyene sırt dönmek kapı dışarı.",
+    "mehaz": "Görev sırasında yardım isteyen güvenlik görevlilerine haklı bir neden yokken yardımdan kaçınmak",
+    "aciklama": "ÇİVİLE 'yardım isteyen' diyor; madde yardım isteyen güvenlik görevlilerini kapsıyor ve ikinci fiil (suçlunun yakalanması için girişimde bulunmamak) ÇİVİLE'de yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x10",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: SAYGINLIĞI ZEDELEME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çatlayan 'Meslek Saygınlığı' kalkanı; uygunsuz yere gitme ve iffetsizle evlilik/yaşam.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Mesleğin saygınlığını zedeleyen yaşam kapı dışarı.",
+    "mehaz": "ş) İffetsizliği bilinen veya anlaşılmış olan bir kimse ile bilerek evlenmek ya da evlilik bağını devam ettirmek veya böyle bir kimseyi yanında bulundurmak ya da nikahsız olarak devamlı surette yaşamakta ısrar etmek.",
+    "aciklama": "'İffetsizle evlilik/yaşam' kalemi madde ş'nin kısaltması: iffetsizliği bilinen kişiyle bilerek evlenmek, evlilik bağını sürdürmek, yanında bulundurmak veya nikâhsız devamlı yaşamakta ısrar. ÇİVİLE 'saygınlığı zedeleyen yaşam' genel kaldı ve iki ayrı fiili (uygunsuz yere gitme; iffetsiz kimseyle birliktelik) ayırt ettirmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x11",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: ALKOL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üç sahne: görevde içki, sarhoş göreve gelme, resmi kıyafetle umumda sarhoşluk.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Görevde veya üniformayla alkol kapı dışarı.",
+    "mehaz": "l) Resmi kıyafetle umuma açık yerlerde alkollü içki içmek veya resmi kıyafetli olarak gizlenemeyecek derecede sarhoş görünmek.",
+    "aciklama": "'Üniformayla alkol' fazla geniş: madde yalnız resmi kıyafetle UMUMA AÇIK yerde içki içmek veya gizlenemeyecek derecede sarhoş görünmektir. Ayrıca 'göreve sarhoş gelmek' ayağı ÇİVİLE'de belirtilmemiş. Yanıltıcı olabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "3 RESMİ KIYAFETLE UMUMDA SARHOŞ",
+    "mehaz": "j) Görev mahallinde veya görevli bulunduğu sırada alkollü içki içmek veya içilmesine göz yummak.",
+    "aciklama": "Madde j 'içilmesine göz yummak' ve k 'alkollü içki içtiği belli olacak biçimde göreve gelmek' unsurlarını da içerir; 'göz yummak' görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x12",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: UYUŞTURUCU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Uyuşturucu torbasına zincirli jandarma ve 'meslekten çıkarma' kapısı; yapma/kullanma, aracılık, satma-saklama-nakil.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SATMA/SAKLAMA/ NAKİL",
+    "mehaz": "m) Uyuşturucu maddeleri yapmak veya kullanmak, bunların yapılmasına, kullanılmasına, saklanmasına, nakledilmesine, yakalanacağı sırada ortadan kaldırılmasına, satılmasına veya satın alınmasına aracı olmak, kullanılmasını kolaylaştırmak ya da özendirmek.",
+    "aciklama": "Maddede satma, saklama, nakletme 'aracı olmak' biçiminde sayılmış (aracı olma/kolaylaştırma/özendirme); görsel bunları doğrudan fiil gibi gösteriyor ve 'özendirme' hiç yok. Cezanın sonucu değişmez ama unsur kayması."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x13",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: KUMAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kumar masasında kumarbazla el sıkışan jandarma; oynama/oynatma ve kumarbazla ilişki.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KUMAR",
+    "aciklama": "Üçüncü ikon yalnız büyük kırmızı çarpı ve 'KUMAR' yazıyor; anlam taşımayan dolgu ikon."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x14",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: KAÇAKÇILIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sınırda kaçakçıyla el sıkışan jandarma; kaçakçılık yapma ve kaçakçıyla ilişki.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KAÇAK  ✕ KAÇAK",
+    "aciklama": "Üçüncü ikonun altında 'KAÇAK ✕ KAÇAK' tekrarlı anlamsız yazı; dolgu."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x15",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: MADDİ DÜŞKÜNLÜK",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Altın mıknatıs jandarmayı çekiyor; yasak ticaret, kumar, içki ve kaynaksız aşırı harcama bir arada.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Yasak kazanç ve kaynaksız servet kapı dışarı.",
+    "mehaz": "ö) Geliri ile uygun sayılmayacak biçimde yaşadığı ve aşırı harcamada bulunduğu kanıtlanmış olmak ve bunun haklı kaynağını gösterememek.",
+    "aciklama": "Madde 'servet'e değil, geliri ile uygun olmayan biçimde yaşamaya ve aşırı harcamaya (ve bunun haklı kaynağını gösterememeye) bağlıdır. 'Kaynaksız servet' farklı bir şey; ayrıca fiilin 'kanıtlanmış olmak' şartı yok. Yanıltıcı."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İÇKİ/KUMAR/ MENFAAT DÜŞKÜNÜ",
+    "mehaz": "çç) Görevine, sosyal ve aile yaşantısına zarar verecek derecede menfaatine, içkiye, kumara ve benzeri kötü alışkanlıklara düşkün olmak.",
+    "aciklama": "Madde 'içkiye, kumara ve benzeri kötü alışkanlıklara DÜŞKÜN olmak'tır ve 'görevine, sosyal ve aile yaşantısına zarar verecek derecede' şartı vardır; görselde yalnız 'içki' ve 'kumar' çarpılı gösteriliyor, düşkünlük ve zarar şartı yok; içki içmek tek başına bu bentten meslekten çıkarma gerektirmiyor gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x16",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: GREV/SİYASİ EYLEM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zincirli jandarma elinde grev tabelası ve siyasi kürsü; grev yasağı, parti yararı/zararı, siyasal toplantı/yürüyüş.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Grev ve siyasi eyleme karışmak kapı dışarı.",
+    "mehaz": "p) 657 sayılı Devlet Memurları Kanunu ile öngörülen grev yasağı kapsamına giren eylemlerde bulunmak.",
+    "aciklama": "Madde 'görevli olmaksızın' siyasal amaçlı toplantı ve yürüyüşe katılmayı yasaklar; görev dışı şartı ÇİVİLE ve ikonlarda yok. Ayrıca 'GREV YASAĞI EYLEMİ' ifadesi hatalı kurulmuş (grev yasağı kapsamındaki eylemde bulunmak)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x17",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: SENDİKA/DERNEK/VAKIF",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İzinsiz toplantıda sendika/dernek/vakıf kartları çarpılı; yasa dışı sendika, izinsiz dernek/vakıf, üniforma-silahla katılma.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İZİNSİZ DERNEK/VAKIF",
+    "mehaz": "ff) Dernek kurmak ya da spor dernekleri dışındaki derneklere üye olmak. gg) Vakıf kurmak veya Bakanlıkça belirlenmiş vakıflardan başka vakıfların organlarında görev almak.",
+    "aciklama": "Madde 'izinsiz' demiyor: dernek KURMAK veya spor dernekleri dışındaki derneğe ÜYE OLMAK, vakıf KURMAK veya Bakanlıkça belirlenmişler dışındaki vakıf organlarında görev almak yasaktır. 'İzinsiz' ifadesi izin alınırsa serbest izlenimi verir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "YASA DIŞI AALİYET",
+    "aciklama": "Arka plandaki tabelada 'FAALİYET' kelimesinin ilk harfi kartın arkasında kalmış, 'AALİYET' okunuyor; ayrıca 'İZİNSİZ ETKİNLİK' ve 'YASA DIŞI FAALİYET' tabelaları maddede olmayan ifadeler."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Yasak sendika-dernek-vakıf bağı kapı dışarı.",
+    "mehaz": "t) Kanuna aykırı olarak sendikalara üye olmak, ... açık yer toplantı ve gösteri yürüyüşlerine resmi kıyafetli veya silahlı olarak katılmak",
+    "aciklama": "ÇİVİLE 'bağ' belirsiz; fiiller ayrı (sendikaya kanuna aykırı üyelik, toplantıya görevli olmaksızın katılma, resmi kıyafet/silahla katılma, dernek/vakıf kuruculuk-üyelik)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x18",
+  "baslik": "7068 DİSİPLİN • M.8 — MESLEKTEN ÇIKARMA: İLETİŞİM SUİSTİMALİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Telsiz kulesinin kablosunu kesen, basına bildiri veren ve telsizle amiri eleştiren jandarmalar; üç ayrı fiil.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "İletişimi sabote etmek veya amiri yaymak kapı dışarı.",
+    "mehaz": "ee) Görevde kullanılan telsiz haberleşme araçlarıyla amir ya da üstleri hakkında olumsuz yönde eleştirici nitelikte konuşmalar yapmak.",
+    "aciklama": "'Amiri yaymak' anlamsız; 'amiri yermek/kötülemek' denmek istenmiş görünüyor. Madde amir veya üstler hakkında olumsuz yönde ELEŞTİRİCİ konuşma/bildiri/demeç verme fiilini düzenliyor. Öğretici cümle bozuk."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İletişimi sabote etmek veya amiri yaymak kapı dışarı.",
+    "aciklama": "ÇİVİLE satırı diğer kartlara göre çok küçük harflerle yazılmış."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x19",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: İTAATSİZLİĞE TAHRİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kürsüde 'TAHRİK' diye bağıran jandarma ve yumruk kaldıran kalabalık; itaatsizlik, mukavemet, taarruza tahrik/teşvik.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Amire isyana tahrik kapı dışarı.",
+    "mehaz": "v) Amir ya da üste karşı itaatsizliğe, mukavemete ya da fiilen taarruza tahrik ya da teşvik etmek.",
+    "aciklama": "Madde 'isyan' demiyor: amir veya üste karşı itaatsizliğe, mukavemete ya da fiilen taarruza tahrik veya teşvik etmek. 'İsyan' ayrı ve ağır bir suç kavramı; kelime seçimi yanıltıcı."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x20",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: YASAK SİLAH",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Zimmet dolabı ile yasak silah dolabı karşılaştırması; menşei belirsiz yasak silah bulundurma/taşıma.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x21",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: KİŞİSEL VERİ İHLALİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yetkisiz sorgu, paylaşma ve log silme; üç sahneyle kişisel veri ve haberleşme ihlali.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kişisel veriyi yetkisiz kurcalamak kapı dışarı.",
+    "mehaz": "aa) Yetkili olmadığı halde hukuka aykırı olarak elektronik ortamda veya bilgisayar loglarında kişisel verilerle ilgili sorgulama yapmak, bu şekilde elde edilen bilgileri paylaşmak veya yayın yoluyla duyurmak, log kayıtlarını değiştirmek veya silmek.",
+    "aciklama": "ÇİVİLE yalnız yetkisiz sorgulamayı anlatıyor; paylaşma, log silme ve haberleşme/özel hayat ihlali (sahnede var) özet cümlede yok. Madde yetkisiz sorgulama, paylaşma ve log değiştirme/silmeyi birlikte sayar."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x22",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: AĞIR AHLAK FİİLİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İki kapı çarpılı: gayri tabii fiil ve fuhuş aracılığı; fuhuş aracılarıyla bilerek ilişki ikonu da var.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Gayri tabii fiil ve fuhuş aracılığı kapı dışarı.",
+    "mehaz": "hh) (Ek:18/10/2018-7148/36 md.) Fuhşa teşvik eden, bunun yolunu kolaylaştıran ya da fuhuş için aracılık eden veya yer temin eden kişilerle bilerek ilişki kurmak.",
+    "aciklama": "Madde fuhuş ARACILIĞI yapmayı değil, fuhşa teşvik eden/yolunu kolaylaştıran/aracılık eden veya yer temin eden kişilerle BİLEREK İLİŞKİ KURMAYI sayıyor. ÇİVİLE ve ortadaki 'FUHUŞ ARACILIĞI' kapısı fiili yanlış tanımlıyor (sahnede ilişki ikonu doğru ama özet bozuyor)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GAYRİ TABİİ MUKARENET",
+    "mehaz": "cc) Bir kimseyle gayri tabii mukarenette bulunmak yahut bu fiili kendisine rızasıyla yaptırmak.",
+    "aciklama": "Madde cc 'bir kimseyle gayri tabii mukarenette bulunmak yahut bu fiili kendisine rızasıyla yaptırmak'; 'rızasıyla yaptırma' unsuru yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_6x23",
+  "baslik": "7068 DİSİPLİN  •  M.8 — MESLEKTEN ÇIKARMA: FİİLİ TECAVÜZ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Amire/arkadaşına yumruk atan jandarma; üst, meslektaş ve mesai arkadaşına fiili tecavüz.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Amir veya arkadaşa el kaldırmak kapı dışarı.",
+    "mehaz": "dd) Üstlerine, aynı rütbedeki meslektaşları ile diğer mesai arkadaşlarına fiili tecavüzde bulunmak.",
+    "aciklama": "Madde 'üstlerine, aynı rütbedeki meslektaşları ile diğer mesai arkadaşlarına fiili tecavüz'dür; 'el kaldırmak' sözlü gündelik dil, 'amir' yalnız üstü karşılar (altı ve eşiti ayrı sayılmış). Özet makul ama 'fiili tecavüz' terimi ÇİVİLE'de geçmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_7",
+  "baslik": "7068 DİSİPLİN KANUNU • M.8 — DURDURMA YERİNE MAAŞ KESİNTİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Giyotinli maaş zarfı; J/SG personelinde kısa durdurma 1/5-1/4, uzun durdurma 1/3-1/2 brüt aylık kesintisi, kurul verir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(926/3466/3269/6191)",
+    "mehaz": "Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığında, terfileri 926 ... 3466 ... 3269 ... ve ... 6191 ... hükümlerine tabi olan personelin; a) Kısa süreli durdurma cezası ... brüt aylıklarının 1/5’i ila 1/4’ü, b) Uzun ... 1/3’ü ila 1/2’si, kesilir.",
+    "aciklama": "Madde 926, 3466, 3269 ve 6191'e tabi personeli sayar; tabelada 6191 (sözleşmeli erbaş ve er) karşılığı yazılmamış, 'brüt aylık' esası da yok. Küçük eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m9_0",
+  "baslik": "7068 DİSİPLİN KANUNU • M.9 — DEVLET MEMURLUĞUNDAN ÇIKARMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Memurluk kapısı: 657 genel fiilleri artı milli güvenlik faaliyeti ve işkence; meslekten çıkarma değil.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "meslekten çıkarma DEĞİL",
+    "mehaz": "f) Devlet memurluğundan çıkarma: Personelin bir daha Devlet memurluğuna atanmamak üzere memurluktan çıkarılmasıdır.",
+    "aciklama": "'Meslekten çıkarma DEĞİL' vurgusu doğru ama maddede açıkça yazmıyor (m.7: meslekten çıkarma ve DM'den çıkarma ayrı cezalar); kısa not yeterince açıklayıcı değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m9_01",
+  "baslik": "7068 DİSİPLİN  •  M.9 — MEMURLUKTAN ÇIKARMA: MİLLİ GÜVENLİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çatlayan Türkiye kalkanı; milli güvenliği tehlikeye düşürme ve bu yapılara katılma, yardım, ilişki; 657 ile birlikte.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÖNCE 657",
+    "mehaz": "Devlet memurluğundan çıkarma cezası uygulanacak fiiller ve bu cezayı verme yetkisi ile ilgili olarak 657 sayılı Kanun hükümleri uygulanır. Ayrıca, aşağıdaki filleri işleyen personel de ...",
+    "aciklama": "'ÖNCE 657' sıralama izlenimi veriyor; madde 657 hükümlerinin uygulanacağını ve AYRICA şu iki fiilin de memurluktan çıkarma gerektirdiğini söyler. Ayrıca 'ülkenin bağımsızlığını zedeleme, bütünlüğünü bozma' unsurları görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m9_02",
+  "baslik": "7068 DİSİPLİN  •  M.9 — MEMURLUKTAN ÇIKARMA: İŞKENCE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İşkence kapısı çarpılı, 'insan onuru' kalkanı; işkence memurluktan çıkarma.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İşkence memurluktan çıkarır; mutlak yasaktır.",
+    "mehaz": "b) İşkence yapmak.",
+    "aciklama": "'Mutlak yasak' ve 'insan onuru' ifadeleri 7068'de değil Anayasa kaynaklı; mehazda yok, doğrulanamadı. Hüküm doğru."
+   }
+  ]
+ }
+]

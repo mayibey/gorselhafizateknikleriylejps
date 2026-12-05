@@ -1,0 +1,8 @@
+{"gorsel":"brtck/brtck_m207_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.207 — ÖZEL BELGEDE SAHTECİLİK",
+"puan":{"dogruluk":7,"yazim":7,"ogreticilik":7,"genel":7},
+"ozet":"Sahte 'sözleşme' düzenleyen kişi ile mühürlü resmî belgeyi yan yana koyup 1-3 yıl cezayı ve kullanma şartını anlatıyor; özel belge ile resmî belge ayrımı 'mühür var/yok' üzerinden kurulduğu için yanıltıcı, belge üstünde bozuk yazı var.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"SÖZELŞME","mehaz":"","aciklama":"Masadaki sahte belgenin başlığında 'SÖZLEŞME' yerine 'SÖZELŞME' yazıyor (harf sırası bozuk). OCR bu satırı okumadı, tespit görselden."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"MÜHÜR VAR/YOK ONAY YETKİSİ VAR/YOK FARKLIDIR!","mehaz":"Bir özel belgeyi sahte olarak düzenleyen veya gerçek bir özel belgeyi başkalarını aldatacak şekilde değiştiren ve kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.","aciklama":"Kanun özel belgeyi tanımlamıyor; resmî/özel ayrımı mühür bulunmasına değil, belgenin kamu görevlisince görevi gereği düzenlenmiş olmasına bağlı. 'Özel belge (mühürsüz)' ve 'resmî mühür yok' etiketleri ayrımı mühüre indirgiyor; mührü olmayan ama kamu görevlisince düzenlenen belge de resmîdir. Mehazda ayrım tanımı yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"DÜZENLE + KULLAN","mehaz":"sahte olarak düzenleyen veya gerçek bir özel belgeyi başkalarını aldatacak şekilde değiştiren ve kullanan kişi","aciklama":"Kullanma şartı 'düzenleyen veya değiştiren VE kullanan' kalıbıdır; değiştirme fiili ve 'başkalarını aldatacak şekilde' unsuru görselde yok, yalnız düzenleme gösteriliyor."}
+]}

@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m2_1","acildi":true,
+"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.2 — Dayanak: 1 SAYILI CBK",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":7,"genel":7},
+"ozet":"Yönetmeliği taşıyan iki sütunu '1 sayılı CBK madde 6 ve 7' diye adlandırıp, yanında çarpı konmuş '5442 / Bakanlar Kurulu Kararı' tabelasıyla dayanağın CBK olduğunu vurguluyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"5442 / BAKANLAR KURULU KARARI","mehaz":"Bu Yönetmelik, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 6 ncı ve 7 nci maddeleri hükümlerine dayanılarak hazırlanmıştır.","aciklama":"Mehazda 5442 ve Bakanlar Kurulu Kararı geçmiyor; 5442 İl İdaresi Kanunu numarasıdır, 'Bakanlar Kurulu Kararı' ile yan yana yazılması kafa karıştırıcı, uydurma ya da yanlış eşleme izlenimi veriyor. Öğrenene yanlış bir 'eski dayanak' bilgisi verebilir."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"RESMÎ YAZIŞMA YÖNETMELİĞİ","mehaz":"","aciklama":"Kitap sırtındaki ad yönetmeliğin resmî adı değil (resmî ad: Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik); başlıkta ise 'Yönetmelikleri' (Yazışmalar) kullanılmış, ad tutarsız."}
+]}

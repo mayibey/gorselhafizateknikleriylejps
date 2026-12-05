@@ -1,0 +1,17 @@
+{"gorsel": "brtck/brtck_m170_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.170 — GENEL GÜVENLİĞİN KASTEN TEHLİKEYE SOKULMASI",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+ "ozet": "Kalabalık bir meydanda kollarını havaya kaldırıp kızıl bir ışık yakan adamdan kaçışan insanlar üzerinden yangın, çökme/sel ve silahla ateşi 1-5 yıl olarak veriyor; toplu yerde yarı artırım ile ses/gaz fişeği için 6 ay-3 yıl kutuları var.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Yangın, çökme veya silahla ateş ile genel güvenliği kasten tehlikeye sokmak: 1–5 yıl.",
+   "mehaz": "Kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlikeli olacak biçimde ya da kişilerde korku, kaygı veya panik yaratabilecek tarzda;",
+   "aciklama": "Suçun asıl unsuru olan 'tehlikeli olacak biçimde / korku, kaygı, panik yaratabilecek tarzda' görselde ve çivide yok. Yalnız fiil tipleri sayılmış. Ayrıca 'patlayıcı madde kullanmak' (1/c) ve toprak kayması, çığ, taşkın fiilleri atlanmış."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Yangın, çökme veya silahla ateş ile genel güvenliği kasten tehlikeye sokmak: 1–5 yıl.",
+   "mehaz": "Yangın, bina çökmesi, toprak kayması, çığ düşmesi, sel veya taşkın tehlikesine neden olan kişi, üç aydan bir yıla kadar hapis veya adli para cezası ile cezalandırılır.",
+   "aciklama": "Üçüncü fıkradaki hafif hâl (yalnız tehlikeye neden olma: 3 ay-1 yıl hapis veya adli para cezası) görselde yok; yalnızca 1-5 yıl öğretiliyor."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "toplu bulunulan yerde işlenirse ceza yarı oranında ARTAR",
+   "mehaz": "Birinci fıkrada tanımlanan suçun kişilerin toplu olarak bulundukları yerlerde işlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+   "aciklama": "'TOPLU YERDE +½' ve bu satır aynı bilgiyi iki kutuda tekrarlıyor. Ceza tutarı doğru (1-5 yıl, ses/gaz fişeği 6 ay-3 yıl, toplu yerde yarı oranında). Sahnede adamın elindeki aleti kızıl bir meşale/ışık, silah ya da fişek olup olmadığı belli değil."}
+ ]}

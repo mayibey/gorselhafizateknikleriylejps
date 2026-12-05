@@ -1,0 +1,30 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m20_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.20 — İLLERDE KOORDİNASYON VALİDE",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 6,
+  "ogreticilik": 8,
+  "genel": 7
+ },
+ "ozet": "Vali başkanlığında yuvarlak masa toplantısı, eşgüdüm dişlileri, ASP il müdürlüğü sekretaryası ve 15 gün önceden bildirilen davetiye ile il koordinasyon kurulunu anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "İLLERDE KOORDİNASYON VALİDE",
+   "mehaz": "vali veya vali yardımcısının başkanlığında",
+   "aciklama": "Başlıktaki 'VALİDE' kelimesi Türkçede 'padişah annesi' demek; kastedilen 'VALİ'DE' (kesme işareti kaybolmuş). Yanlış okunuyor, başlık düzeltilmeli."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "başkan: VALİ",
+   "mehaz": "vali veya vali yardımcısının başkanlığında",
+   "aciklama": "Kanun 'vali veya vali yardımcısı' der; görsel yalnız vali gösteriyor. Ayrıca katılımcı listesi (belediye başkanları, il milli eğitim/sağlık müdürü, baro temsilcisi vb.) kısmi; Jandarma, Emniyet, Savcı, Sağlık, Eğitim, Baro rozetleri var, bunlar maddeyle uyumlu."
+  }
+ ],
+ "acildi": true
+}

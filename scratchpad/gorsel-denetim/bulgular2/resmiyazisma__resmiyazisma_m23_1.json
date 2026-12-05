@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m23_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.23 — BELGE DOĞRULAMA: KAREKOD",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":9,"genel":8},
+"ozet":"Belgeden şüphelenen vatandaşın güvenli e-imza ibaresi ve doğrulama kodunu görüp, sağdaki karekodu telefonla okutarak e-Devlet ekranında 'belge geçerlidir' sonucunu almasını dört sahnede anlatır.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Güvenli e-imza ibaresi ve doğrulama kodu belgenin alt çizgisinde yer alır.","mehaz":"“İletişim bilgileri” alanının üst sınırını belirleyen çizginin üzerinde iki satırlık alanın ilk satırında “Bu belge, güvenli elektronik imza ile imzalanmıştır.” ibaresi bulunur.","aciklama":"'Alt çizgisinde' ifadesi belirsiz/yanlış yönlendirir: ibare ve kod, iletişim alanının üst sınırındaki çizginin ÜZERİNDEKİ iki satırdadır (ibare birinci, doğrulama kodu ikinci satır). Sahne doğru ama kutu metni kesin değil."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"e-Devlet Kapısı","mehaz":"Belge doğrulama işlemi, doğrulama kodu ve karekod ile Dijital Türkiye (e-Devlet) üzerinden sağlanır.","aciklama":"Yönetmelik güncel adı 'Dijital Türkiye (e-Devlet)' olarak yazıyor; görsel 'e-Devlet Kapısı' adını kullanıyor. Hüküm özü doğru, ad eski."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"cmk/cmk_m39_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.39 — SÜRELERİN HESAPLANMASI",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":6,"genel":7},
+"ozet":"Takvim üzerinde zarf 1'inde tebliğ edilir, süre 2'sinde başlar; sağ altta tatil rozeti ve kırmızı ok sürenin 27'ye kaydığını gösterir, sol kutular üç kuralı özetler.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"son gün tatilse ertesi gün biter","mehaz":"Son gün bir tatile rastlarsa süre, tatilin ertesi günü biter.","aciklama":"Takvimde TATİL 25 (cuma), 26 ve 27 olarak gösteriliyor; 26 cumartesi, 27 ise PAZ sütununda (pazar) ve kırmızı ok sürenin 27'de bittiğini gösteriyor. 27 de tatil olduğu için süre ancak 28'inde (pazartesi) biter; ok yanlış güne varıyor."},
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"PZT SAL ÇAR PER CUM CMT PAZ","mehaz":"","aciklama":"Takvim dizgisi bozuk: ilk satırda 5 (CUM) sonrası CMT hücresi boş, 6 doğrudan PAZ sütununda duruyor; böylece 6 pazar sayılıyor ama 7 ikinci satırda pazartesi başlıyor. Gün sayıları ile gün adları tutarsız."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"hafta/ay: aynı gün karşılığı","mehaz":"Süre, hafta olarak belirlenmiş ise, tebligatın yapıldığı günün, son haftada isim itibarıyla karşılığı olan günün mesai saati bitiminde sona erer.","aciklama":"Hafta için gün ADI, ay için gün SAYISI karşılığı arandığı ve ayda karşılık yoksa ayın son günü olduğu belirtilmiyor; 'mesai saati bitimi' de yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Süre tebligatın ertesi günü başlar, son gün tatilse ertesi gün biter.","mehaz":"Gün ile belirlenen süreler, tebligatın yapıldığının ertesi günü işlemeye başlar.","aciklama":"Kural yalnız 'gün ile belirlenen' sürelere uygulanır; ÇİVİLE satırı bunu belirtmiyor, hafta/ay sürelerini kapsıyormuş gibi okunur. Ayrıca aynı kural sahnede iki kez yazılı (üstte balon, solda kutu)."}
+]}

@@ -1,0 +1,18 @@
+{"gorsel":"trafik/trafik_m57_1","acildi":true,
+ "baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.57 – KAVŞAKLARDA GEÇİŞ HAKKI",
+ "puan":{"dogruluk":7,"yazim":8,"ogreticilik":7,"genel":7},
+ "ozet":"Dört panel ve alttaki sıralama şeridiyle kavşakta geçiş üstünlüğü, doğru geçen tramvay, tali yol, soldaki-sağdaki ve motorsuz-motorlu kurallarını bir arada veriyor; ama kuralın hangi kavşakta geçerli olduğunu söylemiyor ve sıra hiyerarşisi uyduruyor.",
+ "bulgular":[
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"GEÇİŞ ÜSTÜNLÜĞÜ OLAN ARAÇ HERKES ONA YOL VERİR.",
+  "mehaz":"b) Trafik zabıtası veya trafik işaret levhası veya ışıklı trafik işaret cihazları bulunmayan kavşaklarda; 1. Bütün sürücüler geçiş üstünlüğüne sahip olan araçlara,",
+  "aciklama":"Panellerdeki kurallar yalnız zabıtasız, levhasız, ışıksız kavşaklar için; görselde bu şart hiçbir yerde yok. Işıklı veya zabıtalı kavşakta da aynı yol verme sırası varmış gibi öğretir. Soldaki-sağdan gelen kuralı da yalnız kollar yoğunluk bakımından farklı işaretlenmemişse geçerli (c bendi), görselde yazılmamış."},
+ {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli",
+  "alinti":"SONRA SOLDAKi SAĞDAN GELENE",
+  "mehaz":"c) Kavşak kollarının trafik yoğunluğu bakımından farklı oldukları işaretlerle belirlenmemiş ise; 1. Motorsuz araç sürücüleri motorlu araçlara, 2. Motorlu araçlardan soldaki sağdan gelen araca, Geçiş hakkını vermek zorundadırlar.",
+  "aciklama":"Alt şeritteki 'ÖNCE... SONRA... SONRA...' oku, kanunda olmayan bir genel öncelik sıralaması öğretiyor; kanun bentleri birbirine sıra vermiyor. Ayrıca yazı karışık: 'SOLDAKi' küçük noktalı i ile dizilmiş (dizgi tutarsızlığı)."},
+ {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"BÖLÜNMÜŞ YOLA / İZ-MÜLKTEN ÇIKAN DA YOLDAN GELENE YOL VERİR.",
+  "mehaz":"f) Aksine bir işaret olmadıkça, bütün kavşaklarda araçlar ray üzerinde hareket eden taşıtlara ilk geçiş hakkını vermek zorundadır.",
+  "aciklama":"Tramvaya yol verme 'bütün kavşaklarda' geçerli (f bendi), oysa görselde 'doğru geçen tramvay' sade bir sıra maddesi olarak, 'aksine işaret yoksa' kaydı ve tramvay hattı bulunan yola çıkma durumu (b/3) olmadan veriliyor."}
+ ]}

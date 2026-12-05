@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m4_1",
+ "baslik": "1774 Kimlik Bildirme Kanunu · M.4 — ÇALIŞAN BİLDİRİMİ: 24 SAAT + KİMLİK KARTI",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8.5,
+  "genel": 9
+ },
+ "ozet": "Tesis işleticisi çalıştırdığı kişiyi ve ayrılışını 24 saatte kolluğa bildirir, çalışana kimlik kartı verilir, istendiğinde gösterilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Çalışan ve ayrılışı 24 saatte bildirilir, kimlik kartı verilir.",
+   "mehaz": "Kolluk örgütüne bildirilerek çalıştırılanlara, sorumlu işletici tarafından doldurulup onaylanan, örneğine uygun bir kimlik kartı verilir.",
+   "aciklama": "Kimlik kartını sorumlu işleticinin doldurup onayladığı ve maddenin yalnız 2. maddedeki tesisler için geçerli olduğu görselde yok; hüküm yanlış değil."
+  }
+ ],
+ "acildi": true
+}

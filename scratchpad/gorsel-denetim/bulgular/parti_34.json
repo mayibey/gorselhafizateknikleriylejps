@@ -1,0 +1,572 @@
+[
+ {
+  "gorsel": "karaavciligi/karaavciligi_m12_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.12 — AVLAK İZNİ: KİM İZİN VERİR?",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Üç kapı metaforuyla avlak türüne göre izin verenin kim olduğunu (sahibi, Genel Müdürlük, yasak yer, Bakanlık istisnası) doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m13_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.13-14 — AVCILIK BELGESİ & AVLANMA İZNİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Belge (bir defa, yıllık vize, sınav) ile izin (döner sermaye, bir av yılı) ayrımını iki kapıyla doğru gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Belge bir kez verilir yıllık vize alır, izin bir av yılıdır.",
+    "aciklama": "Belgenin Türk vatandaşlarına verildiği ve yabancıya (mütekabiliyet / geçici belge) ayrı rejim uygulandığı görselde yok; sınav unsuru ise sahnede var.",
+    "mehaz": "Avcılık belgesi, Türk vatandaşlarına bir defaya mahsus olmak üzere verilir ve her yıl vize edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m15_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.15-17 — AV TURİZMİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Acente izin belgesi, turist geçici avcılık belgesi, ok-yay/tüfek getirme ve et-hatıra çıkarma dört sahneyle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Acente av turizmi izin belgesi, turist geçici avcılık belgesi alır, eti ve hatırayı götürebilir.",
+    "aciklama": "Et ve hatıra, yalnızca avlanan ve onaylı geçici avcılık belgesine kayıtlı hayvanlardan ve uluslararası sözleşme taahhütleri saklı kalarak götürülebilir; ÇİVİLE satırında 'belgeye kayıtlı' şartı yok. Ayrıca turistin avlayacağı hayvanları belgeye kaydettirme zorunluluğu görselde hiç yer almıyor.",
+    "mehaz": "Avcı turistler, avladıkları ve onaylanmış geçici avcılık belgelerine kayıtlı av hayvanlarının etlerini ve hatıra değeri taşıyan parçalarını, Türkiye'nin taraf olduğu uluslararası sözleşmelerdeki taahhütlerini dikkate almak kaydıyla başka bir izne bağlı olmadan yurt dışına"
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m18_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.18 — TİCARET YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yasak veya aykırı avlanan hayvanın satış, nakil, ithalat, ihracat yasağını dört bariyerle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Yasaklı veya aykırı avlanan yaban hayvanı satılamaz nakledilemez ithal ihraç edilemez.",
+    "aciklama": "Uluslararası sözleşmelerle ticareti yasaklanan türler (yerli/yabancı) ve 'satın alınamaz' ibaresi görselde yok; yalnız aykırı avlanan hayvan anlatılıyor.",
+    "mehaz": "Taraf olunan uluslararası sözleşmelerle ticareti yasaklanan yerli ve yabancı yaban hayvanları ve ... aykırı olarak avlanan yaban hayvanları ... satılamaz, satın alınamaz, nakledilemez"
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m20_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.20 — KOLLUK YETKİSİ & ELKOYMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Men etme, elkoyma+tutanak, suç silahının başsavcılığa gönderilmesi üç karede anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MEN ET",
+    "aciklama": "Kolluk görevlisi sivil kıyafetli çiziliyor; kimlik/üniforma ya da araçta işaret yok, kolluk olduğu yalnızca alt etiketten anlaşılıyor. 'Av yasağına aykırı hareket edenler tutanak sonrası derhal serbest bırakılır' hükmü de yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m20_2",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.20 — FAHRİ AV MÜFETTİŞİ (1 HAFTA)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Fahri (gönüllü) av müfettişinin tutanağı en geç bir haftada Genel Müdürlük taşra birimine teslimi, ceza iki kat ve belge iptali anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Fahri müfettiş tutanağı bir haftada verir, suç işlerse ceza iki kat belge iptal.",
+    "aciklama": "Cezanın iki misli olması, bu Kanunda yasak fiilleri işleyen her fahri müfettiş için geçerli; fakat fahri müfettişlik belgesinin iptali ve bir daha görev verilmemesi yalnızca yasak avlanma fiilini işleyen veya gerçeğe aykırı tutanak düzenleyen müfettiş için söz konusu. 'Suç işlerse ... belge iptal' genelleme oluyor.",
+    "mehaz": "Yasak avlanma fiilini işleyen veya gerçeğe aykırı tutanak düzenleyen fahri av müfettişlerinin belgeleri iptal edilir ve kendilerine bir daha fahri av müfettişliği görevi verilmez."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "GEÇ TESLİM",
+    "aciklama": "'Geç teslim' kırmızı X oku, doğrudan 'x2 İKİ MİSLİ' ve 'İPTAL' sahnesine bağlanıyor; kanunda geç teslime bağlanmış bir ceza/iptal yok, hüküm yalnızca en geç bir hafta içinde teslim zorunluluğunu söylüyor.",
+    "mehaz": "en geç bir hafta içinde en yakın Genel Müdürlük taşra birimine teslim etmek mecburiyetindedir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "BELGE İPTAL",
+    "aciklama": "Altta 'BELGE İPTAL' etiketi hangi belge olduğunu söylemiyor (fahri müfettişlik belgesi); sınavda avcılık belgesiyle karıştırılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m21_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.21 — ZEHİRLEME / TÜR YOK ETME HAPİS (2-5 YIL)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ortamı zehirleme ve türün yok olması tehlikesi için 2-5 yıl hapis ve belge iptali, cezaevi ve yırtık belge metaforuyla anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Ortamı zehirleme veya türü yok etme iki ila beş yıl hapis.",
+    "aciklama": "Kanun 'türü yok etme' demiyor: avlanmak suretiyle bir canlı türünün yok olması tehlikesine ya da ekolojik dengenin bozulması tehlikesine neden olmak suçtur (tehlike suçu). 'Yok etme' sonucu varmış gibi öğretiyor, ekolojik denge unsuru eksik.",
+    "mehaz": "Avlanmak suretiyle, bir canlı türünün yok olması tehlikesine ya da ekolojik dengenin bozulması tehlikesine neden olunması halinde, failler hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BİR DAHA BELGE YOK",
+    "aciklama": "'Belge iptal, bir daha verilmez' yaptırımı kanunda ortamı zehirleyenler cümlesinin ardından gelir; türün yok olması tehlikesi fıkrasında belge yaptırımı yazmıyor. Görsel ikisine birden bağlıyor.",
+    "mehaz": "av ve yaban hayvanlarının beslendikleri ve barındıkları ortamı zehirleyenler, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Ayrıca, faillerin avcılık belgesi iptal edilir ve kendilerine bir daha belge verilmez."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "AVCILIK BELGESİ",
+    "aciklama": "Yırtık belge üzerindeki 'AVCILIK BELGESİ' yazısı yırtık hattında harfleri bölünüyor, perspektif nedeniyle zor okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m22_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.22 — ÖZEL AVLAĞIN AMAÇ DIŞI İŞLETİLMESİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Özel avlakta kurulan market örneğiyle amaç dışı işletmeye 1.200 TL idarî para cezası anlatılıyor, 11. madde denetimi vurgulanıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "4915 KARA AVCILIĞI KANUNU · M.22 — ÖZEL AVLAĞIN AMAÇ DIŞI İŞLETİLMESİ.",
+    "aciklama": "Başlık şeridinin sonunda gereksiz nokta var, öteki kartlarda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m23_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.23 — YASAK YERDE AVLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Komisyonun yasakladığı avlakta 10.000, koruma sahası/istasyonda 15.000 TL idarî para cezası iki kapı ve terazi ile anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Komisyonun yasak avlağında on bin, koruma sahası ve istasyonda on beş bin lira.",
+    "aciklama": "'Özel kanunla avlanmanın yasaklandığı sahalar' da 15.000 TL kapsamındadır; bu ÇİVİLE satırında yok, yalnız kapı tabelasında geçiyor. Tekrarda belge iptali ve 2 yıl yasağı da görselde yok.",
+    "mehaz": "özel kanunlarla avlanmanın yasaklandığı sahalar ile 2 nci maddenin 11, 12 ve 13 üncü bentlerinde tanımlanan saha ve istasyonlarda avlananlara, onbeşbin Türk Lirası idarî para cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m24_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.24 — ZEHİRLE AVLANMA SUÇU (1-3 YIL)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suç (zehirle avlanma, 1-3 yıl, en az 50 gün adli para) ile kabahat (belgesiz 10.000, izinsiz 5.000) terazide karşılaştırılıyor, tekrarda x3 gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Zehirle avlanma suçtur, belgesiz on bin izinsiz beş bin lira, tekrar üç kat.",
+    "aciklama": "Zehirle avlananlar için 'avcılık belgesi iptal edilir ve bir daha belge verilmez' yaptırımı görselde ve ÇİVİLE'de yok; ÇİVİLE satırında hapis süresi de yer almıyor. 'Tekrar üç kat' kısmı da yalnız para cezası için geçerli, belirsiz bırakılmış.",
+    "mehaz": "Zehirle avlananlar, bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezası ile cezalandırılır. Ayrıca, faillerin avcılık belgesi iptal edilir ve bir daha belge verilmez."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BELGESİZ 10.000",
+    "aciklama": "Birinci fıkradaki 150 TL (diğer yasak/esaslar), yabancı/geçici belgesiz 1.000 TL ve belgeyi yanında taşımama 20 TL basamakları yok; tek kart olduğundan kabul edilebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m25_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.25 — YABANCILARLA İLGİLİ YASAKLARA UYMAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Av turizmi izin belgesiz tur/organizasyon için 10.000, geçici belgede kayıtlı tür ve yer dışında avlanan yabancı için 5.000 TL idarî para cezası anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "GEÇİCİ AV İZİN BELGESİ",
+    "aciklama": "Kanundaki ve m.15 kartındaki ad 'geçici avcılık belgesi'; burada 'geçici av izin belgesi' yazılmış, kavram karışıyor (avlanma izni ayrı bir belge).",
+    "mehaz": "geçici avcılık belgesinde kayıtlı türler ve yerler dışında avlanan yabancı uyruklu kişiye, beşbin Türk Lirası idarî para cezası verilir."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "İzin belgesiz tur veya aracılık on bin, belge dışı avlanan yabancı beş bin lira.",
+    "aciklama": "10.000 TL, av turizmi izin belgesi olmadan tur yaptıranlara; aracılık ise yabancıların geçici avcılık belgesi OLMADAN avlanmasına aracılık edenler için. 'İzin belgesiz aracılık' bu iki ayrı fiili birleştiriyor. 'Danışmanlık' ibaresi kanunda yok.",
+    "mehaz": "Av turizmi izin belgesi almadan av turu ... yaptıran veya yabancıların geçici avcılık belgesi olmadan avlanmasına aracılık eden kişi, kuruluş ve acentelere onbin Türk Lirası"
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m26_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.26 — TİCARET YASAĞI CEZASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Ticaret yasağına uymamanın cezası: 18/1-2 ve 19 için 500-2.500 TL, 18/3 sergi-gösteri için 3.000 TL idarî para cezası.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Ticaret yasağına uymama beş yüz ila iki bin beş yüz, sergi ithali üç bin lira.",
+    "aciklama": "18/3 yasağı, sergi/gösteri için ithaline izin verilen yaban hayvanlarının SATILMASIDIR; ceza ithale değil satışa. 'Sergi ithali' ifadesi yanlış yönlendirir.",
+    "mehaz": "Yurt içinde sergilenmek üzere veya gösteri amaçlı olarak uluslararası sözleşmeler çerçevesinde ithalatına Bakanlıkça izin verilen yaban hayvanları satılamaz."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "18/1-2 + 19. md: 500-2.500 ₺",
+    "aciklama": "Aynı bilgi madalyon, etiket ve alt şeritte üç kez tekrarlanıyor; 18/1-2 ve 18/3'ün neyi yasakladığı görselde açıklanmıyor, öğrenci yalnız madde numarası ve tutar görüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m28_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.28 — MÜLKİYETİN KAMUYA GEÇİRİLMESİ (MÜLKİ AMİR)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Elkonulan eşyanın kamuya geçirilmesine mahallî mülkî amirin karar vermesi ve canlı hayvanın doğaya salınması anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "EŞYA → MAHALLÎ MÜLKÎ AMİR",
+    "aciklama": "Ok etiketi eşyanın amire 'gittiği' gibi okunuyor; amirin KARAR verdiği ÇİVİLE'de netleşiyor. Canlı hayvanın serbest bırakılması için 'özel bakım ve tedaviye muhtaç olmayan' şartı da eksik.",
+    "mehaz": "Canlı olarak el konulan ve özel bakım ve tedaviye muhtaç olmayan av hayvanları, ... doğal yaşama ortamlarında serbest bırakılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m29_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.29 — TEKRAR: BELGE İPTALİ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Tekrarda m.24 para cezasının üç katı ile m.21/23/24 belge iptali, m.22 avlak izni ve m.26 faaliyet men yaptırımlarını karşılaştırıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "m.21/23/24 TEKRAR = BELGE İPTALİ",
+    "aciklama": "m.24'te belge iptali yalnız birinci fıkra cezasına konu, 6. maddenin 2. ve 3. fıkrasındaki fiillerin tekrarında; belgesiz/izinsiz avlanma (3. fıkra) tekrarında belge iptali yazmıyor, sadece ceza üç katı. Ayrıca m.21 için yalnız birinci fıkra kapsanıyor. Genelleme yanlış öğretir.",
+    "mehaz": "24 üncü maddenin birinci fıkrasında yazılı cezaya konu; 6 ncı maddenin ikinci fıkrasındaki fiillerin tekrarı hâlinde faillerin avcılık belgeleri iptal edilir ve kendilerine iki yıl süre ile avcılık belgesi verilmez."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Tekrar para cezasını üç katlar ama belgeyi iptal eder iki yıl verilmez.",
+    "aciklama": "'AYNI DEĞİL' rozeti ve 'ama' bağlacı üç kat ile belge iptalini birbirini dışlar gibi sunuyor; oysa m.24/1 kapsamındaki bazı fiillerde hem ceza üç katı hem belge iptali birlikte uygulanır. Hangi maddede ne olduğu ÇİVİLE'de belirsiz.",
+    "mehaz": "(Ek fıkra:11/3/2026-7576/23 md.) Bu maddede yazılı cezaya konu fiillerin beş yıl içinde tekrarı halinde ceza üç katı olarak uygulanır."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "2 YIL BELGE YOK",
+    "aciklama": "2026 değişikliğiyle eklenen kural yok: iki yıl sonunda belge için cezaların ve tazminatın ödenmiş olması ve şartların yeniden sağlanması gerekir; belge yenilendikten sonra tekrarda bir daha belge verilmez.",
+    "mehaz": "Belge yenilendikten sonra söz konusu fiillerin tekrarlanması halinde, avcılık belgeleri iptal edilir ve kendilerine bir daha avcılık belgesi verilmez."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m30_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.30 — İPC KARAR YETKİSİ (BÖLGE MÜD. / İŞLETME ŞEFİ)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İdarî para cezasını Genel Müdürlük bölge müdürü ile orman işletme şefinin verdiğini damga metaforuyla, vali ve kolluğu dışlayarak anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "VALİ DEĞİL",
+    "aciklama": "'Vali değil' ve 'Kolluk değil' mehazda yazmıyor; kanun yalnız yetkili olanları sayıyor. Ayırt etme için türetilmiş bir çıkarım, 'mehazda yok'.",
+    "mehaz": "Bu Kanuna göre verilecek idarî para cezaları Genel Müdürlük bölge müdürü veya yetki verdiği personeli ile ... orman işletme şefi tarafından verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m3_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.3 — AV KOMİSYONLARI (MERKEZ 25 / İL 11)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Merkez 25, il 11 üyeli av komisyonları, ilçe-il-merkez değerlendirme zinciri ve Merkez kararının kesinliği merdiven metaforuyla anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KESİN",
+    "aciklama": "Kesikli kırmızı çizgi ve X işaretinin neyi yasakladığı (karara itiraz yolu kapalı) görselde açıklanmıyor; koyu zeminde kalabalık figürler okunurluğu düşürüyor. İlçe komisyonunun 'gerekli hâllerde' kurulduğu da belirtilmemiş.",
+    "mehaz": "Gerekli hâllerde valilik, il av komisyonundaki yapıya benzer ilçe av komisyonu kurabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m4_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.4 — KORUMA & ZEHİRLEME YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kış uykusu, üreme-göç dönemi ve zehirleme yasağı ile zarar/hastalık halinde Genel Müdürlük izni anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Üreme göç ve kış uykusu kutsal; zarar veya hastalıkta Genel Müdürlük avlattırabilir.",
+    "aciklama": "Kanun üreme, TÜY DEĞİŞTİRME ve göç dönemlerini sayıyor; tüy değiştirme görselde ve ÇİVİLE'de yok. Ayrıca Genel Müdürlük izni koruma altında OLMAYAN hayvanlar için ve Bakanlık-Genel Müdürlük ortak raporuyla verilir; koruma altındaki ayı gibi türlere uygulanır izlenimi veriyor. 'Kutsal' hukuki ifade değil.",
+    "mehaz": "Yaban hayvanları üreme, tüy değiştirme ve göç dönemlerinde rahatsız edilemez ... Koruma altında olmayan yaban hayvanlarının ... ortak rapor doğrultusunda belli sayıda yaban hayvanının ... avlattırılmasına Genel Müdürlükçe izin verilebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m5_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.5 — AV SEZONU YETKİSİ (KOMİSYON VS GENEL MÜDÜRLÜK)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Genel av sezonunu Merkez Av Komisyonunun, özel ve örnek avlakları Genel Müdürlüğün belirlediği; radyo-TV uyarı yükümlülüğü takvim ve kapı sahnesiyle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "AÇIK",
+    "aciklama": "Takvimde Eylül-Kasım 'AÇIK', Aralık-Mart 'KAPALI' ve tür bazlı satırlar gösteriliyor; kanunda tarih yok (süreleri her yıl komisyon belirler). Örnek takvim gerçek sezon gibi ezberlenebilir.",
+    "mehaz": "avlanma sürelerinin başlama ve bitiş tarihleri ile populasyon durumuna göre avlanma günleri ve av miktarlarını tespit etmeye ... Merkez Av Komisyonu ... yetkilidir."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "YILDA 3 SAAT",
+    "aciklama": "Kanun 'yılda toplam üç saatten AZ olamaz' diyor; görsel tam üç saat gibi yazıyor, 'en az' eksik.",
+    "mehaz": "Bu programların süresi yılda toplam üç saatten az olamaz."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "AÇ",
+    "aciklama": "Merkez Av Komisyonu damgası takvim hücrelerinin bir kısmını örtüyor, hücre yazıları 'AÇ', 'PALI' gibi kesik kalıyor; 'VS' kısaltması da başlıkta Türkçe dışı."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_m6_1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · M.6 — AVLANMA ESASLARI & YASAK ARAÇLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Belge + izinle avlanma, hazne iki fişek sınırı, zehir ve havalı silah yasağı kapı ve yasak rafı sahneleriyle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Belge artı izinle avlan, hazne iki fişek, zehir ve havalı silah yasak.",
+    "aciklama": "Yasak olan, haznesi iki fişek alacak şekilde SINIRLANDIRILMAMIŞ otomatik, yarı otomatik ve pompalı yivsiz tüfeklerdir. Yasak rafında pompalı tüfek tümüyle çarpılanıyor; sınırlı hazneli olanın serbest olduğu net değil. Havalı tüfek ve tabanca yanında 'havalı silah' genelleme olarak yazılmış.",
+    "mehaz": "Haznesi iki fişek alacak şekilde sınırlandırılmamış otomatik, yarı otomatik, pompalı ve benzeri yivsiz av tüfekleri ile havalı tüfek ve tabancalar avda kullanılamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_ozet_ayirtx1",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · AYIRT — KİM KARAR VERİR?",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sezon-komisyon, saha-Bakanlık/Cumhurbaşkanı, kamuya geçirme-mülkî amir, ceza-bölge müdürü eşleşmelerini dört bölmeli yetki duvarında karşılaştırıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sezon komisyon, saha bakanlık, kamuya mülki amir, ceza bölge müdürü.",
+    "aciklama": "ÇİVİLE telgraf üslubunda, tam cümle değil; Cumhurbaşkanı, orman işletme şefi ve Genel Müdürlük (özel/örnek avlak) görselde var ama özet satırında yok. 'CB' kısaltması açıklanmamış.",
+    "mehaz": "Yaban hayatı koruma ve geliştirme sahaları ve üretme istasyonları, orman rejimine giren yerlerde Bakanlıkça, diğer yerlerde Cumhurbaşkanınca tefrik edilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İDARÎ PARA CEZASI",
+    "aciklama": "Kırmızı 'İdarî para cezası' klasörü yanlış kutuya doğru kavisli okla gidiyor ve Merkez Av Komisyonu damgasının önünü kesiyor; ne anlatıldığı kolay anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_ozet_ayirtx2",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · AYIRT — İPC BASAMAKLARI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İdarî para cezası basamaklarını (20, 5.000, 10.000, 15.000 TL) merdivenle gösterip tekrarda üç kat ve belge iptali farkını vurguluyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "5 YIL İÇİNDE TEKRAR → x3",
+    "aciklama": "Üç kat kuralı yalnız m.24 cezaları (20 TL, 5.000, 10.000 belgesiz) için geçerli. Ok 'YASAK AVLAK' (m.23) basamağını da kapsıyor; m.23 tekrarında ceza üç katlanmaz, belge iptal edilir. Aynı basamak hem m.24 hem m.23'ü karıştırıyor.",
+    "mehaz": "Bu maddede yazılı cezaya konu fiillerin beş yıl içinde tekrarı halinde ceza üç katı olarak uygulanır."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TEKRAR → BELGE İPTALİ / 2 YIL (m.29), x3 DEĞİL",
+    "aciklama": "m.24'ün birinci fıkra fiillerinde tekrarda hem belge iptali hem üç kat bir arada geçerli olabilir; 'x3 DEĞİL' yalnız m.23 için doğru, etiket genel okunuyor.",
+    "mehaz": "23 üncü maddede yazılı cezalara konu fiillerin tekrarı hâlinde, ayrıca faillerin avcılık belgeleri iptal edilir ve kendilerine iki yıl süre ile avcılık belgesi verilmez."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Taşımama yirmi, izinsiz beş bin, belgesiz on bin, koruma sahası on beş bin lira.",
+    "aciklama": "Tutarlar 2026 değişikliğine göre doğru, ancak 150 TL (diğer yasaklar), 1.000 TL (yabancı belge) ve m.21 200 TL basamakları yok; 'ayırt' kartı için kısmi."
+   }
+  ]
+ },
+ {
+  "gorsel": "karaavciligi/karaavciligi_ozet_ozet",
+  "baslik": "4915 KARA AVCILIĞI KANUNU · ÖZET — 4915 PANORAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kanunun ana maddelerini (m.3-6, 13-14, 20, 21, 24, 28, 30) numaralı yol haritasında, cezaları basamak şeklinde özetliyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "5 YIL İÇİNDE TEKRAR → x3",
+    "aciklama": "Üç kat kuralı tüm basamaklara (özellikle 15.000 koruma sahası, m.23) uygulanıyormuş gibi okunuyor; kanunda yalnız m.24 cezaları için geçerli.",
+    "mehaz": "Bu maddede yazılı cezaya konu fiillerin beş yıl içinde tekrarı halinde ceza üç katı olarak uygulanır."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Belge izinle gir, komisyon sezonu çizer, kolluk elkoyar, ceza basamak basamak artar.",
+    "aciklama": "ÇİVİLE sloganı çok genel; cezaların ne olduğu, hapis hükümleri (m.21, m.24) ve m.3/m.4 içeriği özet satırında yok. 'Ceza basamak basamak artar' hukuki bilgi taşımıyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KOMİSYON",
+    "aciklama": "m.5 takvimi üzerindeki damga yazısı kıvrık ve küçük, okunması güç; birçok etiket küçük puntolu."
+   }
+  ]
+ }
+]

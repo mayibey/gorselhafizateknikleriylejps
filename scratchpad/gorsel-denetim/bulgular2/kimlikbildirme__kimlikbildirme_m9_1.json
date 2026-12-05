@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m9_1",
+ "baslik": "1774 KİMLİK BİLDİRME KANUNU · M.9 — KİMLİK İSPATI ŞARTI",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Resepsiyonda geçerli kimliği olmayan kişiye iki kapı kapanır: barındırma yok, çalıştırma yok.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Kimliğini ispat edemeyen ne barındırılır ne çalıştırılır.",
+   "mehaz": "kimliğini nüfus hüviyet cüzdanı ve diğer resmi geçerli belgelerle ispat edemeyen kimseleri tesislerinde barındıramaz, konut ve işyerlerinde çalıştıramaz.",
+   "aciklama": "Yasağın muhatabı (kimlik bildirme belgesini vermekle yükümlü olanlar) ve 'tesislerinde barındırma / konut ve işyerlerinde çalıştırma' ayrımı yok; 'geçerli kimlik YOK' etiketi iki kez tekrarlanmış. Hüküm yanlış değil."
+  }
+ ],
+ "acildi": true
+}

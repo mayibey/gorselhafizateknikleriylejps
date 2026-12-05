@@ -1,0 +1,9 @@
+{"gorsel":"yonkumcakil/yonkumcakil_m10_1","acildi":true,
+"baslik":"KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ • M.10 – FAALİYET BAŞVURUSU: ÇED'E GÖRE İKİ YOL.",
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":6,"genel":6},
+"ozet":"Yol ayrımı sahnesi: ÇED gerekli ise DYKP + çevre yönetim uygulama takvimi + noter tasdikli taahhüt, gerekmezse Ek-1 çevre yönetim planı + taahhüt, 3 nüsha İl Çevre ve Orman Müdürlüğüne.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"ÇED varsa DYKP-taahhüt, yoksa Ek-1 plan İl Müdürlüğüne 3 nüsha.","mehaz":"","aciklama":"Mehaz dosyasında (yonkumcakil.txt ve mehaz/39.KUM ÇAKIL… dosyası) madde 10 yok, bozuk kodlu; dosya yolu: mehaz/39.KUM ÇAKIL VE BENZERİ MADDELERİN ALINMASI, İŞLETİLMESİ VE KONTROLÜ YÖNETMELİĞİ.txt. Belge listesi, '3 nüsha' ve hangi yolda hangi belgenin istendiği doğrulanamadı."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"DYKP","mehaz":"","aciklama":"'DYKP' kısaltması görselde hiçbir yerde açılmıyor; öğrenci neyin kısaltması olduğunu anlayamaz. ÇİVİLE satırında 'takvim' de düşmüş ('DYKP-taahhüt') ama sahne ve alt etikette takvim var."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"3 NÜSHA","mehaz":"","aciklama":"'3 nüsha' rozeti yalnız sağ (ÇED yok) klasörün yanında; ÇİVİLE'de tek cümlede iki yol için birden geçiyormuş gibi okunabiliyor. Sayı hangi yola ait belirsiz."}
+]}

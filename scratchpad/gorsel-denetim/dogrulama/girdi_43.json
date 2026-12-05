@@ -1,0 +1,222 @@
+[
+ {
+  "id": "p44_yoncocukusul_m16_2_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yoncocukusul/yoncocukusul_m16_2.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_yoncocukusul_m16_2_0.png",
+  "ocr_metin": "ÇOCUK KORUMA USÛL VE ESASLAR YÖNETMELİĞİ M.16/3 -\nDERHAL BİLDİRİM; ŞÜPHELİ YAKINA BİLGİ YOK.\nDERHÂL:\nVELİ/VASİ\nçocU4\nBİRİMİ\nDERHÂL:\nNELİ/VASİ\nBARO\nBARO\nSHÇEK\nSHÇEK\nŞÜPHELİ YAKİN\nşüpheli yakına\nbilgi YOK\nAKLINA çiviLE\nDurum derhal veli, baro ve SHÇEK'e bildirilir,\nşüpheli yakına bilgi verilmez.",
+  "bolge": "ŞÜPHELİ YAKİN"
+ },
+ {
+  "id": "p44_yoncocukusul_m16_4_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yoncocukusul/yoncocukusul_m16_4.png",
+  "kirpma": null,
+  "ocr_metin": "ÇOCUK KORUMA USÛL VE ESASLAR YÖNETMELİĞİ M.16/4 -\nKOLLUKTA YANINDA YAKINI BULUNUR; ŞÜPHELİ YAKIN HARİÇ.\nçocuğun\nyararı esas\nDEVAMLI\nyanında yakını\nkeyfiyet\ntutanağa\nAKLINA çiviLE\nşüpheli yakın\nHARİÇ\nÇocuğun yanında devamlı bir yakını bulundurulur,\nazmettiren veya istismarcı yakın yanında bulundurulmaz.",
+  "bolge": "",
+  "iddia": "Özet satırı 'şüphelenilen' kelimesini düşürüyor; hüküm kapsamı genişlemiş okunuyor. Mehaz tam metni bozuk kodlu olduğu için şüpheli.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz_utf8/yoncocukusul.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "16"
+ },
+ {
+  "id": "p44_yoncocukusul_m16_5_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yoncocukusul/yoncocukusul_m16_5.png",
+  "kirpma": null,
+  "ocr_metin": "ÇOCUK KORUMA USÛL VE ESASLAR YÖNETMELİĞİ M.16/6-7 - BAKIM YETERSİZ / ACİL KORUNMA -ş SHÇEK\nbakım/gözetim\nyetersiz -ş\nDERHAL\nSHÇEK\n1\nKOLLUK\nÇOCUK\nBİRİMİ\nacil korunma -+\nEN KISA SÜRE\nSHÇEK\nönce güvenlik\nAKLINA çiviLE\nSHÇEK\nteslim: SAVCI TALİMATI\nKolluk bakım yetersizse veya acil korunmada\nçocuğu SHÇEK'e bildirir ve teslim eder.",
+  "bolge": "",
+  "iddia": "Özet m.16/6'da çocuğun teslim edildiği izlenimi veriyor; hükümde yalnızca durumun bildirilmesi var.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz_utf8/yoncocukusul.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "16"
+ },
+ {
+  "id": "p44_yoncocukusul_m5_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yoncocukusul/yoncocukusul_m5_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_yoncocukusul_m5_1_0.png",
+  "ocr_metin": "ÇOCUK KORUMA USÛL VE ESASLAR YÖNETMELİĞİ M.5/l - SORUŞTURMAYI SAVCI BİZZATYAPI\nGECİKMESİNDE\nSAKINCA\nÇOCUK\nBÜROSU\nSAVCWSU\nDişi\nSAVCI\ngecikmede sakınca\n—ş büro dışı savcı\nA AKLINA çiviLE\nSoruşturmayı çocuk bürosu savcısı bizzat yapar, acilde büro dışı savcı da yapar.",
+  "bolge": "SORUŞTURMAYI SAVCI BİZZAT YAPA"
+ },
+ {
+  "id": "p44_yoncocukusul_m5_3_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yoncocukusul/yoncocukusul_m5_3.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_yoncocukusul_m5_3_0.png",
+  "ocr_metin": "ÇOCUK KORUMA USÛL VE ESASLAR YÖNETMELİĞİ M.5/7 - DİNLEMEDE UZMAN BiüRKişi\nPSİKOLOJİ\nPSİKİYATRİ\nTIP /\nEĞİTİM\nBiLiRKişi\nBİLİRKİŞİ\nAKLINA çiviLE\nMağdur dinlenirken psikoloji, psikiyatri, tıp veya eğitim uzmanı bilirkişi bulunur.",
+  "bolge": "TIP /"
+ },
+ {
+  "id": "p44_ailekoruma_m5_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/ailekoruma/ailekoruma_m5_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_ailekoruma_m5_1_0.png",
+  "ocr_metin": "6284 AİLENİN KORUNMASI • M.5 - HÂKİM ÖNLEYİCİ TEDBİRLERİ\nYAKLAŞMA\nYASAK\nAİLE MAHKEMESİ\nkHAsKisAşT/R\nDUR!\nDİĞER BENTLER\nİLETİŞİM ARAÇLARININ\nKULLANIMININ\nSINIRLANDIRILMASI\nSİLAH TAŞIMA\nYASAĞI\nASLA YAKLAŞMAMA\nELEKTRONİK\nİZLEME\nve diğer bentler...\nO HÂKİM AYRICA\nVELAYET - KAYIM - NAFAKA\nKişiSEL iLişKi\n+ 5395 ÇOCUK KORUMA\ntedbirlerine de yetkili\n(FBI)\nOKUL\nAKLAŞMA YASAK\nRAHATSIZ ETME\nYASAK\nKOLLUK YALNIZ\nİLK 4 ÖNLEYİCİ\nUZAKLAŞTIRMA\nKONUTTAN\nUZAKLAŞTIRMA\nYAKLAŞMA YASAK\nRAHATSIZ ETME\nYASAĞI\nSAAT\nONAYLANMAZSA\nKALKAR\nFAİL geçimi sağlıyorve\nnafaka hükmedilmemişse\nhâkim TALEP EDİLMESE DAHİ\nTEDBİR NAFAKASINA\nhükmedebilir.\nAKLINA çiviLE\nÖnleyiciyi yalnız hâkim verir; acil kolluk ilk dört önleyici, onay 24 saat.",
+  "bolge": "VELAYET - KAYIM - NAFAKA"
+ },
+ {
+  "id": "p44_ailekoruma_m5_1_1",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/ailekoruma/ailekoruma_m5_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_ailekoruma_m5_1_1.png",
+  "ocr_metin": "6284 AİLENİN KORUNMASI • M.5 - HÂKİM ÖNLEYİCİ TEDBİRLERİ\nYAKLAŞMA\nYASAK\nAİLE MAHKEMESİ\nkHAsKisAşT/R\nDUR!\nDİĞER BENTLER\nİLETİŞİM ARAÇLARININ\nKULLANIMININ\nSINIRLANDIRILMASI\nSİLAH TAŞIMA\nYASAĞI\nASLA YAKLAŞMAMA\nELEKTRONİK\nİZLEME\nve diğer bentler...\nO HÂKİM AYRICA\nVELAYET - KAYIM - NAFAKA\nKişiSEL iLişKi\n+ 5395 ÇOCUK KORUMA\ntedbirlerine de yetkili\n(FBI)\nOKUL\nAKLAŞMA YASAK\nRAHATSIZ ETME\nYASAK\nKOLLUK YALNIZ\nİLK 4 ÖNLEYİCİ\nUZAKLAŞTIRMA\nKONUTTAN\nUZAKLAŞTIRMA\nYAKLAŞMA YASAK\nRAHATSIZ ETME\nYASAĞI\nSAAT\nONAYLANMAZSA\nKALKAR\nFAİL geçimi sağlıyorve\nnafaka hükmedilmemişse\nhâkim TALEP EDİLMESE DAHİ\nTEDBİR NAFAKASINA\nhükmedebilir.\nAKLINA çiviLE\nÖnleyiciyi yalnız hâkim verir; acil kolluk ilk dört önleyici, onay 24 saat.",
+  "bolge": "ASLA YAKLAŞMAMA",
+  "iddia": "'ASLA YAKLAŞMAMA', 'ELEKTRONİK İZLEME' bentleri ve kolluk 'ilk 4' listesi mehaz m.5 ile birebir uyuşmuyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/10.6284 SAYILI AİLENİN KORUNMASI VE KADINA KARŞI ŞİDDETİN ÖNLENMESİNE DAİR KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "5"
+ },
+ {
+  "id": "p44_ailekoruma_ozet_ozet_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/ailekoruma/ailekoruma_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p44_ailekoruma_ozet_ozet_0.png",
+  "ocr_metin": "6284 AİLENİN KORUNMASI • ÖZET - BİR BAKIŞTA\n1\nİHBAR/\nTALEP\n2\nTEDBİR\n4\nİTİRAZ\nİHLAL\n6\nZORLAMA\nHAPSİ\nTEDBİR\n(6 AY)\nHÂKİM\nMÜLKİ AMİR\nKORUYUCU (MAĞDURA)\nHÂKİM\nİLK EN ÇOK\nKOLLUK\nÖNLEYİCİ (FAİLE)\nHÂKİM\nYALNIZ HÂKİM\n9\n9\nHERKES\nBAŞVURABİLİR\nMÜLKİ AMİR\nÖNLEYİCİ VEREMEZ\nKORUYUCUDA\nDELİL ARANMAZ\nÜST MAHKEME\nYOK\nİTİRAZ\n2 HAFTA\nAİLE\nMAHKEMESİ\nİLK İHLAL\n3-10 GÜN\nMERCİ KARARI\n1 HAFTA\nMERCİ\nHER TEKRAR\n15-30 GÜN\nTEDBİRE AYKIRILIK\nZORLAMA HAPSİ\nTOPLAM\nT.C.\n, CUMHURİYET t\nİTİRAZ\n2/1 HAFTA\nKESİN\nAKLINA çiviLE\nİHLAL\n94ŞSAVCÜQ\nİNFAZ EDER\nZORLAMA\nHAPSİ\nTalepten zorlama hapsine tek yol: tedbir, itiraz, ihlal.",
+  "bolge": "tek yol: tedbir, itiraz, ihlal",
+  "iddia": "İtiraz adımı zorunluymuş gibi; adım numaraları 1,2,4,5,6 (3 yok).",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/10.6284 SAYILI AİLENİN KORUNMASI VE KADINA KARŞI ŞİDDETİN ÖNLENMESİNE DAİR KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p45_mera_m6_1_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/mera/mera_m6_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_mera_m6_1_0.png",
+  "ocr_metin": "4342\n11 Kişi\nbaşkan\nvali yardımcısı\n— MERA KANUNU • M.6 — KOMİSYON (11 Kişi)\nVALİLİK\nONAYI\n9 kurum +\nmuhtar + kolluk\nGENEL\nKOLLUK\n1) VALİ YRD.\nVALİLİK\n2) BAKANLIK\nİL MÜD\np\n10)\nODASI\n3) ZİRAAT\nMÜH.\n4) DSİ\nAKLINA çiviLE\nMera komisyonu vali yardımcısı başkanlığında 11 kişiden\nvalilik onayıyla kurulur.",
+  "bolge": "9 kurum + muhtar + kolluk",
+  "iddia": "Masada muhtar ve hukukçu etiketli yer okunmuyor (1-5 ve 8-11 numaralı), '9 kurum + muhtar + kolluk' sayımı muğlak; vali yardımcısı da sayılınca toplam 11 oluyor ama etiketten çıkmıyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/9.4342 SAYILI MERA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "6"
+ },
+ {
+  "id": "p45_sozlesmeliasb_ayirt_m7_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_ayirt_m7.png",
+  "kirpma": null,
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU M.7 AYIRT - SUBAY / ASTSUBAY\n4 YIL FAKÜLTE\n27\n/ lisansüstü 32\nJANDARMA\nSAHİL GÜVENLİK AKADEMİSİ\nJANDARMA\nMUVAZZAF GEÇİŞ\n7-12 YIL\nORTAK\n3-9\nYIL\nrnnr\n15 YIL\nİSTİFA YOK\nsiciL\nASTSUBAY\n(4 \"1++27, azı *24)\nUZMAN ERBAŞ\nJANDARMA\nASTSUBAY MY0\nJANDARMA\nMUVAZZAF GEÇİŞ\n4-12 YIL\nİLK RÜTBE\nİLK RÜTBE\nGEÇİŞ ALT SINIR\nYAŞ ÜST SINIR\nTEĞMEN\n7\nYIL\n32\n(LİSANSÜSTÜ)\n4\nYIL\n24\n(4 YILDAN AZ)\nORTAK:\nGEÇİŞ ALT SINIR\nYAŞ ÜST SINIR\n3-9 / 15 YIL\nİSTİFA YOK / siciL\nAKLINA çiviLE\nSubay teğmen 71de geçer, astsubay çavuş 41te; süre 3-9 ortak.",
+  "bolge": "%85",
+  "iddia": "%85 sicil şartı yalnız askerlik yapmış/yapmakta olanlar için; kartta genel şart gibi sunulmuş olabilir.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "7"
+ },
+ {
+  "id": "p45_sozlesmeliasb_m13_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_m13_1.png",
+  "kirpma": null,
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU M113 - İDARECE FESİH\nTAHLİYE KAPISI\nİDARENİN FESİH YETKİSİ\nO ÖN SÖZLEŞME\nJANDARMA VE SAHİL\nGÜVENLİK KOMUTANLIĞI\nQ\nJANDARMA\n1/3\nEĞİTİMİN ÜÇTE BİRİNE\nKATILMAMA\nFESİH\nDÜĞMESİ\nO SÖZLEŞME\nDİSİPLİN VE\nDİĞER SEBEPLER\nÖN SÖZLEŞME:\n1/3 EĞİTİM\nKATILMAMA\nHAPİS\n30 GÜN\nODA HAPSİ\n8 DEFA\nDisiPLiN CEZASI\n90 GÜN+\nSIHHİ iziN_\nı AY HAPİS\n30 GÜN\n8 DEFA CEZA\n90 GÜN* siHHi iziN\nAKLINA çiviLE\nŞARTLAR\nDOLUNCA\nFESİH\nEşiH\nFESİH\n3713 _ü\nMALUL\nİSTEKLİ 'J\nUZATILABİLİR\n3713 MALUL\nİSTEKLİ\nUZATILABİLİR\nEğitimde 1/3; sözleşmede 1 ay hapis, 30 gün, 8 ceza, 90'ı aşan sıhhi izin fesih sebebi.",
+  "bolge": "hürriyeti bağlayıcı ceza",
+  "iddia": "'Taksirli suçlar hariç' istisnası ve bir ay alt sınırı görselden okunmuyor; her ceza fesih sebebi gibi anlaşılabilir.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "13"
+ },
+ {
+  "id": "p45_sozlesmeliasb_m17_23_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_m17_23.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_sozlesmeliasb_m17_23_0.png",
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU • M.17-23 - HAKLAR VE YÜKÜMLÜLÜKLER\nNi.19 M.i3\nOYA\nJANDARMA\nGİYİM-İSTİHKAK\nZATİ TABANCA\nKONUT\n9. YILDAN ÖNCE\n-ş GERİ ALINIR\nJGK MÜLKİ SUÇ\nASKERLİK\nAKLINA çiviLE\nHaklar emsal gibi; tabanca 9. yıldan önce döner, JGK mülki suçta 2803.",
+  "bolge": "ÇEŞİTLİ HAKLAR VE YÜKÜMLÜLÜKLER",
+  "iddia": "Mehazda yok; doğrulanamadı. Yedi maddeyi tek karta sıkıştırmak öğreticiliği düşürüyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "17"
+ },
+ {
+  "id": "p45_sozlesmeliasb_m18_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_m18_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_sozlesmeliasb_m18_1_0.png",
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU M.18 — TAZMİNAT VE İKRAMİYE\nKUSURSUZ\nİLK SÖZLEŞMEDE\nAYRILAN / SÜRE BİTTİ\nKUSURLU AYRILAN\nMUVAZZAF/EMEKLİ\nMASRAFI\nGERİ ÖDER\nJANDARMA\nNET MAAŞX2\nTAZMİNAT:\nNET MAAŞ x YIL\nJANDARMA\nEN ÇOK\n9 YIL\n+4 KAT\nAKLINA çiviLE\nTemiz ayrılana net maaşın 2 katı x yıl (en çok 9);\nilk sözleşmede kusurlu ayrılan masraf öder,\nyurt dışındaysa +4 kat.",
+  "bolge": "TAZMİNAT VE İKRAMİYE",
+  "iddia": "Mehazda yok; doğrulanamadı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "18"
+ },
+ {
+  "id": "p45_sozlesmeliasb_m4_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_m4_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_sozlesmeliasb_m4_1_0.png",
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU • M.4 - SUBAY KAYNAĞI\nASKERÎ HÂKİM\nSINIFI YOK\nil/\nLİSANSÜSTÜ -\n32\n27 / lisansüstü 32\niLişiĞi KESİLEN\nALINMAZ\nASKERLİĞİNİ\nYAPAN /\nTERHİS OLAN\nGEÇER\nJANDARMA\nAKADEMİ\nJANDARMA\n27 / lisansüstü 32\nEN AZ\n4 YIL\nFAKÜLTE\nSINAV\n4 YIL FAKÜLTE\n+ SINAV\nV4şiciL,\nsiciL\niLişiĞi KESİLEN\nAKLINA çiviLE\nSubay 4 yıllık fakülte, en çok 27 yaş, %85 sicille sınavdan geçer,",
+  "bolge": "%85",
+  "iddia": "%85 sicil şartı genel şart gibi sunuluyor; yalnız askerlik yapanlar için.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "4"
+ },
+ {
+  "id": "p45_sozlesmeliasb_m8_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/sozlesmeliasb/sozlesmeliasb_m8_1.png",
+  "kirpma": null,
+  "ocr_metin": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU M.8 - SÖZLEŞMELİ ASTSUBAY KAYNAĞI\n•şısUBAY BAŞVURU TURNİKESİ\nJANDARMA VE\nSAHİL GÜVENLİK AKADEMİSİ\nJANDARMA\nsiciL\nOLUMLU V\nNİTELİK Ğ\nBELGESİ\n27\n24\n4YlL++27/AZ-»24\n4 YIL\nVE ÜZERİ\n247\nJANDARMA\n4 YILDAN\nAZ\n244\nUZMAN ERBAŞ\nKAYNAK\nUZMAN\niLişiĞi\nKESİLEN\nALINMAZ\nKISA DÖNEM ER ı\nTERHİS OLAN\nGEÇER\nUZMAN\nERBA\nOLUMLU NİTELİK\nUZMAN ERBAŞ\nKAYNAK\nBELGESİ\niLişiĞi KESİLEN\nAKLINA çiviLE\nAstsubay 4 yıl+ öğrenimde 27, azında 24; uzman erbaş da kaynak,",
+  "bolge": "%85",
+  "iddia": "%85 sicil şartı genel şart gibi sunuluyor; yalnız askerlik yapanlar için.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.4678 SAYILI TSK İSTİHDAM EDİLECEK SÖZ.SB. VE ASB. HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "8"
+ },
+ {
+  "id": "p45_yardimtoplama_m10_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yardimtoplama/yardimtoplama_m10_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_yardimtoplama_m10_1_0.png",
+  "ocr_metin": ". SÜRE (ı YIL TAVANI)\n2860 YARDIM TOPLAMA KANUNU M 10 -\ntavan geçilemez X\nhaklı sebeple\nAYNI\nmakam uzatır\nAY\nI MÜHRÜ\nAKLINA çiviLE\nYIL\n9 AŞK 4\nMAKAM\nMÜHRÜ\nSüreyi izin veren makam belirler, bir yılı geçemez; aynı makam uzatır.",
+  "bolge": "1 YIL TAVANI",
+  "iddia": "Kartta tavan mutlak gibi; haklı sebeple uzatma imkânı eksik. Ayrıca AYM 27/6/2024 kararıyla 'bir yılı geçmemek üzere' ibaresi iptal edilmiş; güncellik doğrulanmalı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.2860 SAYILI YARDIM TOPLAMA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "10"
+ },
+ {
+  "id": "p45_yardimtoplama_m13_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yardimtoplama/yardimtoplama_m13_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_yardimtoplama_m13_1_0.png",
+  "ocr_metin": "2860 YARDIM TOPLAMA KANUNU • M.13 —\nKAMU GÖREVLİLERİ / ÇALIŞAMAYANLAR\nkamu görevlisi:\nizinle, ÜCRET X\nVALİ /\nKAYMAKAM\njÜj\nÜCRET\nTHK\nasker/hâkim-savcı/\ngüvenlik/özel kolluk:\nHiç ÇALIŞAMAZ\nSilahlı\nKuvvetler\nhâkim-\nsavcı\ngüvenlik\nkuvvetleri\nözel\nkolluk\nHiç ÇALIŞAMAZ\nkurban derisi I\nfitre-zekât\nistisna\nkamu görevlisi:\nizinle, ÜCRET X\nasker/hâkim-savcı/\nTHK istisna\ngüvenlik/özel kolluk:\nHiç ÇALIŞAMAZ\nAKLINA çiviLE\nayrım yok:\nhepsi çalışamaz\nKamu görevlisi izinle ücretsiz çalışır;\nasker, hâkim-savcı, güvenlik ve özel koliuk çalışamaz.",
+  "bolge": "özel koluk"
+ },
+ {
+  "id": "p45_yardimtoplama_m13_1_1",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yardimtoplama/yardimtoplama_m13_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_yardimtoplama_m13_1_1.png",
+  "ocr_metin": "2860 YARDIM TOPLAMA KANUNU • M.13 —\nKAMU GÖREVLİLERİ / ÇALIŞAMAYANLAR\nkamu görevlisi:\nizinle, ÜCRET X\nVALİ /\nKAYMAKAM\njÜj\nÜCRET\nTHK\nasker/hâkim-savcı/\ngüvenlik/özel kolluk:\nHiç ÇALIŞAMAZ\nSilahlı\nKuvvetler\nhâkim-\nsavcı\ngüvenlik\nkuvvetleri\nözel\nkolluk\nHiç ÇALIŞAMAZ\nkurban derisi I\nfitre-zekât\nistisna\nkamu görevlisi:\nizinle, ÜCRET X\nasker/hâkim-savcı/\nTHK istisna\ngüvenlik/özel kolluk:\nHiç ÇALIŞAMAZ\nAKLINA çiviLE\nayrım yok:\nhepsi çalışamaz\nKamu görevlisi izinle ücretsiz çalışır;\nasker, hâkim-savcı, güvenlik ve özel koliuk çalışamaz.",
+  "bolge": "ayrım yok: hepsi çalışamaz",
+  "iddia": "Etiket yanıltıcı; kamu görevlisi için ayrı durum var, çalışamayanlar sayılı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.2860 SAYILI YARDIM TOPLAMA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "13"
+ },
+ {
+  "id": "p45_yardimtoplama_ozet_ozet_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yardimtoplama/yardimtoplama_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_yardimtoplama_ozet_ozet_0.png",
+  "ocr_metin": "2860 YARDIM TOPLAMA KANUNU • ÖZET - YARDIM TOPLAMA BİR BAKIŞTA\niziN ŞART\nSTOP\nCUMHURBAŞKANI\nkolluk DERHAL meneder\nizin şart -+\nmakamı kapsam belirler\nilçe\nKAYMAKAM\nYIL\nçok ilçe\nVALİ\nçok il\nBakanliğa\nBİLGİ\nBAŞVURANIN\nyerleşim yeri\nVALİSİ\ninceleme\nbazıları çalışamaz\nasker hâkim-savcı\ngüvenlik\nözel kolluk\nAKUNA çiviLE\nİzin şart, makamı kapsam belirler; bazı görevliler hiç çalışamaz.",
+  "bolge": "BİR BAKIŞTA",
+  "iddia": "Etiketsiz sayılar neyi gösterdiğini söylemiyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.2860 SAYILI YARDIM TOPLAMA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p45_yardimtoplama_ozet_surexayirt_0",
+  "tur": "uydurma",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yardimtoplama/yardimtoplama_ozet_surexayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p45_yardimtoplama_ozet_surexayirt_0.png",
+  "ocr_metin": "2860 YARDIM TOPLAMA KANUNU • SÜRE\n— AYIRT — SÜRELER\n2025\n24 10\nSAAT\ninternet\nrçççççç\nGÜN\nkurul\n2\nAY\nsonuç\nMnaa38%\nYIL\nsüre tavanı\nAKLINA çiviLE\nİnternet 24 saat, kurul 10 gün, sonuç 2 ay, süre tavanı 1 yıl.",
+  "bolge": "2025",
+  "iddia": "Yıl damgası güncel olmayabilir; mehazda yok.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/13.2860 SAYILI YARDIM TOPLAMA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ }
+]

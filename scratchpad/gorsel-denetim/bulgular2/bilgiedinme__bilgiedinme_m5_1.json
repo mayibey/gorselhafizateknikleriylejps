@@ -1,0 +1,7 @@
+{"gorsel":"bilgiedinme/bilgiedinme_m5_1","acildi":true,"baslik":"BİLGİ EDİNME YÖNETMELİĞİ · M.5 — BİLGİ EDİNME HAKKI",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":7,"genel":8},
+"ozet":"'Bilgi Edinme' kapısından herkes serbestçe girerken, yabancı sırt çantalı yolcu pasaportuyla ikamet/faaliyet ve karşılıklılık turnikelerinde bekliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Herkes bilgi edinir; yabancıya ikamet ve karşılıklılık şartı.","mehaz":"Türkiye'de ikamet eden yabancılar ile Türkiye'de faaliyette bulunan yabancı tüzel kişiler, isteyecekleri bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesi çerçevesinde, Kanun ve bu Yönetmelik hükümlerinden yararlanırlar.","aciklama":"ÇİVİLE satırında üçüncü şart (istenen bilgi kendisiyle veya faaliyet alanıyla ilgili olmalı) yok; görselde ise bu şart numarasız ve iki turnikenin dışında bırakılmış (1 ve 2 yazıyor, üçüncüsü yok). Ayrıca yabancı başvurunun Türkçe yapılması şartı da hiç geçmiyor."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"HERKES serbest","mehaz":"Herkes, Kanun ve bu Yönetmelikte belirlenen esas ve usuller çerçevesinde bilgi edinme hakkına sahiptir.","aciklama":"'Serbest' hakkın kanun ve yönetmelikteki esas ve usullere bağlı olduğunu gizliyor (istisnalar, süreler). Tam yanlış değil, abartılı."}
+]}

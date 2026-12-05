@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m6_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.6-7 — A4 + YAZI TİPİ VE PUNTO",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Dört panelde A4, Times 12/Arial 11, yazı alanı 9 / iletişim 8 punto ve fizikselde üst yazı tek yüz-ek çift yüz bilgisini anlatıyor; son kural istisna şartı olmadan veriliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"fizikselde üst yazı tek yüz, ek çift yüz","mehaz":"(3) Zorunlu hâllerde veya olağanüstü durumlarda hazırlanacak belgelerin üst yazıları için kâğıdın bir yüzü kullanılır. Ancak üst yazının ekleri için kâğıdın her iki yüzü de kullanılabilir.","aciklama":"Tek yüz kuralı yalnız zorunlu hâl/olağanüstü durumda geçerli, eklerde çift yüz 'kullanılabilir' (zorunlu değil). Görsel bunu genel kural gibi veriyor; 'zorunlu hâl' şartı ve 'kullanılabilir' ifadesi yok."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Times 12 veya Arial 11, daralınca yazı alanı 9 iletişim 8.","mehaz":"Ancak gerekli hâllerde yazı alanında harf büyüklüğü 9 puntoya, iletişim bilgileri kısmında ise 8 puntoya kadar düşürülebilir.","aciklama":"Çivi satırı telgraf üslubunda; 'yazı alanı 9, iletişim 8' ve 'kadar düşürülebilir' (alt sınır) tam cümleyle verilmemiş."}
+]}

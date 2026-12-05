@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m29_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.29 (1/1) — İTİRAZ 2 HAFTA CMK.",
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"İtiraz dosyası taşıyan genç merdivenlerle 'ÜST MERCİ (İSTİNAF MAHKEMESİ)' binasına çıkıyor; tebliğden itibaren 2 hafta, CMK'ya göre ve dosya üzerinden inceleme vurgulanıyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"ÜST MERCİ (İSTİNAF MAHKEMESİ)","mehaz":"Mahkemenin verdiği son karara karşı, Ceza Muhakemesi Kanununa göre itiraz edilebilir.","aciklama":"5326 m.29 mercii adlandırmaz, CMK'ya yollar; CMK m.268/3-a'ya göre sulh ceza hâkimliği kararına itirazı numara olarak izleyen sulh ceza hâkimliği (kapalı durumlarda belirtilen diğer hâkimlik) inceler, istinaf mahkemesi değil. Bina üzerindeki 'İSTİNAF MAHKEMESİ' yazısı sınavda yanlış merci öğretir."},
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"KARAR VERİLİR (TARİH BİLDİRİLMEZ)","mehaz":"İtirazla ilgili karar, dosya üzerinden inceleme yapılarak verilir.","aciklama":"Kanun yalnız dosya üzerinden inceleme der; 'tarih bildirilmez' ve 'Duruşma tarihi verilmez' ifadeleri mehazda yok (mantıken duruşma olmadığı için çıkarım). Not: 'KARAR VERİLİR' ile 'TARİH BİLDİRİLMEZ' ayrı satırlarda yazılı."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İtiraz iki hafta içinde CMK'ya göre yapılır.","mehaz":"Bu itiraz, kararın tebliği tarihten itibaren en geç iki hafta içinde yapılır.","aciklama":"ÇİVİLE satırında sürenin başlangıcı (tebliğ) ve dosya üzerinden inceleme yok; 'CMK'ya göre' mercii bilgisi içermiyor."}
+]}

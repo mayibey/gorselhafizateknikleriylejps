@@ -1,0 +1,590 @@
+[
+ {
+  "gorsel": "yonyakalama/yonyakalama_ayirt_m4",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.4 — Ayırt — BİLGİ ALMA / İFADE ALMA / SORGU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Bilgi alma, ifade alma ve sorguyu üç sütunda artan hukuki ağırlıkla karşılaştırıyor; doğru ve temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_ayirt_m5",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.5 — Ayırt — YAKALAMA / GÖZALTI / MUHAFAZA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Yakalama=an, gözaltı=kanunî süre, muhafaza=teslime kadar ayrımını üç sütunda veriyor; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m10_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.10 — GÜVENLİK ARAMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Nezarethaneden önce arama, kadını kadının araması, zararlı nesnenin alınması ve eşya-para tutanağını dört panelde anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ÖZELLİKLERİ / MARKASI",
+    "aciklama": "Tutanak örneğindeki tablo yazıları çok küçük ve okunmuyor; öğretici değeri yok, yalnız süs."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m11_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.11 — NEZARETHANEDE EN ÇOK 5 KİŞİ + AYRI TUTMA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Nezarethanede en çok 5 kişi ve dört ayrı tutma kuralını (kadın-erkek, çocuk-yetişkin, aynı suç, hasım) net gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m13_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.13 — GÖZALTI 24 SAAT + SEVK YOLU 12 SAAT.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "24 saatlik gözaltı ile ayrı sayılan 12 saatlik sevk yolu süresini iki kum saatiyle ayırıyor; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m14_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.14 — SÜRE UZATMA: TOPLU SUÇTA 3 GÜN, OHAL'DE 7 GÜN.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Toplu suçta savcının günlük uzatmaları ve OHAL'de hâkimle 7 gün kuralını iki bölümde veriyor; ancak iki sayı farklı tabana bağlı.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Toplu suçta savcı üç gün, OHAL'de hâkimle yedi gün.",
+    "aciklama": "3 gün UZATMA tavanıdır (24 saate eklenir), 7 gün ise OHAL'de TOPLAM süredir (CMK 91'deki 4 gün 7'ye çıkar). Aynı cümlede karşılaştırılınca öğrenci ikisini aynı tür sayı sanabilir; sınavda tuzak olur.",
+    "mehaz": "Gözaltı süresini her defasında bir günü geçmemek üzere, üç gün süreyle uzatılmasına yazılı olarak emir verebilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "YALNIZCA OHAL'DE AÇILIR",
+    "aciklama": "OHAL 7 günü yalnız CMK 250/1 kapsamındaki (ağır ceza görevindeki) suçlar ve OHAL bölgesinde yakalananlar için geçerli; görselde bu suç şartı yok.",
+    "mehaz": "5271 sayılı Ceza Muhakemesi Kanununun 250 nci maddesinin birinci fıkrasında yer alan suçlara bakmakla görevli olan ağır ceza mahkemelerinin görev alanına giren suçlardan; ... olağanüstü hâl ilân edilen bölgelerde yakalanan kişiler"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m15_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.15 — SERBEST KALMAK İÇİN SULH CEZA HÂKİMİNE BAŞVURMA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Savcının emrine karşı serbest kalmak için sulh ceza hâkimine dilekçeyle başvuran kişileri (kendisi, eşi, müdafi, yakın) gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "YAKIN AKRABASI",
+    "aciklama": "Kanun 'birinci veya ikinci derecede kan hısımı' diyor; 'yakın akrabası' belirsiz ve geniş. Kanunî temsilci de görselde yok.",
+    "mehaz": "yakalanan kişi, müdafi veya kanunî temsilcisi, eşi ya da birinci veya ikinci derecede kan hısımı hemen serbest bırakılmasını sağlamak için sulh ceza hâkimine başvurabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m18_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.18 — YENİDEN YAKALAMA YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Aynı nedenle tekrar yakalamanın ancak yeni ve yeterli delil artı savcı kararıyla olabileceğini kilit-anahtar metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Aynı nedenle tekrar yakalama yeni yeterli delil artı savcı kararı ister.",
+    "aciklama": "Yasak, gözaltı süresi dolduğu veya sulh ceza hâkimi kararıyla serbest bırakılmış kişiler için; bu ön koşul görselde ve ÇİVİLE'de yok.",
+    "mehaz": "Gözaltı süresinin dolması veya sulh ceza hâkiminin kararı üzerine, gözaltına alınıp da serbest bırakılan kişi hakkında yakalamaya neden olan fiille ilgili yeni ve yeterli delil elde edilmedikçe"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m19_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.19 — ÇOCUKLAR: 12 / 15 / 18 YAŞ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "12 ve 18 yaş basamaklarıyla çocukların yakalanma sınırını, kelepçe yasağını ve başsavcılığa sevki merdiven metaforuyla veriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "On iki altı suçtan yakalanamaz, on iki on sekiz kelepçesiz başsavcılığa sevk.",
+    "aciklama": "Kelepçe yasağı 12-18 ile sınırlı değil, tüm çocuklar için ve 'zorunlu hâllerde' önlem alınabilir istisnası var; ÇİVİLE yasağı yalnız 12-18'e bağlıyor ve istisnayı vermiyor.",
+    "mehaz": "Çocuklara kelepçe ve benzeri aletler takılamaz. Ancak, zorunlu hâllerde çocuğun kaçmasını, kendisinin veya başkalarının hayat veya beden bütünlükleri bakımından doğabilecek tehlikeleri önlemek için"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "12 altı: suçtan yakalanamaz",
+    "aciklama": "12 yaş altı (ve 15 altı sağır-dilsiz) 'suç nedeniyle' yakalanamaz ama kimlik ve suç tespiti amacıyla yakalanabilir, tespitten sonra serbest bırakılır ve başsavcılığa bildirilir. Görselde yalnız açık kapı var, bu ayrım ve bildirim eksik.",
+    "mehaz": "Kimlik ve suç tespiti amacı ile yakalama yapılabilir. Kimlik tespitinden hemen sonra serbest bırakılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m20_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.20 — MÜDAFİ: EN ÇOK 3 • 18 YAŞ VE 5 YIL EŞİĞİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İfadede en çok 3 müdafi, 18 yaş altı/engelli ve üst sınırı en az 5 yıl olan suçta talep aranmadan müdafi görevlendirilmesini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "18 YAŞ ALTI / ENGELLİ",
+    "aciklama": "Kanun 'engelli' demiyor: sağır veya dilsiz veya kendisini savunamayacak derecede malûl olanlar ve müdafii bulunmayanlar. 'Engelli' fazla geniş, yanlış genelleme; ÇİVİLE'de de sağır-dilsiz-malûl yok.",
+    "mehaz": "Şüpheli veya sanık onsekiz yaşını doldurmamış ya da sağır veya dilsiz veya kendisini savunamayacak derecede malûl olur ve bir müdafiî de bulunmazsa talebi aranmaksızın bir müdafi görevlendirilir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TALEP ARANMAZ",
+    "aciklama": "'Talep aranmaz' neyin talebi olduğunu söylemiyor; doğrusu talep aranmaksızın baro tarafından müdafi GÖREVLENDİRİLİR. Kısa ÇİVİLE bunu da vermiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m22_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.22 — MÜDAFİİN SORUŞTURMA EVRAKINI İNCELEMESİ.",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Müdafiin soruşturmada dosyayı incelemesini, iddianameden sonra belge ve delillere erişimini ve vekilin de yararlanmasını iki kapıyla gösteriyor; delil-belge ayrımı yanlış.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Müdafi soruşturmada dosyayı inceler, iddianameden sonra tüm belge ve delilleri alır.",
+    "aciklama": "İddianameden sonra müdafi delilleri yalnız İNCELEYEBİLİR; harçsız ÖRNEK alabildiği şey tutanak ve belgelerdir. 'Delilleri alır' ve sahnedeki 'tüm belge + delil HARÇSIZ' etiketi yanlış öğretir.",
+    "mehaz": "Müdafi, Cumhuriyet başsavcılığınca iddianamenin mahkemeye verildiği tarihten itibaren dosya içeriğini ve muhafaza altına alınmış delilleri inceleyebilir; bütün tutanak ve belgelerin örneklerini harçsız olarak alabilir."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "yazılı emir ARANMAZ",
+    "aciklama": "Mehaz metni hâlâ 'Kollukta bulunan soruşturma dosyası için yetkili Cumhuriyet savcısının yazılı emri gerekir' diyor; bu ibare Danıştay kararıyla iptal edilmiş (dipnot). Görsel iptali yansıtıyor ama metinle çelişir görünür; doğrulanamadı.",
+    "mehaz": "Kollukta bulunan soruşturma dosyası için yetkili Cumhuriyet savcısının yazılı emri gerekir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m23_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.23 — İFADE ALMANIN ESASLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kimlik saptama, suçun anlatılması + susma hakkı, müdafinin cevap verememesi ve EK-D tutanağını dört adımda gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İfadede kimlik, suç, susma ve müdafi bildirilir, müdafi cevap veremez.",
+    "aciklama": "'Müdafi bildirilir' kesik: bildirilen şey müdafi SEÇME hakkı ve onun hukukî yardımıdır; ayrıca tutanağın okunup imzalanması ve yakına bildirme eksik.",
+    "mehaz": "Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiîn ifade sırasında hazır bulunabileceği kendisine bildirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m24_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.24 — İFADEDE YASAK YÖNTEMLER.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yasak yöntemleri, özgür irade şartını, rızayla bile geçersiz sayılmayı ve ikinci ifadenin savcıya ait olmasını sahnede topluyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Özgür irade yoksa rıza delil değil, aynı olayda ikinci ifadeyi savcı alır.",
+    "aciklama": "Hiç kimsenin kendisini veya yakınlarını suçlayan beyana zorlanamayacağı (son fıkra) görselde yok.",
+    "mehaz": "Hiç kimse, kendisini veya kanunda gösterilen yakınlarını suçlayan bir beyanda bulunmaya veya bu yolda delil göstermeye zorlanamaz."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SAVCI MÜHRÜ",
+    "aciklama": "Kanunda 'savcı mührü/kolluk mührü' diye bir kavram yok; yalnız metafor ama kurum işareti gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m25_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.25 — NEZARETHANE ÖLÇÜLERİ 7M² / 2,5M / 2M.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Nezarethane ölçülerini (7 m², 2,5 m yükseklik, 2 m duvar arası, doğal ışık+hava) odanın içinde ölçü okuyla gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "7 m² ALAN",
+    "aciklama": "Kanun 'en az 7 metrekare' ve 'duvarlar arasında en az 2 metre' diyor; kutu etiketlerinde 'en az' yok (yalnız ÇİVİLE'de var).",
+    "mehaz": "Nezarethaneler en az 7 metrekare genişliğinde, 2,5 metre yüksekliğinde ve duvarlar arasında en az 2 metre mesafe olacak şekilde düzenlenir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "10",
+    "aciklama": "Sol cetvel 0-10 gösterirken 2,5 m oku neredeyse tüm cetveli kaplıyor; ölçekle çelişen süs rakamları kafa karıştırır."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m26_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.26 — NEZARETHANE VE İFADE ODASI DENETİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Kolluğun iç denetimi, başsavcı/savcının dış denetimi ve sonucun EK-B deftere yazılması iki halka metaforuyla anlatılıyor; yazı yerleşimi karışık.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "DIŞ HALKA: nezarethaneleri, ifade odalarını,",
+    "aciklama": "Dış halkanın metni eğri bantta kopuk parçalara bölünmüş ve mührün iki yanına dağılmış (nezarethaneleri, ifade odalarını,... BAŞSAVCI / SAVCI gözaltındakilerin durumunu...); cümle akışı okunmuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m27_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.27 — SORUŞTURMANIN GİZLİLİĞİ VE MASUMİYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Masumiyet karinesi, gizli soruşturma, teşhir/görüntü yasağı ve evrakın yayımlanamaması basın baskısı sahnesiyle net anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m28_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.28 — YER GÖSTERME YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Açıklama yapan şüpheliye yer göstermeyi kural olarak savcının, yalnız CMK 250/1 suçlarında adlî kolluk âmirinin yaptırabileceğini gösteriyor; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m4_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.4 — TANIMLAR: YAKALAMA / GÖZALTI / MUHAFAZA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Üç kapıda yakalama=an, gözaltı=kanunî süre, muhafaza=teslime kadar tanımlarını veriyor; sıralama anlatımı yanıltıcı.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Önce yakalama an, sonra gözaltı kanunî süre, muhafaza teslime kadar.",
+    "aciklama": "Üç kapı ve 'önce... sonra' ardışık hat gibi okunuyor; oysa yakalamadan sonra ya gözaltı ya muhafaza gelir, muhafaza gözaltının devamı değil (kurum teslimine kadar ayrı bir kısıtlama).",
+    "mehaz": "Muhafaza altına alma: Kanunun yetki verdiği hâllerde yetkili merci önüne çıkarılması gereken kişilerin ilgili kurumlar veya kişilerce teslim alınana kadar"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m4_2",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.4 — Kavram — ŞÜPHELİ <-> SANIK  ·  SUÇÜSTÜ  ·  TOPLU SUÇ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Soruşturma-şüpheli, kovuşturma-sanık eşleşmesini ve toplu suçu (3+) gösteriyor; suçüstü tanımı çok kısaltılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SUÇÜSTÜ = taze delil",
+    "aciklama": "Suçüstü 'taze delil' değil: işlenmekte olan suç, henüz işlenmiş fiil, takip edilerek yakalama ve fiilin az önce işlendiğini gösteren eşya/delille yakalanma. Başlıkta suçüstü olduğu halde ÇİVİLE'de hiç geçmiyor.",
+    "mehaz": "Suçüstü: İşlenmekte olan suçu, henüz işlenmiş olan fiil ile fiilin işlenmesinden hemen sonra kolluk, suçtan zarar gören veya başkaları tarafından takip edilerek yakalanan kişinin işlediği suçu"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TOPLU SUÇ = 3+",
+    "aciklama": "Toplu suç, 'aralarında iştirak iradesi bulunmasa da' üç veya daha fazla kişi tarafından işlenen suçtur; bu ayrıntı yok.",
+    "mehaz": "Toplu suç: Aralarında iştirak iradesi bulunmasa da üç veya daha fazla kişi tarafından işlenen suçu"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m5_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.5 — KOLLUK ACİLDE DOĞRUDAN YAKALAR.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Savcıya ulaşılamayan acil durumda ve suçüstünde kolluğun beklemeden yakalayabildiğini kapı kaçışı sahnesiyle gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savcıya ulaşılamayan acil ve suçüstü hâlde kolluk beklemeden yakalar.",
+    "aciklama": "Savcıya ulaşılamaması şartı yalnız 'gecikmesinde sakınca' hâli içindir ve 'savcıya veya derhâl âmirlerine' müracaat imkânı yokluğudur; suçüstü bu şarta bağlı değildir. 'Acil ve suçüstü' birleşik şart gibi okunuyor, âmir de yok.",
+    "mehaz": "Gecikmesinde sakınca bulunan ve Cumhuriyet savcısına veya derhâl âmirlerine müracaat imkânı olmayan hâllerde; ... ya da suçüstü hâlinde veya gecikmesinde sakınca bulunan diğer hâllerde"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m5_2",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.5 — KİMLİĞİ BELİRSİZ: EN ÇOK 24 SAAT.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kimliğini ispat edemeyen kişinin en çok 24 saat alıkonulabileceğini kum saatiyle gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "süre dolunca bırakılır",
+    "aciklama": "Kanun 'aranan kişilerden olup olmadıkları anlaşılıncaya veya gerçek kimliği ortaya çıkıncaya kadar, 24 saati geçmemek üzere' diyor: kimlik erken anlaşılırsa süre bitmeden sona erer. Görsel yalnız 'süre dolunca' diyor, erken bitiş yok; 'bırakılır' ifadesi mehazda geçmiyor.",
+    "mehaz": "aranan kişilerden olup olmadıkları anlaşılıncaya veya gerçek kimliği ortaya çıkıncaya kadar yirmidört saati geçmemek üzere, yakalama ve muhafaza altına almaya yetkilidir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m5_3",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.5 — HERKES TARAFINDAN YAKALAMA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suç işlerken rastlama veya suçüstü takipte kaçma/kimlik belirsizliği hâllerinde herkesin yakalayabileceğini ve acize karşı şikâyet aranmamasını gösteriyor; ÇİVİLE cümlesi bozuk.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Suç işlerken rastlanır veya takipte kaçma kimlik yoksa herkes yakalar.",
+    "aciklama": "'takipte kaçma kimlik yoksa' bağlaçsız, bozuk cümle; doğrusu 'kaçma ihtimali veya kimlik belirlenemiyorsa'. Sahnedeki 'VEYA' ayrımı ÇİVİLE'de kaybolmuş.",
+    "mehaz": "suçüstü bir fiilden dolayı izlenen kişinin kaçması ihtimalinin bulunması veya hemen kimliğini belirleme imkânının bulunmaması."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "acize karşı şikâyet aranmaz",
+    "aciklama": "Şikâyet aranmama yalnız 'suçüstü hâllerinde' ve kendini idareden aciz bulunanlara karşı geçerli; 'suçüstü' kaydı yok.",
+    "mehaz": "kendilerini idareden aciz bulunanlara karşı işlenen suçüstü hâllerinde kişinin yakalanması şikâyete bağlı değildir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m5_4",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.5 — KOLLUĞUN YAKALAMA YETKİSİ (DİĞER HÂLLER)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Kolluğun yakalama yetkisinin diğer hâllerini 8 kapıda ve ÇİVİLE'de sayıyor; kelimeler belirsiz, bazı hâller eksik.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "direnen • emirli",
+    "aciklama": "'emirli' / 'emirliyi' anlamsız bir kelime: kastedilen 'emre itaatsizlik eden' mi yoksa 'hakkında yakalama emri/kararı olan' mı belli değil; ÇİVİLE'de de 'emirliyi' geçiyor, öğrenciyi yanıltır.",
+    "mehaz": "Kolluk kuvvetinin kanun ve usul dairesinde verdiği emre itaatsizlik edenleri ve aldığı tedbirlere uymayanları,"
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Kolluk; direneni, emirliyi, uyuşturucu ve sarhoşu, tehlikeliyi ve kaçağı yakalar.",
+    "aciklama": "'kaçağı' kanunda yok; muhtemelen usulsüz giren yabancı kastedilmiş ama o hâl 'kaçak' değil. Huzur bozan/kavga eden ve çocuk kararı ÇİVİLE'de yok; 9 hâl 8 kapıya sığdırılmış.",
+    "mehaz": "Usulüne aykırı şekilde ülkeye girmek isteyen veya giren veya hakkında sınır dışı etme veya geri verme kararı alınan kişileri,"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m6_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.6 — YAKALAMA İŞLEMİ VE HAKLARIN BİLDİRİMİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kaba üst arama, hakların (susma, müdafi, itiraz) EK-A ile yazılı ve derhâl bildirilmesi, tutanak ve savcıya bildirim dört panelde anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SAVCI MÜHRÜ",
+    "aciklama": "Kanunda 'savcı mührü' diye bir kavram yok; yalnız metafor ama kurum işareti gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m7_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.7 — KELEPÇE NE ZAMAN TAKILIR (İSTİSNA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kelepçenin yalnız kaçma veya tehlike belirtisi varsa takılabileceğini kilitli kapı metaforuyla veriyor; doğru ama ikon etiketleri sahne betimi.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KAÇIŞ OKU",
+    "aciklama": "'KAÇIŞ OKU' ve 'TEHLİKE ÜÇGENİ' çizim betimi gibi, hukuki içerik taşımıyor; yerine 'kaçma belirtisi' / 'tehlike belirtisi' yazılmalıydı (alt kutularda zaten var, tekrar)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m8_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · M.8 — YAKINLARA HABER VERME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yakalama-gözaltı-uzatmada savcı emriyle bir yakına haber, yabancıda konsolosluk ve muhafazada derhâl bildirimi üç telefon hattıyla gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_m9_1",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ M.9 — HEKİM RAPORU 3 NÜSHA + GÖTÜREN≠İFADE ALAN.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hekim raporunun 3 nüshası ve dağılımı, götüren ile ifade alanın farklı olması ve işkence/eziyet bulgusunun savcıya bildirilmesi dört panelde veriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonyakalama/yonyakalama_ozet_ozet",
+  "baslik": "YAKALAMA, GÖZALTINA ALMA VE İFADE ALMA YÖNETMELİĞİ · ÖZET — YAKALAMA YÖNETMELİĞİ ÇEKİRDEK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Süreleri, sayıları ve makamları üç sütunlu panoda topluyor; 'en çok/en az' nitelikleri düşmüş ve ÇİVİLE içerik vermiyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "5 KİŞİ nezarethane",
+    "aciklama": "Sayıların niteliği yok: 5 kişi 'en çok' (zorunlu hâller hariç), 3 müdafi 'en çok', 7 m² 'en az'; 7 OHAL toplam süre, 3 toplu suç uzatma tavanı. Yanlış okunursa ters öğretir.",
+    "mehaz": "Nezarethanede zarurî hâller dışında beşten fazla kişi bir arada bulundurulmaz."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savcı emreder ve uzatır, hâkim bırakır, sayıları panodan çivile.",
+    "aciklama": "ÇİVİLE yarısı yönlendirme ('panodan çivile'), özet hüküm vermiyor; ayrıca uzatmayı OHAL'de hâkim de veriyor, 'hâkim bırakır' eksik genelleme."
+   }
+  ]
+ }
+]

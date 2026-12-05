@@ -1,0 +1,22 @@
+{
+ "gorsel": "trafik/trafik_m126_1",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.126 — OLAĞANÜSTÜ HAL VE SAVAŞTA KARAYOLU",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "İkiye bölünmüş sahnede solda OHAL/savaşta Genelkurmay görüşüyle yönetmelik, sağda barışta Genelkurmay isteğiyle manevra/tatbikat özel uygulaması anlatılır.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Olağanüstü hal ve savaşta karayolu kullanımı Genelkurmay görüşüyle yönetmelikte;",
+   "mehaz": "Ola�an�st� hallerde ve sava�ta karayolunun kullan�lmas�, trafi�in d�zenlenmesi ve y�netimi esaslar� Genelkurmay Ba�kanl���n�n g�r��� al�narak y�netmelikte belirtilir.",
+   "aciklama": "'Trafiğin düzenlenmesi ve yönetimi' unsuru görselde yok; yalnız 'kullanımı' deniyor. Hüküm doğru, küçük eksik."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_ayirt_m3",
+ "acildi": true,
+ "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.3 — AYIRT – ZORUNLU HÂL / OLAĞANÜSTÜ DURUM",
+ "puan": {
+  "dogruluk": 7,
+  "yazim": 10,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Dört panelde zorunlu hâli 'mevzuat böyle istiyor' (Z), olağanüstü durumu 'mecbur kaldım' (O) diye karşılaştırıyor; terazi ile ayrım sorusu soruyor.",
+ "bulgular": [
+  {
+   "tur": "uydurma",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "olağanüstü durum teknik/afet mecburiyetidir.",
+   "mehaz": "t) Zorunlu hâl: İlgili mevzuattaki özel hükümlere göre belgenin fiziksel ortamda hazırlanması gereken hâlleri,",
+   "aciklama": "Yönetmelik m.3 yalnız 'zorunlu hâl'i tanımlıyor; 'olağanüstü durum' için tanım yok. 'Teknik/afet mecburiyeti' ve 'mecbur kaldım' yorumu mehazda geçmiyor, görsel tanım uyduruyor. Zorunlu hâl tanımı ise doğru verilmiş."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Zorunlu hâl mevzuat ister;",
+   "mehaz": "Zorunlu hâllerde veya olağanüstü durumlarda resmî yazışmalar, el yazısıyla imzalanan belgelerle yapılır.",
+   "aciklama": "Ortak sonuç (iki durumda da fiziksel ortam, el yazısı imza belgesi) görselde yok; yalnızca farkı gösteriyor, 'fiziksel ortam tetiklendi' ifadesi birinci panelde var ama hükmün ne olduğu (el yazısıyla imzalı belge, en az iki nüsha) açıklanmamış. Zorunlu hâl tanımındaki 'özel hüküm / fiziksel ortamda hazırlanması gereken' öbeği çiviye eksik girmiş."
+  }
+ ]
+}

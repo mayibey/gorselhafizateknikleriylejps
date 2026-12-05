@@ -1,0 +1,159 @@
+[
+ {"gorsel":"yonisyeri/yonisyeri_m29_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.29 — İÇKİLİ YER BÖLGESİNİN TESPİTİ",
+  "puan":{"dogruluk":9,"yazim":10,"ogreticilik":9,"genel":9},
+  "ozet":"Mülki amir görüşüyle belediye sınırı içinde belediye meclisi, dışında il genel meclisi içkili yer bölgesini belirler; bölge dışında içkili yer açılamaz.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"BELEDİYE SINIRI İÇİNDE","mehaz":"belediye sınırları ve mücavir alanlar içinde belediye meclisi, bu sınırlar dışında il genel meclisi tarafından tespit edilir.","aciklama":"Belediye meclisinin yetkisi 'belediye sınırları ve mücavir alanlar' içindir; görselde mücavir alan geçmiyor (küçük eksik)."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m30_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.30 — BÖLGE OLAMAYACAK YERLER (200 M / 100 M)",
+  "puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+  "ozet":"Hükümet binası, mabet, maden, gaz tesisi, otogar yakınında, karayoluna 200 m ve okula 100 m içinde içkili yer bölgesi tespit edilemez.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"kamu-güvenlik / mabet-sanat / maden-inşaat-gaz / otogar yanında","mehaz":"c) Otogar ve otobüs terminallerinde,","aciklama":"Otogar/terminal için hüküm 'yakınında' değil 'otogar ve otobüs terminallerinde' diyor; diğer bentler (a) yakınında. ÇİVİLE'deki 'otogar yanında' ifadesi bu farkı siliyor."},
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"karayoluna 200 okula 100 metrede içkili yer bölgesi olmaz.","mehaz":"b) Konaklama yerleri hariç olmak üzere, otoyolları ve karayollarının her iki tarafında sınır çizgisine ikiyüz metreden yakın mesafe içinde,","aciklama":"200 m kuralındaki 'konaklama yerleri hariç' istisnası yok. 100 m kuralı okulun yanında ilk-orta öğretim yurtları ve anaokullarını da kapsıyor; görselde yalnız OKUL var."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m32_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.32 — KİM İZİN VERİR + KOLLUK 7 GÜN + 1 AY.",
+  "puan":{"dogruluk":8,"yazim":10,"ogreticilik":7,"genel":8},
+  "ozet":"Umuma açık eğlence yerine sınır içinde belediye, dışında il özel idaresi izin verir; kolluk görüşü 7 günde, başvuru 1 ayda sonuçlanır.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"İZİN VERİLDİ","mehaz":"İl özel idaresi ve belediyeler, umuma açık istirahat ve eğlence yeri ruhsatını vermeden önce kolluk kuvvetinin görüşünü alır.","aciklama":"'İZİN VERİLDİ' damgalı evraktan KOLLUK'a oklar gidiyor; bu sıra kolluk görüşünün izinden sonra geldiğini düşündürür. Doğrusu: kolluk görüşü izinden ÖNCE alınır."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"izni belediye sınır içi il özel idaresi dışı verir,","mehaz":"belediye sınırları ve mücavir alan sınırları içinde belediye, bu alanlar dışında il özel idaresi tarafından izin verilir.","aciklama":"ÇİVİLE cümlesi virgülsüz ve telgraf gibi; 'sınır içi belediye, dışı il özel idaresi' eşleşmesi kolay okunmuyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m32_2","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.32 — İZİNSİZ = RE'SEN MÜHÜRLE KAPATMA",
+  "puan":{"dogruluk":9,"yazim":10,"ogreticilik":9,"genel":9},
+  "ozet":"Kolluk izinsiz yeri tutanakla idareye bildirir, idare mühürle re'sen kapatır ve en geç 3 günde kolluğa bilgi verir; idare kendi tespit ederse doğrudan kapatabilir.",
+  "bulgular":[]},
+ {"gorsel":"yonisyeri/yonisyeri_m32_3","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.32 — OKUL MESAFESİ İSTİSNALARI + TAŞIMA ARAÇLARI.",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Bar/internet salonu okula kapıdan kapıya en az 100 m uzak olmalı; özel eğitim/özel kurs ve tatil istisnaları ile taşıma araçlarında liman/ilgili kurum görüşü anlatılıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Okula 100 metre, özel eğitim ve turizm tatilinde aranmaz, taşıtta liman-kurum görüşü.","mehaz":"Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde yukarıdaki işyerleri ile okullar arasında yüz metre şartı aranmaz.","aciklama":"Tatil istisnası yalnız 'turizmin yoğun olduğu yörelerdeki' okullar için; görselde 'okul tatil dönemlerinde geçerlidir' diyor, bölge şartı yok. ÇİVİLE'deki 'turizm tatilinde' ifadesi de belirsiz ve yanıltıcı: her okulun tatilinde 100 m aranmaz sanılır."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"→ 100 M ARANMAZ","mehaz":"Ancak söz konusu özel öğretim kurumlarıyla yukarıda belirtilen türdeki işyerleri aynı binada bulunamaz.","aciklama":"Aynı binada bulunamaz kuralı özel eğitim kurumları için değil, 'okullar dışındaki diğer özel öğretim kurumları' için geçerli; alt kutu iki grubu birlikte gösterdiğinden ayrım net değil."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m33_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.33 — AÇILIŞ-KAPANIŞ SAATLERİ (ENCÜMEN)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Açılış-kapanış saatini sınır içinde belediye encümeni, dışında il encümeni belirler; meclis değil.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"-9","aciklama":"Saat kadranındaki 9 ve 3 rakamlarının yanında tire benzeri bozuk çizgiler var ('-9', '3-'); dekoratif ama dizgi kusuru."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"Açılış-kapanış saatini belediye encümeni il encümeni tespit eder, meclis değil.","mehaz":"belediye sınırları içinde belediye encümeni, bu yerler dışında il encümeni tarafından tespit edilir.","aciklama":"ÇİVİLE'de 'sınır içinde / dışında' ayrımı ve virgül yok; iki encümen yan yana yazılmış gibi okunuyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m34_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.34 — MESAFE ÖLÇÜMÜ (100 M, YAYA YOLU)",
+  "puan":{"dogruluk":8,"yazim":10,"ogreticilik":9,"genel":9},
+  "ozet":"100 metre, en yakın kapıdan başlayarak kuşbakışı değil yaya yolundan gidilen en kısa mesafeyle ölçülür.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"EN YAKIN KAPI","mehaz":"bina ve tesislerin varsa bahçe kapıları, yoksa bina kapıları; kapıların birden fazla olması durumunda en yakını esas alınır.","aciklama":"Bahçe kapısı varsa bahçe kapısının esas alınması (önce bahçe, yoksa bina kapısı) görselde yok; yalnız 'en yakın kapı' deniyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m36_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.36 — 18 YAŞ ALTI + SAĞLIK RAPORU 6 AY.",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Eğlence/içki yerlerinde 18 yaş altı ve tescilli genel kadın çalıştırılamaz; çalışan beyanı idareye verilir, sağlık raporu 6 ayda bir yenilenir ve ruhsatta değil denetimde gösterilir.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"DENE","aciklama":"3. panelde denetçinin sırtındaki 'DENETİM' yazısı kare kenarında kesilmiş ('DENE')."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"18 yaş altı çalışmaz, çalışan beyanı yetkili idareye, sağlık raporu 6 ayda.","mehaz":"Sahneye münhasır olarak sanatını icra edecek sanatçılar için yukarıdaki bilgi ve belgeler istenmez.","aciklama":"Sahne sanatçısı istisnası ve 18 yaş kuralındaki 'kanuni istisnalar saklı' kaydı yok; genel kadın yasağı ÇİVİLE'de geçmiyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m38_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.38 — MÜZİK YAYINI: RUHSATA İŞLENMEZ.",
+  "puan":{"dogruluk":7,"yazim":7,"ogreticilik":8,"genel":7},
+  "ozet":"Müzik yayın izni Çevresel Gürültü Kontrol Yönetmeliğine göre alınır, ruhsata işlenmez, görevlilerce sorulunca gösterilir; izin iptalinde diğer faaliyetler sürer.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"orta","kesinlik":"kesin","alinti":"GÖREVLİ DENETİM MÜHRÜ ?","mehaz":"Ancak görevlilerce sorulduğu zaman gösterilebilecek şekilde iş yerinde bulundurulur.","aciklama":"Konuşma balonundaki 'denetim mührü' ifadesi anlamsız/uydurma; kanunda mühür yok, görevli müzik yayın izni belgesini sorar."},
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"İZİNSİZ MÜZİK YAYINI YAPILIRSA EK 3. MADDE UYGULANIR","mehaz":"Müzik yayın izni iptal edildiği halde müzik yayını yaptığı tespit edilen iş yerlerinde, ek 3 üncü maddeye göre işlem tesis edilir.","aciklama":"Mehaz ek 3. maddeye atfı yalnız 'izni iptal edilmiş halde yayın yapan' için yapıyor; görsel bunu genel 'izinsiz müzik yayını'na genişletiyor (hiç izni olmayan durum mehazda açık değil)."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m3_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.3 — DAYANAK",
+  "puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+  "ozet":"Yönetmeliğin dayanakları taş blok kulesi olarak 3572, 1593, 2559 ve 3194 ek 11 diye gösteriliyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Yönetmeliğin temeli 3572 İşyeri Açma KHK ile Hıfzıssıhha, PVSK ve İmar Kanunu.","mehaz":"...3572 sayılı İşyeri Açma ve Çalışma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanun, 12/4/2000 tarihli ve 4562 sayılı Organize Sanayi Bölgeleri Kanunu, 9/1/2002 tarihli ve 4737 sayılı Endüstri Bölgeleri Kanunu, 10/7/2004 tarihli ve 5216 sayılı Büyükşehir Belediyesi Kanunu, 22/2/2005 tarihli ve 5302 sayılı İl Özel İdaresi Kanunu, 3/7/2005 tarihli ve 5393 sayılı Belediye Kanunu","aciklama":"Dayanak listesi eksik: 1608 (486), 4562, 4737, 5216, 5302 ve 5393 sayılı kanunlar görselde yok. Özet 'dört dayanak' izlenimi veriyor; sınavda eksik liste sorulabilir."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"3572 İşyeri Açma KHK","aciklama":"3572 sayılı metin KHK'nın değiştirilerek kabulüne dair KANUN'dur; 'KHK' kısaltması yaygın ama tam doğru değil."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m43_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.43 — KİMLİK BİLDİRME + 24 SAAT",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Konaklama yerinde kimlik ve geliş-gidiş kaydı günü gününe tutulur, denetime hazır bulundurulur; çalışanın ayrılışı 24 saatte kolluğa bildirilir.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"AYRILIŞ 24 SAATTE KOLLUĞA BİLDİRİLİR","mehaz":"iş yerinde sürekli veya geçici olarak çalıştırılan kişinin ayrılışını, ... kimlik bildirme belgesi doldurmak suretiyle yirmi dört saat içerisinde bağlı bulunduğu kolluğa bildirir.","aciklama":"24 saatlik kural ÇALIŞANIN ayrılışı için. 2. panelde valizle çıkan bir müşteri/konuk çiziliyor ve etiket 'ayrılış' diyor; konak ayrılışının 24 saatte bildirildiği izlenimi doğuyor. Panel 1 ile aynı otel çerçevesinde olduğundan karışıklık büyük."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KONAKLAMA KAYIT DEFTERİ","aciklama":"Defter başlığının ilk harfi kalem ve elin altında kalmış, 'K' okunmuyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m5_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.5 — GENEL ŞARTLAR (A-B-F-G-J)",
+  "puan":{"dogruluk":7,"yazim":7,"ogreticilik":7,"genel":7},
+  "ozet":"Ruhsat başvurusunda aranan genel şartlar: iş sağlığı, kat malikleri kararı, maden/patlayıcı tüzükleri, karayolu geçiş belgesi, atık izinleri.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"KAT MALİKLERİ KARŞITLİĞI","aciklama":"2. kutunun başlığı bozuk/anlamsız: 'karşıtlığı' (zıtlık) anlamına gelir; olması gereken 'KARARI/OYU' gibi bir ifade. OCR da 'KARŞITLiĞı' okuyor."},
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"iş sağlığı, meskende oy birliği tapuda oy çokluğu, maden-karayolu-atık izni.","mehaz":"Tapuda iş yeri olarak görünen yerlerde, umuma açık istirahat ve eğlence yeri açılması durumunda yönetim planında aksine bir hüküm yoksa, kat maliklerinin oy çokluğu ile aldığı kararın bulunması.","aciklama":"Oy çokluğu şartı her 'tapuda işyeri' için değil, yalnız UMUMA AÇIK İSTİRAHAT VE EĞLENCE YERİ açılırken (ve yönetim planında aksi yoksa) aranır. 'Tapuda oy çokluğu' kısaltması genel kural gibi öğretiyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m5_2","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.5 — İÇKİ-OKUL UZAKLIK + LPG KAMERA 30 GÜN",
+  "puan":{"dogruluk":7,"yazim":8,"ogreticilik":7,"genel":7},
+  "ozet":"İçkili yer/internet salonu okul, yurt ve mabetten öngörülen uzaklıkta olmalı; LPG tüp satış yerlerinde kamera kaydı 30 gün saklanır ve yalnız yetkili makama verilir.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"MABET: sayısal mesafe verilmez, YAKININDA olamaz (m.30/a)","mehaz":"(a) bendinde belirtilen yerler için mahallî şartlar dikkate alınarak belediye sınırları ve mücavir alanlar içinde belediye meclisi, bu sınırlar dışında il genel meclisi tarafından belirli bir mesafe, tayin ve tespit edilir.","aciklama":"m.30'da mabet için meclis tarafından 'belirli bir mesafe tayin ve tespit edilir' deniyor; 'sayısal mesafe verilmez' kesin ifadesi yanıltıcı (yönetmelik sayı vermez, ama mesafe belirlenir). Ayrıca m.30/a içkili yer BÖLGESİ tespitiyle ilgili, işyeri açma mesafesi m.5/ı ile."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"okul-yurt'tan","aciklama":"ÇİVİLE'de 'okul-yurttan' kelimesinde apostrof/harf bozulması var (OCR 'yurtttan' okuyor)."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İçki-internet salonu okul-yurt'tan öngörülen uzaklıkta (örnek 100 metre),","mehaz":"okul, yurt, mabet bina ve tesislerine mevzuatın öngördüğü uzaklıkta bulunması","aciklama":"Meyhane, bar, kahvehane, kıraathane, elektronik oyun merkezi de bu gruba giriyor; görselde yalnız 'içki-internet salonu' var. Ayrıca '200 M karayolu' için konaklama istisnası yazılmamış."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m5_3","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.5 — ÖZEL YAPI VE KRİTİK TESİSLER (C-N-O)",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Özel yapı gerektiren yerler yapı kullanma izni ister; yanıcı sıvı depoları kayıtlı hacim/kategoriyle sınırlıdır ve tadilat ruhsata işlenmeden faaliyete geçilmez; LPG tüp yerlerinde kamera 30 gün saklanır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"özel yapı → YAPI KULLANMA İZNİ","mehaz":"Özel yapı şeklini gerektiren sinema, tiyatro, düğün salonu, otel, hamam, sauna; ekmek fırını ile akaryakıt, sıvılaştırılmış petrol gazı, sıvılaştırılmış doğal gaz ve sıkıştırılmış doğal gaz istasyonu için yapı kullanma izin belgesinin alınmış olması","aciklama":"Tiyatro ve düğün salonu görselde yok; CNG/LNG ayrımı da 'doğalgaz' olarak sadeleşmiş. 'KRİTİK ÖZEL' rozeti kanunda olmayan bir etiket."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m5_4","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.5 — UMUMA AÇIK YERLER (D-E-H-I-M)",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Umuma açık eğlence yerlerinde kolluk görüşü, tehlikeli maddeye uzaklık, itfaiye raporu ve okul/yurt/mabet uzaklığı ile ekmek fırını ayrık nizam şartı aranır; bunlar ruhsattan önce yerinde kontrol edilir.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Umuma açıkta kolluk görüşü, tehlikeli maddeye uzaklık, itfaiye raporu, fırın ayrık nizam.","mehaz":"m) Ekmek fırınlarının bu amaca tahsisli ayrık nizamda müstakil binalarda açılmış olması","aciklama":"Ekmek fırını şartı (m bendi) umuma açık istirahat ve eğlence yeri şartı değildir; tüm ekmek fırınlarına uygulanır. ÇİVİLE ve merkezdeki başlık altında fırın 'umuma açık yerler' grubunda gösterilerek karıştırılıyor. Okul/yurt/mabet uzaklığı (ı bendi) de tüm umuma açık yerleri değil bar, internet salonu vb. yerleri kapsar."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KOLLUK MÜHRÜ","mehaz":"Umuma açık istirahat ve eğlence yerlerinde genel asayiş ve güvenlik yönünden yetkili kolluk kuvvetinin görüşünün alınmış olması","aciklama":"Kolluk görüşü bir 'mühür' değildir; mühür imgesi mehazda olmayan bir kavram."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"DİĞER İŞYERLERİNDE SADECE YANGIN ÖNLEMLERİ KONTROL EDİLİR.","mehaz":"iş hanı, çarşı ve benzeri işyerlerinde ... itfaiye raporu bu binaların yönetimi tarafından alınır","aciklama":"İş hanı/çarşıda raporun bina yönetimince alındığı ve münferit rapor aranmadığı bilgisi eksik."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m6_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.6 — RUHSATSIZ AÇMA = KAPATMA",
+  "puan":{"dogruluk":9,"yazim":10,"ogreticilik":9,"genel":9},
+  "ozet":"Ruhsatsız işyeri kapatılır; başka izin veya tescil ruhsat yerine geçmez; ruhsatı yetkili idarenin en üst amiri imzalar, meclis/encümen kararı aranmaz.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"ruhsatı EN ÜST AMİR imzalar","mehaz":"İşyeri ruhsatları yetkili idarelerin en üst amiri veya görevlendireceği yetkili tarafından bu Yönetmelikte öngörülen sürede imzalanır","aciklama":"'veya görevlendireceği yetkili' kaydı ve 'öngörülen sürede' imza şartı yok."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m7_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.7 — KOLLUĞA 7 GÜN İÇİNDE ÖRNEK",
+  "puan":{"dogruluk":9,"yazim":10,"ogreticilik":8,"genel":9},
+  "ozet":"Verilen ruhsat örnekleri aylık olarak sigorta il müdürlüğüne ve ilgiliyse ticaret/esnaf siciline, umuma açık eğlence yeri ruhsatının örneği en geç 7 günde kolluğa gönderilir.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KOLLUK MÜHRÜ","aciklama":"Mehazda 'kolluk mührü' diye bir kavram yok; yalnız ruhsat örneği kolluğa gönderilir. Süs nesnesi ama yanlış kavram öğretebilir."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"SIRADANLAR","mehaz":"ruhsatlarının örnekleri aylık olarak sigorta il müdürlüğüne ve ilgili ise ticaret siciline veya esnaf siciline gönderilir.","aciklama":"'Sıradanlar' kanun terimi değil; 'diğer işyerleri' demek daha doğru ve anlaşılırdır."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_m8_1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • M.8 — YENİLEME/İNTİBAK: 3 AY / 6 AY / 15 GÜN.",
+  "puan":{"dogruluk":9,"yazim":8,"ogreticilik":7,"genel":8},
+  "ozet":"Yenileme/intibak başvurusu 3 ay (mirasçıda 6 ay), süre kaçırıldığı tespit edilirse 15 gün ek süre verilir, sonunda ruhsat iptal edilir.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İŞYERİ ÇALIŞMA RUHSATI","aciklama":"Ruhsat belgesindeki başlıkta 'AÇMA VE' kelimeleri yok; doğrusu 'İŞYERİ AÇMA VE ÇALIŞMA RUHSATI'."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"Yenileme-intibak 3 ay, mirasçı 6 ay, gecikme tespitinde 15 gün ek, sonunda iptal.","mehaz":"Ruhsatın yenilenmesi veya intibakı gereken hallerde yetkili idareye en geç üç ay içinde müracaat edilmesi zorunludur. Bu süre mirasçılar için altı ay olarak uygulanır.","aciklama":"3 AY - 6 AY - 15 GÜN merdiveni ardışık süreler gibi görünüyor; oysa 6 ay mirasçıya özel alternatif süredir. 15 gün ise sürenin kaçırıldığının tespit tarihinden başlar."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_ozet_ozetx1","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • ÖZET — RUHSAT BİR BAKIŞTA",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":6,"genel":7},
+  "ozet":"Ruhsat akış panosu: ruhsatsız kapatma, izin makamı, bölge meclis/saat encümen, imza yetkisi ile süreler ve mesafeler tek panoda.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Ruhsatsız kapatılır, izin belediye il özel idaresi, bölge meclis saat encümen.","mehaz":"Yetkili idarelerden usulüne uygun olarak işyeri açma ve çalışma ruhsatı alınmadan işyeri açılamaz ve çalıştırılamaz.","aciklama":"Özet panosunun ÇİVİLE cümlesi yalnız üst sırayı kapsıyor; süreler (7 gün, 1 ay, 3 ay, 6 ay, 15 gün, 24 saat, 30 gün) ve mesafeler ÇİVİLE'de yok. Alttaki 'okul 100 / karayolu 200' satırı da süreleri taşımıyor."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"KOLLUK","aciklama":"Numaralandırma tutarsız: üst sırada 1-4, orta sırada 1-8, alt sırada 7-9; aynı sayılar tekrar ediyor, panodaki sıra/öncelik karışık okunuyor. 7 gün 'kolluk' etiketi hem kolluk görüşü hem ruhsat örneği için geçerli, hangisi olduğu belirsiz."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"50 60 60 70 80 90 99 100","aciklama":"Mezura üzerindeki rakamlar tekrar ediyor/bozuk ('60 60', '99', 'ISO 160' benzeri); dekoratif ama dizgi kusuru. OCR da 'ISO 160', '130 200' gibi bozuk okuyor."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_ozet_ozetx2","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • ÖZET — RUHSAT BİR BAKIŞTA",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Üç şeritte kapatma-yetki, süreler ve mesafe/koruma özetleniyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Ruhsatsız kapatılır, izin belediye il özel idaresi, bölge meclis saat encümen.","mehaz":"İşyeri ruhsatları yetkili idarelerin en üst amiri veya görevlendireceği yetkili tarafından bu Yönetmelikte öngörülen sürede imzalanır","aciklama":"ÇİVİLE yalnız ŞERİT 1'i özetliyor; ŞERİT 2 (süreler) ve ŞERİT 3 (mesafeler) ÇİVİLE'de yok. Ruhsat imzası da cümlede geçmiyor."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"kolluk görüşü 7 GÜN","aciklama":"Numaralar bozuk: şerit 2'de 5, 6, (numarasız sağlık), 9, 10; şerit 3'te 7, 8. Sıra atlanıyor; sağlık kutusunda numara yok."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_ozet_ozmakamxayirt","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • AYIRT — MAKAM — YETKİLİ MAKAM",
+  "puan":{"dogruluk":9,"yazim":10,"ogreticilik":9,"genel":9},
+  "ozet":"Tablo: izin belediye/il özel idaresi, içkili yer bölgesi belediye meclisi/il genel meclisi (mülki amir görüşüyle), açılış-kapanış saati belediye/il encümeni, ruhsat imzası en üst amir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"izin: belediye / il özel idaresi","mehaz":"belediye sınırları ve mücavir alan sınırları içinde belediye, bu alanlar dışında il özel idaresi tarafından izin verilir.","aciklama":"Tablo başlığı 'SINIR + MÜCAVİR İÇİ' ve 'SINIR DIŞI' doğru; ancak bu ayrım yalnız umuma açık eğlence yeri izni için, genel ruhsat için başka yetkili idareler (OSB vb.) olabilir. Küçük kapsam notu eksik."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_ozet_ozmesafexayirt","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • AYIRT — MESAFE — MESAFELER",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Okul-yurt-anaokulu için 100 m (kapıdan kapıya, yaya yolundan en yakın kapı), karayolu için 200 m (konaklama hariç).",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"okul-yurt-anaokulu: kapıdan kapıya, en yakın kapı","mehaz":"yükseköğretim hariç öğrenci yurtları ile anaokullarından, kapıdan kapıya en az yüz metre uzaklıkta bulunması zorunludur.","aciklama":"Yurt için 'yükseköğretim hariç' (m.32) ve m.30'da 'ilk ve orta öğretim yurtları' kaydı yok. 200 m kuralı da işyeri değil içkili yer BÖLGESİ tespitine ilişkindir; ÇİVİLE 'karayoluna 200 metre' diyerek bunu işyeri mesafesi gibi sunuyor."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"98","aciklama":"Mezuradaki rakamlar bozuk/ters ('98 99 96 95 90' gibi karışık, 200 m mezurada '156/175' sırası bozuk); dekoratif ama dizgi kusuru."}
+  ]},
+ {"gorsel":"yonisyeri/yonisyeri_ozet_surexayirt","baslik":"İŞYERİ AÇMA VE ÇALIŞMA RUHSATLARINA İLİŞKİN YÖNETMELİK • AYIRT — SÜRELER — SÜRELER",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Sütunlar halinde 24 saat bildirim, 3 gün bilgi, 7 gün kolluk, 15 gün ek süre, 1 ay başvuru, 3 ay yenileme, 6 ay mirasçı ve 30 gün kamera süreleri sıralanıyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"MİRASÇI 6 AY SAĞLIK","mehaz":"Bu süre mirasçılar için altı ay olarak uygulanır. / bu kişiler çalıştığı sürece altı ayda bir yenilenerek","aciklama":"6 AY sütunu hem 'MİRASÇI' hem alt etiketle 'SAĞLIK' taşıyor ve üstünde sağlık raporu kartı duruyor; iki ayrı 6 aylık süre (mirasçı ve sağlık raporu) tek sütunda birleşmiş, ayırt etme kartında can sıkıcı karışıklık."},
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"24 saat bildirim, 7 gün kolluk, 1 ay başvuru, 3 ay yenileme, 6 ay mirasçı.","mehaz":"Ruhsatın yenilenmesi veya intibakı gereken hallerde yetkili idareye en geç üç ay içinde müracaat edilmesi zorunludur.","aciklama":"ÇİVİLE 3 gün, 15 gün ek süre, 30 gün kamera ve sağlık raporu 6 ay sürelerini içermiyor; 'bildirim/bilgi/kolluk' kime neyin süresi olduğu da belirsiz."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"3 ay / 6 ay / 30 gün","aciklama":"Alt şeritteki üçlü etiket neyin süresi olduğunu söylemiyor; ayrıca kameradaki '128GB' yazısı alakasız."}
+  ]}
+]

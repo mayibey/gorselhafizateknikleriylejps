@@ -1,0 +1,30 @@
+{
+ "gorsel": "trafik/trafik_m12_2",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.12 — İL/İLÇE TRAFİK KOMİSYONU ÜYELERİ VE GÖREVLERİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Yuvarlak masada başkan koltukları (vali/kaymakam), 6 sabit üyenin koltukları ve üniversite-vakıf-dernek koltukları ile görev panosu (tedbir, güzergâh, otopark) verilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Komisyona ilde VALİ, ilçede KAYMAKAM başkanlık eder; sabit üyeler belediye-emniyet-jandarma-milli eğitim-karayolları-şoförler odası, üniversite-vakıf-dernek en çok üç.",
+   "mehaz": "Kurulu�lar� bulunan yerler hari�, �l�e Trafik Komisyonlar�na karayollar� temsilcisinin kat�lmas� zorunlu de�ildir.",
+   "aciklama": "'6 sabit üye' ilçede karayolları için her zaman geçerli değil (karayolları kuruluşu yoksa zorunlu değil). Vali 'veya yardımcısı' ibaresi de yok. Küçük eksik; hüküm özünde doğru."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "6 sabit üye",
+   "mehaz": "",
+   "aciklama": "Masanın sağında isimsiz boş koltuk var; 6 sabit üye ve 3 üye koltukları sayılınca sahnede etiketsiz fazla koltuk kafa karıştırabilir."
+  }
+ ]
+}

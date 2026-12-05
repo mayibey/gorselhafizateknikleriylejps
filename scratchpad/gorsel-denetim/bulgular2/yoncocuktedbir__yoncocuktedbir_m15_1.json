@@ -1,0 +1,8 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_m15_1","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.15 — BARINMA TEDBİRİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Kolluk, anne ve çocuğu 'GÜVENLİ BARINMA EVİ' kapısına getiriyor; kimlik/adres gizli mührü, 'önce sağlık kontrolü sonra teslim (f.3)' tabelası ve ASP, MEB, yerel yönetim rozetleri sahneyi tamamlıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"barınacak yeri olmayana çatı","mehaz":"Barınma tedbiri, yaşamını devam ettirmek için yeterli ve sağlıklı bir barınma yeri olmayan çocuklu kimselere veya hayatı tehlikede olan hamile kadınlar ile bunların çocuklarına uygun barınma yeri sağlamaya yönelik tedbirlerdir.","aciklama":"Kapsam fazla genel: tedbir her barınaksıza değil, 'çocuklu kimselere' ve 'hayatı tehlikede olan hamile kadınlar ile çocuklarına' yöneliktir. Bu hedef grup (çocuklu kimse / hamile kadın) ÇİVİLE satırında da yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"KİMLİK/ ADRES GİZLİ","mehaz":"Barınma tedbiri uygulanan kimselerin, talepleri hâlinde kimlikleri ve adresleri gizli tutulur.","aciklama":"Mühür koşulsuz gizlilik gibi duruyor; 'talep hâlinde' şartı yalnız ÇİVİLE satırındaki 'istenirse' ile veriliyor."}
+]}

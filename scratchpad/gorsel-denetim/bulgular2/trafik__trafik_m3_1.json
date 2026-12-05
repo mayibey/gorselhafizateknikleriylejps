@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m3_1", "acildi": true, "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.3 – AYIRT – GEÇİŞ HAKKI ≠ GEÇİŞ ÜSTÜNLÜĞÜ",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 6, "genel": 7},
+ "ozet": "Sol tarafta sıradan kapıya giren yayalarla geçiş hakkı, sağ tarafta yasak levhalı kapıdan geçen ışıklı araçla geçiş üstünlüğü ayırt ediliyor; üstünlüğün şartı eksik ve sahne ters izlenim bırakıyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "yuksek", "kesinlik": "kesin",
+   "alinti": "= görevde yasak üstü",
+   "mehaz": "Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.",
+   "aciklama": "Tanımın temel şartı olan 'can ve mal güvenliğini tehlikeye sokmamak' hiç yok; 'yasak üstü' ve 'yasakların üstüne çıkmaktır' sınırsız yetki gibi öğretir. Ayrıca yalnızca 'belirli araç sürücüleri' için geçerlidir."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "= sırada öncelik",
+   "mehaz": "Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır.",
+   "aciklama": "Geçiş hakkı yolu kullanırken yaya ve sürücülerin birbirine göre sahip olduğu öncelik hakkıdır; 'sırada' kuyruk mecazı bunu 'sıra bekleme' gibi gösteriyor ve yolda kullanım bağlamı yok."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "GİRİLMEZ",
+   "mehaz": "",
+   "aciklama": "Sağ sahnede araç, zincirli 'GİRİLMEZ / YASAK' levhalarının önünden geçiyor; hangi yasak olduğu belli değil ve araç hakkında 'kısıtlama/yasağa bağlı olmama' yerine 'her şeyi çiğneme' izlenimi doğuruyor. 'mavi siren' etiketi kanunda yok (Madde 71 ışık/ses işareti)."}
+ ]}

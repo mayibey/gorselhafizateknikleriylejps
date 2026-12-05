@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m170_1","acildi":true,
+"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.170-174 — SORUŞTURMA SONU: İDDİANAME VE KYOK.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":7.5},
+"ozet":"Yeterli şüphe terazisinden iki yol ayrılıyor: şüphe varsa iddianame ve mahkeme kapısı, yoksa KYOK damgası ve 2 hafta içinde sulh ceza hâkimliğine itiraz.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"KYOK’a 2 HAFTA sulh ceza hâkimliğine itiraz","mehaz":"Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren iki hafta içinde ... sulh ceza hâkimliğine itiraz edebilir.","aciklama":"İtiraz edebilecek kişi (suçtan zarar gören) ve sürenin başlangıcı (tebliğ tarihi) yazılı değil; itiraz dilekçesini tutan kişi kimliksiz bir adam. Öğrenen 'şüpheli de itiraz eder' sanabilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"M.170-174","mehaz":"Mahkeme tarafından, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş gün içinde ... eksik veya hatalı noktalar belirtilmek suretiyle; a) 170 inci maddeye aykırı olarak düzenlenen ... iddianamenin iadesine karar verilir.","aciklama":"Başlık m.174'ü (iddianamenin iadesi, 15 gün) kapsıyor ama görselde hiç yok. Ayrıca KYOK'un ikinci şartı 'kovuşturma olanağının bulunmaması' ve KYOK sonrası aynı fiilden dava açma sınırı (m.172/2) anlatılmıyor."}
+]}

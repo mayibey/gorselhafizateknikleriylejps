@@ -1,0 +1,9 @@
+{"gorsel":"jandteskyon/jandteskyon_m76_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.76 — STRATEJİK HEDEF PLANI",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":8,"genel":7},
+"ozet":"Hedef tahtası metaforuyla 5 yıllık stratejik hedef planını, Bakan onayını ve en az 2 yılda bir gözden geçirmeyi gösterir; altta planın kopyalarının dağıtımı ve bir dizi içerik başlığı eklenmiş.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"PLANIN KOPYALARI GÖNDERİLİR","mehaz":"Jandarma Genel Komutanlığı stratejik hedef planı Bakan onayı ile yürürlüğe konulur. Bu plan en az iki yılda bir gözden geçirilir.","aciklama":"Madde 76'da planın mülki amirliklere, kolluk birimlerine ve ilgili kurumlara kopyalarının gönderileceğine dair hüküm yok (kopya gönderme m.75'teki asayiş planlarına ait). Aynı şekilde 'VİZYON, PERFORMANS, RİSK YÖNETİMİ, KATILIM, SÜRDÜRÜLEBİLİRLİK' başlıkları maddede doğrulanamadı; öğrenciye yanlış dağıtım hükmü öğretebilir."},
+{"tur":"yazim","agirlik":"orta","kesinlik":"şüpheli","alinti":"en az 2 yılda bir gözden geçiriiir.","mehaz":"","aciklama":"ÇİVİLE satırının son kelimesi 'geçiriiir' gibi bozuk dizilmiş görünüyor (doğrusu 'geçirilir'); OCR 'geçirilir' okuyor, bu yüzden kesin değil."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"STRATEJİK HEDEF PLANI","mehaz":"personel, araç, gereç, mühimmat, taşınır ve taşınmazları ile hizmetlerinin ve görevlerinin geliştirilmesi ve ihtiyaçlarının önceden tespiti ve hedeflerinin belirlenmesi için hazırlanan","aciklama":"Planın amacı (personel, araç, gereç, mühimmat vb. ihtiyaçların önceden tespiti) görselde yok."}
+]}

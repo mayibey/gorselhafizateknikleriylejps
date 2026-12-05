@@ -1,0 +1,17 @@
+{"gorsel": "brtck/brtck_m156_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.156 — BEDELSİZ SENEDİ KULLANMA",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+ "ozet": "Borcu ödenmiş, damgalı senedi karşısındakine uzatan alacaklı sahnesiyle bedelsiz senedi kullanmayı, 6 ay-2 yıl cezayı ve şikâyete bağlılığı anlatıyor; altta yağma/hırsızlık/güveni kötüye kullanma ayrımı var.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "ÖDENDİ = BEDELSİZ",
+   "mehaz": "Bedelsiz kalmış bir senedi kullanan kimseye, şikayet üzerine, altı aydan iki yıla kadar hapis ve adli para cezası verilir.",
+   "aciklama": "Kanun 'bedelsiz kalmış' senet diyor; ödeme bedelsiz kalmanın yalnız bir sebebi. 'Ödendi = bedelsiz' eşitliği alanı daraltıyor (ödemesiz ama borç sebebi ortadan kalkmış senet de olabilir). Ödenmiş senet örneği doğru, ama eşitlik yanıltıcı."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Ödenmiş (bedelsiz) senedi tekrar kullanmak suçtur; 6 ay-2 yıl.",
+   "mehaz": "altı aydan iki yıla kadar hapis ve adli para cezası verilir.",
+   "aciklama": "Hapisle birlikte adli para cezası verildiği görselde yok; ceza yalnız '6 AY-2 YIL' olarak veriliyor."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "RIZAYLA ALINAN EMANETE AMACA AYKIRI TASARRUF",
+   "mehaz": "",
+   "aciklama": "Alt şeritte oklar sağdan sola gidiyor (güveni kötüye kullanma -> hırsızlık -> yağma); okuma yönü belirsiz. Ayrıca madde 156 ile bu üç suç arasındaki ilgi görselde açıklanmıyor, madde 155 görselinin kopyası gibi duruyor."}
+ ]}

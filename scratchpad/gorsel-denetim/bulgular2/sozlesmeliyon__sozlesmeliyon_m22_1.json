@@ -1,0 +1,10 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_m22_1","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.22 SAĞLIK İŞLEMLERİ (211; AYRILANA SÜRELİ ÜCRETSİZ)",
+"puan":{"dogruluk":8,"yazim":7,"ogreticilik":7,"genel":7},
+"ozet":"211 sayılı Kanun şemsiyesi altında görevdeyken muvazzaf gibi sağlık, ayrılınca idare yenilemezse 10 yıl, kendi isteğiyle yenilenmezse 5 yıl ücretsiz sağlık ve sağlık nedeniyle sona erenlere 12 ay 2/3 yardım anlatılıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"AYRILINCA ➔ ÜÇ SAAT / SÜRE","mehaz":"","aciklama":"'ÜÇ SAAT / SÜRE' anlamsız; muhtemelen 'ÜÇ KOL / SÜRE' olmalıydı. Görsel ve OCR aynı bozukluğu gösteriyor. Sınav öğrencisini yanıltabilir."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"kesin","alinti":"sağlık feshinde 12 ay yüzde 66 yani 2/3 yardım.","mehaz":"görevdeki emsallerinin almış oldukları net maaşların (375 sayılı Kanun Hükmünde Kararnamenin 28 inci maddesinde belirtilen ek tazminatlar ile 500 sayılı Kanuna göre ödenen tazminat ve yabancı dil tazminatı hariç) 2/3'ü oranında","aciklama":"Kanundaki oran 2/3'tür; 'yüzde 66' yuvarlama ve kesin değil (2/3 = %66,67). Ayrıca 'sağlık feshi' değil 'sözleşmenin sağlık nedeniyle sona ermesi'."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"İdare 10, kişi 5; sağlık feshinde 12 ay yüzde 66 yani 2/3 yardım.","mehaz":"Türk Silahlı Kuvvetlerinde sözleşmeli subay ve sözleşmeli astsubay olarak hizmet edilen süre kadar ve en çok on yılı","aciklama":"Sürenin 'hizmet süresi kadar' (kendi isteğiyle yenilenmemede 'yarısı kadar') ve 'en çok' sınırı olduğu ÇİVİLE satırında yok; ayrıca 10 yıl hakkının vefat/kadro kaldırılması/hava değişimi sürelerini aşma gibi diğer sona erme nedenlerini de kapsadığı, malullük aylığı bağlanınca yardımın kesildiği görselde yok."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"(ÜCRETSİZ-SAĞLIK)","mehaz":"","aciklama":"Kol etiketlerinin yazısı çok küçük; görsel kalabalık."}
+]}

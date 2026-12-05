@@ -1,0 +1,38 @@
+{
+ "baslik": "5271 CEZA MUHAKEMESİ KANUNU · ÖZET — SORUŞTURMA AKIŞI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Suç şüphesinden iddianameyle kovuşturmaya uzanan soruşturma akışını üç kümede (başlangıç, tedbirler, dönüşüm) yol/basamak metaforuyla özetliyor.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Şüpheden soruşturma yakalama gözaltı arama ifade tutuklama, iddianameyle kovuşturma başlar.",
+   "mehaz": "",
+   "aciklama": "ÇİVİLE satırı kelime dizisi; noktalama ve bağlaç yok, tam cümle değil. Ayrıca tedbirlerin hep bu sırayla zorunlu geldiği izlenimi veriyor; arama, ifade ve tutuklama her dosyada olmaz."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "24",
+   "mehaz": "Gözaltı süresi, yakalama yerine en yakın hâkim veya mahkemeye gönderilmesi için zorunlu süre hariç, yakalama anından itibaren yirmidört saati geçemez.",
+   "aciklama": "Gözaltı için yalnız '24' var; süre yakalama anından başlar, yola gidiş süresi (en çok 12 saat) hariç ve toplu suçlarda uzatılabilir; bunlar yok."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "KOLLUK AMİRİ",
+   "mehaz": "Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir.",
+   "aciklama": "Merdivende 'Hâkim > Savcı > Kolluk Amiri' genel veriliyor; kolluk amiri yalnız savcıya ulaşılamayan hallerde ve konut/işyeri dışında yetkili. Bu ayrım yok; ayrıca aramada kolluk amirinin 'savcıya ulaşılamazsa' koşulu eksik."
+  }
+ ],
+ "gorsel": "cmk/cmk_ozet_ozet",
+ "acildi": true
+}

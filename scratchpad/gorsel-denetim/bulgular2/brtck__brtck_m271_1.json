@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m271_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.271 — SUÇ UYDURMA",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Karakolda olmayan bir hırsızlığı anlatıp masaya kırık cam ve ayak izi gibi sahte deliller bırakan kişi, kimsenin suçlanmadığı bir olayı uyduruyor; ceza 3 yıla kadar.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"3 YILA KADAR","mehaz":"İşlenmediğini bildiği bir suçu, yetkili makamlara işlenmiş gibi ihbar eden ya da işlenmeyen bir suçun delil veya emarelerini soruşturma yapılmasını sağlayacak biçimde uyduran kimseye üç yıla kadar hapis cezası verilir.","aciklama":"Cezanın 'hapis' olduğu ve suçun iki seçenekli hâli (yetkili makama ihbar VEYA soruşturma yaptıracak biçimde delil/emare uydurma) görselde net değil; 'yetkili makama ihbar' ve 'bilerek' unsuru yok, 'sahte deliller' soruşturmaya yol açma şartı olmadan verilmiş."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Suç uydurmada kişi suçlanmaz; olmayan bir OLAY uydurulur (3 yıla kadar).","mehaz":"","aciklama":"İftira ile ayrımı güzel veriyor ama m.267 ile birlikte okunmayınca 'kimse suçlanmaz' ifadesi sınavda karışabilir; 'bilerek' unsuru çivide yok."}
+]}

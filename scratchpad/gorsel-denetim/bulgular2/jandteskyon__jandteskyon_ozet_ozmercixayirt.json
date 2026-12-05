@@ -1,0 +1,46 @@
+{
+ "gorsel": "jandteskyon/jandteskyon_ozet_ozmercixayirt",
+ "acildi": true,
+ "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • AYIRT — KİM NEYİ ONAYLAR",
+ "puan": {
+  "dogruluk": 7,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Dört sütunda (Bakan, Vali, Mülki Amir, Hâkim) hangi makamın jandarmaya ilişkin hangi işi onayladığını ayırt ettiriyor; çoğu eşleşme mehazla uyumlu, 24 saat ve ileri arama kısmı mehazda yok.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "şüpheli",
+   "alinti": "GÖREVLİ HÂKİM 24 SAATTE ARAMA ONAYI",
+   "mehaz": "usulüne göre verilmiş sulh ceza hakiminin kararı veya bu sebeplere bağlı olarak gecikmesinde sakınca bulunan hallerde mülki amirin vereceği yazılı emirle",
+   "aciklama": "Yönetmelik m.47'de önleme araması için '24 saat' ya da hâkimin 24 saatte onayı diye bir hüküm yok; hâkim yalnız karar veren makam, gecikmede mülki amir yazılı emir verir. 24 saatlik hâkim onayı başka mevzuat (CMK) kaynaklı olabilir; görsel bunu bu yönetmeliğe bağlıyor."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "şüpheli",
+   "alinti": "HÂKİM = ÖNLEME ARAMASI / 24 SAAT",
+   "mehaz": "",
+   "aciklama": "Alt şeritte önleme araması ile 24 saat birlikte öğretiliyor; mehazda önleme aramasına bağlı 24 saatlik süre geçmiyor (m.47). Yanlış öğretme riski. Ayrıca gecikmede sakınca halinde karar yerine mülki amirin yazılı emri de geçerli olduğu için 'önleme araması = hâkim' tek yönlü ezber yanıltıcı."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "DURDURMADA İLERİ ARAMA GÖREVLENDİRMESİ",
+   "mehaz": "",
+   "aciklama": "Mülki amir sütununda 'durdurmada ileri arama görevlendirmesi' diye bir yetki yönetmelikte bulunamadı; m.46 durdurmayı jandarmanın kendi yetkisi olarak düzenliyor, mülki amir görevlendirmesi aramaz. 'İleri arama' terimi mehazda geçmiyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "VALİ = SAHA ONAYI",
+   "mehaz": "bölge komutanlığının konuşlu olduğu ilin valisinin onayıyla; terörle mücadele kapsamında operasyonları planlamak, sevk ve idare etmek",
+   "aciklama": "Valinin onayları (terörle mücadele operasyonu, askeri görev onayı, silah izin belgesi) 'saha onayı' diye tek kalıba sıkıştırılmış; silah izin belgesi aslında valilerce verilen belge, jandarma yalnız işlemlerini yürütür. Kavram bulanık."
+  }
+ ]
+}

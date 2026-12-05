@@ -1,0 +1,617 @@
+[
+ {
+  "gorsel": "zilyetlik/zilyetlik_m10_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.10 — EKİM / TESİS / DEĞİŞİKLİK → GENEL MAHKEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Ekim, tesis ve değişikliğin genel mahkemede görüleceğini sahneyle anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m12_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.12 — İKİNCİ TECAVÜZ: m.9 İNFAZ + m.15 ADLİ KÖPRÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İkinci tecavüzde m.9 infazı ve m.15 ceza köprüsünü doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m15_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.15 — İKİNCİ TECAVÜZ CEZALARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "M.15 ceza aralıkları ve artırımlar mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m2_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.2 — TECAVÜZÜ KİM ÖNLER (VALİ / KAYMAKAM)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Tecavüzü önleyecek makamı (vali/kaymakam) doğru veriyor; küçük süs ayrıntısı var.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m3_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.3 — BAŞVURU HAKKI KİMDE.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Başvuru hakkı sahiplerini anlatıyor; ÇİVİLE satırında yazım hatası var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Başvurur zilyet, köy malına köyden herkes, sahipsiz yerde makam resen.",
+    "aciklama": "'Başvurur' yanlış; doğrusu 'Başvuran zilyet'. OCR'da da aynı bozukluk."
+   }
+  ]
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m4_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.4 — BAŞVURU SÜRELERİ (60 GÜN / 1 YIL)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Başvuru sürelerini (60 gün / 1 yıl) doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m5_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.5 — SORUŞTURMAYI KİM YAPAR + SINIR ANLAŞMAZLIĞINDA YETKİLİYİ KİM BELİRLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Soruşturma makamı ve sınır anlaşmazlığında yetkili makam doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m6_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.6 — SORUŞTURMA SÜRESİ (15 GÜN)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "15 günlük soruşturma süresi doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m7_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.7 — KARARLARIN KESİNLİĞİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kararların kesinliğini doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m8_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.8 — TEBLİĞAT / MÜTECAVİZE İLAN (3 GÜN) + YOKLUK.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Tebliğat ve 3 günlük ilanı doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_m9_1",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.9 — KARARIN İNFAZI (5 GÜN) + GÜVENLİK KUVVETİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "5 günlük infaz süresi ve güvenlik kuvveti doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_ozet_ozet",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · ÖZET — TÜM SÜREÇ TEK BAKIŞTA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tüm süreci tek bakışta özetliyor; doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÖZEL 3 AY–1 YIL",
+    "aciklama": "Sağdaki kefe yazısı kenarda hafif kesik görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "zilyetlik/zilyetlik_ozet_ozmakamxsurexayirt",
+  "baslik": "3091 — TAŞINMAZ MAL ZİLYEDLİĞİNE TECAVÜZÜN ÖNLENMESİ · M.2 — Ayırt — YETKİLİ MAKAM / SÜRE / İDARİ ↔ ADLİ.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Makam, süre ve idari-adli ayrımını veriyor; ÇİVİLE satırı sınır anlaşmazlığı kuralını karıştırıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Yer valiyi/kaymakamı, anlaşmazlık İçişleri'ni belirler, 3091 idari, ceza adlidir.",
+    "aciklama": "İlçeler arası anlaşmazlıkta vali, iller arası anlaşmazlıkta İçişleri Bakanlığı belirler; cümle bunu ayırmıyor. Yetkili makamı 'yer' değil taşınmazın konumu belirler.",
+    "mehaz": "Taşınmaz mal, aynı il'e bağlı ilçelerarası sınır anlaşmazlığı bulunan bir yerde ise yetkili kaymakamlığı vali; illerarası sınır anlaşmazlığı bulunan bir yerde ise yetkili valiliği veya kaymakamlığı İçişleri Bakanlığı belirler."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "M.2 — Ayırt — YETKİLİ MAKAM / SÜRE / İDARİ ↔ ADLİ.",
+    "aciklama": "Başlıkta yalnız m.2 yazıyor ama içerik m.2/4/5/9/15 karışık."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m1_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.1 — KANUN KAPSAMI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kanun kapsamını silah, parça ve bıçak olarak gösteriyor; yıl damgası şüpheli, mermi eksik.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2024",
+    "aciklama": "Ana/balistik parça kutusundaki '2024' etiketi m.1 mehazında yok; m.1'de 2024 değişikliği görünmüyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Silah da tek parçası da bıçak da aynı 6136 çatısında.",
+    "aciklama": "Mermiler ve 'salt saldırı ve savunmada kullanılmak üzere özel olarak yapılmış' bıçak niteliği görselde yok.",
+    "mehaz": "Ateşli silahlarla mermilerinin veya bu silahlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların ve bıçaklarla salt saldırı ve savunmada kullanılmak üzere özel olarak yapılmış bulunan diğer aletlerin"
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m6_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.6 — RUHSAT SÜRESİ VE YENİLEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "5 yıl ruhsat, 6 ay bildirim ve 3.000 TL idari para doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "3.000 TL (yıl)",
+    "aciklama": "'(yıl)' etiketi anlaşılmıyor, küçük."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m7_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.7 — SİLAH TAŞIYABİLECEK VE VERİLEMEYECEK KİŞİLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silah taşıyacak ve verilemeyecek kişileri özetliyor; liste kısmen eksik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "UZM.ERB/EMNİYET: 10 YIL",
+    "aciklama": "Hâkim/savcı vb. diğer kişi grupları görselde yok; yer sınırı nedeniyle sadeleştirilmiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m9_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.9 — DEVİR YASAĞI VE KAYIP KADEMELERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Devir yasağı ve 2./3. kayıp kademelerini doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "atesli/atesli_m11_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.11 — HATIRA VE ANTİKA SİLAH-BIÇAK İZNİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Hatıra/antika izni; 'izin zorunlu' ifadesi ters okunabilir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Hatıra ve antikaya bulundurma izni zorunlu, ama üstte taşımaya cevaz vermez.",
+    "aciklama": "Kanundaki 'izin verilmesi zorunludur' idarenin izin vermek zorunda olması; görsel kişinin izin almak zorunda olduğu gibi okunabilir. 'Üstte taşımaya cevaz vermez' ve satış serbestliği yalnız antika için.",
+    "mehaz": "Hatıra teşkil eden veya antika olan ateşli silahlarla bıçakların bulundurulmasına izin verilmesi zorunludur."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m12_13x1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.12-M.13 — SİLAHTA AĞIR VE HAFİF UÇ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "M.12-13 ceza kademelerini veriyor; taşıma eylemi ÇİVİLE'de atlanmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Sokan-yapan-satan",
+    "aciklama": "Taşıma/bulundurma eylemi anılmıyor; adli para cezası da yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_m14_1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · M.14 — YASAK BIÇAK SOKMA-YAPMA-TAŞIMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yasak bıçak cezalarını veriyor; küçük eksikler var.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "+200 GÜN",
+    "aciklama": "'ikiyüz günden az olmamak üzere adli para' ifadesi 'en az' belirtmeden yazılmış; iki+ kişi artırımı ve sayı azlığında indirim yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ekx01x04x1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · EK M.1 VE EK M.4 — YASAK YERLER VE YABANCI GEÇİCİ SİLAH",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yasak yerler ve yabancıların geçici silah izni genel olarak doğru; iki ceza kuralı karışabilir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ceza iki kat",
+    "aciklama": "'iki kat' ile '50 gün adli para' aynı bulguda karışabilir; ek m.1 C bendindeki 'Meclis Başkanlığınca belirlenen yerler' eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ekx05x1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · EK M.5 — ASKERİ SAVAŞ SİLAHI AĞIRLAŞTIRICISI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Ek m.5'in bağımsız suç değil, m.12/13 ile bir kat artıran ağırlaştırıcı olduğunu doğru anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ekx07x1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · EK M.7 — BULUNDURMA RUHSATI VE NAKİL BELGESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Bulundurma ruhsatı ve en büyük mülki amirin verdiği gün+güzergahlı nakil belgesi doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ekx08x1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · EK M.8 — ZATİ DEMİRBAŞ SİLAH SATIŞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Zati demirbaş silahın bedeli mukabili satışı, kurumlar ve vergi/harç muafiyeti doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "atesli/atesli_ozet_ozminixclusterx1",
+  "baslik": "6136 ATEŞLİ SİLAHLAR KANUNU · MİNİ-CLUSTER — HANGİ MERCİ NE YAPAR",
+  "puan": {
+   "dogruluk": 4,
+   "yazim": 7,
+   "ogreticilik": 4,
+   "genel": 4
+  },
+  "ozet": "Merci panosu; ek m.6, ek m.9 ve ek m.10 etiketleri kanuna uymuyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Ek m.6 → PİYASA GÖZETİMİ T.C. TİCARET BAKANLIĞI",
+    "aciklama": "Ek m.6 Milli İstihbarat Teşkilatı demirbaş/zati silahlarıyla ilgili; piyasa gözetimi veya Ticaret Bakanlığı ile ilgisi yok.",
+    "mehaz": "Milli İstihbarat Teşkilatının demirbaş silahları, yedek parça ve mermileri ile Teşkilat mensuplarının yurt içinden temin edecekleri veya yurt dışına gittiklerinde bir defaya mahsus olmak üzere"
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Ek m.10 → EĞİTİM KURUMLARI T.C. MİLLİ EĞİTİM BAKANLIĞI",
+    "aciklama": "Ek m.10 demirbaşa kayıtlı tabancaların personele ve standart dışı silahların EGM tarafından satışıdır; eğitim kurumları/MEB yok.",
+    "mehaz": "Standart dışı olanlar hariç, demirbaşa kayıtlı ve halen personele zimmetli tabancalar bu personele satılır."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Ek m.9 → KOLLUK DENETİMİ T.C. EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "aciklama": "Ek m.9 kolluk denetimi değil, EGM üst yöneticilerinin ayrıldıktan sonra Ek 8 satış hükmünden yararlanmasıdır.",
+    "mehaz": "Emniyet Genel Müdürlüğü kadrolarında Emniyet Genel Müdürü, il emniyet müdürü, daire başkanı ve genel müdür yardımcısı, teftiş kurulu başkanı olarak vazifeli olup da"
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "m.11 HATIRA/ANTİKA İZNİ ZORUNLU T.C. KÜLTÜR VE TURİZM BAKANLIĞI",
+    "aciklama": "Mehazda m.11'de izin merci olarak Kültür ve Turizm Bakanlığı geçmiyor; mehazda yok."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "RASPNS",
+    "aciklama": "Alttaki pasaport görselinde bozuk yazı (PASAPORT yerine)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_ayirt_m4_6",
+  "baslik": "CEZA MUHAKEMESİNDE BEDEN MUAYENESİ YÖNETMELİĞİ · M.4-6 — AYIRT — KİM KARAR VERİR / KİM ONAYLAR / KİM UYGULAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Karar (hâkim, acelede savcı), 24+24 saat onay ve tabip uygulaması üç adımda doğru anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m16_1",
+  "baslik": "CEZA MUHAKEMESİNDE BEDEN MUAYENESİ YÖNETMELİĞİ · M.16 — VERİLERİN İMHASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "KYOK, beraat ve ceza yok kesinleşmesinde verilerin savcı huzurunda tutanakla imhası doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m3_1",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.3 — TANIMLAR: ŞÜPHELİ/SANIK · SORUŞTURMA/KOVUŞTURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İddianame kabulüyle şüphelinin sanık olduğunu, soruşturmanın kovuşturmaya geçtiğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m3_2",
+  "baslik": "CEZA MUHAKEMESİNDE BEDEN MUAYENESİ YÖNETMELİĞİ · M.3 — TANIMLAR: İÇ/DIŞ MUAYENE · BEDEN PARÇASI · MOLEKÜLER GENETİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Dış/iç muayene, beden parçası ve moleküler genetik tanımları doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m4_1",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.4 — İÇ BEDEN MUAYENESİNE KİM KARAR VERİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İç muayene kararı kural olarak hâkim/mahkemede, gecikmesinde sakınca halinde savcıda.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m4_2",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.4 — 24 SAAT ONAY ZİNCİRİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Savcı kararının 24 saatte onaya sunulması, mahkemenin 24 saatte karar vermesi ve onaysız kararın hükümsüzlüğü doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m4_3",
+  "baslik": "CEZA MUHAKEMESİNDE BEDEN MUAYENESİ YÖNETMELİĞİ · M.4 — İÇ MUAYENE KAPSAMI + 2 YIL EŞİĞİ (TABİP)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İç muayeneyi tabibin yaptığını ve 2 yıl eşiğini anlatıyor; 'üst sınır 2 yıl' yazısı yanıltıcı olabilir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ÜST SINIR 2 YIL",
+    "aciklama": "Kanun 'üst sınırı iki yıldan daha az' suçta yasak diyor; üst sınırı tam 2 yıl olan suçta yapılabilir. Başlık yazısı ile 'yapılamaz' etiketi eşik sınırını net vermiyor.",
+    "mehaz": "Üst sınırı iki yıldan daha az hapis cezasını gerektiren suçlarda kişi üzerinde iç beden muayenesi yapılamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m5_1",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.5 — DIŞ BEDEN MUAYENESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dış muayenede hâkim kararı şart olmadığını doğru anlatıyor; talep sahipleri eksik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Dış muayenede savcı ve emrindeki kolluğun talebi yeter, hâkim şart değil.",
+    "aciklama": "Kovuşturma makamlarının (mahkeme) talebi de yeterli; ayrıca muayenenin tabip tarafından yapılması görselde vurgulanmıyor.",
+    "mehaz": "Cumhuriyet savcısı ile, emrindeki adlî kolluk görevlileri veya kovuşturma makamlarının talebiyle yapılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m6_1",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.6 — VÜCUTTAN ÖRNEK ALINMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kan, saç, tükürük, tırnak örneği alınmasında kararın iç muayeneyle aynı olduğunu anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_m6_2",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · M.6 — ÖRNEK ALINAMAYAN HÂL + İMHA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "2 yıldan az suçta örnek alınamaması, alkol/özel kanun istisnası ve imhanın savcı huzurunda tutanakla yapılması doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_ozet_04v5xayirt",
+  "baslik": "CEZA MUHAKEMESİNDE BEDEN MUAYENESİ YÖNETMELİĞİ · M.4↔5 — AYIRT — İÇ MUAYENE VS. DIŞ MUAYENE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İç ve dış muayeneyi hâkim+eşik ile savcı/kolluk talebi diye karşılaştırıyor; alt kutular tekrar ediyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İÇ = HÂKİM + 2 YIL EŞİĞİ + TABİP (AĞIR)",
+    "aciklama": "İlk iki alt kutu aynı metni tekrar ediyor; dış muayenede de muayenenin tabip tarafından yapılması belirtilmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonbeden/yonbeden_ozet_ozet",
+  "baslik": "Ceza Muhakemesinde Beden Muayenesi Yönetmeliği · ÖZET — BEDEN MUAYENESİ BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Karar, onay, tabip, 2 yıl eşiği ve imhayı özetliyor; ÇİVİLE onay kuralını genelleştiriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Karar hâkim, mahkeme 24+24 onaylar, tabip uygular, 2 yıl altında yapılamaz.",
+    "aciklama": "24+24 onay yalnız savcının acele kararı için gerekir; hâkim kararında onay yok. Cümle her kararın onaya gittiğini düşündürüyor.",
+    "mehaz": "Cumhuriyet savcısının kararı, yirmidört saat içinde hâkim veya mahkeme onayına sunulur. Hâkim veya mahkeme, yirmidört saat içinde kararını verir."
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+{"gorsel":"yonkimlik/yonkimlik_m15_1","acildi":true,
+"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ · M.15 — MİSAFİR: 30 GÜNDEN FAZLA KALIŞ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Bavullu misafirin 30'dan fazla kalacağı anlaşılınca ev sahibinin üç gün içinde 'Misafir Bildirimi'ni kolluğa verdiğini dört karede, takvimde 30'u aşan günler kırmızıyla anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Misafir ancak 30 günü aşarsa bildirilir, o da üç gün içinde.","mehaz":"30 günden fazla bir süre için kalacak kişilerin kimlikleri, bu konutlarda oturmakta olan ailelerin reisleri veya aralarında aile bağı olmaksızın kalan veya yalnız yaşayan kişiler tarafından form 6'daki Misafirlere Ait Kimlik Bildirme Belgesine yazılır","aciklama":"Hüküm '30 günden fazla kalacak' kişidir (kalış planına bağlı); görsel kalan günler 30'u aşınca bildir diye okunuyor ve 'üç gün' hangi andan başladığını belirtmiyor. Bildirimi yapan (hane reisi / yalnız yaşayan) ve belge (Form 6) da yok."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"30 31 32 33 34 35","mehaz":"","aciklama":"Takvimde 31-35 sayıları var; hiçbir ayın 35 günü yok, gerçek takvim gibi okunduğunda tuhaf (30'u aşan günleri göstermek için bilinçli olabilir)."}
+]}

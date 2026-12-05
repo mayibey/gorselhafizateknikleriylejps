@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m85_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.85-87 — YER GÖSTERME, ÖLÜ MUAYENESİ VE OTOPSİ","acildi":true,
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Yer gösterme, ölünün kimliğinin önce belirlenmesi, adlî muayenede tek hekim, otopside iki hekim ve mezardan çıkarmada savcı/mahkeme ayrımı dört panelde doğru ve okunaklı; yalnız istisnalar atlanmış.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"otopsi savcı huzurunda iki hekimle yapılır.","mehaz":"Zorunluluk bulunduğunda otopsi işlemi bir hekim tarafından da yapılabilir; bu durum otopsi raporunda açıkça belirtilir.","aciklama":"Zorunlu hâlde otopsinin tek hekimle yapılabileceği istisnası yok; 'iki hekim' mutlak gibi."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"ADLÎ TIP HEKİMİ","mehaz":"biri adlî tıp, diğeri patoloji uzmanı veya diğer dallardan birisinin mensubu veya biri pratisyen iki hekim tarafından yapılır.","aciklama":"İkinci hekim yalnız patolojici değil, diğer branş uzmanı ya da pratisyen de olabilir; görsel tek seçenek gösteriyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"önce KİMLİK belirlenir","mehaz":"Engelleyici sebepler olmadıkça ölü muayenesinden veya otopsiden önce ölünün kimliği her suretle ve özellikle kendisini tanıyanlara gösterilerek belirlenir","aciklama":"'Engelleyici sebepler olmadıkça' kaydı ve tanıyanlara gösterilme yolu anlatılmıyor."}
+]}

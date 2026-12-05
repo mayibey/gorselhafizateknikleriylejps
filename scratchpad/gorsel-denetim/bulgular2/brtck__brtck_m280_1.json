@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m280_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.280 — SAĞLIK MENSUBUNUN SUÇU BİLDİRMEMESİ",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Muayenede morarmış hastayı gören beyaz önlüklü doktor 'RAPOR KAPALI' dosyasına elini bastırıyor; belirti görüp bildirmeme için 1 yıla kadar ceza ve sayılan meslek grupları gösteriliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Sağlıkçı, gördüğü suç belirtisini bildirmezse 1 yıla kadar ceza alır.","mehaz":"bir yıla kadar hapis cezası ile cezalandırılır.","aciklama":"Ceza türü (hapis) belirtilmemiş; 'bildirmeyen veya bu hususta gecikme gösteren' (gecikme) ile 'yetkili makamlara' unsurları görselde yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"tabip · eczacı · ebe · hemşire","mehaz":"Sağlık mesleği mensubu deyiminden tabip, diş tabibi, eczacı, ebe, hemşire ve sağlık hizmeti veren diğer kişiler anlaşılır.","aciklama":"Sayım diş tabibini ve 'sağlık hizmeti veren diğer kişiler'i içermiyor; liste kapalı sanılabilir."}
+]}

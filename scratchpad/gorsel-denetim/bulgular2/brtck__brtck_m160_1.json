@@ -1,0 +1,13 @@
+{"gorsel": "brtck/brtck_m160_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.160 — KAYBOLMUŞ/HATA SONUCU ELE GEÇEN EŞYA",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+ "ozet": "Yerde cüzdan bulan adamın önündeki iki yol levhasıyla (polise teslim ve iade / cebe atıp harca) bulunmuş veya hata sonucu geçmiş eşyayı sahiplenmenin 1 yıla kadar, şikâyete bağlı suç olduğunu anlatıyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Bulduğun veya yanlışlıkla gelen eşyayı sahiplenmek suç; 1 yıla kadar.",
+   "mehaz": "malik gibi tasarrufta bulunan kişi, şikayet üzerine, bir yıla kadar hapis veya adli para cezası ile cezalandırılır.",
+   "aciklama": "Kanunda hapis ile adli para cezası seçimlik; görsel yalnız '1 YILA KADAR' diyor, adli para cezası seçeneği yok. Ayrıca çivi 'sahiplenmek suç' diyor; kanun 'iade etmeksizin veya yetkili mercileri haberdar etmeksizin malik gibi tasarruf'u suç sayıyor, yani tasarruf unsuru ve iade/haber verme yükümü çivide kısalmış."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "İADE ET / YETKİLİYE HABER VER",
+   "mehaz": "iade etmeksizin veya yetkili mercileri durumdan haberdar etmeksizin, malik gibi tasarrufta bulunan kişi",
+   "aciklama": "Aynı bilgi üç yerde tekrar ediliyor (sol tabela, alt kutu, bilgi şeridi); hata sonucu ele geçen eşya (hesaba yanlış para) örneği ise yalnız yazıyla geçiyor, sahnede yok."}
+ ]}

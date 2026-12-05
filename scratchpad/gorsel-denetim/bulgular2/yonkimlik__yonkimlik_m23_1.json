@@ -1,0 +1,10 @@
+{"gorsel":"yonkimlik/yonkimlik_m23_1","acildi":true,
+"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ M.23 — KONAKLAMA KAYIT DEFTERİ VE BELGESİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Resepsiyonda konuğun kopyalı konaklama belgesini imzalayıp teslim etmesi, belgenin kimlikle karşılaştırılması ve bilgilerin kayıt defterine günü gününe geçirilmesi dört karede sırayla gösteriliyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"hiçbir gece boş geçmez","mehaz":"herkesin kimliği ile geliş ve ayrılış tarihleri, KONAKLAMA YERİ KAYIT DEFTERİ (Form:7) ne günü gününe geçirilir.","aciklama":"Mehazda 'hiçbir gece boş geçmez' ifadesi yok; 'günü gününe' kaydı anlatıyor ama bu cümle hükmü genişletiyor/yorumluyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Konaklayan herkes kimliği karşılaştırıldıktan sonra deftere günü gününe yazılır.","mehaz":"Yönetmeliğin 6.maddesinde sayılan yerlerin sorumlu işleticileri tarafından; buralarda ücretli veya ücretsiz, gündüz veya gece yatacak yer gösterilen yerli veya yabancı herkesin kimliği ile geliş ve ayrılış tarihleri","aciklama":"Görsel adına 'Konaklayan herkes kimliği karşılaştırılarak...' yazıyor; yükümlü (m.6 tesislerinin sorumlu işleticisi) ve ayrılış tarihinin de deftere yazılması eksik. Defter örneğinde yalnız tek tarih sütunu var."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"01.05.2025","mehaz":"","aciklama":"Defter örneğinde yıl damgalı tarih ve örnek T.C. kimlik numaraları (12345678901) var; örnek amaçlı, hükümle ilgisi yok, kimlik numarası biçimi gerçek olmayabilir."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"konaklayan herkes kimlikle KARŞILAŞTIR deftere GÜNÜ GÜNÜNE","mehaz":"","aciklama":"Alt şerit üç etiket ile dört karedeki yazıları aynen tekrarlıyor; yer israfı, yeni bilgi vermiyor."}
+]}

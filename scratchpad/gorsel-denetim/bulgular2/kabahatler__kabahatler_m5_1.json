@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m5_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.5 (1/1) — ZAMAN: DAVRANIŞ ANI",
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Duvara 'KURAL' yazan genç, ortada 'DAVRANIŞ ANI' kronometresi, yanda 'sonraki olay netice anı dikkate alınmaz' tabelası ve 'DERHAL' damgalı infaz makbuzu.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Davranış anında işlenir, netice beklenmez, infaz derhaldir.","mehaz":"Ancak, kabahatler karşılığında öngörülen idarî yaptırımlara ilişkin kararların yerine getirilmesi bakımından derhal uygulama kuralı geçerlidir.","aciklama":"Kanundaki 'derhal uygulama kuralı', zaman bakımından yeni hükmün karar infazında hemen uygulanması demektir (TCK'nın geriye yürümezlik/lehe kanun kuralının istisnası). Görsel ve ÇİVİLE bunu 'infaz derhaldir' yani karar hemen yerine getirilir diye veriyor; anlam kayıyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"işlenme = davranış anı","mehaz":"5237 sayılı Türk Ceza Kanununun zaman bakımından uygulamaya ilişkin hükümleri kabahatler bakımından da uygulanır.","aciklama":"1. fıkranın ana kuralı (TCK'nın zaman bakımından uygulama hükümleri, yani kanunsuz kabahat/ceza olmaz, lehe olan kanun) görselde hiç yok; yalnız 2. fıkra ve istisna var."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"SONRAKİ OLAY NETİCE ANI DİKKATE ALINMAZ","mehaz":"Neticenin oluştuğu zaman, bu bakımdan dikkate alınmaz.","aciklama":"Sağdaki polis-gözaltı sahnesi üstü çarpılı; ne anlattığı belli değil, sahne maddeyle ilişkilendirilemiyor. Duvar yazısı 'KURAL' da anlamsız bir süs."}
+]}

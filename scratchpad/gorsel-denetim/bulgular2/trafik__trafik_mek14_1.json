@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_mek14_1","baslik":"2918 Karayolları Trafik Kanunu · EK M.14 — ALIKONULAN ARAÇLARIN SATIŞI","acildi":true,
+"puan":{"dogruluk":9,"yazim":10,"ogreticilik":8,"genel":9},
+"ozet":"Muhafaza otoparkındaki alıkonulmuş araç, 6 ay takvimi, Hazine damgası, emanet hesabı kasası ve tebligat posta kutusuyla 6 ay içinde alınmayan aracın Hazinece satılıp bedelin emanet hesabına yatırılmasını anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Alıkonulan veya buluntu araç altı ay içinde alınmazsa Hazinece satılır, bedeli emanet hesabına alınır;","mehaz":"Buluntu olması nedeniyle veya bu Kanun hükümleri gereğince trafikten men edilerek alıkonulan, ancak sahipleri tarafından altı ay içinde teslim alınmayan veya aranmayan araçlar Hazinece satılarak, bedelleri emanet hesabına alınır.","aciklama":"Temel hüküm doğru. Eksik: alıkonma nedeni 'trafikten men' ile sınırlı; 'teslim alınmayan veya aranmayan' ifadesi ve 2024 değişikliği (satışla araç üzerindeki şerhlerin kalkması, bakiye bedelin 5 yıl muhafazası) görselde yok."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"adresi bilinene TEBLİGAT","mehaz":"Bu araçların maliklerinden adresi bilinenlere, satışından önce tebligat yapılır.","aciklama":"Tebligatın 'satıştan önce' yapılacağı yalnız ÇİVİLE satırında var; sağ taraftaki sahnede sıra belirsiz, posta kutusu ayrı bir panel gibi duruyor (küçük kusur)."}
+]}

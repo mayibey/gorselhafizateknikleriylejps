@@ -1,0 +1,22 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m22_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.22 — KAÇAN / BULUNAMAYAN ÇOCUK",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 10,
+  "ogreticilik": 9,
+  "genel": 9
+ },
+ "ozet": "Kuruluştan kaçan çocuğun kırmızı ayak izleri, tutanak panosu ve çocuğu omzundan tutan Kolluk Çocuk Birimi polisiyle kaçan çocuk süreci (tutanak, en seri araçla bildirim, bulma, teslim) anlatılıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "çocuk birimi bulup kuruma teslim eder.",
+   "mehaz": "Mahkeme veya çocuk hâkimi tedbir kararının yerine getirilmesi için çocuğun bulunması ve ilgili kuruma tesliminin kolluğun çocuk birimi tarafından sağlanmasına karar verebilir.",
+   "aciklama": "Kanunda çocuk biriminin bulması ve teslimi hâkimin kararına bağlıdır; ÇİVİLE satırı bunu kesin görev gibi veriyor. Mahkeme/hâkime bilgi verilmesi de eksik."
+  }
+ ],
+ "acildi": true
+}

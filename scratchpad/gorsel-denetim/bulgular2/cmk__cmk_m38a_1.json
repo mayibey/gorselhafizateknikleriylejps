@@ -1,0 +1,7 @@
+{"gorsel":"cmk/cmk_m38a_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.38/A — ELEKTRONİK İŞLEMLER (UYAP)",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Dört imzalı belge UYAP bulutuna akarken ortada yırtılan ıslak imzalı kâğıt ile parlayan e-imzalı belge çarpışıyor; sağ altta saat 'e-işlemde süre gün sonunda biter' notunu taşıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"UYAP e-imza GEÇERLİ","mehaz":"Elektronik imzalı belgenin elle atılan imzalı belgeyle çelişmesi halinde UYAP’ta kayıtlı olan güvenli elektronik imzalı belge geçerli kabul edilir.","aciklama":"Kanun 'güvenli elektronik imza' ve 'UYAP'ta kayıtlı' olmayı arar; görseldeki 'e-imza' ve ÇİVİLE'deki 'e-imzalı belge' bu iki koşulu vermiyor, her e-imza geçerli gibi öğretiyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"çelişkide e-imzalı belge GEÇERLİ","mehaz":"","aciklama":"Bu kırmızı etiket yırtık ıslak imzalı kâğıdın altında duruyor; kâğıdın 'geçerli' olduğu gibi okunabilir. Ayrıca kâğıttaki el yazısı anlamsız harflerden oluşuyor ve saat belirli bir süreyi göstermiyor, sahne süre kuralını somutlaştırmıyor."}
+]}

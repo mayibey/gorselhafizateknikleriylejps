@@ -1,0 +1,7 @@
+{"gorsel":"cmk/cmk_m90_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.90 — HERKESİN YAKALAMASI & KOLLUĞUN YAKALAMA YETKİSİ","acildi":true,
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":7,"genel":7},
+"ozet":"Herkesin suçüstünde yakalaması (a: suçu işlerken, b: kaçma/kimlik belirsizliği) iyi ayrıştırılmış; kolluk yetkisi ise yalnız 'savcıya ulaşılamayan acil hâl' diye veriliyor, iki panelde aynen tekrar ediyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Suçüstünde herkes yakalar, kolluk savcıya ulaşılamayan acil hâlde yakalar.","mehaz":"Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan hâllerde; Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler.","aciklama":"Kolluk yetkisinin iki koşulu eksik: yakalamayı gerektiren (tutuklama kararı/yakalama emri) hâl olması ve ulaşılamayacak makamın savcı ile âmirler olması. Ayrıca herkesin yakalamasının 'geçici' olduğu anlatılmıyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"KOLLUK = savcıya ulaşılamayan acil hâl","aciklama":"Panel 3 ve panel 4'ün alt yazısı aynı bilgiyi tekrarlıyor ('KOLLUK = savcıya ulaşılamayan acil hâl' / 'KOLLUK = savcıya ulaşılamayan acil hâl'); bir panel başka bir hükmü (ör. yakalananın kolluğa teslimi, savcıya hemen bilgi) anlatabilirdi."}
+]}

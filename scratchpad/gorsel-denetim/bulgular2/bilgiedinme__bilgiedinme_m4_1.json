@@ -1,0 +1,8 @@
+{"gorsel":"bilgiedinme/bilgiedinme_m4_1","acildi":true,"baslik":"BİLGİ EDİNME YÖNETMELİĞİ · M.4 — TANIMLAR",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+"ozet":"Ortadaki 'TANIMLAR' kitabının çevresinde yedi cam fanusla (kurum, başvuru sahibi, bilgi/belge, dosya, erişim, kurul, kanun) m.4'ün yedi tanımını sıralıyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"KURUM/KURULUŞ · BAŞVURU SAHİBİ","mehaz":"","aciklama":"Birinci ve ikinci fanus tek etiketi paylaşıyor: başvuru sahibi fanusun (2) altında etiket yok, 'BAŞVURU' belgesi tutan kişi ile kurum aynı kutuda anlatılmış. Bir de 6 ve 7. fanuslar aynı etiketi taşıyor, bu yüzden hangi resim hangi tanım karışıyor."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"KURUL = BEDK · KANUN = 4982","mehaz":"f) Kurul: Bilgi Edinme Değerlendirme Kurulunu, g) Kanun: 9/10/2003 tarihli ve 4982 sayılı Bilgi Edinme Hakkı Kanununu,","aciklama":"Altıncı ve yedinci fanusun alt etiketi harfi harfine aynı (iki kez tekrar). 'BEDK' kısaltması yönetmelik metninde geçmiyor; yalnız 'Bilgi Edinme Değerlendirme Kurulu' yazıyor (kısaltma yaygın ama mehazda doğrulanamadı)."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"ERİŞİM = önce KOPYA, olmazsa İNCELEME","mehaz":"kopya verilmesinin mümkün olmadığı hallerde, başvuru sahibinin bilgi veya belgenin aslını inceleyerek not almasına veya içeriğini görmesine veya işitmesine izin verilmesini","aciklama":"Kopya yoksa seçenekler yalnız inceleme değil: not alma, içeriği görme veya işitme de var. Görsel ve ÇİVİLE bunu 'inceleme'ye sıkıştırıyor."}
+]}

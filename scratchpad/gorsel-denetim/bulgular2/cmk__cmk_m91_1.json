@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m91_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.91 — GÖZALTI SÜRELERİ","acildi":true,
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":7,"genel":7},
+"ozet":"Gözaltı 24 saat, gönderme süresi 12 saati geçmez ve sayılmaz, toplu suçta savcı gün gün 3 güne kadar uzatır; panellerde doğru ama 4. panel ve ÇİVİLE 'toplam 3 gün' gibi okunabiliyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Gözaltı 24 saat, gönderme süresi sayılmaz, toplu suçta savcı 3 güne uzatır.","mehaz":"Cumhuriyet savcısı gözaltı süresinin, her defasında bir günü geçmemek üzere, üç gün süreyle uzatılmasına yazılı olarak emir verebilir.","aciklama":"Kanun 24 saate ek olarak 3 gün uzatmadan söz eder (her seferinde en çok 1 gün); '3 güne uzatır' toplam gözaltını 3 gün sanma riski taşır. Panel 3'teki '+3 GÜN' doğru, 4. paneldeki büyük '3 GÜN' ve ÇİVİLE yanıltıcı."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"toplu suç: savcı +3 GÜN","mehaz":"Toplu olarak işlenen suçlarda, delillerin toplanmasındaki güçlük veya şüpheli sayısının çokluğu nedeniyle; ... yazılı olarak emir verebilir.","aciklama":"Uzatmanın gerekçesi (delil toplama güçlüğü / şüpheli sayısının çokluğu) ve yazılı emir şartı görselde yok."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"toplu suçta uzatma","aciklama":"Panel 3 ve 4 aynı kuralı ikinci kez anlatıyor; 4. panel yeni bilgi vermeden '3 GÜN' vurgusuyla toplamı karıştırıyor."}
+]}

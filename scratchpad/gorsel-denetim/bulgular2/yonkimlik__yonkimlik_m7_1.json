@@ -1,0 +1,8 @@
+{"gorsel":"yonkimlik/yonkimlik_m7_1","acildi":true,"baslik":"Kimlik Bildirme Yönetmeliği • M.7 — İŞLETİCİNİN DEĞİŞMESİ: 24 SAAT İÇİNDE",
+"puan":{"dogruluk":8,"yazim":6,"ogreticilik":8,"genel":7},
+"ozet":"Otelde işletici değişir; belgeye ayrılanın adı ve tarihi yazılır, 24 saat içinde kolluğa verilir, bildirimi sahip/temsilci/kiracı yapar.",
+"bulgular":[
+{"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin","alinti":"KİMLİK BİLDİRİM","mehaz":"İŞLETİCİ KİMLİK BİLDİRME BELGESİ","aciklama":"Belge üzerindeki başlık 'KİMLİK BİLDİRİM BELGESİ' yazılmış (iki karede ve öbür belgelerde de); doğrusu 'KİMLİK BİLDİRME BELGESİ'. OCR da 'KİMLİK BİLDİRİM' okuyor. Ayrıca belge başlığında 'İŞLETICI' büyük harfte noktasız I ile dizilmiş görünüyor (Türkçe karakter bozulması)."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"kesin","alinti":"23.05.2025","mehaz":"","aciklama":"Örnek belgede yıl damgalı tarih ve 'Mehmet Yılmaz' adı var; kanunla ilgisiz örnek ama tarih tarihi gelecekte güncelliğini yitirir; gereksiz."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Sorumlu işletici değişince yeni işletici 24 saat içinde bildirilir.","mehaz":"yeni işleticiye ait kimlik bildirme belgesi, ayrılan işleticinin adı ve ayrılış tarihi de yazılarak yukarıdaki maddede belirtilen yönteme göre en yakın yetkili genel kolluk örgütüne verilir.","aciklama":"ÇİVİLE satırında bildirimi yapanın (sahip/kanuni temsilci/kiracı) adı yok; bu 4. karede veriliyor, özet cümle eksik."}
+]}

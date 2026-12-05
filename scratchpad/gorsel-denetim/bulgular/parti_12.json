@@ -1,0 +1,588 @@
+[
+ {
+  "gorsel": "tck/tck_m266_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.266 — KAMU GÖREVİNE AİT ARAÇ-GERECİ SUÇTA KULLANMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Görev eşyasını (telsiz, laptop, bavul) suçta kullanan kamu görevlisini ve cezanın 1/3 artışını gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Görev araç-gerecini suçta kullanan memurun cezası 1/3 artar.",
+    "aciklama": "Madde 'kamu görevlisi' der, 'memur' dar bir terimdir; ayrıca artırımın ön koşulu (suçun tanımında kamu görevlisi sıfatının zaten gözetilmemiş olması) hiçbir yerde yok. Bu koşul olmadan çivi her suça artırım gibi okunur.",
+    "mehaz": "Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisi hakkında, ilgili suçun tanımında kamu görevlisi sıfatı esasen göz önünde bulundurulmamış ise, verilecek ceza üçte biri oranında artırılır."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "SUÇTA KULLANİR",
+    "aciklama": "Alt şeritte 'KULLANİR' büyük harfle noktalı İ ile yazılmış; doğrusu KULLANIR (OCR da aynı bozukluğu veriyor)."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m2_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.2 – SUÇTA VE CEZADA KANUNÎLİK İLKESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hâkim 'kanunda suç değilse ceza yok' der; idare işlemi, kıyas, geniş yorum ve güvenlik tedbiri zincirli yasak tabelalarıdır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kanunsuz suç ve ceza olmaz; kıyas yok.",
+    "aciklama": "ÇİVİLE satırı maddenin üç ayağından (idarenin düzenleyici işlemiyle suç konamaz, kıyas yasağı, geniş yorum yasağı) yalnız kıyası sayıyor; sahnede olan 'idare işlemi' ve 'geniş yorum' çiviye girmemiş. 'Güvenlik tedbiri' tabelasının neyi anlattığı da (kanunsuz tedbir verilemez) açık değil.",
+    "mehaz": "Kanunda yazılı cezalardan ve güvenlik tedbirlerinden başka bir ceza ve güvenlik tedbirine hükmolunamaz. (2) İdarenin düzenleyici işlemleriyle suç ve ceza konulamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m317_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.317 – ASKERÎ KOMUTANLIKLARIN GASPI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Komuta koltuğuna yetkisiz oturan ve 'terk et' emrine rağmen bırakmayan kişi için müebbet gösterilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Askerî komutayı yetkisiz ele geçirene müebbet hapis.",
+    "aciklama": "ÇİVİLE yalnız birinci fıkrayı (yetkisiz ele geçirme) veriyor. İkinci fıkra (yetkili komutanın, komutanlığı terk etme emrine uymaması; aynı ceza) sağ panelde var ama orada kişinin YETKİLİ komutan olduğu belirtilmiyor, yetkisiz kişiyle karışabilir. Ayrıca kıta/donanma/gemi/liman/şehir sayımı yok.",
+    "mehaz": "(2) Kanunen yetkili olmaları veya Devlet tarafından görevlendirilmeleri suretiyle yukarıda gösterilen yerlerin komutanı bulunanlardan, yetkili makamlarca komutanlığı terk etmeleri için verilen emirlere uymayanlara da aynı ceza verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m318_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.318 — HALKI ASKERLİKTEN SOĞUTMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Megafonla gençleri askerlikten vazgeçirmeye çalışan kişi; 6 ay–2 yıl, basın-yayınla işlenirse yarı artar.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Askerlik görevinden soğutmak, devlete ve topluma zarar verir!",
+    "aciklama": "Fiilin 'firara sevk' ve 'askerlik hizmetine katılacakları vazgeçirme' biçimleri ayrı gösterilmemiş; sahne yalnız tek tip teşvik. Küçük kusur.",
+    "mehaz": "Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m319_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.319 — ASKERLERİ İTAATSİZLİĞE TEŞVİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Düdük çalıp askerlere 'emirlere uymayın' diyen kişi; 1–3 yıl, aleni 2–5 yıl, savaşta bir kat artar.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Askeri itaatsizliğe teşvik 1–3 yıl; savaşta ceza bir kat artar.",
+    "aciklama": "ÇİVİLE satırında 'Askeri' yazılmış; diğer kartlarda 'Askerî' kullanılıyor, yazım tutarsız. Ayrıca aleni halin 2–5 yıl olduğu çiviye girmemiş (görselin gövdesinde var)."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m320_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.320 – YABANCI HİZMETİNE ASKER YAZMA, YAZILMA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sahte 'yabancı kayıt masası'nda asker yazan kişi 3–6 yıl, askerlik çağındakiler varsa 1/3 artar, kabul eden 1–3 yıl.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "YABANCI HİZMET; YABANCI BİR DEVLET, ORGANİZASYON VEYA GRUP ADINA, TÜRKİYE’YE KARŞI ASKERÎ NİTELİKLİ HİZMET ANLAMINA GELİR.",
+    "aciklama": "Kanunda böyle bir tanım yok. Madde yalnız 'yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere' der; 'organizasyon veya grup' ve 'Türkiye'ye karşı askerî nitelikli' kayıtları uydurma ek şarttır ve kapsamı daralttığı için sınavda yanlış öğretir.",
+    "mehaz": "Hükümetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m321_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.321 — SAVAŞ ZAMANINDA EMİRLERE UYMAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Savaşta yetkili emri bilerek buruşturup uygulamayan kişi; 1–6 yıl, barışta madde uygulanmaz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tck/tck_m322_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.322 — SAVAŞ ZAMANINDA YÜKÜMLÜLÜKLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Boş kamyon ve cepheye ulaşmayan malzeme; savaşta tedarik yükümünü yapmayana 3–10 yıl + adli para, taksirde indirim, hilede 10–15 yıl.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savaşta tedarik yükümünü yapmayana 3–10 yıl; hile ağırlaştırır.",
+    "aciklama": "Suçun temel unsuru, Devlet/kamu kuruluşuyla yapılmış SÖZLEŞMEDEKİ yükümlülüğün yerine getirilmemesidir; görselde 'sözleşme' hiç geçmiyor, her tedarik aksaması suç gibi görünüyor. Taksirde indirim 'indirilebilir' iken görselde kesin 'iner' yazıyor.",
+    "mehaz": "Savaş zamanında, Devletin silahlı kuvvetlerinin veya halkın ihtiyaçları için Devlet veya bir kamu kuruluşu ... ile iş yapmak veya eşya vermek üzere yaptıkları sözleşmedeki yükümlülükleri kısmen veya tamamen yerine getirmeyen kimseye üç yıldan on yıla kadar hapis ve onbin güne kadar adli para cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m323_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.323 — SAVAŞTA YALAN HABER YAYMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Megafonla yalan haber yayan kişi; direnç düşer, 5–10 yıl, düşmanla anlaşmayla müebbet.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savaşta direnci kıran yalan haber 5–10 yıl; düşmanla ise müebbet.",
+    "aciklama": "Kanundaki ağırlaştırılmış hal (propaganda, askerlere yönelik veya yabancıyla anlaşma sonucu işlenirse 10–20 yıl) görselde ve çivide yok; 5–10'dan doğrudan müebbete atlanıyor. 'Düşmanla ise' ifadesi de 'düşmanla anlaşma neticesi' anlamını vermiyor.",
+    "mehaz": "Eğer fiil; a) Propagandayla, b) Askerlere yönelik olarak, c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir. (3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "DÜŞMANLA ANLAŞMAYLA CEZASI MÜEBBET",
+    "aciklama": "Sağ alt karede 'düşman' temsili olarak kolunda gamalı haç bulunan bir figür çizilmiş. Nazi sembolü hem uygunsuz hem de maddeyle ilgisiz (düşman devlet belirtilmemiş); mağaza/inceleme açısından riskli, değiştirilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m324_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.324 — SEFERBERLİKLE İLGİLİ GÖREVİN İHMALİ (SULH)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tozlu seferberlik dosyasına bakmayan görevli; sulh zamanında 6 ay–3 yıl.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Sulh zamanı seferberlik görevini ihmal eden memura 6 ay–3 yıl.",
+    "aciklama": "Madde 'kamu görevlisi' der; çivide 'memur' denmiş (dar). Ayrıca 'ihmal VEYA geciktirme' görselde var, çivide yalnız ihmal.",
+    "mehaz": "Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m325_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.325 — DÜŞMANDAN UNVAN VE BENZERİ PAYELER KABULÜ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Savaş halindeki devletten nişan alan vatandaş; 1–3 yıl.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Savaştaki düşman devletten unvan-nişan kabul eden vatandaşa 1–3 yıl.",
+    "aciklama": "Madde yalnız unvan/nişan değil, akademik derece, fahri rütbe, maaş ve başka yararları da kapsar; görselde yalnız nişan var.",
+    "mehaz": "Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SAVAŞ HÂLİNDEKİ DEVLET",
+    "aciklama": "Düşman devlet olarak Nazi dönemi savaş bayrağı ve demir haç kolluklu kol çizilmiş; Nazi sembolü uygunsuz ve anakronik, maddede de belirli bir devlet yok. Nötr, hayalî bir bayrakla değiştirilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m35_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.35 — SUÇA TEŞEBBÜS",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Pencereyi kıran hırsıza 'elinde olmayan neden' kızıl el engel olur; ceza ¼–¾ iner, ağ. müebbet 14–21, müebbet 10–18 yıl.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İcraya başlayıp elinde olmayan sebeple tamamlayamamak teşebbüstür.",
+    "aciklama": "ÇİVİLE yalnız tanımı veriyor, cezadaki indirimi (asıl sınav noktası) ve 'elverişli hareketlerle doğrudan icraya başlama' ile 'kastetme' unsurlarını vermiyor.",
+    "mehaz": "Kişi, işlemeyi kastettiği bir suçu elverişli hareketlerle doğrudan doğruya icraya başlayıp da elinde olmayan nedenlerle tamamlayamaz ise teşebbüsten dolayı sorumlu tutulur."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m36_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.36 — GÖNÜLLÜ VAZGEÇME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Pencereyi kıran kişi kendi isteğiyle DUR der; teşebbüsten ceza yok, ama tamam olan kısım suçsa o cezalanır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Gönüllü vazgeçende teşebbüs cezası yok; tamam olan kısma ceza var.",
+    "aciklama": "'Tamam olan kısma ceza var' koşulsuz yazılmış; kanunda yalnız tamam olan kısım ESASEN başlı başına bir suç oluşturuyorsa (örn. mala zarar) o suçun cezası verilir. Sağdaki küçük sahnede çekmeceden eşya alan kişi ise tamamlanmış hırsızlık gibi görünüyor ve 'gönüllü vazgeçti' ile çelişiyor. 'Kendi çabalarıyla tamamlanmayı veya neticeyi önleme' hali de yok.",
+    "mehaz": "fakat tamam olan kısım esasen bir suç oluşturduğu takdirde, sadece o suça ait ceza ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m37_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.37 — FAİLLİK",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Birlikte işleyenler (müşterek) ve başkasını araç kullanan (dolaylı) kişi fail sayılır; alt bantta ⅓–½ artış gösterilir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "⅓–½ ARTAR",
+    "aciklama": "Büyük ⅓–½ artış bandı her iki sütuna (müşterek ve dolaylı faillik) kesikli çizgilerle bağlanıyor. Kanunda artırım yalnız KUSUR YETENEĞİ OLMAYANLARI araç olarak kullanan kişi için; birlikte işleyenlerin cezası artmaz. Ortadaki küçük 'kusur yeteneği olmayanı araç kullanırsa' kutusu bandın şartı gibi okunmuyor.",
+    "mehaz": "Kusur yeteneği olmayanları suçun işlenmesinde araç olarak kullanan kişinin cezası, üçte birden yarısına kadar artırılır."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "araç kullanan = FAİL",
+    "aciklama": "'Başkasını araç olarak kullanan' ifadesindeki 'olarak' düşmüş; 'başkasını araç kullanan' ve 'araç kullanan = FAİL' vasıta sürücüsü gibi okunabiliyor. ÇİVİLE da aynı kısaltmayı taşıyor: 'başkasını araç kullanan da faildir'."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m38_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.38 — AZMETTİRME",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Başkasının kafasına 'suç' fikri ekleyen azmettiren; işlenen suçun cezasını alır, üstsoy-altsoy nüfuzunda ⅓–½ artar.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "AZMETTİRENİ ORTAYA ÇIKARANA CEZA İNDİRİMİ",
+    "aciklama": "Kanunda indirim yalnız azmettiren BELLİ OLMADIĞI halde kim olduğunun ortaya çıkmasını sağlayan fail/suç ortağı için ve 'yapılabilir' (takdirî) niteliktedir; sayısal ölçü (ağ. müebbet yerine 20–25, müebbet yerine 15–20 yıl; diğerlerinde ⅓ indirim) verilmemiş. 'Azmettireni ortaya çıkarana' ifadesi suç ortağı olmayan herkesi çağrıştırıyor.",
+    "mehaz": "Azmettirenin belli olmaması halinde, kim olduğunun ortaya çıkmasını sağlayan fail veya diğer suç ortağı hakkında ... hapis cezasına hükmolunabilir. Diğer hallerde verilecek cezada, üçte bir oranında indirim yapılabilir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ÜSTSOY-ALTSOY NÜFUZU: ⅓–½ ARTAR",
+    "aciklama": "Aynı bilgi görselde iki kez (sağ kutu ve alt sıra) tekrarlanmış; çocukların azmettirilmesinde üstsoy-altsoy ilişkisinin aranmadığı hali yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m39_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.39 — YARDIM ETME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Bisikleti süren asıl fail ile iten yardımcı; yardım edenin cezası yarıya iner, ağ. müebbette 15–20, müebbette 10–15 yıl, diğerinde en çok 8 yıl.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tck/tck_m3_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.3 – ADALET VE KANUN ÖNÜNDE EŞİTLİK İLKESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Terazide fiilin ağırlığı = ceza; adalet kapısında herkese aynı ölçü, ayrıcalık ve ayrım yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tck/tck_m40_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.40 — BAĞLILIK KURALI (ÖZGÜ SUÇ)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Özel sıfat taşıyan kapıdan girer (fail); sıfatsızlar azmettiren/yardım eden olur; alt şeritte iştirak için suçun en az teşebbüs eşiği.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SIFATI TAŞIYAN TEK KİŞİ FAİL OLUR.",
+    "aciklama": "'Tek kişi' ifadesi yanlış izlenim verir: özel sıfatı taşıyan birden fazla kişi birlikte fail olabilir. Kanun 'ancak özel faillik niteliğini taşıyan kişi fail olabilir' der, sayı sınırı koymaz.",
+    "mehaz": "Özgü suçlarda, ancak özel faillik niteliğini taşıyan kişi fail olabilir. Bu suçların işleniş­ine iştirak eden diğer kişiler ise azmettiren veya yardım eden olarak sorumlu tutulur."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Özgü suçta sıfatı olan faildir; ötekiler azmettiren ya da yardım eden.",
+    "aciklama": "Başlıktaki 'bağlılık kuralı'nın asıl içeriği (1. fıkra: iştirak için kasten ve hukuka aykırı işlenmiş bir fiilin varlığı yeterli; her iştirakçi kendi kusuruna göre cezalanır) görselde yok; yalnız özgü suç (2. fıkra) ve teşebbüs eşiği (3. fıkra) anlatılmış.",
+    "mehaz": "Suça iştirak için kasten ve hukuka aykırı işlenmiş bir fiilin varlığı yeterlidir. Suçun işlenişine iştirak eden her kişi, diğerinin cezalandırılmasını önleyen kişisel nedenler göz önünde bulundurulmaksızın kendi kusurlu fiiline göre cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m41_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.41 — İŞTİRAK HÂLİNDE GÖNÜLLÜ VAZGEÇME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Banka soygununda üç ortaktan biri geri dönüp polis çağırır; yalnız o vazgeçme hükmünden yararlanır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İştirakte gönüllü vazgeçmeden sadece vazgeçen ortak yararlanır.",
+    "aciklama": "Kanundaki iki ek hal yok: suçun vazgeçenin gayreti dışında başka bir sebeple işlenmemiş olması veya vazgeçenin bütün gayretine rağmen işlenmiş olması hallerinde de vazgeçme hükümleri uygulanır.",
+    "mehaz": "Suçun; a) Gönüllü vazgeçenin gösterdiği gayreti dışında başka bir sebeple işlenmemiş olması, b) Gönüllü vazgeçenin bütün gayretine rağmen işlenmiş olması, Hallerinde de gönüllü vazgeçme hükümleri uygulanır."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m42_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.42 — BİLEŞİK SUÇ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kaynakçı tehdit ve alma parçalarını kaynaklayıp tek suç (yağma) yapar; içtima uygulanmaz.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Biri ötekinin unsuru olan iki suç tek bileşik suç sayılır.",
+    "aciklama": "Madde bileşik suçu 'biri diğerinin unsurunu VEYA AĞIRLAŞTIRICI NEDENİNİ oluşturması' diye tanımlar; ağırlaştırıcı neden hali çividen ve sahneden eksik.",
+    "mehaz": "Biri diğerinin unsurunu veya ağırlaştırıcı nedenini oluşturması dolayısıyla tek fiil sayılan suça bileşik suç denir. Bu tür suçlarda içtima hükümleri uygulanmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m43_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.43 — ZİNCİRLEME SUÇ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Aynı karar zincirinde tekrarlanan aynı suç tek ceza ve ¼–¾ artış; öldürme, yaralama, işkence, yağmada uygulanmaz.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "AYNI SUÇ AYNI MAĞDUR",
+    "aciklama": "Zincirin üç halkası birbirinden farklı suçları (cam kırma, cüzdan çalma, araç camı) gösteriyor ama hepsine 'aynı suç' yazılmış; sahne 'aynı suçun tekrarı' fikrini zayıflatıyor.",
+    "mehaz": "Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda, bir cezaya hükmedilir. Ancak bu ceza, dörtte birinden dörtte üçüne kadar artırılır."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ÖLDÜRME",
+    "aciklama": "İstisna listesinde 'öldürme' ve 'yaralama' yazıyor; kanunda 'KASTEN öldürme, KASTEN yaralama' denir (taksirli hallerde zincirleme uygulanabilir). Ayrıca tek fiille birden fazla kişiye karşı aynı suç (2. fıkra) ve mağduru belli olmayan suçlar yok.",
+    "mehaz": "Kasten öldürme, kasten yaralama, işkence ve yağma suçlarında bu madde hükümleri uygulanmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m44_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.44 — FİKRİ İÇTİMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tek kurşun hem kişiye hem kameraya çarpar; tek fiille doğan birden çok suçtan en ağır cezayı gerektiren suçla ceza verilir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "( VÜCUT DOKUNULMAZLIĞINA KARŞI SUÇ )",
+    "aciklama": "Plaket ve terazideki parantez içi açıklamalar çok küçük ve zor okunuyor; teraziin hangi kefesinin ağır olduğu da belirgin değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m45_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.45 — CEZALAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Yol ayrımı tabelası: ceza yalnız hapis ve adli para; başka ceza türü yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tck/tck_m4_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.4 — KANUNUN BAĞLAYICILIĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Canavar TCK kitabı 'KABUL EDİLMEZ' mührü basar; 'Bilmiyordum!' diyen sanık mazeret öne süremez.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kanunu bilmemek mazeret değildir.",
+    "aciklama": "Madde 'ceza kanunlarını bilmemek' mazeret sayılmaz der; çivi her kanunu bilmemekmiş gibi genelleştirmiş (örn. özel hukuk/idare kuralları için geçerli değil).",
+    "mehaz": "Ceza kanunlarını bilmemek mazeret sayılmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_m5_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.5 — ÖZEL KANUNLARLA İLİŞKİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "TCK genel hükümleri kökü olan bir ağaç; kaçakçılık, terör, orman, trafik dalları aynı köklerden beslenir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tck/tck_ozet_m247_266",
+  "baslik": "5237 TÜRK CEZA KANUNU • ÖZET (M.247-266) — KAMU İDARESİNE KARŞI SUÇLAR BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zimmet, irtikâp, rüşvet, görevi kötüye kullanma, sır açıklama ve direnme altı kutuda; ortak sonuç kamu idaresinin güvenilirliğinin zedelenmesi.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KASADAN ÇALAR, DEVLET MALINI KENDİNE GEÇİRİR",
+    "aciklama": "Zimmette mal, görevi nedeniyle zilyetliği kendisine devredilmiş veya koruma-gözetim yükümlülüğü altında olandır; 'kasadan çalar' hırsızlık gibi okunur ve zimmetin ayırt edici unsurunu (malın görevli olarak elinde olması) vermez.",
+    "mehaz": "Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZİMMET-İRTİKÂP-RÜŞVET",
+    "aciklama": "Başlık M.247-266 aralığını kapsıyor görünür, ancak aralıktaki madde 266 (görev araç-gerecini suçta kullanma) ve nüfuz ticareti, görevi yaptırmamak için direnme dışındaki bazı suçlar özette yok; özet 6 suçla sınırlı. 'Bir bakışta' için kabul edilebilir ama kapsam başlıkta belirtilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "tck/tck_ozet_m37_44",
+  "baslik": "5237 TÜRK CEZA KANUNU • ÖZET (M.37–44) — SUÇA KATILMA VE İÇTİMA BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sol sütunda fail, azmettiren, yardım eden, özgü suç bağlılığı; sağ sütunda bileşik, zincirleme (¼–¾) ve fikri içtima.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "SUÇ 1 (Daha Hafif)",
+    "aciklama": "Fikri içtima örneğinde etiketler m.44 kartıyla ters: burada SUÇ 1 (vücut dokunulmazlığına karşı) 'Daha Hafif', SUÇ 2 (mala karşı, kamera) 'Daha Ağır' denmiş ve terazide mala karşı suç ağır kefede; m.44 kartında vücut suçu 'EN AĞIR', mal suçu 'DAHA HAFİF'. Aynı setin iki kartı birbirini yalanlıyor ve insana ateş etmeyi mal zararından hafif gösteriyor.",
+    "mehaz": "İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Biri, diğerinin unsurunu oluşturur; ayrı ayrı sayılmaz.",
+    "aciklama": "Bileşik suçta 'ağırlaştırıcı neden' hali ve zincirlemede 'tek karar' ile kasten öldürme/yaralama/işkence/yağma istisnaları özetten çıkmış; 'bağlılık kuralı' başlığı altında yalnız özgü suç anlatılmış.",
+    "mehaz": "Biri diğerinin unsurunu veya ağırlaştırıcı nedenini oluşturması dolayısıyla tek fiil sayılan suça bileşik suç denir."
+   }
+  ]
+ }
+]

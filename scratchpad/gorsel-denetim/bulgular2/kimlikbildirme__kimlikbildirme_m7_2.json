@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m7_2",
+ "baslik": "1774 KİMLİK BİLDİRME KANUNU · M.7 — MEVSİMLİK TARIM İŞÇİSİ",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 7.5,
+  "genel": 8.5
+ },
+ "ozet": "Başka ilde çalışmak için geçici yer değiştiren mevsimlik tarım işçisinin kimlik bildirimini aile reisi değil doğrudan genel kolluk alır ve ÇSGB ile elektronik ortamda paylaşır.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "AİLE REİSİ DEĞİL",
+   "mehaz": "kimlik bildirimleri, bu kişilerin yaşadıkları geçici yerleşim alanlarında doğrudan kolluk kuvvetlerince alınır ve bu bildirimler Çalışma ve Sosyal Güvenlik Bakanlığı ile elektronik ortamda paylaşılır.",
+   "aciklama": "Kırmızı çarpı aile reisi etiketli, ailenin dışında duran yaşlı bir adama konmuş; ailenin babası ayrı. Kanun aile reisini açıkça dışlamıyor, yalnız kolluğun doğrudan aldığını söylüyor; sahne kimin kastedildiğini karıştırıyor. Ayrıca 'geçici yerleşim alanlarında' ve 'sürekli ikametinin dışında başka ilde' ayrıntısı eksik."
+  }
+ ],
+ "acildi": true
+}

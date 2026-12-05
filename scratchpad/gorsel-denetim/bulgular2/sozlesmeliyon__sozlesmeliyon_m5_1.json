@@ -1,0 +1,9 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_m5_1","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.5 — KAYNAK: YAŞ VE ALINMAZ HALLER",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Ocak'ın ilk günü yaş sınırlarını (subay 27/lisansüstü 32, astsubay 27/az okuyan 24) ve iki kapalı kapı ile ilişiği kesilenin ve askerî hâkim sınıfının alınmamasını gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Subay 27 lisansüstü 32, astsubay 27 veya 24;","mehaz":"yirmi yedi yaşını, lisansüstü eğitimini tamamlamış olanlardan otuz iki yaşını bitirmemiş olanlar","aciklama":"Sınır 'yaşını bitirmemiş olmak'tır (27 yaşını bitirmemiş); görsel yalnız '27' yazıyor, 'bitirmemiş' vurgusu yok, 27 yaşını bitirmiş biri alınmaz."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"ilişiği kesilen girenmez","mehaz":"Ancak, askerliğini yedek subay veya ... kısa dönem erbaş ve er ... olarak yapanlardan terhis edilenler veya askerlik hizmetini yapmakta olanlar sözleşmeli subay veya astsubay olabilirler.","aciklama":"İlişiği kesilenin girememesine istisna var (yedek subay/kısa dönem erbaş ve er olarak askerliğini yapanlar); görsel mutlak yasak gibi gösteriyor. Not: görseldeki yazı 'ilişiği kesilen GİREMEZ'."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Askerî hâkim sınıfı sözleşmeli YOK","mehaz":"Askerî hâkim sınıfına, sözleşmeli subay statüsünde personel alınmaz.","aciklama":"Yasak yalnız 'sözleşmeli subay statüsü' için; görsel genel yazıyor, astsubay vurgusu belirsiz ve uzman erbaş/azalan okuyan ayrıntısı yok. Küçük eksik."}
+]}

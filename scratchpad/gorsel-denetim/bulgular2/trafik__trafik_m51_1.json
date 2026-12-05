@@ -1,0 +1,14 @@
+{"gorsel":"trafik/trafik_m51_1","acildi":true,
+ "baslik":"2918 Karayolları Trafik Kanunu · M.51 ⭐ — HIZ SINIRINI AŞMA YAPTIRIMI",
+ "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+ "ozet":"Kelepçeli üç ehliyet 30, 60, 90 gün belge geri almayı basamaklı gösteriyor; yerleşim içi ve dışı aynı kademe, alt dilimlerde yalnız para cezası, radar ikaz cihazı yasak; hükümler doğru ama hangi km/s aşımının hangi güne denk geldiği yok.",
+ "bulgular":[
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"en üst 3 dilim: 30/60/90 GÜN",
+  "mehaz":"a) (7) numaralı alt bendinin ihlali halinde her seferinde 30 gün, b) (8) numaralı alt bendinin ihlali halinde her seferinde 60 gün, c) (9) numaralı alt bendinin ihlali halinde ise her seferinde 90 gün",
+  "aciklama":"Hangi aşımın hangi dilim olduğu yok (yerleşim içi 46-55 / 56-65 / 66+; dışı 51-60 / 61-70 / 71+ km/s). 'En üst 3 dilim' ezberlenir ama aşım miktarları ve para cezaları öğretilmiyor."},
+ {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"HIZINIZ 146 km/h",
+  "mehaz":"",
+  "aciklama":"Levha 90, ölçülen 146: bu 56 aşım demek; yerleşim dışında 51-60 (30 gün), yerleşim içinde 56-65 (60 gün). Görsel hangisi olduğunu söylemediği için örnek belirsiz ve ilk bakışta '30 gün' sanılabilir. Ayrıca 'km/h' yazılmış, Türkiye'de 'km/s' kullanılır."}
+ ]}

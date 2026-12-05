@@ -1,0 +1,14 @@
+{"gorsel":"trafik/trafik_m48_1","acildi":true,
+ "baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.48 — ALKOLLÜ / UYUŞTURUCU ARAÇ SÜRME",
+ "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+ "ozet":"Kasa kuleleri ve iptal damgasıyla alkolde belge geri alma süresinin 6 ay, 2 yıl, 5'er yıl diye artmasını, uyuşturucuda ise iptal ve TCK'yı gösteriyor; süreler kanunla uyuşuyor ama alkol sınırı ve para cezaları yok.",
+ "bulgular":[
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"alkol ilk → 6 AY, tekrar → 2 YIL / 5 YIL",
+  "mehaz":"0.50 promilin üzerinde alkollü olarak araç kullandığı tespit edilen sürücüler hakkında, fiili bir suç oluştursa bile, 25.000 Türk lirası idari para cezası verilir ve sürücü belgesi altı ay süreyle geri alınır. Hususi otomobil dışındaki araçları alkollü olarak kullanan sürücüler bakımından promil alt sınırı 0.21 olarak uygulanır.",
+  "aciklama":"Görselde 0.50 (özel otomobil) ve 0.21 (diğer araçlar) alt sınırları yok; bunlar sınavda sık sorulur. Tekrar sayımının son beş yıl içinde yapıldığı da belirtilmemiş."},
+ {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin",
+  "alinti":"uyuşturucu → İPTAL + TCK",
+  "mehaz":"Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücülere 150.000 Türk lirası idari para cezası uygulanır ve sürücü belgesi iptal edilir. Bu kişiler hakkında ayrıca Türk Ceza Kanunu hükümleri uygulanır.",
+  "aciklama":"İptal ve TCK doğru; para cezaları görselde hiç yok, yeniden belge için 5 yıl bekleme şartı da yok. Düşük ağırlık."}
+ ]}

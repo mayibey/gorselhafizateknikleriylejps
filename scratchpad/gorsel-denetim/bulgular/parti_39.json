@@ -1,0 +1,470 @@
+[
+ {
+  "gorsel": "aileuyg/aileuyg_ayirt_m29",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.6-12-17-29 AYIRT — KİM HANGİ TEDBİRİ VERİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Üç sütunda mülki amir (koruyucu), hâkim (koruyucu+önleyici) ve kolluk amiri (acil, 18-19-20-22) yetkisini ayırt ettiriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m11_10",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.11-10 — KREŞ VE GEÇİCİ KORUMA SÜRELERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kreş desteği (çalışmayana 4, çalışana 2 ay, tavan yarım asgari ücret) ve geçici korumada gideceği yeri kolluğa bildirme anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "taşınmada 24 saat önce haber",
+    "aciklama": "Yönetmelik m.10/2 'taşınma' demiyor; korunan kişi gideceği yere ilişkin acil durumlarda hemen, diğer hâllerde 24 saat öncesinden kolluğa bilgi verir. 'Taşınmada' ifadesi kapsamı daraltıyor/yanıltıyor.",
+    "mehaz": "Korunan kişi acil durumlarda hemen, diğer hallerde ise yirmidört saat öncesinden gideceği yere ilişkin olarak görevli ve yetkili kolluğa bilgi verir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GEÇİCİ KORUMA SÜRER",
+    "aciklama": "Rozet 'Geçici koruma sürer' diyor ama maddede geçici korumanın süresine dair sayı yok; başlıktaki 'süreleri' kafa karıştırıyor. Başlıkta 'M.11-10' sıralaması da ters (10-11)."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m12_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.12 — HÂKİM KORUYUCU TEDBİRLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hâkimin dört kendi tedbiri (işyeri değişikliği, ayrı yerleşim, aile konutu şerhi, yeni kimlik) ve mülki amirin beş tedbirini de verebilmesi anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "AİLE KONUTU ŞERHİ TALEP ÜZERİNE",
+    "aciklama": "Şerh için ayrıca Medeni Kanun şartlarının varlığı aranır; görselde yalnız 'talep üzerine' var.",
+    "mehaz": "4721 sayılı Türk Medenî Kanunundaki şartların varlığı hâlinde ve korunan kişinin talebi üzerine tapu kütüğüne aile konutu şerhi konulması."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m17_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.17 — HÂKİM ÖNLEYİCİ TEDBİRLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hâkimin şiddet uygulayana yönelik önleyici tedbirleri (hakaret/tehdit yasağı, uzaklaştırma, yaklaşma yasağı, silah teslimi, iletişim, alkol/tedavi) ve nafaka resimleniyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Hâkim önleyici uygulayana; nafakaya talepsiz hükmeder.",
+    "aciklama": "ÇİVİLE satırı koşulları atlıyor: tedbir nafakası yalnız şiddet uygulayan ailenin geçimini sağlıyorsa/katkıda bulunuyorsa ve Medeni Kanun'a göre nafakaya hükmedilmemişse talep olmadan verilir. Görseldeki 'm.43' ise tahsil usulüdür, hüküm m.17/3'tür.",
+    "mehaz": "Şiddet uygulayan, aynı zamanda ailenin geçimini sağlayan veya katkıda bulunan kişi ise hâkim, Türk Medeni Kanunu hükümlerine göre nafakaya hükmedilmemiş olması kaydıyla ... talep edilmese dahi tedbir nafakasına hükmedebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m1_2",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.1-2 — AMAÇ, KAPSAM VE DAYANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Şemsiye metaforuyla kadın, çocuk, aile bireyi ve ısrarlı takip mağdurunun korunduğu ve Kanun m.22'ye dayanıldığı gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "giremez",
+    "aciklama": "'giremez' etiketi neyin neye giremeyeceğini söylemiyor; anlamsız kalıyor. Kapsamın diğer yarısı (şiddet uygulayan hakkında önleyici tedbirler) görselde yok.",
+    "mehaz": "Bu Yönetmelik, ... şiddet uygulayan veya uygulama ihtimali olan kişiler hakkında şiddetin önlenmesine yönelik tedbirler ile bu tedbirlerin alınmasına ve uygulanmasına ilişkin usul ve esasları kapsar."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Korur dördü; dayanağı Kanun m.22.",
+    "aciklama": "'Dördü' neyi kastettiği ÇİVİLE satırında açık değil (kadın-çocuk-aile bireyi-ısrarlı takip mağduru)."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m29_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.29 — KOLLUK AMİRİ VE ONAY SÜRELERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kolluk amirinin acil aldığı tedbiri ilk iş günü onaya sunması; mülki amirin 48, hâkimin 24 saatte onaylamazsa tedbirin kalkması anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SÜRELER AZAMİDİR",
+    "aciklama": "Bu ifade maddede yok; 'azami' ifadesi 'onaya sunma' (en geç ilk işgünü) ile 48/24 saatlik onay süresini birbirine karıştırabilir.",
+    "mehaz": "Kolluk amiri, evrakı en geç tedbirin alındığı tarihi takip eden ilk işgünü içinde mülkî amirin onayına sunar. Mülkî amir tarafından kırk sekiz saat içinde onaylanmayan tedbirler kendiliğinden kalkar."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m30_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.30 — TEDBİR KARARININ VERİLMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Tedbirin en yakın hâkim/mülki amir/kolluktan istenebildiği, ilk seferde en çok 6 ay verildiği, tehlike sürerse uzatıldığı ve koruyucu tedbirde delil aranmadığı gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "En yakın mercie; ilk en çok 6 ay.",
+    "aciklama": "ÇİVİLE satırı 'koruyucu tedbirde delil aranmaz' ve 'tehlike sürerse uzatılır' unsurlarını içermiyor; görselde var ama özet satırında yok.",
+    "mehaz": "Koruyucu tedbir kararı verilebilmesi için, şiddetin uygulandığı hususunda delil veya belge aranmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m32_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.32 — GİZLİLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gizlilik kararıyla kimlik/adres bilgilerinin tüm kayıtlarda gizlenmesi, ifşanın TCK'ya tabi olması ve nüfus kaydındaki şerhin tedbir bitiminden 15 gün sonra silinmesi gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TEDBİR BİTİŞİ",
+    "aciklama": "Takvimin başlığı 'Tedbir bitişi' iken 15'inci gün halkalanmış; bitiş günü ile bitiş+15. gün karışıyor.",
+    "mehaz": "Gizlilik şerhi, tedbir kararının süresinin sona ermesini takip eden onbeşinci gün MERNİS veri tabanından silinir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TÜM RESMÎ KAYITLARDA GİZLİ",
+    "aciklama": "Gizlilik 'gerekli bulunması hâlinde, talep üzerine veya resen' tedbir kararıyla birlikte verilir; görsel otomatikmiş gibi anlatıyor.",
+    "mehaz": "Gerekli bulunması hâlinde, tedbir kararı ile birlikte talep üzerine veya resen ... tüm resmi kayıtlarda gizli tutulur."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m34_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.33-34 — İTİRAZ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Tedbir kararının tebliğinden itibaren 2 hafta içinde aile mahkemesine itiraz, duruşmasız dosya üzerinden 1 haftada karar ve kararın kesin olduğu anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m35_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.35 — YERİNE GETİRME VE KONTROL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Uzlaşma/arabuluculuk önerilemez; kolluk haftada en az bir ziyaret yapar, komşu/muhtardan bilgi alır, aynı gün ŞÖNİM'e bildirir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Arabuluculuk önerilemez; haftada bir ziyaret, 16.00'da ŞÖNİM.",
+    "aciklama": "Maddede saat 'en geç 16.00'ya kadar'dır; ÇİVİLE satırı ve saat görseli 'tam 16.00'da' bildirimi öğretiyor. Ayrıca ziyaret kontrolü yalnız önleyici tedbir kararlarına ilişkindir.",
+    "mehaz": "aynı gün en geç saat 16.00 ya kadar en seri vasıtalarla ŞÖNİM e bildirilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "UZLAŞMA / ARABULUCULUK",
+    "aciklama": "Kırmızı çarpı yazının üstüne biniyor, kelime kısmen okunmuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m37_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.37 — TEKNİK YÖNTEMLERLE TAKİP",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Hâkim teknik araçla takibe izin verebilir; ancak ses/görüntü kaydı, dinleme ve izleme yasaktır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m38_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.38 — ZORLAMA HAPSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Önceden ihtarlı tebliğ şartıyla ilk ihlalde 3-10, tekrarda 15-30 gün, toplam en çok 6 ay zorlama hapsi; tekerrür, koşullu salıverilme ve adli sicil yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m39_41xkume",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.39-41 — ŞÖNİM, KOORDİNASYON, EĞİTİM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Bakanlığın ŞÖNİM'i kurması (7/24), kurumlar arası koordinasyon, ayda en az 90 dk yayın ve eğitim/sertifika üç panelde anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "eğitim + sertifika",
+    "aciklama": "Sertifika, kamu personeline değil ortaöğretim ve yükseköğretim öğrencilerine mezuniyette verilir; görsel yetişkinlere eğitim sonrası sertifika gösteriyor. Kamu personeline eğitim programı m.41/1'dir.",
+    "mehaz": "Bu öğrencilere mezun oldukları tarihte Bakanlık ile Milli Eğitim Bakanlığı ya da Yükseköğretim Kurumu tarafından hazırlanan bir sertifika verilir."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "FARKINDALIK İLETİŞİM DESTEK YÖNLENDİRME",
+    "aciklama": "Maddede ŞÖNİM hizmetleri 'danışmanlık, rehberlik, yönlendirme ve izleme' diye geçer; 'farkındalık/iletişim/destek' etiketleri metinde yok.",
+    "mehaz": "güçlendirici ve destekleyici danışmanlık, rehberlik, yönlendirme ve izleme hizmetlerinin verildiği ... ŞÖNİM"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ŞÖNİM'i Bakanlık kurar; yayın ayda en az 90 dakika.",
+    "aciklama": "ÇİVİLE satırı ortalanmamış, sola kaymış (diğer kartlardan farklı), sağ kenara dayanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m3_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.3 — TANIMLAR: ŞİDDET VE KORUNAN KİŞİ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Şiddetin boyutları, korunan kişinin çocuğu kapsaması, ısrarlı takipte bağ aranmaması ve uyruk gözetilmemesi anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "ŞİDDET dört boyut",
+    "aciklama": "Yönetmelik m.3'teki şiddet tanımı beş boyutludur: fiziksel, cinsel, psikolojik, SÖZLÜ ve ekonomik. Görsel 'dört boyut' diyor ve sözlü şiddeti atlıyor (sınavda yanlış öğretir).",
+    "mehaz": "fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "mağdur uyruk farketmez",
+    "aciklama": "Uyruk gözetilmemesi 'mütekabiliyet ilkesi çerçevesinde'dir; koşulsuz değil.",
+    "mehaz": "Mütekabiliyet ilkesi çerçevesinde uyruğuna bakılmaksızın, Kanunda şiddet olarak tanımlanan tutum ve davranışlara ... maruz kalan ... kişiyi"
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m3_2",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.3 — TANIMLAR: HÂKİM, KOLLUK, ŞÖNİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hâkimin aile mahkemesi hâkimi, kolluğun polis-jandarma-sahil güvenlik olduğu ve ŞÖNİM'in 7/24 çalıştığı gösteriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m42_46xkume",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.42-46 — MALİ HÜKÜMLER",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Rücu (1 ay içinde ödenmezse 6183'e göre tahsil), nafakanın icradan harçsız tahsili, GSS, harç/masraf alınmaması ve Bakanlığın davaya katılması özetleniyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Masraf-harç alınmaz; rücu 1 ayda 6183'le.",
+    "aciklama": "Rücu 1 ayda yapılmaz: şiddet uygulayana tebliğ tarihinden itibaren 1 ay ödeme süresi verilir, ödenmezse 6183 sayılı Kanuna göre vergi dairesince takip edilir. ÇİVİLE bunu 'rücu 1 ayda 6183'le' diye süreyi yanlış işleme bağlıyor.",
+    "mehaz": "tebliğ tarihinden itibaren bir ay içinde ödenmesi hususu şiddet uygulayana tebliğ edilir. Ödemenin süresinde yapılmaması halinde bu tutar, 6183 sayılı ... Kanun hükümlerine göre ilgili vergi dairesi tarafından takip ve tahsil edilir."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "RÜCU FATURA GEÇİCİ MALİ YARDIM RÜCU TALEBİ",
+    "aciklama": "Kanunda 'fatura' diye bir belge yok (ödeme tutarı şiddet uygulayana tebliğ edilir); doğru terim 'geçici maddi yardım', görselde 'mali yardım' yazıyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "HARÇ MASRAF VERGİ PUL",
+    "aciklama": "Yasak işaretinin altındaki evrak yazısı kısmen kapanıp okunmuyor; Bakanlık figürünün Adalet Sarayı'na girişi etiketsiz, neye karşılık geldiği (m.46 davaya müdahil olma) anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m4_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.4 — İHBAR VE ŞİKÂYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İhbarın herkes için isteğe bağlı, kamu kurumları için derhâl zorunlu olduğu; sözlü ihbarın tutanağa geçtiği ve ŞÖNİM/Müdürlüğün olayı kolluk, mülki amir, hâkime yönlendirdiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ŞÖNİM dağıtır",
+    "aciklama": "Dağıtım hedefleri arasında Cumhuriyet başsavcılığı da var; görselde yalnız kolluk, mülki amir, hâkim gösteriliyor.",
+    "mehaz": "olayın özelliğine göre, kolluğa, mülki amire, Cumhuriyet başsavcılığına veya hâkime gecikmeksizin bildirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m5_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.5 — YAPILACAK İŞLEMLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kolluk işlem yapar, tedbiri niteliğe göre mülki amir/hâkime sunar; savcılık evrakı gönderir; her olay ve karar ŞÖNİM'e bildirilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kolluk niteliğe göre mülki amir veya hâkime sunar, her olayı ŞÖNİM'e bildirir.",
+    "aciklama": "Kolluk tedbiri onaya yalnız 'gecikmesinde sakınca bulunan hâllerde' sunar; bu koşul özette yok.",
+    "mehaz": "Gecikmesinde sakınca bulunan hallerde Kanun kapsamında almış olduğu koruyucu ve önleyici tedbirleri onaylanmak üzere tedbirin niteliğine göre mülki amire veya hâkime sunar."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m6_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.6 — MÜLKİ AMİR KORUYUCU TEDBİRLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Mülki amirin delil aramadan verdiği beş koruyucu tedbir: barınma, geçici maddi yardım, rehberlik-danışmanlık, geçici koruma, kreş.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "GEÇİCİ MADDİ YARDIM",
+    "aciklama": "Etiketin yanındaki para çantası simgesinde Türk lirası yerine '$' işareti var (para kesesi ise ₺); simge tutarsız."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m7_09",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.7-9 — BARINMA VE REHBERLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Konukevine derhâl kabul ve ŞÖNİM koordinasyonunda psikolojik, hukuki, mesleki, sosyal dört yönlü rehberlik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Güvenli barınmaya derhâl kabul, rehberlik dört yönlü.",
+    "aciklama": "Derhâl kabul yalnız mülki amir/kolluk amiri kararıyla kamu kurumu barınma yerlerine getirilenler için ve ayrıca karar/onay aranmadan geçerlidir; görsel bunu belirtmiyor.",
+    "mehaz": "Mülki amirin veya kolluk amirinin kararı ile kamu kurum ve kuruluşlarına ait barınma yerlerine getirilen şiddet mağduru, başka herhangi bir karar veya onay aranmaksızın barınma yerine derhal kabul edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "aileuyg/aileuyg_m8_1",
+  "baslik": "6284 UYGULAMA YÖNETMELİĞİ · M.8 — GEÇİCİ MADDİ YARDIM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Günlük asgari ücretin 1/30'una kadar, ilave kişi başına %20, en çok 1,5 kat; barınma varsa %50 azaltma; ayın 15 ve 30'unda bankaya ödeme, elden ödeme yok.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Günlük 1/30; ilave %20; tavan 1,5 kat.",
+    "aciklama": "ÇİVİLE satırı 'barınma varsa %50 azalır' ve 'elden ödenmez' unsurlarını içermiyor (görselde var). 1/30 'kadar' bir tavandır; ek olarak 16 yaşından büyükler için net asgari ücret esastır.",
+    "mehaz": "Korunan kişilere barınma yeri sağlanması hâlinde bu fıkrada belirlenen tutarlar yüzde elli oranında azaltılarak uygulanır."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ÖDEME GÜNLERİ",
+    "aciklama": "Takvimde Pazar sütunundaki '28' kadının başı/nesneler tarafından kısmen kesilmiş."
+   }
+  ]
+ }
+]

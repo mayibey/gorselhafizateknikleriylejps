@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m43_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.43 (1/1) — SİLAH TAŞIMA",
+"puan":{"dogruluk":5,"yazim":9,"ogreticilik":7,"genel":6},
+"ozet":"Parkta belinde silah görünen adama polis ceza yazıyor; 1.764 TL (2026) makbuzu, ruhsatsız + yasak olmayan silah + görünür taşıma üç şartı ve 'UNUTMA' kutusu var.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"şüpheli","alinti":"SİLAHINI GİZLİ TAŞIMAN YASAK DEĞİLDİR.","mehaz":"Yetkili makamlardan ruhsat almaksızın kanuna göre yasak olmayan silahları park, meydan, cadde veya sokaklarda görünür bir şekilde taşıyan kişiye, kolluk tarafından elli Türk Lirası idarî para cezası verilir.","aciklama":"Madde yalnız 'görünür taşıma' için idari para cezası koyuyor; ruhsatsız gizli taşımanın serbest olduğunu söylemiyor. Genel olarak ruhsatsız silah taşıma başka kanunda (6136) ayrıca yaptırıma bağlıdır; mehazda (5326) bu kanun geçmiyor, doğrulanamadı. Cümle sınavda 'gizli taşımak serbest' diye öğretebilir."},
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"6136 SAYILI KANUNDA YASAKLANMAYAN SİLAH","mehaz":"kanuna göre yasak olmayan silahları","aciklama":"5326 m.43 hangi kanundan söz ettiğini yazmıyor; '6136 sayılı' atfı mehazda yok. Ayrıca 'AMAÇ ŞİDDET DEĞİL, KAMU DÜZENİNİ KORUMAKTIR' ve 'HUZUR, GÜVENLİK VE ESENLİK' maddede olmayan gerekçe cümleleri."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"1.764 TL","mehaz":"elli Türk Lirası idarî para cezası verilir.","aciklama":"Mehazda 50 TL; 1.764 TL 2026 yeniden değerlemeli tutar, mehazdan doğrulanamadı (m.40 ile aynı katsayı, tutarlı). Yıl damgalı tutar güncel kalmayabilir. 'TAHSİL EDİLDİ' damgası kanunda yok."}
+]}

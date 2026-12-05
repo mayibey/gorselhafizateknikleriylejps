@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m19_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.19 — DAĞITIM: GEREĞİ / BİLGİ",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":7,"genel":8},
+"ozet":"Dağıtım bölümündeki 'Gereği' (işi yapacak) ve 'Bilgi' (haberdar olacak) ayrımını koşan ve gözlük takan memur sahneleriyle, yan yana iki sütunlu dağıtım kâğıdıyla anlatır.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Dağıtımda gereği işi yapar, bilgi sadece haberdar olur.","mehaz":"Belgenin birden fazla muhataba gönderilmesi durumunda dağıtım bölümüne yer verilir.","aciklama":"Dağıtım bölümünün yalnız birden fazla muhatap olduğunda konduğu ve yerinin (Ek varsa Ek'ten sonra, yoksa imzadan sonra, soldan) görselde ve ÇİVİLE satırında yok; yalnız Gereği/Bilgi tanımı var."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Gereği: işi yapar","mehaz":"“Bilgi:” kısmı ise “Gereği:” kısmı ile aynı satıra ve yazı alanının ortasına doğru yazılır.","aciklama":"Görsel iki sütunu gösteriyor ama 'Bilgi'nin aynı satırda ortaya doğru yazıldığı ve 'Bilgi' yoksa adların doğrudan Dağıtım altına yazıldığı belirtilmiyor."}
+]}

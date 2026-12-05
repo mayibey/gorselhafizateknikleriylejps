@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m28_3","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.28 (2/3) — KURUM 15 GÜN CEVAP.",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":7,"genel":7},
+"ozet":"Başvurucu dilekçeyi 'İLGİLİ KURUM' binasına doğru uzatırken, kurum görevlisi cevap zarfını mühürleyip 'MAHKEME GELEN EVRAK' kutusuna atıyor; 15 günlük cevap süresi dört adımda gösteriliyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"1. DİLEKÇE KURUMA TEBLİĞ EDİLİR.","mehaz":"Başvurunun usulden kabulü halinde mahkeme dilekçenin bir örneğini ilgili kamu kurum ve kuruluşuna tebliğ eder.","aciklama":"Tebliği yapan mahkemedir ve ancak usulden kabul sonrası yapılır; sahnede başvurucu dilekçeyi kuruma kendisi uzatıyor, mahkeme/usulden kabul adımı yok. Yanlış izlenim verebilir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İlgili kurum on beş gün içinde mahkemeye cevap verir.","mehaz":"Başvuru konusu idarî yaptırıma ilişkin işlem dosyasının tamamının bir örneği, cevap dilekçesi ile birlikte mahkemeye verilir.","aciklama":"Cevapla birlikte işlem dosyasının tamamının örneğinin verilmesi ve sürenin tebliğ tarihinden başlaması ÇİVİLE satırında yok."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KURUBL","mehaz":"","aciklama":"Sol alttaki yarı görünür kurum arması yazısı 'KURUM' yerine bozuk okunuyor; arka planda, kısmen karanlık."}
+]}

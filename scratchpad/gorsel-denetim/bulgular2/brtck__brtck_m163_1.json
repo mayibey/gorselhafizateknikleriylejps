@@ -1,0 +1,13 @@
+{"gorsel": "brtck/brtck_m163_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.163 — KARŞILIKSIZ YARARLANMA",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 9, "genel": 8},
+ "ozet": "Otomattan bedelsiz ürün çeken, şifreli yayını ücretsiz izleyen ve sayacı atlatan üç kişiyi üç basamakta (2-6 ay, 6 ay-2 yıl, 1-3 yıl) göstererek maddenin üç fıkrasını ceza süreleriyle ayırıyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "OTOMAT → 2-6 AY",
+   "mehaz": "iki aydan altı aya kadar hapis veya adli para cezası ile cezalandırılır.",
+   "aciklama": "Birinci ve ikinci fıkrada hapis ile adli para cezası seçimlik (veya); görsel yalnız hapis sürelerini veriyor. Seçimlik adli para cezası hiçbir yerde yok. Üçüncü fıkrada (1-3 yıl) yalnız hapis olduğu için bu fark da kaybolmuş."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Otomat-yayın-sayaç kaçak kullanımı; kaçak elektrik-su-gaz 1-3 yıl.",
+   "mehaz": "Abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun veya doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi halinde kişi hakkında bir yıldan üç yıla kadar hapis cezasına hükmolunur.",
+   "aciklama": "Üçüncü fıkrada ölçmeyi engelleyecek şekilde tüketim şartı var; çivide yalnız 'kaçak' deniyor, 'sayaç' atlatma unsuru dolaylı. Ayrıca ikinci fıkradaki 'sahibinin veya zilyedinin rızası olmadan' unsuru da yok."}
+ ]}

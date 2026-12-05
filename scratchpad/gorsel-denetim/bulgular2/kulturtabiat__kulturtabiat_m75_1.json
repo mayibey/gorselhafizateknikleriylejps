@@ -1,0 +1,14 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m75_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.75 — ELKOYMA → MÜZEYE TESLİM.",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+ "ozet": "Eldivenli bir görevlinin 'suçtan elkonulan varlık' poşetinden çıkardığı heykelciği müze vitrinine koyması üzerinden m.75'in tek cümlelik hükmünü anlatıyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Suç nedeniyle elkonulan varlıklar mutlaka müzeye teslim edilir.",
+   "mehaz": "Bu Kanun kapsamında kalan suçlar nedeniyle elkonulan taşınır kültür ve tabiat varlıkları müzeye teslim edilir.",
+   "aciklama": "Kanun 'taşınır' kültür ve tabiat varlıklarını söylüyor; görselde 'taşınır' kelimesi yok (taşınmaz varlık elkonulup müzeye götürülemez). 'Mutlaka' ifadesi kanunda yok, yalnız vurgu; ayrıca 'bu Kanun kapsamındaki suçlar' şartı çivide kayıp."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "M.75 — ELKOYMA → MÜZEYE TESLİM.",
+   "mehaz": "",
+   "aciklama": "Başlığın ikinci yarısı sıkıştırılmış küçük harflerle yazılmış ve sonda gereksiz nokta var; tek satırı sığdırmak için yazı daraltılmış, okunurluk düşük."}
+ ]}

@@ -1,0 +1,9 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m3_2","acildi":true,
+"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.3-II — TANIMLAR II: AİDİYET ZİNCİRİ / ARŞİV İMZA / ELEKTRONİK ONAY",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":6,"genel":7},
+"ozet":"Gülen kâğıt karakteriyle belgenin beşikten (doğuş) arşive ve çöpe (tasfiye) uzanan yaşamını, saat damgalarını ve E-ONAY etiketini göstererek aidiyet zinciri, arşiv imza ve elektronik onay tanımlarını anlatmaya çalışıyor; sahneler tanımlardan çok metaforla dolu.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"elektronik onay = paraf yerine e-kayıt","mehaz":"Elektronik onay: Güvenli elektronik imza kullanılmayan durumlarda paraf yerine geçecek kaydın elektronik ortamda alınmasını","aciklama":"'Güvenli elektronik imza kullanılmayan durumlarda' koşulu eksik; ÇİVİLE satırı da 'elektronik onay paraf yerine geçer' diyerek her durumda geçerliymiş gibi öğretiyor. 4. karede onay etiketi çöp kovasında (tasfiye) görünüyor, parafla ilişkisi sahneden anlaşılmıyor."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"arşiv imza = periyodik saat damgası","mehaz":"Arşiv imza: Kriptografik metodların zaman içerisinde koruyucu özelliğini yitirmesine karşı, periyodik olarak alınan zaman damgası ile korunan elektronik imzayı","aciklama":"Arşiv imza zaman damgası değil, zaman damgasıyla korunan elektronik imzadır; ayrıca 'saat damgası' terimi mevzuatta yok ('zaman damgası'). Gerekçe olan 'kriptografik yöntemlerin koruyucu özelliğini yitirmesine karşı' da verilmemiş."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"kullanım","mehaz":"Aidiyet zinciri: Belgenin hazırlanmasından tasfiyesine kadar olan sürecini","aciklama":"2. karenin etiketi yalnız 'kullanım'; doğuş→kullanım→arşiv→tasfiye aşamalarının hangisinin neyi gösterdiği anlatılmıyor, aidiyet zinciri tanımındaki 'delil ve aidiyetin korunması' fikri yok."}
+]}

@@ -1,0 +1,17 @@
+{"gorsel": "brtck/brtck_m159_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.159 — DAHA AZ CEZA (DOLANDIRICILIK)",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 6, "genel": 7},
+ "ozet": "Elinde 'GERÇEK ALACAK' damgalı borç senedi tutan alacaklının borçluyu sıkıştırması sahnesiyle, gerçek alacağı hileyle tahsilin 6 ay-1 yıl ve şikâyete bağlı daha az cezalı hâl olduğunu, alacak yoksa normal dolandırıcılığın (1-5 yıl) uygulandığını anlatıyor.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "6 AY-1 YIL",
+   "mehaz": "alacağı tahsil amacıyla işlenmesi halinde, şikayet üzerine, altı aydan bir yıla kadar hapis veya adli para cezasına hükmolunur.",
+   "aciklama": "Kanunda hapis ile adli para cezası seçimlik (veya). Görsel her yerde yalnız '6 AY-1 YIL' diyor; adli para cezası seçeneği hiç anılmıyor, ceza sadece hapis gibi öğretiliyor."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Gerçek alacağını hileyle tahsil = daha az ceza; 6 ay-1 yıl, şikâyete bağlı.",
+   "mehaz": "Dolandırıcılığın, bir hukuki ilişkiye dayanan alacağı tahsil amacıyla işlenmesi halinde",
+   "aciklama": "Kanun 'hukuki ilişkiye dayanan alacak' diyor; görsel 'gerçek alacak' diyor. Amaç unsuru (tahsil amacıyla) çivide var, ama alacağın hukuki ilişkiye dayanması ifadesi yok. 'Alacak hayalî ise normal dolandırıcılık' cümlesi mehazda yok, yorum."},
+  {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "BORCUNU ÖDEME VAKTİ! UNUTMUŞSUN GALİBA.",
+   "mehaz": "",
+   "aciklama": "Sahnede hile görünmüyor: alacaklı yalnız hatırlatıyor, borçlu 'HAKLISIN! HEMEN ÖDEYİM' diyor. Maddenin özü olan 'hileyle tahsil' sahnelenmemiş; terazideki 'HİLE (ARAÇ)' etiketi dışında hileyi anlatan unsur yok."}
+ ]}

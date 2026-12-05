@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m34_1", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.34 — ARAÇ MUAYENESİ SÜRE VE CEZA",
+ "puan": {"dogruluk": 6, "yazim": 9, "ogreticilik": 6, "genel": 6},
+ "ozet": "İki kapı metaforuyla muayenesiz araca ceza ve izin, emniyetsiz araca men ve istasyona sevk anlatılıyor; ceza tutarları ve ikinci aşamanın doğru koşulu eksik/bulanık.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "EMNİYETSİZ = MEN + İSTASYON",
+   "mehaz": "İzin verilen süre sonunda, muayenesi yapılmadan veya muayene sonucunda emniyetsiz raporu verilen araçların trafiğe çıkarılması hâlinde, araç sahibine 488 Türk lirası idari para cezası verilir.",
+   "aciklama": "Men ve istasyona sevk yalnız emniyetsiz rapora değil, izin süresi sonunda hâlâ muayenesiz araca da uygulanır; ayrıca 488 TL ceza vardır. Görsel 2. kapıyı yalnız 'emniyetsiz'e bağlıyor, muayenesiz araç ikinci aşamada eksik kalıyor."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Muayenesiz araç cezalı, emniyetsiz raporlu trafikten men edilip istasyona yollanır.",
+   "mehaz": "Muayenesi yapılmamış bir araçla trafiğe çıkılması hâlinde, araç sahibine 235 Türk lirası idari para cezası verilir. Bu araçlara, muayenelerinin yaptırılması için süre ve şartları Karayolları Trafik Yönetmeliğinde belirtilen şekilde izin verilir.",
+   "aciklama": "Başlıkta 'SÜRE VE CEZA' denmesine rağmen 235 TL ve 488 TL tutarları ile cezanın araç sahibine verildiği hiçbir yerde yok. 'ceza + izin', 'ARTAN CEZA' gibi soyut etiketler sayı vermiyor."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "MUAYENE SÜRESİ GEÇMİŞ",
+   "mehaz": "",
+   "aciklama": "Ön camdaki kâğıt ve 'İLK CEZA' fişi çok küçük; kâğıttaki yazı zor okunuyor. Başlık şeridi de sağ kenara sıkışık."}
+ ]}

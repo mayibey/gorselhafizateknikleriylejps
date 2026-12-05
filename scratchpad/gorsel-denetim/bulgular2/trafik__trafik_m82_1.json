@@ -1,0 +1,8 @@
+{"gorsel":"trafik/trafik_m82_1","baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.82 — KAZAYA EL KONMASINI SAĞLAMA YÜKÜMLÜLÜKLERİ","acildi":true,
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Üç şeritli düzenle kazadan geçen sürücünün ilk yardım ve haber yükümünü, akaryakıt istasyonunun ilk yardım malzemesini, garajın haber verme ve defter tutma yükünü gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"AKARYAKIT İSTASYONU","mehaz":"b) Şehirlerarası akaryakıt istasyonlarında, sahipleri veya işletenleri, belirlenen standartlara uygun ilk yardım malzemesini her an kullanılabilir durumda bulundurmaya,","aciklama":"Kanun yükümlülüğü yalnız 'şehirlerarası' akaryakıt istasyonlarına getiriyor; görselde ve ÇİVİLE satırında (akaryakıt istasyonu ilk yardım çantası bulundurur) 'şehirlerarası' yok, her istasyon sanılır. Standartlara uygunluk şartı da yok."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"SUÇ BELİRTİSİ / KAZA İZİ OLAN ARAÇ GELİNCE","mehaz":"c) ... ölüm veya yaralanma ile sonuçlanan bir kaza geçirmiş olduğu belli olan veya üzerinde suç belirtisi bulunan bir araç gelince gecikmeksizin zabıtaya haber vermeye ve bunları bir deftere işlemeye,","aciklama":"Kanunda her kaza izi değil, ölüm veya yaralanmayla sonuçlanan kaza geçirdiği belli olan araç ya da suç belirtisi taşıyan araç aranıyor; 'kaza izi olan araç' ifadesi kapsamı genişletiyor (küçük hasarlı araç da bildirilir sanılır)."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ZABITA 112","mehaz":"","aciklama":"Telefonda 'ZABITA 112' yazıyor; kanunda numara yok (mehazda yok), 112 genel acil çağrı numarası, zabıta numarası gibi sunulması yanıltıcı olabilir."}
+]}

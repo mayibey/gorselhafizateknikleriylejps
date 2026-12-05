@@ -1,0 +1,8 @@
+{"gorsel":"pvsk/pvsk_m5_2","acildi":true,"baslik":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) : M.5 — PARMAK İZİ KİMDEN ALINIR (6 HÂL)",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":5,"genel":6},
+"ozet":"Parmak izi alınan altı kişi grubunu aygıtın önünde sıralıyor; ancak başlık altı hâl derken zeminde dört etiket var ve kırmızı çarpılı kişi açıklanmıyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"belge başvurusu / vatandaşlık","mehaz":"b) Her çeşit silah ruhsatı, sürücü belgesi, pasaport veya pasaport yerine geçen belge almak için başvuruda bulunan, ... ç) Türk vatandaşlığına başvuruda bulunan,","aciklama":"Altı bent iki kutuda birleştirilmiş ('belge başvurusu / vatandaşlık', 'sığınma / gözaltı'); zeminde altı değil dört etiket var, altı simgeyle eşleşmiyor. Hangi kişinin hangi hâl olduğu okunamıyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"kolluk-güvenlik","mehaz":"c) Başta polis olmak üzere, genel veya özel kolluk görevlisi ya da özel güvenlik görevlisi olarak istihdam edilen,","aciklama":"Etiket 'istihdam edilen' unsurunu vermiyor; ayrıca sağdaki kırmızı çarpılı kişinin neyi temsil ettiği (parmak izi alınmaz mı?) yazıyla belli değil, kanunda böyle bir 'alınmaz' hali de yok. Sığınma bendindeki 'ülkeye giriş yapan sair yabancı' da eksik."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) : M.5 — PARMAK İZİ KİMDEN ALINIR (6 HÂL)","mehaz":"","aciklama":"Başlık ayracı ':' ile yazılmış; öbür kartlarda '·' kullanılıyor (tutarsızlık). ÇİVİLE satırında 'kolluk' ve 'belge' kısaltmaları başlıktaki sayımla örtüşmüyor."}
+]}

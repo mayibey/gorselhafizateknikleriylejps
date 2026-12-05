@@ -1,0 +1,30 @@
+{
+ "gorsel": "trafik/trafik_m12_1",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.12 — İL VE İLÇE TRAFİK KOMİSYONLARI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 6,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Üstte vali başkanlığında il komisyonu ve yürürlük kapısı, altta kaymakam başkanlığında ilçe komisyonu; kararın vali onayıyla yürürlüğe girmesini anlatır.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "İle vali ilçeye kaymakam başkanlık eder, yürürlük vali onayıyla başlar.",
+   "mehaz": "",
+   "aciklama": "ÇİVİLE satırı 'İle' diye başlıyor; doğrusu 'İlde' (illerde vali, ilçelerde kaymakam). Cümle bozuk, 'ile' bağlacı gibi okunuyor. OCR da aynı 'İle' okudu."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "yürürlük: VALİ onayı",
+   "mehaz": "�l�e Trafik Komisyonu kararlar�, �l Trafik Komisyonunca incelenip vali taraf�ndan onayland�ktan sonra y�r�rl��e girer.",
+   "aciklama": "İlçe kararlarının önce İl Trafik Komisyonunca incelenmesi gerektiği görselde yok; yalnız 'vali onayı' deniyor. Zarf okunun ilçeden ile gitmesi var ama etiketlenmemiş. Ayrıca başkan 'vali veya yardımcısı' diye geçiyor, bu da eksik."
+  }
+ ]
+}

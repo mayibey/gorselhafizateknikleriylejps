@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_mek3_1",
+ "baslik": "1774 Kimlik Bildirme Kanunu · EK M.3 — ARAÇ / GEMİ KİRALAMA: GPS + ANLIK",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Araç kiralayan işletme kayıt tutar ve terminale bağlanır, teslimde anlık bildirir, araçta GPS bulundurur ve konum kaydını üç yıl saklar; sahte kimlik ve veri sızdırma TCK ile cezalanır.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Kiralanan araç teslimde anlık bildirilir, GPS zorunlu, konum kaydı üç yıl saklanır.",
+   "mehaz": "kayıtları usulüne uygun şekilde bilgisayarda tutmak, genel kolluk kuvvetlerinin her an incelemelerine hazır bulundurmak, bilgisayar terminallerini genel kolluk kuvvetlerinin bilgisayar terminallerine bağlamak ...",
+   "aciklama": "Kayıtları kolluğun her an incelemesine hazır bulundurma ve idari para cezası/ruhsat iptal unsurları görselde yok; 'gemi/deniz aracı' başlıkta var ama sahnede yalnız arka planda küçük bir tekne görünüyor."
+  }
+ ],
+ "acildi": true
+}

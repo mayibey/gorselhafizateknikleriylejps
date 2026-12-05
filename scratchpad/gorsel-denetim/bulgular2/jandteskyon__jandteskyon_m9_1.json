@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m9_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.9 — GÖREV ALANI SAYILAN HALLER",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Jandarma figürü üç kırmızı kartla (polis yok, özel kolluk alanında suç, özel kolluk yokluğunda suç) 'normal görev alanı' halkasının dışına adım atıyor; m.9'daki üç hâlde o yerin görev alanı sayıldığını gösteriyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GEÇİCİ GÖREV YETKİSİ","mehaz":"jandarmanın görevlendirilmesi ya da kendiliğinden olaya elkoyması mümkündür. Bu gibi durumlarda jandarmanın görev yaptığı o yer, jandarmanın görev alanı sayılır.","aciklama":"1. fıkradaki üç hâl için mehazda 'geçici' ifadesi yok; 'geçici' kavramı yalnız 2. fıkradaki koruma-kollama görevi için geçiyor. Kartlardaki 'GEÇİCİ' etiketi yanıltıcı olabilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Polis yoksa veya özel kolluk alanında/yokluğunda ilgili suç varsa orası jandarmanın görev alanı sayılır.","mehaz":"jandarmanın görevlendirilmesi ya da kendiliğinden olaya elkoyması mümkündür.","aciklama":"Görselde 'jandarmanın görevlendirilmesi veya kendiliğinden olaya el koyması' unsuru ve 'jandarma sorumluluk alanı dışında olmakla birlikte' koşulu yok. Ayrıca 2. fıkradaki 'iç güvenliği kurumlar kendi mevzuatına göre yürütür' hükmü sağ kutuda var ama çivile satırında yok."}]}

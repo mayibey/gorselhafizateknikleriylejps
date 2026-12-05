@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m10_1","acildi":true,"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.10 — SORUMLULUK ALANI SINIR KOMİSYONU",
+"puan":{"dogruluk":9,"yazim":8,"ogreticilik":8,"genel":8},
+"ozet":"Jandarma-polis sorumluluk sınırlarını vali/kaymakam başkanlığındaki komisyonun belirlediğini, İçişleri Bakanı onayını, iki ayrı 3 aylık süreyi ve anlaşmazlıkta mülki amirin kesin kararını harita masası sahnesiyle anlatıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ESINIR KROKISI","mehaz":"","aciklama":"Soldaki kitabın kapağında 'SINIR KROKİSİ' yerine başında fazladan harfle 'ESINIR KROKISI' okunuyor; küçük, stilize arka plan yazısı, OCR yakalamadı."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Sınırı vali/kaymakam başkanlığında komisyon belirler, 3 ayda düzenlenir, kararı İçişleri Bakanı onaylar.","mehaz":"Komisyon, vali veya kaymakamın çağrısı üzerine toplanır. Büyükşehir, il veya ilçe belediyesi kurulması, kaldırılması ya da kentleşme veya diğer sebeplerle sınırlarda değişiklik olması halinde, değişikliğin yürürlüğe girdiği tarihten itibaren en geç üç ay içerisinde sorumluluk alanları yeniden düzenlenir.","aciklama":"ÇİVİLE satırında '3 ayda düzenlenir' hangi 3 ay olduğunu söylemiyor (sınır değişikliğinden sonra yeniden düzenleme); devir-teslim 3 ayı ve anlaşmazlıkta mülki amirin kesin kararı özet satırında yok."}
+]}

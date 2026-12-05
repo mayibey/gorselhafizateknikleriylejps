@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m19_1","acildi":true,"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.19 — UMUMA AÇIK EĞLENCE YERLERİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Gece kulübü önünde jandarmanın 7 günde görüş verdiğini (ruhsatı vermediğini), izinsiz açılanın kapatıldığını ve kumar-uyuşturucu-fuhuş gibi kat'i delilin mülki amire bildirildiğini gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Jandarma eğlence ruhsatına 7 günde görüş verir;","mehaz":"ruhsatı jandarmanın görüşü alındıktan sonra belediye ve mücavir alan sınırları içinde belediyeler; bu alanların dışında il özel idareleri tarafından verilir.","aciklama":"Ruhsatı kimin verdiği (belediye / mücavir alan dışında il özel idaresi) görselde ve ÇİVİLE satırında yok; 'ruhsatı vermez' denip veren makam söylenmiyor. 'Jandarma sorumluluk alanında' kaydı da yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"izinsiz açılan kapatılır, kat’i delilde mülki amire bildirilir.","mehaz":"Jandarma tarafından kat’i delil elde edilmesi halinde; a) Kumar oynanan umumi ve umuma açık yerler ... b) ... uyuşturucu madde ... c) ... fuhuş yapılan evler ve yerler, ç) ... genel ahlaka zararı dokunacak oyun oynatılan ... gereği yapılmak üzere mülki amire bildirilir.","aciklama":"Kat'i delil listesinde yalnız kumar, uyuşturucu, fuhuş gösterilmiş; genel ahlaka aykırı oyun/temsil, lokallerin umuma açık yer durumuna gelmesi ve rahatsız edici tanıtım yapanlar gibi bentler eksik."}
+]}

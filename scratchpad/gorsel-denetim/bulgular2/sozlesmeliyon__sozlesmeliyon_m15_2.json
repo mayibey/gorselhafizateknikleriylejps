@@ -1,0 +1,30 @@
+{
+ "gorsel": "sozlesmeliyon/sozlesmeliyon_m15_2",
+ "baslik": "SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.15 — FESİH SEBEPLERİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "İki kırmızı dosya üzerinde ön sözleşmenin (1/3 devamsızlık) ve sözleşmenin (mahkûmiyet, disiplin, nitelik/sağlık kaybı, 90 gün sıhhi izin, ayırma cezası) fesih nedenlerini sıralıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "3) NİTELİK/SAĞLIK kaybı",
+   "mehaz": "c) Yetersizlik nedeniyle kendisinden istifade edilemeyeceği, sıralı sicil üstlerinin düzenleyeceği sicil belgesi ile anlaşılmak.",
+   "aciklama": "Yetersizlik (sicil belgesi), ahlaki durum ve yasadışı siyasi/irticai faaliyet nedenleri sözleşme fesih listesinde yok; liste 5 maddeyle sınırlı kalmış."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "SIHHİ İZİN: 90 GÜN aşımı",
+   "mehaz": "hariç olmak kaydıyla, bir sözleşme yılı içinde alınan hava değişimi, istirahat ve benzeri sıhhi izin süresi toplamı doksan günü geçmek.",
+   "aciklama": "Sayı doğru; ancak 'bir sözleşme yılı içinde' ve harp/kaza/kronik hastalık/doğum izni istisnaları yok, ÇİVİLE satırı kayıtsız '90 gün' diyor."
+  }
+ ],
+ "acildi": true
+}

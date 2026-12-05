@@ -1,0 +1,38 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_m15_1",
+ "acildi": true,
+ "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.15 — İLGİ",
+ "puan": {
+  "dogruluk": 7,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "İlgi vagonlarını eskiden yeniye dizen tren metaforuyla, birden çok ilginin tarih sırasıyla '…tarihli ve …sayılı yazımız' kalıbıyla yazılıp sonuna nokta konulduğunu anlatıyor; ancak harf sıralama kuralını rakamla gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "20.03.2021 tarihli ve 789 sayılı yazımız",
+   "mehaz": "Sıralamada, Türk alfabesinde yer alan bütün küçük harfler, kendilerinden sonra kapama parantez işareti “)” konularak kullanılır (Örnek 7).",
+   "aciklama": "Sağ alttaki ilgi listesinde sıralama 1, 2, 3, 4 rakamlarıyla (yuvarlak numaralı) gösterilmiş; yönetmeliğe göre ilgiler a), b), c), ç) biçiminde küçük harf + kapama parantezi ile sıralanır. Görsel yanlış biçim öğretiyor; bu kural ayrıca sınavda sorulabilir."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "01.01.2018 tarihli ve 123 sayılı yazımız",
+   "mehaz": "İlgide, “… tarihli ve … sayılı …” ibaresi kullanılır ve ilginin sonuna nokta (.) işareti konulur (Örnek 7).",
+   "aciklama": "Panel 4'teki listede yalnız son satırın sonunda nokta var ('ve 101 sayılı yazımız.'); 1., 2. ve 3. satırların sonunda nokta yok. Kural her ilginin sonuna nokta konmasını söylüyor; görsel tutarsız."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "İlgi vagonları eskiden yeniye sıralanır, sonuna nokta konur.",
+   "mehaz": "“İlgi:” yan başlığı, muhatap bölümünün son satırından itibaren iki satır boşluk bırakılarak ve yazı alanının solundan başlanarak yazılır",
+   "aciklama": "Çivile satırında harfle sıralama ('a), b)') ve '…tarihli ve …sayılı' kalıbı yok; 'ilgi vagonları' metaforu 'tren' ifadesiyle yalnızca sıralama ve nokta kuralını veriyor. Harf sıralama kuralı eksik kalıyor."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"gorsel":"brtck/brtck_m206_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.206 — RESMÎ BELGENİN DÜZENLENMESİNDE YALAN BEYAN",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Dürüstçeyi yazan yetkili ile uzayan burunlu yalan beyan sahibini tek sahnede gösterip 3 ay-2 yıl hapis veya adli para cezasını ve m.204 ile ayrımı veriyor; fail 'sivil' diye daraltılmış, 'memur' terimi kullanılmış.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"BU SUÇTA SUÇLU, YALAN BEYANDA BULUNAN SİVİLDİR.","mehaz":"Bir resmi belgeyi düzenlemek yetkisine sahip olan kamu görevlisine yalan beyanda bulunan kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.","aciklama":"Kanun fail olarak 'kişi' diyor; sivil olma şartı yok (başka bir kamu görevlisi de yalan beyan verirse faildir). Görsel faili 'sivil' ile sınırlıyor."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"kesin","alinti":"YETKİLİ MEMUR DÜRÜSTÇE YAZIYOR","mehaz":"resmi belgeyi düzenlemek yetkisine sahip olan kamu görevlisine yalan beyanda bulunan kişi","aciklama":"Kanunun terimi 'kamu görevlisi'; görselde 'memur' (sahne etiketi, alt şerit, ÇİVİLE satırı) kullanılmış."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"MEMUR KENDİSİ YALAN BELGE DÜZENLERSE m.204 (daha ağır) UYGULANIR.","mehaz":"gerçeğe aykırı olarak belge düzenleyen veya sahte resmi belgeyi kullanan kamu görevlisi üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.","aciklama":"Hüküm m.204/2'ye uygun; yalnız 'yalan belge' sözü 'gerçeğe aykırı belge düzenleme' olarak yazılsa daha doğru olurdu."}
+]}

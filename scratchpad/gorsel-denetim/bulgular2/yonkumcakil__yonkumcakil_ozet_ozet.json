@@ -1,0 +1,8 @@
+{"gorsel":"yonkumcakil/yonkumcakil_ozet_ozet","acildi":true,"baslik":"KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ • ÖZET — KUM-ÇAKIL YÖNETMELİĞİ BİR BAKIŞTA.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+"ozet":"Nehir boyunca 1-6 numaralı durakla yönetmeliği özetliyor (2872 dayanak, köprüye 750/1000 m, 1,5 m kazık ve talveg, Tarım görüşü, Çevre denetimi, ceza+durdurma); anlatım telgraf gibi kısa.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"ÇED?","mehaz":"","aciklama":"Yol ayrımındaki 'ÇED?' tabelası mehaz metninde (Madde 3-15) geçmiyor; ÇED yükümlülüğü bu maddelerde yazılı değil, mehazda yok. Öğrenciye kanunda olmayan bir adım öğretebilir."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Temel 2872, mesafe 750/1000, kazık 1,5 m, görüş Tarım denetim Çevre.","mehaz":"Akarsu ve dere yatakları üzerinde inşa edilmiş köprü, menfez ve benzeri sanat yapıları bulunan ... menba yönünde 750 metre ve mansap yönünde 1000 metreden daha yakın mesafe bırakarak yaklaşılacak hallerde","aciklama":"Çivile satırı tam cümle değil, kesik anahtar kelime dizisi; 750/1000'in neyin (köprü, menfez) hangi yöne (menba/mansap) mesafesi olduğu ve yasağın bu olduğu belirtilmiyor. 'Ceza + durdurma' çivile satırında yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"750/1000 mesafe","mehaz":"menba yönünde 750 metre ve mansap yönünde 1000 metreden daha yakın mesafe bırakarak yaklaşılacak hallerde","aciklama":"Hangisinin menba, hangisinin mansap olduğu görselde yok; bayraklar yalnızca 750 ve 1000 yazıyor."}
+]}

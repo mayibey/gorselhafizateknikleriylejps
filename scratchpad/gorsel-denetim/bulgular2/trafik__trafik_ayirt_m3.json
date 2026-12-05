@@ -1,0 +1,54 @@
+{
+ "baslik": "2918 Karayolları Trafik Kanunu · AYIRT — KARIŞAN KAVRAMLAR",
+ "puan": {
+  "dogruluk": 6,
+  "yazim": 7,
+  "ogreticilik": 3,
+  "genel": 4
+ },
+ "ozet": "Hak/üstünlük, durma/duraklama/park ve trafik zabıtası/genel zabıta çiftlerini kapı sahnesiyle yan yana koyuyor ama hiçbir kavramın tanımını vermiyor; ÇİVİLE satırı anlaşılmaz.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "Hak öncelik üstünlük görevde, tutanak trafik zabıtasının adli yön genelin.",
+   "mehaz": "Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır.",
+   "aciklama": "ÇİVİLE satırı tam cümle değil, kelime yığını; 'adli yön genelin' anlamsız. Sınavda ayırt ettirmesi gereken fark (geçiş hakkı ile geçiş üstünlüğü, durma/duraklama/park) bu satırdan çıkmıyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "DURMA DURAKLAMA PARK",
+   "mehaz": "Durma: Her türlü trafik zorunlulukları nedeni ile aracın durdurulmasıdır. Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır. Park etme: Araçların, durma ve duraklaması gereken haller dışında bırakılmasıdır.",
+   "aciklama": "Üç kavram yalnız adıyla ve ikonla veriliyor; ayırt edici ölçüt (zorunluluk / kısa süreli indir-bindir-yükle / bırakma) yazılmamış. İkonlar da ölçütü tam yansıtmıyor (kronometre duraklamayı süre ile ilişkilendiriyor)."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "HAK ÜSTÜNLÜK",
+   "mehaz": "Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlamalarına uymama hakkı ve ayrıcalığıdır.",
+   "aciklama": "Geçiş hakkı = öncelik, geçiş üstünlüğü = görevdeki özel araçların kısıtlamalara uymama ayrıcalığı. Görselde 'Hak' için yaya ikonu, 'Üstünlük' için ışıklı ikon var ama kavramlar tanımlı değil; ayrıca 'geçiş' kelimesi hiç geçmiyor."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "TESPİT TUTANAĞI",
+   "mehaz": "El koyduğu trafik kazalarında trafik kaza tespit tutanağı düzenlemek.",
+   "aciklama": "Kanunda 'trafik kaza tespit tutanağı' var; 'ADLİ YÖN' ve 'GENEL ZABITA' ilişkisi mehazda doğrulanamadı. Hangi tutanak/görevin hangi zabıtaya ait olduğu görselde açık değil."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "DOĞRU İLİŞKİ",
+   "mehaz": "",
+   "aciklama": "Her üç grupta 'DOĞRU İLİŞKİ' mührü ve üstüne çarpı işaretli ok var; hangi eşleşmenin doğru, hangisinin yanlış olduğu anlaşılmıyor, mesaj çelişkili."
+  }
+ ],
+ "gorsel": "trafik/trafik_ayirt_m3",
+ "acildi": true
+}

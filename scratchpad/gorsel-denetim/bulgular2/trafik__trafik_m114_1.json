@@ -1,0 +1,46 @@
+{
+ "baslik": "2918 Karayolları Trafik Kanunu · M.114 — SUÇ VE CEZA TUTANAKLARI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Tutanağı düzenleyen kurumları (EGM, JGK, Ulaştırma ve Altyapı, Karayolları), açık kimlik yerine personel tanıtım numarasını, mahkemeye 7 iş günü ve her suça ayrı ceza kurallarını masa üstü sahnesinde veriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Tutanağı Emniyet-Jandarma-Ulaştırma-Karayolları personeli düzenler",
+   "mehaz": "... yetki sınırları içinde Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı personeli ile Ulaştırma ve Altyapı Bakanlığının ve Karayolları Genel Müdürlüğünün ilgili birimlerinin il ve ilçe kuruluşlarında görevli ve yetkili kılınmış personelince tutanak düzenlenir.",
+   "aciklama": "'Yetki sınırları içinde' ve Ulaştırma/Karayolları için 'ilgili birimlerin il ve ilçe kuruluşlarında görevli ve yetkili kılınmış personel' şartı yok; kurumun tüm personeli tutanak düzenleyebilirmiş gibi okunuyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "açık kimlik yerine tanıtım numarası yazılır",
+   "mehaz": "Bu Kanun kapsamında düzenlenen idari para cezası karar tutanakları ile diğer tutanaklara, görevli ve yetkili personelin açık kimliği yerine personel tanıtım numarası yazılır.",
+   "aciklama": "Kural idari para cezası karar tutanakları ve diğer tutanaklar için; görselde 'idari para cezası' tutanağı örnek verilmiş ama 'diğer tutanaklar' kapsamı yazılmamış. Ayrıca bu hüküm 12/2/2026 tarihli 7574 s. Kanunla eklenmiş yeni hüküm; görseldeki '2026' damgası bunu gösteriyor ancak tarihi/kaynağı açıklamıyor."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "SİNYAL İHLALİ",
+   "mehaz": "",
+   "aciklama": "'Sinyal ihlali' ile 'kırmızı ışık ihlali' ayrı fişler olarak veriliyor; kanun metninde bu ayrım yok, aynı fiil iki kez örneklenmiş izlenimi veriyor. Tutanak form alanları (TUTANAK NO, İHLAL MADDESİ...) da kanundan değil çizimden. Bulgu şüpheli."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "her suça ayrı ceza",
+   "mehaz": "Birkaç trafik suçunun bir arada işlenmesi halinde her suç için ayrı ceza uygulanır.",
+   "aciklama": "Doğru; 'bir arada işlenmesi halinde' koşulu ve 7 iş günü kuralının yalnız 'yargı yetkisine giren suçlar' için olduğu fiş sahnesinde açık değil (ÇİVİLE 'yargı tutanağı' diyor, doğru)."
+  }
+ ],
+ "gorsel": "trafik/trafik_m114_1",
+ "acildi": true
+}

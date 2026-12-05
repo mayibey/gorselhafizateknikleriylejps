@@ -1,0 +1,9 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_m14_1","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.14 — YENİLEME VE UZATMA.",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":6,"genel":7},
+"ozet":"Takvim üzerinde sözleşme bitişinden 6 ay önce ilk amire yenileme dilekçesi verilir, 3 ay kala bildirim yoksa sözleşme kendiliğinden biter; altta yurtdışı öğrenimde 2 katı ve aylıksız izin kadar uzatma var.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"3 AY KALA bildirim yoksa biter","mehaz":"Her sözleşme süresinin sona erme tarihinden en az 3 ay önce taraflar sözleşmeyi yenileyeceklerine dair yazılı bildirimde bulunmadıkları taktirde sözleşme kendiliğinden sona erer.","aciklama":"Bildirim 'yazılı' ve 'taraflar' (hem personel hem komutanlık) tarafından yapılır; görselde kimin bildirimi olduğu belirsiz, ÇİVİLE'de 'yazılı' ve 'taraflar' yok. '3 ay kala' da 'en az 3 ay önce' demektir; ifade kısa."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"YURTDIŞI 6 AY + ÖĞRENİM","mehaz":"yabancı memleketlere 6 ay veya daha uzun süreli öğrenim, staj, kurs... gidenlerin sözleşme süreleri, gidiş ve dönüş tarihleri arasında geçen sürenin iki katı kadar; ... yurtiçindeki fakülte ve yüksekokullarda öğrenim yapanlarla ... sözleşme süreleri ise buralarda geçen süreler kadar uzatılır.","aciklama":"'2 KATI UZATMA' yalnız yurtdışı içindir; yurtiçi öğrenimde süre kadar (1 kat) uzatılır ve görselde bu yok. Ayrıca staj, kurs, ihtisas ve '6 ay veya daha uzun' ayrıntısı, uzatmanın yaş haddini geçemeyeceği sınırı eksik; 'öğrenim' tek başına yanıltıcı."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"SÜRE DURUR","mehaz":"","aciklama":"Sahnedeki 'SÜRE DURUR' saati mehazda karşılığı olmayan bir ifade; uzatmanın 'sürenin durması' olduğu izlenimi verir. Ayrıca '000 GÜN' sayacı anlamsız, öğretici değil."}
+]}

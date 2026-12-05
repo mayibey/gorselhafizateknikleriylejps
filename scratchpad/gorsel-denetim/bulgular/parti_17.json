@@ -1,0 +1,578 @@
+[
+ {
+  "gorsel": "jandteskyon/jandteskyon_ayirt_m8",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.8 AYIRT - MÜLKİ / ADLİ / EMNİYET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mülki, adli ve askeri görev ayrımını gösterir; çivile satırı özlü.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m10_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.10 - SORUMLULUK ALANI SINIR KOMİSYONU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sınır komisyonu işleyişini anlatır; kroki etiketinde yazım şüphesi var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ESINIR_KROKİSİ",
+    "mehaz": "",
+    "aciklama": "Etiket bozuk görünüyor (Türkçe karakter/boşluk karışmış olabilir). Görselde gözle teyit edilmeli; OCR bu kelimeyi net vermedi."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m11_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.11 — MÜLKİ GÖREVLER (CAN-IRZ-MAL)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Jandarmanın mülki görevlerini sahnelerle gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m18_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.18 — ATEŞLİ / AV TÜFEĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silah ve av tüfeği izin işlemleri ile kesintisiz denetimi anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m19_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.19 — UMUMA AÇIK EĞLENCE YERLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ruhsat için 7 günde görüş ve izinsiz açılanın kapatılması doğru verilmiş.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m1_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.1-2 - AMAÇ VE DAYANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Amaç ve dayanak (2803 m.24) kartı; bir etikette yazım şüphesi var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "MAKANMLARLA",
+    "mehaz": "",
+    "aciklama": "Kelime bozuk görünüyor ('MAKAMLARLA' olmalı). OCR ayrıca okumadı; görselde teyit edilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m21_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.21 — GÜRÜLTÜNÜN YASAKLANMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Saat 24 sonrası gürültü yasağı ve 48 saat önceden bildirim mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m24_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.24 — CEZA İNFAZ KURUMU DIŞ KORUMASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İnfaz kurumunun dış korumasının jandarmada olduğu anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m25_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.25-35 - SEVK VE NAKİL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sevkin yazılı istemle, infaz kurumu aracıyla yapılması anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m38_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.38 — ADLİ GÖREVLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Soruşturmada savcının emir verdiği anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m39_1",
+  "baslik": "m.39 ADLİ GÖREVİN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gözaltı masraflarının adli makama çıkana kadar JGK bütçesinden ödenmesi (m.40) doğru; kart m.39 başlığı altında m.40 içeriğini verir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "m.39",
+    "mehaz": "Madde 40- (1) Gözaltına alınan şahısların sadece adli makamlar önüne çıkarılıncaya kadarki yeme, içme ve nakil masrafları",
+    "aciklama": "Masraf hükmü m.40'ta; kart başlığı m.39. Kasıt iki maddeyi birlikte vermek olabilir; madde numarası belirsiz."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m3_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.3 — TANIMLAR: ASAYİŞ / EMNİYET / KAMU DÜZENİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Asayiş, emniyet ve kamu düzeni tanımları.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m3_2",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.3 — TANIMLAR: Genel/Özel Kolluk, Mülki Amir",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Genel/özel kolluk ve mülki amir tanımları.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m3_3",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.3 — TANIMLAR: BAKAN / BAKANLIK / KONUŞ / EMİR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bakan, bakanlık, konuş ve emir tanımları.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m41_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.41 — ASKERİ GÖREVLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Seferberlikte kuvvet komutanlığı emrine girme anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m42_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.42 — YETKİ VE EMİR-İTAAT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Yetki ve emir-itaat anlatımı mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m42_2",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.42/2 — SÖZLÜ EMİR: 13 SAYILAN HAL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 5,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sözlü emir halleri (a-j bentleri, 13 hâl) doğru; bir kelimede yazım bozukluğu var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "SORUMLJLUK",
+    "mehaz": "",
+    "aciklama": "'SORUMLULUK' olmalı; OCR da aynı bozukluğu veriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m45_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.45 — GENEL AHLAK / 18 YAŞ YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Genel ahlak ve 18 yaş yasağı anlatılır; turizm işletmesi istisnası görselde yok.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "M.45 — GENEL AHLAK / 18 YAŞ YASAĞI",
+    "mehaz": "",
+    "aciklama": "Mehaz m.45(3)'teki turizm işletmesi istisnası görselde yer almıyor; mehaz metni tam teyit edilmedi."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m46_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.46 — DURDURMA VE KİMLİK SORMA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Durdurma ve kimlik sorma; arama süreleri/merci ayrıntıları mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "24 SAAT HÂKİM",
+    "mehaz": "Mülga cümleler: RG-16/1/2024-32431-CK-8090/1 md.",
+    "aciklama": "Görseldeki 24 saat hâkim, mülki amirin görevlendirdiği kolluk amiri, araçta gerekçeli belge ayrıntıları mehazda yok; ileri arama hükmü mülga. Mehazda yok, güncel olmayabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m47_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.47 — ÖNLEME ARAMASI",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Önleme araması; araçta gerekçeli belge ve kimliği belirlenemeyen kişi hükmü yanlış maddeye bağlanmış olabilir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "ARAÇTA ARAMA YAPILIRSA KİŞİYE GEREKÇELİ BELGE VERİLİR",
+    "mehaz": "",
+    "aciklama": "Mehazda yok. 'Kimliği belirlenemeyen kişi tutularak C. savcısı' m.46'ya ait; m.47 kartına karışmış görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m48_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.48 — ACELE HALDE KAPALI YERE GİRME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Acele halde kapalı yere girme anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m4_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.4 — BAĞLILIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Jandarmanın Bakanlığa bağlılığı doğru anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m52_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.52-57 — AMİRLER VE SORUMLULUK SİLSİLESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amirler ve silsile anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m58_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.58 — ÇALIŞMA VE İŞBİRLİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çalışma ve işbirliği, mülki amire bağlılık anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m59_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.59 — OLAYLARIN BİLDİRİLMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Olayların mülki amire ve savcılığa bildirilmesi doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m5_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.5-6 — TEŞKİLAT, KURULUŞ VE KONUŞLANMA",
+  "puan": {
+   "dogruluk": 5,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Teşkilat şeması; mehazda olmayan birim adları içeriyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "Operasyon Başkanlığı",
+    "mehaz": "5) Asayiş Başkanlığı.",
+    "aciklama": "Operasyon/Eğitim/Lojistik Başkanlığı, Özel Asayiş/Özel Harekat/Havacılık Komutanlığı gibi adlar mehaz m.5 listesinde yok veya farklı (mehazda Asayiş Başkanlığı, Lojistik Komutanlığı, JÖAK). Mehazda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m60_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.60 — YAZIŞMALARDA İŞBİRLİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yazışmalarda işbirliği anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m61_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.61-64 — DİĞER MAKAMLARLA İLİŞKİLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Diğer makamlarla ilişkiler; tırnak işaretleri dengesiz.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.61-64 — DİĞER MAKAMLARLA İLİŞKİLER",
+    "mehaz": "",
+    "aciklama": "Görselde dengesiz tırnak işaretleri var; kozmetik kusur."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m65_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.65 — POLİS / SAHİL GÜVENLİK İLE İLİŞKİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Polis/sahil güvenlik ile ilişkide delil koruma ve haber verme doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m67_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.67 — DENETİM MERCİLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Denetim mercileri anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m70_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.70-73 — İCRA TARZI / GEÇİCİ GÖREV / TAHSİS",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İcra tarzı, geçici görev ve tahsis anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m74_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.74 — YOKLAMA KAÇAĞI / BAKAYA / FİRAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yoklama kaçağı, bakaya ve firar anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m75_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.75 — EMNİYET VE ASAYİŞ PLANLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Emniyet ve asayiş planları anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m76_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.76 — STRATEJİK HEDEF PLANI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 5,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Stratejik hedef planı; çivile satırında yazım bozukluğu var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "geçiriiir",
+    "mehaz": "",
+    "aciklama": "'geçirilir' olmalı. Not: ÇİVİLE satırı 'en az 2 yılda bir', görselde ise 'YILDA BİR' ve '5 yıllık' ifadeleri var; süreler mehazla ayrıca teyit edilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m7_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.7 — GÖREV VE SORUMLULUK ALANI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Jandarmanın görev ve sorumluluk alanı anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m80_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.80 — YÜRÜRLÜKTEN KALDIRILAN HÜKÜMLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yürürlükten kaldırılan hükümler anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_m9_1",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.9 — GÖREV ALANI SAYILAN HALLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sorumluluk alanı dışında görev alanı sayılan haller.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_ozet_ozet",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • Özet — BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Özet kart; ileri arama 24 saat hâkim bilgisi mülga hükme dayanıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "İLERİ ARAMA: 24 SAAT HÂKİM",
+    "mehaz": "Mülga cümleler: RG-16/1/2024-32431-CK-8090/1 md.",
+    "aciklama": "İleri arama hükmü mülga; mehazda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "jandteskyon/jandteskyon_ozet_ozmercixayirt",
+  "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • AYIRT — KİM NEYİ ONAYLAR",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kim neyi onaylar ayırt kartı; mehazda bulunmayan sonuç cümleleri var.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "Yanlış merciye başvurulan işlem geçersiz sayılabilir",
+    "mehaz": "",
+    "aciklama": "Mehazda yok. Hâkim 24 saat / 48 saat etkinlik bildirimi ifadeleri de mehazla örtüşmüyor (48 saat yalnız m.21(2) gösteri/toplantılar için)."
+   }
+  ]
+ }
+]

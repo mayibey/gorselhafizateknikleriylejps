@@ -1,0 +1,8 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m3_4","acildi":true,
+"baslik":"Türk Vatandaşlığı Yönetmeliği · M.3 — Kimlik No — TC KİMLİK NO / YABANCI KİMLİK NO",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"İki kimlik kartı yan yana: ikisi de 11 haneli, yabancı kimlik numarası için en az 6 ay ikamet kum saatiyle gösterilir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"yabancı kimlik no: en az 6 AY ikamet","mehaz":"Yabancı kimlik numarası: Türkiye’de herhangi bir amaçla en az altı ay süreli ikamet eden yabancıların kayıtlarına ulaşmak amacıyla elektronik ortamda verilen, onbir rakamdan oluşan numarayı,","aciklama":"Hüküm doğru (11 rakam, en az 6 ay); yalnız 'herhangi bir amaçla' ve 'süreli ikamet' unsurları ile TC kimlik numarasının 'her Türk vatandaşı için verilen' olması belirtilmemiş."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"Türk Vatandaşlığı Yönetmeliği · M.3 — Kimlik No — TC KİMLİK NO / YABANCI KİMLİK NO","mehaz":"","aciklama":"Başlık şeridi karışık büyük/küçük harfli ve sıkıştırılmış; öteki kartlardaki tamamı büyük başlıkla tutarsız (kozmetik)."}
+]}

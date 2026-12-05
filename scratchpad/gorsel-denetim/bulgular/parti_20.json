@@ -1,0 +1,659 @@
+[
+ {
+  "gorsel": "hizmetesas/hizmetesas_ayirt_m12",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.12-13 AYIRT — ÖDÜL / CEZA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ödül ile cezayı ayırt ettiren karşılaştırma kartı; belirgin hata görülmedi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_ayirt_m4",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.4 AYIRT — NASIP / KIDEM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Nasıp ile kıdemi karşılaştırır; kıdem tarifi kısaltılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "NASIP = BAŞLANGIÇ TARİHİ / KIDEM = SAYILAN SÜRE",
+    "aciklama": "Kıdem tarifi m.4 tanımındaki 'aynı nasıplılar arasında yeterlik üstünlük sırası' unsurunu vermiyor; mehaz m.4 tanımı bu görsel yazısından daha geniş. Metin bu oturumda yalnız özet olarak karşılaştırıldı; birebir cümle kontrol edilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m10_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.10 — EMİR VE AYKIRI EMİR",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Aykırı emirde bildirme ve suç emrinde sorumluluk ayrımını gösterir; sıralama ve sorumluluk vurgusu yanıltıcı olabilir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BİLDİR / üst âmire bildir",
+    "aciklama": "Mehaza göre aykırılık önce emri verene bildirilir; üst âmire bildirim sonraki aşamadır. Görsel sırayı atlatıyor gibi okunuyor. Mehaz metni bu raporda birebir doğrulanmadı (m.10/3-4)."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SORUMLULUK",
+    "aciklama": "Suç emri tarafında sorumluluk yalnız emri verende gibi görünüyor; m.10/4'e göre suç teşkil eden emri yerine getiren de sorumluluktan kurtulmaz. Mehaz birebir alıntılanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m10_2",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.10 — SİLSİLE VE ACELE HAL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silsile ve acele halde atlama ile bilgi verme kuralını anlatır; belirgin hata yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m11_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.11 — MÜRACAAT VE ŞİKÂYET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Toplu başvuru yasağı ve tek tek başvuruyu gösterir; not plakasında garip ifade var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Boşlukta Devlet Memurlarının Şikâyet ve Müracaatları Hakkında Yönetmelik uygulanır.",
+    "aciklama": "'Boşlukta' kelimesi yersiz; mehazdaki ifade 'Bu maddede hüküm bulunmayan hallerde' olmalı. OCR da aynı kelimeyi okudu."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Boşlukta Devlet Memurlarının Şikâyet ve Müracaatları Hakkında Yönetmelik uygulanır.",
+    "aciklama": "Not yazısı küçük ve eğik; mobilde zor okunur."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m14_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.14 — İZİN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İzin yılı başlangıcı ve izinde adres bildirimini gösterir; takvimde bozuk ay adı var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "EMMUZ",
+    "aciklama": "TEMMUZ yazılacakken T harfi kesilmiş. OCR 'MMUZ' okudu."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m15_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.15 — KILIK KIYAFET VE KİMLİK",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Takı yasağı ve kimlik taşımayı anlatır; mehazdaki istisna ve unsurlar kısaltılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KİMLİK HER ZAMAN ÜSTTE: her an taşınır",
+    "aciklama": "Mehazda güvenlik ve istihbarata karşı koyma gibi istisnai durumlar hariç tutulur; görsel mutlak yazıyor. Mehaz birebir alınmadı."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "yüzük",
+    "aciklama": "Mehaz yüzük, bileklik ve kolyeden söz eder; görselde yalnız yüzük istisnası öne çıkıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ADLİ ÇAĞRI / AÇIĞA ALMA",
+    "aciklama": "Mehaz 'tutuklu veya hükümlü iken veya görevden uzaklaştırıldıkları süre' der; görselde tutuklu/hükümlü ayrıntısı yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m15_2",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.15 — BAŞLIK VE KIYAFET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Başlık giyme kuralını gösterir; hamile personel şartı ve yer sınırı kısaltılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "dışarıda BAŞLIK zorunlu",
+    "aciklama": "Mehazdaki 'bina ve müştemilat ile araç dışında' sınırı ve hamile personelde 'belgelediği takdirde' şartı görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m16_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.16",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Maddeyi sahneyle özetler; belirgin hata görülmedi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m17_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.17",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Saygı ve duruş kurallarını anlatır; süs levhası mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HİZMETTE SAYGI, DURUŞTA İTİBAR.",
+    "aciklama": "Levha sloganı mehazda yok; süs amaçlı, hüküm gibi okunabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HİZMETTE SAYGI, DURUŞTA İTİBAR.",
+    "aciklama": "Üstün karşısında kendiliğinden esas duruş ve konuşurken baş çevirmeme unsurları görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m18_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.18 — SELAM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Selamlama sırasını ve cephe selamını gösterir; belirgin yanlış yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "DÜZ CEPHEDEN SELAM",
+    "aciklama": "'Düz cepheden' ifadesi mehazda aynen yok; yorum olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m19_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.19 — PERSONELİN VASIFLARI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Vasıf halkasıyla personel niteliklerini sayar; mehazdaki vasıf listesinin bir kısmı eksik, halka kalabalık.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "TAVIR VE HAREKET",
+    "aciklama": "Halkada m.19'daki bazı vasıflar (göreve hazırlık, iyi geçinme, emel ve fikir birliği gibi) görünmüyor; liste tam değil. Mehaz birebir alınmadı."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İNTİZAM",
+    "aciklama": "Halka çok etiketli ve sıralaması belirsiz; hatırlatıcı gücü düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m1_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.1-3 — KAPSAM VE DAYANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Amaç, kapsam ve dayanak maddelerini özetler; belirgin hata yok.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YÜKÜMLÜ",
+    "aciklama": "Sağdaki ok etiketsiz; yükümlülerin ayrı mevzuata tabi olduğu vurgusu zayıf."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m20_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.20 — SAĞLIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sağlık yükümlülüğünü anlatır; bir yönlendirme mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HASTALIK: belirtileri fark et, geç kalma, bildir",
+    "aciklama": "Bu öğüt mehaz metninde aynen yok; makul yorum."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m21_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.21",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Satılamaz, kiralanamaz kuralını gösterir; zimmet defteri süs.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZİMMET DEFTERİ",
+    "aciklama": "Mehazda geçmez; sahne süsü."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m22_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.22 — DEMEÇ VE SİYASET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Demeç yasağı ve siyasi kısıtı anlatır; fazladan 'bildir' maddesi var.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "4. KURALA AYKIRI DURUMU BİLDİR",
+    "aciklama": "Mehazda bu yükümlülük aynen yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m23_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.23 — KIŞLALARDA KOMUTANLIK",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Kışla komutanı ve görevlerini anlatır; yasak malzeme listesi ve ek unsurlar mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SİLAH / PATLAYICI @ ALKOL / UYUŞTURUCU @ iziNSiz CİHAZ/ KAMERA @ YASAK YAYIN / MATERYAL",
+    "aciklama": "Mehaz yalnız 'yasak edilen malzemelerin kışlaya sokulmasını engeller' der; dört maddelik liste uydurma/yorum."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KIDEM ÖLÇÜTÜ",
+    "aciklama": "'Rütbe değil kıdem' vurgusu mehazda yok; mehaz 'en kıdemli birlik komutanı, karargâh veya kurum âmiri' der."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1. TABUR KOMUTANLIĞI",
+    "aciklama": "Tabur adları mehazda yok; süs sahne."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KİMLİK KONTROLÜ",
+    "aciklama": "Kimlik ve izin belgesi kontrolü mehazda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m24_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.24 — ÇALIŞMA SÜRESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Haftalık 40 saat kuralı ve kapsamını gösterir; erbaş kapsamı çıkarım.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "40 SAAT",
+    "aciklama": "Uzman erbaş ve erbaşın kapsam dışı gösterilmesi mehazda açıkça sayılmıyor; çıkarım."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m25_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.25 — YOKLAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yoklama ve toplu takdim kurallarını anlatır; sayım etiketi mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KİŞİ SAYIMI",
+    "aciklama": "Mehazda geçmeyen ifade; yoklama için yorum."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÇETVELE",
+    "aciklama": "Görselde 'CETVELE/ÇETVELE' biçimi şüpheli; doğrusu 'CETVELE'/'ÇİZELGE'. OCR doğrulaması net değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m26_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.26-27 — NÖBET / HAZIR KIT'A",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Nöbet çizelgesi ve hazır kıt'a kurallarını anlatır; çizelgedeki saatler mehazda yok, görsel kalabalık.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "BAŞLAMA 08:00 12:00 16:00 20:00 24:00 SÜRE 4 SAAT 4 SAAT 4 SAAT 4 SAAT 8 SAAT",
+    "aciklama": "Mehazda nöbet saat dilimi yok; saatler ve süreler uydurma örnek, 'kural' sanılabilir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "DİKKAT! EN AZ 3 Kişi OLMALIDIR.",
+    "aciklama": "Hazır kıt'a asgari 3 kişi doğru, ancak kutu ve 'DİKKAT' birbirine karışmış; okunması zor."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GÖREVİN MAHİYETİ",
+    "aciklama": "Mehazda hazır kıt'a emrinde görev yeri/mahiyeti sayılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m28_33xcerceve",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.28-29-31-33 — ÇERÇEVE MADDELER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Dört çerçeve maddeyi kapı metaforuyla ve yönetmeliğe atıfla anlatır; hukuken uyumlu.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ESAS/ORAN SORULMAZ!",
+    "aciklama": "Sınav tavsiyesi mehazda yok; kesin hüküm gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m30_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.30 — NAKİL ARAÇLARINDAN İSTİFADE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Servis, aile ve güzergâh şartını doğru anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ACİL HASTA VE CENAZE NAKLİNDE BOŞ YER OLURSA AİLE DE YARARLANABİLİR.",
+    "aciklama": "Mehaz 'personel ve aileleri' der; görselde personel unsuru yok.",
+    "mehaz": "Boş yer olduğu takdirde, acilen sevki gereken hasta ve cenaze nakilleri için tahsis edilecek araçlardan, personel ve aileleri de yararlandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m32_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.32 — AFET VE ACİL DURUM MÜDAHALE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Vali/kaymakam talebine emir beklemeden yardımı ve sonra bildirimi doğru gösterir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ÜSTTEN EMİR BEKLE",
+    "aciklama": "Kırmızı çarpı yazının üstüne binmiş; kutuda 'BEKLE' ibaresi ters okunabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Vali-kaymakam talebini üstten emir beklemeden, gecikmeden yerine getir.",
+    "aciklama": "m.32/3'teki diğer faaliyetlerin Afet ve Acil Durum Müdahale Hizmetleri Yönetmeliğine göre yürütüleceği hükmü yok.",
+    "mehaz": "Afet ve acil durumlara ilişkin diğer tüm faaliyetler, 26/8/2013 tarihli ve 2013/5703 sayılı Afet ve Acil Durum Müdahale Hizmetleri Yönetmeliği ile Türkiye Afet Müdahale Planı esaslarına göre yürütülür."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m5_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.5 — SADAKAT VE ANT",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Devletin menfaatini ve yetkili âmir huzurunda ant içmeyi anlatır; ant metni mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Türkiye Cumhuriyeti Devletine, Anayasaya ve kanunlara sadakatle bağlı kalacağıma;",
+    "aciklama": "Ant metni mehazda yok (yönerge ile düzenlenir); görseldeki metin doğrulanamadı."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MÜHÜR",
+    "aciklama": "Mühür mehazda geçmez; süs."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m6_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.6 — STATÜLER ARASI HİYERARŞİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Merdivenle statü sırasını ve memurla amir-maiyet ilişkisini gösterir; emsal rütbe şartı eksik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SÖZLEŞMELİ ERBAŞ",
+    "aciklama": "Mehaz üstlük-astlığı uzman erbaş ile sözleşmeli/yükümlü erbaş için 'emsal rütbedeki' şartına bağlar; düz merdiven bunu göstermiyor.",
+    "mehaz": "Uzman erbaşlar, ... emsal rütbedeki sözleşmeli erbaşların ve ... emsal rütbedeki erbaşların üstüdür."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m7_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.7 — DİSİPLİN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Disiplinin temel, tavizsiz oluşunu ve toplu direnişte üstün komutayı alışını anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BİLGİ YETENEK KARAKTER",
+    "aciklama": "Bilgi-yetenek-karakter halkası m.7 metninde aynen geçmiyor; yorum."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m8_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.8 — ASTIN GÖREVLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Emri tam, zamanında, değiştirmeden, eksiksiz yapmayı anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ETİK + AYRIM YAPMADAN",
+    "aciklama": "'Etik ve ayrım yapmadan' mehazda aynen yok; m.8'in diğer fıkralarıyla uyumlu yorum."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_m9_1",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · M.9 — ÂMİRİN GÖREVLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Âmirin yapar-yaptırır, disiplin, yetiştirme ve hakları gözetme görevlerini anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "kolaylıkta SONA",
+    "aciklama": "Slogan mehazda aynen yok; sahne zengin ama mesaj dağınık."
+   }
+  ]
+ },
+ {
+  "gorsel": "hizmetesas/hizmetesas_ozet_ozet",
+  "baslik": "J./SG HİZMET ESASLARI YÖNETMELİĞİ · ÖZET — BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dokuz adımda yönetmeliğin ana çizgisini özetler; hiyerarşi merdiveninde bozuk basamak yazısı var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "UZSUBAY",
+    "aciklama": "Hiyerarşi merdiveninde ASTSUBAY'ın altındaki basamak yazısı bozuk (OCR'da hiç okunmadı); 'UZMAN JANDARMA' üstünde anlamsız kelime görünüyor."
+   }
+  ]
+ }
+]

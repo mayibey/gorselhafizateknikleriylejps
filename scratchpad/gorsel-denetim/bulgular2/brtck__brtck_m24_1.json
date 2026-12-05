@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m24_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.24 — KANUNUN HÜKMÜ VE AMİRİN EMRİ",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"İki yarılı sahne: solda yetkili amirin onayladığı emri uygulayan memur sorumsuz, sağda konusu suç olan emirde amir ve ast birlikte sorumlu.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Konusu suç olan emir hiçbir surette yapılmaz; yaparsan ikiniz de sorumlusunuz.","mehaz":"Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.","aciklama":"m.24/4 (denetim kanunca engellenmişse yalnız emri veren sorumlu) ve m.24/1 (kanunun hükmünü yerine getirene ceza verilmez) görselde yok; ÇİVİLE satırı 'ikiniz de sorumlu' diyerek tek istisnayı vermiyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"HUKUKA UYGUN EMİR → sorumlu değil","mehaz":"Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.","aciklama":"Kanun ölçütü 'yetkili merciden verilmiş ve görev gereği zorunlu' emirdir; 'hukuka uygun emir' ifadesi bunu tam karşılamıyor, zorunluluk şartı eksik."}
+]}

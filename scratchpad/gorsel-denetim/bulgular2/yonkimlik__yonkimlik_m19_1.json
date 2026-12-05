@@ -1,0 +1,9 @@
+{"gorsel":"yonkimlik/yonkimlik_m19_1","acildi":true,
+"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ M.19 — SABAHÇI KAHVELERİ: İZİN ASILIR, BİLDİRİM YOK.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Gar kenarındaki kahvede mülki amir izin belgesi duvarda asılı, kahveci 'misafir bildirim fişi' yığınını kolluğa göndermiyor (çarpı); istasyon/garaj/fuar yerlerinde kalanlar için bildirim yok mesajı.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"mülki amir izni ASILI","mehaz":"o yerin bağlı bulunduğu kolluk örgütü ile belediye veya köy idaresinin olumlu görüşü alındıktan sonra mahallin en büyük mülkiye amiri tarafından geçici veya sürekli olarak açık tutulması","aciklama":"Görsel yalnız mülki amir iznini gösteriyor; iznin kolluk ve belediye/köy idaresinin olumlu görüşü alındıktan sonra verilmesi eksik. Ayrıca 'asılı' hükmü doğru (görünür yere asılması zorunlu)."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"MİSAFİR BİLDİRİM FİŞİ","mehaz":"Buralarda kalanlar için bildirim yapılmaz.","aciklama":"Yönetmelikte 'misafir bildirim fişi' diye bir belge yok (Misafirlere Ait Kimlik Bildirme Belgesi, Form 6, konutlar içindir); kahvede kalanlar misafir değildir. Karışıklık yaratıyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GECE KAHVESİ","mehaz":"sabahçı kahvesi ve diğer benzeri tesislerin","aciklama":"Tabela 'Gece kahvesi' diyor, madde 'sabahçı kahvesi'nden söz ediyor; terim uyuşmuyor."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_m8_3","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.8 — Karar Usulü: Çocuğun Görüşü",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Çocuk hâkimi kürsüsünde, karar öncesi çocuğun görüşünü alıyor, elinde beş tedbir kartı var; denetim altına alma ve aile mahkemesi yetkisi yan etiketlerde.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"kesin","alinti":"KORUMA TEDBİRİ","mehaz":"Danışmanlık, Eğitim, Bakım, Sağlık, Barınma tedbirleridir.","aciklama":"Yönetmelik m.5'teki beş tedbir danışmanlık, eğitim, bakım, sağlık, barınmadır. Görseldeki 'Koruma tedbiri' ve 'Başka tedbir' kartları kanunda yok; 'Bakım' ve 'Barınma' ise eksik. Öğrenciye yanlış tedbir listesi öğretir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Aile Mahkemesi de karar verir","mehaz":"Aile mahkemeleri, bakmakta oldukları davalar ile ilgili koruyucu ve destekleyici tedbir kararı verebilir.","aciklama":"Aile mahkemesinin yetkisi yalnız baktığı davalarla sınırlı; etiket sınırsız yetki izlenimi veriyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ana-baba/vasi · ASP ÇHGM","mehaz":"","aciklama":"Kısaltma açıklanmıyor; ayrıca bu kişilerin 'gerektiğinde dinlenebilir' olduğu belirtilmeden çocuğun görüşü kadar zorunluymuş gibi görünüyor."}
+]}

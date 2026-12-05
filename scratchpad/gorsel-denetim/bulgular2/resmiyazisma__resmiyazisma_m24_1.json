@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m24_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.24 — İLETİŞİM BİLGİLERİ",
+"puan":{"dogruluk":9,"yazim":10,"ogreticilik":9,"genel":9},
+"ozet":"Sayfa sonunda çizgiyle ayrılan iletişim alanını, solda idarenin adres-posta kodu-telefon-faks-e-posta-KEP-internet kartvizitleriyle, sağda bilgi alınacak kişinin ad-unvan-telefon kartıyla iki bölmeli bir kutu üzerinde gösterir.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bilgi alınacak kişi irtibat noktasıdır, imzacı değildir.","mehaz":"sağda bilgi alınacak kişinin adını, soyadını, unvanını ve telefon numarasını içerecek şekilde sayfa sonuna yazılır ve çizgi ile ayrılır","aciklama":"Maddede 'irtibat noktasıdır, imzacı değildir' diye bir ifade yok; mantıksal yorum olarak makul ama mehaz dışı. Kesin yanlış değil."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Sağ bölümde bilgi alınacak TEK kişi ve iletişimi yazılır.","mehaz":"bilgi alınacak kişinin adını, soyadını, unvanını ve telefon numarasını","aciklama":"Kanun tekil ifade kullanıyor ama 'TEK kişi' vurgusu kanunda yok; ayrıca 'iletişimi' demek yerine ad-soyad-unvan-telefonu sayması daha doğru olurdu (kart bunu gösteriyor)."}
+]}

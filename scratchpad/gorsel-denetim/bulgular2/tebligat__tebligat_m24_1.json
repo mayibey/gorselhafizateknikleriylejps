@@ -1,0 +1,30 @@
+{
+ "gorsel": "tebligat/tebligat_m24_1",
+ "baslik": "7201 TEBLİGAT KANUNU · M.24 — İMZA EDEMEYENE TEBLİĞ (SOL BAŞ PARMAK)",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "İmza edemeyen kişiye komşu huzurunda sol baş parmak bastırılır; 4. karede sol baş parmak, sol diğer, sağ baş parmak, sağ diğer ve iki el yoksa evrak verilir sırası gösterilir; komşu yoksa muhtar/ihtiyar heyeti/zabıta çağrılır.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "komşu yoksa ya da komşu imzadan kaçınırsa",
+   "mehaz": "Okur yazar bir komşu bulunmaz veya bulunan komşu imzadan imtina ederse,",
+   "aciklama": "Kanundaki koşul 'okur yazar komşu bulunmaması' ya da imzadan imtinadır; görselde 'okur yazar' ölçütü eksik, sadece komşu yokluğu yazılmış."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "İmza edemeyene komşu huzurunda sol elin baş parmağı bastırılarak tebliğ yapılır.",
+   "mehaz": "Yukardaki fıkralarda yazılı hallerde keyfiyet, tebliğ mazbatasında tasrih edilir ve hazır bulunan şahsa da imza ettirilir.",
+   "aciklama": "Durumun tebliğ mazbatasında belirtilmesi ve hazır bulunan şahsa (komşu) imza ettirilmesi görselde yok; ayrıca 'imza edecek kadar yazı bilmeme' hali de ayrı yazılmamış."
+  }
+ ],
+ "acildi": true
+}

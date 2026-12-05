@@ -1,0 +1,168 @@
+[
+ {"gorsel": "yonatesli/yonatesli_m10_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.10 — EMEKLİ KAMU GÖREVLİLERİ → İKAMET YERİ VALİLİĞİ",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+  "ozet": "Emekli hakim-savcı, emniyet/MİT, gümrük muhafaza ve seçilmiş muhtar/belediye başkanlarının durum yazısıyla ikamet yeri valiliğinden zati silah taşıma ruhsatı almasını 4 panelde anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "muhtar/bld.bşk.: 2972 SEÇİLMİŞ", "mehaz": "en az bir dönem köy veya mahalle muhtarlığı, belediye başkanlığı ve il genel meclis üyeliği yapmış olanlara", "aciklama": "(o) bendindeki il genel meclisi üyeliği görselde yok; ayrıca soruşturma sonucu görevden çıkarılanların hariç tutulduğu belirtilmemiş."},
+   {"tur": "yanlis_hukum", "agirlik": "dusuk", "kesinlik": "şüpheli", "alinti": "durum yazısı", "mehaz": "Bu maddede öngörülenlerden durumlarını belirtir kurum yazısı istenir.", "aciklama": "Kanundaki ifade 'kurum yazısı'; görsel 'durum yazısı' diyor. Anlam aynı ama terim farklı."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m11_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.11 — EMEKLİ ASKER-JANDARMA-SAHİL GÜVENLİĞE İZNİ KENDİ KOMUTANLIĞI VERİR.",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Emekli asker/jandarma/sahil güvenlik personelinin silah iznini valilik değil kendi komutanlığının verdiğini, ihraç/tard/ayırma hallerinin hariç olduğunu anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli", "alinti": "Emekli asker-jandarma-sahil güvenliğe silah iznini valilik değil kendi komutanlığı verir.", "mehaz": "mehazda yok (mehaz dosyasında Madde 11 bulunmuyor; yalnız 3,4,7,8,9,10,16,47,54,60,70,71 var)", "aciklama": "Madde 11 mehazda olmadığı için hüküm doğrulanamadı; 'yanlış' denmiyor. Mehazdaki m.10 ise emekli emniyet/MİT'i valiliğe yönlendiriyor, asker/jandarma ayrı hüküm olmalı; asıl metinle teyit edilmeli."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m16_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.16 — RUHSAT ENGELİ OLUŞTURAN HALLER.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Bir yıldan fazla hapis, silahla suç, 21 yaş altı ve 6284 tedbirinin ruhsat önünde kapalı kapı olduğunu, ruhsatın iptal edildiğini anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin", "alinti": "6284 TEDBİR", "mehaz": "n) ... 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun kapsamında haklarında tedbir kararı verilenlere tedbir kararı süresince.", "aciklama": "6284 engeli yalnız 'tedbir kararı süresince' geçerli; görsel diğer kalıcı engellerle aynı yere koyup süre sınırını vermiyor."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Belirli suçlar, bir yıldan fazla hapis ya da 21 yaş altı: kapı kapalı.", "mehaz": "Ateşli silahla işlenen suçlardan mahkum olanlara. ... Taksirli suçlar hariç bir yıldan fazla hapis cezasına mahkum olanlara.", "aciklama": "'Belirli suçlar' fazla genel; (d) bendindeki suç listesi ve (e) bendi görselde yok. Kısa özet için kabul edilebilir."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m16_2", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.16 Ayırt — AFFA RAĞMEN VERİLMEZ; 5 YIL BEKLEME.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "(e) bendindeki devlet/terör suçlarında af bile yetmediğini, diğer bentlerde hak iadesi + infaz bitişi + 5 yıl şartını iki kapı metaforuyla anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "diğerleri: HAK İADESİ + infaz sonu + 5 YIL", "mehaz": "Aynı fıkranın (a), (b), (c), (d), (f), (g), (h) ve (i) bentleri kapsamına girenler için ... beş yıl geçmesi halinde ... Aynı fıkranın (ı) bendi kapsamına girenlere ... idari para cezasını ödemeleri kaydıyla tekrar ruhsat verilebilir.", "aciklama": "'Diğer bentler' hepsini kapsıyormuş gibi anlatılıyor. 5 yıl kuralı yalnız sayılan bentler için; (ı) bendi idari para cezası ödenince, (j)-(n) bentleri için ise bu kural yok. Sınavda 'her bentte 5 yıl' diye yanlış öğretir."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m16_3", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.16 — KOVUŞTURMA → EMANET; KESİNLEŞME",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 9, "genel": 8},
+  "ozet": "Kovuşturma sürerken işlemlerin beklediğini ve silahın emanete alındığını, engel için kesinleşmiş mahkumiyet gerektiğini, hapisin adli paraya çevrilse de esas alındığını anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin", "alinti": "Kovuşturma sürerken silah emanette; engel mahkumiyet kesinleşmiş olandır.", "mehaz": "Birinci fıkranın (a), (b), (d), (e) ve (h) bentlerinde belirtilen suçlardan dolayı hakkında kovuşturma yapılan kişiye kovuşturma sonuçlanıncaya kadar ... silah ilgili birimce emanete alınır.", "aciklama": "Emanet kuralı her kovuşturmaya değil yalnız sayılan bentlerdeki suçlara bağlı; terör örgütü nedeniyle görevden uzaklaştırma ve 6284 tedbiri (tedbir kalkana kadar emanet) de görselde yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m3_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.3 — RUHSATTA 5 YIL, YENİLEMEDE 6 AY",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+  "ozet": "Ruhsatın 5 yıl geçerli olduğunu, süre sonrası 6 ay içinde yenilenmezse işlemsiz iptal edildiğini kum saati ve takvim metaforuyla anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Ruhsat beş yıl; altı ay gecikme işlemsiz iptal getirir.", "mehaz": "Beş yıllık geçerlilik süresini müteakip altı ay içinde ruhsatın yenilenmemesi halinde o silaha ait ruhsat başka bir işleme gerek kalmaksızın iptal edilerek ...", "aciklama": "Doğru ama iki ayrıntı yok: iptal 'o silaha ait' ruhsat içindir; idari para cezası ödenirse aynı kişi adına yeniden ruhsatlanabilir. 'Altı ay gecikme' yerine 'süre bitiminden sonra 6 ay içinde yenilenmezse' demek daha doğru."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m3_2", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.3 — İstisna — SÜRE KAYDI ARANMAYANLAR (ASALET",
+  "puan": {"dogruluk": 9, "yazim": 6, "ogreticilik": 6, "genel": 7},
+  "ozet": "En üst makamların asaleten ruhsatında süre kaydı aranmadığını, diğerlerinin ruhsat süresinin ise aktığını kum saatleriyle anlatıyor.",
+  "bulgular": [
+   {"tur": "okunurluk", "agirlik": "orta", "kesinlik": "kesin", "alinti": "SÜRE KAYDI ARANMAYANLAR (ASALET", "aciklama": "Başlık şeridi sağ kenarda kesilmiş; '(ASALETEN)' yarım kalıyor."},
+   {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "kesin", "alinti": "üst makam: SÜRE YOK", "mehaz": "Cumhurbaşkanı, Başbakan, Cumhurbaşkanı Yardımcıları, Bakanlar, Genelkurmay Başkanı, ... Emniyet Genel Müdürü, Jandarma Genel Komutanı ile Sahil Güvenlik Komutanı ve bu görevlerde asaleten bulunmuş olanların ruhsatlarında süre kaydı aranmaz.", "aciklama": "Hangi makamlar olduğu hiç yazılmamış (özellikle Jandarma Genel Komutanı, Sahil Güvenlik Komutanı sınavın hedef kitlesi için önemli). Sahne yalnız kum saatleri; 'diğerleri: kum akar' ise görev süresince/emekli gibi başka süresiz gruplar olduğunu gizliyor."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m3_3", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.3 — GÖREV SÜRESİNCE / EMEKLİDE SÜRE YOK / HARÇSIZ / MERMİYE AYRI RUHSAT YOK",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Görevdeki kamu görevlisinde ruhsatın görev süresince geçerli (5 yılda bir araştırma), emeklide süresiz, harçsız ve mermiye ayrı ruhsat gerekmediğini anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "ruhsat/belge HARÇSIZ", "mehaz": "Kanunun 7 nci maddesinin birinci fıkrasının (1), (2), (3) ve (4) numaralı bentleri kapsamına giren kişilerin ... kayıt ve belgeler ile ruhsatlar harca tabi değildir.", "aciklama": "Harç muafiyeti yalnız kanun m.7 (1)-(4) bentlerindeki görevli/emekli kamu görevlileri için; ÇİVİLE satırı 'ruhsat harçsız' diye genelliyor. Her ruhsat harçsız diye yanlış öğretebilir."},
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin", "alinti": "emekli: SÜRE YOK", "mehaz": "Ancak, bu şahısların silah taşıma ve bulundurma şartlarını koruyup korumadıkları hususu her beş yılda bir araştırılır.", "aciklama": "5 yılda bir araştırma yalnız görevdeki için gösterilmiş; emeklide de şartların korunup korunmadığı 5 yılda bir araştırılır."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m47_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.47 — YİVLİ SPOR SİLAHI: AMATÖR LİSANS ŞARTI",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Yivli spor silahına bulundurma ruhsatı verildiğini, poligonda kullanmak için amatör sporcu lisansı gerektiğini ve yivli av tüfeğinde avcılık belgesine göre taşıma/bulundurma ayrımını anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Yivli spor silahı bulundurma ruhsatlı; kullanmak için amatör sporcu lisansı şart.", "mehaz": "Atış poligonları veya atış müsabakaları için geçerli olmak kaydıyla, Gençlik ve Spor Genel Müdürlüğünce önceden antrenman ve müsabaka izin belgesi düzenlenir.", "aciklama": "GSGM antrenman/müsabaka izin belgesi ve silahın boş, paketli şekilde torpido gözü/bagajda nakledilip üstte taşınmayacağı hükmü görselde yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m4_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.4 — BULUNDURMA / 21 YAŞ / MESKEN-İŞYERİ",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "21 yaşını dolduran ve engeli olmayan kişinin silahı yalnız meskende veya işyerinde bulundurabileceğini kapı metaforuyla anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "21 yaş + engel yok", "mehaz": "yirmibir yaşını doldurmuş her Türk vatandaşı bulundurmak amacıyla silah satın alabilir.", "aciklama": "'Türk vatandaşı' şartı yok. Ayrıca 'dışarı ✗' panelinde nakil belgesiyle dışarı çıkarma istisnası belirtilmemiş (ayrı kartta var)."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m4_2", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.4 — SİLAH NAKİL BELGESİ; TAŞIT MEKÂN DEĞİLDİR.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+  "ozet": "Bulundurma ruhsatlı silahın başka yere naklinin mahallin en büyük mülki amirinin verdiği Nakil Belgesiyle, belgedeki gün ve güzergâhta yapılabildiğini, taşıtın mesken/işyeri sayılmadığını anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Bulundurma silahı ancak mülki amirin Nakil Belgesiyle taşınır.", "mehaz": "Bulundurma ruhsatlı silahların atış poligonu da dahil, zorunlu hallerde bir yerden başka bir yere nakli, mahallin en büyük mülki amirinin vereceği (EK-2)'deki Silah Nakil Belgesi ile mümkündür.", "aciklama": "'Zorunlu hallerde' kaydı ve atış poligonunun da kapsama girdiği belirtilmemiş. Küçük eksik."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m54_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.54 — BIÇAK VE ALETLER ÜSTTE TAŞINAMAZ.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Bıçak ve aletlerin üstte taşınamayacağını, çanta/paket ve araç bagajında nakledilebileceğini, belge olsa bile üstte taşımanın işlem gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "dusuk", "kesinlik": "şüpheli", "alinti": "Bıçak asla üstte taşınmaz; belgen olsa bile üstte taşırsan işlem yapılır.", "mehaz": "d) Ani olaylarda kullanılmayı engelleyecek tarzda kağıt veya bezle sarılıp paketlenmiş şekilde üstte.", "aciklama": "'Asla' ifadesi aşırı: paketlenmiş şekilde üstte nakil nakil yolları arasında sayılıyor. Aynı görselde 'ÇANTA / PAKETLİ = UYGUN' da var, bu yüzden iç tutarsızlık. Torpido gözü ve işlemin kanun m.15'e dayandığı da yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m60_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.60 — POLİGON ÖN İZNİ BAKANLIKTAN.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+  "ozet": "Poligon kurmak isteyenin Bakanlığa başvurduğunu, 16. madde engelinin ve yerin güvenliğinin kontrol edildiğini, ön iznin Validen değil Bakanlıktan çıktığını anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Atış poligonu ön iznini Vali değil Bakanlık verir.", "mehaz": "Kapalı tabanca, açık/yarı açık atış poligonu ve trap-skeet atış alanı kurmak isteyenler; ... Bakanlıktan ön izin belgesi almak zorundadırlar.", "aciklama": "Kapsam yalnız 'poligon' diye geçiyor; kapalı tabanca poligonu ve trap-skeet alanı da aynı hükme tabi. Küçük eksik."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m70_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.70 — TAMİR VE DEĞİŞİKLİK → KRİMİNAL POLİS/JANDARMA LABORATUVARI.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Basit tamir/boyama/dürbünün izinsiz, ana-balistik parça (7 parça) tamirinin laboratuvar raporu ve valilik iznine bağlı, yurt dışı ana parçanın Bakanlık iznine tabi olduğunu anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "ana/balistik parça → Lab. raporu + VALİLİK izni", "mehaz": "tabanca ve yivli tüfeklerin ana ve balistik önemi haiz parçaları ... silah tamir yeri açma ruhsatı bulunan tamirci tarafından bu hususla ilgili düzenlenmiş raporla birlikte valiliğe müracaat edilir.", "aciklama": "Tamirci raporuyla valiliğe başvuru adımı ve hükmün tabanca/yivli tüfeklere ait olduğu belirtilmemiş."},
+   {"tur": "uydurma", "agirlik": "dusuk", "kesinlik": "şüpheli", "alinti": "İNCELEME TALEBİ", "aciklama": "Tamir raporu üzerindeki 'İNCELEME TALEBİ' damgası mehazda yok; süs olabilir."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m71_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.71 — TAMİR YERİ RUHSATI: VALİ / 5 YIL / 3 AY.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "Tamir yeri açma ruhsatının kolluk tahkikatından sonra Vali tarafından verildiğini, 5 yıl geçerli olduğunu, yenileme için 3 ay içinde başvurulmazsa faaliyetten menedildiğini anlatıyor.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "kesin", "alinti": "KOLLUK TAHKİKATI SONRA", "mehaz": "Silah Tamir Yeri Açma Ruhsatları beş yıl geçerli ... en geç üç ay içinde müracaat etmeyenler, ruhsatları yenileninceye kadar valilikçe faaliyetten menedilirler.", "aciklama": "3. panelde '3 AY' çanı 'KOLLUK TAHKİKATI SONRA' altyazısıyla duruyor; oysa 3 ay tahkikatla değil, yenileme başvurusu gecikmesiyle ilgili. Panel altyazısı sayıyı yanlış olaya bağlıyor."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "Tamir yeri ruhsatını Vali verir; 5 yıl geçerli, 3 ay gecikirse faaliyet durur.", "mehaz": "Silah tamirhanesi ve şubesini açmak isteyenlerin, 16 ncı maddede belirtilen hallerden birine girmemiş olması ve ... mesleki yeterlilik sınavını kazanmış olması", "aciklama": "Ruhsat şartları (16. madde engeli yok, mesleki yeterlilik sınavı, meskun mahalde uygun yer, sigortalı işçi) görselde yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m7_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.7 — CAN GÜVENLİĞİ RUHSATINI İÇİŞLERİ BAKANI VERİR.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+  "ozet": "Ciddi ve harici tehdit altındaki kişiye can güvenliği taşıma ruhsatını İçişleri Bakanının verdiğini, sebep ortadan kalkınca geri alındığını, yetkinin Bakan Yardımcısı/Valilere devredilebildiğini anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "ciddi + harici tehdit", "mehaz": "b) Şehit olan kamu görevlilerinin, korucuların, Türk Silahlı Kuvvetleri mensupları ile er ve erbaşların eş ve çocukları ile anne ve babalarına,", "aciklama": "Yalnız (a) bendi gösterilmiş; şehit yakınları, Topluma Kazandırma Kanunu kapsamındakiler ve güvenlik korucuları (b, c, ç) yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m8_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.8 — TAŞIMAYA KARAR VERİLENLER / ASALETEN.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "Madde 8 kapsamında silah taşımaya karar verilenlerin (hakim-savcı, vali/mülki idare vb.) görevlerinde asaleten bulunması gerektiğini, vekilin kapsam dışı kaldığını anlatıyor.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "şüpheli", "alinti": "VALİ / mülki idare", "mehaz": "Valiler ile Bakanlık merkez ve taşra teşkilatında görev yapan mülki idare amirliği hizmetleri sınıfına dahil diğer görevlilere, Hakim, cumhuriyet başsavcısı, cumhuriyet savcısı ile bu meslekten sayılanlara", "aciklama": "4. panelde hakim-savcı ve vali/mülki idare simgelerinden sarı ok asaleten görevliye iniyor; bu, sanki ruhsatı onlar veriyormuş gibi okunur. Oysa onlar ruhsat VERİLENLER. 'Zati/demirbaş' etiketleri de açıklanmamış."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m8_2", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.8 — ZABITA YETKİLİLERİ VE KORUMA-BAKIM GÖREVLİLERİ.",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 7, "genel": 7},
+  "ozet": "Muhtar, gemi kaptanı, bekçi, hat işçisi ve tren görevlisi gibi grupların silahı çoğunlukla demirbaş olarak yalnız görev yerinde taşıyabildiğini anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli", "alinti": "muhtar: 2972 SEÇİLMİŞ", "mehaz": "Köy ve mahalle muhtarlarına (demirbaşa kayıtlı veya aldırılacak zati silahları için),", "aciklama": "Muhtar, demirbaş silahın yanında zati silahını da taşıyabilir ve 'görev yeri/meskun dışı' sınırı muhtara uygulanmıyor. Görselde muhtar da zincirli demirbaş silahla ve 'görev yerinde' sınırıyla gösterilmiş. 'Meskun dışı' sınırı yalnız enterkonnekte hat/telekomünikasyon görevlilerinde var; bekçide 'görev yerinin dışına çıkarmamak' şartı."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "zabıta yetkilisi + koruma-bakım", "mehaz": "Açık denizlerde sefer yapan gemilerin 6762 sayılı Türk Ticaret Kanununun 1467 nci maddesindeki yetkileri bulunan gemi kaptanlarına", "aciklama": "Gemi kaptanı için 'açık denizlerde sefer yapan' şartı yok."},
+   {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "GÖREV YERİ (SAHASI)", "aciklama": "Zemin üstündeki 'GÖREV YERİ (SAHASI)' ve 'MESKUN DIŞI (ALAN)' yazıları soluk, kontrast düşük."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m8_3", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.8 — PARAYA VAZIÜLYED VE ÖZELLİK ARZEDEN GÖREVLİLER / ASALETEN.",
+  "puan": {"dogruluk": 8, "yazim": 8, "ogreticilik": 7, "genel": 7},
+  "ozet": "Veznedar, icra müdürü, tahsildar ve özellik arz eden görevlilerin (genel müdür, belediye başkanı) silah taşıma yetkisinin asaleten görevde bulunmaya bağlı olduğunu anlatıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin", "alinti": "Vezne-tahsil ve özellik arzeden görevliye taşıma; seçilmişte 2972, hepsinde asaleten şartı.", "mehaz": "Birinci fıkranın (b) bendinin (1) numaralı alt bendi ile (e) bendinin (9) numaralı alt bendinde belirtilen görevliler için, 2972 sayılı ... Kanun hükümlerine göre seçimle bu görevlere gelmiş olma şartı aranır.", "aciklama": "ÇİVİLE satırı '2972' diyor ama sahnede 2972 ibaresi hiç yok; 'BELEDİYE BAŞKANI KÜRSÜSÜ' ile bağ kurulmamış. Ayrıca 2972 şartı muhtar için de var, burada sadece belediye başkanı bağlamında verilmiş."},
+   {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "VEKÂLETEN", "aciklama": "Masadaki 'VEKÂLETEN' plakası kırmızı X'in altında yarım okunuyor (sondaki harfler kesik)."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m9_1", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.9 — VALİ, DİĞER MESLEK MENSUPLARINA VEREBİLİR.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Valilerin şartlara uyan diğer meslek mensuplarına (avukat, kuyumcu, basın, pilot simgeleri) taşıma ruhsatı verdiğini, Bakanın vermediğini anlatıyor.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "diğer meslek mensupları → VALİ", "mehaz": "valiler, aşağıda belirtilen kişilere, durumlarının bu Yönetmelik hükümlerinde aranan şartlara uygunluğunun tesbit edilmesi halinde silah taşıma ruhsatı verebilir.", "aciklama": "Dört meslek yalnız simgeyle gösterilmiş, adları yazılı değil; ilk kitaptaki 'şartlara uygunsa' damgası sol kenarda kesik."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m9_2", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.9 — SAYI EŞİKLERİ: 100 KOVAN / 50 İŞÇİ / 2 ORTAK",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Arıcıda en az 100 kovan, işverende en az 50 işçi, şirkette en fazla 2 ortak eşiklerini Vali mührüne bağlayarak anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "Arıcıda en az 100 kovan, işverende 50 işçi, şirkette 2 ortak.", "mehaz": "m) En az elli sigortalı işçi çalıştıran ve fiilen ve bizzat bu işle iştigal eden iş sahiplerine, şirket ise sorumlu ortaklardan en fazla iki kişiye,", "aciklama": "ÇİVİLE satırında 'en az' (50 işçi) ve 'en fazla' (2 ortak) kayboluyor; '50 işçi, 2 ortak' çıkarım olarak tam sayı gibi okunur. Ayrıca işçi 'sigortalı' olmalı, ortak 'sorumlu ortak'."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "arıcı: en az 100 kovan", "mehaz": "ö) Meskun yerler dışında en az 100 adet fenni arılı kovan ile gezginci olarak bilfiil arıcılık yapan yetiştiricilere,", "aciklama": "Meskun yerler dışı, gezginci, fenni kovan şartları yok."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_m9_3", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · M.9 — SEKTÖR SAHİPLERİ VE KORUNAN YER BEKÇİLERİ",
+  "puan": {"dogruluk": 6, "yazim": 9, "ogreticilik": 7, "genel": 7},
+  "ozet": "Depo/imalathane sahibi, müteahhit, akaryakıt, poligon, eski eser bekçisi, sorumlu ortak ve oda başkanına Valinin taşıma ruhsatı verdiğini, hepsine 'işyeri-işbaşı demirbaş' etiketi koyarak anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "çoğu işbaşında demirbaş.", "mehaz": "e) ... ruhsatlı silah tamirhanesi sahiplerine ve işyerinde ve iş başında demirbaş silahları taşımak şartı ile patlayıcı madde ve fer’ilerini taşıma işlerinde görevli güvenlik belgesi sahiplerine,", "aciklama": "Yedi kişinin hepsinde 'İŞYERİ İŞBAŞI DEMİRBAŞ' etiketi var; oysa 'işyerinde ve işbaşında demirbaş' şartı yalnız bekçi/görevli gruplarında (eski eser bekçisi, poligon bekçisi, akaryakıt adına satış yapan vb.). Depo/imalathane/tamirhane sahibi, müteahhit, sorumlu ortak, oda başkanı için bu şart yok."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "ESKİ ESER BEKÇİSİ", "mehaz": "tescil edilmiş olup, gerçek ve tüzel kişilerin mülkiyetlerinde bulunan taşınmaz eski eserlerin, anıtların korunmasıyla görevli, sigorta primleri ödenen bekçilere", "aciklama": "Eski eser bekçisinin tescilli eser ve sigortalı olma şartı yok; poligon bekçisi ve patlayıcı depo bekçisi de gösterilmemiş. 'Oda/Birlik Başkanı' korunan yer/sektör sahibi değil (m.9/t), kategori karışmış."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_ozet_ozetxsayilar", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · Özet — SÜRELER VE SAYILAR BİR BAKIŞTA.",
+  "puan": {"dogruluk": 5, "yazim": 9, "ogreticilik": 6, "genel": 6},
+  "ozet": "Ruhsat, yenileme, yaş, hapis, bekleme, kovan/işçi/ortak ve tamir süreleri sayıları kasa kadranı biçiminde madde rozetleriyle özetliyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "yuksek", "kesinlik": "kesin", "alinti": "M. 28", "mehaz": "ö) Meskun yerler dışında en az 100 adet fenni arılı kovan ile gezginci olarak bilfiil arıcılık yapan yetiştiricilere,", "aciklama": "100 kovan, 50 işçi, 2 ortak eşikleri Yönetmelik m.9'dadır (mehazda m.28 yok). Kadrandaki 'M.28' rozetleri yanlış madde numarası öğretir."},
+   {"tur": "yanlis_hukum", "agirlik": "yuksek", "kesinlik": "kesin", "alinti": "M. 6136", "mehaz": "Dayandığı Kanunun Tarihi : 10/7/1953 No: 6136", "aciklama": "6136 madde numarası değil kanun numarasıdır; 'M.6136' rozeti anlamsız. Altındaki '1 YIL HAPİS SINIRI' m.16(c) hükmüdür."},
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli", "alinti": "M. 71", "mehaz": "Beş yıllık geçerlilik süresini müteakip altı ay içinde ruhsatın yenilenmemesi halinde o silaha ait ruhsat ... iptal edilerek", "aciklama": "'6 AY YENİLEME' m.3 hükmü; yanında 'M.71' rozeti var. '21 YAŞ' (m.4 ve m.16/m) ve '5 YIL BEKLEME' (m.16) için de 'M.6' rozeti yazılı; rozet-sayı eşleşmesi hatalı veya belirsiz."},
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "3 AY TAMİR İZNİ", "mehaz": "en geç üç ay içinde müracaat etmeyenler, ruhsatları yenileninceye kadar valilikçe faaliyetten menedilirler.", "aciklama": "3 ay 'tamir izni' süresi değil; tamir yeri açma ruhsatının yenilenmesinde başvuru gecikmesi sınırı (m.71). Rozeti de 'M.70'. ÇİVİLE'deki '3 ay tamir' de yanıltıcı."},
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin", "alinti": "5 yıl ruhsat, 6 ay yenileme, 21 yaş, 1 yıl hapis, 5 yıl bekleme, 100-50-2, 3 ay tamir.", "mehaz": "c) Taksirli suçlar hariç bir yıldan fazla hapis cezasına mahkum olanlara.", "aciklama": "'1 yıl hapis' yerine 'bir yıldan fazla (taksirli hariç)'; '100-50-2' için 'en az / en az / en fazla' ayrımı yok. 'AF YETMEZ' etiketi yalnız (e) bendine ait olduğu söylenmeden duruyor."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_ozet_ozmakamxayirt", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · AYIRT — MAKAM — KİM VERİR / KİM KARAR VERİR?",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Can güvenliği=İçişleri Bakanı, poligon ön izni=Bakanlık, meslek mensubu/tamir yeri=Vali, nakil belgesi=en büyük mülki amir eşleşmesini damgalarla ayırt ettiriyor.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli", "alinti": "MESLEK MENSUBU TAMİR YERİ RUHSATI", "mehaz": "m.9: valiler ... silah taşıma ruhsatı verebilir. m.71: tamir yeri açma izni ... valiliğince verilebilir.", "aciklama": "Meslek mensubu taşıma ruhsatı ile tamir yeri ruhsatı tek kartta birleşmiş, iki ayrı hüküm gibi okunmuyor. Ayrıca m.71'de tamirhane nakil belgesini valilik verir, 'nakil=mülki amir' yalnız m.4 için doğru."}
+  ]},
+ {"gorsel": "yonatesli/yonatesli_ozet_tasimaxayirt", "baslik": "ATEŞLİ SİLAHLAR VE BIÇAKLAR YÖNETMELİĞİ · AYIRT — TAŞIMA — TAŞIMA ↔ BULUNDURMA",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Bulundurmanın dört duvar içinde, taşımanın yanında olduğunu; süresi biten taşıma ruhsatının bulundurmaya düştüğünü anlatıyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin", "alinti": "Bulundurma dört duvar içinde, taşıma yanında; biten taşıma bulundurmaya düşer.", "mehaz": "Süresi biten taşıma ruhsatı, yenisi verilinceye kadar bulundurma ruhsatı yerine geçerlidir.", "aciklama": "Kalıcı 'düşme' gibi sunulmuş; kanun geçici durumdan söz ediyor ('yenisi verilinceye kadar'), 6 ay içinde yenilenmezse ruhsat iptal edilir. 'Yenisi verilinceye kadar' ibaresi yok."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin", "alinti": "BULUNDURMA = DÖRT DUVAR İÇİNDE", "mehaz": "Bulundurma ruhsatı, meskende veya işyerinde olmak üzere iki şekilde düzenlenebilir.", "aciklama": "'Dört duvar' mecaz olarak kabul edilebilir ama mesken/işyeri ayrımı ve Nakil Belgesiyle dışarı çıkarma istisnası yok."}
+  ]}
+]

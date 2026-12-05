@@ -1,0 +1,8 @@
+{"gorsel":"brtck/brtck_m197_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.197 — PARADA SAHTECİLİK",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Baskı makinesi, bilerek kabul ve sahteliği sonradan fark edip sürme sahneleriyle üç fıkra cezasını (2-12 yıl, 1-3 yıl, 3 ay-1 yıl) ve 'PARA = KAMU GÜVENİ' kalkanını veriyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"sonra sürme","mehaz":"Sahteliğini bilmeden kabul ettiği parayı bu niteliğini bilerek tedavüle koyan kişi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.","aciklama":"Etiket 'sonra sürme' çok kısa; 'bilmeden aldı, sonradan fark edip bilerek sürdü' unsuru yalnız sahnede kalıyor, yazıda yok."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Devlet tahvili, ziynet altını da PARA hükmündedir (m.198)","mehaz":"milli ziynet altınları, para hükmündedir.","aciklama":"Kanun 'milli ziynet altınları' diyor; 'milli' sözü düşmüş. Ayrıca yalnız devlet tahvili değil, hamiline yazılı bono/hisse senedi/tahvil ve kupon ile yetkili kurumlarca çıkarılan tedavüldeki senetler de kapsamda. Eksik/gevşek anlatım."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Sahte para üretme-sürme 2-12 yıl; bilerek kabul 1-3 yıl.","mehaz":"iki yıldan oniki yıla kadar hapis ve onbin güne kadar adlî para cezası","aciklama":"ÇİVİLE satırı 3. fıkrayı (3 ay-1 yıl) ve adli para cezalarını içermiyor; hapis süreleri doğru."}
+]}

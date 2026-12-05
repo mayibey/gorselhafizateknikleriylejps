@@ -1,0 +1,38 @@
+{
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.107 — ÇALINAN/GASBEDİLEN ARAÇTA SORUMLULUK",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Aracı çalan/gasbeden işleten gibi sorumlu, çalıntı olduğunu bilen sürücü müteselsil sorumlu, kusursuzluğunu ispatlayan işleten sorumlu değil; zincir ve kalkan metaforuyla veriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "ÇALINTI OLDUĞUNU BİLEN SÜRÜCÜ MÜTESELSİL SORUMLU",
+   "mehaz": "Aracın çalınmış veya gasbedilmiş olduğunu bilen veya gereken özen gösterildiği takdirde öğrenebilecek durumda olan aracın sürücüsü de onunla birlikte müteselsilen sorumludur.",
+   "aciklama": "Kanun 'bilen' ile birlikte 'gereken özen gösterilse öğrenebilecek durumda olan' sürücüyü de kapsıyor; görsel yalnız 'bilen' diyor, bu da sorumluluğu daraltıyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "GERÇEK İŞLETEN KUSURSUZSA SORUMLU DEĞİL",
+   "mehaz": "İşleten, kendisinin veya eylemlerinden sorumlu olduğu kişilerden birinin, aracın çalınmasında veya gasbedilmesinde kusurlu olmadığını ispat ederse, sorumlu tutulamaz. İşleten, sorumlu olduğu durumlarda diğer sorumlulara rücu edebilir.",
+   "aciklama": "Kusursuzluk kendisinin ve eylemlerinden sorumlu olduğu kişilerin kusuru bakımından ispat ediliyor; ispat yükü işletende. Rücu hakkı ile 'binen yolcuya karşı genel hükümler' görselde yok. 'Gerçek işleten' ifadesi kanunda geçmiyor (kanun 'işleten')."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "ÇALAN / GASBEDEN İŞLETEN GİBİ",
+   "mehaz": "",
+   "aciklama": "Alt şeritte üstteki üç kutu birebir tekrar ediyor ve 'sorumlu' kelimesi kesilmiş ('İŞLETEN GİBİ', 'MÜTESELSİL'); yer israfı ve eksik ifade."
+  }
+ ],
+ "gorsel": "trafik/trafik_m107_1",
+ "acildi": true
+}

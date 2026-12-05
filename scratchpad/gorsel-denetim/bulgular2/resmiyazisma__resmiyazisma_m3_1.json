@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m3_1","acildi":true,
+"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.3-I — TANIMLAR I: BELGE / ÜST YAZI / ÜSTVERİ",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Belgeyi delil sandığı, üst yazıyı ekleri ayrı tutulan ana dosya, üstveriyi de dosyaya yapıştırılan barkodlu etiket metaforlarıyla anlatıyor; üstveri tanımını barkoda indirgemesi yanıltıcı.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"üstveri = barkod","mehaz":"Üstveri: Bir belgeyi tanımlayan gönderici, konu, tarih, sayı ve benzeri tüm bilgileri","aciklama":"Üstveri barkod değil, belgeyi tanımlayan gönderici, konu, tarih, sayı gibi bilgilerdir; barkod yalnız bir gösterim. ÇİVİLE satırı ('üstveri belgenin barkodu') bu yüzden yanlış öğretir; etiketteki Gönderici/Konu/Tarih/Sayı satırları doğru ama vurgu barkodda."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Belge delil değerli kayıt, üst yazı ek hariç ana dosya,","mehaz":"Belge: ... delil teşkil ederek aidiyet zincirini muhafaza eden, güvenli elektronik imza ya da el yazısıyla imzalanmış ve kayıt altına alınmış her türlü bilgiyi","aciklama":"Belge tanımındaki 'güvenli elektronik imza ya da el yazısı imza' ve 'aidiyet zinciri' unsurları eksik; yalnız 'imza + kayıt → delil' deniyor, hangi imza olduğu belirsiz. Ayrıca 'ana dosya' tabiri tanımda yok (üst yazı: belgenin ek veya ekleri hariç kısmı)."}
+]}

@@ -1,0 +1,14 @@
+{"gorsel":"trafik/trafik_m48_2","acildi":true,
+ "baslik":"2918 Karayolları Trafik Kanunu · M.48 ★ — PROMİL EŞİKLERİ",
+ "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+ "ozet":"İki dolum silindirinde özel otomobil 0,50 ve diğer araçlar 0,21 sınırını, yanında ölçüme direnen sürücünün belgesine bağlanan 5 yıl zinciri ile gösteriyor; üç sayı da kanunla uyuşuyor.",
+ "bulgular":[
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"Hususi otomobilde 0,50 diğerlerinde 0,21, ölçüme direnen beş yıl kaybeder.",
+  "mehaz":"0.50 promilin üzerinde alkollü olarak araç kullandığı tespit edilen sürücüler hakkında ... Hususi otomobil dışındaki araçları alkollü olarak kullanan sürücüler bakımından promil alt sınırı 0.21 olarak uygulanır.",
+  "aciklama":"Sınır 'üzerinde' aranıyor; görselde 0,50 ve 0,21 yalnız 'eşik' diye geçiyor, 'üzeri' kelimesi yok. Ayrıca 'beş yıl kaybeder' yerine kanunun dediği 'belge beş yıl süreyle geri alınır' ve 150.000 TL para cezası yazılmamış."},
+ {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"ölçüme direnme = 5 YIL",
+  "mehaz":"ölçüm yaptırmayan sürücülere 150.000 Türk lirası idari para cezası verilir ve sürücü belgesi beş yıl süreyle geri alınır.",
+  "aciklama":"'Kaybeder' ifadesi iptal gibi anlaşılabilir; belge geri alınır, süre sonunda iade edilir. İfade gevşek, hüküm doğru."}
+ ]}

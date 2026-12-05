@@ -1,0 +1,9 @@
+{"gorsel":"cmk/cmk_m168_1","acildi":true,
+"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.168-169 – OLAY YERİNDE MEN VE SORUŞTURMA TUTANAĞI",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Dört panelde adli kolluğun olay yerinde engel olanı gerekirse zorla men etmesini ve soruşturma işlemlerinin yer, tarih, saat, katılanları içeren tutanağa geçirilmesini anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Kolluk olay yerinde engel olanı men eder, her işlem tutanağa bağlanır.","mehaz":"Olay yerinde görevine ait işlemlere başlayan adlî kolluk görevlisi, bunların yapılmasına engel olan veya yetkisi içinde aldığı tedbirlere aykırı davranan kişileri, işlemler sonuçlanıncaya kadar ve gerektiğinde zor kullanarak bundan men eder.","aciklama":"Men eden kişi 'adlî kolluk görevlisi'; ÇİVİLE 'kolluk' diyor. Ayrıca 'tedbirlere aykırı davranan' kişiler de men edilir; görsel yalnız engel olanı söylüyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Her soruşturma işlemi tutanağa geçer.","mehaz":"Tutanak, adlî kolluk görevlisi, Cumhuriyet savcısı veya sulh ceza hâkimi ile hazır bulunan zabıt kâtibi tarafından imza edilir.","aciklama":"Tutanağı kimin imzaladığı (adli kolluk, savcı veya sulh ceza hakimi, zabıt kâtibi) yazılı değil; görselde yalnız 'imzadan kaçınırsa nedeni yazılır' ve tek imza var. Zabıt kâtibinin bulunacağı (m.169/1) ve ilgililere okutulup imzalatılması (169/5) eksik."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İmzadan kaçınırsa NEDENİ YAZILIR.","mehaz":"İmzadan kaçınma hâlinde nedenleri tutanağa geçirilir.","aciklama":"Hüküm doğru; ancak panel 4'ün yazıları alt şeritte tekrarlanıyor, 'tutanak' bilgisi fazla yinelenmiş, sahne 3 küçük yazılar (tutanak satırları) okunmuyor. Kusur küçük."}
+]}

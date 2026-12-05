@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m41_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.41 (1/1) — ÇEVREYİ KİRLETME",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":7},
+"ozet":"Adam çöpü belediye sınırı içinde yere atıyor; sınır çizgisinin iki yanında zabıta (içeride) ve kolluk (dışarıda) rozetleri, 564 TL (2026) makbuzu ve derhal temizleme halinde cezanın verilmeyebileceği gösteriliyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"564 TL","mehaz":"yirmi Türk Lirası idarî para cezası verilir.","aciklama":"Mehazda evsel atık için tutar 20 TL; 564 TL yeniden değerlemeli, '(2026)' damgalı tutar, mehazdan doğrulanamadı. Katsayı tutarsız: 20 -> 564 (x28,2) iken m.40'ta 50 -> 1.764 (x35,3); biri yanlış olmalı."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Çöpü yere atana 564 lira, içeride zabıta dışarıda kolluk keser.","mehaz":"Bireysel atık ve artıkların atılması halinde de bu fıkra hükmü uygulanır.","aciklama":"Madde çok fıkralı; görsel yalnız 1. fıkra evsel atığı anlatıyor. İşletme sahibi (2. fıkra), hayvan atığı, inşaat atığı, ev eşyası ve araç bırakma tutarları ile masrafın ayrıca tahsili yok; ÇİVİLE 'çöpü yere atana' diye genelliyor, yani her atığa aynı tutar sanılabilir."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"YETKİLİ: AŞAĞIDA GÖSTERİLMİŞTİR","mehaz":"belediye sınırları içerisinde belediye zabıta görevlileri, belediye sınırları dışında kolluk görevlileri karar verir.","aciklama":"Makbuzda yetkili 'aşağıda gösterilmiştir' diye ertelenmiş; aynı bilgi üstte iki rozette, altta kutuda ve makbuzda üç kez tekrar, ekran kalabalık. 'TAHSİL EDİLDİ' damgası da kanunda yok, süs."}
+]}

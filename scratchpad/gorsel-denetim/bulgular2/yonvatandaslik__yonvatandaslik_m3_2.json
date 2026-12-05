@@ -1,0 +1,8 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m3_2","acildi":true,
+"baslik":"TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — TANIMLAR — ÇOCUK / ERGİN / TÜRK VATANDAŞI",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"18 yazılı kürsü çevresinde çocuk (18'i tamamlamamış), ergin (4721'e göre) ve vatandaş (devlete bağlı) tanımlarını üç figürle verir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"vatandaş: devlete bağlı","mehaz":"Türk vatandaşı: Türkiye Cumhuriyeti Devletine vatandaşlık bağı ile bağlı olan kişiyi,","aciklama":"Tanım 'vatandaşlık bağı ile' bağlı olmayı içeriyor; etiket yalnız 'devlete bağlı' diyor, ayırt edici 'vatandaşlık bağı' unsuru yalnız mühürde duruyor. Ayrıca ergin figürü 18'li kürsüde durduğu için ergin = 18 yaş izlenimi veriyor, oysa mehaz ergin'i 4721'e (TMK) bağlıyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"Çocuk on sekizi tamamlamamış, ergin 4721’e göre, vatandaş devlete bağlı.","mehaz":"","aciklama":"ÇİVİLE satırı tam cümle kuruyor ama 'ergin 4721'e göre' hangi kanun olduğunu (Türk Medenî Kanunu) söylemiyor."}
+]}

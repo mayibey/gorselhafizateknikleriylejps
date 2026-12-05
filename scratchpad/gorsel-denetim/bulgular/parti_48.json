@@ -1,0 +1,187 @@
+[
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m10_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.10 — ÖGG'DE ARANAN ŞARTLAR",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Özel güvenlik görevlisinde aranan öğrenim, yaş, vatandaşlık ve soruşturma şartlarını sahneyle anlatıyor.",
+  "bulgular":[]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m14_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.14 — EĞİTİM SAATLERİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Temel eğitim saatlerini ve emekli/5 yıl muafiyetini anlatıyor; saatler kanunla uyumlu.",
+  "bulgular":[]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m17_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.17 — GREV YASAĞI",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Özel güvenlik görevlisinin greve katılamayacağını paspas metaforuyla anlatıyor.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GREVE KATILAMAZ","aciklama":"Paspas üzerindeki yazı ayağın altında kısmen kapanıyor, tam okunmuyor."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"istisnasız","aciklama":"'Görev kesintisiz sürer' ve 'istisnasız' ifadeleri kanunda aynen yok; yorum eklenmiş olabilir (mehazda doğrulanamadı)."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m19_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.19 — ADLİ SUÇLAR VE CEZALAR",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Madde 19 cezalarını tek sahnede topluyor; (a) ve (c) bentleri birbirine karışmış.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"İzinsiz istihdam mahkemede, çalışma izinsiz kişi silahlıysa ceza katlanır.","mehaz":"Bu kişilerin silâhlı olarak çalıştırılmış olması hâlinde, verilecek ceza bir kat artırılır.","aciklama":"Çalışma izni verilmeyen kişiyi çalıştırma (c) yalnız hapis cezası içerir; görselde '3 AY – 1 YIL HAPİS / ADLİ PARA' (a bendi) ile birleştirilmiş. Bir kat artırım da bu kişilerin silahlı çalıştırılmasına bağlı; doğrulaması bent bent yapılmalı."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İzinsiz istihdam mahkemede, çalışma izinsiz kişi silahlıysa ceza katlanır.","aciklama":"Ceza tabelası tekrarı ve ÇİVİLE cümlesi hangi fiile hangi cezanın bağlandığını net vermiyor."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m20_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.20 — İDARİ PARA CEZALARI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"İdari para cezası kalemlerini (3.000/5.000/6.000 TL, grev) tutarlarıyla anlatıyor; mehazla uyumlu.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"5.000 TL","aciklama":"Tutarlar yeniden değerleme ile her yıl değişir; yıl damgası olmadığı için güncel olmayabilir."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m20_ayirtx19x20","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.19-20 — AYIRT — ADLİ CEZA MI, İDARİ PARA MI?",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Adli ceza (m.19) ile idari para cezasını (m.20) ayırt ettiriyor; temiz ve doğru.",
+  "bulgular":[]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m4_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.4 — ÖZEL GÜVENLİK KOMİSYONU",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Özel Güvenlik Komisyonunun yapısını ve görevini anlatıyor; doğru.",
+  "bulgular":[]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m5_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.5 — FAALİYET İZNİ",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Faaliyet izni şartlarını ve iptali anlatıyor; iki aylık süre yanlış şarta bağlanmış olabilir.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"NAMA YAZILI HİSSE + MÜNHASIR FAALİYET","mehaz":"Kurucu, temsilci ve yöneticilerde aranan şartların kaybedilmesi halinde iki ay içinde eksiklik giderilmediği ... faaliyet izni iptal edilir.","aciklama":"İki aylık giderme süresi kurucu/temsilci/yönetici şartlarının kaybı içindir; görselde nama yazılı hisse/münhasır faaliyet şartıyla bağlanmış görünüyor."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"BAŞVURUNUZ UYGUN BULUNMUŞTUR","aciklama":"'UYGUN ONAY' damgası ve bu kart kanunda yok; süs/uydurma öğe (mehazda yok)."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m5_ayirtx04x05","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.4-5 — AYIRT — KOMİSYON MU KARAR VERİR, BAKANLİK MI İZİN VERİR?",
+  "puan":{"dogruluk":9,"yazim":6,"ogreticilik":8,"genel":8},
+  "ozet":"Komisyon ile Bakanlığın yetkisini ayırt ettiriyor; hukuk doğru, yazımda bozukluk var.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"BAKANLİK MI İZİN VERİR?","aciklama":"Başlıkta 'BAKANLİK' noktalı İ ile yazılmış; doğrusu BAKANLIK."},
+   {"tur":"yazim","agirlik":"orta","kesinlik":"şüpheli","alinti":"Bakanlnğında","aciklama":"ÇİVİLE satırında 'Bakanlığında' kelimesinde bozuk harf; OCR de aynı bozukluğu veriyor."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_m7_1","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · M.7 — ÖGG YETKİLERİ",
+  "puan":{"dogruluk":7,"yazim":8,"ogreticilik":7,"genel":7},
+  "ozet":"Özel güvenlik görevlisinin yakalama ve zor kullanma yetkilerini anlatıyor; yakalama bentleri birleştirilmiş.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"yakalama: emir/mahkûmiyet (CMK 90)","mehaz":"c) ... Ceza Muhakemesi Kanununun 90 ıncı maddesine göre yakalama. d) ... haklarında yakalama emri veya mahkûmiyet kararı bulunan kişileri yakalama ve arama.","aciklama":"CMK 90'a göre yakalama (c) ile yakalama emri/mahkûmiyet kararı (d) ayrı bentlerdir; görselde tek etikette birleştirilmiş."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ZOR KULLANMA TMK 981 BK 52 TCK 24-25","aciklama":"Rozet yazısında 'TCK' kesik/küçük, zor okunuyor."}
+  ]},
+ {"gorsel":"ozelguvenlik/ozelguvenlik_ozet_ozet","baslik":"5188 ÖZEL GÜVENLİK HİZMETLERİNE DAİR KANUN · ÖZET — 5188 BİR BAKIŞTA",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":6,"genel":7},
+  "ozet":"Kanunun kümelerini tek sahnede özetliyor; dizgi ve ÇİVİLE cümlesi zayıf.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KÜME 1","aciklama":"'KÜME 1' ve 'KÜME 3' etiketi var, 'KÜME 2' etiketi görünmüyor; dizgi eksikliği."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"Kim yapar ve kaç süre, 5188'de hep aynı soru.","aciklama":"ÇİVİLE satırı maddenin özünü vermiyor, soru cümlesiyle bitiyor; öğretici değil."}
+  ]},
+ {"gorsel":"terorle/terorle_m15_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.15 — AVUKAT TAYİNİ",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Terör davalarında personelin avukat tayinini ve ücretini anlatıyor; Bakan onayı kapsamı karışık.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"En fazla üç avukat; davacıya bir, Bakan onaylı.","mehaz":"Ancak davacı konumunda olan personelin seçeceği bir avukata ücret ödenmesi, ilgili Bakanın onayına tabidir.","aciklama":"Bakan onayı yalnız davacı konumundaki personelin seçtiği avukat ücreti içindir; ÇİVİLE ve 'MAĞDUR/DAVALI = 1' kapısı bunu bulandırıyor."}
+  ]},
+ {"gorsel":"terorle/terorle_m19_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.19 — ÖDÜLLENDİRME",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Terör olaylarını önlemeye yardım edenlere ödül verilebileceğini anlatıyor; doğru.",
+  "bulgular":[]},
+ {"gorsel":"terorle/terorle_m1_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.1 — TERÖR TANIMI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Terör tanımını sahneyle veriyor; doğru, amaç unsurları kısa.",
+  "bulgular":[]},
+ {"gorsel":"terorle/terorle_m20_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.20 — KORUMA TEDBİRLERİ",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kamu görevlilerine tanınan koruma tedbirlerini anlatıyor; ÇİVİLE satırı eksik.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Ayrılsa da eş-çocuğa taarruzu silahla savar.","mehaz":"Yukarıda sayılanlardan kamu görevlileri, görevlerinden ayrılmış olsalar dahi terör suçluları tarafından kendilerine veya eş ve çocuklarının canına vuku bulan bir taarruzu savmak için silah kullanmaya yetkilidirler.","aciklama":"Kanunda taarruz önce kendilerine, sonra eş ve çocuklarına yöneliktir; ÇİVİLE yalnız eş-çocuğu sayıyor."}
+  ]},
+ {"gorsel":"terorle/terorle_m21_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.21 — YARDIM",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Terörden zarar görenlere yardımı anlatıyor; tedavi giderinin kime ait olduğu yanlış genelleştirilmiş.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"gider MSB/İçişleri","mehaz":"...herhangi bir kuruma tabi olarak çalışmamaları, ... aylık almamaları durumunda Millî Savunma veya İçişleri Bakanlığınca karşılanır.","aciklama":"Tedavi gideri önce tabi olunan kurum/SGK'ya aittir; MSB/İçişleri yalnız hiçbir kuruma tabi olmayanlar için karşılar. Görselde 'tüm kamu hastaneleri → MSB/İçişleri' izlenimi var."}
+  ]},
+ {"gorsel":"terorle/terorle_m22_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.22 — TERÖRDEN ZARAR GÖRENE YARDIM",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Terör mağdurlarına yardım ve fon kullanımını anlatıyor; tedavi fona bağlanmış görünüyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"TEDAVİ","mehaz":"Terör eylemlerinden dolayı yaralananların tedavileri Devlet tarafından yapılır.","aciklama":"Görselde tedavi SYDT Fonu'ndan akıyor; kanunda tedavi Devlet tarafından yapılır, fon can-mal yardımı ve öğrenim içindir."}
+  ]},
+ {"gorsel":"terorle/terorle_m2_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.2 — TERÖR SUÇLUSU: ÜYE YA DA ADINA.",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Terör suçlusunu (örgüt üyesi veya örgüt adına suç işleyen) anlatıyor; doğru.",
+  "bulgular":[]},
+ {"gorsel":"terorle/terorle_m3_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.3 — TERÖR SUÇLARI (DOĞRUDAN)",
+  "puan":{"dogruluk":9,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"TCK'daki doğrudan terör suçu maddelerini vagonlarla sıralıyor; liste kanunla uyumlu.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"TERÖR SUÇU","aciklama":"Vagonlardaki madde numaraları çok küçük, telefonda zor okunur."}
+  ]},
+ {"gorsel":"terorle/terorle_m4_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.4 — TERÖR AMACIYLA İŞLENEN SUÇLAR: ŞARTLI.",
+  "puan":{"dogruluk":9,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Terör amacıyla işlenen şartlı suçları anlatıyor; doğru.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Sayllı","aciklama":"ÇİVİLE satırında 'Sayılı' kelimesinde ı harfi bozuk görünüyor; OCR de aynı."}
+  ]},
+ {"gorsel":"terorle/terorle_m7_1","baslik":"3713 TERÖRLE MÜCADELE KANUNU · M.7 — TERÖR ÖRGÜTLERİ VE PROPAGANDA: TCK 314 / 1-5 YIL.",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Örgüt üyeliği ve propaganda cezalarını anlatıyor; başlıktaki '1-5 YIL' yanıltıcı.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"TCK 314 / 1-5 YIL.","mehaz":"Terör örgütünün; cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ... propagandasını yapan kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.","aciklama":"1-5 yıl yalnız propaganda cezasıdır; başlıkta TCK 314 ile yan yana durunca üyelik cezası sanılabilir."}
+  ]},
+ {"gorsel":"terorle/terorle_ozet_ekx02","baslik":"3713 TERÖRLE MÜCADELE KANUNU · EK MADDE 2 — OPERASYONDA SİLAH KULLANMA YETKİSİ",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Operasyonda silah kullanma yetkisini anlatıyor; iki anahtar '+' ile bağlanmış.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Anahtar 1 + Anahtar 2","mehaz":"'teslim ol' emrine itaat edilmemesi veya silah kullanmaya teşebbüs edilmesi halinde kolluk görevlileri ...","aciklama":"Kanunda iki durum 'veya' ile bağlıdır; '+' işareti ikisinin birlikte arandığı izlenimini verir (ÇİVİLE 'ya da' diyor, sahneyle çelişiyor)."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"TESLİM OL'A","aciklama":"Başlıktaki kesme işareti ve ek anlamsız görünüyor."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_m2_1","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.2/1 — TÜKETİM YASAKLANAN YERLER",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Tüketimin yasak olduğu kapalı yerleri anlatıyor; lokanta/kahvehane ÇİVİLE'de yok.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Kapalı bina, taşıt ve okulda tüketilemez; ev hariç.","mehaz":"Özel hukuk kişilerine ait olan lokantalar ile kahvehane, kafeterya, birahane gibi eğlence hizmeti verilen işletmelerde","aciklama":"Lokanta/kahvehane/kafeterya yasağı ÇİVİLE satırında yok."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_m2_2","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.2/2-4 — İSTİSNA: MAHSUS ALAN OLUŞTURULABİİEN YERLER",
+  "puan":{"dogruluk":9,"yazim":6,"ogreticilik":8,"genel":8},
+  "ozet":"Mahsus alan oluşturulabilen yerleri ve 18 yaş şartını anlatıyor; başlıkta bozuk kelime var.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin","alinti":"OLUŞTURULABİİEN","aciklama":"Başlıkta 'OLUŞTURULABİLEN' yazılmalıydı; L harfi bozulmuş, kelime hatalı."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_m2_3","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.2/6 — TÜTÜN ÜRÜNÜ TANIMI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Tütün ürününün tanımını (tüttürme, emme, çiğneme, burun) ve tütünsüz taklit ürünleri anlatıyor; doğru.",
+  "bulgular":[]},
+ {"gorsel":"tutunzarar/tutunzarar_m3_1","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.3 — REKLAM, TANITIM VE ÖZENDİRME YASAKLA",
+  "puan":{"dogruluk":9,"yazim":6,"ogreticilik":7,"genel":7},
+  "ozet":"Reklam, sponsor ve özendirme yasaklarını pano sahnesiyle anlatıyor; başlık kesilmiş.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"REKLAM, TANITIM VE ÖZENDİRME YASAKLA","aciklama":"Başlık şeridine sığmamış, 'YASAKLARI' kesik kalmış."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"reklam-tanıtım-sponsor YASAK","aciklama":"Pano üzerinde boş gri dikdörtgenler var, anlam taşımıyor ve görsel kalabalık."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_m3_2","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.3/8-13 — 18 YAŞ EŞİĞİ YASAKLARI",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"18 yaş altına satış, sunum, istihdam ve görünür arz yasaklarını kapı metaforuyla anlatıyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"18 yaş altına satılamaz, sunulamaz, istihdam edilemez, ulaştırılamaz.","mehaz":"Tütün ürünleri, onsekiz yaşını doldurmamış kişilerin doğrudan ulaşacağı ve işletme dışından görülecek şekilde satışa arz edilemez.","aciklama":"Kanundaki yasak 'doğrudan ulaşacağı ve dışarıdan görülecek şekilde arz'tır; 'ulaştırılamaz' bunu gevşek özetliyor."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AKLINA ÇİVİLE.","aciklama":"Diğer kartlarda nokta yok; burada 'AKLINA ÇİVİLE.' noktalı, tutarsız."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_m3_3","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.3 SATIŞ BİÇİMİ VE SATIŞ YERİ YASAKLARI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Adet satışı, otomat, telefon/TV/internet, kargo ve sağlık-eğitim-kültür-spor yerlerinde satış yasaklarını 4 panelde anlatıyor; doğru.",
+  "bulgular":[]},
+ {"gorsel":"tutunzarar/tutunzarar_m4_1","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.4/3 — PAKET UYARISI %85 + DÜZ PAKET",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Paket ve nargile şişesinde en az %85 uyarı, marka en çok %5 ve düz paket kuralını anlatıyor; mehazla uyumlu.",
+  "bulgular":[]},
+ {"gorsel":"tutunzarar/tutunzarar_m4_2","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · M.4/6-7 — SÜRELER: 15 GÜN BİLGİ / 90 DAKİKA YAYIN",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Firma bilgi verme süresi (15 gün) ve aylık 90 dakika yayın yükümlülüğünü anlatıyor; mehazla uyumlu.",
+  "bulgular":[]},
+ {"gorsel":"tutunzarar/tutunzarar_ozet_ozet","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · ÖZET — 4207 BİR BAKIŞTA",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Kanunun üç kümesini (yasak yerler, satış/18, paket-süreler) tek sahnede özetliyor; doğru ama kalabalık.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Yasak yerler, istisnada bazısına 18 giremez, satış kuralı, paket %85, 15 gün/90 dk.","aciklama":"Çok bilgi tek sahnede; ÇİVİLE satırı liste gibi, tam cümle değil."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_ozet_sayixayirt","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · AYIRT — Sayı/Makam — SAYILAR VE MAKAMLAR",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Sayıları (18, %85, 15 gün, 90 dk) ve makamları (Sağlık, Tarım-Orman, Tütün-Alkol Kurumu, RTÜK) eşleştiriyor; içerik doğru.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"15 gün bilgi: Sağlık + Tütün-Alkol Kurumu","aciklama":"Oklar karışık: '15 gün bilgi' okunun bir ucu Tarım ve Orman rozetine de iniyor, 'uygun görüşü: Sağlık' ile eşleşme belirsiz. Kanunda 15 gün bilgi Sağlık Bakanlığı ve Tütün-Alkol Kurumuna verilir."}
+  ]},
+ {"gorsel":"tutunzarar/tutunzarar_ozet_yasakxistisnaxayirt","baslik":"4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU · AYIRT — Yasak/İstisna — YASAK ↔ İSTİSNA",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Yasak yerler ile mahsus alan istisnalarını ve 18 yaş şartını terazi metaforuyla ayırt ettiriyor; doğru.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Yasak yerlerde tüketilemez, yalnız bakımevi-hastane-cezaevi-güvertede 18 giremez.","aciklama":"ÇİVİLE satırı otel ve açık hava mahsus alanlarını (18 şartı yok) anmıyor; sahnede var, özette yok."}
+  ]}
+]

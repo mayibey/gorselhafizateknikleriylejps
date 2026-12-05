@@ -1,0 +1,22 @@
+{
+ "gorsel": "mera/mera_m26_1",
+ "acildi": true,
+ "baslik": "4342 — MERA KANUNU · M.26 — FAZLA OTLATMADA ÜÇ KATI ÜCRET",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Koyuna asılan x3 madalyonla hakkından fazla otlatmada ücretin üç katı alınmasını, kırmızı kasayla 6183 ile tahsili, kilitli sandıkla ıslah hesabının amacı dışı kullanılamayacağını gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "Hakkından fazla otlatılan her hayvan için ücret üç katı tahsil edilir.",
+   "mehaz": "Bu alanlarda otlatma hakkının üstünde hayvan otlatılamaz, otlatma haklarından fazla hayvan otlatanlardan bu ücret, fazla her hayvan sayısı için üç katı olarak tahsil edilir.",
+   "aciklama": "Doğru; ancak fazla otlatmanın zaten yasak olduğu ve ücretin komisyonca her yıl belirlendiği (valilik onaylı katılım payı ayrı) görselde yok. Küçük eksik."
+  }
+ ]
+}

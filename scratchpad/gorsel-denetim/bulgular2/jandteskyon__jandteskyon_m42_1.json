@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m42_1","baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.42 — YETKİ VE EMİR-İTAAT","acildi":true,
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"M.42'yi iki yarıya bölüp solda polis yetkisi (2559 PVSK, 5271 CMK kitapları), sağda aykırı emrin yazılı tekrarla uygulanması ve suç emrinin asla yapılmaması olarak anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Jandarma polisin yetkisine sahip, aykırı emir yazılı tekrarla, suç emri asla.","mehaz":"yetkili amir tarafından verilecek sözlü emirler derhal yerine getirilir. Bu emirlerin yazılı olarak verilmesi istenilemez. Bu hallerde emrin yerine getirilmesinden doğabilecek sorumluluk emri verene aittir.","aciklama":"Maddenin sınavda sorulan sözlü emir istisnaları (can/mal emniyeti, suçlu yakalama, afet, trafik vb. hâllerde yazılı tekrar aranmaz) görselde yok; 'aykırı emir yazılı tekrarla' kuralı istisnasız görünüyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"AMİR YAZILI TEKRAR EDERSE UYGULANIR","mehaz":"Jandarma amirinden aldığı emri Anayasa, kanun, tüzük ve yönetmelik hükümlerine aykırı görürse yerine getirmez ve bu aykırılığı emri verene bildirir.","aciklama":"Önce emri yerine getirmeme ve aykırılığı emri verene bildirme adımı yok; ayrıca madde 42/1'deki 2803 sayılı Kanun görselde anılmıyor (yalnız 2559 ve 5271)."}
+]}

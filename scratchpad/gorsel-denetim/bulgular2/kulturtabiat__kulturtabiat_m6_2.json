@@ -1,0 +1,14 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m6_2", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.6 — TAŞINMAZ KÜLTÜR / TABİAT VARLIĞI ÖRNEKLERİ",
+ "puan": {"dogruluk": 8, "yazim": 10, "ogreticilik": 8, "genel": 8},
+ "ozet": "Koruma şemsiyesinin altında solda kale, hamam, köprü ve höyük (kültür), sağda tarihi mağara, kaya sığınağı ve ağaç (tabiat) olarak ikiye bölünmüş örnek sahnesi.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "tarihi mağara-kaya sığınağı-anıt ağaç taşınmaz tabiat örneğidir.",
+   "mehaz": "Tarihi mağaralar, kaya sığınakları; özellik gösteren ağaç ve ağaç toplulukları ile benzerleri; taşınmaz tabiat varlığı örneklerindendir.",
+   "aciklama": "Kanundaki ifade 'özellik gösteren ağaç ve ağaç toplulukları'; 'anıt ağaç' terimi mehazda yok (başka mevzuatta geçer). Sınavda 'özellik gösteren ağaç' çıkabileceğinden terim kaydırılmış."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "KÜLTÜR: kale-han-hamam-köprü-höyük",
+   "mehaz": "",
+   "aciklama": "Altlardaki iki şerit yazı küçük (özellikle tabiat şeridi) ve bu madde m.6 örneklerinin çok az bölümünü verir; 'han' sahnede yok (kale, hamam, köprü, höyük çizilmiş). 'Örneklerindendir' yani liste sınırlı değildir; bu belirtilmemiş."}
+ ]}

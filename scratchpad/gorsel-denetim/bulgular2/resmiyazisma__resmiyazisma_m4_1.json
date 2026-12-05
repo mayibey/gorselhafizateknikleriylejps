@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m4_1","acildi":true,
+"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.4 — ORTAMLAR: ELEKTRONİK ESAS",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Parlak e-imzalı belgenin aktığı otoyolu 'esas: elektronik', zorunlu hâl ve olağanüstü durum tabelalı toprak patikayı el yazısı imzalı fiziksel istisna olarak gösteriyor; patikadaki çarpı işareti istisnayı yasakmış gibi gösteriyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"fiziksel = istisna","mehaz":"Zorunlu hâllerde veya olağanüstü durumlarda resmî yazışmalar, el yazısıyla imzalanan belgelerle yapılır. Bu belgelerin gönderilmesi ve saklanması fiziksel ortam şartlarına göre gerçekleştirilir.","aciklama":"Zorunlu hâl/olağanüstü durum tabelalarının önündeki patikada kırmızı çarpılı bariyer var; bu, yolu yasak gösteriyor, oysa mehazda bu hâllerde el imzalı fiziksel yazışma meşru ve yapılır. Köşedeki çarpılı yazıcı da 'fiziksel yasak' izlenimi veriyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Elektronik kuraldır, fiziksel istisna.","mehaz":"Ayrıca güvenli elektronik imza ile imzalanan belgeler, çıktısı alınarak el yazısıyla atılan imza ile imzalanmaz ve fiziksel ortamda saklanmaz.","aciklama":"ÇİVİLE satırında elektronik ortamın şartları (e-Yazışma Teknik Rehberi'ne uygun, güvenli elektronik imza) ve e-imzalı belgenin çıktısının ayrıca el imzalanmayıp fiziksel saklanmaması hükmü yok; yazıcıdaki çarpı bunu ima ediyor ama yazı anlatmıyor."}
+]}

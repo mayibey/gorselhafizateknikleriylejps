@@ -1,0 +1,468 @@
+[
+ {
+  "gorsel": "cmk/cmk_m168_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.168-169 – OLAY YERİNDE MEN VE SORUŞTURMA TUTANAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Adli kolluğun olay yerinde engelleyeni men yetkisini ve soruşturma tutanağı kurallarını anlatır; M.168-169 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m170_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.170-174 — SORUŞTURMA SONU: İDDİANAME VE KYOK.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Soruşturma sonu iddianame, KYOK ve itiraz süresini gösterir; KYOK itirazı iki hafta (M.173) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m175_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.175-177 – İDDİANAMENİN KABULÜ VE KOVUŞTURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İddianamenin kabulüyle kovuşturmanın başlamasını, tebliğ ve savunma delili sürelerini anlatır; M.175-177 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m182_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.182-196 – DURUŞMANIN ALENİYETİ VE İSTİSNALARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Duruşmanın aleniyetini ve kapalı duruşma istisnalarını anlatır; görsel mehazla belirgin çelişmiyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m206_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.206-207 – DELİLİN REDDİ VE GEÇ BİLDİRİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üç ret nedenini ve geç bildirimin ret sebebi olamayacağını anlatır; M.206(2) ve M.207 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m22_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.22-25 — HÂKİMİN DAVAYA BAKAMAMASI VE REDDİ.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hâkimin davadan yasaklılığı ve reddi nedenlerini, red süresini anlatır; sorguya kadar / sonradan öğrenmede 7 gün M.25 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m231_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.231 – HÜKMÜN AÇIKLANMASININ GERİ BIRAKILMASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "HAGB şartlarını (2 yıl veya az ceza, 3 şart, 5 yıl denetim) anlatır; ancak karar zorunlu gibi ifade edilmiş.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İki yıl ya da az cezada hüküm açıklanmaz, beş yıl denetim gelir.",
+    "mehaz": "hükmün açıklanmasının geri bırakılmasına karar verilebilir.",
+    "aciklama": "Kanunda HAGB mahkemenin takdirindeki bir karardır ve şartlara bağlıdır; ÇİVİLE satırı 2 yıl ve altında açıklanmamayı kesin kural gibi veriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m234_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.234 – MAĞDUR İLE ŞİKÂYETÇİNİN HAKLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mağdur ve şikâyetçinin soruşturma ve kovuşturma evresindeki haklarını sıralar; M.234 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m253_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.253 – UZLAŞTIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Uzlaştırma kapsamını, 'uzlaşma yok' suçlarını (hakaret, ısrarlı takip, cinsel dokunulmazlık) ve 7 gün cevap süresini anlatır; M.253 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m268_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.268 – İTİRAZ: SÜRE VE MERCİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kararlara itiraz süresi (iki hafta), kararı veren mercie verilmesi ve 3 gün içinde gönderme kuralını anlatır; M.268 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m272_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.272-286 — İSTİNAF VE TEMYİZ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kanun yolu basamaklarını (ilk derece, istinaf, temyiz), 2 haftalık istinaf süresini ve 15 yıl re'sen incelemeyi gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "5 YIL/az → temyiz YOK TEMYİZ EDİLEMEZ",
+    "mehaz": "İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları,",
+    "aciklama": "Temyiz yasağı beş yıl ve altı hapis cezalarında, istinaf başvurusunun esastan reddi hâlinde (M.286/2-a,b) uygulanır; görsel genel bir yasak gibi yazmış, koşul eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m2_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.2 — TANIMLAR: ŞÜPHELİ / SANIK / SUÇÜSTÜ / TOPLU SUÇ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Şüpheli, sanık, suçüstü ve toplu suç tanımlarını anlatır; görsel mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m38a_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.38/A — ELEKTRONİK İŞLEMLER (UYAP)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "UYAP üzerinden elektronik işlemleri ve e-imzalı belgenin geçerliliğini anlatır; bazı ayrıntılar doğrulanamadı.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "e-işlemde süre gün sonunda biter",
+    "mehaz": "",
+    "aciklama": "Görseldeki süre ayrıntısı mehazda okunan kısımda doğrulanamadı; kesin hata denmez."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m39_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.39 – SÜRELERİN HESAPLANMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sürelerin ertesi gün başlaması, son gün tatilse ertesi güne uzaması ve hafta/ay hesabını anlatır; hüküm doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m43_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.43-50 – TANIKLAR: ÇAĞRI VE ÇEKİNME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tanığın çağrılması, zorla getirme, çekinme ve yeminsiz dinlenme hâllerini anlatır; M.44-50 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m74_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.74 — GÖZLEM ALTINA ALINMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gözlem altına alma süresini (3 hafta, toplam 3 ay) ve itirazı anlatır; M.74 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m75_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.75-78 — BEDEN MUAYENESİ VE ÖRNEK ALMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Beden muayenesi kararını, savcı kararının 24 saatte hâkim onayına gitmesini ve yasakları anlatır; birkaç ifade kanundan daha kesin.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2 yıl altı suçta YASAK",
+    "mehaz": "Üst sınırı iki yıldan daha az hapis",
+    "aciklama": "Kanun suçun üst sınırına bağlar; görsel 'suçta' diyor, üst sınır ifadesi eksik ve yanıltıcı."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SADECE HEKİM YAPAR",
+    "mehaz": "tabip veya sağlık mesleği mensubu diğer kişi",
+    "aciklama": "Kanunda tabip veya sağlık mesleği mensubu diğer kişi de yapabilir; 'sadece hekim' dar ve yanıltıcı."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "kadını kadın hekim muayene eder",
+    "mehaz": "istemi halinde ve olanaklar elverdiğinde",
+    "aciklama": "Kanunda kadının istemine ve olanaklara bağlı; görsel koşulsuz kural gibi yazmış."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m79_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.79-81 — MOLEKÜLER GENETİK VE FİZİK KİMLİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Moleküler genetik incelemeyi (yalnız hâkim), yok etmeyi ve fizik kimlik tespitini anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "iki yıl üstü suçta",
+    "mehaz": "üst sınırı iki yıl veya daha fazla",
+    "aciklama": "M.81'de iki yıl dahildir (iki yıl veya daha fazla); 'üstü' ifadesi sınırı dışarıda bırakıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m83_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.83-84 — KEŞİF VE KEŞİFTE HAZIR BULUNANLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Keşfin hâkim/mahkeme veya gecikmede savcı tarafından yapılmasını ve hazır bulunacakları anlatır; M.83-84 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m85_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.85-87 — YER GÖSTERME, ÖLÜ MUAYENESİ VE OTOPSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yer gösterme, ölü muayenesi ve otopsiyi anlatır; M.85-87 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m8_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.8-9-16 — BAĞLANTILI SUÇLAR VE BİRLEŞTİRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bağlantılı suçları ve yüksek görevli mahkemede birleştirmeyi anlatır; M.8-9 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m90_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.90 – HERKESİN YAKALAMASI & KOLLUĞUN YAKALAMA YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Herkesin geçici yakalama yetkisi ile kolluğun acil hâldeki yakalama yetkisini anlatır; hüküm doğru, iki panel birbirini tekrar ediyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KOLLUK = savcıya ulaşılamayan acil hâl",
+    "mehaz": "",
+    "aciklama": "Üçüncü ve dördüncü panel aynı bilgiyi tekrarlıyor; öğretici değeri düşürüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m91_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.91 — GÖZALTI SÜRELERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Gözaltı 24 saat, gönderme ≤12 saat sayılmaz, toplu suçta savcı +3 gün; M.91(1) ve (3) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m91_2",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.91/4 — SUÇÜSTÜNDE KOLLUK AMİRİ GÖZALTISI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suçüstünde kolluk amirinin 24/48 saat gözaltını ve hâkime 48 saat / toplu suçta 4 gün kuralını anlatır; M.91(4) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m93_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.93 — KELEPÇE NE ZAMAN?",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kelepçenin kaçma veya can/beden tehlikesi belirtilerinde takılabileceğini anlatır; M.93 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m94_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.94 — YAKALAMA EMRİ: 24 SAATTE HÂKİM ÖNÜNE.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "Yakalama emriyle yakalananın 24 saatte hâkime çıkarılmasını, mesai dışı taahhütle serbest bırakmayı ve taahhüt bozmayı anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "taahhüdünü bozana 1.000 TL ceza.",
+    "mehaz": "bin Türk lirası idari para cezası verilir.",
+    "aciklama": "Tutar kanunda var (7331, 2021) ancak güncel olmayabilir ve 'ceza' yerine 'idari para cezası' olduğu söylenmiyor; yıl damgalı tutar riski."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m95_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.95-97 — YAKALAMANIN BİLDİRİLMESİ VE TUTANAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yakalamanın yakına bildirilmesini, yabancıda konsolosluğu ve tutanağı anlatır; M.95-97 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m98_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.98 = YAKALAMA EMRİNİ KİM DÜZENLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yakalama emrini düzenleyen mercileri anlatır; hüküm M.98 ile uyumlu, başlıkta küçük dizgi kusuru.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.98 = YAKALAMA  EMRİNİ KİM DÜZENLER",
+    "mehaz": "",
+    "aciklama": "Başlıkta diğer kartlardaki gibi '—' yerine '=' kullanılmış ve 'YAKALAMA' ile 'EMRİNİ' arasında çift boşluk var."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_ozet_ozet",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · ÖZET — SORUŞTURMA AKIŞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Şüpheden iddianameyle kovuşturmanın başlamasına kadar soruşturma akışını özetler.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Şüpheden soruşturma yakalama gözaltı arama ifade tutuklama, iddianameyle kovuşturma başlar.",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE satırı virgülsüz sayım yapıyor, okunması ve anlaşılması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_ozet_surelerxayirt",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · SÜRELER — Ayırt — SÜRELER TABLOSU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Gözaltı, gönderme, suçüstü, yakalama emri ve elkoyma sürelerini tek panoda toplar; rakamlar M.91, M.94 ve M.127 ile uyumlu.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bütün süreleri tek panoda topla, gözaltı suçüstü elkoymada 24 saat çapadır.",
+    "mehaz": "Hâkim kararı olmaksızın yapılan elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur.",
+    "aciklama": "ÇİVİLE satırı anlamsız ('çapadır') ve süreleri karıştırıyor; gözaltı 24 saat, suçüstü 24/48, elkoymada hâkim onayına 24 saat, hâkim kararı 48 saat."
+   }
+  ]
+ }
+]

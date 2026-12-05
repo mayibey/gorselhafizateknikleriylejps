@@ -1,0 +1,7 @@
+{"gorsel":"yonkimlik/yonkimlik_m28_1","acildi":true,"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ • M.28 — KARAKOL BÖLGEYİ ÜÇ AYDA BİR TARAR.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Karakol polisi kroki elinde bölgeyi yürürken yeni yapı eklenir, yıkılan yapı çarpıyla düşülür; takvimde üç ay vurgulanır.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Her karakol bölgesini üç ayda bir tarar, yeni ve yıkılan yapıları işler.","mehaz":"Her karakol üç ayda bir kez ve gerektiğinde sürekli olarak, bölgesini tarar","aciklama":"'Gerektiğinde sürekli olarak' tarama unsuru görselde yok; ayrıca kroki/binalar cetveline işleme veya düşüm yolu belirtilmemiş."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"MÜLKİ AMİR","mehaz":"","aciklama":"Mülki amir damgası m.28'de geçmiyor (m.19'da izin veren makam olarak geçer); sahne bu damgayı numerotaj cetveline bağlıyor, yanıltıcı olabilir. 'Numerotaj cetveli' de mehazdaki 'binalar cetveli' adıyla birebir değil."}
+]}

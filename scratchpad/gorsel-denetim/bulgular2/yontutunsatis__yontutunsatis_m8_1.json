@@ -1,0 +1,7 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m8_1","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.8 — AMBALAJ BÜTÜN + 22:00-06:00 SAAT YASAĞI",
+"puan":{"dogruluk":9,"yazim":10,"ogreticilik":8,"genel":9},
+"ozet":"Üst iki panel makasla paket bölmeyi engelleyen satıcıyı, alt iki panel 22:00-06:00 arası zincirli alkol rafını ve 06:00'da zincirin düşmesini gösteriyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"22:00–06:00 SATIŞ YOK","mehaz":"Alkollü içkiler, 22:00 ila 06:00 saatleri arasında perakende olarak satılamaz.","aciklama":"Panel etiketinde 'alkol' ve 'perakende' geçmiyor; yalnız ÇİVİLE satırı alkolü söylüyor. Raf tütün ürünü de içerdiğinden saat yasağı tütüne de varmış gibi okunabilir. Hüküm doğru, vurgu eksik."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ambalaj BÖLÜNMEZ","mehaz":"Perakende satıcılar; tütün mamullerinin ve alkollü içkilerin, nihai tüketicilere yönelik arz ambalajlarını bozmak ya da bölmek suretiyle satış veya sunumunu yapamazlar.","aciklama":"Üst iki panel aynı mesajı tekrarlıyor ('ambalaj BÖLÜNMEZ' ve 'ARZ AMBALAJI BÖLÜNMEZ'); ikinci panel yeni bilgi vermiyor, alan boşa gitmiş."}
+]}

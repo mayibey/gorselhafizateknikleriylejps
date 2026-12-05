@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m39_1","acildi":true,"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.39-40 — ADLİ YÜRÜTÜLÜŞ VE SORUŞTURMA GİDERLERİ",
+"puan":{"dogruluk":8.5,"yazim":9,"ogreticilik":8,"genel":8.5},
+"ozet":"Sol yarıda 5271 CMK kitabı ve pusula ile adli görevin yönü, sağ yarıda gözaltındaki kişinin adli makama götürülmesi ve masrafın Jandarma Genel Komutanlığı bütçesinden ödenmesi anlatılıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"YAKIT (JGK ARACI)","mehaz":"sevkin Jandarma Genel Komutanlığına ait taşıtlarla gerçekleştirilmesi durumunda, söz konusu taşıta ait yakıt ve benzeri masraflar Jandarma Genel Komutanlığı bütçesinden ödenir.","aciklama":"Etiket doğru ama ÇİVİLE satırı 'gözaltı masrafı JGK bütçesinden' diyerek şartı (yakıt yalnız JGK taşıtıyla sevkte; yeme-içme-nakil masrafları ise yalnız adli makama çıkarılıncaya kadar) birleştiriyor; yakıtın koşullu olduğu net değil."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"JANDARMA","mehaz":"","aciklama":"Soldaki kitabın sırtındaki dikey yazı ('JANDARMA') bozuk/yarı okunur; kitap '5271 CMK' diye etiketli olduğundan sırtta Jandarma yazması tutarsız, ama içeriği etkilemez."}
+]}

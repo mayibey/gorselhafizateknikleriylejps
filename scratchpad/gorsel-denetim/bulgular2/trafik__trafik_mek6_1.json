@@ -1,0 +1,8 @@
+{"gorsel":"trafik/trafik_mek6_1","acildi":true,"baslik":"2918 Karayolları Trafik Kanunu · EK M.6 — FAHRİ TRAFİK MÜFETTİŞLİĞİ",
+"puan":{"dogruluk":6,"yazim":8,"ogreticilik":8,"genel":7},
+"ozet":"Kurul önerir, Üst Kurul uygun görür, vali görev verir akışını; ücretsizlik, tutanağı bir haftada teslim ve kötüye kullanma cezasını fahri müfettiş figürüyle anlatıyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"+ BELGE İPTAL","mehaz":"Görevini kötüye kullandığı tespit edilen fahri trafik müfettişleri iki aydan altı aya kadar hafif hapis cezası ile cezalandırılırlar.","aciklama":"Kanunda yalnız 2-6 ay hafif hapis var; belge iptali yok. Hem kırmızı panoda hem ÇİVİLE satırında ('hafif hapis ve belge iptali') uydurma yaptırım öğretiliyor."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"TRARİK TUTANAĞI","mehaz":"","aciklama":"Müfettişin elindeki kâğıdın başlığında 'TRAFİK' yerine 'TRARİK' okunuyor; OCR da aynı bozukluğu veriyor (küçük arka plan yazısı)."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"tutanak en geç bir hafta içinde trafik kuruluşuna teslim.","mehaz":"Emniyet Genel Müdürlüğünce kendilerine verilen tutanağı düzenlemek ve bunları aracın tescilli olduğu trafik kuruluşuna gönderilmek üzere en geç bir hafta içinde herhangi bir trafik kuruluşuna teslim etmek zorundadırlar.","aciklama":"Tutanağın EGM tarafından verildiği ve 'herhangi bir trafik kuruluşuna' teslim edilebileceği belirtilmiyor."}
+]}

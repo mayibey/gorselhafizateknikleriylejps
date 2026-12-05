@@ -1,0 +1,8 @@
+{"gorsel":"tutunalkol/tutunalkol_m8_1","acildi":true,"baslik":"4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İzinsiz Tesis — İZİNSİZ TESİS KURMA SUÇ",
+"puan":{"dogruluk":9,"yazim":7,"ogreticilik":7,"genel":7},
+"ozet":"Kırmızı kapının önündeki korkmuş kişi, '1-3 YIL hapis' gülle ve '5.000-10.000 gün adlî para' terazisiyle izinsiz tesis kurma suçunun yaptırımını gösteriyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"İZİNSİZ TESİS KURMA SUÇ","mehaz":"","aciklama":"Başlık şeridinde 'İzinsiz Tesis — İZİNSİZ TESİS KURMA SUÇ...' tekrarı var ve sağ kenarda kesiliyor; son kelime tamamlanmamış ('SUÇU' Ç'den sonra kesik). Aynı bilgi başlıkta iki kez yazılmış."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"İzinsiz tesis suçtur: hapis ve adlî para birlikte iner.","mehaz":"Ticari amaç olmaksızın, kendi ürettiği ürünleri kullanarak şahsi tüketimi için elli kilogramı aşmayan sarmalık kıyılmış tütün elde eden veya yüzelli litreyi aşmayan fermente alkollü içki imal edenler haricinde","aciklama":"Şahsi tüketim istisnası (50 kg sarmalık tütün, 150 litre fermente içki) görselde yok; 'izinsiz tesis suçtur' her durumda suç gibi duruyor. Ayrıca izin merciinin Gıda, Tarım ve Hayvancılık Bakanlığı olduğu belirtilmiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"izin mührü dışarıda","mehaz":"izin verilen kategori dışında faaliyette bulunanlara da aynı ceza verilir.","aciklama":"Suç yalnız tesis kurmak değil, kuran VE işletenler ile izin kategorisi dışında faaliyet gösterenler de; görsel yalnızca 'izinsiz tesis kurma' sahnesi veriyor."}
+]}

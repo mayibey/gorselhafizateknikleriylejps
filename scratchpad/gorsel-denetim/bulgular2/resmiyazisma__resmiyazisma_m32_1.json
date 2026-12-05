@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m32_1","acildi":true,
+"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.32 — BELGENİN İADE EDİLMESİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":9,"genel":8},
+"ozet":"Muhatabı olmadığın belgede iki yola ayrılan yol metaforuyla elektronik belgede gönderene bilgi verilmesini, fiziksel belgede muhatap anlaşılamıyorsa iadeyi, muhatap belliyse iletmeyi gösteriyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"kesin","alinti":"MUHATAP AÇIKÇA BELLİYSE: BELGEYİ MUHATABA İLETİRİN.","mehaz":"Ancak asıl muhatabın açıkça belli olması durumunda, belge muhataba iletilebilir ve gönderen idareye bilgi verilebilir.","aciklama":"Mehazda muhataba iletme ve gönderene bilgi verme 'yapılabilir' (isteğe bağlı); görsel emir kipiyle zorunluymuş gibi anlatıyor. Elektronik kolda belge muhataba iletilirse gönderene bilgi verilebileceği de yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Muhatap değilsen elektronik gönderene bildir, fiziksel gönderene iade; belliyse ilet.","mehaz":"Ancak asıl muhatabın açıkça belli olması durumunda, gerektiğinde belgenin bir sureti alınarak aslı muhatabına gönderilir ve belgeyi gönderene de bilgi verilir.","aciklama":"ÇİVİLE satırı 'belliyse ilet' diyor ama fiziksel kolda suret alınması ve gönderene bilgi verilmesi unsurunu, elektronik kolda kopyanın elektronik ortamda saklanmasını söylemiyor; ilk kutuda 'bilgi olarak' belgeye ilişkin tanımlayıcı bilgilerin iletildiği de belirsiz."}
+]}

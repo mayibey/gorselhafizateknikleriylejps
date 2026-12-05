@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_2",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Şahsi Tüketim İstisnası — ŞAHSİ TÜKETİM İSTİSNASI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "İki kapılı bir evle, ticari amaç gütmeden kendi üretimi şahsi tüketim için 50 kg tütün ve 350 litre içkiye kadar izinsiz üretimin suç sayılmadığını, aşan miktarın ve ticari satışın ise suç olduğunu gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Ticari amaç yoksa 50 kg veya 350 L dahil üretim suç değil.",
+   "mehaz": "Ticari amaç olmaksızın, kendi ürettiği ürünleri kullanarak şahsi tüketimi için elli kilogramı aşmayan sarmalık kıyılmış tütün elde eden veya üçyüzelli litreyi aşmayan fermente alkollü içki imal edenler haricinde, Gıda, Tarım ve Hayvancılık Bakanlığından tesis kurma ve faaliyet izni almadan",
+   "aciklama": "Eşikler (50 kg, 350 L, ticari amaç yok, kendi ürünü) doğru. Ancak istisna 'sarmalık kıyılmış tütün' ve 'fermente alkollü içki' içindir; görselde yalnız 'tütün' ve 'içki' yazıyor (damıtık içki/rakı istisna değil). Ayrıca istisna izinsiz tesis kurma/faaliyetin cezasına karşıdır; çivi 'her üretim suç değil' gibi genelleme yapıyor."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "SUÇ MERDİVENİ",
+   "mehaz": "",
+   "aciklama": "Sağ alttaki 'SUÇ MERDİVENİ' levhası tuhaf ve kanunda karşılığı olmayan bir benzetme; 350 L üstü varil sahnesi hangi cezayı (1-3 yıl hapis) doğurduğunu söylemiyor."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m7_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.7 — GÖREV VE SORUMLULUK ALANI",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Harita üzerinde belediye sınırı dışını jandarma alanı, hizmet gereği belediye içindeki istisnayı köprüyle, Bakan kararıyla il/ilçenin tamamının tek kolluğa verilmesini altın harita ile gösterir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"BELEDİYE SINIRI DIŞI = JANDARMA ALANI","mehaz":"bu alanlar il ve ilçe belediye sınırları dışında kalan ya da polis ve sahil güvenlik teşkilatı bulunmayan yerlerdir.","aciklama":"Jandarma alanı yalnız 'belediye dışı' diye verilmiş; 'ya da polis ve sahil güvenlik teşkilatı bulunmayan yerler' unsuru ve sahil güvenliğin görev alanının da dışlanması görselde ve ÇİVİLE satırında yok."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"BAKAN KARARIYLA TÜM İL / İLÇE","mehaz":"Bakanın kararıyla bir il veya ilçenin tamamı polis ya da jandarma görev ve sorumluluk alanı olarak belirlenebilir.","aciklama":"Fırça ile Bakan mührünü boyayan el ve bıçağa benzeyen üçüncü simge anlamı net değil; 'polis ya da jandarma' seçeneği alt kutuda doğru verilmiş ama sahne bunu kısmen görselleştiriyor."}
+]}

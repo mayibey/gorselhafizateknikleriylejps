@@ -1,0 +1,9 @@
+{"gorsel":"yonkimlik/yonkimlik_m20_1","acildi":true,
+"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ · M.20-22 — BELGELERİN VERİLMESİ VE SAKLANMASI",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Kolluk masasında belgenin 1. örneğinin kolluğa, 2. örneğinin yükümlüye kaldığı; ayrılışta zımbalı kısmın tarihlenip verildiği, eski işletici belgesinin imha edildiği, misafir ayrılışının bildirilmediği ve 3 yıl saklama tek karede özetleniyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Birinci örnek kolluğa ikinci örnek yükümlüye, ayrılışta zımbalı kısım verilir.","mehaz":"kendisindeki örnekten ayırdığı zımbalı kısma ayrılış tarihini yazıp imzalayarak kolluk örgütüne verir.","aciklama":"Zımbalı kısmı kimin kime vereceği belirsiz: yükümlü yazıp imzalayarak kolluğa verir, kolluk da altındaki zımbalı kısmı ayırıp imzalayarak yükümlüye geri verir. Ayrıca zımbalı kısım yalnız çalışan veya barınan için; konutta kalanlar için saklama zorunlu değil, görselde bu ayrım yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"yükümlüde 3 YIL · misafir ayrılışı bildirilmez","mehaz":"Yükümlü, kendisinde kalan belge örneğini kolluk örgütünden aldığı zımbalı kısımla birlikte üç yıl süre ile saklar.","aciklama":"3 yıl saklama ayrılıştan sonra, zımbalı kısımla birlikte; işletici kimlik belgesi ise tesis çalıştığı sürece saklanır (m.20). Görselde 3 yıl koşulsuz gibi duruyor."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"20.05.2025","mehaz":"","aciklama":"Ayrılış tarihi örneği olarak yıl damgalı tarih var; hükümle ilgisi yok, güncel olmayabilir ama örnek amaçlı."}
+]}

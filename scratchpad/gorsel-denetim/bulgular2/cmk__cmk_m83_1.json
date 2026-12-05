@@ -1,0 +1,7 @@
+{"gorsel":"cmk/cmk_m83_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.83-84 — KEŞİF VE KEŞİFTE HAZIR BULUNANLAR","acildi":true,
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Keşfi yapacak merciler, tutanağa eksik delilin yokluğunun yazılması, ilgililerin haberdar edilmesi ve tutuklu sanığın zorunlu hâlde getirilmesi dört panelde temiz biçimde anlatılıyor; şüpheli hazır bulundurulmama kuralı mutlak gösterilmiş.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"ŞÜPHELİ HAZIR BULUNDURULMAZ.","mehaz":"Mağdur, şüpheli veya sanığın huzuru, tanıklardan birinin gerçeğe uygun tanıklık etmesine engel olabilecekse, o işte şüpheli veya sanığın bulunmamasına karar verilebilir.","aciklama":"Kanun kural olarak hazır bulunma hakkı tanır; huzur tanığı etkileyecekse bulunmamasına karar verilebilir. Görsel bunu kesin yasak gibi ve karar şartı olmadan yazmış."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"3) taraflar önceden HABERDAR edilir,","mehaz":"Bu işlerde hazır bulunmaya hakkı olanlar, işin geri bırakılmasına neden olmamak koşuluyla, işlerin yapılması gününden önce haberdar edilirler.","aciklama":"'İşin geri bırakılmasına neden olmamak koşuluyla' kaydı yok; 'taraflar' yerine kimlerin (şüpheli, sanık, mağdur, müdafi, vekil) hazır bulunabileceği de sayılmıyor."}
+]}

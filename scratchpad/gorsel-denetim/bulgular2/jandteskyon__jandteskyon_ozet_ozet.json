@@ -1,0 +1,38 @@
+{
+ "gorsel": "jandteskyon/jandteskyon_ozet_ozet",
+ "acildi": true,
+ "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • ÖZET — BİR BAKIŞTA",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 7
+ },
+ "ozet": "Yedi numaralı yol haritası biçiminde yönetmeliğin özeti: 2803 m.24 dayanağı, Bakanlığa bağlılık, görev alanı, üç görev, polis yetkisi, saha yetkileri ve mülki amir/adli makamla işbirliği.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "İLERİ ARAMA: 24 SAAT HÂKİM",
+   "mehaz": "",
+   "aciklama": "Yönetmelikte 'ileri arama' ya da '24 saat hâkim' ifadesi bulunmuyor; m.46 (durdurma ve kimlik sorma) süre olarak yalnızca 'durdurma süresi, durdurma sebebine esas teşkil eden işlemin gerçekleştirilmesi için zorunlu olan süreden fazla olamaz' diyor. Kaynağı belirsiz, sınavda yanlış öğretebilir."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "DOĞRUDAN EMİR",
+   "mehaz": "",
+   "aciklama": "'Doğrudan emir' başlığı hem 7. kutuda hem alt şeritte hem de iki kez daha tekrarlanıyor; görsel çok yoğun, küçük yazılar kalabalıkta okunması zor, öğretici bir akıştan çok bilgi yığını."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "Bakanlığa bağlı, mülki-adli-askeri görev, polis yetkili, konutta önleme yok.",
+   "mehaz": "Jandarma Genel Komutanlığı Bakanlığa bağlıdır. Jandarma Genel Komutanı, Bakana karşı sorumludur.",
+   "aciklama": "Çivile satırı telgraf üslubunda, kesik ifadeler; 'Bakanlık' İçişleri Bakanlığıdır (m.3: Bakan = İçişleri Bakanı) ama görselde belirtilmemiş. 'Konutta önleme yok' m.47(5) ile uyumlu ('önleme araması yapılamaz')."
+  }
+ ]
+}

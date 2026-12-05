@@ -1,0 +1,46 @@
+{
+ "baslik": "5271 CEZA MUHAKEMESİ KANUNU SÜRELER — Ayırt — SÜRELER TABLOSU",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 8,
+  "ogreticilik": 5,
+  "genel": 6
+ },
+ "ozet": "CMK'daki saat ve gün cinsinden süreleri (gözaltı 24, gönderme 12, suçüstü 24/48, hâkim 48/4 gün, elkoyma onay 24/hâkim 48, toplu suç +3 gün) raf düzeninde tek tabloda topluyor; sayılar mehazla tutuyor ama sayfa yoğun ve tekrarlı.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Bütün süreleri tek panoda topla, gözaltı suçüstü elkoymada 24 saat çapadır.",
+   "mehaz": "Kolluk amirleri tarafından yirmi dört saate kadar, ... toplu olarak işlenen suçlarda kırk sekiz saate kadar gözaltına alınma kararı verilebilir.",
+   "aciklama": "ÇİVİLE satırı 'suçüstü 24 saat' gibi okunuyor; oysa görselin kendisinde suçüstü 24/48 saat, elkoymada hâkim 48 saat var. Satır sadeleştirirken yanlış genelleme (24 saat çapa) öğretiyor ve ayırt edici bilgiyi (hangi süre hangi işleme bağlı) vermiyor."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "SAAT CİNSİNDEN SÜRELER (24, 12, 48) ÜST KATTA",
+   "mehaz": "",
+   "aciklama": "Kutu, sürelerin kendisini değil 'üst katta/alt katta' hatırlama yerleşimini anlatıyor; süre hangi işleme ait bilgisi değil, hafıza kancası olarak kalıyor. Başlıktaki 'Ayırt' kelimesi de iç etiket gibi başlığa sızmış."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "SUÇÜSTÜ 24/48 SAAT",
+   "mehaz": "Suçüstü hâlleriyle sınırlı olmak kaydıyla; kişi hakkında aşağıdaki bentlerde belirtilen suçlarda mülki amirlerce belirlenecek kolluk amirleri tarafından yirmi dört saate kadar, ... toplu olarak işlenen suçlarda kırk sekiz saate kadar gözaltına alınma kararı verilebilir.",
+   "aciklama": "24 ile 48 arasındaki ayrım (48 yalnız toplumsal olaylar ve toplu suçlarda) ve yetkinin mülki amirlerce belirlenen kolluk amirinde olduğu yazmıyor."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Gözaltı 24 + Gönderme 12",
+   "mehaz": "",
+   "aciklama": "Aynı süreler (gözaltı 24, gönderme ≤12, suçüstü 24/48, hâkime 48/toplu 4 gün) üç yerde (kutular, raf etiketleri, alt şerit) tekrar ediyor; sayfa kalabalık, kritik sayılar kaybolmuş."
+  }
+ ],
+ "gorsel": "cmk/cmk_ozet_surelerxayirt",
+ "acildi": true
+}

@@ -1,0 +1,546 @@
+[
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax02",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — DENETİM YAPMAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Denetim formunu boş bırakıp yürüyen jandarma ile 4 ay durdurma basamağı; madde 8/4-a-2 doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax03",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — 5 GÜNE KADAR GELMEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "3 günden fazla, 5 güne kadar izinsiz gelmemeyi boş görev masası ve gösterge ile 4 ay durdurmaya bağlıyor; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax04",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — HAKSIZ VE TOPLU ŞİKÂYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Haksız ve toplu şikâyet iki ayrı fiil olarak sahnelenmiş, 4 ay doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax05",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — DÖVME GİRİŞİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Astı/akranı/mesai arkadaşını dövme girişimi 4 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax06",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — GÖREVDE SAYGISIZLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görev sırasında amir/üstüne saygısızlık 4 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax07",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — SİSTEMLİ BASKI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sürekli ve sistemli baskı/taciz 4 ay; süre doğru ama ok etiketlerinde bozuk yazı var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TACKI / BACİZ (oklar üzerinde)",
+    "aciklama": "Sahnedeki oklarda 'TACİZ' kelimesi bozuk yazılmış (TACKI, BACİZ); konunun anahtar kelimesi yanlış öğretiliyor. OCR da TACKI okuyor."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HAKSIZ ELEŞTİRİ / KÜÇÜK DÜŞÜRME / DIŞLAMA / YILDIRMA",
+    "mehaz": "8) Bu Kanunda ayrıca disiplinsizlik olarak tanımlanmamış olmak kaydıyla astları veya mesai arkadaşlarına yönelik olarak sürekli ve sistemli her türlü baskı ve taciz uygulamak.",
+    "aciklama": "Tabeladaki 'sürekli baskı' maddeleri kanunda sayılmıyor; madde yalnız 'sürekli ve sistemli her türlü baskı ve taciz' diyor (mehazda yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx01",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — HEDİYE-BORÇ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Astlarından/iş sahiplerinden hediye-borç alma ile borcu ödememe alışkanlığı 6 ay; iki ayrı fiil karışmış.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ALIŞKANLIK HALİNE GELDİĞİNDE DİSİPLİN SUÇUDUR!",
+    "mehaz": "1) Doğrudan veya aracı eliyle astlarından ya da iş sahiplerinden hediye veya borç almak. 2) Kabul edilebilir mücbir sebepler haricinde borçlanıp ödememeyi alışkanlık haline getirmek.",
+    "aciklama": "Tabela 'alışkanlık halinde' şartını genel gibi sunuyor. Alışkanlık şartı yalnız borçlanıp ödememe fiilinde var; hediye/borç almak tek başına suçtur."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Hediye-borç almak borcu ödememek altı ay durdurur.",
+    "mehaz": "borçlanıp ödememeyi alışkanlık haline getirmek",
+    "aciklama": "ÇİVİLE satırı iki ayrı fiili 've/veya' olmadan yan yana koyuyor; 'astlarından/iş sahiplerinden' ve 'mücbir sebep dışında' unsurları eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx02",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — TELSİZ SUİSTİMALİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Telsizle görev dışı/saygısız konuşma 6 ay; süre doğru.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "heeğyy!",
+    "aciklama": "Konuşma balonunda anlamsız yazım ('heeğyy!' / 'heeëyy'); OCR da heeğyy okuyor. Başlıca etki küçük."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "TELSİZİ KÖTÜYE KULLANMA GÖREVDEN UZAKLAŞTIRIR!",
+    "mehaz": "3) Görevde kullanılan telsiz haberleşme araçlarıyla görevle ilgili olmayan veya saygısızca konuşmalar yapmak ya da anlaşılmaz sesler çıkarmak.",
+    "aciklama": "Madde böyle bir sonuç öngörmüyor, ceza durdurma (mehazda yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx03",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — ARACI HASARA UĞRATMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Teslim alınan araç/cihaz hasarı ağır/kişisel kusurla 6 ay; kusur ifadesi yanıltıcı.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KİŞİSEL KUSUR HİZMETTEN AYRILABİLİR",
+    "mehaz": "Teslim aldığı her çeşit motorlu araç, makine, cihaz ve teçhizatta ağır kusur veya hizmetten ayrılabilen kişisel kusurla hasara sebep olmak.",
+    "aciklama": "Kanundaki 'hizmetten ayrılabilen kişisel kusur' bir kusur türüdür; tabela kişinin hizmetten ayrılabileceği gibi okunuyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Aracı ağır kusurla hasara uğratmak altı ay durdurur.",
+    "mehaz": "ağır kusur veya hizmetten ayrılabilen kişisel kusurla hasara sebep olmak",
+    "aciklama": "ÇİVİLE yalnız ağır kusur ve araç diyor; kişisel kusur ve makine/cihaz/teçhizat eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx04",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — OTORİTEYİ ZEDELEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Amir/üstün otoritesini zedeleyen olumsuz eleştiri 6 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx05",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — HİZMET DIŞI SAYGINLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hizmet dışında resmi sıfatın saygınlığını sarsma 6 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4bx06",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — GÖREVE GEÇ BAŞLAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tevdi edilen göreve mazeretle geç başlama 6 ay; 'sürekli' kaydı fazla.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "BAŞLAMAYI SÜREKLİ GECİKTİRMEK DİSİPLİN SUÇUDUR!",
+    "mehaz": "Bir görevin kendisine tevdi edildiğini öğrendikten sonra mazeretler ileri sürmek suretiyle göreve başlamayı geciktirmek.",
+    "aciklama": "Kanunda 'sürekli' şartı yok; mazeretle başlamayı geciktirmek yeterli."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4cx01",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — OLAYI GİZLEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İletilmesi gereken olayı amirden/yetkiliden gizleme 10 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4cx02",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — YETKİSİZ DEMEÇ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Yetkisiz basına/kamuoyuna demeç 10 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4cx03",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — SİLAHLA İHMAL (YARALAMA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Silahla ihmal sonucu yaralama 10 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4cx04",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — HİZMET ARACI KAZASI (YARALAMA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hizmet aracıyla kazada yaralama 10 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4cx05",
+  "baslik": "7068 DİSİPLİN • KISA DURDURMA — AKRANI TEHDİT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Akran/mesai arkadaşını tehdit 10 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5ax01",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — MAL BİLDİRİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Mal bildirimini vermeme veya gerçeğe aykırı verme 12 ay; doğru.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Mal bildirimi vermemek veya aykırı vermek 12 ay durdurur.",
+    "aciklama": "'Aykırı' kelimesi 'gerçeğe aykırı' olmalı; ÇİVİLE belirsiz kalıyor. Ayrıca rakamla '12', diğer kartlarda yazıyla."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5ax02",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — KİŞİLERE HAKARET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görevde kişilere/kurum binasına gelenlere hakaret 12 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5bx01",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — DEVLET MALINI KAYBETME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Devlet malı araç/silah/mühimmat ihmalle kaybetme 16 ay; ÇİVİLE daraltılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Devlet silahını ihmalle kaybetmek onaltı ay durdurur.",
+    "mehaz": "Devlet malı motorlu araçları, muhabere araçlarını, silah veya mühimmatı ihmal nedeniyle kaybetmek.",
+    "aciklama": "ÇİVİLE yalnız silahı sayıyor; kanun motorlu araç, muhabere aracı, silah ve mühimmatı sayıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5bx02",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — HİZMET İÇİ SAYGINLIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hizmet içinde resmi sıfatın saygınlığını sarsma 16 ay; doğru.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "HİZMET İÇİNDE RESMİ SIFATIN SAYGINLIĞINI VE HALKIN GÜVEN DUYGUSUNU SARSACAK DAVRANIŞ",
+    "mehaz": "Hizmet içinde resmi sıfatının gerektirdiği saygınlığı ve güven duygusunu sarsacak eylem ve davranışlarda bulunmak.",
+    "aciklama": "Kanun 'halkın' demiyor; 'resmi sıfatının gerektirdiği saygınlığı ve güven duygusunu' diyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5bx03",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — GÖREVDE UYUMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görev sırasında uyumak/uyuklamak 16 ay; doğru.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ALERT",
+    "aciklama": "Kontrol listesinde yabancı kelime 'ALERT'; 'DİKKAT, TEDBİR, GÖZETİM' ile aynı sırada Türkçe olmalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx01",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — 9 GÜNE KADAR GELMEME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "5 günden fazla 9 güne kadar izinsiz gelmeme 20 ay; firar iddiası mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "9 GÜNÜ AŞAN DEVAMSIZLIK FİRAR SAYILIR VE AYRI REJİME TABİDİR!",
+    "mehaz": "kesintisiz olarak beş günden fazla ve dokuz güne kadar (dokuzuncu gün dahil) görevine gelmemek.",
+    "aciklama": "7068 metninde 'firar' ve ayrı rejim ifadesi geçmiyor; hüküm mehazda doğrulanamadı (başka kanundan gelebilir, kaynak belirtilmemiş)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx01x2",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — SİLAHLA İHMALLE ÖLÜM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Silahla ihmal sonucu ölüm veya başkasına işletme 24 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx02",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — İHMALLE KAÇIRMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Muhafaza/sevk görevlisinin ihmalle kaçmasına yol açması 20 ay; kapsam dar anlatılmış.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İhmalle tutuklunun kaçması yirmi ay durdurur.",
+    "mehaz": "Muhafazası veya sevkiyle yükümlü bulunduğu şüpheli, sanık, tutuklu veya hükümlünün uyanık davranmamak ya da önlem almamak yüzünden kaçmasına neden olmak ya da yakalama görevini savsaklamak.",
+    "aciklama": "Kanun şüpheli, sanık, tutuklu veya hükümlüyü kapsıyor ve yakalama görevini savsaklamayı da sayıyor; ÇİVİLE yalnız tutuklu."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx02x2",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — SİLAHLA KASTEN YARALAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Silahla kasten yaralama 24 ay; doğru, TCK 86 göndermesi yerinde.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx03",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — YETKİSİZ BAHİS",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yetkisiz spor bahsi/şans oyunu 20 ay; ilgisiz kanun etiketi ve geniş ifade var.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "5442 SAYILI İL K.",
+    "mehaz": "Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynamak.",
+    "aciklama": "5442 sayılı İl İdaresi Kanunu bahis konusuyla ilgili değil; madde 8/5-c-3 ile bağı kurulamıyor (mehazda yok)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Yetkisiz bahis oynamak yirmi ay durdurur.",
+    "mehaz": "spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynamak",
+    "aciklama": "Fiil 'spor müsabakalarına dayalı' bahis/şans oyunuyla sınırlı; ÇİVİLE ve 'ŞANS OYUNU OYNAMAK YASAKTIR!' tabelası bunu belirtmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx03x2",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — MESKÛN YERDE SİLAH ATMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Meskûn yer/bina/herkese açık yerde silah atma 24 ay; doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Meskûn yerde silah atmak yirmidört ay durdurur.",
+    "aciklama": "ÇİVİLE satırının üst kenarı alttaki koyu şeritle kısmen kesilmiş görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx04",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — EMRİ YAPMAMA VE YERİ TERK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Usulüne uygun emri yapmama ve izinsiz görev yeri terki 24 ay; iki fiil tek kartta, doğru.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Emri yapmamak yeri izinsiz terk yirmidört ay durdurur.",
+    "aciklama": "İki ayrı fiil 've/ile' bağlacı olmadan yazılmış; okunuşu bozuk."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx05",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — İFFETE YÖNELİK SÖZ/FİİL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kişinin iffetine yönelik söz/fiil/hareket 24 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx06",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — AMİRE HAKARET VE KÜÇÜMSEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Amir/üste hakaret ve küçümseme 24 ay; doğru.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_5cx07",
+  "baslik": "7068 DİSİPLİN • UZUN DURDURMA — AMİRE DÖVME TEŞEBBÜSÜ/TEHDİT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Amir/üste dövmeye teşebbüs ve sözlü/fiili tehdit 24 ay; doğru.",
+  "bulgular": []
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "gorsel": "yonikramiye/yonikramiye_m3_1",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ · M.3 — HABER SÜRESİ 3 GÜN VE MERCİİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Buluntuyu 3 gün içinde müzeye, muhtara veya mülki amire haber verme zorunluluğunu sahneyle anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m3_2",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ · M.3 — MÜLKİYET HÂLİNE GÖRE İKRAMİYE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Başkasının mülkünde %80 eşit paylaşım, devlet arazisinde %40 bulana, kendi mülkünde ikramiye yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m3_3",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ M.3 — KORUNMAYA DEĞMEZSE BELGE İLE İADE.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Korunmaya değmeyen eser iade belgesiyle geri verilir; bir yıl alınmazsa müzede saklanır veya satılır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "altın: İADE BELGESİ",
+    "aciklama": "Etiketteki 'altın:' ön eki anlamsız; görselde neye işaret ettiği belli değil, okuyanı şaşırtır."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m4_1",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ M.4 - KADEMELİ İKRAMİYE ORANLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Takdir edilen değerin dilimlerine göre %30, %25, %15, %10 ve %7,5 oranlarını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "AKLINA çiviLE: Oranlar dilim dilim azalır: otuz, yirmi beş, on beş, on, yedi buçuk.",
+    "aciklama": "Oranların 'takdir edilen değerin' dilimlerine uygulandığı belirtilmiyor; sahnede dilimler ve oranlar iç içe, okunması zor (mehazda yok; kontrol amaçlı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m4_2",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ M.4 — AYRI AYRI ÖDEME VE EŞİT PAYLAŞIM.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Birden fazla bulan olduğunda ikramiyenin ayrı ayrı hesaplanıp eşit paylaşıldığını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_m5_1",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ M.5 — İKRAMİYE ÖDENMEYECEK HALLER.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Taşınmazlar ve Bakanlıkça önceden bilinen taşınırlar için ikramiye ödenmediğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonikramiye/yonikramiye_ozet_ozet",
+  "baslik": "TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ • ÖZET — BULUŞTAN İKRAMİYEYE ZİNCİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Haber, mülkiyet türü, iade belgesi ve kademeli oranları tek zincirde özetliyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "30-25-15-10-7,5 ayrı ayrı",
+    "aciklama": "Özet kartı çok yoğun; oran satırı ve küçük etiketler sahne içinde ufak kalıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "tebligat/tebligat_m3_1",
+  "baslik": "7201 TEBLİGAT KANUNU • M.3 — ÜCRET TARİFESİ",
+  "puan": {
+   "dogruluk": 5,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "PTT'nin tebligat ücretini ayrı tarifeyle belirlediğini anlatıyor, ancak tabelada kanunda olmayan tutarlar var.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "DAVA TEBLİGATI 110,00 / İCRA / İFLAS TEBLİGATI 85,00 / İHTARNAME 70,00 / DİĞER TEBLİGATLAR 55,00",
+    "aciklama": "Kanunda hiçbir ücret tutarı yok; tutarlar uydurma ve güncel olmayabilir. Üstelik görselin kendi çivisi 'kanunda değil, tarifede' diyor, tabela ile çelişiyor.",
+    "mehaz": "Posta ve Telgraf Teşkilatı Genel Müdürlüğünin bu Kanuna göre yapacağı işlerden dolayı alacağı ücretler, bu işletme tarafından ayrı bir tarife ile tespit ve tayin edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tebligat/tebligat_m2_1",
+  "baslik": "7201 TEBLİGAT KANUNU M.2 — MEMUR / ZABITA VASITASIYLA TEBLİGAT",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Tebligatın gecikmesinde zarar varsa memur veya mülki amir emriyle zabıtanın yaptığını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "özel hâl",
+    "aciklama": "'Özel hâl' etiketi muğlak; maddenin kapsamı (daire ve müesseseler arası veya bunlardaki şahıslara tebligat) görselde yok.",
+    "mehaz": "bu daire ve müesseselerde bulunan şahıslara yapılacak tebligat, kendi memurları veya mahalli mülkiye amirinin emriyle zabıta vasıtasıyla yaptırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "tebligat/tebligat_m21_1",
+  "baslik": "7201 TEBLİGAT KANUNU · M.21 — TEBLİĞ İMKÂNSIZLIĞI / TEBELLÜĞDEN İMTİNA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Muhatap bulunamaz ya da almazsa muhtara teslim, ihbarname kapıya, yapıştırma tarihinin tebliğ tarihi olması anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZABITA",
+    "aciklama": "İkinci panelde 'ZABITA' yazısı figürün başıyla kısmen kapanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "tebligat/tebligat_m22_1",
+  "baslik": "7201 TEBLİGAT KANUNU · M.22 — YAŞ VE EHLİYET ŞARTI (18)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Muhatap yerine tebligat alacak kişinin 18 yaşından küçük olmaması ve ehliyetsiz görünmemesi şartını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tebligat/tebligat_m24_1",
+  "baslik": "7201 TEBLİGAT KANUNU · M.24 — İMZA EDEMEYENE TEBLİĞ (SOL BAŞ PARMAK)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İmza edemeyenin komşu huzurunda sol baş parmak izi, olmazsa yedek parmak zinciri anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tebligat/tebligat_ozet_ozet",
+  "baslik": "7201 TEBLİGAT KANUNU ÖZET— TEBLİGAT AKIŞI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Tebligatın muhataba, yoksa muhtar ve kapıya, yerine ehil kişiye, imza yoksa parmak izine akışını özetliyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "mülki amir mührüyle zabıta",
+    "aciklama": "Kanunda zabıta 'mülkiye amirinin emriyle' tebligat yapar; 'mührüyle' yanlış kelime, anlamı bozuyor (OCR'da da 'mührüyle').",
+    "mehaz": "kendi memurları veya mahalli mülkiye amirinin emriyle zabıta vasıtasıyla yaptırılır."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Önce muhataba, yoksa muhtar ve kapı, yerine 18 üstü ehil, imza yoksa sol baş parmak.",
+    "aciklama": "'18 üstü' yanıltıcı: kanun 18 yaşını bitirmemiş olmamayı arıyor ('onsekiz yaşından aşağı olmaması'), yani 18 dahil. Ayrıca ÇİVİLE'deki sıra (muhatap, muhtar, ehil) kanun akışıyla birebir değil.",
+    "mehaz": "muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır."
+   }
+  ]
+ },
+ {
+  "gorsel": "ataturk/ataturk_m1_1",
+  "baslik": "5816 — ATATÜRK ALEYHİNE İŞLENEN SUÇLAR · M.1 — SUÇLAR VE CEZALAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hatıraya hakaret için 1-3 yıl hapis, anıt/kabir tahribi için 1-5 yıl ağır hapis, teşvikte asıl fail cezası.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Hatıraya hakaret 1-3 yıl, anıt-kabir tahribi 1-5 yıl ağır hapis.",
+    "aciklama": "'Alenen' unsuru ve fiillerin tam listesi (heykel, büst, abide; tahrip, kırma, bozma, kirletme) çiviye girmemiş.",
+    "mehaz": "Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "ataturk/ataturk_m2_1",
+  "baslik": "5816 — ATATÜRK ALEYHİNE İŞLENEN SUÇLAR M.2 — AĞIRLAŞTIRICI HALLER (YARI / BİR MİSLİ)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Toplu, umuma açık yerde veya basınla işlenirse yarı oranında, anıt suçu zorla işlenirse bir misli artış anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(BİR KAT)",
+    "aciklama": "'Bir misli' ile 'bir kat' ibareleri yan yana, ikincisi muğlak; sağ altta anlamsız bir kırmızı damga var."
+   }
+  ]
+ },
+ {
+  "gorsel": "ataturk/ataturk_m3_1",
+  "baslik": "5816 — ATATÜRK ALEYHİNE İŞLENEN SUÇLAR M.3 — RE'SEN TAKİP.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Suçlarda Cumhuriyet savcılığının şikâyet aramadan re'sen takip yaptığını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ataturk/ataturk_ozet_ozet",
+  "baslik": "5816 — ATATÜRK ALEYHİNE İŞLENEN SUÇLAR ÖZET — 5816 BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "5816'nın suç, ceza, artırım, re'sen takip ve yürütme maddelerini bir bakışta özetliyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YÜRÜTME = ADALET BAKANI",
+    "aciklama": "Aynı bilgi görselde iki kez tekrarlanıyor; sınav değeri düşük bir bilgiye yer harcanmış.",
+    "mehaz": "Bu kanunu Adalet Bakanı yürütür."
+   }
+  ]
+ },
+ {
+  "gorsel": "bilgiedinme/bilgiedinme_m2_1",
+  "baslik": "BİLGİ EDİNME YÖNETMELİĞİ • M.2 — KAPSAM",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Yönetmeliğin kapsamına giren kurumları (mahalli idareler, TCMB, üniversite, meslek kuruluşları) çatı altında gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Köy hariç herkes çatı altında; TCMB ve üniversite dâhil.",
+    "aciklama": "'Herkes' aşırı genelleme: köy istisnası yalnız mahalli idareler için; kapsam kamu kurum ve kuruluşlarıdır, 'herkes' değil.",
+    "mehaz": "köyler hariç olmak üzere mahalli idareler ve bunların bağlı ve ilgili kuruluşları ile birlik veya şirketlerinin, T.C. Merkez Bankası ve üniversiteler de dahil olmak üzere kamu tüzel kişiliğini haiz"
+   }
+  ]
+ },
+ {
+  "gorsel": "bilgiedinme/bilgiedinme_m3_1",
+  "baslik": "BİLGİ EDİNME YÖNETMELİĞİ • M.3 — DAYANAK",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Yönetmeliğin dayanağının 4982 sayılı Kanun m.31 olduğunu taşlarla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "657 M.10 / 5018 M.15 / 3071 M.5",
+    "aciklama": "Sahnedeki diğer taşlar kanunda olmayan çeldirici dayanaklar gibi duruyor; mehazda yok, öğrenciyi yanıltabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "bilgiedinme/bilgiedinme_m4_1",
+  "baslik": "BİLGİ EDİNME YÖNETMELİĞİ • M.4 — TANIMLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Yönetmelikteki 7 tanımı (başvuru, kurum, başvuru sahibi, bilgi, belge, erişim, kurul, kanun) simgelerle sıralıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KURUL BEDK • KANUN 4982",
+    "aciklama": "Aynı 'KURUL BEDK • KANUN 4982' etiketi iki panelde tekrarlanmış; 6. ve 7. tanım ayrışmıyor, dizgi tekrarı."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BAŞVURU SAHİBİ",
+    "aciklama": "Başvuru sahibi tanımı etiketsiz kalıp birleşik etikete karışmış; panel-etiket eşleşmesi zayıf."
+   }
+  ]
+ },
+ {
+  "gorsel": "bilgiedinme/bilgiedinme_m5_1",
+  "baslik": "BİLGİ EDİNME YÖNETMELİĞİ • M.5 — BİLGİ EDİNME HAKKI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Herkesin bilgi edinme hakkını, yabancıya ikamet/faaliyet ve karşılıklılık şartını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "yalnız kendisi/faaliyetiyle ilgili",
+    "aciklama": "Aynı ifade iki panelde tekrar ediyor; karmaşa yaratıyor, yabancı koşulları görsel olarak dağınık."
+   }
+  ]
+ },
+ {
+  "gorsel": "tufekler/tufekler_ayirt_m10",
+  "baslik": "2521 TÜFEKLER YÖNETMELİĞİ • M.10 — BAYİLİK 3 YIL ⟷ RUHSATNAME 5 YIL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 5,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Bayilik 3 yıl (vali), ruhsatname 5 yıl, yabancı ve 18 altı için özel şartları ayırt ediyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "DİŞİŞLERİ",
+    "aciklama": "'DIŞİŞLERİ' yerine noktalı İ ile 'DİŞİŞLERİ' yazılmış (dış değil diş); kurum adı bozuk."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "18 ALTI ATICILIK LİSANSLI",
+    "aciklama": "Kartta '18 ALTI: özel izinle poligon/sportif alan' deniyor; yalnız atıcılık lisanslı 18 yaşını bitirmemişler ve federasyon özel izni şartı, kanundaki velinin sorumluluğu gibi unsurlar eksik/dağınık.",
+    "mehaz": "18 yaşını bitirmemiş atıcılık lisansına sahip kimseler ... Türkiye Atıcılık ve Avcılık Federasyonunca düzenlenecek özel izinle, atış poligonlarında veya sportif faaliyetlerin yapıldığı alanlarda taşıyıp kullanabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "tufekler/tufekler_m13_1",
+  "baslik": "2521 TÜFEKLER YÖNETMELİĞİ M.13 — SATIN ALMA → 1 AY İÇİNDE KAYIT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Satın alma belgesiyle alınan tüfeğin en geç 1 ay içinde görülerek ruhsata kaydettirilmesini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tufekler/tufekler_m14_1",
+  "baslik": "2521 TÜFEKLER YÖNETMELİĞİ · M.14 — Belge Yok: a-h SUÇLAR (1/2)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Ruhsat verilmeyen suç türleri a-h arasında dört grupta gösteriliyor; af ve sicil silinmesi kapıyı açmaz.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "6136 m.12-13-14-15 suçları veya m.4 yasak aletle suç 6 AY ceza",
+    "aciklama": "Kanun '6 aydan fazla' hürriyeti bağlayıcı ceza diyor; 6 AY (altı ay dahil) eksik/yanıltıcı.",
+    "mehaz": "6136 Sayılı ... Kanunun 12,13,14 ve 15 inci maddelerinde belirtilen suçlardan dolayı 6 aydan fazla hürriyeti bağlayıcı cezaya mahkum olanlar"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "a’dan h’ye SUÇLAR",
+    "aciklama": "Büyük kırmızı çarpı levhanın yarısını kapatıyor; d, e ve h satırları zor okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "tufekler/tufekler_m14_2",
+  "baslik": "2521 TÜFEKLER YÖNETMELİĞİ · M.14 — BELGE YOK: ı-i-j KİŞİ HÂLİ (2/2)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kısıtlı, kamu hizmetinden yasaklı, akıl/ruh rahatsızlığı olan ve 18 yaşını bitirmemişlere belge verilmez.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ı-i-j",
+    "aciklama": "Başlıkta ve soldaki iki kırmızı rozette 'ı' (noktasız) ile 'i' (noktalı) ayırt edilemiyor; ikisi de 'i' görünüyor.",
+    "mehaz": "ı) Kısıtlı olanlar ile Kamu hizmetinden yasaklılar, i) Akıl hastası veya psikolojik ve nörolojik rahatsızlıkları olanlar, j) 18 yaşını bitirmemiş olanlar"
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KESİNLEŞMİŞ mahkûmiyet (TCK m.7 = a-h kalıcılık istisnası)",
+    "aciklama": "'Kesinleşmiş mahkûmiyet' ile 'TCK m.7 istisnası' tek eşitlik gibi yazılmış; iki ayrı hüküm karışıyor.",
+    "mehaz": "Bu madde de belirtilen mahkumiyet, kesinleşmiş mahkumiyettir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvksilme/kvksilme_ayirt_m8",
+  "baslik": "KVK — SİLME / YOK ETME / ANONİM YÖNETMELİĞİ\nM.8-10 - Ayırt — AYIRT: SİLME / YOK ETME / ANONİM HALE GETİRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Silme ilgili kullanıcıya kapalı, yok etme herkese kapalı, anonim kimliği koparır diye üç yöntemi ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.8-10 - Ayırt — AYIRT:",
+    "aciklama": "Başlıkta 'Ayırt' ve 'AYIRT' tekrar ediyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YALNIZ YETKİLİ ERİŞİM",
+    "aciklama": "'Yalnız yetkili erişim' ifadesi yönetmelikte yok (mehazda tanım: ilgili kullanıcılar için erişilemez); sahne yetkili girişi izlenimi verir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvksilme/kvksilme_m11_1",
+  "baslik": "KVK — SİLME / YOK ETME / ANONİM YÖNETMELİĞİ\nM.11 — RESEN İMHA SÜRELERİ: 6 AY / 3 AY",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Politikası olanlar için periyodik en çok 6 ay, politikası olmayanlar için 3 ay ve Kurulun kısaltabileceğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Periyodik en çok 6 ay, politikasız 3 ay, Kurul süreleri kısaltabilir.",
+    "aciklama": "Sürenin başlangıcı (silme yükümlülüğünün ortaya çıktığı tarihi takip eden) belirtilmemiş.",
+    "mehaz": "Kişisel verileri saklama ve imha politikası hazırlamakla yükümlü olmayan veri sorumlusu, ... yükümlülüğün ortaya çıktığı tarihi takip eden üç ay içinde"
+   }
+  ]
+ },
+ {
+  "gorsel": "kvksilme/kvksilme_ozet_ozet",
+  "baslik": "KVK — SİLME / YOK ETME / ANONİM YÖNETMELİĞİ · ÖZET — İMHA BİR BAKIŞTA (M.8-11).",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Üç imha yöntemini ve 6 ay/3 ay resen süreleri tek sayfada özetliyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İmha üç yöntem silme, yok etme, anonim; periyodik en çok 6 ay, politikasız 3 ay, Kurul kısaltabilir.",
+    "aciklama": "ÇİVİLE tam cümle değil, telgraf üslubu; '3 AY İÇİNDE' yazısı kum saatinin üstünde kısmen okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "izinyon/izinyon_m20_1",
+  "baslik": "JGK İZİN YÖNETMELİĞİ • M.20 — YURT DIŞINDA İZİNDE RİAYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yurt dışında izinli personelin üniformayı zorunlu olmadıkça giymemesi, seyahatte silah götürmemesi anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Yurt dışında millet temsilcisi gibi vakarlı; üniforma ve silah yok.",
+    "aciklama": "Kapsam (subay, astsubay, sözleşmeli personel, uzman jandarma/erbaş) ve bilgilendirme/istihbarata karşı koyma yükümlülüğü yok; 'millet temsilcisi' ifadesi milletvekili çağrışımı yapabilir.",
+    "mehaz": "a) Milletimizin ve Jandarma Genel Komutanlığının birer temsilcisi olarak gerek resmî gerekse özel hayatlarını Türk Jandarmasına yaraşır bir şekilde düzenlemek zorundadır."
+   }
+  ]
+ },
+ {
+  "gorsel": "izinyon/izinyon_m5_1",
+  "baslik": "JGK İZİN YÖNETMELİĞİ • M.5 — İZİN TÜRLERİ VE GENEL ESASLAR",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Dört izin türünü, il dışına çıkış kuralını, olağanüstü geri çağırmayı ve yurt dışından 48 saatte dönüşü anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "il dışı izinsiz ❌ (mahsup edilmez)",
+    "aciklama": "'Mahsup edilmez' ifadesi izinle il dışına çıkılan idari izinler için geçerli; görsel 'il dışı izinsiz' çıkışa bağlamış, anlam kaymış.",
+    "mehaz": "Bu izinler kanuni izinlerden mahsup edilmez."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Dört izin türü; il dışı izne bağlı, olağanüstü hâlde geri çağrı, yurt dışı 48 saat.",
+    "aciklama": "Geri çağrı yalnız olağanüstü halde değil, görev ve hizmet ihtiyacı gerektirdiğinde de yapılabilir; yurt dışı 48 saat 'tebliğ edilen dönüş kararı' içindir.",
+    "mehaz": "Görev ve hizmet ihtiyacının gerektirdiği durumlarda, asgari yıllık izin planlamasını onaylayan makam tarafından personel izinden geriye çağrılabilir."
+   }
+  ]
+ }
+]

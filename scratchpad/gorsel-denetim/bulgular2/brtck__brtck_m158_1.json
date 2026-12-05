@@ -1,0 +1,21 @@
+{"gorsel": "brtck/brtck_m158_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU • M.158 — NİTELİKLİ DOLANDIRICILIK",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 7, "genel": 7},
+ "ozet": "Dev '3-10 YIL' levhasının altında sahte memur, bilişim, din istismarı ve sigorta poliçesi dört nitelikli hâl olarak sıralanıyor; sağda alt sınırın 4 yıla çıktığı üç hâl ve üç kişi/örgüt artırımı veriliyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "(BİLİŞİM, SAHTE MEMUR, KAMU ZARARINA)",
+   "mehaz": "Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.",
+   "aciklama": "Alt sınırı 4 yıl olan hâller beş bent: kamu zararına (e), bilişim/banka aracı (f), kredi (j), sigorta bedeli (k), kamu görevlisi/banka-sigorta çalışanı tanıtma (l). Görsel yalnız üçünü yazıyor; üstelik sigorta poliçesi simgesi 3-10 yıl grubunda duruyor, oysa sigorta (k) de 4 yıl alt sınıra tabi. Adli para cezasının 'menfaatin iki katından az olamaz' kuralı da yok."},
+  {"tur": "yanlis_hukum", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "sahte MEMUR",
+   "mehaz": "Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,",
+   "aciklama": "Kanun 'memur' değil 'kamu görevlisi' (veya banka/sigorta/kredi çalışanı) diyor. 'Memur' dar kalıyor; sahte banka çalışanı da bu bende giriyor."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "'kamu görevlilerinde hatırı sayılır, “işini gördürürüm” vaadi de bu madde",
+   "mehaz": "",
+   "aciklama": "Metin tek tırnakla başlıyor, tırnak işareti karışık; ayrıca '3+ KİŞİ → yarı · ÖRGÜT → 1 kat' ile sağ kutudaki aynı bilgi iki kez veriliyor, karmaşa yaratıyor."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Sahte memur, bilişim veya din istismarıyla dolandırıcılık 3-10 yıl.",
+   "mehaz": "üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur.",
+   "aciklama": "On iki bentten yalnız üçü çiviye alınmış; 'alt sınır 4 yıl' ayrımı ve adli para cezası yok."}
+ ]}

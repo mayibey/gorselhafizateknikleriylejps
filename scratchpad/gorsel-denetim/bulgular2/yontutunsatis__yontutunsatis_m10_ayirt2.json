@@ -1,0 +1,7 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m10_ayirt2","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.10 — Ayırt — KURUM ↔ YETKİLİ MERCİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Kırmızı 'KURUM' madalyonu (tebliğ, satış belgesi, belge iptal ilanı) ile mavi 'YETKİLİ MERCİ' madalyonu (ruhsat, işyeri izni) yan yana; şaşkın adam başvuru belgesini doğru tarafa götürüyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"= TARIM VE ORMAN BAKANLIĞI","mehaz":"","aciklama":"Verilen mehaz dosyasında Kurum tanımı yok (mehazda yok); 'Kurum = Tarım ve Orman Bakanlığı' eşitliği doğrulanamadı. Dosyada Kurum yalnızca tebliğ çıkarma, satış belgesi düzenleme ve belge iptallerini internet sitesinde yayımlama bağlamında geçiyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"BAŞVURU BELGESİ","mehaz":"Ruhsat veya diğer izin belgelerini düzenlemeye yetkili merci","aciklama":"Adamın elindeki 'BAŞVURU BELGESİ' kâğıdı maddede yok ve hangi tarafa gideceği belirsiz; yetkili merci tarafındaki ikinci daire (plan/cetvel) neyi temsil ettiği anlaşılmıyor. Çivile satırı ise doğru: 'Tebliğ ve satış belgesi Kurumdan, ruhsat ve işyeri izni yetkili merciden alınır.'"}
+]}

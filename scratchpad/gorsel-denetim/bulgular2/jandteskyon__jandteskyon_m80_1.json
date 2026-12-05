@@ -1,0 +1,22 @@
+{
+ "gorsel": "jandteskyon/jandteskyon_m80_1",
+ "acildi": true,
+ "baslik": "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.80 — YÜRÜRLÜKTEN KALDIRILAN HÜKÜMLER",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 10,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Eski ve yıpranmış '83/7362 ESKİ YÖNETMELİK' kitabına MÜLGA damgası, parlayan '2016 YÖNETMELİĞİ' kitabına ok; m.80'in eski yönetmeliği kaldırdığını anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "m.80 ile eski 83/7362 sayılı Jandarma Yönetmeliği mülga,",
+   "mehaz": "3/11/1983 tarihli ve 83/7362 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Jandarma Teşkilatı Görev ve Yetkileri Yönetmeliği yürürlükten kaldırılmıştır.",
+   "aciklama": "Eski yönetmeliğin tam adı (Jandarma Teşkilatı Görev ve Yetkileri Yönetmeliği), 1983 tarihi ve Bakanlar Kurulu Kararı niteliği görselde yok; 'Jandarma Yönetmeliği' kısaltması belirsiz. m.80 ayrıca İşyeri Açma ve Çalışma Ruhsatları Yönetmeliği m.39'u da değiştiriyor, görselde yer almıyor. '2016' yılı doğru: yeni yönetmelik 12/12/2016 tarih ve 2016/9741 sayılı BKK ile çıkmıştır (mehaz başlığı)."
+  }
+ ]
+}

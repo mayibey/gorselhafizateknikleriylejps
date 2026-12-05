@@ -1,0 +1,18 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m74_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.74 — İZİNSİZ KAZI / SONDAJ / DEFİNE.",
+ "puan": {"dogruluk": 8, "yazim": 8, "ogreticilik": 7, "genel": 7},
+ "ozet": "Gece kazma sallayan adamın toprağında kazı/sondaj 2-5 yıl, define 3 ay-2 yıl levhaları, artırım (x2) ve korunan yer değilse 1/3 indirim kutusu yer alıyor.",
+ "bulgular": [
+  {"tur": "yazim", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "İZİNSİZ KAZI / SONDAJ / DEFİNE.",
+   "mehaz": "",
+   "aciklama": "Başlığın sonunda anlamsız bir nokta kalmış (diğer başlıklarda yok)."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "kaçırma/görevli → ×2",
+   "mehaz": "Ancak, bu fiillerin yurt dışına kültür varlıklarını kaçırma amacıyla veya kültür varlıklarının korunmasında görevli kişiler tarafından işlenmesi hâlinde, verilecek ceza iki katına kadar artırılır.",
+   "aciklama": "Artırım 'iki katına kadar' ve yalnız define araştırması (2. fıkra) için; görsel dev '×2' işaretini kazı/sondaj ile define levhalarının ortasına koyduğundan ve 'kadar' demediğinden sabit iki kat ve her iki suç için geçerli sanılır."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "korunan yer değilse üçte bir iner.",
+   "mehaz": "Ancak, kazı veya sondajın yapıldığı yerin, sit alanı veya bu Kanuna göre korunması gerekli başka bir yer olmaması halinde, verilecek cezanın üçte biri indirilir.",
+   "aciklama": "İndirim yalnız kazı/sondaj içindir, defineye uygulanmaz; görselde ayrım yok. Ayrıca buluntuyu soruşturma başlamadan teslimde 'üçte ikiye kadar indirim' ve define için ihbar indirimi/ceza verilmemesi hükümleri yok."}
+ ]}

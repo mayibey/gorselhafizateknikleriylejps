@@ -1,0 +1,8 @@
+{"gorsel":"pvsk/pvsk_ozet_ek7x5","acildi":true,"baslik":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) · EK M.7 — YETKİLİ HÂKİM VE ONAY ZİNCİRİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Yazılı emir, 24 saatte Ankara ağır ceza hâkimine onay, 48 saatte karar, red/iptalde derhal kaldırma ve 10 günde imha fırını ile tutanağı tek sahnede gösteriyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ANKARA AĞIR CEZA HÂKİMİ","mehaz":"Yetkili ve görevli hâkim, Ankara ağır ceza mahkemesi üyesidir.","aciklama":"Kanun 'Ankara ağır ceza mahkemesi üyesi' der; görsel ve ÇİVİLE 'Ankara ağır ceza hâkimi' yazıyor. Anlam yakın ama sınavda 'mahkeme üyesi' ifadesi aranabilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"10 GÜN iptalde imha","mehaz":"Uygulanan tedbirin sona ermesi halinde, dinlemenin içeriğine ilişkin kayıtlar en geç on gün içinde yok edilir.","aciklama":"İmha, yalnız iptalde değil tedbir sona erince (süre dolması, hâkimin aksine kararı dahil) işler; 'iptalde' kelimesi kapsamı daraltıyor. Ayrıca 'en geç' ibaresi yok."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"emir 24 saatte onaya","mehaz":"Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur.","aciklama":"24 saatlik onay süresi yalnız gecikmesinde sakınca bulunan hâllerde verilen yazılı emir için; 'gecikmesinde sakınca' koşulu görselde ve ÇİVİLE satırında yok. ÇİVİLE ayrıca imha ve tutanağı da vermiyor."}
+]}

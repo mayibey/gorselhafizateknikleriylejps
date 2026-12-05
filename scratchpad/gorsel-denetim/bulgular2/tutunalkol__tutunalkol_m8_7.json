@@ -1,0 +1,22 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_7",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — İdarî Yaptırıma İtiraz — İDARÎ YAPTIRIMA İTİRAZ",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Tebliğ alan kişinin 15 gün sayan kum saatiyle idare mahkemesine giden yolu, sulh ceza yolunun kapalı olduğunu ve açılan davanın idarî cezanın uygulanmasını durdurmadığını gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "İdarî cezaya dava 15 günde idare mahkemesinde, yürürlüğü durdurmaz.",
+   "mehaz": "idare mahkemesinde dava, işlemin tebliği tarihinden itibaren onbeş gün içinde açılır. İdare mahkemesinde iptal davası açılmış olması, kararın yerine getirilmesini durdurmaz.",
+   "aciklama": "Hüküm doğru. Çivide sürenin başlangıcı (tebliğ tarihinden itibaren) ve 'iptal davası' ifadesi yok; görselde 'SULH CEZA ✕' levhası ise neden dışlandığını (kanun doğrudan idare mahkemesini ve İYUK'u gösteriyor) açıklamıyor, kullanıcıyı şaşırtabilir."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_9",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İnternetten Satış — İNTERNETTEN SATIŞ VE ERİŞİMİN ENGELLENMESİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Sahte bir internet sitesi ve internet/TV/posta satış sistemi üzerinden tütün ve alkol satış sistemi kuranlara 20.000-100.000 TL idarî para cezası ve ayrıca erişim engeli getirildiğini anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "İnternetten tütün-alkol satışı idarî para artı erişim engeli getirir.",
+   "mehaz": "Tütün mamulleri veya alkollü içkilerin, etil alkol, metanol, makaron, sarmalık kıyılmış tütünün ve yaprak sigara kâğıdının tüketicilere satışını (…); internet, televizyon, faks ve telefon gibi elektronik ticaret araçları ya da posta ile sipariş yöntemi kullanarak yapmak üzere satış sistemi kuran veya faaliyette bulunanlara yirmibin Yeni Türk Lirasından yüzbin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+   "aciklama": "Tutar doğru. Ancak çivi: (1) erişim engelinin yalnız internet ortamındaki satışta olduğunu (5651 sayılı Kanun usulü) söylemiyor, TV/posta için de varmış gibi okunuyor; (2) fiilin 'tüketicilere satış sistemi kurma/faaliyette bulunma' olduğunu belirtmiyor; (3) ürün kapsamını (etil alkol, metanol, makaron, sarmalık tütün, yaprak sigara kâğıdı) vermiyor."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "KAÇAK TÜTÜN & ALKOL",
+   "mehaz": "",
+   "aciklama": "Sahne 'kaçak' ürün satan gizli site gösteriyor; kanun yasağı ürünün kaçak olmasına bağlamıyor, izinli satıcı da internetten tüketiciye satamaz. Ayrıca 20.000-100.000 TL nominal veriliyor, öteki M.8 kartları 2026 güncel tutar kullanıyor; seride tutarsızlık."
+  }
+ ]
+}

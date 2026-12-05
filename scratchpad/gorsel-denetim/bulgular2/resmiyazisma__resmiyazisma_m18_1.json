@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m18_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.18/20 — EK / OLUR",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Ek bölümünün imzadan sonra solda yazılmasını, ek yoksa 'Ek konulmadı' ibaresini, Olur belgesinde ortalı büyük harfli OLUR + güvenli e-imzayı ve ara makamın 'Uygun görüşle arz ederim' ibaresini dört panelde gösterir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Olur belgesinde “OLUR” ortada büyük harfle yazılır, güvenli e-imza ile imzalanır.","mehaz":"Zorunlu hâllerde veya olağanüstü durumlarda ise imzalar el yazısıyla atılır.","aciklama":"Güvenli e-imza esası verilmiş ama zorunlu/olağanüstü hâlde el yazısı istisnası görselde ve ÇİVİLE satırında yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Ek: imzadan sonra solda yazılır.","mehaz":"Birden fazla ek olması durumunda eklerin üzerinde ek numarası, yazı alanının sağ üst köşesinde belirtilir (örnek: EK-1, EK-2).","aciklama":"Ekin üst sağ köşede EK-1 biçiminde numaralanması gösterilmemiş; yalnız liste biçimi var."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bakan (veya Makam)","mehaz":"Olurun alınan makamın adı ilk harfi büyük diğerleri küçük, soyadı büyük ve bir alt satıra unvanı","aciklama":"Olur imza bloğunda unvan yerine 'Bakan (veya Makam)' yazılması belirsiz; unvan örneği net değil. Hüküm yanlış değil, öğretici açıdan zayıf."}
+]}

@@ -1,0 +1,6 @@
+{"gorsel":"kimlikbildirme/kimlikbildirme_m11_1","acildi":true,"baslik":"1774 KİMLİK BİLDİRME KANUNU · M.11 — YÖNETİCİ / KAPICI KONTROL YÜKÜMÜ",
+"puan":{"dogruluk":8.5,"yazim":9.5,"ogreticilik":8.5,"genel":8.5},
+"ozet":"Fenerli yönetici ve kapıcı boş daire, garaj ve kömürlükte bildirim dışı kalan birini arıyor; kat sakinleri yardım etmek zorunda, aykırılık genel kolluğa bildiriliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"AYKIRILIK: GENEL KOLLUĞA BİLDİR","mehaz":"Yönetici ve kapıcıların, bu Kanuna aykırılıkları ve diğer şüpheli gördükleri hususları, bağlı oldukları genel kolluk örgütüne bildirmeleri gereklidir.","aciklama":"'Diğer şüpheli gördükleri hususlar' da bildirilir; görsel yalnız 'aykırılık' diyor. Ayrıca 'AYKIRILIK BİLDİRİMİ' formu kanunda tanımlı bir belge değil, sahne süsü."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"KAT SAKİNLERİ YARDIMCI OLUR","mehaz":"Bütün kat sahipleri ve kiracıları ile binada çalışanlar bu konularda yöneticiye yardımcı olmak ve gereken bilgileri vermek zorundadırlar.","aciklama":"Yükümlüler kat sahipleri, kiracılar ve binada çalışanlar; 'kat sakinleri' dar kalıyor, 'çalışanlar' eksik. Panel başlığı 'yardımcı olur' zorunluluğu zayıf veriyor (balon 'zorundayız' diyor)."}]}

@@ -1,0 +1,736 @@
+[
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m13_1",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.13 — SATIŞ ESASLARI VE 1 AY BİLDİRİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Satış esaslarını ve bir aylık bildirim süresini ruhsatlı yer–kolluk bildirimi akışıyla anlatır; doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "4. paneldeki ekran/ilan üzerindeki küçük yazılar",
+    "mehaz": "",
+    "aciklama": "Dördüncü paneldeki küçük yazılar okunamayacak kadar küçük; ana anlatımı bozmuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m14_1",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.14 — YETKİ BELGESİ: 6 AY, 1 BELGE = 1 SİLAH",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Yetki belgesinin 6 ay geçerli olduğunu ve bir belgeyle bir silah alınabildiğini doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m14_2",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.14 — SATILAMAYACAK KİŞİLER VE 5 YIL İPTAL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Satış yasaklı kişi gruplarını ve bayilik belgesinin 5 yıl iptalini anlatır; tabelada yazım bozukluğu var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "AV BAYii / AV BAYİI",
+    "mehaz": "",
+    "aciklama": "Tabela yazısı bozuk (3. panelde 'AV BAYii', 4. panelde 'AV BAYİI'); doğrusu 'AV BAYİ'. OCR da 'BAYİİ' okuyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "yabancı / turist / mülteci (görseldeki satılamayacak kişi etiketleri)",
+    "mehaz": "Ancak ülkemizde ikamet eden yabancılara, turistlere, mültecilere, şartlı mülteci ve ikincil koruma statüsü sahipleri ile insani ikamet izni sahipleri ve geçici koruma sağlananlara ses ve gaz fişeği atabilen silah satılamaz.",
+    "aciklama": "Mehazdaki şartlı mülteci, ikincil koruma, insani ikamet izni ve geçici koruma grupları görselde yok; kısaltılmış anlatım."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m15_1",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.15 — SATIN ALMA VE BİLDİRİM KARTI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Satın alma ve bir ay içinde kolluğa başvurup bildirim kartı alma sürecini anlatır; belge adı mehazdan sapıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÖN ALIM YETKİ BELGESİ 6 AY GEÇERLİDİR",
+    "mehaz": "Merkezi kayıt sisteminin devreye alınmasını müteakip yetki belgesi sahibi, bu yetki belgesi ile birlikte dağıtıcılardan ses ve gaz fişeği atabilen silahı satın alma işlemini gerçekleştirir.",
+    "aciklama": "Mehazda 'ön alım yetki belgesi' adı yok, belge 'yetki belgesi'; 6 ay süresi m.14'te geçiyor. Ad uydurma olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m15_2",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.15 — İstisna — FİLM/TÖREN İSTİSNASI: EGM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Film/tören etkinlikleri için satışta yetkinin Emniyet Genel Müdürlüğünde olduğunu ve bildirim kartı düzenlenmediğini doğru anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MKE SİLAH İMHA TESİSİ",
+    "mehaz": "Verilen süre sonunda izin verilen silahlar Makine ve Kimya Endüstrisi Anonim Şirketinde imha edilmek üzere Emniyet Genel Müdürlüğüne teslim edilir veya ihraç edilir.",
+    "aciklama": "'Silah imha tesisi' tabelası mehazda yok; imha MKE A.Ş.'de. Ayrıca 'veya ihraç edilir' seçeneği görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m17_1",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.17 — Ayırt — NAKİL ↔ TAŞIMA AYRIMI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Nakil (boşaltılmış, kapalı kutuda, bildirim kartıyla) ile taşıma ayrımını ve bir aylık süreyi doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_m4_1",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · M.4 — SES-GAZ FİŞEĞİ SİLAHI TANIMI (KURUSIKI)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Ses ve gaz fişeği atabilen silahın 6136'ya tabi silah vasfında olmadığını ve çekirdek/saçma atamadığını doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_ozet_ozet",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · ÖZET — KURUSIKIDAN NAKLE ZİNCİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kuru sıkıdan nakle kadar olan zinciri özetler; alt şeritte yazım hatası var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KURUSIKKI",
+    "mehaz": "",
+    "aciklama": "Alt şeritte 'KURUSIKKI' yazılmış; doğrusu 'KURUSIKI' (OCR da 'KURUSIKKI' okuyor)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_ozet_ozmakamxayirt",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · MAKAM — Ayırt — YETKİLİ MAKAM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Hangi işlemde hangi makamın yetkili olduğunu (Sanayi Bakanlığı, İçişleri/merkezi sistem, EGM, kolluk) doğru ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsesgaz/yonsesgaz_ozet_surexayirt",
+  "baslik": "Ses ve Gaz Fişeği Yönetmeliği · SÜRE — Ayırt — SÜRELER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "6 ay, 1 ay ve 5 yıl sürelerini doğru ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m2_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.1-2 AMAÇ + ŞEKİL: BEYAZ AY-YILDIZLI ALBAYRAK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Amaç ve bayrağın şeklini (beyaz ay-yıldızlı al bayrak) doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m3_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.3 — ÇEKİLME/İNDİRİLME: SÜREKLİ ÇEKİLİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Bayrağın sürekli çekili tutulacağı yerleri ve indirme esasını doğru anlatır; deniz vasıtası/araç kısmı kısaltılmış.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m4_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.4 — YARIYA ÇEKME: 10 KASIM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Yarıya çekme günü olarak 10 Kasım'ı doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m5_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.5 — SELAMLAMA: CEPHE ALARAK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Bayrağın cephe alınarak selamlanmasını doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "bayrak/bayrak_m6_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.6 — ÖRTÜLEBİLECEĞİ 3 YER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bayrağın örtülebileceği 3 yeri doğru anlatır; arka plandaki yazı anlamsız.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ADALET YEMİNDE SADAKAT",
+    "mehaz": "",
+    "aciklama": "Arka plandaki bu yazı kanunda yok ve anlatımla ilgisiz; dikkat dağıtıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "bayrak/bayrak_m7_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.7 — YASAKLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Bayrak yasaklarını anlatır; ÇİVİLE satırı ve halka diyagram yasakları eksik/dağınık veriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Bayrak yıpranmış kullanılamaz basılan yere konulamaz elbise yapılamaz hakaret edilemez.",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE satırında noktalama yok, yırtık/sökük/yamalı/delik/kirli/soluk/buruşuk durumları yalnız 'yıpranmış' olarak özetlenmiş; halka diyagramı dağınık ve zor okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "bayrak/bayrak_m8_1",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · M.8 — CEZALAR: İDARÎ PARA (KABAHATLER M.32)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Cezanın idarî para cezası olduğunu ve Kabahatler Kanunu m.32'ye atıf yapıldığını doğru anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "STANDART DIŞI / HATALI ÜRETİM",
+    "mehaz": "",
+    "aciklama": "Kutulardaki bu etiketler mehazda aynen yok; temsili anlatım olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "bayrak/bayrak_ozet_ozet",
+  "baslik": "2893 TÜRK BAYRAĞI KANUNU · ÖZET — 2893 BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kanunun ana başlıklarını (yürürlük yayımdan 6 ay sonra dahil) doğru özetler.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ohal/ohal_m1_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.1 — OHAL SEBEPLERİ: İKİ BENT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "OHAL'in iki sebep bendini doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ohal/ohal_m2_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.2 — KAPSAM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kapsam konularını ve yükümlülüğün yalnız (a) hâllerine ait olduğunu doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ohal/ohal_m3_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.3 — OHAL İLANI: KİM, SÜRE, ONAY",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İlan yetkisi, süre ve TBMM onayı doğru; MGK görüşü çividen eksik.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TBMM onaylar, 4'er ay uzatır",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE'de (b) hâlinde MGK görüşü yer almıyor; küçük eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "ohal/ohal_m9_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.9 — AFET/SALGIN OHAL'İNDE ALINACAK TEDBİRLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Afet/salgın OHAL tedbirleri mehazla uyumlu; ÇİVİLE kısmî.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Afette boşalt, kapat, elkoy, imha et, trafiği denetle.",
+    "mehaz": "",
+    "aciklama": "Açılma-kapanma zamanını tayin etme gibi unsurlar görselde sadece 'kapatma' olarak geçiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "ohal/ohal_m11_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.11 — ŞİDDET/KAMU DÜZENİ OHAL'İNDE EK TEDBİRLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Şiddet/kamu düzeni OHAL'inde ek tedbirleri yoğun biçimde sıralar; içerik doğru ama küçük yazı fazla.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "işçi çıkarmalarını izne bağla / ertele",
+    "mehaz": "",
+    "aciklama": "Çok sayıda küçük yazılı kutu var; okunurluk düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "ohal/ohal_m22_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.22 — İL VALİLERİNİN YARDIM VE KUVVET İSTEMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Valilerin yardım ve kuvvet istemi kademesini (kolluk, bölge valisi, en yakın askerî komutanlık, bildirim) doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ohal/ohal_m23_1",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · M.23 — SİLAH KULLANMA YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Silah kullanma yetkisini doğru anlatır; ÇİVİLE koşulları eksik veriyor, bir yazı kapalı.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "teslim olmayana duraksamadan ateş",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE 'teslim ol emrine uymama + silahla mukabele/meşru müdafaa' koşullarını vermeden mutlak bir ateş yetkisi izlenimi veriyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Sorusturma tutuksuz",
+    "mehaz": "",
+    "aciklama": "Madalyon yazısı kırmızı çizgiyle kısmen kapalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "ohal/ohal_ozet_ozet",
+  "baslik": "2935 OLAĞANÜSTÜ HAL KANUNU · ÖZET — OHAL BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "OHAL'in ana hatlarını özetler; ÇİVİLE telgraf üslubunda.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "CB 6 ay TBMM onayı, vali kademe, 3/b ateş",
+    "mehaz": "",
+    "aciklama": "Kesik, telgraf tarzı ÇİVİLE tam cümle değil; kısaltmalar öğretici değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "eimza/eimza_ayirt_m4",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.4 AYIRT — E-İMZA / GÜVENLİ E-İMZA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Sade e-imza ile güvenli e-imza ayrımını ve yalnız güvenli e-imzanın ıslak imzayla eşdeğer olduğunu anlatır; doğru.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SADE – TEK DÜZEY KİMLİK DOĞRULAMA",
+    "mehaz": "Elektronik imza: Başka bir elektronik veriye eklenen veya elektronik veriyle mantıksal bağlantısı bulunan ve kimlik doğrulama amacıyla kullanılan elektronik veriyi",
+    "aciklama": "'Sade' ve 'tek düzey' ifadeleri kanunda geçmiyor; anlatım dili, hüküm değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "eimza/eimza_m2_1",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.2 — KAPSAM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kanunun kapsamını (hukukî yapı, sağlayıcı faaliyeti, her alanda kullanım) depo metaforuyla doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "eimza/eimza_m3_1",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.3 — TANIMLAR (1): E-İMZA NEDİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Elektronik imza, elektronik veri ve imza sahibi tanımlarını doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "eimza/eimza_m3_2",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.3 — TANIMLAR (2): VERİ ÇİFTİ VE ALTYAPI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Oluşturma/doğrulama verisi, sertifika, zaman damgası ve Kurum tanımlarını anlatır; BTK ve ESHS kısaltmaları mehazda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KURUM = BTK",
+    "mehaz": "Kurum: Telekomünikasyon Kurumunu",
+    "aciklama": "Mehazda Kurum 'Telekomünikasyon Kurumu'; BTK adı metinde yok (güncel adlandırma, doğrulanamadı)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZAMAN DAMGASI: ESHS damgalar",
+    "mehaz": "Zaman damgası: ... elektronik sertifika hizmet sağlayıcısı tarafından elektronik imzayla doğrulanan kaydı",
+    "aciklama": "ESHS kısaltmasının açılımı görselde yok; 'Elektronik sertifika' kutusunda tanım verilmemiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "eimza/eimza_m4_1",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.4 — GÜVENLİ E-İMZANIN 4 UNSURU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Güvenli e-imzanın dört unsurunu (sahibine bağlı, tasarrufundaki araç, nitelikli sertifika, değişiklik tespiti) doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "eimza/eimza_m5_1",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.5 — EŞDEĞERLİK VE İSTİSNA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Güvenli e-imzanın ıslak imzayla eşdeğerliğini ve istisnaları anlatır; 'banka mektubu' ve ÇİVİLE ifadesi muğlak.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Islak imzayla eşdeğer; banka mektubu ve kefalet senedi yasak dışı.",
+    "mehaz": "Kanunların resmî şekle veya özel bir merasime tabi tuttuğu hukukî işlemler ile banka teminat mektupları ve Türkiye'de yerleşik sigorta şirketleri tarafından düzenlenen kefalet senetleri dışındaki teminat sözleşmeleri, güvenli elektronik imza ile gerçekleştirilemez.",
+    "aciklama": "'Yasak dışı' muğlak; banka teminat mektubu ve sigorta şirketi kefalet senedinin e-imzayla yapılabildiği, diğer teminat sözleşmelerinin yapılamadığı net değil. 'Banka mektubu' etiketinde 'teminat' kelimesi eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "eimza/eimza_ozet_ozet",
+  "baslik": "5070 ELEKTRONİK İMZA KANUNU · M.2-5 — Özet: BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "M.2-5'i kapsam, tanım, 4 kilit, eşdeğerlik ve istisna olarak özetler; doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "E-İMZAKT",
+    "mehaz": "",
+    "aciklama": "2. paneldeki kâğıt üzerindeki küçük yazı bozuk/okunamaz."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kapsa, tanımla, dört kilitle, terazide eşitle, kapıda ele.",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE emir kipinde slogan; hangi kapsamın, hangi kurumun (Telekomünikasyon Kurumu) hatırlanacağını söylemiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_ayirt_m3",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.3 — AYIRT: SORUMLU ↔ İŞLEYEN",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Veri sorumlusu ile veri işleyen farkını (amaç+vasıta belirleme; onun adına, verdiği yetkiyle işleme) doğru anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "yetki tek yönlü akar / ters yön kapalı",
+    "mehaz": "Veri işleyen: Veri sorumlusunun verdiği yetkiye dayanarak onun adına kişisel verileri işleyen gerçek veya tüzel kişiyi",
+    "aciklama": "'Tek yönlü akar/ters yön kapalı' ve 'VEKÂLET / YETKİ' kâğıdı mehazda yok; yorum niteliğinde."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_m28_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.28 — İSTİSNALAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tam istisna (f.1) ile kısmî istisnayı (f.2: m.10-11-16 düşer, zararın giderilmesi saklı) anlatır; koşulları mutlak sunuyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "TAM (f.1): KVKK HİÇ uygulanmaz",
+    "mehaz": "(a) bendi: ... üçüncü kişilere verilmemek ve veri güvenliğine ilişkin yükümlülüklere uyulmak kaydıyla ...; (c) bendi: ... ihlal etmemek ya da suç teşkil etmemek kaydıyla ...",
+    "aciklama": "Tam istisnada (a) ve (c) bentlerinin kayıtları görselde yok; 'hiç uygulanmaz' koşulsuz gibi görünüyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "m.12 VERİ GÜVENLİĞİ AYAKTA — her zaman uygulanır",
+    "mehaz": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, ... 11 inci ve ... 16 ncı maddeleri ... uygulanmaz.",
+    "aciklama": "Kısmî istisnada yalnız 10, 11 (zararın giderilmesi hariç) ve 16 düşer; m.12 dışında diğer maddeler de uygulanır, m.12'nin tek vurgulanması yanıltabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_m3_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.3 — TANIMLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Veri sorumlusu, işleyen, ilgili kişi ve açık rızanın üç niteliğini anlatır; ÇİVİLE'de 'gerçek kişi' vurgusu yok.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kişisel veri belirlenebilir kişiye dair",
+    "mehaz": "Kişisel veri: Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgiyi",
+    "aciklama": "Mehazda 'gerçek kişi' var; görselde yalnız 'belirlenebilir kişi' yazıyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SORUMLU → İŞLEYEN",
+    "mehaz": "",
+    "aciklama": "İlgili kişi ortada olduğu için ok akışı karışık okunuyor; tanımlar çok yoğun."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_m4_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.4 — GENEL İLKELER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Beş genel ilkeyi (hukuka ve dürüstlük, doğru-güncel, meşru amaç, ölçülü, süreli) tapınak sütunlarıyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Beş sütun: hukuka uygun, doğru-güncel, meşru amaç, ölçülü, süreli.",
+    "mehaz": "c) Belirli, açık ve meşru amaçlar için işlenme. ç) İşlendikleri amaçla bağlantılı, sınırlı ve ölçülü olma.",
+    "aciklama": "'Belirli, açık' ve 'amaçla bağlantılı, sınırlı' nitelikleri ÇİVİLE'de yok."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "5",
+    "mehaz": "",
+    "aciklama": "Her sütunun üstünde tekrar eden '5' rozeti anlamsız ve kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_m5_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.5 — İŞLEME ŞARTLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Açık rıza kuralını ve rıza aranmayan yedi hâli doğru anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kvkk/kvkk_m6_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.6 — ÖZEL NİTELİKLİ KİŞİSEL VERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Özel nitelikli verinin işlenmesinin yasak olduğunu, sekiz hâlde mümkün olduğunu ve Kurul önlemini doğru anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "din·sağlık·biyometrik·genetik",
+    "mehaz": "Kişilerin ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi veya diğer inançları, kılık ve kıyafeti, dernek, vakıf ya da sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle ilgili verileri ile biyometrik ve genetik verileri özel nitelikli kişisel veridir.",
+    "aciklama": "Görsel dört kategoriyi gösteriyor; ırk, siyasi düşünce, dernek üyeliği, ceza mahkûmiyeti vb. yok. 'Mahrem inanç' kanunda geçmeyen bir ifade."
+   }
+  ]
+ },
+ {
+  "gorsel": "kvkk/kvkk_m7_1",
+  "baslik": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU · M.7 — SİLME / YOK ETME / ANONİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Sebep bitince veri sorumlusunca resen veya talep üzerine silme, yok etme veya anonim hâle getirme esasını doğru anlatır.",
+  "bulgular": []
+ }
+]

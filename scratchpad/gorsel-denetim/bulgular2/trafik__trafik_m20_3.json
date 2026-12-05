@@ -1,0 +1,30 @@
+{
+ "gorsel": "trafik/trafik_m20_3",
+ "acildi": true,
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.20 — TESCİLDE CEZA VE MİRASÇI SÜRESİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Solda süresinde tescil yaptırmayan alıcı ile kuralı ihlal eden noterin ceza fişi, sağda mirasçıya 90 günlük süre ve tescilsiz araca men anlatılır.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "mirasçılar vefattan itibaren doksan gün içinde tescil almalı.",
+   "mehaz": "Bu ara�lar�n s�resi sonunda miras��lar ad�na tescil edilmeden karayoluna ��kar�ld���n�n tespiti halinde s�r�c�ye 3.000 T�rk liras� idari para cezas� verilir ve miras��lar ad�na tescil ettirilinceye kadar ara� trafikten menedilir.",
+   "aciklama": "Mirasçı için 'tescilsiz araç → MEN' yazıyor ama süre bitince karayoluna çıkarılırsa SÜRÜCÜYE ceza verildiği ve tescilin vefat tarihi itibarıyla yapıldığı yok. Süre sonunda tescilsiz çıkma şartı da belirtilmemiş; 'tescilsiz araç' tüm mirasçı araçlarını men eder gibi okunuyor."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "MİRAS (2026 YENİ)",
+   "mehaz": "(Ek:12/2/2026-7574/2 md.) Ara� sahiplerinin vefat etmesi halinde miras��lar ... vefat tarihinden itibaren doksan g�n i�erisinde",
+   "aciklama": "'2026 YENİ' yıl damgası ileride bayatlar; hüküm 12/2/2026 tarihli 7574 eklemesi, doğru. Ceza tutarları (130 TL, 1.000 TL, 3.000 TL) görselde yok; fişler 'ceza' diyor ama kime ne kadar olduğu bilinmiyor."
+  }
+ ]
+}

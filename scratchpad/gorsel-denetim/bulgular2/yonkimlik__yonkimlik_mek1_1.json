@@ -1,0 +1,30 @@
+{
+ "gorsel": "yonkimlik/yonkimlik_mek1_1",
+ "acildi": true,
+ "baslik": "KİMLİK BİLDİRME YÖNETMELİĞİ EK M.1 — ELEKTRONİK ANLIK BİLDİRİM VE 5 YIL SAKLAMA",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Otel bilgisayarından kolluk terminaline anlık kayıt akıyor; kâğıt fişe çarpı, 5 yıllık kum saati sonunda kayıtlar otomatik siliniyor.",
+ "bulgular": [
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "KONAKLAMA KAYIT FİŞİ",
+   "mehaz": "tüm kayıtlarını bilgisayarda günü gününe tutmak",
+   "aciklama": "'Konaklama kayıt fişi' yönetmelikte yok (konaklama belgesi / konaklama yeri kayıt defteri). Ayrıca 'ARTIK ELDEN TAŞIMA YOK' ifadesi mehazda yazmıyor; ek madde kayıtların bilgisayarda tutulmasını ve anlık bildirimi getirir, kâğıt konaklama belgesini kaldırmaz."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Konaklama kayıtları kolluğa anlık bildirilir, sistemde beş yıl saklanır.",
+   "mehaz": "Bu veriler üzerinden yapılan tüm işlemler kayıt altına alınır.",
+   "aciklama": "Hüküm doğru; 'beş yıl genel kolluğun sisteminde' ve 'tüm işlemlerin kayıt altına alınması' unsuru görselde yok. Örnek verideki TC kimlik no ve 2025 tarihleri uydurma örnek."
+  }
+ ]
+}

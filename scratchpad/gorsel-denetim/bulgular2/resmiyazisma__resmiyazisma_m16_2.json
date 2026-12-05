@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m16_2","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.16 — METİN ALANI: YAZIM KURALLARI",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+"ozet":"Muhatap ile imza arasındaki metin alanının sekiz yazım kuralını (ilgi boşluğu, noktalama, 1,25 cm paragraf, sayı biçimi, maddeleme, kısaltma, alıntı, TDK) numaralı satırlarla verir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Metin alanı muhatapla imza arası; paragraf 1,25 cm içeriden, iki yana hizalı.","mehaz":"Paragraflar arasında satır boşluğu bırakılmaz","aciklama":"ÇİVİLE satırında 'paragraflar arasında boşluk yok' bilgisi yok (görselde sol etiketlerde var); öz cümle bu yüzden bir ölçüde eksik. Küçük kusur."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"… (TBMM)","mehaz":"Metin içinde kısaltma kullanılacak ise ifadenin ilk kullanıldığı yerde açık biçimi, sonra parantez","aciklama":"Kısaltma satırı yalnız '… (TBMM)' gösteriyor; kuralın 'önce açık biçim, sonra parantezde kısaltma' sırası net öğretilmiyor."}
+]}

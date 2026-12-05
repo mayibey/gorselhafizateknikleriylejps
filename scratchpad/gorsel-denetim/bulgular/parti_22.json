@@ -1,0 +1,436 @@
+[
+ {
+  "gorsel": "personelyon/personelyon_ayirt_m53",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.53 AYIRT - SORUŞTURMA USULLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Disiplin ile özel kanun soruşturması ayrımını gösteren ayırt kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m10_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.10 - ATAMA İLKELERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hizmet bölgesi esaslı atama ilkesini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m11_12",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.11-12 — İLK ATAMA KURA / ATAMA ESASLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İlk atamanın kura ile, sonraki atamaların esaslara göre yapıldığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m14_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.14 - GENEL ATAMA ZAMANI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Genel atama takvimini gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m15_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.15 - İLİŞİK KESME VE GÖREVE KATILMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Atama emrinin ulaşmasından sonra ilişik kesme ve göreve katılma sürelerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m16_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.16 — GENEL KOLLUK ARASI GEÇİCİ GÖREVLENDİRME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Genel kolluk arası geçici görevlendirmeyi anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m18_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.18-20 — SADAKAT / TARAFSIZLIK / DAVRANIŞ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sadakat, tarafsızlık ve davranış ödevlerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m1_3",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.1-3 — AMAÇ / KAPSAM / DAYANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amaç, kapsam ve dayanağı özetler.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m21_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.21 - AMİRİN GÖREV VE SORUMLULUKLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amirin görev ve sorumluluklarını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m24_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.23-24 - KİŞİSEL SORUMLULUK / ZARAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Devlet malına zarar ve rücu akışını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m25_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.25-26 - BASINA DEMEÇ / İADESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Basına demeç yetkisini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m30_31",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.30-31 - EMEKLİLİK / ÇEKİLME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Emeklilik ve çekilme taleplerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m32_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.32 - MÜRACAAT, ŞİKÂYET VE DAVA AÇMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silsile yolu ve şikâyet edilen amirin atlanmasını anlatır; mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m33_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.33 - İSNAT VE İFTİRALARA KARŞI KORUMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İftira halinde merkezde en büyük amirin dava istemesini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m35_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.35-37 - YASAKLAR ı: TOPLU EYLEM / GREV /",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Toplu eylem, grev ve ticaret yasaklarını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Toplu eylem, grev, ticaret yasak; ailesi yasak işteyse 15 günde bildir.",
+    "mehaz": "(3) Eşleri, reşit olmayan veya mahcur olan çocukları, yasaklanan faaliyetlerde bulunan personel, bu durumu onbeş gün içinde bağlı oldukları kuruma bildirmekle yükümlüdürler.",
+    "aciklama": "Mehaz yalnız eş ile reşit olmayan/mahcur çocuğu sayar; kartta genel 'aile' denmesi kapsamı genişletiyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "PERSONEL YÖNETMELİĞİ • M.35-37 - YASAKLAR ı: TOPLU EYLEM / GREV /",
+    "mehaz": "",
+    "aciklama": "Başlık şeridi yarım kesilmiş görünüyor ('GREV /' ile bitiyor, 'TİCARET' yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "personelyon/personelyon_m38_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.38-41 - YASAKLAR II: HEDİYE / GÖREV / GİZLİ BİLGİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hediye, ikinci görev ve gizli bilgi yasaklarını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m42_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.42 - NÖBET",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Nöbetin 24 saati geçemeyeceğini ve gece nöbeti muafiyetlerini anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Nöbet 24 saati aşmaz; hamile, doğum 2 yıl ve engelliye gece nöbeti yok.",
+    "mehaz": "Ancak kadın memurlara; tabip raporlarında belirtilmesi halinde hamilelik boyunca ve doğumdan sonraki iki yıl süreyle gece nöbeti ve gece vardiyası görevi verilemez. Engelli memurlara da isteği dışında gece nöbeti ve gece vardiyası görevi verilemez.",
+    "aciklama": "ÇİVİLE satırı 'tabip raporu' şartını ve engelli için 'isteği dışında' kaydını atlıyor; hamileye muafiyet raporla belirtilmesi şartına bağlı, engelliye yalnız isteği dışında verilemez."
+   }
+  ]
+ },
+ {
+  "gorsel": "personelyon/personelyon_m45_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.45 - DEĞERLENDİRME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Değerlendirme sistemini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m46_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.46-50 - ÖDÜL SİSTEMİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ödül sistemini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m4_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • - TANIMLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Tanımlar maddesini anlatır; başlıkta madde numarası yok.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "PERSONEL YÖNETMELİĞİ • - TANIMLAR",
+    "mehaz": "",
+    "aciklama": "Başlık şeridinde madde numarası (M.4) eksik görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "personelyon/personelyon_m51_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.51-52 - GÖREVDEN UZAKLAŞTIRMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Görevden uzaklaştırmayı anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m54_55",
+  "baslik": "PERSONEL YÖNETMELİĞİ M.54-55 - RESMİ ÜNİFORMA / KILIK VE KIYAFET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üniforma zorunluluğu ve kılık-kıyafet kurallarını anlatır; mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m56_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.56 - ÖZLÜK HAKLARI / ASAYİŞ TAZMİNATI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Özlük hakları ve asayiş tazminatını anlatır; mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m5_1",
+  "baslik": "M.5 (başlık şeridi görselde doğrulanamadı)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Jandarma ve Sahil Güvenlik Akademisi kaynağını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m60_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.60 - SELAMLAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Selamlamanın her yerde, ast üstten önce, eşitlerin beklemeden yapıldığını anlatır; mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_m7_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.7 - BRANŞLAŞMA",
+  "puan": {
+   "dogruluk": 4,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 5
+  },
+  "ozet": "Jandarma ve Sahil Güvenlik branş listelerini subay/astsubay ayırarak anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "SUBAY Jandarma İstihkâm Muhabere Uçak-helikopter teknisyeni...",
+    "mehaz": "4) Pilot ... b) Astsubaylar ... 4) Uçak ve helikopter teknisyeni",
+    "aciklama": "Jandarma subay listesinde 'Uçak-helikopter teknisyeni' yok; bu yalnız astsubay branşı. Subayda Pilot, İkmal, Bakım vb. var."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "SAHİL GÜVENLİK SUBAY Güverte Makine Uçak bakım...",
+    "mehaz": "(2) ... a) Subaylar 1) Sahil güvenlik 2) İkmal 3) Mühendis 4) Hukuk b) Astsubaylar 1) Güverte 2) Makine 3) İkmal 4) Uçak bakım 5) İdari 6) Bilgi teknolojileri",
+    "aciklama": "Güverte, Makine ve Uçak bakım Sahil Güvenlik'te astsubay branşıdır; subay listesi Sahil güvenlik, İkmal, Mühendis, Hukuk. Kart subay ve astsubayı aynı yapıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "personelyon/personelyon_m9_1",
+  "baslik": "PERSONEL YÖNETMELİĞİ • M.9 - BRANŞ BELİRLEME KURULLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Branş belirleme kurulları ve onay merciini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "personelyon/personelyon_ozet_ozet",
+  "baslik": "PERSONEL YÖNETMELİĞİ ÖZET — TEK BAKIŞTA",
+  "puan": {
+   "dogruluk": 5,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Yönetmeliğin 12 başlıkta tek bakış özeti.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "aşan il hariç",
+    "mehaz": "Personel, belediye sınırları içindeki nüfusu 1.000.000’u aşan ilçeler hariç, kendileri ve eşlerinin evlenmeden önceki nüfusa kayıtlı olduğu ilçelere atanmaz.",
+    "aciklama": "Kural 'il' değil 'ilçe' ve 'belediye sınırları içindeki nüfus' esaslıdır; kartta 'il hariç' yazıyor."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "1234 5678 9012 3456",
+    "mehaz": "",
+    "aciklama": "Kanunda olmayan, örnek niteliğinde uydurma bir kart numarası yazılmış (mehazda yok); özet kartta anlamsız ve yanıltıcı."
+   }
+  ]
+ },
+ {
+  "gorsel": "personelyon/personelyon_ozet_yasakxayirt",
+  "baslik": "PERSONEL YÖNETMELİĞİ YASAKLAR AYIRT - TARAFSIZLIK VE YASAKLAR",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Tarafsızlık (sol) ile kazanç yasaklarını (sağ) ayırt eder.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SOL: TARAFSIZLIK",
+    "mehaz": "Madde 35 (toplu eylem), Madde 36 (grev), Madde 37 (ticaret), Madde 38 (hediye), Madde 39 (menfaat); Madde 19: Personel siyasi partiye üye olamaz...",
+    "aciklama": "Toplu eylem/grev tarafsızlık tarafında, hediye/menfaat/ikinci görev kazanç grubunda gösterilmiş; kartın 'm.19' ve 'm.37-4C' atıfları yasak maddeleriyle (m.35-41) tam örtüşmüyor. Gruplama mehazda böyle ayrılmıyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Siyaset, grev, ticaret, hediye, ikinci görev yasak; gizli bilgi Bakan izniyle.",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE satırı sol/sağ ayrımını vermiyor; kartın amacı olan ayırt etme çıkarımı eksik."
+   }
+  ]
+ }
+]

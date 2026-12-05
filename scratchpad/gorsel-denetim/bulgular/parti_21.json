@@ -1,0 +1,592 @@
+[
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ayirt_m3",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.3 - AYIRT - KARIŞAN KAVRAMLAR (3 çift)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kültür/tabiat, sit/ören, yüksek kurul/bölge kurulu çiftlerini ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ayirt_m66",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.66 - AYIRT - DİĞER CEZALAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "m.66-71 cezalarını (belge, ilan, tetkik, m.24, kazı) yan yana ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "tetkik-kontrol + nakil ihlali:",
+    "aciklama": "Etiket sıralaması dağınık, hangi süre hangi suça ait zor eşleşiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ayirt_m72",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.73 - AYIRT - ÖZEL MÜZE/KOLEKSİYON İHLALİ + PERSONEL ÖNCELİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 5,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "m.73 özel müze/koleksiyon ihlali (3 ay-1 yıl) ile m.72 personel öncelik hükmünü ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "görevli personel kararları öncelkkli incelenir.",
+    "aciklama": "Çivi satırında 'öncelkkli' yazım hatası; doğrusu 'öncelikli'. OCR da aynı bozukluğu gösteriyor."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "M.73 - AYIRT - ÖZEL MÜZE/KOLEKSİYON İHLALİ + PERSONEL ÖNCELİĞİ",
+    "aciklama": "Dosya adı m72 ama başlık m.73; kart iki maddeyi (m.72 + m.73) karıştırıyor, başlık yalnız m.73'ü öne çıkarıyor.",
+    "mehaz": "Madde 73 – ... 26 ve 30 uncu maddelerine aykırı davrananlara, suç daha ağır bir cezayı gerektirmiyorsa üç aydan bir yıla kadar hapis ve adlî para cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m16_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.16 - RUHSATSIZ YAPI YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Korunan alanda ruhsatsız inşaat yasağını DUR/YASAK tabelalarıyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "RUHSAI",
+    "aciklama": "Tabeladaki 'RUHSAT' yazısı kesik/eksik harfli görünüyor (OCR 'RUHSAI')."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m23_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.23 - KORUNMASI GEREKLİ TAŞINIR VARLIKLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Altı padişah ve çağdaşı sikkelerin tescilsiz yurt içi alım-satımını anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Altı padişah ve çağdaşı sikkeler tescilsiz yurt içinde alınıp satılır.",
+    "aciklama": "Padişah adları (Abdülmecit...) kanundaki 'çağdaşı' sikke kapsamını sınırlayıp ezber yükü bindiriyor; kanun metni bu madde için ayrıca doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m26_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.26 - ASKERİ MÜZE → GENELKURMAY",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Askeri müzenin Genelkurmaya ait olduğunu ve m.26/30 ihlalinin cezasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Askeri müze Genelkurmaya aittir, m.26/30 ihlali 3 ay-1 yıl hapis.",
+    "aciklama": "Ceza hükmü m.73'te; kart m.26 başlığı altında m.73 cezasını veriyor, madde atfı belirtilmemiş.",
+    "mehaz": "Madde 73 – ...üç aydan bir yıla kadar hapis ve adlî para cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m26_2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.26 - KOLEKSİYONCU ESER DEĞİŞİMİ (15 GÜN)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 6,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Koleksiyoncunun eser değişimini 15 gün önce Bakanlığa bildirmesini anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BAKANLIB",
+    "aciklama": "Mühürdeki yazı 'BAKANLIB' gibi bozuk görünüyor; doğrusu 'BAKANLIK' olmalı (gözle okuma, OCR farklı)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Koleksiyoncu eseri değişimi 15 gün önce Bakanlığa bildirir, öncelik Bakanlığın.",
+    "aciklama": "'Öncelik Bakanlığın' ifadesi (satın alma önceliği) ve değişimin şartları kartta belirsiz; m.26 metni tam doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.3 - TANIMLAR: KÜLTÜR / TABİAT VARLIĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kültür varlığı (bilim-din-sanat veya sosyal yaşam) ile tabiat varlığını (jeolojik, ender) tanımlar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.3 - SİT / ÖREN YERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sit (geniş alan) ile ören yeri (insan-doğa noktası) farkını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_3",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.3 - KISALTMALAR: BAKANLIK VE KURULLAR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Yüksek Kurul ilke, Bölge Kurulu saha ayrımını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KORUMA ESASLAiı HANLÂMA",
+    "aciklama": "Tabelada okunamayan/bozuk yazı var (OCR 'ESASLAiı HANLÂMA')."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_4",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M 3 KORUMA / KORUNMA VE KORUNMA ALANI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Koruma (bakım-onarım) ile korunma alanını ayırır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KORUMA / KORUNMA VE KORUNMA ALANI.",
+    "aciklama": "Başlıkta 'KORUMA / KORUNMA' ibaresi karışık; 'KORUMA VE KORUNMA ALANI' olmalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_5",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.3 - DEĞERLENDİRME / ÇEVRE DÜZENLEME PROJESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Değerlendirme ile çevre düzenleme projesi (1/500-1/200-1/100) farkını anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZİYARETÇİ KURALLARI • ALANA ZARAR VERMEYİNİZ",
+    "aciklama": "Sahnede kanunla ilgisiz tabela yazıları kalabalık yapıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_6",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.3 — İMAR PLANI / SOKAK SAĞLIKLAŞTIRMA / ETKİLEŞİM SAHASI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Koruma amaçlı imar planı, sokak sağlıklaştırma ve etkileşim-geçiş sahasını ayırır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SOKAK SAĞLIKLAŞTIRMA",
+    "aciklama": "Görsel yazısı 'SAĞLIKLAŞTIRMA' gibi; kanundaki doğru yazım 'sağlıklaştırma'. OCR başlıkta 'SAĞLIKLAŞTIRMA' okuyor, yazımı gözle teyit edilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_7",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.3 — YÖNETİM ALANI / PLANI / BAĞLANTI NOKTASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yönetim alanı (Bakanlık belirler), yönetim planı (5 yılda bir) ve bağlantı noktasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "AĞLANTI NOKTASI blan dışı irtibatlı.",
+    "aciklama": "Etiketlerde ilk harfler kesik/bozuk: 'AĞLANTI' (BAĞLANTI), 'blan' (alan) - OCR ve görsel aynı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m3_8",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.3 - DOĞAL (TABİİ) SİT / TAŞINIR TABİAT VARLIKLARI.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Doğal sit ile taşınır tabiat varlığını ayırır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "JEOLOJİK DEVİR + ENDER + OLAĞANÜSTÜ",
+    "aciklama": "'Olağanüstü' ayrı bir şart gibi sunulmuş; kanunda 'ender bulunmaları nedeniyle olağanüstü özelliklere sahip' tek koşuldur.",
+    "mehaz": "“Doğal (tabii) sit”; jeolojik devirlere ait olup, ender bulunmaları nedeniyle olağanüstü özelliklere sahip yer üstünde, yer altında veya su altında bulunan korunması gerekli alanlardır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m4_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU - HABER VERME ZORUNLULUĞU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bulan 3 gün, muhtar aynı gün, mülki amir 10 gün içinde bildirir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MÜLKİ AMİR/MAKAM 10 GÜN",
+    "aciklama": "Süreler çok sayıda etiketle tekrarlanıyor, sahne kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m4_2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.4 - / YASAK BÖLGE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Askeri/yasak bölgede buluntunun üst komutanlığa bildirilmesini anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "-h ÜST KOMUTANLIK",
+    "aciklama": "Başlıkta madde numarası ve ok işareti dağınık; başlık '/ YASAK BÖLGE' ile eksik başlıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m64_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.64 — BULANLARA İKRAMİYE (%80 / %40)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Kendi mülkünde ikramiye yok, başkasında %80 yarı yarıya, devlet arazisinde %40 bulana.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BULUNTUNUN ikramiyeyi belirler. - Bakanlıkça uygun görülen eserler için geçerlidir.",
+    "aciklama": "Kanunda bedeli Bakanlık takdir eder; 'buluntunun yeri/Bakanlıkça uygun görülen eserler' ifadesi mehazla örtüşmüyor, yanıltıcı.",
+    "mehaz": "b) ...Kültür ve Turizm Bakanlığınca varlığın değeri dikkate alınarak, takdir olunacak bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında yarı yarıya paylaştırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m65_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.65 - TAHRİP CEZASI (2-5 YIL, KAÇIRMA*x)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kasten tahrip 2-5 yıl, kaçırma amacında ceza bir kat artar, ruhsatsız tadilat 6 ay-3 yıl.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "(2-5 YIL, KAÇIRMA*x)",
+    "aciklama": "Başlıkta 'KAÇIRMA*x' bozuk/anlamsız ifade; 'x2' olmalı."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ruhsatsız tadilat-tamirat: 6 AY-3YlL",
+    "aciklama": "Kanunda '6 ay-3 yıl hapis veya adli para cezası' (seçimlik); kart yalnız hapis gösteriyor; 'bir kat artırılır' = iki katı, kartta 'x2' ile tutarlı.",
+    "mehaz": "altı aydan üç yıla kadar hapis veya adli para cezası ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m67_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.67 — BİLDİRİM / BİLDİRİLMEMİŞ VARLIK TİCARETİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Bildirilmemiş varlığı satan ve alana 2-5 yıl; bildirim ihlali ve izinsiz ticarete 6 ay-3 yıl.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "bildirim ihlali: 6 YIL",
+    "aciklama": "Etiket '6 YIL' gibi okunuyor (OCR da aynı); doğrusu '6 AY-3 YIL'. Çivi satırı doğru.",
+    "mehaz": "altı aydan üç yıla kadar hapis cezası ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m68_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.68 - YURT DIŞINA KAÇIRMA (5-12 YIL)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Varlığı yurt dışına kaçırmanın en ağır suç olduğunu, 5-12 yıl hapis gerektirdiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m6_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.6 - KORUNMASI GEREKLİ TAŞINMAZ VARLIKLAR",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "19. yy sonuna kadarki taşınmazlar, sit içi varlıklar ve Atatürk evlerinin korunmasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ATATÜRK Evi • 1930 •",
+    "aciklama": "'1930' yıl damgası kanunda doğrulanamadı (mehazda yıl yok); uydurma olabilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "19. YY SONÜNA",
+    "aciklama": "'SONUNA' yerine 'SONÜNA' gibi yazım bozukluğu (OCR de aynı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m6_2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.6 - TAŞINMAZ KÜLTÜR / TABİAT VARLIĞI ÖRNEKLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Taşınmaz kültür ve tabiat varlığı örneklerini ayırır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m74_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.74 — iziNSiz KAZI / SONDAJ / DEFİNE.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "İzinsiz kazı/sondaj 2-5 yıl, define 3 ay-2 yıl; korunan yer değilse üçte bir iner.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "kaçırma/görevli",
+    "aciklama": "Kaçırma ve görevli artırımı kartta kazı/sondaja da bağlanmış; kanunda bu artış yalnız define için ('iki katına kadar').",
+    "mehaz": "İzinsiz olarak define araştıranlar, üç aydan iki yıla kadar hapis cezası ile cezalandırılır. Ancak, bu fiillerin yurt dışına kültür varlıklarını kaçırma amacıyla veya kültür varlıklarının korunmasında görevli kişiler tarafından işlenmesi hâlinde, verilecek ceza iki katına kadar artırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m74_2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU M.74 - DEFİNE ETKİN PİŞMANLIK (TESLİM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Soruşturmadan önce teslim cezayı 2/3'e kadar indirir; ihbar cezasızlık getirebilir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "M.74 - DEFİNE ETKİN PİŞMANLIK (TESLİM",
+    "aciklama": "Başlık sağ kenarda kesik, parantez açık kalmış."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Soruşturmadan önce teslim üçte iki indirir",
+    "aciklama": "Kanunda 'mahkeme indirim yapabilir'; kartta kesin indirim gibi.",
+    "mehaz": "mahkeme verilecek cezada üçte ikisine kadar indirim yapabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_m75_1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.75 - ELKOYMA → MÜZEYE TESLİM.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Suç nedeniyle elkonulan varlıkların müzeye teslimini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ozet_ozetx1",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU ÖZET - 2863 BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "Süreler, yetki, ikramiye, ceza ve müzeyi bir bakışta özetler.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "BİLDİR 3-10-15",
+    "aciklama": "15 gün çivi satırında yok ('Bildir 3-10'); 15 gün hangi hükme ait belli değil."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "0/080/0/040",
+    "aciklama": "İkramiye oranı etiketi bozuk okunuyor (80/40)."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ozet_ozetx2",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU ÖZET — 2863 BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 7,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "Bildir, yetkiyi ayır, paylaş-engelle, son durak müze akışını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "TAHRİP / KAZI (m.65)",
+    "aciklama": "Kazı cezası m.74'tedir, m.65 tahrip içindir; 'TAHRİP / KAZI (m.65)' yanlış atıf.",
+    "mehaz": "Madde 74 – ...izinsiz olarak kazı veya sondaj yapan kişi, iki yıldan beş yıla kadar hapis cezasıyla cezalandırılır."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bildir 3-10, yetkiyi mühürle ayır, 80-40 paylaş,",
+    "aciklama": "15 gün çividen düşmüş."
+   }
+  ]
+ },
+ {
+  "gorsel": "kulturtabiat/kulturtabiat_ozet_surexcezaxayirt",
+  "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU • M.64 - AYIRT - SÜRELER, ORANLAR VE CEZALAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Süreler, ikramiye oranları ve ceza aralıklarını ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TAHRİP / KAZI (m.65 / 74)",
+    "aciklama": "Atıf doğru (m.65/74); başlıktaki 'M.64' ile içerik (süre/oran/ceza) uyumsuz."
+   }
+  ]
+ }
+]

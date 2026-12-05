@@ -1,0 +1,38 @@
+{
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.112 — AYIRT — BELGE GERİ ALMA/İPTAL YETKİSİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 8,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Sürücü belgesini geri alma ve iptalde kural olarak sulh ceza mahkemesinin, istisna olarak m.6 görevlilerinin (m.51 ihlali ve m.118 100 ceza puanı) yetkili olduğunu iki kapılı kural/istisna sahnesiyle veriyor.",
+ "bulgular": [
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "173 km/h",
+   "mehaz": "Bu Kanunun 51 inci maddesinin ihlali ve 118 inci maddesinin ikinci ve üçüncü fıkralarında yazılı “100 ceza puanını doldurmak” eylemi nedeniyle sürücü belgelerinin geri alınmasına yine bu Kanunun 6 ncı maddesinde sayılan görevliler yetkilidir.",
+   "aciklama": "Hız göstergesinde kanunda olmayan '173 km/h' değeri var; kanun m.51 hız sınırı ihlalini anıyor, belirli bir hız değeri yok. Öğrenciye 173 sayısını ezberletebilir. Ayrıca kadrandaki sayılar sırasız (…100, 160, 150, 180, 200, 250)."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "HIZ AŞIMI",
+   "mehaz": "Bu Kanunun 51 inci maddesinin ihlali ... nedeniyle sürücü belgelerinin geri alınmasına yine bu Kanunun 6 ncı maddesinde sayılan görevliler yetkilidir.",
+   "aciklama": "Kanun 'hız sınırı ihlali' değil 'm.51 ihlali' diyor ve m.51'de hız sınırlarının aşılması; görsel 'hız aşımı' ile kısaltıyor. İptale ilişkin yetkinin mahkemede kaldığı (görevli yalnız geri alır) görselde 'Görevli geri alır' diye doğru ama iptal ayrımı vurgulanmamış."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Belge geri alma ve iptale kural olarak sulh ceza mahkemesi karar verir; hız aşımı ve yüz ceza puanı hallerinde altıncı madde görevlileri yetkilidir.",
+   "mehaz": "Geçici olarak geri alınması veya iptaline dair verilen kesinleşmiş mahkeme karar örnekleri, sürücülerin sicillerine işlenmek üzere mahkemelerce ilgili trafik birimlerine gönderilir.",
+   "aciklama": "Askeri araç sürücüleri/askeri kişiler davalarının da bu mahkemelerde görüldüğü ve davaların başka kanun davalarıyla birleştirilemeyeceği gibi sınav ayrıntıları yok; ÇİVİLE kuralı doğru özetliyor, bulgu düşük."
+  }
+ ],
+ "gorsel": "trafik/trafik_m112_1",
+ "acildi": true
+}

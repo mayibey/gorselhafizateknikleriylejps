@@ -1,0 +1,18 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m67_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.67 — BİLDİRİM / BİLDİRİLMEMİŞ VARLIK TİCARETİ",
+ "puan": {"dogruluk": 8, "yazim": 10, "ogreticilik": 8, "genel": 8},
+ "ozet": "Bildirilmemiş eseri kelepçeli ellerle alıp satan iki kişiyi (2-5 yıl), bildirimi reddeden adamı ve 'SATILIK' tabelalı serbest eserleri (6 ay-3 yıl) üç bölmede gösteriyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Bildirilmemiş varlığı satan da alan da 2-5 yıl; bildirim ihlali ve izinsiz ticaret 6 ay-3 yıl.",
+   "mehaz": "iki yıldan beş yıla kadar hapis ve beşbin güne kadar adli para cezası ile cezalandırılır. Ancak, bu durumda birinci fıkrada tanımlanan suçtan dolayı ayrıca cezaya hükmolunmaz.",
+   "aciklama": "2-5 yıl hapis cezasına eklenen 'beşbin güne kadar adli para cezası' görselde yok (6 ay-3 yıl ceza hapis; adli para yok, bu doğru). Ayrıca satış/alış suçu işlenince bildirim ihlalinden ayrıca ceza verilmemesi ('birleşme') yazılmamış; iki bölme birbirinden bağımsız sanılabilir."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "bildirim ihlali:",
+   "mehaz": "Kültür ve tabiat varlıklarıyla ilgili olarak bildirim yükümlülüğüne mazereti olmaksızın ve bilerek aykırı hareket eden kişi, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.",
+   "aciklama": "Suçun 'bilerek' ve 'mazeretsiz' unsurları belirtilmemiş; sahne bildirim kâğıdını reddeden adamı gösteriyor ama bu iki şart öğrenciye aktarılmıyor."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "serbest eseri izinsiz ticaret:",
+   "mehaz": "Ticareti yasak olmayan taşınır kültür varlıklarının izinsiz olarak ticaretini yapan kişi, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.",
+   "aciklama": "'Serbest eser' kanunda geçmeyen halk dili; 'ticareti yasak olmayan taşınır kültür varlığı' demek daha doğru. Fiil 'ticaretini yapan', yani satan; kelime sınavda karıştırabilir."}
+ ]}

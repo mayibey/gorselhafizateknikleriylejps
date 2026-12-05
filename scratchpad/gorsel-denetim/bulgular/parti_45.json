@@ -1,0 +1,639 @@
+[
+ {
+  "gorsel": "mera/mera_ayirt_m3",
+  "baslik": "4342 — MERA KANUNU · M.3 — Ayırt — AYIRT: MERA / YAYLAK / KIŞLAK / ÇAYIR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mera, yaylak, kışlak ve çayır ayrımını sahneyle anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_ayirt_m6",
+  "baslik": "4342 — MERA KANUNU · M.6 — Ayırt — AYIRT: TESPİT / TAHDİT / TAHSİS.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Tespit, tahdit ve tahsis aşamalarını üç sahnede ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TAHSİS = köye bırakır",
+    "mehaz": "Mera, yaylak ve kışlakların tespit, tahdit ve tahsisi Gıda, Tarım ve Hayvancılık Bakanlığınca yapılır.",
+    "aciklama": "Tahsis 'köye bırakır' diye anlatılıyor; belediye de tahsis alabilir, ayrıca sahnede 'T.C. Bakanlık mührü' görünüyor. Küçük eksiklik."
+   }
+  ]
+ },
+ {
+  "gorsel": "mera/mera_m19_1",
+  "baslik": "4342 — MERA KANUNU · M.19 — KORUMA VE TECAVÜZÜN BİLDİRİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Muhtar ve belediyenin koruma ve tecavüzü bildirme görevini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m20_1",
+  "baslik": "4342 — MERA KANUNU · M.20 — İNŞAAT YASAĞI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yaylak ve kışlakta inşaat yasağını ve istisnalarını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m22_1",
+  "baslik": "4342 — MERA KANUNU · M.22 — YARARLANMA: 6 AY İKAMET.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çiftçi ailelerinin yararlanması için altı ay ikamet şartını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m23_1",
+  "baslik": "4342 — MERA KANUNU · M.23 — AŞIRI OTLATMANIN ÖNLENMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tahsis kararındaki miktardan fazla hayvan sokulamayacağını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m26_1",
+  "baslik": "4342 — MERA KANUNU · M.26 — FAZLA OTLATMADA ÜÇ KATI ÜCRET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Otlatma hakkından fazla hayvan için üç kat ücret alınacağını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m27_1",
+  "baslik": "4342 — MERA KANUNU · M.27 — YASAK: EN AZ 7, EN ÇOK 30 GÜN",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İhlalde yararlanmanın 7-30 gün durdurulacağını, tekrarda bir dönem iptal edileceğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İhlalde yararlanma en az 7 en çok 30 gün durur, tekrarda bir dönem iptal.",
+    "mehaz": "Bakanlık taşra teşkilatının teklifi ve valilik onayı ile en az 7 gün, en çok 30 gün süre ile geçici olarak",
+    "aciklama": "Teklif makamı (Bakanlık taşra teşkilatı) çividen düşmüş; valilik onayı sahnede var. Küçük eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "mera/mera_m3_1",
+  "baslik": "4342 — MERA KANUNU · M.3 — TANIMLAR: MERA / YAYLAK / KIŞLAK / ÇAYIR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dört arazi türünün tanımını sahneyle veriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m3_2",
+  "baslik": "4342 — MERA KANUNU · M.3 — BÜYÜKBAŞ HAYVAN BİRİMİ (500 KG)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Büyükbaş hayvan birimini 500 kg olarak anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m4_1",
+  "baslik": "4342 — MERA KANUNU · M.4 — HUKUKİ DURUM: MÜLK YOK, KİRA VAR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mera, yaylak ve kışlakların kamu malı olduğunu, mülk edinilemeyeceğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "mera/mera_m6_1",
+  "baslik": "4342 — MERA KANUNU · M.6 — KOMİSYON (11 KİŞİ)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Mera komisyonunun on bir kişilik yapısını masa etrafında gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "9 kurum + muhtar + kolluk",
+    "mehaz": "...Bakanlık il müdürü, ... bir ziraat mühendisi, ... DSİ ... Orman ... muhtarı, ... bir hukukçu, Milli Emlak ..., Kadastro ..., Ziraat Odası ... ve ... genel kolluk ... on bir kişiden oluşan bir komisyon kurulur.",
+    "aciklama": "Masada muhtar ve hukukçu etiketli yer okunmuyor (1-5 ve 8-11 numaralı), '9 kurum + muhtar + kolluk' sayımı muğlak; vali yardımcısı da sayılınca toplam 11 oluyor ama etiketten çıkmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "mera/mera_ozet_ozet",
+  "baslik": "4342 — MERA KANUNU · ÖZET — MERA KANUNU YOLCULUĞU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mera kanununun akışını özet bir yolculuk olarak veriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_ayirt_m7",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.7 AYIRT — SUBAY / ASTSUBAY",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Subay ve astsubay sözleşmeli ayrımını yan yana veriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "%85",
+    "mehaz": "askerlik hizmetini yapanlar veya yapmakta olanların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+    "aciklama": "%85 sicil şartı yalnız askerlik yapmış/yapmakta olanlar için; kartta genel şart gibi sunulmuş olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m10_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.10–11 — ASTSUBAY SÜRE VE GEÇİŞ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Astsubay sözleşme süresi ve geçişi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m12_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.12 — YENİLEME VE FESİH",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yenileme ve fesih hükümlerini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "×2",
+    "mehaz": "yabancı memleketlere altı ay veya daha uzun süreli öğrenim... gidenlerin sözleşme süreleri, gidiş ve dönüş tarihleri arasında geçen sürenin iki katı kadar... uzatılır.",
+    "aciklama": "'×2' neyin iki katı olduğu etiketten anlaşılmıyor; muğlak."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m13_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.13 — İDARECE FESİH",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İdarece fesih sebeplerini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "hürriyeti bağlayıcı ceza",
+    "mehaz": "Taksirli suçlar hariç olmak üzere adli veya askeri mahkemeler tarafından bir ay ve daha fazla süreli hürriyeti bağlayıcı bir cezaya mahkum olmak.",
+    "aciklama": "'Taksirli suçlar hariç' istisnası ve bir ay alt sınırı görselden okunmuyor; her ceza fesih sebebi gibi anlaşılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m15_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.15 — ÜST DERECEYE YÜKSELME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üst dereceye yükselme hükmünü anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m16_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.16 — SAĞLIK VE SOSYAL HAKLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sağlık ve sosyal hakları anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m17_23",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.17-23 — ÇEŞİTLİ HAKLAR VE YÜKÜMLÜLÜKLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Çeşitli hak ve yükümlülükleri tek kartta topluyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ÇEŞİTLİ HAKLAR VE YÜKÜMLÜLÜKLER",
+    "mehaz": "(madde 17-23 mehaz dosyasında yok)",
+    "aciklama": "Mehazda yok; doğrulanamadı. Yedi maddeyi tek karta sıkıştırmak öğreticiliği düşürüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m18_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.18 — TAZMİNAT VE İKRAMİYE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Tazminat ve ikramiye hükümlerini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "TAZMİNAT VE İKRAMİYE",
+    "mehaz": "(madde 18 mehaz dosyasında yok)",
+    "aciklama": "Mehazda yok; doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m3_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.3 — TANIMLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kanundaki tanımları anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m4_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.4 — SÖZLEŞMELİ SUBAY KAYNAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sözleşmeli subay kaynaklarını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "%85",
+    "mehaz": "askerlik hizmetini yapanlar veya yapmakta olanların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+    "aciklama": "%85 sicil şartı genel şart gibi sunuluyor; yalnız askerlik yapanlar için."
+   }
+  ]
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m6_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.6 — SÖZLEŞME SÜRELERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sözleşme sürelerini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m7_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.7 — MUVAZZAF SUBAYLIĞA GEÇİŞ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Muvazzaf subaylığa geçişi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "sozlesmeliasb/sozlesmeliasb_m8_1",
+  "baslik": "4678 SÖZLEŞMELİ SUBAY VE ASTSUBAY KANUNU · M.8 — SÖZLEŞMELİ ASTSUBAY KAYNAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sözleşmeli astsubay kaynağını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "%85",
+    "mehaz": "askerlik hizmetini yapanlar veya yapmakta olanların bu görevlerinde aldıkları sicilin, sicil tam notunun % 85 veya daha üstünde olması şarttır.",
+    "aciklama": "%85 sicil şartı genel şart gibi sunuluyor; yalnız askerlik yapanlar için."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m10_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.10 — SÜRE (1 YIL TAVANI)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Yardım toplama süresinin bir yıl tavanını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "1 YIL TAVANI",
+    "mehaz": "Bu süre bir yılı geçemez. Ancak, haklı sebeplerin bulunması halinde verilen süre, izin veren makamca (…) uzatılabilir.",
+    "aciklama": "Kartta tavan mutlak gibi; haklı sebeple uzatma imkânı eksik. Ayrıca AYM 27/6/2024 kararıyla 'bir yılı geçmemek üzere' ibaresi iptal edilmiş; güncellik doğrulanmalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m11_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.11 — SORUMLU KURUL (3 KİŞİ / 10 GÜN)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sorumlu kurulu ve değişikliklerin on günde bildirimini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m12_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.12 — GAZETE VE DERGİLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gazete ve dergilerin yardım toplama haberlerini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(uydurma isim ve tutarlar)",
+    "mehaz": "(mehazda yok)",
+    "aciklama": "Sahnede uydurma isim ve tutarlar var; mehazda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m13_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.13 — KAMU GÖREVLİLERİ / ÇALIŞAMAYANLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Yardım toplamada çalışabilenleri ve çalışamayanları ayırıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "özel koluk",
+    "mehaz": "...güvenlik kuvvetleri mensupları ve özel kolluk görevlileri, yardım toplama faaliyetlerinde çalışamazlar.",
+    "aciklama": "'Kolluk' yerine 'koluk' yazılmış; çivide görünür yazım hatası."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ayrım yok: hepsi çalışamaz",
+    "mehaz": "Silahlı Kuvvetler, adli ve idari yargıda görevli hakim ve savcılar ile güvenlik kuvvetleri mensupları ve özel kolluk görevlileri, yardım toplama faaliyetlerinde çalışamazlar.",
+    "aciklama": "Etiket yanıltıcı; kamu görevlisi için ayrı durum var, çalışamayanlar sayılı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m14_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.14 — SORUMLULUK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sorumluluk hükmünü anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m6_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.6 — İZİN ALMA ZORUNLUĞU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzin alma zorunluluğunu anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m6_2",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.6/3 — İZİNSİZ İNTERNET TOPLAMASI (24 SAAT)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzinsiz internet toplamasında 24 saat kuralını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(sayaç rakamları)",
+    "mehaz": "(mehazda yok)",
+    "aciklama": "Sahnedeki sayaç rakamları kanunda yok; süsleme. AYM 18/1/2024 kararıyla m.6/3 son cümle iptal edilmiş; güncellik doğrulanmalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m7_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.7 — İZİN VERMEYE YETKİLİ MAKAMLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzin vermeye yetkili makamları anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İZİN VERMEYE YETKİLİ MAKAMLAR",
+    "mehaz": "izni veren valilik tarafından ilgili valiliklere ve İçişleri Bakanlığına bilgi verilir.",
+    "aciklama": "Bilgi verilecek valilik ve Bakanlık eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m8_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.8 — BAŞVURU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Başvuru şartlarını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_m9_1",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · M.9 — BAŞVURUNUN İNCELENMESİ (2 AY)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Başvurunun iki ayda incelenmesini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_ozet_ozet",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · ÖZET — YARDIM TOPLAMA BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Yardım toplamanın özetini veriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BİR BAKIŞTA",
+    "mehaz": "(özet kartı)",
+    "aciklama": "Etiketsiz sayılar neyi gösterdiğini söylemiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_ozet_ozmakamxayirt",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · MAKAM — AYIRT — YETKİLİ MAKAMLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yetkili makamları ayırt ettiriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yardimtoplama/yardimtoplama_ozet_surexayirt",
+  "baslik": "2860 YARDIM TOPLAMA KANUNU · SÜRE — AYIRT — SÜRELER",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Yardım toplama sürelerini ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2025",
+    "mehaz": "(mehazda yok)",
+    "aciklama": "Yıl damgası güncel olmayabilir; mehazda yok."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "kurul 10 gün",
+    "mehaz": "Sorumlu kurulda görev alanlar ile değişikliklerin, izin veren makama on gün içinde bildirilmesi gerekir.",
+    "aciklama": "'Kurul 10 gün' süre bildirimi olarak yanıltıcı; on gün bildirim süresi, kurulun süresi değil."
+   }
+  ]
+ }
+]

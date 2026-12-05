@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_8",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — Belge Yasağı / Askı — MAHKÛMİYETTE BELGE YASAĞI VE ASKIYA ALMA",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Dört panelle kesinleşmiş mahkûmiyetin belge verilmemesi/iptali sonucunu, soruşturma-kovuşturmada belgenin askıya alınıp 6 ayda bir gözden geçirilmesini ve beraat, HAGB, KYOK gibi mahkûmiyet dışı sonuçta askının kalkmasını gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "KAÇAKÇILIK VE VERGİ SUÇU DOSYASI",
+   "mehaz": "Bu Kanuna, 4250 sayılı Kanuna, 213 sayılı Kanunun 359 uncu maddesinin (d) fıkrasına veya 21/3/2007 tarihli ve 5607 sayılı Kaçakçılıkla Mücadele Kanununun 3 üncü maddesinin onuncu, onaltıncı, onyedinci, onsekizinci, yirminci ve yirmibirinci fıkralarına aykırı fiillerden dolayı haklarında kesinleşmiş mahkûmiyet kararı olanlara",
+   "aciklama": "Görsel sebebi genel 'kaçakçılık ve vergi suçu' olarak veriyor; oysa yalnız 4733 ve 4250 sayılı Kanunlara aykırılıklar, VUK m.359/(d) ve 5607 m.3'ün sayılı fıkraları kapsamdadır. Her kaçakçılık/vergi suçu belgeyi iptal ettirmez; çivi satırı da kapsamı belirtmiyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "soruşturma-kovuşturma → ASKI",
+   "mehaz": "belgenin düzenlendiği tesis veya işyeri dikkate alınarak askıya alınır. Askıya alma süresince söz konusu tesis veya işyeri için başkaca bir belge düzenlenmez.",
+   "aciklama": "Askı, tesis veya işyeri bazındadır ve askı süresince o yer için başka belge düzenlenmez; görselde bu ayrıntı ve yargı merciinin Bakanlığa bir hafta içinde bildirmesi yok."
+  }
+ ]
+}

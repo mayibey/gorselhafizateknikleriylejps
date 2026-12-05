@@ -1,0 +1,22 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m74_2", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.74 — DEFİNE ETKİN PİŞMANLIK (TESLİM",
+ "puan": {"dogruluk": 7, "yazim": 7, "ogreticilik": 7, "genel": 7},
+ "ozet": "İki bölmeli sahnede, soruşturma kapısı önünde buluntuyu Mahalli Mülki Amir'e teslim eden kişiyle (2/3'e kadar indirim), kovuşturma öncesi cihaz temin edeni ihbar eden kişiyi (indirim veya ceza yok) gösteriyor.",
+ "bulgular": [
+  {"tur": "okunurluk", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "M.74 — DEFİNE ETKİN PİŞMANLIK (TESLİM",
+   "mehaz": "",
+   "aciklama": "Başlık şeridi sağ kenarda kesilmiş; parantez kapanmadan 'TESLİM' yarım bitiyor ve başlığın devamı yok."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Soruşturmadan önce teslim üçte iki indirir, azmettireni ihbar cezayı sıfırlayabilir.",
+   "mehaz": "mahkeme verilecek cezada üçte ikisine kadar indirim yapabilir.",
+   "aciklama": "Çivi 'üçte iki indirir' diyerek sabit/otomatik gösteriyor; kanun 'üçte ikisine kadar' ve mahkemenin takdirine bağlı ('yapabilir'). Görselde 'kadar' var ama çivide yok."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "cihaz temin edeni KOVUŞTURMADAN önce ihbar → indirim veya CEZA YOK",
+   "mehaz": "kendisini bu fiili işlemeye gerekli cihazları temin etmek suretiyle sevk eden kişilerin kimliklerini açıklaması ve yakalanmasını sağlaması hâlinde, mahkeme verilecek cezada indirim yapabileceği gibi, ceza verilmesine yer olmadığına da karar verebilir.",
+   "aciklama": "Şart 'kimliklerini açıklaması VE yakalanmasını sağlaması'; görselde yalnız 'ihbar' yazıyor. Ayrıca bu hüküm yalnız izinsiz define araştıran kişi içindir ve çivideki 'azmettireni' kelimesi kanunda yok (cihaz temin ederek sevk eden)."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "Teslim et ya da ele ver, ceza erir.",
+   "mehaz": "Kişinin bu maddede tanımlanan suçları işlemek suretiyle bulduğu kültür varlığını soruşturma başlamadan önce mahalli mülki amire teslim etmesi hâlinde",
+   "aciklama": "Başlık 'define' diyor ama teslim hükmü kazı/sondaj ve define (maddede tanımlanan tüm suçlar) için; ayrıca 'ceza erir' sloganı sürece yönelik beklenti yaratıyor."}
+ ]}

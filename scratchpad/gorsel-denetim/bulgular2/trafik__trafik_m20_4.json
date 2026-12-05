@@ -1,0 +1,22 @@
+{
+ "gorsel": "trafik/trafik_m20_4",
+ "acildi": true,
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.20 — SATIŞ-DEVİRDE BORÇ ŞARTI VE NOTER",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Borç kontrol kapısından geçen araç noterde devredilir; notersiz devir geçersiz, 3 iş günü içinde tescil kuruluşu ve vergi dairesine bildirim ve 1 ay geçici belge gösterilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "borç YOK: MTV + trafik İPC",
+   "mehaz": "motorlu ta��tlar vergisi, gecikme faizi, gecikme zamm�, vergi cezas� ve trafik idari para cezas� borcu bulunmad���n�n tespit edilmesi",
+   "aciklama": "Üstteki kontrol panosunda gecikme faizi yok (MTV, gecikme zammı, vergi cezası, trafik İPC var). Alttaki özet kutusu da yalnız MTV + trafik İPC diyor; 'İPC' kısaltması açıklanmamış. Hüküm özünde doğru."
+  }
+ ]
+}

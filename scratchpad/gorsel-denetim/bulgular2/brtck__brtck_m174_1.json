@@ -1,0 +1,13 @@
+{"gorsel": "brtck/brtck_m174_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.174 — TEHLİKELİ MADDELERİN İZİNSİZ BULUNDURULMASI",
+ "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+ "ozet": "Patlayıcı, zehirli ve radyoaktif işaretli varili kucaklayıp kilitli 'YETKİLİ MAKAM İZNİ' kapısından kaçan adam üzerinden izinsiz imal/nakil/satışın 4-8 yıl + adli para, önemsiz miktar patlayıcının 1 yıla kadar, örgüt faaliyetinin bir kat artırım olduğunu veriyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "imal/nakil/satış",
+   "mehaz": "imal, ithal veya ihraç eden, ülke içinde bir yerden diğer bir yere nakleden, muhafaza eden, satan, satın alan veya işleyen kişi, dört yıldan sekiz yıla kadar hapis ve beşbin güne kadar adli para cezası ile cezalandırılır.",
+   "aciklama": "Fiil listesi kısa: ithal, ihraç, muhafaza, satın alma, işleme ve ikinci cümledeki (bu maddeleri üretmek için gerekli malzeme ve teçhizatı ithal/ihraç/bulundurma) fiiller yok. Başlıkta da 'veya el değiştirmesi' atlanmış. Sayı ve ceza doğru."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "önemsiz miktar patlayıcı → 1 yıla kadar",
+   "mehaz": "Önemsiz tür ve miktarda patlayıcı maddeyi satın alan, kabul eden veya bulunduran kişi hakkında, kullanılış amacı gözetilerek, bir yıla kadar hapis cezasına hükmolunur.",
+   "aciklama": "Hafif hâl yalnız satın alan, kabul eden, bulunduran için geçerli (imal/satış için değil); kutuda bu sınır yok. 'Kullanılış amacı gözetilerek' kaydı da çivide yok. Kanunda 'önemsiz tür ve miktar' deniyor."}
+ ]}

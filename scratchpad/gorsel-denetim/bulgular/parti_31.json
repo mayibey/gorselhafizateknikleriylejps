@@ -1,0 +1,581 @@
+[
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m10_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.10 — BİLDİRİM: TÜM ÜYE İMZASI, 48 SAAT ÖNCE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bildirimin tüm kurul üyelerince imzalanıp 48 saat önce çalışma saatinde verilmesini, alındı belgesini, ihbar yolunu ve ilk bildirimin geçerliliğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Bildirimi tüm üyeler imzalar, en az 48 saat önce çalışma saatinde valiliğe; alındı zorunlu, aynı yer-günde ilk bildirim geçerli.",
+    "aciklama": "Mehazda m.10 yok, 48 saat, çalışma saati, noter/ihbar ve ilk bildirim hükümleri doğrulanamadı. Bildirimin muhatabı vali ve kaymakamdır (mülki amir); görsel yalnız 'valiliğe' diyor.",
+    "mehaz": "Mahallin en büyük mülki amiri; illerde vali, ilçelerde kaymakamı"
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "NOTER",
+    "aciklama": "Noter damgası ve 'ihbar saati = bildirim saati' kuralı mehazda bulunmadığı için doğrulanamadı. 25.05.2025 tarihli örnek belge zararsız ama yıl damgalı."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m11_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.11 — DÜZENLEME KURULU: BAŞKAN DAHİL EN AZ 7 KİŞİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kurulun başkan dahil en az 7 kişiyle sahada bulunmasını, tutanağın kolluk amirine verilmesini ve kayıtların yalnız delil için kullanılmasını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "kolluk açıkça kaydeder = yalnız delil/şüpheli",
+    "aciklama": "Kanun, kaydın yapılabileceğini, ancak elde edilen kaydın şüpheli ve suç delili tespiti dışında kullanılamayacağını söyler. Görsel kaydın kendisini delille sınırlıyor gibi okunabilir.",
+    "mehaz": "Elde edilen kayıt ve görüntüler şüphelilerin ve suç delillerinin tespiti dışında başka bir amaçla kullanılamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m12_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • M.12 — DAĞILMA KARARINI KİM ALIR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amaç dışına çıkılınca dağılma kararını kurulun (toplanamazsa başkanın) alıp kolluk amirine bildirmesini, sorumluluğun tam dağılmaya kadar sürmesini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "SORUMLULLUK",
+    "aciklama": "Altın şeritteki 'SORUMLULUK' kelimesinde fazladan L var (OCR da aynı bozuk yazımı verdi)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Dağılma kararı kurulun, toplanamazsa başkanın, sorumluluk tam dağılana dek sürer.",
+    "aciklama": "ÇİVİLE satırı kararın hangi durumda alındığını (amaç dışına çıkılması / düzenin imkânsız olması) ve kolluk amirine derhâl bildirmeyi söylemiyor.",
+    "mehaz": "Toplantının amacı dışına çıktığı veya düzen içinde gerçekleşmesini imkânsız gördüğü takdirde kurul veya toplanamadığı takdirde kurul başkanı dağılma kararı alır ve durumu derhâl yetkili kolluk amirine bildirir."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m14_19",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu M.14-19 — ERTELEME & YASAKLAMA: KİM, NE KADAR?",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Kurul, vali ve bölge valisinin erteleme ve yasaklama yetkilerini ve sürelerini 5 basamaklı merdivenle anlatmaya çalışıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "bütün: 1 ay",
+    "aciklama": "m.14-19 süre ve makam eşleştirmeleri (10 gün, 1 ay, 24/48 saat, bölge valisi, İçişleri Bakanlığı) mehazda yok, doğrulanamadı. Mehaz dosyası m.27'den sonrası kesik (m.9-10, m.13-21, m.28-34 yok).",
+    "mehaz": "(mehazda yok)"
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KURUL (ORGANİZASYON KOMİTESİ)",
+    "aciklama": "Kanun 'düzenleme kurulu' der; 'organizasyon komitesi' kanunda geçmeyen bir ad. Mehazda yok, doğrulanamadı."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Kurul 24 saat önce en çok 48 saat bir kez geri bırakır; vali/bölge 10 gün erteler; belirli veya bütün toplantı 1 ay, açık-yakın tehlikede yasak.",
+    "aciklama": "Basamaklar 1-5 sırasıyla kademeli yükselme izlenimi veriyor, oysa her makam ayrı hâlde yetkili. 'Erteleme' ile 'yasaklama' ÇİVİLE'de birbirine karışıyor. Madde 14-19 birlikte verildiği için ayrıntı çok yoğun."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "VALİ (AYNI İL, AYNI GÜN, ÇOK TOPLANTI, YETERSİZ GÜVENLİK)",
+    "aciklama": "Rozet içindeki yazı çok küçük, mobilde okunmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m22_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.22 — YASAK YERLER · TBMM'YE 1 KM.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Park, mabet, kamu binası ve TBMM'ye 1 km alanın yasak olduğunu, genel meydanda düzenlemeye uyulması gerektiğini harita sahnesiyle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Park, mabet, kamu binası yasak; Meclis çevresi 1 km kırmızı çember.",
+    "aciklama": "Kanun 'kamu hizmeti görülen bina ve tesisler ve eklentileri' der; 'kamu binası' kısaltması ve eklentilerin atlanması hafif eksik.",
+    "mehaz": "parklarda, mabetlerde, kamu hizmeti görülen bina ve tesislerde ve bunların eklentilerinde ve Türkiye Büyük Millet Meclisine bir kilometre uzaklıktaki alan içinde toplantı yapılamaz"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m23_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.23 — NE ZAMAN KANUNA AYKIRI SAYILIR.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Bildirim, zaman, yer, amaç ve yasak eşya bozulursa toplantının kanuna aykırı sayıldığını mavi-kırmızı karşıtlıkla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bildirim, zaman, yer, amaç ya da yasak eşya bozulursa yürüyüş kırmızıya döner.",
+    "aciklama": "Beş başlık maddeyi tam kapsamıyor: dağılma kararı verilmesine rağmen sürmesi, yasak/erteleme süresi dolmadan yapılması, kapsam dışı toplantıların sınırını aşması, 20-22. madde ve 3. madde 2. fıkra ihlali listede yok. Sınavda 'yalnız bu 5 neden' diye öğretir.",
+    "mehaz": "j) 12 nci madde gereğince toplantının dağılmasına karar verilmesi hâlinde,"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "yasak eşya",
+    "aciklama": "'Yasak eşya' başlığı ateşli silah, kesici alet dışında yasadışı örgüt amblemi, yüz örtme, suç sayılan afiş ve slogan gibi unsurları da kapsıyor; görsel yalnız genel uyarı üçgeni veriyor.",
+    "mehaz": "b) ... yasadışı örgüt ve topluluklara ait amblem ve işaret taşınarak ... yüzlerini tamamen veya kısmen bez vesair unsurlarla örterek ... bu nitelikte sloganlar söylenerek"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m24_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.24 — DAĞITMA & İHTAR ZİNCİRİ.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dağıtma sürecini 4 karelik zincirle (kurul ilanı, kolluk amirinin bildirimi, mülki amir kararı, ihtar ve zor) anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Önce ilan, sonra mülki amir kararı, sonra ihtar; dağılmayan zorla dağıtılır.",
+    "aciklama": "Güvenlik kuvvetlerine veya korunan yer ve kişilere fiili saldırı ya da mukavemet varsa ihtara gerek olmadan zor kullanılır; bu istisna görselde yok. Zincir bu istisnayı hiç öğretmiyor.",
+    "mehaz": "Birinci fıkrada düzenlenen durumlarda güvenlik kuvvetlerine karşı fiili saldırı veya mukavemet veya korudukları yerlere ve kişilere karşı fiili saldırı hali mevcutsa, ihtara gerek olmaksızın zor kullanılır."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "2) kolluk amiri bildirir",
+    "aciklama": "2. adım yalnız kurul ilanı/bildirimi yapmazsa devreye girer; görsel her durumda işleyen sabit zincir gibi gösteriyor.",
+    "mehaz": "Düzenleme kurulunun veya kurul başkanının bu görevi yerine getirmemesi hâlinde, durum yetkili kolluk amiri tarafından mahallin en büyük mülki amirine bildirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m25_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • M.25 — YAKALAMADA İHTARA GEREK YOK.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Topluluk dağıtmada ihtar gerektiğini, suçluyu yakalamada gerekmediğini iki yollu karşıtlıkla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "m.24 emir-ihtar gerekmez",
+    "aciklama": "Bu kutu merkezde, 'dağıtma yolu' tarafına doğru duruyor ve tek başına 'm.24'te emir-ihtar gerekmez' gibi okunuyor; oysa m.24 ihtar ister, gerekmeme yalnız yakalamada. Yerleşim yanıltıcı.",
+    "mehaz": "Topluluk içinde suç işleyenleri ve suçluları yakalamak için 24 üncü maddede belirtilen emir ve ihtarların yapılmasına gerek yoktur."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Topluluk dağıtmada ihtar şart, suçluyu yakalamada ihtar gerekmez.",
+    "aciklama": "Kanun 'topluluk içinde suç işleyenleri' der; ÇİVİLE bu 'topluluk içinde' kaydını vermiyor.",
+    "mehaz": "Topluluk içinde suç işleyenleri ve suçluları yakalamak için"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m26_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • M.26 — ÇAĞRIDA 6 ÜYE İMZA · GÜNEŞ DOĞUŞU-BATIŞI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Çağrı ilanında başkan ve en az 6 üyenin imzasını, ses aracıyla çağrının yalnız önceki günden başlama saatine kadar gündüz yapılabilmesini ve kapalı salondan dışarı yayın yasağını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m27_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU M.27 — KIŞKIRTMA YASAK, DERHAL MENEDİLİR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kanuna aykırı toplantı veya yürüyüşe özendirme ve kışkırtmanın yasak olduğunu, güvenlik kuvvetlerinin derhâl menettiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kanuna aykırı yürüyüşe kışkırtmak yasak; güvenlik derhal durdurur.",
+    "aciklama": "Kanun 'toplantı veya yürüyüşe' der; ÇİVİLE yalnız yürüyüş yazıyor.",
+    "mehaz": "Kanuna aykırı toplantı veya yürüyüşe özendirmek veya kışkırtmak yasaktır."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m29_34",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu · M.29-34 – CEZA HÜKÜMLERİ PANORAMASI.",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "m.29-34 ceza aralıklarını altı kutuda, ek özet kutularıyla gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "m.29 engelleme/ihlal 9 AY – 1,5 YIL",
+    "aciklama": "Tüm ceza miktarları ve madde-suç eşleştirmeleri mehazda yok, doğrulanamadı. Mehaz dosyası m.27'den sonrası kesik (m.9-10, m.13-21, m.28-34 yok). Ceza sınavda kritik; ayrıca ayrı kontrol gerekir.",
+    "mehaz": "(mehazda yok)"
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "m.31 propaganda / teşvik-tahrik 6 AY – 1 YIL 1,5 – 3 YIL 3 – 5 YIL",
+    "aciklama": "m.31, m.33 ve m.34 kutularında 2-3 ceza aralığı etiketsiz alt alta yazılı; hangisi hangi fiile ait belli değil (örn. m.34'te 1,5-4 ve 3-5 yıl)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Engelleme 9 ay-1,5 yıl, huzur bozma 1,5-3 yıl, direnme 6 ay-3 yıl, silahlı katılım 2,5-4 yıl, kışkırtma sonucu 3-5 yıla kadar.",
+    "aciklama": "ÇİVİLE m.31, m.33 ikinci aralık ve m.34 ilk aralığı atlıyor; alt satır çok küçük ve tek cümlede yığılmış."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "huzur bozma / direnme",
+    "aciklama": "Sol alt küçük kutular ana panelle tekrar ediyor ve 'huzur bozma / direnme' iki ayrı maddeyi (m.30, m.32) tek kutuda birleştiriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m2_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.2 — TOPLANTI MI, GÖSTERİ YÜRÜYÜŞÜ MÜ?",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Toplantıyı sabit, yürüyüşü hareketli olarak ayırıp ikisinin de halkı aydınlatma amacını pusula metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Toplantı durur, yürüyüş yürür, ikisi de halkı aydınlatmak için.",
+    "aciklama": "Kanun toplantıyı 'açık ve kapalı yer toplantıları' diye tanımlar ve 'kamuoyu yaratmak, konuyu benimsetmek' amacını da sayar; görsel bunları vermiyor.",
+    "mehaz": "Toplantı; belirli konular üzerinde halkı aydınlatmak ve bir kamuoyu yaratmak suretiyle o konuyu benimsetmek için ... açık ve kapalı yer toplantılarını,"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m2_2",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.2 — MÜLKİ AMİR ≠ GÜVENLİK AMİRİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Mülki amirin (vali/kaymakam) karar verdiğini, güvenlik amirlerinin (emniyet/jandarma/SG) uyguladığını damga metaforuyla anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m3_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.3 — İZİN YOK, AMA YABANCIYA 48 SAAT.",
+  "puan": {
+   "dogruluk": 3,
+   "yazim": 10,
+   "ogreticilik": 5,
+   "genel": 5
+  },
+  "ozet": "Vatandaşın izinsiz toplantı hakkını, yabancı için ise 48 saat önce bildirim şartını iki kapı metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Vatandaş izin almadan, yabancıya 48 saat önce bildirim şart.",
+    "aciklama": "Yabancıların toplantı/yürüyüş düzenlemesi İçişleri Bakanlığının iznine bağlıdır. 48 saatlik bildirim, yabancıların bu toplantılarda topluluğa hitap etmesi ve afiş, pankart vb. taşıması için aranır. Görsel ve başlık yabancıya yalnız bildirim yeterliymiş gibi öğretiyor, İçişleri Bakanlığı izni hiç geçmiyor.",
+    "mehaz": "Yabancıların bu Kanun hükümlerine göre toplantı ve gösteri yürüyüşü düzenlemeleri, İçişleri Bakanlığının iznine bağlıdır."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "yabancı: 48 saat önce bildirim",
+    "aciklama": "Aynı hata sahnede de tekrarlanıyor: 48 saat bildirimin neye bağlandığı (hitap, afiş, pankart taşıma) yanlış işleme bağlanmış.",
+    "mehaz": "topluluğa hitap etmeleri, afiş, pankart, resim, flama, levha, araç ve gereçler taşımaları, toplantının yapılacağı mahallin en büyük mülkî idare amirliğine toplantıdan en az kırksekiz saat önce yapılacak bildirimle mümkündür."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "vatandaş: izinsiz + silahsız",
+    "aciklama": "Kanunda 'silahsız ve saldırısız' ve 'kanunların suç saymadığı amaçlarla' koşulları var; görsel yalnız silahsız diyor.",
+    "mehaz": "silahsız ve saldırısız olarak kanunların suç saymadığı belirli amaçlarla"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m4_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.4 — KANUN DIŞI KALANLAR (İSTİSNALAR).",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Dernek/sendika kapalı toplantıları, şenlik, spor, bilim-ticaret ve devlet konuşmalarının kanun kapsamı dışı olduğunu turnike metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "devlet konuşması = kapsam dışı",
+    "aciklama": "İstisna her devlet konuşması değil; yalnız Cumhurbaşkanı, yardımcıları ve bakanların devlet işleri hakkındaki toplantı ve konuşmaları ile milletvekillerinin halkla sohbet niteliğindeki görüşmeleridir.",
+    "mehaz": "d) Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanların Devlet (…) işleri hakkındaki toplantı ve konuşmaları ile Türkiye Büyük Millet Meclisi üyelerinin halk ile yapacakları sohbet niteliğindeki görüşmeler."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kapalı yer özel toplantısı, şenlik, spor-bilim, devlet konuşması 2911 turnikesini atlar.",
+    "aciklama": "Şenlik, tören, karşılama için 'kanunlara uymak ve kendi kural ve sınırları içinde kalmak' şartı atlanmış; 'ticari' ÇİVİLE'de düşmüş.",
+    "mehaz": "Kanunlara uymak, kendi kural ve sınırları içinde kalmak şartıyla kanun veya gelenek ve göreneklere göre yapılacak toplantı, tören, şenlik, karşılama ve uğurlamalar,"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "devlet konuşması = kapsam dışı",
+    "aciklama": "Etiketin içinde 'devlet' kelimesinden sonra bulanık/leke gibi kalıntı noktalar görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m5_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.5 — SEÇİM ZAMANI PROPAGANDASI: HÜKÜMLERİ SAKLI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Seçim zamanındaki propaganda toplantılarında seçim mevzuatı hükümlerinin saklı olduğunu iki yol ayrımıyla anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m6_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU · M.6 — YERİ KİM BELİRLER · 15 GÜN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Mülki amirin parti, belediye, 3 sendika ve meslek kuruluşu görüşünü alıp yer-güzergâhı belirlediğini, gazete ve internetten duyurulduğunu, değişikliğin 15 gün sonra geçerli olduğunu anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Görüş danışmandan, karar mülki amirden; değişiklik 15 gün sonra geçerli.",
+    "aciklama": "'Görüş danışmandan' ifadesi yanıltıcı: görüşü danışman değil; parti temsilcileri, belediye başkanları, sendikalar ve meslek kuruluşlarından alınır ('danışmak' fiili 'danışman' gibi okunuyor).",
+    "mehaz": "il ve ilçe temsilcileri ile güzergâhın geçeceği ilçe ve il belediye başkanlarının, en çok üyeye sahip üç sendikanın ve kamu kurumu niteliğindeki meslek kuruluşlarının il ve ilçe temsilcilerinin görüşleri alınarak mahallin en büyük mülki amiri tarafından belirlenir"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "parti temsilcisi",
+    "aciklama": "Kanun 'TBMM'de grubu bulunan siyasi partiler' der; görsel her partiyi kapsıyor gibi.",
+    "mehaz": "Türkiye Büyük Millet Meclisinde grubu bulunan siyasi partilerin il ve ilçe temsilcileri"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m7_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.7 — GÜNEŞ DOĞMADAN BAŞLANAMAZ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Toplantı ve yürüyüşe güneş doğmadan başlanamayacağını bariyer metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ilk ışık = başlama anı",
+    "aciklama": "Kanun 'güneş doğmadan' der; 'ilk ışık' şafağı çağrıştırır ve güneşin doğuşundan önce olabilir, hafif yanıltıcı.",
+    "mehaz": "Toplantı ve yürüyüşlere ve bu amaçla toplanmalara güneş doğmadan başlanamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m8_1",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • M.8 — TOPLANTI YERİ UMUMA AÇIK SAYILIR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Toplantı yerinin yalnız toplantı süresince umuma açık yer sayıldığını kapı ve kum saati metaforuyla anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_m9_1",
+  "baslik": "2911 Toplantı ve Gösteri Yürüyüşleri Kanunu • M.9 — DÜZENLEME KURULU: 18 YAŞ, EN AZ 7 KİŞİ.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kurulun en az 7 kişi, 18 yaş, fiil ehliyeti, başkanı kurulun seçmesi, diplomat üye olamaması ve tüzel kişide organ kararı kurallarını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "diplomat üye olamaz",
+    "aciklama": "Mehazda m.9 yok; 18 yaş, fiil ehliyeti, diplomat yasağı, tüzel kişi organ kararı doğrulanamadı. Mehaz dosyası m.27'den sonrası kesik (m.9-10, m.13-21, m.28-34 yok).",
+    "mehaz": "(mehazda yok)"
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_ozet_ozet",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • ÖZET — 2911 TEK ÇERÇEVEDE.",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "2911'in izinsiz ama silahsız hak, yer-güzergâhı amirin belirlemesi, 7 kişilik kurul, güneş sınırı ve yasak yer/1 km kurallarını dört adımda özetliyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SÜRE: GÜNEŞ DOĞUŞU – BATIŞI",
+    "aciklama": "Toplantı ve yürüyüşte yalnız 'güneş doğmadan başlanamaz' kuralı geçerli; güneş batışı sınırı (7. madde 2. fıkra) Anayasa Mahkemesi kararıyla iptal edildi. Batış sınırı yalnız çağrı (m.26) için var; 'süre' kutusu bunu toplantıya da uyguluyor.",
+    "mehaz": "Madde 7 – Toplantı ve yürüyüşlere ve bu amaçla toplanmalara güneş doğmadan başlanamaz. (Değişik ikinci fıkra: 25/7/2018-7145/9 md.) (İptal: Anayasa Mahkemesi’nin 30/6/2022 tarihli ve E.: 2018/137, K.: 2022/86 sayılı Kararı ile.)"
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "YASAK YERLER + 1 KM SINIRI İHTAR & UYUM",
+    "aciklama": "'İhtar' yasak yerler başlığına bağlanmış; ihtar m.24 dağıtma sürecine ait. Üstteki 48 / 15 / 6 rozetleri etiketsiz."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_ozet_ozmaddexayirt",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • AYIRT — MAKAM ZİNCİRİ — MAKAM ZİNCİRİ KARIŞMASIN.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mülki amir, güvenlik amiri ve kolluk amirinin görevlerini üç kademeli yığınla ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "MAKAM ZİNCİRİ — MAKAM ZİNCİRİ KARIŞMASIN.",
+    "aciklama": "Başlıkta 'MAKAM ZİNCİRİ' iki kez tekrar ediyor (dizgi tekrarı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "toplantigosteri/toplantigosteri_ozet_ozmaddexayirtx2",
+  "baslik": "2911 TOPLANTI VE GÖSTERİ YÜRÜYÜŞLERİ KANUNU • AYIRT — SAYILAR — SÜRELER & SAYILAR TEK BAKIŞTA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "48, 7, 6, 15 ve 1 km sayılarını ve güneş sınırını tek bakışta özetliyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "SAYILAR — SÜRELER & SAYILAR TEK BAKIŞTA.",
+    "aciklama": "Başlıkta 'SAYILAR' iki kez tekrar ediyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "48 yabancı, 7 sahada, 6 imza, 15 değişiklik, 1 km Meclis, güneş sınırı.",
+    "aciklama": "ÇİVİLE tam cümle değil, sayı listesi. '6 imza' başkan dışındaki 6 üyeyi söylüyor (başkan + en az 6 üye); '48 yabancı' m.3'teki izin gerçeğini örtüyor.",
+    "mehaz": "Toplantı veya yürüyüşlere ilişkin çağrı veya propoganda amacıyla ... düzenleme kurulu başkanı ile en az altı üyesinin adları, soyadları ve imzalarının bulunması"
+   }
+  ]
+ }
+]

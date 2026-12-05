@@ -1,0 +1,22 @@
+{
+ "gorsel": "trafik/trafik_m118_1",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu • M.118 ⭐ — CEZA PUANI / BELGE GERİ ALMA",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Üç kilitli sürücü belgesi (2 ay, 4 ay, süresiz iptal) ve kasadaki belge ile 100 ceza puanı kademelerini ve ölümlü kazada 1 yıl geri almayı gösterir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Bir yılda 100 puan iki ay dört ay süresiz iptal, ölümlü kazaya asli kusur bir yıl.",
+   "mehaz": "Ayn� y�l i�inde ikinci defa 100 puan� dolduran s�r�c�lerin s�r�c� belgeleri 4 ay s�re ile geri al�narak psiko-teknik de�erlendirmeye ve psikiyatri uzman�n�n muayenesine tabi tutulurlar.",
+   "aciklama": "ÇİVİLE satırı eğitim (2 ay) ve psiko-teknik/psikiyatri muayenesi (4 ay) unsurlarını yazmıyor; bunlar yalnız küçük çizimlerle gösterilmiş. Ayrıca 'ölümlü kazaya asli kusur' ifadesi 'ölümle sonuçlanan kazaya asli kusurlu olarak sebebiyet' demek; kısaltma yanıltıcı değil ama telgraf üslubu."
+  }
+ ]
+}

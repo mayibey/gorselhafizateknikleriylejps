@@ -1,0 +1,13 @@
+{"gorsel": "brtck/brtck_m157_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.157 — DOLANDIRICILIK",
+ "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 9, "genel": 9},
+ "ozet": "Sahte 'altın yatırım planı' ile cüzdanını açtıran mağdur sahnesiyle hile-aldatma-haksız yarar zincirini ve 1-5 yılı anlatıyor; altta dolandırıcılığı yağma (m.148) ve hırsızlıktan (m.141) ayırıyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Hileyle aldatıp haksız yarar sağlamak = dolandırıcılık; 1-5 yıl.",
+   "mehaz": "bir yıldan beş yıla kadar hapis ve beşbin güne kadar adli para cezası verilir.",
+   "aciklama": "Hapisle birlikte adli para cezası da verildiği görselde yok. Mağdurun veya başkasının zararına olması unsuru ('MAĞDUR ZARAR') var, doğru."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "HİLE İLE ALDATIR, MAĞDUR KENDİ ELİYLE VERİR!",
+   "mehaz": "",
+   "aciklama": "Alt şeritteki oklar sağdan sola gidiyor (hırsızlık -> yağma -> dolandırıcılık), sıralama yönü karışık; üç kutunun alt yazıları küçük ama okunur."}
+ ]}

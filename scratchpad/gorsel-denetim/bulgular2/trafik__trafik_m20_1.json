@@ -1,0 +1,30 @@
+{
+ "gorsel": "trafik/trafik_m20_1",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.20 ⭐ — ARAÇ TESCİL SÜRELERİ / NOTER.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Yeni/ithal için 3 aylık, hurda için 1 aylık kum saati ile noterde satış-devir ve notersiz satışın geçersizliği tek sahnede gösterilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Yeni araç üç ay hurda bir ay, satış devir noter olmadan geçersiz.",
+   "mehaz": "sat�n alma veya g�mr�kten �ekme tarihinden itibaren �� ay i�inde tescili i�in; bunlar�n hurda durumuna gelmesi h�linde ise bir ay i�inde tescilin silinmesi i�in ... ba�vurmak",
+   "aciklama": "Sürelerin neye bağlandığı görselde yok: 3 ay satın alma/gümrükten çekme tarihinden başlar ve tescil başvurusu içindir; hurda 1 ay tescilin silinmesi başvurusu içindir. 'hurda bir ay' tek başına anlaşılmaz."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "ELEKTRONİK İLK TESCİL → 3 İŞ GÜNÜ",
+   "mehaz": "22 nci maddenin ikinci f�kras� kapsam�nda yetkilendirilen kamu kurum veya kurulu�lar� ile ger�ek veya �zel hukuk t�zel ki�ilerinin sat���n� yapt��� ve ilk tescili elektronik ortamda ger�ekle�tirilecek ara�lar i�in ... sat�� i�lemi sonras�nda �� i� g�n� i�erisinde tescil i�lemi ger�ekle�tirilir.",
+   "aciklama": "3 iş günü kuralı yalnız yetkilendirilmiş satıcıların sattığı ve elektronik ilk tescil yapılacak araçlar için; etiket genel kural gibi okunuyor, kapsam eksik. Hüküm 2026 (7574) eklemesi olduğundan güncellik doğrulanmadı."
+  }
+ ]
+}

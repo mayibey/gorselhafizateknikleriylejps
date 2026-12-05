@@ -1,0 +1,508 @@
+[
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_ayirt_m9",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · AYIRT – SÜRELER & YETKİLİ MAKAMLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Süre ve makam eşleşmelerini (5-3-30, 3 ay, 3 yıl, 15/5, 10 gün) iki sütunda ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Acil beş üç otuz, erteleme HAGB üç yıl, tutuklama onbeş beş; kararı çocuk hâkimi.",
+    "aciklama": "Son cümlede 'kararı çocuk hâkimi' neye bağlandığı belirsiz; yalnız acil korunma/tedbir kararı çocuk hâkiminindir, tutuklama ve erteleme için doğru değil okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m15_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.15 — SORUŞTURMAYI SAVCI BİZZAT YAPAR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Çocuk bürosu savcısının soruşturmayı bizzat yürüttüğü, devrin olmadığı ve yanında sosyal çalışma görevlisinin bulunduğu anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "çocuğun yanında: sosyal çalışma görevlisi (olabilir)",
+    "aciklama": "Maddede sosyal çalışma görevlisi geçmiyor; ÇİVİLE satırı bunu soruşturmanın parçası gibi sunuyor (mehaz m.15 bu fıkrada sosyal çalışma görevlisini anmıyor, başka maddelerden olabilir).",
+    "mehaz": "Suça sürüklenen çocuk hakkındaki soruşturma çocuk bürosunda görevli Cumhuriyet savcısı tarafından bizzat yapılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m16_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.16 — GÖZALTINDA ÇOCUK BİRİMİNDE / AYRI TUTULUR.",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Gözaltındaki çocuğun çocuk biriminde, birim yoksa yetişkinden ayrı yerde tutulması dört panelde anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m17_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.17 — İŞTİRAK: SORUŞTURMA / KOVUŞTURMA AYRI YÜRÜTÜLÜR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Çocuk ve yetişkinin birlikte suçunda iki ayrı yol ve iki ayrı mahkeme gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "yetişkin: genel mahkeme",
+    "aciklama": "Kanunda 'genel mahkeme' diye bir ifade yok; yetişkin yargılaması ilgili görevli mahkemede (asliye/ağır ceza) yapılır. Madde yalnız soruşturma ve kovuşturmanın ayrı yürütüleceğini söylüyor.",
+    "mehaz": "Çocukların yetişkinlerle birlikte suç işlemesi hâlinde, soruşturma ve kovuşturma ayrı yürütülür."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m18_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.18 — ÇOCUĞA KELEPÇE YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8.5
+  },
+  "ozet": "Çocuğa zincir/kelepçe yasağı ve istisnası tek büyük sahnede anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "kapı sadece zorunlu hâlde aralanır",
+    "aciklama": "İstisna 'kapı aralama' metaforuyla anlatılıyor; kanun kapı değil 'gerekli önlem alınabilir' diyor. Zincir/kelepçenin istisnada takılabileceği izlenimi doğurabilir veya ne yapılacağı anlaşılmaz.",
+    "mehaz": "Ancak; zorunlu hâllerde çocuğun kaçmasını, kendisinin veya başkalarının hayat veya beden bütünlükleri bakımından doğabilecek tehlikeleri önlemek için kolluk tarafından gerekli önlem alınabilir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Çocuğa kelepçe zincir yasak, kapı yalnız kaçma ve can güvenliği için aralanır.",
+    "aciklama": "ÇİVİLE cümlesi 'kapı aralanır' ifadesiyle önlemin kolluk tarafından alınabildiğini söylemiyor; 'kelepçe zincir yasak' virgülsüz iki isim yan yana."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m19_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.19 — KAMU DAVASININ ERTELENMESİ: 3 YIL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 6.5,
+   "genel": 7.5
+  },
+  "ozet": "Çocukta dava ertelemesinin 3 yıl olduğunu ve 15 yaş altında 5 yıl üst sınırı dört panelde anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "erteleme süresi: 3 yıl",
+    "aciklama": "Sağ alt panel sağ üstteki sahnenin kopyası; alttaki etiket kesilmiş ('erteleme süresi: 3 yıl' yarım kalıyor). Dört panelin ikisi aynı bilgiyi tekrarlıyor, 5 yıl kuralı dışında yeni bilgi yok."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "15 yaş altı → üst sınır 5 yıl",
+    "aciklama": "'Üst sınır 5 yıl' neyin üst sınırı olduğunu söylemiyor (CMK 171/2'deki hapis cezasının üst sınırı); ÇİVİLE satırı da aynı belirsizlikte.",
+    "mehaz": "Ceza Muhakemesi Kanununun 171 inci maddesinin ikinci fıkrasında belirtilen hapis cezasının üst sınırı, on beş yaşını doldurmamış çocuklar bakımından beş yıl olarak uygulanır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m20_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.20 — ADLİ KONTROL: ÖNCE TEDBİR, TUTUKLAMA SON ÇARE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Merdiven metaforuyla önce adli kontrol (çevre, yer, kişi), sonuç alınamazsa tutuklama gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "5395 ÇOCUK KORUMA KANUNU · M.20 — ADLİ KONTROL: ÖNCE TEDBİR, TUTUKLAMA SON ÇARE",
+    "aciklama": "Başlık şeridi sağ kenardan taşıyor, son kelime 'ÇARE'nin son harfi kesik."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "CMK 109 + 3",
+    "aciklama": "'CMK 109 + 3' ifadesi açıklanmıyor; '+3' çocuğa özgü üç ek tedbir (çevre, yer, kişi) demek ama etikette anlaşılmıyor.",
+    "mehaz": "Ceza Muhakemesi Kanununun 109 uncu maddesinde sayılanlar ile aşağıdaki tedbirlerden bir ya da birkaçına karar verilebilir:"
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m21_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.21 — TUTUKLAMA YASAĞI: 15 YAŞ / 5 YIL.",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "15 yaşını doldurmamış çocuğa, üst sınırı 5 yılı aşmayan fiilde tutuklama yasağı net veriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m23_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.23 — HAGB: DENETİM SÜRESİ 3 YIL.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Çocukta HAGB denetim süresinin 3 yıl olduğu ve sorunsuz süre sonunda hükmün düştüğü anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "süre sorunsuz dolarsa hüküm düşer",
+    "aciklama": "Mührün üstünde 'AÇIKLANMADI' yazıyor, altta 'GERİ BIRAKILDI'; iki farklı ifade sahneyi biraz karıştırıyor. Madde yalnız 3 yıllık süreyi düzenliyor, 'hüküm düşer' sonucu CMK 231'den geliyor.",
+    "mehaz": "Ancak, bu kişiler açısından denetim süresi üç yıldır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m25_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.25 — MAHKEMELERİN KURULUŞU: TEK HÂKİM / BAŞKAN+2 ÜYE.",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Çocuk mahkemesi tek hâkim ve savcısız; çocuk ağır ceza başkan + 2 üye olarak sağ-sol karşılaştırmayla veriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m26_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.26 — MAHKEMELERİN GÖREVİ",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Terazi metaforuyla asliye/sulh işleri çocuk mahkemesine, ağır ceza işleri çocuk ağır cezaya veriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m30_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.30 — ÇOCUK BÜROSUNUN GÖREVLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Çocuk bürosunun dört görevi (soruşturma, gecikmeksizin tedbir, işbirliği/bildirim, diğer) ve acil durumda başka savcının yetkisi gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Çocuk bürosu soruşturur gecikmeksizin tedbir sağlar, acil hâlde başka savcı da yapar.",
+    "aciklama": "ÇİVİLE satırı işbirliği/bildirim görevini anmıyor; dört görevden yalnız ikisi özetleniyor.",
+    "mehaz": "c) ... ilgili kamu kurum ve kuruluşları ve sivil toplum kuruluşlarıyla işbirliği içinde çalışmak, bu gibi durumları çocukları korumakla görevli kurum ve kuruluşlara bildirmek,"
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m31_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.31 — KOLLUĞUN ÇOCUK BİRİMİ VE BİLDİRİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kolluğun çocuk biriminin veli/vasi, baro ve Kuruma bildirimi ile şüpheli yakına bilgi verilmemesi ve acilde Kuruma teslim anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "haber: veli/vasi · baro · Kurum",
+    "aciklama": "Çocuk resmî kurumda kalıyorsa kurum temsilcisine de bildirim yapılır ve çocuğun bakımını üstlenen kimse de bildirim kapsamındadır; görselde yok.",
+    "mehaz": "Kolluğun çocuk birimi ... durumu, çocuğun veli veya vasisine veya çocuğun bakımını üstlenen kimseye, baroya ve Sosyal Hizmetler ve Çocuk Esirgeme Kurumuna, çocuk resmî bir kurumda kalıyorsa ayrıca kurum temsilcisine bildirir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m37_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.37 — DENETİM GÖREVLİSİ VE 12 YAŞ İSTİSNASI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Denetim kural olarak DS şube müdürlüğünde, 12 yaş altı/korunma/aileye teslimde Kurumda olduğu yol ayrımıyla gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "12 yaş altı / korunma / aileye teslim → Kurum",
+    "aciklama": "Kanun 'suç tarihinde oniki yaşını bitirmemiş suça sürüklenen çocuk' diyor; görsel 'suç tarihinde' ve 'suça sürüklenen' şartını vermiyor, 12 yaş altı tek başına genel kural gibi okunuyor.",
+    "mehaz": "korunma ihtiyacı olan çocuklar veya suç tarihinde oniki yaşını bitirmemiş suça sürüklenen çocuklar ile çocuğun aileye teslimi yönünde karar verilmesi hâlinde, bu çocuklar hakkında denetim görevi gözetim esaslarına göre ... Kurumu tarafından yerine getirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m3_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.3 — TANIMLAR: ÇOCUK / KORUNMA İHTİYACI / SUÇA SÜRÜKLENEN",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "18 yaş çatısı altında korunma ihtiyacı (kalkan) ve suça sürüklenen (terazi) iki kapıyla ayrılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "18 yaşını doldurmamış = çocuk",
+    "aciklama": "'Daha erken yaşta ergin olsa bile' kaydı eksik.",
+    "mehaz": "Çocuk: Daha erken yaşta ergin olsa bile, onsekiz yaşını doldurmamış kişiyi;"
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m41a_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.41/A — ÇOCUK TESLİMİ: GÖREVLİ VE YETKİLİ BİRİM.",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Aile mahkemesi ilamının adli destek ve mağdur hizmetleri müdürlüğünce yürütüldüğü, yedek birim ve yetki gösteriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m41b_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.41/B — ÇOCUK TESLİMİNİN YERİNE GETİRİLMESİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8.5,
+   "genel": 9
+  },
+  "ozet": "Rızayla verilmezse müdürlüğe başvuru, çağrı, teslim emri ve kolluk yardımıyla teslim dört adımda anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Rızayla vermezse müdürlük teslim emri gönderir,",
+    "aciklama": "Teslim emrinden önce müdürlüğün yükümlüyle irtibata geçmesi (2. adımda var) ve emre uymamanın disiplin hapsi ile cezalandırılacağı ÇİVİLE'de yok.",
+    "mehaz": "Emrin gereğinin yerine getirilmemesi hâlinde disiplin hapsiyle cezalandırılacağı."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m41c_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.41/C — KİŞİSEL İLİŞKİ KURULMASININ YERİNE GETİRİLMESİ",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Kişisel ilişkide müdürlük teslim emri ve hak sahibinin 48 saat önce haber vermesi anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m41e_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.41/E-F — ŞİKÂYET-İTİRAZ VE MUHALEFET.",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Müdürlük işlemine 1 hafta şikâyet, 2 hafta itiraz (kesin) ve muhalefette 3 aya kadar / 3-10 gün disiplin hapsi gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "itiraz: 2 hafta → KESİN",
+    "aciklama": "Görselde itirazın hangi mercie yapıldığı belli değil; kanunda itiraz, şikâyeti karara bağlayan mahkeme dosyayı aile mahkemesinin başka dairesine veya asliye hukuk mahkemesine gönderince incelenir. Görseldeki ok yönü doğrulanamadı.",
+    "mehaz": "(3) Şikâyet üzerine verilen karara karşı, tebliğ tarihinden itibaren iki hafta içinde itiraz edilebilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İşleme bir hafta şikâyet iki hafta itiraz, teslime aykırılık üç aya kadar kişisel ilişkide üç-on gün.",
+    "aciklama": "ÇİVİLE satırında cezanın 'disiplin hapsi' olduğu geçmiyor, 'üç aya kadar' neyin süresi olduğu belirsiz kalıyor; bir ay içinde şikâyet şartı da yok.",
+    "mehaz": "bir ay içinde yapılacak şikâyet üzerine, fiil suç teşkil etse dahi, üç aya kadar disiplin hapsi ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m45_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.45 — TEDBİRLERİ HANGİ KURUM YERİNE GETİRİR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 7.5,
+   "genel": 8
+  },
+  "ozet": "Şemsiyenin beş tedbirini yerine getiren kurumlar (MEB, Kurum, yerel yönetim, ÇSGB, Sağlık) ve Adalet Bakanlığı koordinasyonu gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Her tedbirin sahibi ayrı bakanlık, ipini Adalet Bakanlığı koordine eder.",
+    "aciklama": "Tedbirlerin hepsinin sahibi bakanlık değil; bakım tedbiri Kurum, danışmanlık/barınma MEB, Kurum ve yerel yönetimlerce yerine getirilir.",
+    "mehaz": "c) (c) bendinde yazılı bakım tedbiri Sosyal Hizmetler ve Çocuk Esirgeme Kurumu,"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "DANIŞMANLIK + BARINMA",
+    "aciklama": "Şemsiye üstünde sıra (danışmanlık, barınma, eğitim...) ile alttaki adalar arasındaki oklar karışık; eğitim oku kıvrılıp başka yere gidiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m5_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.5 — KORUYUCU VE DESTEKLEYİCİ 5 TEDBİR (ÖNCE AİLE)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8.5,
+   "genel": 8.5
+  },
+  "ozet": "Beş tedbir (danışmanlık, eğitim, bakım, sağlık, barınma) şemsiye altında ve 'önce aile' ilkesiyle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "barınmada kimlik-adres gizli",
+    "aciklama": "Kimlik ve adres talep hâlinde gizli tutulur; 'talep hâlinde' şartı eksik.",
+    "mehaz": "Hakkında ... barınma tedbiri uygulanan kimselerin, talepleri hâlinde kimlikleri ve adresleri gizli tutulur."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "sap eve bağlı = önce aile",
+    "aciklama": "'Sap eve bağlı' ifadesi telgraf üslubunda ve 'sap' kelimesi anlaşılmaz; metafor ayrıca açıklanmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m6_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.6 — KURUMA BAŞVURU: BİLDİRİM ZORUNLU / BAŞVURU",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Merci, kolluk, sağlık, eğitim ve STK'nın bildirim zorunluluğu, ailenin başvuru imkânı ve Kurumun derhâl araştırması anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m7_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.7 — TEDBİR KARARINI KİM ALIR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Tedbir kararını isteyenler ve kararı veren çocuk hâkimi (istem üzerine veya re'sen) ile 18 yaşta sona erme anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "1) isteyen: ana-baba · vasi · Kurum · savcı",
+    "aciklama": "'Bakım ve gözetiminden sorumlu kimse' isteyenler arasında sayılmamış.",
+    "mehaz": "çocuğun anası, babası, vasisi, bakım ve gözetiminden sorumlu kimse, Sosyal Hizmetler ve Çocuk Esirgeme Kurumu ve Cumhuriyet savcısının istemi üzerine veya re'sen çocuk hâkimi tarafından alınabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m8_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.8 — ÜÇER AYLIK İNCELEME",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Tedbir kararının uygulanmasının en geç üç ayda bir, kararı veren hâkim/mahkemece inceletildiği takvim ve büyüteçle gösteriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_m9_1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · M.9 — ACİL KORUNMA KARARI: 5 / 3 / 30",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9.5
+  },
+  "ozet": "Kurumun 5 günde başvurusu, hâkimin 3 günde kararı ve en fazla 30 günlük koruma dört panelde veriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cocukkoruma/cocukkoruma_ozet_ozetx1",
+  "baslik": "5395 ÇOCUK KORUMA KANUNU · ÖZET — 5395 PANORAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kanunun panoraması: 18 yaş çatısı, 5 tedbir şemsiyesi, hâkim mührü, 3 ay inceleme, çocuk birimi, kelepçe yasağı ve 15/5 tutuklama.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "5395 çocuk hâkiminin mührü, beş tedbir şemsiyesi, kolluğun ayrı korumalı eli.",
+    "aciklama": "ÇİVİLE cümlesi tam hüküm vermiyor ('korumalı eli' belirsiz); acil korunma 5/3/30, dava erteleme/HAGB 3 yıl gibi önemli sayılar özette yok, '15/5' neyin sayısı olduğu görselde açıklanmamış."
+   }
+  ]
+ }
+]

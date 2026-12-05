@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_m71_1","baslik":"2918 Karayolları Trafik Kanunu · M.71 — GEÇİŞ ÜSTÜNLÜĞÜ SIRASI","acildi":true,
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":7,"genel":7},
+"ozet":"Geçiş üstünlüğü sırasını üç kule (cankurtaran, itfaiye, zabıta) ve 'sesli + ışıklı şart' paneliyle gösteriyor; sıra 7 bentten yalnız ilk 3'ü ile sınırlı.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Sıra önce cankurtaran sonra itfaiye sonra zabıta, hep sesli ışıklı.","mehaz":"d) Bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar,","aciklama":"Kanunda sıra a) cankurtaran, b) itfaiye/orman yangını, c) zabıta, d) trafik görevlilerinin araçları, e) afet ve acil durum araçları, f) üst makam araçları, g) yönetmelikte belirlenen araçlar şeklindedir. Görsel yalnız 3 sırayı veriyor ve '3 zabıta' son sıra gibi duruyor; sınavda 4. ve sonrası sorulursa yanıltır."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İŞARET VERMİYOR ÜSTÜNLÜĞÜNÜ KULLANAMAZ","mehaz":"Bu hak, halkın can ve mal güvenliğini tehlikeye sokmamak, duyulur ve görünür geçiş üstünlüğü işaretini vermek şartı ile kullanılır.","aciklama":"Şart doğru (sesli + ışıklı) ancak 'can ve mal güvenliğini tehlikeye sokmamak' şartı ve zorunluluk olmadan kullanmanın yasağı/idari para cezası görselde yok."}
+]}

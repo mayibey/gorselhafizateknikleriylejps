@@ -1,0 +1,8 @@
+{"gorsel":"trafik/trafik_ozet_ozet","acildi":true,"baslik":"2918 Karayolları Trafik Kanunu · ÖZET — SAYI & YETKİ PANELİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":4,"genel":6},
+"ozet":"Üç panelde alkol promil sınırları, hız sınırları (90-110-120), 100 puan basamakları ve vali/kaymakam ile cankurtaran-itfaiye-zabıta ilişkisini yalnızca rakam ve etiketle gösteren özet panosu.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"yuksek","kesinlik":"kesin","alinti":"Promil hız puan sayıları ve kim yapar mühürleri tek panoda kilitlenir.","mehaz":"","aciklama":"ÇİVİLE satırı hiçbir hüküm vermiyor ('kim yapar mühürleri' anlamsız); sayıların neye ait olduğu (0,50 hususi otomobil, 0,21 diğer araçlar; hız: şehirlerarası çift yönlü/bölünmüş/otoyol) görselde yazmıyor, yalnız çıplak rakam var."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"CANKURTARAN","mehaz":"","aciklama":"Sağ panoda VALİ / KAYMAKAM başlığı altına cankurtaran, itfaiye, zabıta konmuş ama aralarındaki ilişki (ok) açıklanmıyor; mehazda bu üçlüyü vali/kaymakama bağlayan bir hüküm doğrulanamadı (kanunda 'özel amaçlı taşıt' tanımında itfaiye/Cankurtaran geçiyor)."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"puan 100→2-4 AY→İPTAL","mehaz":"Trafik suçunun işlendiği tarihten geriye doğru bir yıl içinde toplam 100 ceza puanını dolduran sürücülerin sürücü belgeleri 2 ay süre ile geri alınır ve eğitime tabi tutulurlar. ... Bir yıl içinde üç defa 100 ceza puanını dolduran sürücülerin sürücü belgeleri süresiz olarak iptal edilir.","aciklama":"Basamaklar doğru ama 'bir yıl içinde' ve 1./2./3. kez ayrımı yok; İPTAL'in 4 aydan sonra değil üçüncü doldurmada olduğu anlaşılmıyor. Alkol ve hız sayıları kanunla uyumlu."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"cmk/cmk_m234_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.234 — MAĞDUR İLE ŞİKÂYETÇİNİN HAKLARI",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":8,"genel":7},
+"ozet":"Genç bir adam iki pano tutuyor: soruşturmadaki 4 hak ile kovuşturmadaki 4 hak sıralanmış, altta korunmasız mağdura resen vekil atanması ve hakların tutanağa yazılması anlatılıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"SAĞİR-DİLSİZ /","mehaz":"","aciklama":"'SAĞIR' kelimesi noktalı İ ile 'SAĞİR' yazılmış (OCR da aynı bozukluğu veriyor). Ayrıca kanun 'sağır veya dilsiz' der; tire ikisi birden gibi okutuyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"AVUKAT İSTEME","mehaz":"Vekili bulunmaması halinde, cinsel saldırı, çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına karşı işlenen kasten yaralama, işkence veya eziyet suçlarında ve alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlarda, baro tarafından kendisine avukat görevlendirilmesini isteme,","aciklama":"Baro avukatı isteme hakkı her suçta değil, sayılan ağır suçlarda ve vekili yoksa geçerlidir; görsel koşulsuz hak gibi gösteriyor (ÇİVİLE satırı da bunu vermiyor)."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"KANUN YOLUNA BAŞVURMA","mehaz":"Davaya katılmış olma koşuluyla davayı sonuçlandıran kararlara karşı kanun yollarına başvurma.","aciklama":"Kanun yoluna başvuru hakkı 'davaya katılmış olma' koşuluna bağlı; görselde koşul yok."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"Mağdur soruşturmada delil ister, kovuşturmada davaya katılır ve kanun yoluna gider.","mehaz":"","aciklama":"Alt şerit panoların tekrarı; yoğun ve küçük yazı, 'belge örneği' ile 'soruşturma belgelerini inceletme' ve tutanak/belge örneği (kovuşturma) hakları eksik kalıyor."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"cevre/cevre_m20_1","acildi":true,"baslik":"2872 ÇEVRE KANUNU · M.20 — İDARİ PARA CEZASI REJİMİ",
+"puan":{"dogruluk":7,"yazim":8,"ogreticilik":6,"genel":7},
+"ozet":"Hava, atık ve gürültü kirliliğinden gelen küçük makbuzların büyük 'İDARİ PARA CEZASI' makbuzuna bağlandığı, cüzdanı boş adamla 'HAPİS YOK' vurgusu yapılan genel bir m.20 sahnesi.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"HAPİS YOK","mehaz":"Bu maddenin uygulamasında Türk Ceza Kanunu ile diğer kanunların, fiilin suç oluşturması haline ilişkin hükümleri saklıdır.","aciklama":"Madde 20 idari para cezası düzenler, ama aynı fiil suç oluşturuyorsa TCK ve diğer kanunlardaki hapis yaptırımı saklıdır (m.27 de aynı sonucu verir; m.26'da hapis vardır). Mutlak 'hapis yok' ve 'hapis değildir' sınavda yanıltabilir; 'bu madde hapis öngörmez, ama diğer kanunlar saklı' demek gerekir."},
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"her ihlal ayrı makbuz","mehaz":"","aciklama":"Kanun metninde 'her ihlal için ayrı makbuz' diye bir hüküm bulunamadı (mehazda yok); ancak her bent ayrı tutarlar belirliyor. Doğrulanamadı."},
+{"tur":"okunurluk","agirlik":"orta","kesinlik":"kesin","alinti":"CEZASI","mehaz":"","aciklama":"Ortadaki büyük makbuzda 'CEZASI' kelimesinin başındaki C harfi başparmakla kapanmış, kelime 'EZASI' gibi okunuyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Madde yirmi baştan sona idari para cezasıdır, hapis değildir.","mehaz":"Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir.","aciklama":"Hiçbir somut unsur (tutar türü, artırım, kurumlara üç kat, ÖÇKB'de iki kat, Cumhurbaşkanının on kat artırma yetkisi) yok; görsel maddeyi öğretmiyor, yalnız genel bir fikir veriyor."}
+]}

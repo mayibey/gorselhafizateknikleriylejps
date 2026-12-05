@@ -1,0 +1,8 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_m9_1","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.9 — KARAR HANGİ KAPIYA GİDER + DERHÂL",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Postacı, 'KARAR' çantasıyla dört kapıdan (İl Sağlık, ASP, Millî Eğitim, Danışmanlık/Barınma) hangisine hangi tedbir kararının gideceğini ve kararın derhâl uygulandığını gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Bakım → ASP / Eğitim → Millî Eğitim","mehaz":"b) Eğitim tedbiri kararı, ilgisine göre il millî eğitim müdürlüklerine veya Çalışma ve Sosyal Güvenlik Bakanlığı bölge müdürlüklerine,","aciklama":"Eğitim tedbiri kararı yalnız Millî Eğitime değil, ilgisine göre Çalışma ve Sosyal Güvenlik Bakanlığı bölge müdürlüklerine de gider; görsel bu ikinci muhatabı göstermiyor. 'Bakım→ASP / Eğitim→Millî Eğitim' tek satırda sıkışık, okunması zor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Danışmanlık/Barınma → MEB·ASP·Yerel","mehaz":"Danışmanlık ve barınma tedbir kararları, ilgisine göre il millî eğitim müdürlükleri, ... Aile ve Sosyal Politikalar Bakanlığı il veya ilçe müdürlükleri ya da yerel yönetimlere,","aciklama":"Doğru ama 'MEB' kısaltması il millî eğitim müdürlükleri anlamında; mehazda ASP il veya ilçe müdürlüğüdür. Kısaltmalar açıklanmıyor, kısmen okunurluk sorunu."}
+]}

@@ -1,0 +1,38 @@
+{
+ "gorsel": "sozlesmeliyon/sozlesmeliyon_m15_1",
+ "baslik": "SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.15 — SÖZLEŞMENİN FESHİ.",
+ "puan": {
+  "dogruluk": 6,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 7
+ },
+ "ozet": "Sol yarıda adayın ön sözleşmesinin eğitimin 1/3'üne katılmamakla düştüğü, sağ yarıda sözleşmeli personelin tek taraflı fesih yapamadığı ve idarenin sayılı hâllerde feshedebildiği anlatılıyor.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "ÖN SÖZLEŞME DÜŞER",
+   "mehaz": "Sözleşmeli subay veya sözleşmeli astsubay adaylarının ön sözleşmeleri, aşağıdaki nedenlerle süresinin bitiminden önce feshedilebilir:",
+   "aciklama": "Kanun 'düşer' (kendiliğinden sona erer) demiyor, idare 'feshedebilir'. Görsel ve ÇİVİLE satırı (adaylıkta düşer) hükmü kesinleştirip yanlış öğretir."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Askerî eğitimin 1/3'ÜNE katılmaz veya şartları yitirirse",
+   "mehaz": "a) Askerî eğitim esnasında yetkili kurullarca başarısız veya disiplinsiz olduğuna karar verilmek. b) Yetkili sağlık kurullarınca askerî eğitime ve/veya göreve devam edemez kararı verilmiş olmak.",
+   "aciklama": "Ön sözleşme fesih nedenleri 4 tane (eğitimde başarısızlık/disiplinsizlik, sağlık kurulu kararı, şart kaybı, 1/3'e katılmama); görsel yalnız ikisini gösteriyor, ÇİVİLE yalnız 1/3'ü veriyor."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "BAŞARISIZLIK",
+   "mehaz": "a) ... Özel Kuvvetler Komutanlığında verilen eğitimde başarısız olmak.",
+   "aciklama": "Sözleşmeli personelin feshinde başarısızlık yalnız sınıf okulu/Özel Kuvvetler eğitimi başarısızlığı için geçerli; görseldeki genel 'başarısızlık' fazla geniş. Ayrıca mahkûmiyet, disiplin cezası, sağlık izni gibi nedenler listede yok."
+  }
+ ],
+ "acildi": true
+}

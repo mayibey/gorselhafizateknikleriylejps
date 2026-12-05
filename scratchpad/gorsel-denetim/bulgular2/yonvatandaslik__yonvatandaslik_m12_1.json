@@ -1,0 +1,8 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m12_1","acildi":true,
+"baslik":"TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.12 — DOĞUM YERİ ESASI: KAZANMA / RET.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Terazi metaforuyla m.12: şart varsa doğumdan itibaren kazanma ve bir sonraki haneye tescil, şart yoksa Bakanlık reddi; köşede bulunmuş çocuk notu var.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Şart varsa doğumdan itibaren kazanır bir sonraki haneye, yoksa ret.","mehaz":"yerleşim yerinin bulunduğu idari birimin son hanesinden bir sonraki haneye tescil edilir.","aciklama":"ÇİVİLE satırı 'yerleşim yerinin idari biriminin son hanesinden' unsurunu ve 'Bakanlıkça inceleme' unsurunu vermiyor; ayrıca cümle telgraf gibi ('kazanır bir sonraki haneye')."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"BULUNMUŞ ÇOCUK → NHKY m.32","mehaz":"","aciklama":"Mehaz dosyasında m.12(3) 'Nüfus Hizmetleri Kanununun Uygulanmasın...' diye kesik; NHKY maddesi numarası (m.32) doğrulanamadı. Ayrıca Madde 11 şartlarının üç maddelik listesi mehazda yok (kesik dosya), doğrulanamadı."}
+]}

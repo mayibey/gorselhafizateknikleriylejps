@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_5",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — Tekrar / Belge İptali — TEKRAR VE BELGE İPTALİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Dört panelle tekrarda idarî para cezasının iki katına çıktığını, beş yıl içinde üçüncü ihlalde belgenin iptal edildiğini ve belge iptalinden sonra iki yıl yeni belge alınamadığını (başka isimle açma dahil) gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Tekrarda ceza iki katı; beş yılda üçüncü ihlal belgeyi iptal eder.",
+   "mehaz": "(a), (b), (d), (e), (f), (j), (k), (1), (m), (n), (o), (p), (r) ve (s) bentlerinde sayılan fiillerin, ilk fiilin işlenmesinden sonraki beş yıl içinde üçüncü defa işlenmesi halinde ise belgelerin iptaline karar verilir.",
+   "aciklama": "Hüküm doğru, ama belge iptali yalnız sayılan bentler için geçerli; (c) bendinde (izinsiz ambalaj/girdi değişikliği) tekrarda belge değil ürünün bir yıla kadar piyasaya arzı durdurulur. Çivi satırında 2 yıllık yeni belge yasağı da yok, yalnız panelde var."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "2 YIL yeni belge yok",
+   "mehaz": "Satış belgesi iptal edilen satıcılar, satış belgesi iptaline konu işyerinde aynı işletme adı altında faaliyette bulunan üçüncü kişiler ile ... bu işletme üzerine kayıtlı görünen üçüncü kişiler adına iki yıl süreyle yeni belge başvurusunda bulunulamaz.",
+   "aciklama": "İki yıl yasağı 'satış belgesi' iptali için ve işyerindeki üçüncü kişileri de kapsar; görsel genel 'belge' diyor, kapsamı (satış belgesi, üçüncü kişiler) belirtmiyor."
+  }
+ ]
+}

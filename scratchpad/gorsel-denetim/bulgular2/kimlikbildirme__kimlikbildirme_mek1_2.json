@@ -1,0 +1,38 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_mek1_2",
+ "baslik": "1774 KİMLİK BİLDİRME KANUNU · EK M.1— TERMİNAL CEZASI VE TEKRAR",
+ "puan": {
+  "dogruluk": 7.5,
+  "yazim": 6,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Terminale bağlanmama en ağır, anlık göndermeme/gerçeğe aykırı kayıt daha hafif para cezasıdır; takvim yılında tekrarda ceza iki kat, dördüncüde ruhsat iptal edilir, cezayı mülki amir verir.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "TEKRƎƎDA",
+   "mehaz": "",
+   "aciklama": "Sağ alt etiketteki 'TEKRARDA' sözcüğü bozuk üretilmiş (R/A harfleri bozulmuş, OCR 'TEK22EDA' okuyor). Not: alıntı bozuk harfleri yaklaşık gösterir."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "RUHSAT 2 KAT",
+   "mehaz": "Bu maddede sayılan fiillerin işlendiği takvim yılı içinde tekrarı halinde en son kesilen para cezasının iki katı uygulanır, ayrıca sayılan fiillerin işlendiği takvim yılı içinde dördüncü defa işlenmesi halinde işletme ruhsatları iptal edilir.",
+   "aciklama": "Etiket ruhsatın 2 kat olacağını söylüyor; kanunda iki kat olan para cezasıdır, ruhsat dördüncü ihlalde iptal edilir. Yanlış öğretir."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "TEKRAR İHLAL: CEZA İKİYE KATLANIR",
+   "mehaz": "Bu maddede sayılan fiillerin işlendiği takvim yılı içinde tekrarı halinde en son kesilen para cezasının iki katı uygulanır",
+   "aciklama": "'Aynı takvim yılı içinde' şartı yalnız 4. panelde ('AYNI YIL 4. DEFA') var; ikiye katlama için de aynı yıl şartı ve 'en son kesilen ceza' belirtilmemiş."
+  }
+ ],
+ "acildi": true
+}

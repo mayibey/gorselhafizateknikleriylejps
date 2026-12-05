@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m67_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.67 — DENETİM MERCİLERİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Sol sütunda Bakan adına dış denetimi (Mülkiye Teftiş, il ve ilçede vali/kaymakam), sağ sütunda Genel Komutanın kendi birimlerini Teftiş Kurulu ve İç Denetim ile denetlemesini gösterir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"JANDARMA GENEL KOMUTANI KENDİ BİRİMİNİ DENETLER","mehaz":"Jandarma birimleri sıralı amirler tarafından da denetlenir.","aciklama":"Sıralı amirlerin denetimi görselde yok; ayrıca Bakanın denetimi ile Mülkiye Teftiş Kurulu'nun 'veya' ilişkisi zincir oku ile art arda denetim gibi gösterilmiş (Bakan → Mülkiye Teftiş → Vali → Kaymakam)."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"JANDARMA TEŞKİLATININ EN ÜST AMİRİ","mehaz":"","aciklama":"Bu nitelendirme madde metninde yok; mehazda doğrulanamadı."}
+]}

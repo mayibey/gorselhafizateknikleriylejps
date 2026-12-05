@@ -1,0 +1,552 @@
+[
+ {
+  "gorsel": "kabahatler/kabahatler_m2_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.2 (1/1) — KABAHAT / SUÇ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kabahat idari yaptırımla, suç hapisle karşılaştırılıyor; sarı/kırmızı kart metaforu.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Suç kırmızı kart, kabahat sarı kart.",
+    "mehaz": "Kabahat deyiminden; kanunun, karşılığında idarî yaptırım uygulanmasını öngördüğü haksızlık anlaşılır.",
+    "aciklama": "ÇİVİLE satırı metafor veriyor ama kabahatin tanımını (kanunun idari yaptırım öngördüğü haksızlık) cümlede vermiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m3_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.3 (1/1) — GENEL KANUN NİTELİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "5326'nın genel hükümlerinin idari para cezası/mülkiyetin kamuya geçirilmesi gerektiren tüm fiillere uygulandığı anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Genel hükümler tüm idari para ve mülkiyet fiillerine uygulanır.",
+    "mehaz": "a) İdarî yaptırım kararlarına karşı kanun yoluna ilişkin hükümleri, diğer kanunlarda aksine hüküm bulunmaması halinde,",
+    "aciklama": "ÇİVİLE satırı kanun yolu hükümlerinin 'aksine hüküm yoksa' şartını vermiyor; görselde bu şart küçük etikette var."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m4_2",
+  "baslik": "5326 KABAHATLER KANUNU • M.4 (1/1) — KANUNÎLİK: TÜR/SÜRE/MİKTAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yaptırımın tür, süre, miktarının ancak kanunla belirlenebileceği kasa/anahtar metaforuyla gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "fiil tanımı: yönetmelik dolabilir",
+    "mehaz": "Hangi fiillerin kabahat oluşturduğu, kanunda açıkça tanımlanabileceği gibi; kanunun kapsam ve koşulları bakımından belirlediği çerçeve hükmün içeriği, idarenin genel ve düzenleyici işlemleriyle de doldurulabilir.",
+    "aciklama": "'Yönetmelik dolabilir' ifadesi, kanunun çerçeveyi önceden belirlemesi şartını vermiyor; serbestçe fiil tanımlanabilir gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m5_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.5 (1/1) — ZAMAN: DAVRANIŞ ANI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kabahatin davranış anında işlenmiş sayıldığı, netice anının dikkate alınmadığı ve infazda derhal uygulama kuralı anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m7_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.7 (1/1) — İHMALİ DAVRANIŞ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İhmalle kabahat için önce hukuki yükümlülük gerektiği baraj kapağı sahnesiyle anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m8_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.8 (1/1) — TEMSİLCİ / İŞ SAHİBİ SORUMLULUĞU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çalışanın işlediği kabahatten iş sahibi ve tüzel kişinin de sorumlu olabileceği, dayanak işlem geçersiz olsa bile sürdüğü dört panelle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SORUMLULUK ZİNCİRİ: FAİL → İŞ SAHİBİ → TÜZEL KİŞİ (DE)",
+    "mehaz": "Gerçek kişiye ait bir işte çalışan kişinin bu faaliyeti çerçevesinde işlemiş bulunduğu kabahatten dolayı, iş sahibi kişi hakkında da idarî yaptırım uygulanabilir.",
+    "aciklama": "Kanunda tüzel kişi (organ/temsilci) ile gerçek kişi iş sahibi ayrı yollardır; görsel tek zincirde sıraladığı için iş sahibi ile tüzel kişi art arda sorumluymuş gibi okunur."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m9_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.9 (1/1) — KAST VEYA TAKSİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Açık hüküm yoksa kabahatin hem kastla hem taksirle işlenebildiği iki kapı metaforuyla gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Açık hüküm yoksa hem kasten hem taksirle işlenir.",
+    "mehaz": "Kabahatler, kanunda açıkça hüküm bulunmayan hallerde, hem kasten hem de taksirle işlenebilir.",
+    "aciklama": "Kanun 'işlenebilir' diyor; ÇİVİLE 'işlenir' diyerek kesinlik katıyor. Küçük sözcük farkı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m27_2",
+  "baslik": "5326 KABAHATLER KANUNU • M.27 (2/3) — MÜCBİR SEBEP 7 GÜN",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mücbir sebeple süre kaçırılırsa engel kalkınca 7 gün içinde sulh ceza mahkemesine başvurulabileceği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "MÜCBİR SEBEP SÜREYİ DURDURUR.",
+    "mehaz": "Mücbir sebebin varlığı dolayısıyla bu sürenin geçirilmiş olması halinde bu sebebin ortadan kalktığı tarihten itibaren en geç yedi gün içinde karara karşı başvuruda bulunulabilir. Bu başvuru, kararın kesinleşmesini engellemez; ancak, mahkeme yerine getirmeyi durdurabilir.",
+    "aciklama": "Kanun süreyi durdurmaz; süre geçmişse engel kalkınca 7 günlük ek başvuru hakkı verir ve başvuru kesinleşmeyi engellemez. 'Süreyi durdurur' ve 'engel varken süre işlemez' ifadeleri yanlış mekanizmayı öğretir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m27_3",
+  "baslik": "5326 KABAHATLER KANUNU • M.27 (3/3) — SULH CEZA + 2 NÜSHA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Başvurunun sulh ceza mahkemesine iki nüsha dilekçeyle bizzat, kanuni temsilci veya avukat eliyle yapıldığı anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m28_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.28 (1/3) — RET SEBEPLERİ",
+  "puan": {
+   "dogruluk": 4,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 5
+  },
+  "ozet": "Ön incelemede üç hâlin ret, aksi hâlin usulden kabul olduğu anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "RET: YETKİSİZLİK",
+    "mehaz": "a) Yetkili olmadığının anlaşılması halinde dosyanın yetkili sulh ceza mahkemesine gönderilmesine,",
+    "aciklama": "Yetkisizlikte başvuru reddedilmez, dosya yetkili mahkemeye gönderilir. Görsel 'RET: YETKİSİZLİK' diyor, 'KURAL: BU ÜÇ HALDEN BİRİ VARSA BAŞVURU REDDEDİLİR' ve ÇİVİLE 'yetki yok ... başvuru reddedilir' diyor; ret yalnız süre, incelenemez karar ve hak yokluğunda."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m28_3",
+  "baslik": "5326 KABAHATLER KANUNU • M.28 (2/3) — KURUM 15 GÜN CEVAP",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Usulden kabul edilen başvurunun kuruma tebliği ve kurumun en geç 15 gün içinde mahkemeye cevap vermesi anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m28_10",
+  "baslik": "5326 KABAHATLER KANUNU • M.28 (3/3) — 15.000 TL KESİN",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "15.000 TL dahil idari para cezalarında mahkeme kararının kesin, itiraz yolunun kapalı olduğu anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m29_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.29 (1/1) — İTİRAZ 2 HAFTA CMK",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Mahkemenin son kararına CMK'ya göre tebliğden itibaren iki hafta içinde itiraz edildiği ve dosya üzerinden incelendiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "ÜST MERCİ (İSTİNAF MAHKEMESİ)",
+    "mehaz": "Mahkemenin verdiği son karara karşı, Ceza Muhakemesi Kanununa göre itiraz edilebilir. Bu itiraz, kararın tebliği tarihten itibaren en geç iki hafta içinde yapılır.",
+    "aciklama": "Mehazda itiraz mercii olarak istinaf mahkemesi geçmiyor; merci CMK'ya bırakılmış. İstinaf diye yazmak yanlış merci öğretebilir (doğrulanamadı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m30_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.30 (1/1) — VAZGEÇME / KABUL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Başvuranın karar verilinceye kadar vazgeçebildiği, kurumun da başvuruyu kabul edip kararı geri alabildiği anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m32_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.32 (1/1) — EMRE AYKIRI DAVRANIŞ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hukuka uygun emre uymamanın idari para cezası gerektirdiği ve cezayı emri veren makamın verdiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Cezayı emri veren makam keser; genelde mülki amirdir.",
+    "mehaz": "Bu cezaya emri veren makam tarafından karar verilir.",
+    "aciklama": "'Genelde mülki amirdir' kanunda yok (mehazda yok). Ayrıca 'adlî işlemler nedeniyle' emir hâli görselde geçmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m33_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.33 (1/1) — DİLENCİLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dilenciliğe para cezası, gelire elkoyma ve mülkiyetin kamuya geçirilmesi; yetkililer kolluk/zabıta ve mülki amir/encümen.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m34_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.34 (1/1) — KUMAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kumara para cezası ve elkoyma kolluk, mülkiyetin kamuya geçirilmesi yalnız mülki amir tarafından.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m35_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.35 (1/1) — SARHOŞLUK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Huzur bozan sarhoşa kolluk para cezası verir ve etki geçene kadar kontrol altında tutar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m36_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.36 (1/1) — GÜRÜLTÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Gürültüde kişiye düşük, ticari işletmeye çok yüksek ceza; yetkili kolluk veya zabıta.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m37_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.37 (1/1) — RAHATSIZ ETME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Satış için başkasını rahatsız etmek kabahattir; kolluk veya zabıta ceza verir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m38_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.38 (1/1) — İŞGAL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzinsiz kaldırım/meydan işgali ve inşaat malzemesi yığmada zabıtanın para cezası verdiği anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m39_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.39 (1/1) — TÜTÜN TÜKETİMİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Kamu binası ve toplu taşıma aracında tütün tüketiminin yasak olduğu, yetkilinin yerine göre değiştiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Toplu taşıma aracında cezayı kolluk keser.",
+    "mehaz": "Kabahatin özel hukuk kişileri tarafından işletilen toplu taşıma araçlarında işlenmesi halinde bu ceza ilk başvurulan kolluk birim yetkilileri tarafından verilir. Kamuya ait toplu taşıma araçlarında işlenmesi halinde idarî para cezası verme yetkisi bakımından birinci fıkra hükmü uygulanır.",
+    "aciklama": "Kolluk yetkisi yalnız özel hukuk kişilerinin işlettiği toplu taşımada; kamuya ait araçta birinci fıkra (idari birim amirinin yetkili kıldığı görevli) uygulanır. Görsel tek cümleyle genelliyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kapalı kamu alanında veya toplu taşımada sigaraya 1.764 lira.",
+    "mehaz": "Bu fıkra hükmü, tütün mamulü tüketilmesine tahsis edilen alanlarda uygulanmaz.",
+    "aciklama": "Tütün tüketimine ayrılmış alan istisnası ve 4207 sayılı kanun göndermesi (mehazda yok) görselde/ÇİVİLE'de eksik veya doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m40_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.40 (1/1) — KİMLİĞİ BİLDİRMEME",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Kimliğini bildirmeyen veya yanlış beyan eden kişiye para cezası, belirlenemezse savcıya haber ve gözaltı anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "YETKİLİ: ZABITA",
+    "mehaz": "Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınan veya gerçeğe aykırı beyanda bulunan kişiye, bu görevli tarafından elli Türk Lirası idarî para cezası verilir.",
+    "aciklama": "Kanun ceza yetkisini zabıtaya değil, kimliği soran kamu görevlisine veriyor; zabıta tek yetkili gibi gösteriliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m41_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.41 (1/1) — ÇEVREYİ KİRLETME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Evsel atığı toplama yerleri dışına atana belediye sınırı içinde zabıta, dışında kolluk ceza verir; derhal temizlenirse ceza verilmeyebilir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Çöpü yere atana 564 lira, içeride zabıta dışarıda kolluk keser.",
+    "mehaz": "Evsel atık ve artıkları, bunların toplanmasına veya depolanmasına özgü yerler dışına atan kişiye, yirmi Türk Lirası idarî para cezası verilir.",
+    "aciklama": "ÇİVİLE 'yere atana' diyor; kanun 'toplama/depolama yerleri dışına atan' diyor. Ayrıca 564 TL (20 TL taban) diğer 50 TL tabanlı kartlardaki katsayıyla uyuşmuyor, doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m42_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.42 (1/1) — AFİŞ ASMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İzinsiz afiş/ilan asmanın kabahat olduğu, aynı afişin tek fiil sayıldığı ve kolluk/zabıtanın ceza verdiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İzinsiz afişe 3.705 ila 115.021 lira, aynı afiş tek fiil.",
+    "mehaz": "Birinci fıkra hükmü, yetkili makamlardan alınan açık ve yazılı izne dayalı olarak asılan afiş ve ilânlar açısından uygulanmaz.",
+    "aciklama": "İzinli afiş istisnası ve süre dolunca toplatma yükümlülüğü görselde yok; 'izinsiz' kelimesiyle dolaylı veriliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_m43_1",
+  "baslik": "5326 KABAHATLER KANUNU • M.43 (1/1) — SİLAH TAŞIMA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Ruhsatsız, yasak olmayan silahı görünür taşımanın kabahat olduğu, kolluğun ceza verdiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "SİLAHINI GİZLİ TAŞIMAN YASAK DEĞİLDİR.",
+    "mehaz": "Yetkili makamlardan ruhsat almaksızın kanuna göre yasak olmayan silahları park, meydan, cadde veya sokaklarda görünür bir şekilde taşıyan kişiye, kolluk tarafından elli Türk Lirası idarî para cezası verilir.",
+    "aciklama": "Madde yalnız görünür taşımayı kabahat sayar; ruhsatsız gizli taşımanın serbest olduğu mehazda yazmaz, başka kanun (6136) kapsamında yaptırım olabilir. 'Yasak değildir' ifadesi yanıltıcıdır."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "6136 SAYILI KANUNDA YASAKLANMAYAN SİLAH",
+    "mehaz": "kanuna göre yasak olmayan silahları",
+    "aciklama": "Madde metninde kanun numarası geçmiyor (mehazda yok); gönderme doğru olabilir ama doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_ozet_42ax1",
+  "baslik": "5326 KABAHATLER KANUNU • M.42/A (1/1) — ASILSIZ ÇAĞRI / İHBAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "112'yi meşgul etmeye ve asılsız ihbara il valisinin ceza verdiği, bir yıl içinde tekrarda cezanın iki katı uygulandığı anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_ozet_43ax1",
+  "baslik": "5326 KABAHATLER KANUNU • M.43/A (1/1) — TÜZEL KİŞİ SORUMLULUĞU",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Organ/temsilcinin şirket yararına işlediği suçlarda tüzel kişiye mahkemenin ceza verdiği, alt sınırın menfaatin iki katı olduğu anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ORGAN / TEMSİLCİNİN İŞLEDİĞİ BELİRLİ AĞIR SUÇLAR ŞİRKET YARARINA İŞLENİRSE...",
+    "mehaz": "tüzel kişinin yararına olarak işlenmesi halinde, ayrıca bu tüzel kişiye onbin Türk Lirasından elli milyon Türk Lirasına kadar idarî para cezası verilir. Ancak idari para cezası, işleme veya eyleme konu menfaatin iki katından az olamaz.",
+    "aciklama": "Kanun belirli suçları sayar (dolandırıcılık, uyuşturucu ticareti, ihaleye fesat, rüşvet, aklama, zimmet, kaçakçılık, terörizmin finansmanı); 'ağır suçlar' genel ifadesi kapsamı yanlış belirtir. ÇİVİLE satırı da tutar/alt sınır vermiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_ozet_43bx1",
+  "baslik": "5326 KABAHATLER KANUNU • M.43/B (1/1) — SAHTE PARA BİLDİRİMİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "Sahte para tespit edildiğinde bildirim yükümlülüğünü yerine getirmeyen bankalara ve finansal kuruluşlara savcının para cezası verdiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Sahte para tespit edildiğinde derhal kolluğa bildirir.",
+    "mehaz": "5237 sayılı Kanunun 278 inci maddesinde düzenlenen bildirim yükümlülüğü yerine getirilmediği takdirde, bu maddede sayılan tüzel kişilere Cumhuriyet savcısı tarafından bin Türk Lirasından beşbin Türk Lirasına kad",
+    "aciklama": "Maddede bildirimin kime yapılacağı ('kolluk') ve 'sahte para nedir' tanımı yok (mehazda yok); doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_ozet_ozetxtutar",
+  "baslik": "5326 KABAHATLER KANUNU • ÖZET — SIRA — CEZA AĞIRLIK SIRASI",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Çöp, standart kabahatler, emre aykırılık, kumar, asılsız ihbar ve tüzel kişi cezaları hafiften ağıra merdivenle sıralanıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "HER YIL AYNI SIRA, TUTARLAR DEĞİŞİR.",
+    "mehaz": "il valileri tarafından binbeşyüz Türk Lirası idari para cezası verilir.",
+    "aciklama": "Bu sıra kanunda yer almıyor (mehazda yok). 112'yi meşgul etme (1.882 TL) kumardan (11.604 TL) düşük, asılsız ihbar (18.823 TL) yüksek; tek basamakta gösterilmesi ve 'her yıl aynı sıra' iddiası doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kabahatler/kabahatler_ozet_ozetxyetki",
+  "baslik": "5326 KABAHATLER KANUNU • ÖZET — YETKİ — YETKİLİ MAKAM (KİM NE KESER)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Kolluk, zabıta, mülki amir, vali, mahkeme ve savcının hangi cezayı verdiği simgelerle gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Kim ne keser: kolluk, zabıta, mülki amir, vali, mahkeme, savcı.",
+    "mehaz": "Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk görevlileri, mülkiyetin kamuya geçirilmesine mülkî amir karar verir.",
+    "aciklama": "Mülki amir zar (kumar) simgesiyle gösteriliyor; kumarda para cezasını kolluk, yalnız mülkiyetin kamuya geçirilmesini mülki amir verir. Görselde hangi makamın hangi maddede yetkili olduğu yazılı değil; emri veren makam, belediye encümeni ve kamu görevlisi (m.32, 33, 40) yok."
+   }
+  ]
+ }
+]

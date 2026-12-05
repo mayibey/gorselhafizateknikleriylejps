@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m8_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.8-9-16 — BAĞLANTILI SUÇLAR VE BİRLEŞTİRME","acildi":true,
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":6,"genel":7},
+"ozet":"İki dosyayı zincirleyen tek sahnede bağlantı türleri (tek kişi çok suç, tek suç çok sanık, kayırma/delil karartma) ve 'yüksek görevli mahkeme' gösteriliyor; birleştirmenin koşulu ve m.16 yetki kuralı anlatılmıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Bağlantılı davalar birleşince yüksek görevli mahkemede görülür.","mehaz":"Bağlantılı suçlardan her biri değişik mahkemelerin görevine giriyorsa, bunlar hakkında birleştirilmek suretiyle yüksek görevli mahkemede dava açılabilir.","aciklama":"Yüksek görevli mahkemede birleştirme, suçlar farklı mahkemelerin görevine giriyorsa ve 'açılabilir' (takdir) biçimindedir; ÇİVİLE koşulsuz ve zorunlu gibi anlatıyor. Ayrıca bağlantı sayılan hâller ÇİVİLE satırında yok."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"kayırma / delil karartma","mehaz":"Bağlantılı ceza davalarının değişik mahkemelerde bakılmasına başlanmış olursa, ... bu davaların hepsi veya bir kısmı bu mahkemelerin birinde birleştirilebilir.","aciklama":"Başlıkta geçen m.16 (bağlantılı suçlarda yetki: yetkili mahkemelerden birinde birleştirme, uyuşmazlıkta ortak yüksek görevli mahkeme kararı) görselde hiç yok; kırmızı halka yalnız m.8(2)'yi gösteriyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"BAĞLANTI","aciklama":"Sahne soyut (zincir, kapı); görev ile yetki karışık, sınav sorusunu çözdürecek ayrım (görev/yetki, ayırma da mümkün) görünmüyor. Etiket sayısı az, öğretme gücü sınırlı."}
+]}

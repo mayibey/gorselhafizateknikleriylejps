@@ -1,0 +1,30 @@
+{
+ "gorsel": "tebligat/tebligat_m21_1",
+ "baslik": "7201 TEBLİGAT KANUNU · M.21 — TEBLİĞ İMKÂNSIZLIĞI / TEBELLÜĞDEN İMTİNA.",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Dört karede muhatap yok ya da almıyorum der; evrak muhtar/zabıtaya imzayla teslim edilir, ihbarname kapıya yapıştırılır ve yapıştırma tarihi tebliğ tarihi sayılır; MERNİS adresi notu ek fıkrayı özetler.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "haber verildi",
+   "mehaz": "adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir.",
+   "aciklama": "Komşu/yönetici/kapıcıya haber verme yalnızca 'haber verildi' balonuyla ima ediliyor; kimin kime haber verdiği ve 'mümkün oldukça' kaydı etikette yok."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "evrak muhtar-zabıtaya (imzayla)",
+   "mehaz": "o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi",
+   "aciklama": "İhbarnamenin tesellüm edenin adresini içermesi gerektiği görselde yok; ayrıca kanun 'muhtar veya ihtiyar heyeti azası' diyor, tabelada 'MUHTAR İHTİYAR HEYETİ' yazıyor (üye sözcüğü eksik)."
+  }
+ ],
+ "acildi": true
+}

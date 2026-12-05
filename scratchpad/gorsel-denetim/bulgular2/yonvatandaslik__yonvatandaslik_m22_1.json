@@ -1,0 +1,9 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m22_1","acildi":true,
+"baslik":"Türk Vatandaşlığı Yönetmeliği · M.22 — YENİDEN KAZANMA ŞARTLARI.",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":6,"genel":7},
+"ozet":"İki turnike metaforuyla yeniden kazanma: kanun m.13/43 için ikamet aranmaz, m.14 için 3 yıl ikamet; ikisinde de millî güvenlik engeli olmamalı.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"14 → 3 YIL ikamet","mehaz":"","aciklama":"Mehaz dosyasında Yönetmelik m.22 yok (dosya yalnız m.3,5,10,12 içeriyor); 3 yıl ikamet ve 13/14/43/29/34 atıfları doğrulanamadı."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"On üç kırk üç ikametsiz, on dört üç yıl, milli güvenlik engeli yok.","mehaz":"","aciklama":"ÇİVİLE satırı madde numaralarını rakam sözcüğü olarak art arda sıralıyor ('On üç kırk üç', 'on dört üç yıl'); okuyan için anlaşılmaz, tam cümle değil. Ayrıca 'ikametsiz' ile 'ikamet aranmaz' ifadeleri ve atıf yapılan kanunun (5901) adı görselde geçmiyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"Türk Vatandaşlığı Yönetmeliği · M.22 — YENİDEN KAZANMA ŞARTLARI.","mehaz":"","aciklama":"Başlık karışık büyük/küçük harf, öteki kartlarda tamamı büyük harf; ayrıca resmî adı 'Türk Vatandaşlığı Kanununun Uygulanmasına İlişkin Yönetmelik' yerine kısaltılmış."}
+]}

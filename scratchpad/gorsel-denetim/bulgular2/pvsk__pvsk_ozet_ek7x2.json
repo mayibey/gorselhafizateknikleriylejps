@@ -1,0 +1,7 @@
+{"gorsel":"pvsk/pvsk_ozet_ek7x2","acildi":true,"baslik":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • EK M.7 — SÜRE VE ONAY ZİNCİRİ (24S / 48S / 3 AY / 10 GÜN)",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Dört kum saatiyle Ek m.7 dinleme zincirini (24 saatte hâkime sunma, 48 saatte karar, 3 ay + en çok 3 uzatma, 10 günde imha ve tutanak) sıralıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"24 saatte hâkime, 48 saatte karar, en çok 3 ay, bitince 10 günde imha.","mehaz":"Gecikmesinde sakınca bulunan hallerde verilen yazılı emir, yirmidört saat içinde yetkili ve görevli hâkimin onayına sunulur. Hâkim, kararını en geç kırk sekiz saat içinde verir.","aciklama":"24 saat süresi yalnız 'gecikmesinde sakınca bulunan hallerde' verilen yazılı emir için geçerli; görselde bu koşul yok, 24 saat her dinlemeye uygulanıyormuş gibi okunabilir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"+ en çok 3 uzatma","mehaz":"Ancak, terör örgütünün faaliyeti çerçevesinde devam eden tehlikelere ilişkin olarak gerekli görülmesi halinde, hâkim üç aydan fazla olmamak üzere sürenin müteaddit defalar uzatılmasına karar verebilir.","aciklama":"Her uzatmanın en çok 3 ay olduğu ve terör istisnasında uzatma sayısının sınırsız olduğu belirtilmiyor; 'en çok 3 uzatma' tek başına istisnayı gizliyor."}
+]}

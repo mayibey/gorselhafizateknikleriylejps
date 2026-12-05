@@ -1,0 +1,30 @@
+{
+ "gorsel": "brtck/brtck_m220_1",
+ "acildi": true,
+ "baslik": "5237 TÜRK CEZA KANUNU · M.220 — SUÇ İŞLEMEK İÇİN ÖRGÜT KURMA",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Dört panelde en az 3 kişi şartı, kuran/yöneten 5-10 yıl, üye 2-5 yıl, silahlıysa yarı artırım ve propaganda 1-3 yıl hükümleri doğru ve okunaklı veriliyor; faaliyet çerçevesindeki suçların ayrıca cezalandırılması ve elverişlilik şartı yok.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Suç örgütü en az 3 kişi; kuran/yöneten 5-10 yıl, üye 2-5 yıl, silahlıysa +½.",
+   "mehaz": "Örgütün faaliyeti çerçevesinde suç işlenmesi halinde, ayrıca bu suçlardan dolayı da cezaya hükmolunur.",
+   "aciklama": "ÇİVİLE satırı 4. fıkrayı (örgüt faaliyetinde işlenen suçlar için ayrıca ceza) ve örgütün 'amaç suçları işlemeye elverişli' olması şartını içermiyor; sınavda sık sorulan unsurlar."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "ÖRGÜTÜN ŞİDDET YÖNTEMLERİNİN PROPAGANDASI 1–3 YIL, BASIN-YAYINLA +½.",
+   "mehaz": "Örgütün cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da bu yöntemlere başvurmayı teşvik edecek şekilde propagandasını yapan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.",
+   "aciklama": "Kanun 'cebir, şiddet veya tehdit' diyor; görsel yalnız 'şiddet' diyor. Hüküm ve süre doğru, küçük daralma."
+  }
+ ]
+}

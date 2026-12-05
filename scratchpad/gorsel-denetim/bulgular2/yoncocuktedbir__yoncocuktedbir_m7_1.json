@@ -1,0 +1,22 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m7_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.7 — ACİL KORUNMA SÜRELERİ 5-3-30",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 10,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Üç dişli (5, 3, 30) ve camekân altındaki çocukla acil korumada hâkime başvuru, hâkim kararı ve azami süreyi gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "5 GÜN: hâkime başvuru",
+   "mehaz": "Acil korunma kararının alınması için Kurum tarafından çocuğun Kuruma geldiği tarihten itibaren en geç beş gün içinde çocuk hâkimine müracaat edilir.",
+   "aciklama": "Rakamlar doğru. Eksik: beş günün başlangıcı (çocuğun Kuruma geldiği tarih) ve başvuranın Kurum olduğu belirtilmemiş; 3 günün hâkim tarafından 'talep hakkında karar verme' olduğu da kısa geçilmiş."
+  }
+ ],
+ "acildi": true
+}

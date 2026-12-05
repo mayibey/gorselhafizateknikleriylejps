@@ -1,0 +1,38 @@
+{
+ "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.94 — YAKALAMA EMRİ: 24 SAATTE HÂKİM ÖNÜNE.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Yakalama emriyle yakalananın 24 saatte hâkime çıkarılması, mesai dışı taahhütle serbest bırakma (bir kez) ve taahhüdü bozana 1.000 TL cezayı dört panelde anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "taahhüt bozana 1.000 TL",
+   "mehaz": "Taahhüdünü yerine getirmeyen kişiye, yakalama emrinin düzenlendiği yer Cumhuriyet savcısı tarafından bin Türk lirası idari para cezası verilir.",
+   "aciklama": "Görselde 'CEZA' ve '1.000 TL' yazıyor; kanun bunu idari para cezası olarak düzenliyor ve cezayı Cumhuriyet savcısı veriyor. 'Ceza' ifadesi adli para cezası/hapis izlenimi verebilir."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "mesai dışı: taahhütle serbest (bir kez)",
+   "mehaz": "İfadesi alınmak amacıyla düzenlenen yakalama emri üzerine mesai saatleri dışında yakalanan ve belirlenen tarihte yargı mercii önünde hazır bulunmayı taahhüt eden kişinin serbest bırakılması, Cumhuriyet savcısı tarafından emredilebilir.",
+   "aciklama": "Serbest bırakma koşulu (ifade almak amacıyla düzenlenen emir; belirlenen tarihte yargı önünde hazır bulunma taahhüdü) görselde yok."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "TAAHHÜT",
+   "mehaz": "",
+   "aciklama": "Dördüncü panelde yırtık kâğıdın üzerindeki 'TAAHHÜT' yazısı yırtık çizgisiyle ikiye bölünmüş, 'TAAH HÜT' gibi okunuyor."
+  }
+ ],
+ "gorsel": "cmk/cmk_m94_1",
+ "acildi": true
+}

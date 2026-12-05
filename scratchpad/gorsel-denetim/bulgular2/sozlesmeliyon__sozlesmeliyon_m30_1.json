@@ -1,0 +1,38 @@
+{
+ "gorsel": "sozlesmeliyon/sozlesmeliyon_m30_1",
+ "acildi": true,
+ "baslik": "SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.30 — MÜRACAAT, SEÇİM, SINAV VE ÖN SÖZLEŞME.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 7,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Başvuranların huni içinde fiziki/değerlendirme testi, genel kültür-meslek bilgisi, mülakat ve OLUR sağlık raporundan geçip ihtiyaç kadarının ön sözleşme imzalamasını anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "AĞLIK RAPORU",
+   "mehaz": "",
+   "aciklama": "Hunideki OLUR damgasında 'SAĞLIK RAPORU' yazısının ilk harfi kesilmiş/eksik ('AĞLIK RAPORU'), damga yazısı bozuk."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Müracaat, testler ve mülakat, OLUR raporu; geçenle ön sözleşme yapılır.",
+   "mehaz": "başarılı olanlardan tam teşekküllü askeri hastanelerden sınıfında \"Sözleşmeli Subay veya Astsubay Olur\" kararlı sağlık raporu alanlardan ihtiyaç kadarı ile ön sözleşme yapılır",
+   "aciklama": "ÇİVİLE satırı 'geçenle ön sözleşme yapılır' diyor; oysa yalnız başarılı ve OLUR raporlu olanlardan İHTİYAÇ KADARI ile ön sözleşme yapılır. Görselin köşesindeki 'İHTİYAÇ KADARI' etiketi satıra girmemiş; ayrıca raporun 'tam teşekküllü askeri hastaneden' alınması eksik."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "MÜRACAAT",
+   "mehaz": "Sözleşmeli subay ve astsubay aday adayları Kuvvet Komutanları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının belirleyeceği makamlara, çıkarılacak yönergede belirtilen usullere uygun olarak müracaat ederler.",
+   "aciklama": "Başvurunun kime ve hangi yönerge usulüyle yapıldığı görselde yok; değerlendirme kriterlerinin yönergelerde belirlendiği de belirtilmemiş. Sahnede yalnız JANDARMA yazısı var, oysa kapsam Kuvvet Komutanlıkları ve Sahil Güvenliği de içeriyor."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m4_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.4 — ÇOCUK VE İKİ HÂLİ, MAKAM.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 8,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "18 yazılı kum saati ve açık kapı, solda korunma ihtiyacı olan, sağda suça sürüklenen çocuk ve Çocuk Hâkimi mührüyle tanımları anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "ÇOCUK VE İKİ HÂLİ, MAKAM.",
+   "mehaz": "",
+   "aciklama": "Başlıkta sondaki nokta ve 'iki hâli, makam' ifadesi anlamsız/yarım duruyor; diğer kartlardaki kalıba (kısa ve noktasız) uymuyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "18 yaşına kadar = çocuk",
+   "mehaz": "Çocuk: Daha erken yaşta ergin olsa bile, onsekiz yaşını doldurmamış kişiyi",
+   "aciklama": "'Daha erken yaşta ergin olsa bile' vurgusu eksik; 'yaşına kadar' ifadesi 'doldurmamış' ile örtüşüyor (yanlış değil). Kurum, mahkeme, sosyal çalışma görevlisi tanımları da yok."
+  }
+ ],
+ "acildi": true
+}

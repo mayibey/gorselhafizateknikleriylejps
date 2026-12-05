@@ -1,0 +1,22 @@
+{"gorsel":"trafik/trafik_m69_1","acildi":true,
+ "baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.69-70 – HAYVAN SÜRÜCÜLERİ VE YARIŞ/KOŞULAR",
+ "puan":{"dogruluk":7,"yazim":5,"ogreticilik":7,"genel":6},
+ "ozet":"Sol yarıda sürücünün aracına çarpan inek ve 3 ay hafif hapis damgası, sağ yarıda vali/İçişleri izin kapıları ile 2 yıl belge zinciri var; hükümler genel olarak doğru ama damgadaki yazı bozuk ve iki maddenin kuralları gevşek özetlenmiş.",
+ "bulgular":[
+ {"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin",
+  "alinti":"BAASBS: BIRAKIP KAZAYA SEBEP",
+  "mehaz":"",
+  "aciklama":"Kırmızı damganın kenarındaki yazı bozuk: 'BAASBS' anlamsız (olması gereken 'BAŞIBOŞ BIRAKIP KAZAYA SEBEP'). Damga öğrencinin ilk gördüğü yer, bozuk kelime bariz."},
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"KURALA UYMADAN HAYVAN SÜRMEK YASAK",
+  "mehaz":"Yerleşim birimleri dışındaki karayolunda, taşıt yolu üzerinde zorunlu haller dışında hayvan bulundurmak, ... hayvanları, hayvan sürülerini ve binek hayvanlarını trafik kurallarına uymadan sürmek ve bunları sürme yeteneğinden yoksun kimselerin yönetimine vermek veya başı boş bırakmak yasaktır.",
+  "aciklama":"Madde 69'un ilk yasağı 'yerleşim birimleri dışındaki karayolunda taşıt yolunda zorunlu haller dışında hayvan bulundurmak'; görselde yalnız 'kurala uymadan sürmek' var, 'yerleşim dışı', 'zorunlu haller' ve 'sürme yeteneğinden yoksun kişiye vermek' yok."},
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"yarışta belge iki yıl geri alınır.",
+  "mehaz":"Yarış yapan motorlu araç sürücülerine 46.000 Türk lirası idari para cezası uygulanır ve sürücü belgeleri iki yıl süreyle geri alınır. Yarış yapılan araçlar altmış gün süreyle trafikten menedilir.",
+  "aciklama":"İki yıl doğru; ama 46.000 TL, aracın 60 gün trafikten menedilmesi ve beş yıl içinde ikinci geri almada belgenin iptali görselde yok. Ayrıca 'izinsiz' kaydı yazılmadığı için izinli yarışta da belge alınırmış gibi okunabilir; mehaz fıkrası da bu ayrımı açıkça yazmıyor (şüpheli)."},
+ {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"BİRDEN FAZLA İL / ULUSLARARASI İÇİŞLERİ",
+  "mehaz":"b) Birden fazla il sınırları içindeki şehirlerarası karayolları üzerinde yapılacak milli ve milletlerarası yarış ve koşular için İçişleri Bakanlığından izin alınması zorunludur.",
+  "aciklama":"Kanun 'milli ve milletlerarası' diyor; görsel yalnız 'uluslararası' yazıyor, ulusal yarış (birden fazla il) yazı olarak yok; 'şehirlerarası karayolu' da yok. İçişleri iznine Ulaştırma ve Altyapı Bakanlığının uygun görüşü alındığı da yok."}
+ ]}

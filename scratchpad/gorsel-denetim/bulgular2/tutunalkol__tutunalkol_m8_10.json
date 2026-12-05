@@ -1,0 +1,38 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_10",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ: TOPTAN / PERAKENDE.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 7,
+  "ogreticilik": 8,
+  "genel": 7
+ },
+ "ozet": "Toptan (koli sigara yığını) ve perakende (kiosk tezgâhı) bölmelerinde 'satış belgesi YOK' etiketiyle belgesiz satışta sabit idari para cezasını (50.000 TL / 5.000 TL) gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ: TOPTAN / PERAKENDE.",
+   "mehaz": "",
+   "aciklama": "Başlıkta konu adı iki kez art arda yazılmış ('Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ'), ikinci satır 'PERAKENDE.' diye noktayla bitiyor; şablon birleştirme hatası gibi okunuyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Belgesiz satış sabit ceza: toptan 50.000 TL, perakende 5.000 TL.",
+   "mehaz": "g) Gıda, Tarım ve Hayvancılık Bakanlığından satış belgesi almadan tütün mamulleri, makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkilerin toptan satışını yapanlara ellibin Yeni Türk Lirası; perakende satışını yapanlara ise beşbin Yeni Türk Lirası idari para cezası verilir.",
+   "aciklama": "Tutarlar kanundaki ilk tutarlarla aynı ve doğru ilişkilendirilmiş (toptan 50.000, perakende 5.000); ancak 'idari para cezası' olduğu ve belgenin Gıda, Tarım ve Hayvancılık Bakanlığından alınan satış belgesi olduğu yazılmamış, 'ceza' hapis/adli para gibi okunabilir. Tutarlar her yıl yeniden değerlemeyle artar (şüpheli güncellik)."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "SABİT tutar, aralık değil",
+   "mehaz": "",
+   "aciklama": "Kırmızı çarpılı cetvel simgesi (0-50 cetveli) 'aralık yok' fikrini veriyor ama ne olduğu anlaşılmıyor; ayrıca madde 8'in komşu bentleri (f: 1.000-10.000 TL aralık) karıştırılmasın diye iyi bir ayırıcı olabilir, fakat görselde hangi bentle karıştığı gösterilmemiş."
+  }
+ ]
+}

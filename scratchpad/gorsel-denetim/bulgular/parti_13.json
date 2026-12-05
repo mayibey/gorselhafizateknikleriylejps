@@ -1,0 +1,152 @@
+[
+ {"gorsel":"yontrafik/yontrafik_ayirt_m166","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.166 — Ayırt — TRAFİK ZABITASI ↔ JANDARMA GÖREV ALANI",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Trafik zabıtası/polis ile jandarmanın görev alanını yan yana karşılaştırır.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Trafik zabıtası ve polisin dışı jandarmanın, kaza tutanağı her ikisinde.","mehaz":"Kaza Tespit Tutanağı düzenlemek üzere de trafik zabıtasınca (polis veya jandarma),","aciklama":"Özet cümlesi telgraf üslubunda; kaza tutanağını 'her ikisinde' demesi m.154'e göre doğru ama tam cümle değil, öğrenci neyin neyi düzenlediğini çıkaramaz."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_ayirt_m3","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.3 — Ayırt — ÜSTÜNLÜK↔HAK / DURMA↔DURAKLAMA↔PARK.",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":6,"genel":7},
+  "ozet":"Geçiş üstünlüğü ile geçiş hakkını, durma-duraklama-parketmeyi ayırt ettirmeye çalışır.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"Üstünlük yetki durma zorunluluk, hak sıra duraklama kısa park bırakmaktır.","mehaz":"Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır.","aciklama":"Özet satırı kopuk kelimelerden oluşuyor, tam cümle değil; tanımları (durma=trafik zorunluluğu, duraklama=kısa süreli, parketme=bırakma) öğretmeden anımsatma kodu gibi kalıyor."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m100_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.100 — HIZ SINIRLARI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Araç cinsine göre azami hızları ve asgari hız sınırını gösterir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Otomobil 50-90-110-120, otobüs 100, kamyon 90; asgari 15, otoyol 40.","mehaz":"asgari hız sınırı 15 km/s, otoyollarda ise 40 km/s’tir.","aciklama":"Sayılar mehazla uyumlu. Yalnız en yüksek değerler verilmiş; hangi yol türüne hangi hız düştüğü (yerleşim, şehirlerarası, bölünmüş, otoyol) ve römorklu araçta 10 km/s düşüş yok. Sınavda yol türü eşleştirmesi sorulabilir."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m102_1","baslik":"Karayolları Trafik Yönetmeliği • M.102-108 — DÖNÜŞ, GEÇME VE TAKİP MESAFESİ",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Dönüş kuralı, soldan geçme ve takip mesafesini tek sahnede toplar.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"takip mesafesi hızın yarısı yani 2 saniyedir.","mehaz":"Takip mesafesi, takip eden aracın 2 saniyede katedeceği yol uzunluğu kadar da olabilir.","aciklama":"'Yarısı yani 2 saniye' diyerek iki ayrı ölçüyü eşitliyor. Mehazda takip mesafesi hızın (km/s) yarısı kadar METRE; 2 saniye ise bunun alternatifi ('da olabilir'). Tehlikeli madde taşıyanlar için 50 metre de eksik."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m109_1","baslik":"Karayolları Trafik Yönetmeliği • M.109 — IŞIKSIZ KAVŞAKTA YOL VERME SIRASI",
+  "puan":{"dogruluk":8,"yazim":7,"ogreticilik":7,"genel":7},
+  "ozet":"Işıksız kavşakta yol verme sırasını numaralı sahnelerle gösterir.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"şüpheli","alinti":"dönele geleni içindekine yol verir.","mehaz":"6)Dönel kavşağa gelen sürücüler, dönel kavşak içindeki araçlara,","aciklama":"'dönele' kelimesi eksik/bozuk (dönel kavşağa); cümle anlaşılmıyor."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"önce üstünlüklü ve tramvay, sonra ana yol","mehaz":"7)Bir iz veya mülkten çıkan sürücüler, karayolundan gelen araçlara, 8)Dönüş yapan sürücüler, doğru geçmekte olan araçlara,","aciklama":"Mehazdaki 8 kuralın sonuncuları (mülkten çıkan, dönüş yapan) görselde etiketsiz/belirsiz; özet de yalnız ilk beş kuralı anlatıyor."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m109_2","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.109 — YOĞUNLUK EŞİTSE YOL VERME.",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kavşak kolları eşit yoğunluktayken kimin kime yol vereceğini anlatır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Yoğunluk eşitse motorsuz ve traktör motorluya, soldaki sağdakine, dönen yayaya yol verir.","mehaz":"2)Lastik tekerlekli traktör ile iş makinesi sürücüleri, diğer motorlu araçlara,","aciklama":"Mehazda 'lastik tekerlekli traktör ile iş makinesi' var; özet iş makinesini atlamış. 'Soldaki sağdakine' doğru ama 'sağdan gelen araca' ifadesi daha net."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m109_3","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.109 — KAVŞAKTA YAYA, RAY VE SIKIŞMA.",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Yaya, ray taşıtı, kavşakta sıkışma ve yönetilen kavşakta hızlı geçiş kurallarını verir.",
+  "bulgular":[]},
+ {"gorsel":"yontrafik/yontrafik_m113_1","baslik":"Karayolları Trafik Yönetmeliği • M.112-115 — DURMA-PARK YASAK YER VE MESAFELERİ",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Duraklama süresi ve park yasağı mesafelerini sayılarla verir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bekleme en çok 5 dakika; park yasağı musluk-kapı 5, köprü 10, durak 15 metre.","mehaz":"4) Belirlenmiş yangın musluklarına her iki yönden 5 metrelik mesafe içinde, 5)  Kamu hizmeti yapan yolcu taşıtlarının duraklarını belirten levhalara her iki yönden 15 metre mesafe içinde,","aciklama":"Sayılar m.115 ile uyumlu. Duraklama yasağındaki kavşak mesafesi (yerleşimde 5, dışında 100 m) ve park yasağında 15 m acil araç girişi yok; yalnız park yasağı mesafeleri verilmiş, başlıktaki 'durma' yasağı karşılığı zayıf."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m11_1","baslik":"Karayolları Trafik Yönetmeliği • M.11 — KARAYOLLARI GENEL MÜDÜRLÜĞÜ CEZA YETKİSİ",
+  "puan":{"dogruluk":8,"yazim":7,"ogreticilik":7,"genel":7},
+  "ozet":"KGM personelinin tutanak düzenleme yetkisini ve 47/b-c-d ihlallerinin trafik birimine devrini anlatır.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"şüpheli","alinti":"C.L. BAŞSAVCILIĞI","mehaz":"Cumhuriyet Başsavcılığına Sevk Tutanağı veya idari para cezasına dair tutanak düzenlemek;","aciklama":"Sahnedeki mühür/tutanak yazısında 'C.L. BAŞSAVCILIĞI' bozuk; doğrusu Cumhuriyet Başsavcılığı."},
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KGM belirli maddelerde sevk ya da para cezası yazar, 47/b-c-d'yi trafik birimine teslim eder.","mehaz":"47 nci maddesinin (b), (c) ve (d) bentlerinde belirtilen kural ihlallerinin tespiti halinde, durumu bir tutanakla belirlemek ve gerekli işlemin yapılması için en yakın trafik kuruluşuna teslim etmek","aciklama":"'Belirli maddelerde' hangi kanun maddeleri (13, 14, 16, 17, 18, 47/a, 65) olduğunu söylemiyor; öğrenci hangi ihlalde yetkili olduğunu öğrenemez."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m13_1","baslik":"Karayolları Trafik Yönetmeliği • M.13 — ULAŞTIRMA BAKANLIĞI CEZA VE DENETİMİ",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Ulaştırma Bakanlığı personelinin 35. madde cezası ve araç ağırlık-boyut denetimini gösterir.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Ulaştırma Bakanlığı 35. maddeyi cezalar, araç ağırlık ve boyutunu denetler.","mehaz":"Trafik zabıtasının görev ve yetkileri saklı kalmak üzere,","aciklama":"Sahnedeki örnek ağırlık/yükseklik sayıları mehazda yok (tabela örneği, uydurma olabilir). Ayrıca 'trafik zabıtasının yetkileri saklıdır' kaydı eksik; hüküm özü doğru."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m142_1","baslik":"Karayolları Trafik Yönetmeliği • M.142 — GEÇİŞ ÜSTÜNLÜĞÜ İŞARETİNİ ALINCA",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Üstünlüklü aracın işaretini alan sürücünün yer açıp bekleme yükümlülüğünü gösterir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Üstünlük işaretini duyan herkes yer açar, kavşaktaysa derhâl boşaltır.","mehaz":"Geçiş üstünlüğü bulunan bir aracın duyulur veya görülür bir işaretini alan ... gerekiyorsa durmak ve bu araçlar tarafından tamamen geçilinceye kadar beklemek mecburiyetindedirler.","aciklama":"Yalnız 'duyan' denmiş; işaret görülür de olabilir. Tamamen geçilene kadar bekleme ve gerekirse durma da yok."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m150_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.150 — KORUYUCU TERTİBAT (KASK / KEMER)",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Kask, eldiven ve emniyet kemeri zorunluluğunu ve 25 km/s muafiyetini anlatır.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"Kask, gözlük, eldiven ve kemer zorunlu; park manevrasında 25 km/s altı kemer muaf.","mehaz":"2) Geri gitme veya park yerlerinde 25 km/s. geçmeyen hızla seyreden sürücüler,","aciklama":"Madde metninde 'gözlük' zorunluluğunu görmedim (kask ve eldiven var; gözlük cetvelde olabilir, doğrulanamadı). Kemer muafiyeti yalnız SÜRÜCÜ için geri gitme/park yerlerinde; ambulansta görevli ve umum servis dışı yolcu muafiyetleri ve çocuk bağlama sistemi eksik."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m152_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.152-153 — KAZAYA KARIŞANIN YÜKÜMLÜLÜĞÜ.",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kazaya karışanın durma, tedbir, kimlik gösterme ve bildirim yükümlülüğünü anlatır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Dur, tedbir al, izi koru, belge göster, haber ver; maddi hasarda anlaşan taraf tutanağını tutar.","mehaz":"ç) Aşağıdaki durumlarda Maddi Hasarlı Trafik Kazası Tespit Tutanağı trafik zabıtası, bulunmadığı veya yeterli olmadığı yerlerde ise genel kolluk tarafından düzenlenir:","aciklama":"Anlaşmayla tutanak hakkı için istisnalar (tek araç, belgesiz sürücü, sigortasız araç, alkol şüphesi, kamu aracı, kamu malına zarar) yok; öğrenci her maddi hasarda kendi tutanak tutulur sanabilir."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m154_1","baslik":"Karayolları Trafik Yönetmeliği • M.154 — TRAFİK KAZASINA EL KOYMA",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kazaya adli yönden genel zabıtanın, tutanak yönünden trafik zabıtasının el koyduğunu gösterir.",
+  "bulgular":[]},
+ {"gorsel":"yontrafik/yontrafik_m155_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.155-156 — EL KOYAN VE KAZA TESPİT TUTANAĞI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"El koyanın görevlerini ve tutanağın iki görevli, askeri temsilci, kusur oranı yazılmaması kurallarını verir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Tutanak en az iki görevlice, TSK aracında askeri temsilciyle; kusur oranı değil ihlal yazılır.","mehaz":"Tutanaklar en az iki görevli tarafından düzenlenir. Hafif yaralanmalı veya hasarlı kazalarda tek görevli tarafından rapor şeklinde de düzenlenebilir.","aciklama":"Hafif yaralanmalı/hasarlı kazalarda tek görevli istisnası yok; 'en az iki' mutlak sanılabilir."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m157_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.157 — KAZADA ASLİ KUSUR SAYILAN HALLER",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Asli kusur sayılan hallerden üçünü örnekler.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Kırmızı ışık, arkadan çarpma ve geçiş önceliğine uymama asli kusurdur.","mehaz":"4) Arkadan çarpma, 5) Geçme yasağı olan yerlerden geçme, 6) Doğrultu değiştirme manevralarını yanlış yapma, 7) Şeride tecavüz etme,","aciklama":"Madde 12 hal sayıyor; özet yalnız 3'ünü veriyor. Geçme yasağı, yanlış dönüş, şeride tecavüz, dar yolda öncelik, yasak park, park halindeki araca çarpma yok; 'asli kusurlu da diğerine göre değişebilir' ikinci cümlesi de eksik."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m160_1","baslik":"Karayolları Trafik Yönetmeliği • M.160-162 — BELGE GERİ ALMA VE TUTANAK YETKİSİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Belge geri alma ve iptalinde sulh ceza hâkimliğinin yetkisini ve tutanak zorunluluklarını verir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Belge geri alma-iptalini sulh ceza hâkimliği verir; tutanağa kaşe, sicil ve imza şarttır.","mehaz":"2918 sayılı Kanunun 6 ncı maddesinde sayılan görevlilerin ve trafik tescil kuruluşlarının yetkilendirildiği haller hariç olmak üzere, sürücü belgelerinin geri alınmasına ve iptaline sulh ceza hakimlikleri karar verir.","aciklama":"Kanun m.6'da sayılan görevliler ile tescil kuruluşlarının yetkilendirildiği haller istisnası yok; 'imza etmedi' notu ve tutanağın tebliğ yerine geçmesi de yok."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m166_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.166 — JANDARMANIN GÖREV ALANI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Jandarmanın trafik görev alanını (polis ve trafik teşkilatının dışı) gösterir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Polis ve trafik teşkilatının dışında kalan yer trafik eğitimli jandarmanındır.","mehaz":"trafik eğitimi almış subay, astsubay ve uzman jandarmalar tarafından;","aciklama":"Tescil plakasına göre tutanak düzenlenen haller (kural ihlali yapan araç sürücüsü tespit edilemeyen, yasak park) ve yetkili rütbeler (subay, astsubay, uzman jandarma) yok."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m167_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.167 — CEZA PUANI (100 PUAN)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Bir yılda 100 puanı aşmanın sonuçlarını (2 ay, 4 ay, mahkemeye sevk) gösterir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bir yılda 100 puan: 1. kez 2 ay, 2. kez 4 ay, 3. kez mahkemeye sevk.","mehaz":"Toplam 100 ceza puanını aştığı tespit edilen sürücülerin, sürücü belgeleri 2 ay süre ile geri alınır.","aciklama":"Sayılar doğru. Ölümlü kazada asli kusurlu sürücünün belgesinin 1 yıl geri alınması ve eğitim/psiko-teknik şartı eksik."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m168_1","baslik":"Karayolları Trafik Yönetmeliği • M.168 — SUÇTAN MAHKUMİYET → BELGE GERİ ALMA",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Uyuşturucu, kaçakçılık ve silah suçlarından hüküm giyenin belgesinin adli sicil silinene kadar geri alınmasını anlatır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Uyuşturucu, kaçakçılık veya silah suçu mahkumiyetinde belge sicil silinene kadar geri alınır.","mehaz":"hüküm giymesi halinde, bu suçlara ilişkin kayıtlar adli sicilinden silininceye kadar sürücü belgesi geri alınır.","aciklama":"Hüküm doğru. Suçların hangi kanun maddeleri olduğu (TCK 188, 190, 191; 5607 m.4; 6136 m.12) yok; 'sicil' yerine 'adli sicil' demek daha doğru."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m16_1","baslik":"Karayolları Trafik Yönetmeliği • M.16 — BELEDİYENİN GÖREVLERİ VE TUTANAK YASAĞI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Belediyenin yol, levha, otopark görevlerini ve trafiği denetleyememe/ceza yazamama yasağını gösterir.",
+  "bulgular":[]},
+ {"gorsel":"yontrafik/yontrafik_m173_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.173 — OLAĞANÜSTÜ HAL VE SAVAŞTA ASKERİ TRAFİK",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Olağanüstü hal ve savaşta askeri trafiğe ayrılan yolların belirlenmesini ve yönetimini anlatır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Savaşta askeri yolları Genelkurmay belirler; her yolun yönetimi kimdeyse ona uyulur.","mehaz":"Olağanüstü hal ve savaşta hazırlanmış planlara veya mevcut duruma göre, askeri trafik için kullanılacak karayolları Genelkurmay Başkanlığınca belirlenir.","aciklama":"Başlık olağanüstü hal ve savaş diyor, özet yalnız 'savaşta' diyor. Kesişim/aktarma bölümlerinde trafik zabıtasının askeri görevlilerin isteklerine uyması da yok."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m174_1","baslik":"KARAYOLLARI TRAFİK YÖNETMELİĞİ • M.174 — TERK VE HASARLI ARAÇLARIN MEN EDİLMESİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Terk, hasarlı ve uzun süre park edilmiş araçların trafik zabıtasınca men edilmesini ve belgelerin 4 ayda Defterdarlığa gönderilmesini gösterir.",
+  "bulgular":[]},
+ {"gorsel":"yontrafik/yontrafik_m178_1","baslik":"Karayolları Trafik Yönetmeliği • M.178 — OKUL GEÇİDİ GÖREVLİSİ.",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Okul geçidi görevlisinin şartlarını ve trafiği durdurma yetkisini anlatır.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Okul geçidi görevlisi 12 yaşını doldurmuş olabilir, fahrîdir; DUR-GEÇ çubuğuyla trafiği durdurur.","mehaz":"Okul geçidi görevlileri, görevli olduğu geçit veya okul önlerinde, ... taşıt trafiğini gerektiğinde durdurma yetkilerine sahiptirler.","aciklama":"'DUR-GEÇ çubuğu' mehazda yok (özel kıyafet ve işaret deniyor); yaş ve fahri görev doğru. Trafik zabıtasından belge alma ve komisyonca seçilme eksik."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m17_1","baslik":"Karayolları Trafik Yönetmeliği • M.17-18 — İL VE İLÇE TRAFİK KOMİSYONU",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"İl ve ilçe trafik komisyonu başkanlarını ve kararların yürürlüğe girişini anlatır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"İlde vali, ilçede kaymakam başkanlık eder; karar oy çokluğu ve vali onayıyla yürürlüğe girer.","mehaz":"İlçe trafik komisyonu kararları, il trafik komisyonunca incelenip vali tarafından onaylandıktan sonra yürürlüğe girer.","aciklama":"İlçe kararı önce il trafik komisyonunca incelenir, sonra vali onaylar; özet bu basamağı atlıyor. İlde başkan 'vali veya yardımcısı'."}
+  ]},
+ {"gorsel":"yontrafik/yontrafik_m26_1","baslik":"Karayolları Trafik Yönetmeliği • M.26-27 — KARAYOLU KENARI TESİS İZNİ",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Karayolu kenarında tesis yapmak için hangi kurumdan izin alınacağını gösterir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Belediye dışında 50 metrede yol kuruluşundan, belediye içinde belediyeden izin alınır.","mehaz":"Madde 27 - belediyeden izin + Karayolları Genel Müdürlüğü bölge müdürlüğünden uygun görüş","aciklama":"Belediye içinde de KGM'nin yapım-bakımından sorumlu olduğu yollarda KGM bölge müdürlüğünden uygun görüş gerekir; izinsiz tesisin durdurulması ve bağlantı yolunun kaldırılması da yok. Mehaz alıntısı özetlenmiştir."}
+  ]}
+]

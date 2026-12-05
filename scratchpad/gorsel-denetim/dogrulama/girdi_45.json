@@ -1,0 +1,222 @@
+[
+ {
+  "id": "p48_terorle_m22_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/terorle/terorle_m22_1.png",
+  "kirpma": null,
+  "ocr_metin": "3713 TERÖRLE MÜCADELE KANUNU • M.22 - TERÖRDEN ZARAR GÖRENE YARDIM\nSYDT\nFON KURULU\nTESPİT EDER\n000\nSYDT\nFONU\nO O VATANDAŞA\nŞEHİT ÇOCUĞU\nÖNCELİKLİ V İLK-ORTA\nAKLINA çiviLE\nÖLÇÜ:\nFON KURULU\nVatandaşa SYDT Fonu; ölçüyü Fon Kurulu belirler.",
+  "bolge": "TEDAVİ",
+  "iddia": "Görselde tedavi SYDT Fonu'ndan akıyor; kanunda tedavi Devlet tarafından yapılır, fon can-mal yardımı ve öğrenim içindir.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/7.3713 SAYILI TERÖRLE MÜCADELE KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "22"
+ },
+ {
+  "id": "p48_terorle_m7_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/terorle/terorle_m7_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_terorle_m7_1_0.png",
+  "ocr_metin": "TERÖRLE MÜCADELE KANUNU • M.7 -\nTERÖR ÖRGÜTLERİ VE PROPAGANDA: TCK 314 / 1-5 YIL.\nPROPAGANDA\n-5 YIL\nkur / yönet / üye\nyayınla\nYÖNETİCİ\nfaaliyeti\ndüzenleyen\nYÖNETİCİ\nyüz kapatma\n3-5 YIL\nyarı artar\nsilah/molotof:\nALT SINIR\n4 YIL\nTCK 314: kur / yönet/ üye PROPAGANDA\n• düzenleyen yönetici 1-5 YIL (yayınla yarı*)\nAKLINA çiviLE\nÖrgüt kur-yönet-üye TCK 314, propaganda bir-beş yıl hapis.",
+  "bolge": "TCK 314 / 1-5 YIL.",
+  "iddia": "1-5 yıl yalnız propaganda cezasıdır; başlıkta TCK 314 ile yan yana durunca üyelik cezası sanılabilir.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/7.3713 SAYILI TERÖRLE MÜCADELE KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "7"
+ },
+ {
+  "id": "p48_terorle_ozet_ekx02_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/terorle/terorle_ozet_ekx02.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_terorle_ozet_ekx02_0.png",
+  "ocr_metin": "3713 TERÖRLE MÜCADELE KANUNU EK MADDE 2- OPERASYONDA KULLANMA YETKİSİ\nDOĞRUDAN, DURAKSAMADAN\nYETKİSİ\nHEDEFE\nANAHTAR ı\nTESLİM\nOL'A\nİTAATSİZLİK\n7\nANAHTAR 2\nSİLAHA\nDAVRANMA\nDURAKSAMA\nYOK\nx\n—Z \"LÇÜ-ORANTI DURAKSAMADAN\nAKLINA çiviLE\nTeslim olmaz ya da silaha davranırsa:\nölçülü, duraksamadan ateş.",
+  "bolge": "Anahtar 1 + Anahtar 2",
+  "iddia": "Kanunda iki durum 'veya' ile bağlıdır; '+' işareti ikisinin birlikte arandığı izlenimini verir (ÇİVİLE 'ya da' diyor, sahneyle çelişiyor).",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/7.3713 SAYILI TERÖRLE MÜCADELE KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p48_tutunzarar_m2_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/tutunzarar/tutunzarar_m2_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_tutunzarar_m2_1_0.png",
+  "ocr_metin": "4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU • M.2/1 - TÜKETİM YASAKLANAN YERLER\nÖZEL KAPALI\nKAMU\nkapalı kamu/özel bina\nOKUL\nıııwıı\notobüs tümü • araç sürücü koltuğu\nokul: kapalı + açık\nEV HARİÇ\nAKLINA çiviLE\nKapalı bina, taşıt ve okulda tüketilemez; ev hariç.",
+  "bolge": "Kapalı bina, taşıt ve okulda tüketilemez; ev hariç.",
+  "iddia": "Lokanta/kahvehane/kafeterya yasağı ÇİVİLE satırında yok.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/24.4207 SAYILI TÜTÜN ÜRÜNLERİNİN ZARARLARININ ÖNLENMESİ VE KONTROLÜ HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "2"
+ },
+ {
+  "id": "p48_tutunzarar_m2_2_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/tutunzarar/tutunzarar_m2_2.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_tutunzarar_m2_2_0.png",
+  "ocr_metin": "4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU • M.2/2-4 -\nİSTİSNA: MAHSUS ALAN OLUŞTURULABİIEN YERLER\nYAŞLI\nRUH-sİNİR\nBAKIMEVİ HASTANESİ\n18 ŞARTI YOK\nOTEL\nODASI\nCEZAEVİ\nDENİZYOLU\nGEMİ GÜVERTESİ\nANA kapı:\nbakımevi-hastane-\ncezaevi-güverte\nGİREMEZ\nbu dörde\n@18 GİREMEZ\nAKLINA çiviLE\nOTEL ODASI —\nAYRİ İSTİSNA\n18 ŞARTI YOK\nAÇIK HAVA\nMAHSUS ALAN —\n18 ŞARTI YOK\naçık hava\nmahsus alan —\n18 şartı yok\nYalnız bakımevi-hastane-cezaevi-güvertede 18 giremez, otel ve açık hava ayrı.",
+  "bolge": "OLUŞTURULABİİEN"
+ },
+ {
+  "id": "p48_tutunzarar_m3_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/tutunzarar/tutunzarar_m3_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_tutunzarar_m3_1_0.png",
+  "ocr_metin": "4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU M.3 — REKLAM, TANITIM VE ÖZENDİRME YASAKLA\nekranda/internette\ngörüntü YASAK\nBEDAVA\nmarka giysi-takı +\nbedava dağıtım YASAK\nAKLINA çiviLE\nreklam-tanıtım-\nsponsor YASAK\nbenzer oyuncak/şeker\nYASAK\nReklam, sponsor, ekranda görüntü, marka giysi, bedava dağıtım\nve benzer oyuncak yasak.",
+  "bolge": "REKLAM, TANITIM VE ÖZENDİRME YASAKLA"
+ },
+ {
+  "id": "p48_tutunzarar_ozet_sayixayirt_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/tutunzarar/tutunzarar_ozet_sayixayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p48_tutunzarar_ozet_sayixayirt_0.png",
+  "ocr_metin": "4207 TÜTÜN ÜRÜNLERİ ZARARLARI KANUNU AYIRT\n— Sayı/Makam\nYAŞ\n18/0/085-%5/15gÜn/90dk\nSigara içmek\nöldürür\nMARKA\nuygun görüşü: Sağlık\npaket: Tarım-0rman\nSAĞLIK\nBAKANLIĞI\n15\n15 gün bilgi: Sağlık +\nTütün-Alkol Kurumu\n- SAYILAR VE MAKAMLAR\n90\ndk/AY\n230 dk akşam 17-22\nyayın: RTÜK\nTARIM VE\nORMAN\nBAKANLIĞI\nç ala\nTÜTÜN-ALKOL\nPİYASASI\nDÜZENLEME\nKURUMU\nRTÜK\nAKLINA çiviLE\n18 / %85 / 15 gün / 90 dk; paket Tarım-0rman, yayın RTÜK.",
+  "bolge": "15 gün bilgi: Sağlık + Tütün-Alkol Kurumu",
+  "iddia": "Oklar karışık: '15 gün bilgi' okunun bir ucu Tarım ve Orman rozetine de iniyor, 'uygun görüşü: Sağlık' ile eşleşme belirsiz. Kanunda 15 gün bilgi Sağlık Bakanlığı ve Tütün-Alkol Kurumuna verilir.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/24.4207 SAYILI TÜTÜN ÜRÜNLERİNİN ZARARLARININ ÖNLENMESİ VE KONTROLÜ HAKKINDA KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p49_uyusturucu3298_m4_4_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/uyusturucu3298/uyusturucu3298_m4_4.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p49_uyusturucu3298_m4_4_0.png",
+  "ocr_metin": "3298 - UYUŞTURUCU MADDELERLE İLGİLİ KANUN •\nM.4 - iziNsiz HAM AFYON + DENETİMSİZ MUHTAR/KOLLUK -+ TCK.\nTCK'DA UYUŞTURUCU\nHAM AFYON\niziNSiz\nHAM AFYON\nHAZIRLANMIŞ AFYON\nTIBBÎ AFYON\nEKİM BÖLGESİ\n5607 m.23\nUYGULANMAZ\nAKLINA çiviLE\nDENETİM YOK\nMUHTAR / KOLLUK\nizinsiz ham afyon üreten de denetimi savsaklayan muhtar veya kolluk da TCK ile cezalanır.",
+  "bolge": "izinsiz ham afyon üreten de denetimi savsaklayan muhtar veya kolluk da TCK ile cezalanır.",
+  "iddia": "ÇİVİLE satırı ekim bölgesinde 5607 m.23'ün uygulanmaması istisnasını vermiyor (sahnede etiket olarak var).",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/18.3298 SAYILI UYUŞTURUCU MADDELERLE İLGİLİ KANUN.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "4"
+ },
+ {
+  "id": "p49_uyusturucumurakabe_m20_4_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/uyusturucumurakabe/uyusturucumurakabe_m20_4.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p49_uyusturucumurakabe_m20_4_0.png",
+  "ocr_metin": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN • M.20 - ARAMA EĞİTİMİ İSTİSNASI.\nBAKANIN\nTALEBİ\nÜZERİNE\nEĞİTİM\nİSTİSNASI\niçişLERi\n-ş bağlı kuruluş\nGÜMRÜK\n-ş Gümrükler\nMuhafaza\nTESLİM\nKAPISI\nTESLİM\nKAPISI\nTalep gelmeden\nteslim yok.\nTESLİM\nKAPISI\nMİLLÎ\nSAVUNMA\n-ş TSK\nTARIM: TIBBÎ\n-+ tıbbî amaçlı\naraştırma\nAKLINA çiviLE\nKöpek eğitimi maddesi ilgili bakanın talebiyle içişleri TSK Gümrükler Muhafazaya teslim edilir.",
+  "bolge": "Köpek eğitimi maddesi ilgili bakanın talebiyle içişleri TSK Gümrükler Muhafazaya teslim edilir.",
+  "iddia": "Cümle telgraf biçiminde, virgül ve bağ eksik; hangi bakanlığın hangi kuruma ayrıldığı belirsiz. Mehazla tam doğrulanmadı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/20.2313 SAYILI UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN.txt",
+  "kanun_kodlama": "cp1254",
+  "madde": "20"
+ },
+ {
+  "id": "p49_uyusturucumurakabe_m23_4_0",
+  "tur": "okunurluk",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/uyusturucumurakabe/uyusturucumurakabe_m23_4.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p49_uyusturucumurakabe_m23_4_0.png",
+  "ocr_metin": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN\nM.23 — CEZALAR\nAmaç esrarsa\nceza ağırlaşır,\nizleme açılır.\n0\nESRAR EKİMİNDE\nCMK 135\nDİNLEME +\n-140 TEKNİK TAKİP\nUYGULANABİLİR\nESRAR AMAÇLI EKİM\n4-11\nHAPİS\n500-10.000\nGÜN ADLÎ PARA\nKENDİ KULLANIMI\niçin ESRAR\nYIL\nHAPİS\nç\nESRAR\nAMAÇLI\niziNSiz EKİM:\n-Y- 50 GÜN\niziNsiz / FAZLA /\nBAŞKA YERDE EKİM\nEN AZ\nADLÎ PARA\n0 KENDİ KULLANIMI:\nESRAR AMAÇLI:\n4-12 YIL\n« AKLINA çiviLE\nESRAR EKİMİ:\nOY 135-140\nCeza basamağı amaç esrara döndükçe yükselir ve izleme açılır.",
+  "bolge": "ESRAR AMAÇLI EKİM|4-11|HAPİS"
+ },
+ {
+  "id": "p50_yonsesgaz_m14_2_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yonsesgaz/yonsesgaz_m14_2.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_yonsesgaz_m14_2_0.png",
+  "ocr_metin": "Ses ve Gaz Fişeği Yönetmeliği • M.14 —\nSATILAMAYACAK KİŞİLER VE 5 YIL İPTAL\nyabancı\nturist\nmülteci\nyabancı I turist / mülteciye\nSATILAMAZ\n9 Av BAYİİ\nkuralsız satış -+ bayilik\nSATILAMAZ\n@ AV BAYİİ\nİPTAL (içişleri)\n5 YIL\nAKLINA çiviLE\nYabancı-turist-mülteciye satılamaz;\nkuralsız satışta bayilik beş yıl iptal.",
+  "bolge": "AV BAYii / AV BAYİI"
+ },
+ {
+  "id": "p50_yonsesgaz_ozet_ozet_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/yonsesgaz/yonsesgaz_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_yonsesgaz_ozet_ozet_0.png",
+  "ocr_metin": "Ses ve Gaz Fişeği Yönetmeliği • ÖZET —\nKURUSIKIDAN NAKLE ZİNCİR\n7,\nO ANA İLKE\nYASAL GÜVENLİ KAYITLI\n5\n0\nKURUSIKI\nnamludan\nses-gaz\n(çekirdek\natmaz)\nKURUSIKKI\nO\nRUHSATLI\nSATiş\nRUHSATLI\nSATIŞ\nsadece\nruhsatlı\nyerden\nsatış\nRUHSATLI\nSATIŞ\nO\n6 AY\nYETKİ\nBELGESİ\ne\nyetki belgesi\n6 ay geçerli\n1-1\n1 belge\n1 silah\nBELGE\n(1:1)\no\nYABANCIYA\nSATILAMAZ\nx\nyabancı,\nturist,\nmülteciye\nSATILAMAZ\n8\nı AY\nBİLDİRİM\nBİLDİRİM\nKARTI\nııııwıııııııııııı\nsatın alma\nbildirimi,\nsatış bildirimi,\nnakil süresi\nı AYDA\nKOLLUĞA\nBİLDİRİM\nO\nEGM\nİSTİSNASI\nEGM\nfilm / tören\nkullanımı\niçin\nİSTİSNA\nEGM\nİSTİSNASI\nO\nNAKİL\nboşaltılmış\nsilah +\nbildirim kartı\nkapalı kutu\nile nakil\nKUTUDA\nNAKİL\nAKLINA çiviLE\nKurusıkı; ruhsatlı satış, altı ay belge, bir ay bildirim,\nEGM istisnası, kutuda nakil.",
+  "bolge": "KURUSIKKI"
+ },
+ {
+  "id": "p50_bayrak_m7_1_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/bayrak/bayrak_m7_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_bayrak_m7_1_0.png",
+  "ocr_metin": "2893 TÜRK BAYRAĞI KANUNU M 7\nKULLANIM\nBOZUK\nO YERE/OTURMA\nMASA/KÜRSÜ\nÖRTÜSÜ\nBAYRAK ŞEKLİ\nYAPMA\nYASAKLAR\n8 AMBLEM/\nFLAMA FONU\nAKL'NA çiviLE\nELBİSE/\nÜNİFORMA\nO HAKARET/\nYAKMA/ATMA\nBayrak yıpranmış kullanılamaz basılan yere konulamaz\nelbise yapılamaz hakaret edilemez.",
+  "bolge": "Bayrak yıpranmış kullanılamaz basılan yere konulamaz elbise yapılamaz hakaret edilemez.",
+  "iddia": "ÇİVİLE satırında noktalama yok, yırtık/sökük/yamalı/delik/kirli/soluk/buruşuk durumları yalnız 'yıpranmış' olarak özetlenmiş; halka diyagramı dağınık ve zor okunuyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/11.2893 SAYILI TÜRK BAYRAĞI KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "7"
+ },
+ {
+  "id": "p50_ohal_m23_1_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/ohal/ohal_m23_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_ohal_m23_1_0.png",
+  "ocr_metin": "2935 OLAĞANÜSTÜ HAL KANUNU M.23 - KULLANMA YETKisi\nNORMAL OHAL\nkanun\ngerektiriyorsa\n211\n3/b ŞİDDET OHAL'i\nDOĞRUCA VE\nDURAKSAMADAN\nHEDEFE\n1481\nTURMA\nTUTU\nNORMAL:\n3/b: DURAKSAMADAN\nkanun gerektirirse\nHEDEFE\n211 mm v-vı\n+ 1481 m.3\nEMİR\nİLAN\nEDİLİR\nsoruşturma\nTUTUKSUZ\nAKLINA çiviLE\n3/b'de teslim olmayana duraksamadan ateş, soruşturma tutuksuz.",
+  "bolge": "teslim olmayana duraksamadan ateş",
+  "iddia": "ÇİVİLE 'teslim ol emrine uymama + silahla mukabele/meşru müdafaa' koşullarını vermeden mutlak bir ateş yetkisi izlenimi veriyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/8.2935 SAYILI OLAĞANÜSTÜ HAL KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "23"
+ },
+ {
+  "id": "p50_eimza_m5_1_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/eimza/eimza_m5_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_eimza_m5_1_0.png",
+  "ocr_metin": "5070 ELEKTRONİK İMZA KANUNU • M.5 - EŞDEĞERLİK VE İSTİSNA\nÇŞDEĞER\nISLAK İMZA\nELLE\nATILAN\nİMZA\nYAPILAMAYAN\nİŞLEMLER\nRESMÎ ŞEKİL/\nÖZEL MERASİM\nTEMİNAT\nSÖZLEŞMELERİ\nGÜVENLİ\nE-iMZA\nAYNI HUKUKÎ SONUÇ\nBANKA\nTEMİNAT\nMEKTUBU\nTR SİGORTA\nKEFALET\nSENEDİ\nÂ-+7 EŞDEĞER\n-ISLAK İMZA\nYAPILAMAZ:\nm RESMÎ ŞEKİL/\nTEMİNAT\nÂ AKLINA çiviLE\nHARİÇ:\nBANKA MEKTUBU\nHARİÇ:\nKEFALET SENEDİ\nIslak imzayla eşdeğer; banka mektubu ve kefalet senedi yasak dışı.",
+  "bolge": "Islak imzayla eşdeğer; banka mektubu ve kefalet senedi yasak dışı.",
+  "iddia": "'Yasak dışı' muğlak; banka teminat mektubu ve sigorta şirketi kefalet senedinin e-imzayla yapılabildiği, diğer teminat sözleşmelerinin yapılamadığı net değil. 'Banka mektubu' etiketinde 'teminat' kelimesi eksik.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/14.5070 SAYILI ELEKTRONİK İMZA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "5"
+ },
+ {
+  "id": "p50_kvkk_m28_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/kvkk/kvkk_m28_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p50_kvkk_m28_1_0.png",
+  "ocr_metin": "6698 KİŞİSEL VERİLERİN KORUNMASI KANUNU • M.28 — İSTİSNALAR\n69\nTAM İSTİSNA (f.l)\nTAM (f.l): KVKK HİÇ uygulanmaz\nKISMÎ İSTİSNA (f.2)\nKISMÎ (f.2): yalnız m.10-ıı-16 düşer\nölçülü + amaca uygun kaydıyla\ngçyvgçJiliF\nm.12 VERİ\nGÜVENLİĞİ\nAYAKTA -\nher zaman\nuygulanır\nm.10\nAYDINLATMA\nONLEME\nm.ıı\nHAKLAR\n*LEKi1işTiRYE\nm.16\nsicil\nDENETİM/\nDisipl İN\nm.12\nVERİ\nGÜVENLİĞİ\nBÜTÇE.-\nVERGİ\nm.ıı\nZARARIN\nGİDERİLMESİ\nsaklı\nTAM (f.l):\nKVKK Hiç\nuygulanmaz\nKISMÎ (f.2):\nyalnız m.10-11-16\ndüşer\nm.12 VERİ GÜVENLİĞİ\nAYAKTA — her zaman\nuygulanır\nm.ıı ZARARIN\nGİDERİLMESİ\nsaklı\nAKLINA çiviLE\nTamda Kanun hiç uygulanmaz; kısmîde yalnız m.10-11-16 düşer, m.12 ayakta kalır.",
+  "bolge": "TAM (f.1): KVKK HİÇ uygulanmaz",
+  "iddia": "Tam istisnada (a) ve (c) bentlerinin kayıtları görselde yok; 'hiç uygulanmaz' koşulsuz gibi görünüyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/2.6698 SAYILI KİŞİSEL VERİLERİN KORUNMASI KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "28"
+ },
+ {
+  "id": "p6_brtck_m29_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/brtck/brtck_m29_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p6_brtck_m29_1_0.png",
+  "ocr_metin": "5237 TÜRK CEZA KANUNU M.29 - HAKSIZ TAHRİK\nHAKSIZ FİİL\nhiddet / elem\nİNDİRİM\nönce haksızlık, sonra tepki\nAKLINA çiviLE\nHaksız fiilin doğurduğu öfkeyle suç işleyene ceza 1/4-3/4 indirilir.",
+  "bolge": "Haksız fiilin doğurduğu öfkeyle suç işleyene ceza 1/4-3/4 indirilir.",
+  "iddia": "Müebbet türü cezalarda indirim yerine sabit kademe uygulanır; görselde yok.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/1.5237 SAYILI TÜRK CEZA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "29"
+ },
+ {
+  "id": "p6_brtck_m32_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/brtck/brtck_m32_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p6_brtck_m32_1_0.png",
+  "ocr_metin": "5237 TÜRK CEZA KANUNU • M.32 — AKIL HASTALİĞı\nTAM: ALGILAYAMAZ\nceza yok\nCEZA\nYOK\nKISMî: ceza + İNDİRİM\nCEZA VAR\nama\nİNDİRİM\naltıda bir\nGUVENLiK\nTEDBİRİ\nAKLINA çiviLE\nTam akıl hastasına ceza yok, güvenlik tedbiri var; kısmîde ceza indirilir.",
+  "bolge": "Tam akıl hastasına ceza yok, güvenlik tedbiri var; kısmîde ceza indirilir.",
+  "iddia": "Kısmî akıl hastalığında müebbet kademeleri (25/20 yıl) eksik; ve indirim 'en çok altıda bir' olduğu halde görsel 'altıda bir' diyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/1.5237 SAYILI TÜRK CEZA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "32"
+ },
+ {
+  "id": "p6_brtck_m79_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/brtck/brtck_m79_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p6_brtck_m79_1_0.png",
+  "ocr_metin": "5237 TÜRK CEZA KANUNU • M.79 - GÖÇMEN KAÇAKÇILIĞI\nMADDİ MENFAAT\nYASADIŞI GEÇİŞ\nYASAQlşı\n5-8 YIL\n10000-100000\nGÜN ADLİ PARA ,\nTEŞEBBÜS BİLE\n! TAMAMLANMIŞ GİBİ\nCEZALANDIRILIR\nZAMANAŞIMI\nİŞLEMEZ\nAKLINA çiviLE\nHAYATI TEHLİKEYE\nSOKARAK /\nONUR KIRICI\nYARISINDAN 2/3'E\nARTAR\nBİRDEN FAZLA Kişi -ş\nYARIYA KADAR\nÖRGÜTLE -9\nYARISINDAN\nBİR KATINA ARTAR\ngöçmen RIZALIDIR ve\nMAĞDUR değildir\n(suç devlete karşı);\nsömürü/mağdur varsa\nm.80 İNSAN TİCARETİ olur\nMenfaat için göçmen kaçakçılığı 5-8 yıl ve adli para;\nteşebbüs bile tamamlanmış sayılır.",
+  "bolge": "ZAMANAŞIMI İŞLEMEZ",
+  "iddia": "Göçmen kaçakçılığında zamanaşımı işlemez diye öğretiyor; mehazda bu yok. Doğrusu: genel zamanaşımı kuralları işler.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/1.5237 SAYILI TÜRK CEZA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "79"
+ },
+ {
+  "id": "p6_brtck_m99_1_0",
+  "tur": "uydurma",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/brtck/brtck_m99_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p6_brtck_m99_1_0.png",
+  "ocr_metin": "5237 TÜRK CEZA KANUNU M.99-ıoı - DÜŞÜRTME DÜŞÜRME • KISIRLAŞTIRMA\nÇOCUK\nDÜŞÜRTME\n(m.99)\n5-10\nGEBELİK 10 HAFTADAN\nFAZLAYSA\nRIZAYLA BİLE 2-4 YIL\nRIZA VEREN KADIN\n-'1 YILA KADAR\nÎ ÇOCUK\nDUŞÜRME\n(m.100)\nı YILA\nKADAR\nHAPİS / ADLİ PARA\nGEBELİĞİ 10 HAFTADAN\nFAZLA OLAN KADIN\nKENDİ ÇOCUĞUNU\nİSTEYEREK DÜŞÜRÜR\nKORUNAN:\nKADININ BEDENSEL\nBüTüNLüĞü\n511\nHEDEF:\nÜREME özcüRLüĞü\nVE DOKUNULMAZLIĞI\nRIZA YOKSA\nSUÇ OLUŞUR\n3 KISIRLAŞTIRMA\n(m.101)\n3-6 YIL\nYETKİSİZ Kişi\nYAPARSA\n1/3 ARTAR\nRIZALI AMA\nYETKİSİZ\n1-3 YIL\nAĞIR CEZALAR\nÖNGÖRÜLÜR\nAKLINA çiviLE\nRızasız çocuk düşürtme 5-10 yıl; kadının kendi düşürmesi\n1 yıla kadar; rızasız kısırlaştırma 3-6 yıl.",
+  "bolge": "RIZALI AMA YETKİSİZ → 1-3 YIL",
+  "iddia": "m.101'de rızalı ama yetkisiz kısırlaştırma için 1-3 yıl hükmü yok; mehazda doğrulanamadı (rızalı kısırlaştırma 2827 sayılı kanun alanı olabilir).",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/1.5237 SAYILI TÜRK CEZA KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "99"
+ }
+]

@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m231_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.231 — HÜKMÜN AÇIKLANMASININ GERİ BIRAKILMASI",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Hâkimin hüküm fıkrasını okuduğu salonda HAGB kilidi, 2 yıl ceza kutusu, 5 yıllık kum saati ve 3 şart ile denetimde temiz kalma/yeni suç sonuçları gösteriliyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Ceza 2 yıl veya az ise hüküm açıklanmaz, 5 yıl denetim uygulanır.","mehaz":"mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.","aciklama":"HAGB zorunlu değil, mahkemenin takdirindedir ve üç şart birlikte aranır; görseldeki 'açıklanmaz' ifadesi otomatik sonuç gibi okunuyor. Doğrusu: 'açıklanması geri bırakılabilir'."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"İki yıl ya da az cezada hüküm açıklanmaz, beş yıl denetim gelir.","mehaz":"hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.","aciklama":"ÇİVİLE satırı kesin hüküm gibi yazılmış ('açıklanmaz', 'gelir'); oysa ceza sınırı yalnız ön koşuldur, karar mahkemeye aittir. Ayrıca 3 şartı ve 'verilebilir' kaydını içermiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ZARAR GİDERİLDİ","mehaz":"Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın; aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle tamamen giderilmesi,","aciklama":"Şart 'tamamen giderilmesi'dir (denetim süresince taksitle ödeme de mümkün, m.231/9); etiket tamamlık vurgusu taşımıyor."}
+]}

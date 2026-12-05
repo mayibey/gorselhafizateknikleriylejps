@@ -1,0 +1,222 @@
+[
+ {
+  "id": "p35_orman_ozet_ozet_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/orman/orman_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p35_orman_ozet_ozet_0.png",
+  "ocr_metin": "6831 ORMAN KANUNU ÖZET - ORMAN BİR BAKIŞTA\nYASAK\nFİİLLER\nİZİN:\nBAKANLIK/\nOGM\nİZİN\nBAKANLIK\nOGM\niziN + YIKIM\n49-29\nKAMU İZNİ\nDAMGASIZ\nNAKİL YOK\nOGM\nDAMGA\nJANDARMA/\nMUHTAR'A\nBİLDİR\n4 KM\nANIZ\nYASAK\nORMAN\nMEMURU\nKOLLUK\nsilahı\nEL KOYMA-\nARAMA:\nSAVCI,\nYOKSA\nORMAN ŞEFİ\nSAVCI\n%10\n%15\nüstü\nOGM İZNİ\nCUMHURBAŞKANI\nYOKSAK\n[ORMAN ŞEFİ\nyasak - yıkım/\nma_ 49-29\ndamgasız\nnakil yok\nanız yasak\nmemur\nKOLLUK,\nsilah\nCumhurbaşkanı\nsavcı yoksa\norman şefi\nAKLINA çiviLE\nOrman memuru kolluktur; izin Bakanlık-OGM, el koyma-arama savcı yoksa orman şefi, jandarma yardıma mecbur.",
+  "bolge": "JANDARMA = YARDIMA MECBUR",
+  "iddia": "Yardım yükümlüsü yalnız jandarma değil; polis, köy muhtarı ve bekçiler de. Dev yazı yalnız jandarmayı öne çıkarıyor. Aynı şekilde 'JANDARMA / MUHTAR'A BİLDİR' yangın ihbarında orman idaresi ve mülki amiri dışarıda bırakıyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/8. 6831 ORMAN KANUNU.txt",
+  "kanun_kodlama": "cp1254",
+  "madde": null
+ },
+ {
+  "id": "p35_orman_ozet_ozmakamxayirt_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/orman/orman_ozet_ozmakamxayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p35_orman_ozet_ozmakamxayirt_0.png",
+  "ocr_metin": "6831 ORMAN KANUNU AYIRT - MAKAM - MAKAM\nKİM YAPAR?\nizin: BAKANLIK / OGM\nCUMHURBAŞKANI\nyıkım: OGM\norman memurunun\nsilahla teçhizini belirleme\nTARIM VE\nORMAN\nBAKANLIĞI\nmadencilik +\nbüyük kamu\ntesisi izni\nORMAN\nGENEL\nMÜDÜRLÜĞÜ\nkaçak yapıyı\nkararsız YIK +\nocak-balık 29 yıl izin\nCUMHURİYET\nSAVCISI\nel koyma /\narama (asıl)\nsilah: CUMHURBAŞKANI\nel koyma-arama:\nSAVCI yoksa ŞEF\nORMAN\nİŞLETME ŞEFİ /\nORMAN ŞEFİ\nsavcı yoksa\nel koyma-arama\nYAZILI EMİR\nBAKANLIK 4-, DGM\n(izin türüne göre)\nSAVCI 4-, ORMAN ŞEFİ\n(yedek)\nAKLINA çiviLE\nİzin Bakanlık-OGM, yıkım OGM, silah Cumhurbaşkanı,\nel koyma-arama savcı yoksa orman şefi.",
+  "bolge": "orman memurunun silahla teçhizini belirleme",
+  "iddia": "Cumhurbaşkanı kürsüsünde yalnız silah var; m.17'de Cumhurbaşkanı kararıyla yayla alanı ilanı da yetkisi, kartta eksik. 'KİM YAPAR?' ayırt kartında en sık sorulacak maddelerden biri atlanmış (mehaz: 'Cumhurbaşkanı kararı ile yayla alanı olarak ilan edilir').",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/8. 6831 ORMAN KANUNU.txt",
+  "kanun_kodlama": "cp1254",
+  "madde": null
+ },
+ {
+  "id": "p35_orman_ozet_surexayirt_0",
+  "tur": "ogreticilik",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/orman/orman_ozet_surexayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p35_orman_ozet_surexayirt_0.png",
+  "ocr_metin": "6831 ORMAN KANUNU • AYIRT - SÜRELER - SÜRELER & ORANLAR\n49 99\n29\nYIL\n4 KM anız\nKM\nHACİM\nAKLINA çiviLE\nAĞIRLIK\n49+99 yıl kamu izni, 29 yıl OGM izni, 2 yıl iptal, %10-%15 fazlalık, 4 km anız.",
+  "bolge": "2 YIL iptal",
+  "iddia": "Sayıların neye bağlandığı kartta yok: '2 yıl iptal' neyin (OGM izni, işletmeye almama) iptali; '%10 / %15 fazlalık' neyin fazlalığı; '49→99 / 29 YIL izin' hangi makamın izni. Kanun maddeleri etiketlenmemiş, ezber için bağlam eksik. Alt üçte biri boş.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/8. 6831 ORMAN KANUNU.txt",
+  "kanun_kodlama": "cp1254",
+  "madde": null
+ },
+ {
+  "id": "p36_suurunleri_m19_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m19_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m19_1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • M 19 -\n. PATLAYICI/ ZARARLI MADDE YASAĞI* İSTİSNA\nPatlayıcı/zehir/sönmemiş\nkireç MUTLAK YASAK\nNIÜJRE\nelektrik/elektroşok/\nhava tazyiki İZİNLE\nELEKTRİK ELEKTROŞOK •\nHAVA TAZYİKİ\nBAKANLIK\nini :\nAKLINA çiviLE\nİSTİSNALAR\n(iziNSiz SERBEST)\nOLTA + ELEKTROŞOK\n(deniz) serbest\nbelli güçte\nAYDINLATMA v' serbest\nPatlayıcı zehir elektrikle avlanmak yasak; denizde oltayla çıkarmada\nelektroşok izinsiz serbest.",
+  "bolge": "Patlayıcı zehir elektrikle avlanmak yasak; denizde oltayla çıkarmada elektroşok izinsiz serbest.",
+  "iddia": "ÇİVİLE satırı elektrikle avlanmayı kayıtsız yasak gösteriyor; kanunda elektrik/elektroşok/hava tazyiki Bakanlık izniyle serbest, yalnız izinsiz yasak. Hava tazyiki ve izin şartı satırda yok, resimdeki 'İZİNLE' kapısıyla çelişiyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "19"
+ },
+ {
+  "id": "p36_suurunleri_m21_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m21_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m21_1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • M.21 — YABANCILARIN AVCILIK YASAĞI + İSTİSNA\nYabancıavclllğıe\nBakanlık izniyle\nTURİST ARAŞTIRMACI\nAKLINA çiviLE\nYabancı avcılığı yasak; istisnası izinli turist ve araştırmacıdır.",
+  "bolge": "Yabancı avcılığı yasak; istisnası izinli turist ve araştırmacıdır.",
+  "iddia": "Bakanlık müsaadesi şartı yalnız etüt/araştırma çalışanı yabancılar için var; turist doğrudan müstesna. Görselde 'Bakanlık izniyle' kapısı hem TURİST hem ARAŞTIRMACI üstünde duruyor ve ÇİVİLE 'izinli turist' diyor; turistin izne bağlı olduğu izlenimi yanlış.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "21"
+ },
+ {
+  "id": "p36_suurunleri_m22_1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m22_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m22_1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU M.22 —\nAKARSU ENGELİ / BALIK GEÇİDİ (20 M, DSİ)\nBALIK GEÇİDİ\nzorunlu\n20 M üstü\ngeçit VEYA\nalternatif\nizinsiz\nengel\nBALIK GEÇİDİ\nzorunlu\nBALIK\nGEÇİDİ\nBALIK GEÇİDİ\nTEO\n20 M\nVEYA\nASANSÖR\n20 M üstü -ş\ngeçit VEYA alternatif\nizinsiz\nengel\nDSİ\ninşaat tekniği:\nDSİ\nAKLINA çiviLE\nİzinsiz akarsu engeli yasak balık geçidi şart; 20 metre üstü alternatif teknik DSİ'de.",
+  "bolge": "20 M üstü → geçit VEYA alternatif",
+  "iddia": "Alternatif tedbir serbest seçim değil; yalnız 20 m üstü yapılarda, masrafı müteşebbise ait bilimsel inceleme geçidin işlevsiz olacağını gösterirse mümkün. 'VEYA' bu şartı gizliyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "22"
+ },
+ {
+  "id": "p36_suurunleri_m22_1_1",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m22_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m22_1_1.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU M.22 —\nAKARSU ENGELİ / BALIK GEÇİDİ (20 M, DSİ)\nBALIK GEÇİDİ\nzorunlu\n20 M üstü\ngeçit VEYA\nalternatif\nizinsiz\nengel\nBALIK GEÇİDİ\nzorunlu\nBALIK\nGEÇİDİ\nBALIK GEÇİDİ\nTEO\n20 M\nVEYA\nASANSÖR\n20 M üstü -ş\ngeçit VEYA alternatif\nizinsiz\nengel\nDSİ\ninşaat tekniği:\nDSİ\nAKLINA çiviLE\nİzinsiz akarsu engeli yasak balık geçidi şart; 20 metre üstü alternatif teknik DSİ'de.",
+  "bolge": "İzinsiz akarsu engeli yasak balık geçidi şart; 20 metre üstü alternatif teknik DSİ'de.",
+  "iddia": "DSİ alternatif tekniği belirlemiyor; bilimsel incelemeyi Bakanlık yapar/yaptırır, DSİ ise geçit ve diğer yapıların (yalnız 20 m üstü değil) proje onayı, kontrol ve kabulünü inşaat tekniği açısından yapar. Cümle yetkiyi yanlış kuruyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "22"
+ },
+ {
+  "id": "p36_suurunleri_m2_2_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m2_2.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m2_2_0.png",
+  "ocr_metin": "1380 SÜ ÜRÜNLERİ KANUNU • M 2-\n. Tanım -TANIM:\nO SABİT DALYAN\n@ YÜZER DALYAN\nikisi farklı!\nSABİT dibe çakılı\n@ Dip TROLÜ\nKOMBİNE\ndip + orta su\nDİP tabanı tarar\nYÜZER suya asılı\n@ORTA SU TROLÜ\nORTA SU ortadan süzer\nSABİT dibe çakılı • YÜZER suya asılı\nDİP tabanı tarar / ORTA SU ortadan süzer • KOMBİNE dip+ortasu\nAKLINA çiviLE\nSabit dalyan dibe çakılı yüzer suya asılı;\ndip trolü tabanı tarar orta su ortadan süzer.",
+  "bolge": "1380 SÜ ÜRÜNLERİ KANUNU"
+ },
+ {
+  "id": "p36_suurunleri_m33_1_0",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m33_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m33_1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU M.33 -\nKORUMA-KONTROL KOLLUĞU (ZABIT / EL KOYMA)\nKOLLUK:\nJANDARMA / SAHİL GÜVENLİK /\nGÜMRÜK / ORMAN / ZABITA\nZABIT\nTUT\nZABIT\nVARAKAY\n2 EL KOY\nEL KOYMA\nMÜHÜRLÜDÜR\n3\nCEZA\nKES\nZABIT tut -r EL KOY\nCEZA kes (Ek.3 çerçevesinde)\njandarma/emniyet\nyoksa:\nMUHTAR\nJANDARMA/\nEMNİYET\nYOK\nZABIT\nTUTAR\nZABIT\nVARAKAY\nDEVREYE GİRER\nZABIT TUTAR\nEL KOYAR\nCEZA KESER\n(Ek.3 çerçevesinde)\nEL KOYMA\nİjHİjRLÜDUR.\nCEZA KESER\nEL KOYAR\n(Ek.3 çerçevesinde)\nAKLINA çiviLE\nKolluk zabıt tutar el koyar ceza keser;\njandarma emniyet yoksa köyde muhtar devreye girer.",
+  "bolge": "JANDARMA / SAHİL GÜVENLİK / GÜMRÜK / ORMAN / ZABITA",
+  "iddia": "Listede Bakanlık koruma-kontrol görevlileri (maddenin ilk sayılanı), emniyet, muhafız/bekçi/korucu yok. 'Jandarma/emniyet yoksa muhtar' kutusunda ise emniyet geçiyor; üst liste ile tutarsız. Ayrıca kanun muhtarla birlikte ihtiyar heyeti üyelerini de sayar.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "33"
+ },
+ {
+  "id": "p36_suurunleri_m36_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m36_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m36_1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • M.36-\nİDARİ PARA CEZASI + TEKRAR 2 KAT (2 YIL)\nİHLAL ANINDA\nİDARİ\nPARA\nCEZASI\nKOLLUK\nYANDA 2 YIL DOLMADAN\nAYNI Kişi YENİDEN İHLAL\n3 CEZA x2\nİKİ KATINA ÇIKAR\nİDARİ\nPARA\nCEZASI\nKOLLUK\nİDARİ\nPARA\nCEZASI\nAKLINA çiviLE\ntespitten\n2 YIL içinde\nTEKRAR\nCCCCC\nHARİÇ\nve (j)/2\nhariç\nİhlalin cezası idari para; tespitten 2 yıl içinde\ntekrarda ceza iki katına çıkar.",
+  "bolge": "YANDA 2 YIL DOLMADAN AYNI KİŞİ YENİDEN İHLAL"
+ },
+ {
+  "id": "p36_suurunleri_m36_3_0",
+  "tur": "uydurma",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m36_3.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m36_3_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU M.36 - İDARİ PARA CEZASI TUTARLARI (TEMEL BENTLER)\nCEZA TARİFESİ\n0\nRUHSATSIZ\nAVCILIK\n(m.3)\n1.000-5.000 /\ngemi\n5,000-50.000\nRUHSATSIZ :\nPATLAYICI\n(m. 19)\n10.000\nEL KOYMA\nPATLAYICI/YABANCI\nYABANCI\n(mil)\n20.000\nEL KOYMA\nTROL YASAK\nALAN\n(m.24/1-a)\nkişi 10.000 /\ngemi 20.000\n2 yılda tekrar\ntaban tutar —\nher yıl yeniden\ndeğerIenir\nSATIŞ/NAKİL\n(m.25)\n5.000 / 10.000\nm.25/3: 5.000-\n100.000\n1.000-50.000 10.000/20.000 + el\nTROL yasak alan\n10.000/20.000\nAKLINA çiviLE\nSATIŞ/NAKİL\n5.000/10.000\nRuhsatsız avcılık en düşük; yabancı ve trol ağır, patlayıcı ile satışta el koyma da var.",
+  "bolge": "taban tutar — her yıl yeniden değerlenir",
+  "iddia": "Mehaz metninde (Ek 3 dahil dosya kesik) bu cümle yok; yeniden değerleme ayrı bir mevzuata dayanıyorsa ve tutarlar güncel olmayabilir. Doğrulanamadı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "36"
+ },
+ {
+  "id": "p36_suurunleri_m36_3_1",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m36_3.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m36_3_1.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU M.36 - İDARİ PARA CEZASI TUTARLARI (TEMEL BENTLER)\nCEZA TARİFESİ\n0\nRUHSATSIZ\nAVCILIK\n(m.3)\n1.000-5.000 /\ngemi\n5,000-50.000\nRUHSATSIZ :\nPATLAYICI\n(m. 19)\n10.000\nEL KOYMA\nPATLAYICI/YABANCI\nYABANCI\n(mil)\n20.000\nEL KOYMA\nTROL YASAK\nALAN\n(m.24/1-a)\nkişi 10.000 /\ngemi 20.000\n2 yılda tekrar\ntaban tutar —\nher yıl yeniden\ndeğerIenir\nSATIŞ/NAKİL\n(m.25)\n5.000 / 10.000\nm.25/3: 5.000-\n100.000\n1.000-50.000 10.000/20.000 + el\nTROL yasak alan\n10.000/20.000\nAKLINA çiviLE\nSATIŞ/NAKİL\n5.000/10.000\nRuhsatsız avcılık en düşük; yabancı ve trol ağır, patlayıcı ile satışta el koyma da var.",
+  "bolge": "Ruhsatsız avcılık en düşük; yabancı ve trol ağır, patlayıcı ile satışta el koyma da var.",
+  "iddia": "Kanunda el koyma yalnız patlayıcı ve satışta değil; yabancı, trol (m.24/1-a), ruhsatsız avcılık ve satış/nakil için de var. ÇİVİLE cümlesi yanıltıcı ve belirsiz (ne 'ağır' demek?). Trol kişi 10.000 patlayıcı ile eşit, yabancı 20.000.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "36"
+ },
+ {
+  "id": "p36_suurunleri_m3_1_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m3_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m3_1_0.png",
+  "ocr_metin": "1380 SÜ ÜRÜNLERİ KANUNU M.3 - RUHSAT TEZKERESİ ZORUNLULUĞU (BAKANLIK\nRUHSAT/İZİN\nBAKANLIK mührü\nTicari\nAVCILIK da\nYETİŞTİRİCİLİK\nJ ı [Illiıııııııııııll\n+ gemi 4\nvasıtası\nistenince\nGÖSTER\nRUHSAT\nTEZKERESİ\nBAKANLIK\nAKLINA çiviLE\nTicari avcılık ya da yetiştiricilik gemisi için ruhsat Bakanlıktan alınır, istenince gösterilir.",
+  "bolge": "1380 SÜ ÜRÜNLERİ KANUNU · M.3 — RUHSAT TEZKERESİ ZORUNLULUĞU (BAKANLIK"
+ },
+ {
+  "id": "p36_suurunleri_m3_1_1",
+  "tur": "eksik_unsur",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_m3_1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_m3_1_1.png",
+  "ocr_metin": "1380 SÜ ÜRÜNLERİ KANUNU M.3 - RUHSAT TEZKERESİ ZORUNLULUĞU (BAKANLIK\nRUHSAT/İZİN\nBAKANLIK mührü\nTicari\nAVCILIK da\nYETİŞTİRİCİLİK\nJ ı [Illiıııııııııııll\n+ gemi 4\nvasıtası\nistenince\nGÖSTER\nRUHSAT\nTEZKERESİ\nBAKANLIK\nAKLINA çiviLE\nTicari avcılık ya da yetiştiricilik gemisi için ruhsat Bakanlıktan alınır, istenince gösterilir.",
+  "bolge": "Ticari avcılık ya da yetiştiricilik gemisi için ruhsat Bakanlıktan alınır, istenince gösterilir.",
+  "iddia": "ÇİVİLE yalnız gemiyi söylüyor; kişiler (gerçek/tüzel) ve 'ruhsat tezkeresi veya izin' ayrımı eksik. Ticari avcılık yapan kişi de ruhsat almak zorunda.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": "3"
+ },
+ {
+  "id": "p36_suurunleri_ozet_ek3x1_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_ek3x1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_ek3x1_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • EK 3-\nCEZA UYGULAMA YETKİSİ + 15 GÜN / ı AY\nÜST KORİDOR - PARA CEZASI (KİM UYGULAR)\nKARA\nA5üYENLiK\nMÜLKİ\nAMİR\np ARA\nPARA CEZASI YETKİSİ\nDENİZ\nSAHİL\nGÜVENLİK\nMNDARMA SAHİL ORMAN ZABITA\nm.33 GÖREVLİSİNE DEVİR\nm.33 GÖREVLİLERİ\nALT KORİDOR - MÜLKİYET (KÜÇÜK YAN BEAT)\nSÜRELER\n15 GÜN\nDAVA\nPARF\nı AY\nÖDE\nMÜLKİYET\nMÜLKİYET YETKİSİ\n(KAMUYA GEÇİRME)\nDEVİR (VALİ)\nİLDEKİ\nMÜLKİ İDARE\nAMİRİ\nTARIM VE\nİL MüDüRLûĞü\nBAKANLIK\nİL MÜDÜRÜ\nAKLINA çiviLE\nCezayı mülki amir denizde Sahil Güvenlik uygular;\nVali mülkiyet yetkisini il müdürüne devredebilir,\n15 günde dava 1 ayda ödeme.",
+  "bolge": "15 GÜN → DAVA İDARE MAHKEMESİ",
+  "iddia": "Mehaz dosyası Ek 3'ten önce kesiliyor (mehazda yok), doğrulanamadı. Ek 3 metninden 15 gün/1 ay süreleri, itiraz mercii (idare mahkemesi mi sulh ceza mı) ve yetki devri tek tek kontrol edilmeli; m.33 ise kolluğu da para cezası kesmeye yetkili sayıyor, bu kartın 'cezayı mülki amir keser' anlatımıyla gerilim var.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p36_suurunleri_ozet_ek3x1_1",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_ek3x1.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_ek3x1_1.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • EK 3-\nCEZA UYGULAMA YETKİSİ + 15 GÜN / ı AY\nÜST KORİDOR - PARA CEZASI (KİM UYGULAR)\nKARA\nA5üYENLiK\nMÜLKİ\nAMİR\np ARA\nPARA CEZASI YETKİSİ\nDENİZ\nSAHİL\nGÜVENLİK\nMNDARMA SAHİL ORMAN ZABITA\nm.33 GÖREVLİSİNE DEVİR\nm.33 GÖREVLİLERİ\nALT KORİDOR - MÜLKİYET (KÜÇÜK YAN BEAT)\nSÜRELER\n15 GÜN\nDAVA\nPARF\nı AY\nÖDE\nMÜLKİYET\nMÜLKİYET YETKİSİ\n(KAMUYA GEÇİRME)\nDEVİR (VALİ)\nİLDEKİ\nMÜLKİ İDARE\nAMİRİ\nTARIM VE\nİL MüDüRLûĞü\nBAKANLIK\nİL MÜDÜRÜ\nAKLINA çiviLE\nCezayı mülki amir denizde Sahil Güvenlik uygular;\nVali mülkiyet yetkisini il müdürüne devredebilir,\n15 günde dava 1 ayda ödeme.",
+  "bolge": "ALT KORİDOR — MÜLKİYET (KÜÇÜK YAN BEAT)"
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozet_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_ozet_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • ÖZET - GENEL HARİTA\nBAKANLIK\ntanım\n(m.2)\nruhsat\n(m.3)\nyasaklar\n(m.4.32)\nZABIT\nKİLİT\nkolluk kontrol j\nel koyma\n(m.33)\ntanım *ruhsat*\nyasak* kontrol Ş\nel koyma süre\nA AKLINA çiviLE\n15g/1ay\nMÜLKiAMiRÎş'f\n.şAHiL\nGUVENLiK\nmülki amir/\nSahil Güvenlik\nTanımla ruhsatla yasakla kontrol et el koy; mülkiyeti Vali geçirir cezayı mülki amir keser.",
+  "bolge": "yasaklar (m.4-32)",
+  "iddia": "m.4-32 'yasaklar' değil; m.4 kiralama, m.13 tesis, m.17 kooperatif vb. içeriyor, yasaklar çoğunlukla m.19-25 (Bölüm IV). Aralık yanlış genelleme, doğrulanamadı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozet_1",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_ozet.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_ozet_1.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • ÖZET - GENEL HARİTA\nBAKANLIK\ntanım\n(m.2)\nruhsat\n(m.3)\nyasaklar\n(m.4.32)\nZABIT\nKİLİT\nkolluk kontrol j\nel koyma\n(m.33)\ntanım *ruhsat*\nyasak* kontrol Ş\nel koyma süre\nA AKLINA çiviLE\n15g/1ay\nMÜLKiAMiRÎş'f\n.şAHiL\nGUVENLiK\nmülki amir/\nSahil Güvenlik\nTanımla ruhsatla yasakla kontrol et el koy; mülkiyeti Vali geçirir cezayı mülki amir keser.",
+  "bolge": "Tanımla ruhsatla yasakla kontrol et el koy; mülkiyeti Vali geçirir cezayı mülki amir keser.",
+  "iddia": "m.33 kolluğu da para cezası kesmeye yetkili sayar (kendi M.33 kartı 'ceza keser' diyor); özet 'ceza mülki amir' diyerek tutarsız. Ek 3 mehazda yok, doğrulanamadı.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p36_suurunleri_ozet_ozmakamxayirt_0",
+  "tur": "yanlis_hukum",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_ozmakamxayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_ozmakamxayirt_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • AYIRT —\nMAKAMLAR — HANGİ MAKAM NEYİ YAPAR\nBAKANLIK\nRUHSAT/İZİN\nRUHSAT\nVALİ\nVALİ\nMÜLKİYETİ\nKAMUYA GEÇİRME\nMÜLKİ AMİR /\nSAHİL GÜVENLİK -ş\nİDARİ PARA CEZASI\nM.33\nKOLLUK\njandarma / sahil güvenlik\ngümrük / orman / zabıta\nmuhtar\nMÜLKİYET\nKAMUYA\nVALİ\nPARA CEZASI\nMÜLKİ AMİR /\nSAHİL GÜVENLİK\nDSİ\nBALIK GEÇİDİ\nİNŞAAT TEKNİĞİ\nBALIK GEÇİDİ\nTEKNİĞİ\nDSİ\nYANLIŞ EŞLEŞTİRME ÖRNEĞİ\nDOĞRU EŞLEŞTİRME\nMÜLKİ AMİR /\nVALİ\nSAHİL GÜVENLİK\n-h BAKANLIK\nMülkiyet kararını\nBakanlığa götürmek\nYANLIŞTIR.\nVALİ\nYANLIŞTIR.\nAKLINA çiviLE\nRuhsat Bakanlık mülkiyet Vali para cezası mülki amir balık geçidi tekniği DSİ.",
+  "bolge": "MÜLKİ AMİR / SAHİL GÜVENLİK → İDARİ PARA CEZASI",
+  "iddia": "M.33 kolluğu (jandarma vb.) da para cezası keser; görsel kolluğu ayrı bir ✓ oku ile mülki amire bağlıyor ama 'devir' kuralı açıklanmıyor. Ek 3 mehazda yok, doğrulanamadı. Ayrıca kolluk yoksa 'muhtar' da aynı kutuda ceza yetkilisi gibi görünüyor.",
+  "kanun_dosyasi": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/mehaz/6.1380 SAYILI SU ÜRÜNLERİ KANUNU.txt",
+  "kanun_kodlama": "utf-8",
+  "madde": null
+ },
+ {
+  "id": "p36_suurunleri_ozet_sucxcezaxayirt_0",
+  "tur": "yazim",
+  "gorsel_png": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/png/suurunleri/suurunleri_ozet_sucxcezaxayirt.png",
+  "kirpma": "D:/Mevzu/JSPS/uygulama/scratchpad/gorsel-denetim/kanit/img/p36_suurunleri_ozet_sucxcezaxayirt_0.png",
+  "ocr_metin": "1380 SU ÜRÜNLERİ KANUNU • AYIRT — YAPTIRIM — İDARİ YAPTIRIM Ml ADLİ CEZA Ml\nTROL\nYASAK ALAN\n(m.24/1-a)\nnormal -4 İDARİ\n(para + mülkiyet)\nİDARİ\nDOSYA\n2 YIL\nADLİ\nDOSYA\nİZİNSİZ\nYURT Dişi I\nCANLI GİRİŞ\n625/3),\nTROL yasak alan\n(m.24/1-a)\n2 yılda tekrar ADLİ\nizinsiz yurt dışı/canlı\n(m.25/3)\n2 yılda tekrar ADLİ\nADLİ 1-3 yıl hapis\n+ 5.000-10.000 gün\n+ müsadere\nİDARİ\nDOSYA\nS AKLINA çiviLE\nADLİ\nNormalde idari yaptırım; ağır fiilin 2 yıl içinde tekrarında iş hapse ve müsadereye döner.",
+  "bolge": "Normalde idari yaptırım; ağır fiilin 2 yıl içinde tekrarında iş hapse ve müsadereye döner."
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_mek1_1",
+ "baslik": "1774 KİMLİK BİLDİRME KANUNU · EK M.1 — KONAKLAMA TESİSİ: ANLIK BİLDİRİM",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8.5,
+  "genel": 8.5
+ },
+ "ozet": "Otel resepsiyonundaki yeni kayıt, aynı anda karakoldaki terminal ekranına düşer; günü gününe tutulan kayıtlar terminal bağlantısıyla anlık bildirilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Konaklama tesisi terminale bağlı, kayıtlarını kolluğa anlık bildirir.",
+   "mehaz": "tüm kayıtlarını bilgisayarda günü gününe tutmak, genel kolluk kuvvetlerinin bilgisayar terminallerine bağlanarak mevcut bilgi, belge ve kayıtları genel kolluk kuvvetlerine anlık olarak bildirmek zorundadırlar.",
+   "aciklama": "Hüküm doğru; ancak yükümlülüğün 2. maddedeki tüm konaklama tesislerine ait olduğu ve bağlanmamanın cezası bu kartta yok (ceza ayrı kartta)."
+  }
+ ],
+ "acildi": true
+}

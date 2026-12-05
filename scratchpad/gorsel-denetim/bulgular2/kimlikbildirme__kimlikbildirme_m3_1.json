@@ -1,0 +1,30 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m3_1",
+ "baslik": "1774 Kimlik Bildirme Kanunu · M.3 — İŞLETİCİ BİLDİRİMİ: AÇILMADAN / 24 SAAT",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7.5
+ },
+ "ozet": "Sorumlu işleticinin kimliği tesis açılmadan, değişirse 24 saat içinde kolluğa bildirilir; devirde işletici ve yönetici müşterek sorumlu, kamu tesisinde amir/müdür sorumlu.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "açılmadan önce: işletici bildir",
+   "mehaz": "kimlikleri, tesis açılmadan evvel müessesenin sahibi veya kanuni temsilcisi tarafından, örneğine uygun şekilde, en yakın kolluk örgütüne bildirilir.",
+   "aciklama": "Etiket ve ÇİVİLE ('İşletici tesis açılmadan bildirilir') sorumlu işleticiyi bildirimi yapan gösteriyor; kanunda bildirimi sahip veya kanuni temsilci yapar, bildirilen şey sorumlu işleticinin kimliğidir. Sınavda 'kim bildirir' sorusunda yanıltabilir."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "kamu tesisi: amir/müdür sorumlu",
+   "mehaz": "Kamu kuruluşlarına ait tesislerin amir ve müdürleri işletici gibi sorumludurlar.",
+   "aciklama": "Kamu tesisi etiketi, işletici+yönetici 'MÜŞTEREK' sahnesine konmuş; hüküm doğru ama sahne eşleşmesi karışık. Ayrıca 'değişirse: 24 SAAT' etiketi neyin değiştiğini (sorumlu işletici) söylemiyor."
+  }
+ ],
+ "acildi": true
+}

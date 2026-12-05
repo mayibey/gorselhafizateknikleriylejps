@@ -1,0 +1,8 @@
+{"gorsel":"tufekler/tufekler_m14_2","acildi":true,"baslik":"2521 TÜFEKLER YÖNETMELİĞİ · M.14 — BELGE YOK: ı-i-j KİŞİ HÂLİ (2/2)",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+"ozet":"M.14'ün ı, i, j bentlerini (kısıtlı/kamu hizmetinden yasaklı, akıl-ruh hastası, 18 yaş altı) üç satırda sayıp kesinleşmiş mahkûmiyet notu ve TCK m.7 istisnasını yanına ekliyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"i: akıl/nörolojik","mehaz":"ı) Kısıtlı olanlar ile Kamu hizmetinden yasaklılar,\n i) Akıl hastası veya psikolojik ve nörolojik rahatsızlıkları olanlar,","aciklama":"Birinci rozet ve alt etiket noktalı 'i' harfiyle verilmiş gibi; ı ile i bentleri ayrışmıyor (iki rozet de 'i' görünüyor). Başlıktaki 'ı-i-j' ile rozet harfleri tutarsız."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"Kesinleşmemiş mahkumiyet bu kategoriye girmez.","mehaz":"Bu madde de belirtilen mahkumiyet, kesinleşmiş mahkumiyettir.","aciklama":"Kesinleşmiş mahkûmiyet şartı a-h bentlerindeki mahkûmiyetler için; ı-i-j (kısıtlılık, hastalık, yaş) mahkûmiyete bağlı değil. Görsel bunu ı-i-j başlığının yanına koyunca karışıklık yaratıyor."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İZİN KAPISI","mehaz":"","aciklama":"'İzin Kapısı' süs adı; kanunda yok, gerçek kurum gibi okunmamalı."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"AF / SİLİNME KAPISI (a-h)","mehaz":"","aciklama":"Alt orta küçük panelde yazılar çok küçük, 'AF' önünde kırpık işaret var."}]}

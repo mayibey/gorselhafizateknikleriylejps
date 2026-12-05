@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m2_1",
+ "baslik": "1774 Kimlik Bildirme Kanunu · M.2 — KONAKLAMA TESİSİ: GÜNÜ GÜNÜNE",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Otel resepsiyonunda kimlik alınıp kayıt defterine günü gününe işlenir, kayıtlar kolluğa her an hazır tutulur, DİE'ye talep hâlinde verilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Konaklayanın kimlik ve giriş-çıkışı günü gününe tutulur, kolluğa her an hazır.",
+   "mehaz": "kimlik ve geliş- ayrılış kayıtlarını, örneğine ve usulüne uygun şekilde günü gününe tutmak, genel kolluk örgütlerinin her an incelemelerine hazır bulundurmak, Devlet İstatistik Enstitüsüne, talebi halinde vermek zorundadırlar",
+   "aciklama": "ÇİVİLE satırı sorumlu işleticiyi (yükümlü) ve DİE'ye talep hâlinde verme unsurunu söylemiyor; DİE yalnız sahnede küçük etiketle var. Hüküm yanlış değil, özet eksik."
+  }
+ ],
+ "acildi": true
+}

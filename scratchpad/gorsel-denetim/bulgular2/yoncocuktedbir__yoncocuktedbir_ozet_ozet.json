@@ -1,0 +1,9 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_ozet_ozet","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ • ÖZET — YÖNETMELİĞİN İSKELETİ",
+"puan":{"dogruluk":5,"yazim":9,"ogreticilik":6,"genel":6},
+"ozet":"Çocuk hâkimi mührü altında taş kuyu gibi dizilmiş beş tedbir (danışmanlık, eğitim, bakım, sağlık, barınma), 5-3-30 süre dişlileri, gizlilik damgası ve 18'de biten kum saati ile yönetmeliği özetliyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"5-3-30 SÜRE","mehaz":"Kurum tarafından çocuğun Kuruma geldiği tarihten itibaren en geç beş gün içinde çocuk hâkimine müracaat edilir. Hâkim tarafından, üç gün içinde talep hakkında karar verilir.","aciklama":"Dişlilerde '5 SAAT', '3 SAAT', '30 SAAT' yazıyor; kanunda süreler gündür (5 gün başvuru, 3 gün karar, en fazla 30 gün acil korunma). Birim yanlış öğretiliyor."},
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"30 SAAT","mehaz":"Acil korunma kararı en fazla otuz günlük süre ile sınırlı olmak üzere verilebilir.","aciklama":"Acil korunma süresi otuz gündür, otuz saat değil."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"5 tedbir + hâkimin mührü","mehaz":"","aciklama":"'Hâkimin mührü' ifadesi yönetmelikte yok, neyi anlattığı belirsiz; 5-3-30'un neye ait olduğu (acil korunma) da ÇİVİLE satırında söylenmiyor, süreler anlamsız rakam yığını kalıyor."}
+]}

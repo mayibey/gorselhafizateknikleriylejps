@@ -1,0 +1,18 @@
+{"gorsel":"trafik/trafik_m5_1","acildi":true,
+ "baslik":"2918 Karayolları Trafik Kanunu · M.5 — İÇİŞLERİ BAKANLIĞININ GÖREV VE YETKİLERİ",
+ "puan":{"dogruluk":7,"yazim":9,"ogreticilik":6,"genel":7},
+ "ozet":"Ortada İçişleri mührü, çevresinde plaka, belge, kaza tutanağı ve denetim defteri olan masa sahnesiyle bakanlığın dört görevini gösteriyor; görevler doğru ama maddenin 11 bendinden yalnız dördü var ve 'tek çatı' ifadesi fazla.",
+ "bulgular":[
+ {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli",
+  "alinti":"Tescil belge denetim ve kaza tutanağının tek çatısı İçişleri'dir.",
+  "mehaz":"İçişleri Bakanlığının görev ve yetkileri şunlardır: a) Araçları, ... denetlemek. ... k) Ayrıca bu Kanunla ve bu Kanuna göre çıkarılmış olan yönetmeliklerle verilen diğer görevleri yapmak.",
+  "aciklama":"Madde İçişleri'nin görevlerini sayıyor ama 'tek yetkili' demiyor; denetim ve kaza tespitinde başka kurumların (ör. 6. maddedeki görevliler, Karayolları, belediye) görev ve yetkileri de başka maddelerde var. 'Tek çatı' kanunda olmayan bir kesinlik katıyor."},
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"Tescil belge denetim ve kaza tutanağının tek çatısı İçişleri'dir.",
+  "mehaz":"b) Duran ve akan trafiği düzenlemek ve yönetmek. ... h) Ülke çapında taşıtların ve sürücülerin sicillerini tutmak ... i) Trafik kazalarının oluş nedenleri ile ilgili ... istatistik verileri ve bilgilerini toplamak",
+  "aciklama":"Trafiği düzenleme ve yönetme, sicil tutma, kaza istatistiği, sigorta için bilgi verme, hasta/yaralı yakınlarına haber verme görselde yok; sınavda sık sorulan sicil ve istatistik eksik."},
+ {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"BELGE",
+  "mehaz":"g) Sürücülerin belgelerini vermek.",
+  "aciklama":"'BELGE' etiketi hangi belge olduğunu söylemiyor (sürücü belgesi mi, araç belgesi mi); karttaki ikon sürücü belgesi gibi ama yazı belirsiz. 'DENETİM' için kapalı defter çizimi de denetimi anlatmıyor."}
+ ]}

@@ -1,0 +1,8 @@
+{"gorsel":"brtck/brtck_m282_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.282 — MALVARLIĞINI AKLAMA",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+"ozet":"Çamaşır makinesi metaforuyla kanlı 'SUÇ GELİRİ' parası meşru görünür hâle getiriliyor veya yurt dışına çıkıyor; alt sınırı 6 ay olan kaynak suç ve 3-7 yıl + adli para cezası vurgulanıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Suç gelirini meşru göstermek ya da yurt dışına çıkarmak aklamadır (3-7 yıl).","mehaz":"Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.","aciklama":"2. fıkra (bilerek satın alma/bulundurma/kullanma, 2-5 yıl) ve 3. fıkra (kamu görevlisi/meslek sahibi için yarı artırım) görselde yok; 'adli para' miktarı (yirmibin güne kadar) da belirtilmemiş."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"SUÇI GELİRİ","mehaz":"","aciklama":"Para destesindeki eğik bantta 'SUÇ' sonrası fazladan 'I' benzeri işaret okunuyor; kırmızı bant üzerinde net değil."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"aklama = meşru göster","mehaz":"gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi","aciklama":"'Gizleme' maksadı ve 'çeşitli işlemlere tâbi tutma' fiili özetlenmemiş; tanım yalnız 'meşru göster'e indirgenmiş."}
+]}

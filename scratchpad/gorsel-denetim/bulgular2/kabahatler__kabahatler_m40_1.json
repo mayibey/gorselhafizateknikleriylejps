@@ -1,0 +1,46 @@
+{
+ "gorsel": "kabahatler/kabahatler_m40_1",
+ "acildi": true,
+ "baslik": "5326 KABAHATLER KANUNU • M.40 (1/1) — KİMLİĞİ BİLDİRMEME",
+ "puan": {
+  "dogruluk": 6,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7
+ },
+ "ozet": "Zabıta memuru kimlik soruyor, genç elini yüzüne kapatıp reddediyor; 1.764 TL (2026) idari para cezası makbuzu ve kimlik belirlenemezse savcıya haber/gözaltı akışı gösteriliyor.",
+ "bulgular": [
+  {
+   "tur": "uydurma",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "1.764 TL",
+   "mehaz": "bu görevli tarafından elli Türk Lirası idarî para cezası verilir.",
+   "aciklama": "Mehazda tutar 50 TL; 1.764 TL yeniden değerlemeli güncel tutar olarak yazılmış ve '(2026)' damgalı. Tutarın doğruluğu mehazdan doğrulanamadı, yıl damgalı tutar güncel kalmayabilir; ÇİVİLE satırında da aynı sayı var. Ek şüphe: aynı tarihli m.41 kartında 20 TL'lik tutar 564 TL gösteriliyor (x28,2); m.40'ta 50 TL -> 1.764 TL (x35,3). Katsayılar tutarsız, ikisi birden doğru olamaz."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "İDARİ PARA CEZASI VE YETKİSİ ZABITA",
+   "mehaz": "kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınan veya gerçeğe aykırı beyanda bulunan kişiye, bu görevli tarafından elli Türk Lirası idarî para cezası verilir.",
+   "aciklama": "Kanun 'kamu görevlisi' diyor (soran görevli cezayı verir); görsel yetkiyi yalnız zabıtaya bağlıyor ('YETKİLİ: ZABITA'). Jandarma/polis gibi diğer görevliler görünmüyor, yanıltıcı daraltma."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Kişi GÖZALTINA ALINIR",
+   "mehaz": "Bu kişi, kimliği açık bir şekilde anlaşılıncaya kadar gözaltına alınır ve gerekirse tutuklanır.",
+   "aciklama": "Gözaltının süresi (kimlik anlaşılıncaya kadar), gerekirse tutuklama ve kimlik belirlenince derhal sona erdirilmesi (3. fıkra) görselde yok; gözaltı koşulsuz gibi görünüyor. Ayrıca 'görevle bağlantılı olarak sorulması' şartı da eksik."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "TAHSİL EDİLDİ",
+   "mehaz": "",
+   "aciklama": "Makbuzdaki 'TAHSİL EDİLDİ' damgası ve imza kanunda yok, süs; ceza ödeme usulü bu maddede anlatılmıyor."
+  }
+ ]
+}

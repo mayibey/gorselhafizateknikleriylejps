@@ -1,0 +1,30 @@
+{
+ "gorsel": "tebligat/tebligat_m2_1",
+ "baslik": "7201 TEBLİGAT KANUNU · M.2 — MEMUR / ZABITA VASITASIYLA TEBLİGAT",
+ "puan": {
+  "dogruluk": 7,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 7
+ },
+ "ozet": "Soldaki yolda PTT/memur ile genel tebligat 'TEHİRİNDE ZARAR' bariyerine takılır; sağda mülki amirin emriyle zabıta zarfı taşır; maddenin 'özel hâl' ve gecikme durumları genel çizgiyle anlatılır.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "özel hâl",
+   "mehaz": "Diğer kanunlarda özel hüküm bulunması halinde veya tehirinde zarar umulan işlerde veya aynı yerde bulunan 1 inci maddede yazılı daire ve müesseseler arasında veya bu daire ve müesseselerde bulunan şahıslara yapılacak tebligat, kendi memurları veya mahalli mülkiye amirinin emriyle zabıta vasıtasıyla yaptırılır.",
+   "aciklama": "'özel hâl' etiketi kanunda üç ayrı durumu (başka kanunlarda özel hüküm, tehirinde zarar umulan işler, aynı yerdeki daire/müesseseler arası ve içindeki şahıslar) belirsiz tek kelimeyle geçiyor; aynı yerdeki daire arası tebligat hiç yer almıyor."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "Özel hâl veya gecikme zararında zarfı memur ya da mülki amir emriyle zabıta taşır.",
+   "mehaz": "tehirinde zarar umulan işlerde",
+   "aciklama": "Kanun 'tehirinde zarar umulan işlerde' diyor (zarar umulması yeterli); 'gecikme zararında' ifadesi zararın gerçekleşmesi gerekiyormuş gibi okunabilir. 'kendi memurları' ile PTT/tebliğ memuru ayrımı da net değil: 'genel yol: PTT / memur'."
+  }
+ ],
+ "acildi": true
+}

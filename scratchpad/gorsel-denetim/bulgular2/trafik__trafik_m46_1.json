@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m46_1", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.46 — TRAFİK SAĞDAN AKAR / ŞERİT",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+ "ozet": "Köprülü çok şeritli yolda en sol şeridi sürekli işgal eden kırmızı arabayı çarpıyla gösterip hıza uygun şerit ve geçiş için sol şerit kuralını anlatıyor; şerit değiştirme ve istisna şartları eksik.",
+ "bulgular": [
+  {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "trafik SAĞDAN akar",
+   "mehaz": "Madde 46 – Karayollarında trafik sağdan akar.",
+   "aciklama": "Sağa dönük büyük ok 'sağa doğru akar' gibi okunabilir; kuralın anlamı yolun sağından (sağ tarafta) ilerlemektir. Sahnede araçlar uzağa gidiyor, ok yönüyle ilişkisi kuruluyor değil."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "sol şerit geçiş için",
+   "mehaz": "b) Şerit değiştirmeden önce gireceği şeritte sürülen araçların emniyetle geçişini beklemek, c) Trafiği aksatacak veya tehlikeye sokacak şekilde şerit değiştirmemek",
+   "aciklama": "Şerit değiştirmeden önce geçişi beklemek ve trafiği aksatacak/tehlikeye sokacak şekilde şerit değiştirmemek kuralları görselde yok; çift yönlü ok yalnız şerit değiştirmeyi gösteriyor. Ağır araçlara ilişkin sol şerit sınırlaması (e bendi) da yok."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "Trafik sağdan akar, en soldaki şeridi sürekli işgal etmek yasaktır.",
+   "mehaz": "Aksine bir işaret bulunmadıkça sürücüler: ... d) Gidişe ayrılan en soldaki şeridi sürekli olarak işgal etmemek,",
+   "aciklama": "'Aksine bir işaret bulunmadıkça' kaydı yok; kural mutlak gibi sunuluyor. Yaptırım/ceza da belirtilmemiş."}
+ ]}

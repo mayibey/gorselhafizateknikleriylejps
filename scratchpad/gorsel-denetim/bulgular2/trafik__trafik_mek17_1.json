@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_mek17_1","acildi":true,"baslik":"2918 KARAYOLLARI TRAFİK KANUNU · EK M.17 – ADAY SÜRÜCÜLÜK",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Ehliyetini yeni alan sürücünün en az 1 yıl aday sayıldığını, iptal şartı oluşursa m.6 görevlilerinin belgeyi iptal ettiğini ve usulün yönetmelikte olduğunu 'ADAY' plakalı araç üzerinden anlatıyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KURAL İHLALİ","mehaz":"Aday sürücülerle ilgili olarak yönetmelikte belirtilen iptal edilme şartlarının oluşması hâlinde, bu Kanunun 6 ncı maddesinde sayılan görevliler tarafından sürücü belgeleri iptal edilir.","aciklama":"Kart üzerindeki 'KURAL İHLALİ / PUAN KAYBI / İPTAL ŞARTI' kontrol listesi kanun metninde yok; iptal şartları yönetmeliğe bırakılmış. Örnek olarak okunabilir ama kesin şart gibi görünüyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"USUL YÖNETMELİKTE","mehaz":"Aday sürücülüğün süresi, aday sürücülerin sürücü belgelerinin iptal edilme ve yeniden sürücü belgesi alma şartları ile diğer usul ve esaslar yönetmelikle düzenlenir.","aciklama":"Yeniden belge alma şartlarının da yönetmelikle düzenlendiği belirtilmiyor."}
+]}

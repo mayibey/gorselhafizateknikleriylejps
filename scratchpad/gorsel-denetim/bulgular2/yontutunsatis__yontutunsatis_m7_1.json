@@ -1,0 +1,7 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m7_1","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.7-8 — BELGESİZ ALIŞVERİŞ OLMAZ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"İki adam bir ürün sandığını taşırken kırmızı kilit 'belge yok, olmaz' diyor; duvarda her satış yeri ve depo için ayrı belge çerçeveleri, altta satış belgesi ve açık kilit.",
+"bulgular":[
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"DEPO 1","mehaz":"","aciklama":"Duvardaki altı çerçevede 'DEPO 1' etiketi iki kez geçiyor (4. ve 5. çerçeve), sonra 'DEPO 2'. Büyük ihtimalle üretim hatası: ikinci çerçeve DEPO 2, son çerçeve DEPO 3 olmalıydı. Hukuki zarar yok, tutarsızlık."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Belgesizden alınmaz belgesize satılmaz, her satış yeri ve depo ayrı belge ister.","mehaz":"Tütün mamulü ve alkollü içki üreticileri ile ithalatçıları; ... toptan satıcılara ürünlerinin satışını ayrı bir toptan satış belgesi almalarına gerek bulunmaksızın yapabilirler.","aciklama":"Genel kural doğru (7/c, 8/a). Üretici/ithalatçı istisnası (7/a) ve 'her depo ayrı belge' hükmünün toptan satıcıya ait olması (7/b) belirtilmiyor; kısaltma, hata değil."}
+]}

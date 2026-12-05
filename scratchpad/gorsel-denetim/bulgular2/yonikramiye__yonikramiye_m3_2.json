@@ -1,0 +1,6 @@
+{"gorsel":"yonikramiye/yonikramiye_m3_2","acildi":true,"baslik":"TAŞINIR KÜLTÜR VARLIKLARI İKRAMİYE YÖNETMELİĞİ · M.3 — MÜLKİYET HÂLİNE GÖRE İKRAMİYE",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Üç panelde bulunan eserin kendi mülkünde (ikramiye yok), başkasının mülkünde (%80 eşit pay) ve Devlet arazisinde (%40 bulana) ikramiye durumunu terazi ve madeni para sahnesiyle gösterir.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"İKRAMİYE TOPLAM","mehaz":"ilgili Yönetmeliğine göre takdir edilecek bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında eşit olarak paylaştırılır.","aciklama":"%80 ve %40 oranlarının takdir edilecek bedel üzerinden hesaplandığı görselde ve ÇİVİLE satırında yok; 'ikramiye toplam' ifadesi oranın neye uygulandığını belirsiz bırakıyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Kendi mülkünde ikramiye yok; başkasının mülkünde","mehaz":"en geç üç gün içinde en yakın müzeye, köyde muhtara veya diğer yerlerde mülki idare amirlerine haber verenlere;","aciklama":"Haber verme şartı (3 gün içinde, müze/muhtar/mülki amir) görselde yok; ikramiye yalnız haber verenlere söz konusu."}]}

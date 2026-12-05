@@ -1,0 +1,479 @@
+[
+ {
+  "gorsel": "brtck/brtck_m283_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.283 — SUÇLUYU KAYIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suçluyu yakalanmaktan kurtarmak 6 ay-5 yıl; yakın aile kayırırsa ceza yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m289_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.289 — MUHAFAZA GÖREVİNİ KÖTÜYE KULLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Emanet/elkonulmuş malı amacı dışında kullanmak 3 ay-2 yıl ve adli para; sahibiyse ceza yarı iner.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m28_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.28 — CEBİR, KORKUTMA VE TEHDİT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dayanılmaz cebir/tehditle suç işleyene ceza yok; fail zorlayandır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m299_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.299 — CUMHURBAŞKANINA HAKARET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Cumhurbaşkanına hakaret 1-4 yıl; alenen altıda bir artar; kovuşturma Adalet Bakanı iznine bağlı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m29_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.29 — HAKSIZ TAHRİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Haksız fiilin öfkesiyle suç işleyene ceza 1/4-3/4 indirilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Haksız fiilin doğurduğu öfkeyle suç işleyene ceza 1/4-3/4 indirilir.",
+    "mehaz": "...ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir.",
+    "aciklama": "Müebbet türü cezalarda indirim yerine sabit kademe uygulanır; görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m301_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.301 — TÜRK MİLLETİNİ VE DEVLETİ AŞAĞILAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Alenen aşağılama 6 ay-2 yıl; eleştiri suç değil; soruşturma Adalet Bakanı iznine bağlı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m314_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.314 — SİLAHLI ÖRGÜT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silahlı örgüt kuran/yöneten 10-15, üye 5-10 yıl; adi suç örgütü m.220 daha hafif.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m31_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.31 — YAŞ KÜÇÜKLÜĞÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "12 altı ceza yok; 12-15 ve 15-18 yaş için indirimli ceza kademeleri.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m32_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.32 — AKIL HASTALIĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tam akıl hastasına ceza yok, güvenlik tedbiri; kısmîde ceza indirilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Tam akıl hastasına ceza yok, güvenlik tedbiri var; kısmîde ceza indirilir.",
+    "mehaz": "(2) ...ağırlaştırılmış müebbet hapis cezası yerine yirmibeş yıl, müebbet hapis cezası yerine yirmi yıl hapis cezası verilir. Diğer hallerde verilecek ceza, altıda birden fazla olmamak üzere indirilebilir.",
+    "aciklama": "Kısmî akıl hastalığında müebbet kademeleri (25/20 yıl) eksik; ve indirim 'en çok altıda bir' olduğu halde görsel 'altıda bir' diyor."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "altıda bir",
+    "mehaz": "Diğer hallerde verilecek ceza, altıda birden fazla olmamak üzere indirilebilir.",
+    "aciklama": "'altıda bir' kesin indirim gibi okunuyor; kanun 'indirilebilir, en çok altıda bir' diyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m33_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.33 — SAĞIR VE DİLSİZLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sağır-dilsizde yaş kademeleri 15/18/21 olarak kayar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m34_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.34 — GEÇİCİ NEDENLER, ALKOL VEYA UYUŞTURUCU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İrade dışı alkol/madde cezayı kaldırır; iradi alımda indirim yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m6_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.6 — TANIMLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kamu görevlisi, gece, silah tanımlarını tek sahnede verir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m73_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.73 — ŞİKÂYETE BAĞLI SUÇLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Şikâyet süresi 6 ay; vazgeçme hepsini kapsar, kabul etmeyeni etkilemez.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m76_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.76 — SOYKIRIM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Grubu planla yok etmek soykırım; ağırlaştırılmış müebbet, zamanaşımı yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m77_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.77 — İNSANLIĞA KARŞI SUÇLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Plan uyarınca sistemli suçlarda öldürme ağırlaştırılmış müebbet, diğerleri en az 8 yıl; zamanaşımı yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m78_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.78 — ÖRGÜT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kuran-yöneten 10-15, üye 5-10 yıl; zamanaşımı yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m79_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.79 — GÖÇMEN KAÇAKÇILIĞI",
+  "puan": {
+   "dogruluk": 5,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 5
+  },
+  "ozet": "Menfaat için göçmen kaçakçılığı 5-8 yıl ve adli para; teşebbüs bile tamamlanmış sayılır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "ZAMANAŞIMI İŞLEMEZ",
+    "mehaz": "Madde 79 metninde zamanaşımı hükmü yok; zamanaşımının işlemeyeceği hüküm m.76/4, m.77/4, m.78/3 ve işkencede m.94/6'dadır.",
+    "aciklama": "Göçmen kaçakçılığında zamanaşımı işlemez diye öğretiyor; mehazda bu yok. Doğrusu: genel zamanaşımı kuralları işler."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Menfaat için göçmen kaçakçılığı 5-8 yıl ve adli para; teşebbüs bile tamamlanmış sayılır.",
+    "mehaz": "(2) Suçun, mağdurların; a) Hayatı bakımından bir tehlike oluşturması, b) Onur kırıcı bir muameleye maruz bırakılarak işlenmesi, hâlinde, verilecek ceza yarısından üçte ikisine kadar artırılır.",
+    "aciklama": "Özet satırı artırım nedenlerini içermiyor; sahnede var, çivide yok (küçük kusur)."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m80_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.80 — İNSAN TİCARETİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İnsan ticareti 8-12 yıl ve adli para; rıza geçersiz, 18 yaş altında araç fiil aranmaz.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BAĞIMLILIK YARATMA",
+    "mehaz": "...kişiler üzerindeki denetim olanaklarından veya çaresizliklerinden yararlanarak rızalarını elde etmek suretiyle...",
+    "aciklama": "Kanunda 'bağımlılık yaratma' ifadesi yok; 'denetim olanaklarından/çaresizlikten yararlanma' var. Etiket kanun diliyle uyumsuz."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m81_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.81 — KASTEN ÖLDÜRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kasten öldürmenin temel cezası müebbet hapistir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m82_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.82 — KASTEN ÖLDÜRMENİN NİTELİKLİ HALLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Nitelikli hâllerde ağırlaştırılmış müebbet; hâller tek sahnede sıralanır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m83_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.83 — İHMALİ DAVRANIŞLA ÖLDÜRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İhmal icraya eşdeğerse sorumluluk doğar; ceza indirilebilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m84_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.84 — İNTİHARA YÖNLENDİRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İntihara yönlendirme 2-5 yıl; gerçekleşirse 4-10; alenen 3-8; cebir-tehditle öldürme sayılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m85_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.85 — TAKSİRLE ÖLDÜRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Taksirle öldürme 2-6 yıl; birden fazla ölüm veya ölüm+yaralanmada 2-15 yıl.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m86_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.86 — KASTEN YARALAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kasten yaralama 1,5-3 yıl; nitelikli hâlde yarı, canavarca hisle bir kat artar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m87_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.87 — NETİCESİ SEBEBİYLE AĞIRLAŞMIŞ YARALAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sonuç ağırsa ceza bir-iki kat, kemikte yarıya, ölümde 10-18 yıl.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m88_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.88 — İHMALİ YARALAMA (DAHA AZ CEZA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İhmali yaralamada ceza üçte ikisine kadar indirilebilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m89_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.89 — TAKSİRLE YARALAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Taksirle yaralama 4 ay-2 yıl; şikâyete bağlı, bilinçli taksirde aranmaz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m90_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.90-93 — DENEY VE ORGAN-DOKU TİCARETİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Izinsiz deney 1-3 yıl; organ alma 5-9, doku 2-5 yıl; zorunluluk/pişmanlıkta ceza yok ya da indirim.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m94_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.94 — İŞKENCE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İşkence kamu görevlisince işlenir, 3-12 yıl; zamanaşımı işlemez.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m95_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.95 — NETİCESİ SEBEBİYLE AĞIRLAŞMIŞ İŞKENCE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İşkencenin sonucu ağırsa ceza artar; ölümde ağırlaştırılmış müebbet.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m96_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.96 — EZİYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Eziyet süreklilik gerektirir, 2-5 yıl; yakına karşı 3-8 yıl; fail herkes olabilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m96_ayirtx94x96",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.94-96 AYIRT — İŞKENCE / EZİYET / YARALAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İşkenceyi memur yapar, eziyet süreklidir, yaralama tek seferliktir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m97_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.97-98 — TERK VE YARDIM YÜKÜMLÜLÜĞÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Terk 3 ay-2 yıl; yardım/bildirim yapmama 1 yıla kadar, ölümde 1-3 yıl.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m99_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.99-101 — DÜŞÜRTME · DÜŞÜRME · KISIRLAŞTIRMA",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Rızasız düşürtme 5-10, kadının kendi düşürmesi 1 yıla kadar, rızasız kısırlaştırma 3-6 yıl.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "yuksek",
+    "kesinlik": "şüpheli",
+    "alinti": "RIZALI AMA YETKİSİZ → 1-3 YIL",
+    "mehaz": "(1) Bir erkek veya kadını rızası olmaksızın kısırlaştıran kimse, üç yıldan altı yıla kadar hapis cezası ile cezalandırılır. Fiil, kısırlaştırma işlemi yapma yetkisi olmayan bir kimse tarafından yapılırsa, ceza üçte bir oranında artırılır.",
+    "aciklama": "m.101'de rızalı ama yetkisiz kısırlaştırma için 1-3 yıl hükmü yok; mehazda doğrulanamadı (rızalı kısırlaştırma 2827 sayılı kanun alanı olabilir)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ÇOCUK DÜŞÜRTME (m.99) / ÇOCUK DÜŞÜRME (m.100)",
+    "mehaz": "m.99/6: Kadının mağduru olduğu bir suç sonucu gebe kalması halinde, süresi yirmi haftadan fazla olmamak ve kadının rızası olmak koşuluyla, gebeliği sona erdirene ceza verilmez.",
+    "aciklama": "Üç madde tek görselde sıkışık; m.99'un diğer fıkraları (zarar/ölüm artırımı, 20 hafta istisnası) eksik, okunurluk zor."
+   }
+  ]
+ }
+]

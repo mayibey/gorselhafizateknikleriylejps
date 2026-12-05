@@ -1,0 +1,27 @@
+﻿Ses ve Gaz Fişeği Yönetmeliği • M.15 —
+istisna
+SAHNE
+12
+YÖNETMEN
+— FİLM/TÖREN İSTİSNASI: EGM
+ÇEKİM
+7
+TAKE
+2
+film/tören izni -+ EGM
+BİLDİRİM
+KARTI
+ııııııııııııım
+BİLDİRİM
+KARTI YOK
+YÖNETMEN
+BİLDİRİM KARTI YOK
+izin EGM'den
+MKE
+SİLAH İMHA
+TESİSİ
+MKE - İMHA
+süre sonu -+ MKE imha
+AKLINA çiviLE
+Film-tören silahında izin EGM'de;
+bildirim kartı yok, süre sonu MKE imha.

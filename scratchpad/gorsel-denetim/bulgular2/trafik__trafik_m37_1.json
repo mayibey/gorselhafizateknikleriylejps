@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m37_1", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.37 ⭐ — BELGE ZORUNLU OLMAYANLARIN YAŞI",
+ "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+ "ozet": "Bisiklet 11, motorsuz taşıt/hayvan 13, elektrikli bisiklet/skuter 15 yaş basamaklarını üç podyumda gösteriyor; yaş eşikleri doğru, sağlık şartı ve ceza eksik.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Bisiklet on bir motorsuz on üç elektrikli on beş, belge yok yaş şart.",
+   "mehaz": "13 yaşını bitirmiş olmaları, bedensel ve ruhsal bakımdan sağlıklı bulunmaları zorunludur.",
+   "aciklama": "Yaş şartıyla birlikte 'bedensel ve ruhsal bakımdan sağlıklı olma' şartı görselde yok; ayrıca 'yaşını bitirmiş olma' ifadesi (11/13/15 yaşını doldurmuş) yerine yalnız sayı yazılmış."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "11+ YAŞ VE ÜZERİ",
+   "mehaz": "Durumları bu madde hükmüne uymayanlara araç kullandıran ve hayvanları tevdi edenler 1 800 000 lira para cezası ile cezalandırılırlar.",
+   "aciklama": "Kapı yalnızca 11 yaş eşiğini gösteriyor; 13 ve 15 yaş eşikleri kapıya yansımamış, '11+ geçer' izlenimi veriyor. Kanundaki yaptırım (yaşı tutmayana araç kullandıran/hayvan veren cezalanır) hiç yok; kanundaki tutar eski lira cinsinden olduğu için görsele konmamış olması makul."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "BELGE YOK",
+   "mehaz": "Sürücü belgesi almaları zorunlu olmamakla beraber;",
+   "aciklama": "'Sürücü belgesi' üstü çarpılı panel ile 'yaş şartı var' kapısı arasındaki bağ sezgisel değil; çivile cümlesi 'belge yok yaş şart' kesik, tam cümle değil."}
+ ]}

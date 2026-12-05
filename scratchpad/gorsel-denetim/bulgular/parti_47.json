@@ -1,0 +1,629 @@
+[
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_ayirt_m5",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği AYIRT - GİRİŞ (M.6/M.7) ↔ DENETİM (M.14)",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Görüşü Tarım Bakanlığı, denetimi Çevre tarafı yapar ayrımını iki kutuyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Görüş Tarım Bakanlığı verir, denetimi Çevre tarafı yapar.",
+    "mehaz": "Tarım ve Köyişleri Bakanlığı'nın görüşü alınır (m.6/k, su ürünleri bağlamında).",
+    "aciklama": "Mehazda görüş yalnız m.6(k) su ürünleri için geçiyor; başlıktaki M.7 ile görüş ilişkisi doğrulanamadı. Görüş her faaliyet için genelleniyor gibi."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m10_1",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ · M.10 - FAALİYET BAŞVURUSU: ÇED'E GÖRE İKİ YOL.",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "ÇED varsa DYKP, yoksa Ek-1 plan ve taahhüt şeklinde iki yolu akış olarak gösterir.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ÇED varsa DYKP-taahhüt, yoksa Ek-1 plan il Müdürlüğüne 3 nüsha.",
+    "mehaz": "",
+    "aciklama": "Madde 10 mehaz dosyasında yok; DYKP, Ek-1 ve 3 nüsha doğrulanamadı (mehazda yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m14_1",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ · M.14 - DENETİMİ KİM YAPAR?",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Denetimi Bakanlık, İl Çevre ve Orman Müdürlüğü ve yetki devri yapılmış kurumun yaptığını gösterir; mehazla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Denetim Bakanlık, İl Çevre-Orman Müdürlüğü ve yetki devri kurumdadır.",
+    "mehaz": "",
+    "aciklama": "Cümle telgraf üslubunda; 'yetki devri yapılmış kurum' demek daha açık olur."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m15_1",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ · M.15 - AYKIRILIĞIN BEDELİ (İDARİ PARA + DURDURMA).",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Aykırılığın karşılığı idari para cezası ve faaliyetin durdurulması olarak anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TUTAR",
+    "mehaz": "",
+    "aciklama": "'TUTAR' ve 'AÇIKLAMA' etiketleri içi boş bırakılmış; öğretici bilgi taşımıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m3_1",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği · M.3 - DAYANAK: 2872 ÇEVRE KANUNU EK-1/(d).",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yönetmeliğin dayanağı 2872 sayılı Çevre Kanunu Ek-1/(d) olarak gösteriliyor; mehaz m.3 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m5_1",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği M.5 - OCAK AÇILMASI YASAK YERLER.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İçme suyu kaynağı, termal koruma alanı, kıyı kenar çizgisi ve 20 m'den sığ denizde ocak açılamayacağını gösterir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "DİĞER ŞARTLAR İNCELENİR",
+    "mehaz": "d) 20 m'den az derinlikteki derin deniz...",
+    "aciklama": "Mehaz m.5 a-j bentlerinden yalnız bir kısmı veriliyor; 'diğer şartlar incelenir' etiketi belirsiz."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m5_2",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ M.5 - SANAT YAPISINA EMNİYET MESAFESİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sanat yapısına menbada 750 m, mansapta 1000 m yaklaşma yasağı; mehaz m.5(i) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m6_1",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği · M.6 - İŞLETME ESASI: M KAZIK + TALVEG KOTU.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "En az 1,5 m beton kazık ve talveg kotundan derine inilmemesi esasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sınır en az 1,5 m beton kazık, taban talveg kotu.",
+    "mehaz": "e) Talveg kotundan fazla derine inilmez.",
+    "aciklama": "Cümle anlaşılmaz: 'taban talveg kotu' derinlik sınırının talveg kotundan fazla derine inilmemesi olduğunu açıkça söylemiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m6_2",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği · M.6 - SU ÜRÜNLERİ GÖRÜŞ KAPISI (TARIM BAK.)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Su ürünleri için Tarım Bakanlığı görüşü gelmeden faaliyete başlanamayacağını kapı metaforuyla anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m7_1",
+  "baslik": "Kum, Çakıl ve Benzeri Maddeler Yönetmeliği M.7 - ESASLARI.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Deniz-göl faaliyetinde ekosistem bütünlüğü ve doğal kıyının korunması esasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Deniz-gölde esas ekosistem bütünlüğü ve doğal kıyının korunması.",
+    "mehaz": "",
+    "aciklama": "Cümlede fiil yok; tam cümle değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_m8_1",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ · M.8 - SULAK ALAN: ÇİFTE YÖNETMELİK.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sulak alanda bu yönetmelik ile Sulak Alanların Korunması Yönetmeliğinin birlikte uygulanacağını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonkumcakil/yonkumcakil_ozet_ozet",
+  "baslik": "KUM, ÇAKIL VE BENZERİ MADDELER YÖNETMELİĞİ · ÖZET - KUM-ÇAKIL YÖNETMELİĞİ BİR BAKIŞTA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Dayanak, mesafe, kazık, görüş ve denetim bilgilerini tek panoda toplar.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Temel 2872, mesafe 750/1000, kazık 1,5 m, görüş Tarım denetim Çevre.",
+    "mehaz": "",
+    "aciklama": "Çivi satırı kesik ve rakam yığını; ÇED/DYKP özeti de görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m10_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.10 - ALKOLÜN YASAK MEKÂNI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Yurt, sağlık, stadyum, eğitim, kahvehane ve akaryakıtta alkol yasağını ve belgesiz yerde açık alkol sunumunu gösterir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Yurt-sağlık-stadyum-eğitim-kahvehane-akaryakıtta alkol yok;",
+    "mehaz": "(3) ... alkollü içki satışı ve sunumu yapılamayacak yerler (a-d)",
+    "aciklama": "Mehaz m.10(3) alkol yasak yerlerini a-d bentleriyle sayıyor; görseldeki listenin bire bir karşılığı doğrulanamadı, etiketler karışık."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m10_2",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.10 - 100 METRE MESAFE + MUAFİYET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Okul, dershane, yurt ve ibadethaneye kapıdan kapıya 100 m şartı ile 11/6/2013 öncesi ve turizm belgeli muafiyeti anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "-100 METRE MESAFE + MUAFİYET",
+    "mehaz": "",
+    "aciklama": "Çok sayıda tekrarlayan etiket (MUAF, TURİZM BELGELİ) görseli kalabalıklaştırıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m10_ayirt2",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.10 - Ayırt - KURUM / YETKİLİ MERCİ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kurumdan tebliğ, satış belgesi ve iptal ilanı; yetkili merciden ruhsat ve işyeri izni ayrımı.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "TARIM VE ORMAN BAKANLIĞI",
+    "mehaz": "",
+    "aciklama": "Kurumun Tarım ve Orman Bakanlığı olarak adlandırılması ve belge dağılımı mehazda yok (m.4 Kurum tanımı mehazda doğrulanamadı); mehazda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m10_ayirtx09x10",
+  "baslik": "TÜTÜN VE ALKOL YÖNETMELİĞİ M.9-10 - Ayırt - TÜTÜN YASAK YERLERİ / ALKOL YASAK YERLERİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Tütün ve alkol yasak yerlerini ortak (sağlık-eğitim) ve ayrı unsurlarla karşılaştırır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m10_otoyol",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.10 - OTOYOL VE DEVLET KARAYOLUNDA ALKOL YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Otoyol ve devlet karayolu tesislerinde alkol satış ve tüketim yasağı, meskûn mahal ve konaklama istisnası; mehaz m.10(2) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m3_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.3 - DAYANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "4250, 4207, 4733 sayılı kanunlar ve DSÖ Çerçeve Sözleşmesi dayanak olarak gösteriliyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m6_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.6 - 18 YAŞ: SATIŞ + İSTİHDAM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Onsekiz yaşını doldurmayana satış ve çalıştırma yasağı, uyarı levhası ve tereddütte kimlik; mehaz m.6 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m6_2",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.6 - İŞYERİ ORTAK ŞARTLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sabit işyeri, her şubeye ayrı belge, ürünlerin ayrı rafı, bandrolsüz ürün yasağı ve birada kodun bandrol hükmünde olması.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m7_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.7-8 - BELGESİZ ALIŞVERİŞ OLMAZ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Belgesizden alınmaz, belgesize satılmaz; her satış yeri ve depo için ayrı belge.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m8_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.8 - AMBALAJ BÜTÜN + SAAT YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Arz ambalajı bölünmez; alkol 22:00-06:00 arası perakende satılamaz; mehaz m.8(d) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_m9_1",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ M.9 - TÜTÜN YASAK YER VE YÖNTEMLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sağlık, eğitim, kültür, spor yerleşkesi, internet, posta, makine-oyun ve yasak alanda nargile sunumu yasağı.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TÜTÜN YASAK YER VE YÖNTEMLERİ | sağlık-eğitim-kültür-spor | _sa@h��mza",
+    "mehaz": "",
+    "aciklama": "Görselde okunaksız bozuk bir etiket yazısı var (OCR de bozuk okuyor); tabela metni anlamsız."
+   }
+  ]
+ },
+ {
+  "gorsel": "yontutunsatis/yontutunsatis_ozet_ozet",
+  "baslik": "TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · ÖZET - SAYI, SAAT VE MESAFE PANOSU",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 5,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Yaş, saat, mesafe ve muafiyet bilgilerini tütün/alkol yasak yerleriyle panoda toplar.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "okol-yurt-ibadethane",
+    "mehaz": "",
+    "aciklama": "'okul' yerine 'okol' yazılmış; bariz bozuk yazı."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "çocuk oyun alanları",
+    "mehaz": "m.10(3) alkol yasak yerler: a-d (çocuk oyun alanı geçmiyor)",
+    "aciklama": "Alkol yasak yerleri listesinde yer alan 'çocuk oyun alanları' mehaz m.10(3) a-d bentlerinde yok."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "toplu taşıma araçları",
+    "mehaz": "m.9(1) Sağlık, eğitim ve öğretim, kültür ve spor hizmeti verilen yerlerde ve bunların...",
+    "aciklama": "Tütün listesindeki 'toplu taşıma araçları / kamu binaları / çocuk oyun alanları' öğeleri mehaz m.9(1)'de doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_ayirt_m22",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.22 — AYIRT — AYIRT: YENİDEN KAZANMADA İKAMET ŞARTI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "13 ve 43'te ikamet aranmaz, 14'te 3 yıl ikamet; ortak millî güvenlik engeli yok; mehazla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.22 — AYIRT — AYIRT: YENİDEN KAZANMADA İKAMET ŞARTI.",
+    "mehaz": "",
+    "aciklama": "Başlıkta 'AYIRT' kelimesi iki kez tekrarlanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_ayirt_m3",
+  "baslik": "Türk Vatandaşlığı Yönetmeliği · M.3 — Ayırt — AYIRT: YABANCI / GÖÇMEN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yabancı bağ yok, göçmen Türk soyu-kültürü-yerleşme amacı ve 5543 İskân Kanunu; mehaz tanımlarıyla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m10_1",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.10 – YURT DIŞI DOĞUM BİLDİRİMİ: TESCİL / RET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yurt dışı doğum bildiriminde belge yeterliyse doğumundan itibaren tescil, eksikse ret.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "18+ YURT DIŞI DOĞUM BİLDİRİMİ",
+    "mehaz": "",
+    "aciklama": "'18+' vurgusunun madde metnindeki dayanağı görselden anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m12_1",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.12 — DOĞUM YERİ ESASI: KAZANMA / RET.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Madde 11 şartları varsa doğumdan itibaren kazanma ve bir sonraki haneye tescil, yoksa ret.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BULUNMUŞ ÇOCUK → NHKY m.32",
+    "mehaz": "",
+    "aciklama": "Bulunmuş çocuk için NHKY m.32 göndermesi mehazda doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m22_1",
+  "baslik": "Türk Vatandaşlığı Yönetmeliği · M.22 — YENİDEN KAZANMA ŞARTLARI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "13/43 ikametsiz, 14 üç yıl, ikisinde de millî güvenlik engeli yok; mehaz m.22 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m3_1",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — MAKAMLAR — MAKAMLAR: BAKANLIK / GENEL MÜDÜRLÜK / KOMİSYON",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bakanlık İçişleri, Genel Müdürlük Nüfus ve Vatandaşlık İşleri, Komisyon başvuru inceleme; mehazla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m3_2",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — TANIMLAR — ÇOCUK / ERGİN / TÜRK VATANDAŞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çocuk 18'i tamamlamamış, ergin 4721'e göre, vatandaş devlete bağlı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m3_3",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — STATÜLER — YABANCI / GÖÇMEN / MAVİ KART",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yabancı bağ yok, göçmen soy+kültür+yerleşme+5543, Mavi Kart madde 28; mehaz ile uyumlu.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Yabancı bağı yok, göçmen Türk soyu yerleşme İskân Kanunu, Mavi Kart yirmi sekiz.",
+    "mehaz": "",
+    "aciklama": "Çivi satırı kesik/telgraf üslubunda, tam cümle değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m3_4",
+  "baslik": "Türk Vatandaşlığı Yönetmeliği · M.3 — Kimlik No — TC KİMLİK NO / YABANCI KİMLİK NO",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "TC ve yabancı kimlik numarasının onbir rakam olduğu, yabancı kimlik için en az 6 ay ikamet; mehaz m.3(ü) ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m3_5",
+  "baslik": "Türk Vatandaşlığı Yönetmeliği · M.3 — Tanımlar — İL MÜD. / NÜFUS MÜD. / MUTAD MESKEN / ÇOK VATANDAŞLIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "İl/nüfus müdürlüğü, idari birim, mutad mesken, çok vatandaşlık, ikamet ve dış temsilcilik tanımlarını panoda toplar.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İl müd.=İL / Nüfus müd.=İLÇE",
+    "mehaz": "",
+    "aciklama": "Aynı bilgi hem büyük başlıkta hem küçük şeritte tekrarlanıyor; panoda tekrar ve kalabalık var."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "dış temsilcilik",
+    "mehaz": "",
+    "aciklama": "'Dış temsilcilik' etiketi tanım içermiyor, yalnız adı yazılmış."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_m5_1",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.5 — VATANDAŞLIĞI KAZANMA YOLLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Vatandaşlık doğumla veya sonradan başvuruyla kazanılır, başka yol yok; mehaz m.5 ile uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonvatandaslik/yonvatandaslik_ozet_ozet",
+  "baslik": "TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · ÖZET — YÖNETMELİK PANOSU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Makamlar, sayılar (18, 11 rakam, 6 ay, 3 yıl), kazanma yolları ve tescil/ret panoda özetlenir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Makamlar İçişleri-NVİ-Komisyon, sayılar on sekiz on bir altı ay üç yıl, yol doğumla veya sonradan.",
+    "mehaz": "",
+    "aciklama": "Sayılar neye bağlandığı söylenmeden art arda sıralanıyor; öğreten bir cümle değil."
+   }
+  ]
+ }
+]

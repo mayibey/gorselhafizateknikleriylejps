@@ -1,0 +1,22 @@
+{
+ "gorsel": "kimlikbildirme/kimlikbildirme_m6_1",
+ "baslik": "1774 Kimlik Bildirme Kanunu · M.6 — İŞYERİ / YURT: 3 GÜN + MUHTAR ONAYI",
+ "puan": {
+  "dogruluk": 8.5,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "İşyeri ve yurtta çalışan/kalanlar için sorumlu işletici 3 gün içinde kolluğa bildirir; kâğıtta önce muhtar onayı gerekir, elektronik bildirimde muhtar onayı aranmaz.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "İşyeri-yurt giriş/ayrılış 3 günde bildirilir, kâğıtta muhtar, e’de yok.",
+   "mehaz": "Bildirimlerin elektronik ortamda yapılması durumunda üçüncü fıkra hükmü uygulanmaz. Bu fıkra kapsamında elektronik ortamda yapılan bildirimler, genel kolluk tarafından köy ve mahalle muhtarları ile paylaşılır.",
+   "aciklama": "'e’de yok' kısaltması anlaşılması zor; elektronik bildirimde onay yerine muhtarla paylaşım olduğu belirtilmemiş. Ayrıca konut değişikliği ve bildirimi yapanın sorumlu işletici olduğu görselde yok."
+  }
+ ],
+ "acildi": true
+}

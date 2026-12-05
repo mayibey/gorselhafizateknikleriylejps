@@ -1,0 +1,18 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m65_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.65 — TAHRİP CEZASI (2-5 YIL, KAÇIRMA→×)",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 6, "genel": 7},
+ "ozet": "Çatlamış steli tahrip eden el, parmaklıklı kapıdaki 2-5 yıl cezası, uçakla kaçırmada x2 artış ve alçı ile yapılan izinsiz tadilatta 6 ay-3 yıl cezasını gösteriyor.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "ruhsatsız tadilat-tamirat:",
+   "mehaz": "ruhsata tabi olmayan tadilat ve tamiratları, ... izin almaksızın ya da izne aykırı olarak yapanlar veya yaptıranlar, altı aydan üç yıla kadar hapis veya adli para cezası ile cezalandırılır.",
+   "aciklama": "Suç, ruhsatsız değil İZİNSİZ (ya da izne aykırı) yapılan, ruhsata tabi olmayan tadilat/tamirattır. 'Ruhsatsız' ifadesi yanıltıcı; ruhsata tabi inşaat 1. fıkra kapsamındadır (2-5 yıl)."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Kasten tahrip 2-5 yıl, kaçırma amacı bir kat artırır, ruhsatsız küçük tadilat 6 ay-3 yıl.",
+   "mehaz": "iki yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.",
+   "aciklama": "2-5 yıl cezasına 'beş bin güne kadar adli para cezası' eklenmiş (hapis ve adli para birlikte); tadilatta ise 'hapis VEYA adli para cezası' seçenekli. Görselde ikisi de yok. Ayrıca bu cezanın 2. fıkradaki yıkma/imar izni verenlere de uygulandığı eksik."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "kaçırma amacı → CEZA ×2",
+   "mehaz": "verilecek cezalar bir kat artırılır.",
+   "aciklama": "'2-5 yıl', '×2', 'kaçırma amacı' üçer kez tekrarlanmış; boşalan yer 2. fıkradaki imar/yıkma izni verenler gibi unsurlara ayrılabilirdi. 'Bir kat artırma' ile '×2' tutarlı ama 'iki katı' ile aynı mı sorusu öğrenciyi şaşırtabilir."}
+ ]}

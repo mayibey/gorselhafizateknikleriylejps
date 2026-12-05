@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m65_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.65 — POLİS / SAHİL GÜVENLİK İLE İLİŞKİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Jandarma alanında suça rastlayan polis/sahil güvenliğin yeri koruyup jandarmaya haber vermesini, birlikte operasyonda komutanın mülki amirce belirlenmesini olay yeri sahnesiyle anlatır.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"SORUŞTURMA JANDARMA GELİNCE","mehaz":"sahil güvenlik ve polis, jandarma gelinceye kadar olay yerinde soruşturma yapamaz, durumu olduğu gibi koruyarak delillerin kaybolmaması için gereken önlemleri alır.","aciklama":"3. kutunun başlığında 'yapamaz' fiili yok; 'soruşturma jandarma gelince' diye okunuyor. Altındaki 'DOKUNMA, BEKLE' kısmen telafi ediyor ama kuralın özü (soruşturma yapamaz) açık yazılmamış."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Başka kolluk jandarma alanında yeri korur,","mehaz":"jandarmanın makul bir sürede gelememesi durumunda Cumhuriyet savcısına haber verir ve talimatına göre hareket eder.","aciklama":"Elkonulan nesnelerin alındı belgesiyle teslimi ve jandarma gelemezse savcıya haber verme görselde yok; ayrıca 'olaya müdahale etmek' unsuru da işlenmemiş."}
+]}

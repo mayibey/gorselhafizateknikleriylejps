@@ -1,0 +1,22 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m5_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.5 — BEŞ TEDBİR TÜRÜ.",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Çocuğun önünde dizilmiş beş mavi blok (Danışmanlık, Eğitim, Bakım, Sağlık, Barınma) ve dev 5 rakamıyla koruyucu ve destekleyici tedbirin beş türünü sayıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Beş tedbir: Danışmanlık, Eğitim, Bakım, Sağlık, Barınma — bu kadardır.",
+   "mehaz": "Koruyucu ve destekleyici tedbirler, ... a) Danışmanlık, b) Eğitim, c) Bakım, d) Sağlık, e) Barınma, tedbirleridir.",
+   "aciklama": "Beş tür doğru. Eksik: bunların 'koruyucu ve destekleyici' tedbir olduğu ve amacı (çocuğun öncelikle kendi aile ortamında korunması) görselde geçmiyor. Başlıktaki sondaki nokta küçük dizgi kusuru."
+  }
+ ],
+ "acildi": true
+}

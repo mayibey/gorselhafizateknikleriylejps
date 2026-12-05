@@ -1,0 +1,194 @@
+[
+ {"gorsel": "terorizmfin/terorizmfin_m10_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.10 — AYKIRI TASARRUF HÜKÜMSÜZDÜR (İYİNİYET SAKLI)",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 9},
+  "ozet": "Dondurulmuş mal üzerinde yapılan satış/devir sözleşmesine HÜKÜMSÜZ damgası vuruluyor, iyiniyet (TMK) kalkanı gösteriliyor.",
+  "bulgular": []},
+ {"gorsel": "terorizmfin/terorizmfin_m11_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.11 — KARARIN TEBLİĞİ: RESMÎ GAZETE YAYIMI = TEBLİĞ",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 9},
+  "ozet": "Dondurma kararı Resmî Gazete'de yayımlanınca tebliğ edilmiş sayılır, ayrıca posta tebligatı gerekmez; karar içeriği (kim/sebep/kapsam/süre/kanun yolu) sıralanıyor.",
+  "bulgular": []},
+ {"gorsel": "terorizmfin/terorizmfin_m12_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.12 — İCRA VE BİLDİRİM SÜRELERİ (30 / 7 GÜN)",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Üç panelde: dondurulan kişi 30 gün, kayıt tutan üçüncü kişi talep gelince 7 gün, hepsi Başkanlığa (MASAK) bildirir.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "Kişi kendi malını 30 günde, üçüncü kişi talep gelince 7 günde Başkanlığa bildirir.",
+    "mehaz": "bunlardan alacağı veya borcu olan gerçek ve tüzel kişiler ise alacak veya borcun miktarı ile dayanağına ilişkin bilgileri, ... en geç otuz gün içinde Başkanlığa bildirirler.",
+    "aciklama": "Kartta 'üçüncü kişi = 7 gün' deniyor; oysa dondurulan kişiden alacağı/borcu olan üçüncü kişiler de 30 gün içinde bildirir. 7 gün yalnız dondurmanın yerine getirilmesi talep edilen ve nezdinde malvarlığı kaydı bulunan kişi/kurumlar içindir (m.12/5). Kart 30 gün/7 gün ayrımını kişi türüne bağlayarak yanıltabilir."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m13_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.13 — DONDURULAN MALIN YÖNETİMİ: 15 GÜN BİLDİRİM",
+  "puan": {"dogruluk": 9, "yazim": 8, "ogreticilik": 8, "genel": 8},
+  "ozet": "Dondurulan malda yönetim ilgilide kalır, ayni/şahsi hak tesisi Başkanlık iznine bağlıdır ve sözleşme bilgileri 15 günde bildirilir.",
+  "bulgular": [
+   {"tur": "yazim", "agirlik": "dusuk", "kesinlik": "şüpheli",
+    "alinti": "BAŞKANL K İZİN MASAK (damga üstündeki yazı)",
+    "aciklama": "Damga üzerindeki yay yazısında 'BAŞKANLIK' kelimesinin 'I' harfi okunmuyor gibi (BAŞKANL.K); OCR da damgayı hiç okumadı. Küçük/eğri yazı kusuru."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m14_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.14 — DENETİM: MASAK UYGUNLUĞU DENETLER.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "MASAK denetçisi kontrol listesiyle dondurma kararına ve mal yönetimine uygunluğu defter/belge/kayıt üzerinden denetliyor.",
+  "bulgular": [
+   {"tur": "uydurma", "agirlik": "orta", "kesinlik": "şüpheli",
+    "alinti": "TALEP EDİLEN BİLGİ VE BELGELER GECİKMEKSİZİN VERİLİR. İNCELEME YERİNDE YAPILIR.",
+    "mehaz": "gerektiğinde ilgili defter, belge ve kayıtlar üzerinde araştırma ve incelemelerde bulunmak ... denetim elemanlarını veya Başkanlıkta istihdam edilen maliye uzmanlarını görevlendirir.",
+    "aciklama": "M.14'te 'gecikmeksizin verilir' ve 'inceleme yerinde yapılır' ifadeleri yok; 'gecikmeksizin bilgi verme' m.8'in hükmü. 'Yerinde' kaydı mehazda doğrulanamadı."},
+   {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "1) DONDURMA KARARINA UYGUN MU? (kırmızı X) ... ONAYLANDI damgası",
+    "aciklama": "Kontrol listesinde 1. madde kırmızı X ile işaretli, altında ise ONAYLANDI damgası var; çelişkili görsel mesaj."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m15_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.15 — CEZA HÜKÜMLERİ (6 AY–2 YIL / 1–3 YIL)",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "İki panel: kararı uygulamamak 6 ay–2 yıl, yasaklıya fon/finansal hizmet 1–3 yıl.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "Kararı uygulamamak 6 ay–2 yıl, yasaklıya fon/finansal hizmet 1–3 yıl.",
+    "mehaz": "altı aydan iki yıla kadar hapis veya adli para cezası verilir.",
+    "aciklama": "Her iki fıkrada da ceza 'hapis VEYA adli para cezası'dır; kart yalnızca hapis süresini veriyor, seçimlik adli para cezasını söylemiyor. Ayrıca 'ihmal veya gecikme göstermek' ve 'bilerek ve isteyerek' unsurları yok; 'daha ağır suç oluşturmadıkça' kaydı da eksik."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m15_2", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.15 — Tüzel kişi — TÜZEL KİŞİYE İDARİ PARA CEZASI (10 BİN–2 MİLYON TL).",
+  "puan": {"dogruluk": 6, "yazim": 9, "ogreticilik": 6, "genel": 7},
+  "ozet": "Organ/temsilcinin hapsi yanında tüzel kişiye ayrıca 10 bin–2 milyon TL idari para cezası ve işleme konu miktardan az olamama kuralı gösteriliyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "yuksek", "kesinlik": "kesin",
+    "alinti": "Suçu tüzel kişi adına işleyene ayrıca 10 bin–2 milyon TL idari para cezası; miktardan az olamaz.",
+    "mehaz": "...bir tüzel kişinin organ veya temsilcisi olması veya ... tüzel kişinin faaliyeti çerçevesinde görev üstlenmiş bulunması hâlinde ayrıca bu tüzel kişiye on bin Türk lirasından iki milyon Türk lirasına kadar idari para cezası verilir.",
+    "aciklama": "ÇİVİLE cümlesi idari para cezasını suçu işleyen kişiye (organ/temsilci) veriliyormuş gibi okutuyor. Ceza suçu işleyene değil, TÜZEL KİŞİYE verilir; suçu işleyen kişi ayrıca hapis/adli para cezası alır. Sınavda yanlış öğretebilir."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "işleme konu miktardan AZ OLAMAZ",
+    "mehaz": "Ancak bu fıkra uyarınca verilecek idari para cezası, tespit edilmesi hâlinde işleme konu edilen miktardan az olamaz.",
+    "aciklama": "'Tespit edilmesi hâlinde' şartı yok; ayrıca ceza 'kararı uygulamama' (m.15/1) veya 'fon/finansal hizmet' (m.15/2) hallerine bağlı olduğu belirtilmiyor."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m16_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.16 — BOŞLUKTA 5549 UYGULANIR · 3713 M.8 YOLLAMASI.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 9},
+  "ozet": "6415'te hüküm yoksa 5549'un aykırı olmayan hükümleri uygulanır; 3713 m.8'e yapılan yollamalar 6415 m.4'e yapılmış sayılır.",
+  "bulgular": []},
+ {"gorsel": "terorizmfin/terorizmfin_m18_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.18 — 3713 M.8 YÜRÜRLÜKTEN KALDIRILDI.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 9},
+  "ozet": "3713 sayılı Kanunun 8. maddesi yürürlükten kaldırılmış, yolları 6415 m.4'e bağlanıyor.",
+  "bulgular": []},
+ {"gorsel": "terorizmfin/terorizmfin_m2_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.2 — TANIMLAR: FON / MALVARLIĞININ DONDURULMASI.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Fon = her türlü değer, dondurma = tasarruf kilidi, mal yerinde kalır; el koymak değildir.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "şüpheli",
+    "alinti": "Dondurmak el koymak değil; mal yerinde kalır, tasarruf yetkisi kilitlenir.",
+    "mehaz": "Malvarlığının dondurulması: ... malvarlığı üzerindeki tasarruf yetkisinin kaldırılması veya kısıtlanmasını,",
+    "aciklama": "Tanım 'kaldırılması veya kısıtlanması' diyor; kart yalnız 'kilitlenir' diyor. Ayrıca 'malvarlığı' tanımı (kontrol altındaki mal, adına hareket edenin malı) ve 'fon'un hak/alacak/belge kapsamı görselde yok. 'el koymak değil' yorum, mehazda ifade yok."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m3_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.3 — YASAK FİİLLER: FON TOPLAMAK YASAKTIR.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "Üç kapı (halkı sindirme, terör suçu 3713, sözleşme suçları) için fon sağlamak/toplamak şerit ile yasaklanıyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "amaç 1: halkı sindirme",
+    "mehaz": "Bir halkı korkutmak veya sindirmek ya da bir hükümeti veya uluslararası kuruluşu herhangi bir eylemi gerçekleştirmeye veya gerçekleştirmekten kaçınmaya zorlamak amacıyla, kasten öldürme veya ağır yaralama fiilleri.",
+    "aciklama": "Birinci kapı yalnız 'halkı sindirme' diyor; fiil (kasten öldürme/ağır yaralama) ve hükümeti zorlama amacı eksik. 3. kapı 'sözleşme suçları' da Türkiye'nin taraf olduğu 9 uluslararası sözleşmedeki suçlar olduğunu belirtmiyor."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m4_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.4 — TERÖRİZMİN FİNANSMANI SUÇU VE CEZASI.",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Teröriste/örgüte fon verilmesi, fon kullanılmasa da ve belli bir fiile bağlanmasa da suçtur; ceza 5–10 yıl hapis.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "Fon kullanılmasa da teröriste fon vermek tek başına 5-10 yıl hapistir.",
+    "mehaz": "fiili daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, beş yıldan on yıla kadar hapis cezası ile cezalandırılır.",
+    "aciklama": "'Fon sağlayan veya toplayan' ve 'bilerek ve isteyerek' unsurları ile 'daha ağır suç oluşturmadıkça' (yedek norm) kaydı yok. 'Tek başına' ifadesi bu kaydı kısmen karşılıyor ama net değil."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m4_2", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.4 — Artırım — CEZA ARTIRIM HALLERİ (1/3 · 1/2)",
+  "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 7, "genel": 7},
+  "ozet": "Teraziye 'örgütle bağ → 1/3'e kadar' ve 'kamu nüfuzu → 1/2' ağırlıkları konarak ceza artırımı gösteriliyor.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "Örgütle bağ üçte bire kadar, kamu nüfuzunu kötüye kullanma yarı oranında artırır.",
+    "mehaz": "Birinci fıkrada sayılan fiillerin, örgütü kuran veya yöneten ya da örgüt üyesi tarafından gerçekleştirilmesi hâlinde bu kişiler hakkında örgüt kurmak, yönetmek veya örgüte üye olmak suçları uyarınca verilecek ceza üçte birine kadar artırılır.",
+    "aciklama": "'Örgütle bağ' kanunda yok; artırım, fiili ÖRGÜT KURUCUSU/YÖNETİCİSİ/ÜYESİNİN işlemesi hâlinde ve örgüt suçlarından verilecek ceza için geçerli. Muğlak 'bağ' ifadesi sınavda yanlış öğretebilir. Kamu nüfuzu kısmı (yarı oranında) doğru."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m4_3", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.4 — SUÇA BAĞLI DİĞER SONUÇLAR",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 6, "genel": 7},
+  "ozet": "Yabancı devlet aleyhine suçta Adalet Bakanı talebi, tüzel kişiye güvenlik tedbiri, 3713 usul hükümleri ve özel koruma tedbirleri kapı/dolap metaforuyla gösteriliyor.",
+  "bulgular": [
+   {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "özel tedbirler: kayyım/dinleme/gizli soruşturmacı/izleme",
+    "mehaz": "...tedbirlerine ilişkin hükümler uygulanabilir. ... kontrollü teslimat tedbirine karar verilebilir.",
+    "aciklama": "Kutudaki tedbir yazıları çok küçük; kontrollü teslimat tedbiri eksik; ÇİVİLE yalnız Adalet Bakanı talebini veriyor, kartın geri kalanı özetlenmiyor. Kart çok dağınık."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m5_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.5 — BMGK KARARLARI VE CUMHURBAŞKANI.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "BMGK listesine eklenen/çıkarılanlar için Cumhurbaşkanı kararı Resmî Gazete'de yayımlanıp gecikmeksizin uygulanıyor.",
+  "bulgular": [
+   {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "6415 — TERÖRİZMİN FİNANSMANI · M.5 — BMGK KARARLARI VE CUMHURBAŞKANI.",
+    "aciklama": "Başlık şeridi sağ kenara dayanmış, son harfler sıkışık; ÇİVİLE satırı da diğer kartlara göre küçük fontla."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m6_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.6 — YABANCI DEVLET TALEBİ (KARŞILIKLILIK · 1 YIL)",
+  "puan": {"dogruluk": 8, "yazim": 8, "ogreticilik": 8, "genel": 8},
+  "ozet": "Dört panel: yabancı devlet talebi, karşılıklılık ilkesi, Komisyon + Cumhurbaşkanı kararı, 1 yıl içinde soruşturma yoksa kalkma.",
+  "bulgular": [
+   {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "1 YIL: soruşturma yoksa kalkar",
+    "mehaz": "...bir yıl içinde, talep eden devlet tarafından soruşturma başlatılmadığı takdirde ilgili karar kaldırılabilir.",
+    "aciklama": "4. panel etiketi kesin sonuç gibi ('kalkar'); kanun 'kaldırılabilir' diyor (takdir). ÇİVİLE satırı doğru ('kalkabilir'), panel etiketi ile çelişiyor. Süre de Resmî Gazete'de yayım tarihinden başlıyor, görselde belirtilmiyor."},
+   {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "KARARA BAĞLANMIŞTIR.",
+    "aciklama": "3. panelde damga 'KARARA' kelimesinin üstüne biniyor; kısmen okunmuyor."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m7_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.7 — TÜRKİYE'DEKİ MAL: İKİ BAKAN / 48 SAAT / ANKARA",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "Türkiye'deki mal için Hazine ve Maliye ile İçişleri Bakanı birlikte derhal dondurur, 48 saatte Ankara ağır ceza mahkemesine sunulur, mahkeme 5 günde karar verir.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "İki bakan dondurur, 48 saatte Ankara ağır ceza mahkemesi, 5 günde karar.",
+    "mehaz": "mahkemelerce terör örgütü olduğuna kesin olarak karar verildikten sonra ... Türkiye'de bulunan malvarlığının dondurulmasına ... Hazine ve Maliye Bakanı ile İçişleri Bakanı tarafından birlikte karar verilebilir.",
+    "aciklama": "İki bakan yetkisinin ön şartı (mahkemece terör örgütü olduğuna kesin karar) görselde yok. Ayrıca ÇİVİLE '48 saatte mahkeme' derken 48 saatin mahkemeye SUNULMA süresi olduğu belirsiz; mahkeme kararı 5 gün içinde verilir."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m7_2", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.7 — Süreler — SÜRE ZİNCİRİ (48 SAAT → 5 GÜN → 6 AY)",
+  "puan": {"dogruluk": 9, "yazim": 8, "ogreticilik": 8, "genel": 8},
+  "ozet": "Üç kum saatiyle süre zinciri: 48 saatte mahkemeye, 5 günde mahkeme kararı, 6 ayda Komisyon yeniden değerlendirme.",
+  "bulgular": [
+   {"tur": "yazim", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "→ mahkemeye (altı çizili 'ah')",
+    "aciklama": "1. kutuda 'mahkemeye' kelimesinin ortasında 'ah' harflerinin altında garip bir çizgi var; yapay zekâ kusuru."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "48 saatte mahkemeye, 5 günde mahkeme kararı, her 6 ayda bir yeniden değerlendirme.",
+    "mehaz": "en geç altışar aylık dönemlerle makul sebeplerin varlığının devam edip etmediğini değerlendirerek önerisini ilgili bakanlara sunar.",
+    "aciklama": "6 ayın başlangıcı (Resmî Gazete'de yayım) ve 'en geç' kaydı yok; 48 saatin başlangıcı (kararın alınması) da belirtilmiyor."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m7_ayirtx05x07", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.5–7 — Ayırt — DONDURMAYI KİM KARARLAŞTIRIR?",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Dört kapı: BMGK listesi → Cumhurbaşkanı; yabancı talep → Komisyon + Cumhurbaşkanı; Türkiye'deki mal → iki bakan; onay → Ankara ağır ceza mahkemesi (48 saat).",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "şüpheli",
+    "alinti": "ONAY → ANKARA AĞIR CEZA MAHKEMESİ (48 SAAT)",
+    "mehaz": "...karar derhâl uygulanır ve kırk sekiz saat içinde, ... Ankara ağır ceza mahkemesinin onayına sunulur. Mahkeme, ... beş gün içinde karar verir",
+    "aciklama": "4. kapı diğer üç yolla yan yana paralel bir 'karar makamı' gibi duruyor; oysa onay yalnız Türkiye'deki mal/iki bakan yolu için. 48 saat de mahkemenin karar süresi değil, onaya SUNULMA süresi; 5 günlük karar süresi yok. Yurt dışındaki mal için Komisyon önerisiyle Cumhurbaşkanı yolu (m.7/1) da görselde ayrı değil."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m8_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.8 — ARAŞTIRMA: MALİ ARAŞTIRMAYI MASAK YAPAR.",
+  "puan": {"dogruluk": 9, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Kurumlar ve kişilerden gelen bilgilerle MASAK mali araştırmayı yapar, gizlilik esasına uyar ve sonucu Değerlendirme Komisyonuna sunar.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "GİZLİ / GİZLİLİK esası",
+    "aciklama": "Büyük 'GİZLİ' damgası ile küçük 'GİZLİLİK esası' tekrar ediyor ve dikkati çekiyor; 'mali araştırmayı MASAK yapar' ana mesajını gölgeliyor. Küçük kusur."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_m9_1", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · M.9 — DEĞERLENDİRME KOMİSYONU (EN AZ 5 OY)",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 8, "genel": 8},
+  "ozet": "Komisyon toplantısında oy kutusu ve 'EN AZ 5' tabelasıyla karar yeter sayısı, sekretaryanın MASAK Başkanlığınca yürütüldüğü gösteriliyor.",
+  "bulgular": [
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+    "alinti": "Komisyon en az beş oyla karar verir; sekretaryasını MASAK Başkanlığı yürütür.",
+    "mehaz": "Değerlendirme Komisyonu, birinci fıkrada sayılan üyeler veya bunların yerlerine usulüne uygun olarak atanan vekilleriyle toplanarak katılanların en az beşinin oyu ile karar verir.",
+    "aciklama": "Oy sayısı 'katılanların en az beşinin oyu' olarak geçiyor; kart kesin 5 oy gibi veriyor, yani toplantı üyeleriyle toplanma ve 'katılanlar' ayrıntısı yok. 'Beşten az oyla kutu açılmaz' mecazı kanunda yok."}
+  ]},
+ {"gorsel": "terorizmfin/terorizmfin_ozet_ozet", "baslik": "6415 — TERÖRİZMİN FİNANSMANI · ÖZET — BÜTÜN KANUN BİR BAKIŞTA",
+  "puan": {"dogruluk": 8, "yazim": 9, "ogreticilik": 7, "genel": 8},
+  "ozet": "Beş halkalı zincirle özet: suç 5–10 yıl, dondurma kararı, komisyon, MASAK uygulaması ve ceza hükümleri.",
+  "bulgular": [
+   {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "kesin",
+    "alinti": "3 KOMİSYON  EN AZ 5  6 AY GÖZDEN GEÇİRME",
+    "mehaz": "Değerlendirme Komisyonu ... önerisi ... Cumhurbaşkanı / Hazine ve Maliye Bakanı ile İçişleri Bakanı tarafından birlikte karar verilebilir.",
+    "aciklama": "Sıra yanıltıcı: Komisyon (3. halka) dondurma kararından SONRA gösteriliyor, oysa m.5(4), 6 ve 7'de komisyon kararı önceden öneri/değerlendirme yapar. Ayrıca 2. halkada BMGK/yabancı talep → Cumhurbaşkanı → 'Türkiye'deki mal' → iki bakan zinciri ardışık okunuyor, oysa bunlar ayrı yollar."},
+   {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "şüpheli",
+    "alinti": "BİLDİRİM SÜRELERİ 30/7 GÜN",
+    "mehaz": "...en geç otuz gün içinde Başkanlığa bildirirler. ... talep tarihinden itibaren yedi gün içinde Başkanlığa bildirir.",
+    "aciklama": "'Bütün kanun bir bakışta' başlığına rağmen m.10-14 (aykırı tasarruf, tebliğ, yönetim, denetim) ve m.16 özette yok."}
+  ]}
+]

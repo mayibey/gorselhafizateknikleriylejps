@@ -1,0 +1,7 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_ayirt_m3","acildi":true,"baslik":"Türk Vatandaşlığı Yönetmeliği · M.3 — Ayırt — AYIRT: YABANCI / GÖÇMEN",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":7,"genel":8},
+"ozet":"Solda kopmuş iple 'YABANCI = bağ yok', sağda Türk soyu, Türk kültürü, yerleşme amacı ve 5543 İskân Kanunu madalyonuyla 'GÖÇMEN' karşılaştırılıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"Ayırt — AYIRT: YABANCI / GÖÇMEN","mehaz":"","aciklama":"Başlıkta 'Ayırt' ve 'AYIRT' arka arkaya tekrarlanıyor; ayrıca başlık harf boyu karışık (Türk Vatandaşlığı Yönetmeliği küçük, geri kalan büyük harf)."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Bağ yoksa yabancı, Türk soyu yerleşme ve İskân Kanunu varsa göçmen.","mehaz":"Göçmen: Türk soyundan ve Türk kültürüne bağlı olup yerleşmek amacıyla tek başına veya toplu halde Türkiye’ye gelip 5543 sayılı İskân Kanunu uyarınca göçmen olarak kabul edilen kişiyi,","aciklama":"ÇİVİLE cümlesi 'Türk kültürü' şartını atlıyor ve virgülsüz kesik; yabancı tanımında da 'vatandaşlık bağı' yerine yalnız 'bağ' deniyor, hangi bağ olduğu belirsiz (mehaz: Türkiye Cumhuriyeti Devleti ile vatandaşlık bağı bulunmayan kişi). Üç şartlı tanımın üçüncü unsuru olan 'göçmen olarak kabul edilme' görselde '+ 5543 İSKÂN' ile verilmiş, doğru."}
+]}

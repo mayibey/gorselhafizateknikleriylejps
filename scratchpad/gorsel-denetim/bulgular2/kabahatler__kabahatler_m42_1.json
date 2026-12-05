@@ -1,0 +1,8 @@
+{"gorsel":"kabahatler/kabahatler_m42_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.42 (1/1) — AFİŞ ASMA",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Adam belediye binası yanındaki sütuna 'BÜYÜK KONSER 20 MAYIS' afişleri yapıştırıyor; 3.705-115.021 TL (2026) makbuzu, kolluk/zabıta yetkisi ve 'aynı afiş = tek fiil' şeması var.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"İzinsiz afişe 3.705 ila 115.021 lira, aynı afiş tek fiil.","mehaz":"yüz Türk Lirasından üçbin Türk Lirasına kadar idarî para cezası verilir.","aciklama":"Mehazda alt/üst sınır 100 / 3.000 TL; görseldeki 2026 tutarları mehazdan doğrulanamadı. Katsayılar tutarsız: 100 -> 3.705 (x37,05), 3.000 -> 115.021 (x38,34); m.40 ve m.41 kartlarındaki katsayılarla da uyuşmuyor. Yıl damgalı tutar güncel kalmayabilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"RIZA / İZİN YOK","mehaz":"Meydanlara veya parklara, cadde veya sokak kenarlarındaki kamuya ait duvar veya alanlara, rızası olmaksızın özel kişilere ait alanlara bez, kâğıt ve benzeri afiş ve ilân asan kişiye","aciklama":"Görsel 'KAMUYA AİT DUVAR / ALAN' + 'RIZA / İZİN YOK' diyerek iki ayrı durumu karıştırıyor: kanunda kamuya ait yerlerde asma başlı başına suç; özel mülkte ise sahibinin rızası aranıyor. Ayrıca yetkili makamdan açık yazılı izin ve süre sonunda toplatma yükümlülüğü (2. ve 3. fıkra) hiç anlatılmıyor; 'izin olmadan' ifadesi izin halinde ne olduğunu da söylemiyor."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"TAHSİL EDİLDİ","mehaz":"","aciklama":"Makbuzdaki 'TAHSİL EDİLDİ' damgası kanunda yok, süs; ayrıca afiş kaldırma masrafının ayrıca tahsili (3. fıkra) görselde yok."}
+]}

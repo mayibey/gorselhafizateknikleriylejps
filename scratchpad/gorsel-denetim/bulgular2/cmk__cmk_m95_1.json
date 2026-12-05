@@ -1,0 +1,38 @@
+{
+ "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.95-97 — YAKALAMANIN BİLDİRİLMESİ VE TUTANAĞI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Yakalananın savcı emriyle bir yakınına, yabancıysa (yazılı karşı çıkmazsa) konsolosluğa haber verilmesini ve yakalama tutanağının içeriğini tek sahnede veriyor; m.96 hiç yok.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "5271 CEZA MUHAKEMESİ KANUNU · M.95-97 — YAKALAMANIN BİLDİRİLMESİ VE TUTANAĞI",
+   "mehaz": "Soruşturma ve kovuşturması şikâyete bağlı olan suç hakkında 90 ıncı maddenin üçüncü fıkrasına göre şikâyetten önce şüpheli yakalanmış olursa şikâyete yetkili olan kimseye ... yakalama bildirilir.",
+   "aciklama": "Başlık M.95-97 aralığını kapsıyor ama m.96 (şikâyete bağlı suçta şikâyete yetkili kişiye bildirim) görselde hiç yok."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Yakalama savcı emriyle bir yakına, yabancıda konsolosluğa bildirilir.",
+   "mehaz": "Şüpheli veya sanık yakalandığında, gözaltına alındığında veya gözaltı süresi uzatıldığında, Cumhuriyet savcısının emriyle bir yakınına veya belirlediği bir kişeye gecikmeksizin haber verilir.",
+   "aciklama": "ÇİVİLE satırı yalnız 'yakalama' diyor; gözaltına alma ve gözaltı süresinin uzatılması anlarında da bildirim gerektiği, 'belirlediği bir kişi' seçeneği ve tutanak eksik. Tutanakta 'kolluk mensubu' kalemi de yok."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "yazılı karşı çıkmazsa",
+   "mehaz": "Yakalanan veya gözaltına alınan yabancı ise, yazılı olarak karşı çıkmaması halinde, durumu, vatandaşı olduğu devletin konsolosluğuna bildirilir.",
+   "aciklama": "Doğru ama 'vatandaşı olduğu devletin' konsolosluğu vurgusu yok; konsolosluk bayrağı/binası genel (küre simgeli) çizilmiş."
+  }
+ ],
+ "gorsel": "cmk/cmk_m95_1",
+ "acildi": true
+}

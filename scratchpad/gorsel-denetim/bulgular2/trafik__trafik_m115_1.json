@@ -1,0 +1,22 @@
+{
+ "gorsel": "trafik/trafik_m115_1",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.115 — PARA CEZALARININ ÖDENME SÜRESİ",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Trafik ceza fişi, 1 AY takvimi, %5 faiz dişlisi ve 6183 kapısı ile ödeme süresi, gecikme faizi ve tahsil yolunu soldan sağa anlatır.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "geç kalırsa aylık %5 FAİZ",
+   "mehaz": "Ayl�k faizin hesaplanmas�nda ay kesirleri tam ay olarak dikkate al�n�r. Bu suretle bulunacak tutar cezan�n iki kat�n� ge�emez.",
+   "aciklama": "Faiz ay kesirlerinin tam ay sayılması unsuru görselde yok; ayrıca 'en çok 2 KAT' ibaresinin neyin 2 katı olduğu (cezanın) belirtilmemiş. Hüküm yanlış değil, küçük eksik."
+  }
+ ]
+}

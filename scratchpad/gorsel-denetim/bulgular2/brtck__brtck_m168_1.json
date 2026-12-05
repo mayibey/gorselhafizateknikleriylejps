@@ -1,0 +1,21 @@
+{"gorsel": "brtck/brtck_m168_1", "acildi": true, "baslik": "5237 TÜRK CEZA KANUNU · M.168 — ETKİN PİŞMANLIK",
+ "puan": {"dogruluk": 7, "yazim": 7, "ogreticilik": 7, "genel": 7},
+ "ozet": "Zaman çizgisinin iki yanında kuyumcuya saat iade eden genç ile mahkemede para iade eden genci karşılaştırarak kovuşturmadan önce 2/3, sonra 1/2 indirimi; yağma, kısmî tazmin ve karşılıksız yararlanma istisnalarını kutularda veriyor.",
+ "bulgular": [
+  {"tur": "yazim", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "KISMÎ geri verme/azminde etkin pişmanlık için ayrıca",
+   "mehaz": "Kısmen geri verme veya tazmin halinde etkin pişmanlık hükümlerinin uygulanabilmesi için, ayrıca mağdurun rızası aranır.",
+   "aciklama": "'azminde' bozuk kelime; doğrusu 'tazmininde' veya 'tazmin'. Kelimenin başı yenmiş."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Zararı giderince pişmanlık: kovuşturmadan önce 2/3, sonra 1/2 indirim.",
+   "mehaz": "verilecek cezanın üçte ikisine kadarı indirilir.",
+   "aciklama": "Kanun 'üçte ikisine kadarı' ve 'yarısına kadarı' diyor, yani üst sınır; çivi kesin bir oran gibi '2/3 ... 1/2 indirim' diyor. Büyük başlıklardaki '2/3'E KADAR' ve '1/2'YE KADAR' doğru ama küçük etiketler 'kovuşturmadan ÖNCE → 2/3' ve 'hükümden önce → 1/2' 'kadar'ı düşürüyor."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Zararı giderince pişmanlık: kovuşturmadan önce 2/3, sonra 1/2 indirim.",
+   "mehaz": "Hırsızlık, mala zarar verme, güveni kötüye kullanma, dolandırıcılık, hileli iflâs, taksirli iflâs (…) suçları tamamlandıktan sonra ve fakat bu nedenle hakkında kovuşturma başlamadan önce",
+   "aciklama": "Maddenin hangi suçlarda uygulandığı (hırsızlık, mala zarar verme, güveni kötüye kullanma, dolandırıcılık, iflâs suçları; yağma 3. fıkrada ayrı) görselde sayılmıyor; sahnelerde yalnız saat ve para iadesi var. Failin 'bizzat pişmanlık göstermesi' ve 'aynen iade veya tazmin' unsuru da yazılı değil."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "YAĞMADA DAHA AZ: 1/2 ve 1/3",
+   "mehaz": "Yağma suçundan dolayı etkin pişmanlık gösteren kişiye verilecek cezanın, birinci fıkraya giren hallerde yarısına, ikinci fıkraya giren hallerde üçte birine kadarı indirilir.",
+   "aciklama": "Yağma kutusu aynı bilgiyi iki kez veriyor ('YAĞMADA 1/2-1/3'); hangi oranın kovuşturma öncesi, hangisinin sonrası olduğu yazılmamış (1/2 öncesi, 1/3 sonrası). Alt kutuda dört satırlık küçük yazı yoğun."}
+ ]}

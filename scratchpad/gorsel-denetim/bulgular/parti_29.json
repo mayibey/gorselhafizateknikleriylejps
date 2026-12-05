@@ -1,0 +1,149 @@
+[
+ {"gorsel":"yonozelguv/yonozelguv_m12_1","baslik":"Özel Güvenlik Yönetmeliği · M.12 — KORUMA/GÜVENLİK PLANI (30 GÜN)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Koruma/güvenlik planının hizmet başından itibaren 30 gün içinde hazırlanıp denetimde ibraz edilmesini takvim ve klasör metaforuyla anlatıyor.",
+  "bulgular":[]},
+ {"gorsel":"yonozelguv/yonozelguv_m17_1","baslik":"Özel Güvenlik Yönetmeliği · M.17 — TEMEL EĞİTİM MUAFİYETİ",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":7},
+  "ozet":"Emekli kolluk/MİT, 5 yıl çalışıp ayrılanlar ve güvenlik mezunları için temel eğitim muafiyetini turnike metaforuyla gösteriyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"5 yıl sonra ayrılan: muaf","mehaz":"en az beş yıl fiilen bu görevlerde çalıştıktan sonra kendi istekleri ile görevlerinden ayrılmış olanlarda, özel güvenlik temel eğitim şartı ... aranmaz.","aciklama":"Muafiyet, en az 5 yıl fiilen çalışıp kendi isteğiyle ayrılanlar içindir; görsel yalnızca '5 yıl sonra ayrılan' diyor, 'kendi isteğiyle' ve 'fiilen çalışmış olma' unsuru yok. Sınavda yanlış anlaşılabilir."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"kolluk/MİT emeklisi: tam muaf","mehaz":"özel güvenlik temel eğitim şartı ve Kanunun 10 uncu maddesinin birinci fıkrasının (b) bendinde belirtilen eğitim şartı aranmaz.","aciklama":"'Tam muaf' ifadesi mehazda yok; hüküm iki eğitim şartının aranmamasıdır. Büyük olasılıkla özetleme, ama kesin değil."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m21_1","baslik":"Özel Güvenlik Yönetmeliği · M.21 — KİMLİK KARTI (5 YIL)",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kimlik kartının yakada görünür taşınması, kaybın derhal bildirilmesi ve beş yılda bir soruşturma + yenileme sertifikasıyla harçsız yenilenmesini 4 panelde anlatıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Kart yakada görünür; her beş yılda bir soruşturma ve yenileme sertifikasıyla yenilenir.","mehaz":"güvenlik soruşturması ve arşiv araştırması sonucunun olumlu olması ve özel güvenlik yenileme eğitim sertifikasının ibrazı halinde ruhsat harcı alınmaksızın ... yeniden düzenlenir.","aciklama":"Soruşturmanın olumlu olması şartı ve arşiv araştırması çivi cümlesinde yok (panelde 'SORUŞTURMA OLUMLU' mührü var). Kaybı bildirenin işveren olduğu da belirtilmiyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m22_1","baslik":"Özel Güvenlik Yönetmeliği · M.22 — ÜNİFORMA YASAĞI + YELEK",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Kolluk/TSK renk-biçim-motifinde üniforma yasağı, komisyon onayı ve gece/spor/konserde yelek zorunluluğunu dört panelde gösteriyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"komisyon onaylar","mehaz":"Özel güvenlik şirketlerince kullanılacak üniforma ve üniformayı tamamlayan unsurlar ile teçhizat Bakanlıkça onaylanır.","aciklama":"Komisyon onayı yalnız özel güvenlik BİRİMLERİ için; şirketlerde onay makamı Bakanlıktır. Görsel genelleme yapıyor, sınavda ayırt sorusu çıkarsa yanlış öğretir."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"sade tanıtıcı işaret","mehaz":"Üniformada şirketi tanıtıcı isim, işaret veya logo bulunur.","aciklama":"Mehazda 'sade' nitelemesi yok; hüküm şirketi tanıtıcı isim/işaret/logo bulunması. 'GÜVENLİK HİZMETLERİ' etiketi de mehazda olmayan bir örnek."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m24_1","baslik":"Özel Güvenlik Yönetmeliği · M.24 — SİLAHA KOMİSYON KARAR VERİR",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Önce fiziki tedbir, yetmezse silah; silahın bulundurulması/taşınması ve sayı-niteliği komisyon kararıyla belirlenir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Önce fiziki tedbir; silah bulundurma taşıma ancak komisyon kararıyla.","mehaz":"Görevin niteliği gereği bu tedbirlerin yeterli olmayacağının anlaşılması halinde, ... yarı otomatik tabancaların ve ... av silahlarının bulundurulmasına ve taşınmasına Komisyonca karar verilir.","aciklama":"Silah türü sınırı (yarı otomatik tabanca ve 2521 kapsamındaki av silahları) görselde yok; 'cihazlara öncelik' de yok. Sahne ise (kasa üstüne X) yetersizlik fikrini net vermiyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m29_1","baslik":"Özel Güvenlik Yönetmeliği · M.29 — FİŞEK İSTİHKAKI (25)",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":6},
+  "ozet":"Her silaha 25 fişek, artırma için komisyon+vali onayı, sarfın tutanakla tamamlanması ve eğitim fişeğinin sınır dışı olması anlatılıyor.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"orta","kesinlik":"kesin","alinti":"25 → 30","mehaz":"Fişek miktarı Komisyonun kararı ve valinin onayı ile görev yeri ve niteliğine göre arttırılabilir.","aciklama":"Mehazda artırma miktarı belirtilmiyor; 30 uydurma bir sayı ve 'artış 30'dur' diye ezberlenebilir."},
+   {"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"şüpheli","alinti":"eğitim fişeği sınırsız","mehaz":"Bulundurulmasına ve taşınmasına izin verilen her silah için yirmi beş adet fişek alınmasına izin verilir.","aciklama":"Mehaz dosyasında eğitim fişeğinin 'sınırsız' / 'sınır dışı' olduğuna dair hüküm yok (atış eğitiminde ek fişek istihkakı m.33'te geçiyor). 'sınırsız' ifadesi ve ÇİVİLE'deki 'sınır dışı' doğrulanamadı; ikisi ayrıca birbirinden farklı sözcük."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"kesin","alinti":"12.05.2025 Görevde sarf 1","mehaz":"Görev nedeniyle sarf edilen ve miktarı bir tutanakla tespit edilen eksik fişeklerin tamamlanmasına izin verilir.","aciklama":"Tutanaktaki yıl damgalı tarih ve 'AÇIKLAMA/ADET' sütunları örnek uydurmadır; zararsız ama gerçekmiş gibi görünebilir."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m30_1","baslik":"Özel Güvenlik Yönetmeliği · M.30 — SİLAH DEVRİ (6+2 AY → MÜSADERE)",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":7},
+  "ozet":"6 ay içinde devir, olmazsa 2 ay içinde 6136'ya göre ruhsat başvurusu, o da olmazsa müsadere için adli makama intikal.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Altı ayda devretmezsen iki ayda ruhsat al; almazsan müsadere için adli makama.","mehaz":"takip eden iki ay içerisinde silahın ait olduğu kişi veya kurum 6136 sayılı Kanuna göre ruhsat başvurusunda bulunmak zorundadır. Süresi içerisinde ruhsatlandırılmayan silahlar müsadere edilmek üzere adli makamlara intikal ettirilir.","aciklama":"İki ay içinde yükümlülük ruhsat BAŞVURUSU yapmaktır, ruhsat ALMAK değil; çivi cümlesi ve 'ruhsat: 2 AY' etiketi 'ruhsat al' diyerek yükümlülüğü yanlış öğretiyor (panel 2 balonu 'ruhsat başvur' doğru)."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m33_1","baslik":"Özel Güvenlik Yönetmeliği · M.33 — TEMEL EĞİTİM (120 / 20 / 100)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Temel eğitim 120 saat, 20'si silah ve atış; silahsız görevlide silah-atış alınmaz ve en az 100 saat olur.",
+  "bulgular":[]},
+ {"gorsel":"yonozelguv/yonozelguv_m33_2","baslik":"Özel Güvenlik Yönetmeliği · M.33 — Atış — ATIŞ BAŞARI (25 FİŞEK / 15 İSABET)",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Atışta 25 fişekten en az 15 isabet başarı sayılır, başarısız kursiyere ek fişekle tekrar, silahlıya her yıl hizmet içi atış anlatılıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"silahlıya HER YIL 25 fişek","mehaz":"Silahlı görev yapan özel güvenlik görevlilerine ... her yıl en az 25 fişek üzerinden hizmet içi eğitim atışı yaptırılır.","aciklama":"Hükümde 'en az 25 fişek' denir; görsel ve çivi cümlesi 'en az' kelimesini düşürüyor (başarıda 'en az 15' var ama yıllık atışta yok)."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"M.33 — Atış — ATIŞ BAŞARI (25 FİŞEK / 15 İSABET)","mehaz":"","aciklama":"Başlıkta 'Atış' iki kez geçiyor (etiket + başlık tekrarı); dizgi kusuru. Hedef üzerindeki halka sayıları da karışık (1,3,3,8,8)."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m33_3","baslik":"Özel Güvenlik Yönetmeliği · M.33 — EĞİTİM TEMPOSU (8 / 48 / 40 DK / 10 DK)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Günde en çok 8, haftada en çok 48 saat; ders 40 dk, ara en az 10 dk; haftada bir gün istirahat.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"haftada 1 gün istirahat, ders yok","mehaz":"","aciklama":"Orta saat, sağ alt panelin yazıyla ilişkisi zayıf (takvim X, kitap yasağı); sahne tek bakışta 'istirahat günü' demiyor. Hukuki sorun yok."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m34_1","baslik":"Özel Güvenlik Yönetmeliği · M.34 — YENİLEME EĞİTİMİ (60 / 8)",
+  "puan":{"dogruluk":7,"yazim":6,"ogreticilik":8,"genel":7},
+  "ozet":"Kimlik kartı yenilemesi için beş yılda bir en az 60 saatlik eğitim, 8'i silah bilgisi ve atış olarak gösteriliyor.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin","alinti":"SİLAT SİLAH VE ATIŞ","mehaz":"","aciklama":"Panel 3'teki kırmızı kitapta '8' ve kilidin altında 'SİLAT' yazıyor (SİLAH olması gerekirken; hemen altında 'SİLAH VE ATIŞ' var). Yapay zekâ bozuk yazı, bariz hata."},
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"yenileme: 60 SAAT","mehaz":"Yenileme eğitimi (Ek ibare:RG-4/7/2025-32946) en az altmış ders saatinden oluşur. Yenileme eğitiminin ... sekiz ders saati silah bilgisi ve atış dersine ayrılır.","aciklama":"Hüküm 'ders saati' (40 dk) der; görsel ve çivi cümlesi 'saat' yazıyor. 60 ders saati = 40 saat. Ayrıca 'en az' etikette yok, yalnız çivi cümlesinde var; '60 SAAT' ezberi yanlış kalıba bağlar."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m36_1","baslik":"Özel Güvenlik Yönetmeliği · M.36 — EĞİTİM SONU SINAV: YAZILI + UYGULAMALI",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Eğitimi bitiren yazılı ve uygulamalı sınava girer; sorular merkezî komisyondan, gözlemci/komisyon görevlendirmesi valilikçe.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"gözlemci/komisyon: VALİLİKÇE","mehaz":"Bakanlıkça belirlenen sayıda yazılı sınav gözlemcisi ve illerde yapılacak uygulamalı sınav komisyonlarında görevlendirilecek personel valilik tarafından belirlenir.","aciklama":"Gözlemci SAYISINI Bakanlık belirler; valilik uygulamalı sınav komisyonu personelini ve gözlemci/komisyon görevlendirmesini belirler. Görseldeki 'gözlemci/komisyon: valilikçe' kısmen eksik ve gözlemci için yanıltıcı."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"sorular merkezî, sınav illerde","mehaz":"Yazılı sınav, merkezi sınav komisyonunca hazırlanan sorularla illerde yapılır.","aciklama":"Bu doğru ama yalnız yazılı sınav için geçerli; sahnede 'MERKEZÎ KOMİSYON' yazı yolunda, 'illerde' sınav ise iki kola birden okunabilir. Hafif belirsizlik."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m37_1","baslik":"Özel Güvenlik Yönetmeliği · M.37 — YAZILI SINAV (80+20 / 40+20)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Temel yazılı 80+20, yenileme 40+20 soru; ikinci kısım 20 silah sorusu; sınav en az 15 gün önce ilan.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"ilan: 15 gün önce","mehaz":"","aciklama":"Takvimde '15' dairesi 6 ve 22 sayılarının üstünü kapatıyor, takvim ızgarası düzensiz; ayrıca kutu yalnız 'en az 15 gün' balonunda var, etikette 'en az' yok. Hukuki hata yok."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m38_1","baslik":"Özel Güvenlik Yönetmeliği · M.38 — UYGULAMALI SINAV (5 FİŞEK)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Uygulamalı sınav 5 fişekle atış becerisini ölçer ve yazılı sınavdan hemen sonra yapılır.",
+  "bulgular":[]},
+ {"gorsel":"yonozelguv/yonozelguv_m43_46x1","baslik":"Özel Güvenlik Yönetmeliği · M.43-46 — DENETİM, SÜRE VE CEZA",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":7},
+  "ozet":"Jandarma ve emniyetin denetimi, eksikliğe 7 gün süre, savunma ve ilçede kaymakam/ilde vali onayıyla idari para cezası anlatılıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"eksiklik 7 gün; ceza ilçede kaymakam, ilde vali.","mehaz":"eksikliğin niteliğine göre asgari yedi gün süre verilir.  ...ilgili kişi ve kuruluşa en az yedi gün süre verilerek savunması istenir.","aciklama":"Hükümde süre 'asgari/en az yedi gün'dür; görsel ve çivi cümlesi 'en az' sözcüğünü düşürüp sabit 7 gün gibi öğretiyor."},
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"denetim: jandarma + emniyet","mehaz":"Bakanlık ve valilikler ... her zaman denetleyebilir. Bakanlık adına denetimler, sorumluluk bölgesi esasına göre Jandarma Genel Komutanlığı ve Emniyet Genel Müdürlüğü ... tarafından yerine getirilir.","aciklama":"Denetim yetkisi Bakanlık/valiliğe aittir; jandarma ve emniyet Bakanlık adına, sorumluluk bölgesine göre yapar. 'Her zaman denetler' ifadesi yetki sahibini belirsiz bırakıyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m44_1","baslik":"Özel Güvenlik Yönetmeliği · M.44 — DENETİM NEYİ İNCELER.",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":7,"genel":7},
+  "ozet":"Denetimde incelenen yedi başlık: izinler, sigorta, sözleşme, görev alanı, silah ruhsatı, kayıt-defter ve eğitim.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"Denetim izinleri sigortayı sözleşmeyi görev alanını silah ruhsatını kayıtları ve eğitimi inceler.","mehaz":"","aciklama":"Çivi cümlesinde virgül yok, yedi öğe art arda sıralanmış; okunması zor. Başlıkta da gereksiz nokta var ('İNCELER.')."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"silah ruhsatı + kasa","mehaz":"silah ve teçhizatın ruhsatlı olup olmadığı ve bunların usulüne uygun korunup korunmadığı","aciklama":"'Kasa' kelimesi mehazda geçmiyor (korunma kastı); sözleşmelerin valiliğe zamanında bildirilmesi de eksik. 4. kutu (harita) etiketsiz, görev alanı sadece alt yazıdan anlaşılıyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m45_1","baslik":"Özel Güvenlik Yönetmeliği · M.45 — DENETİM RAPORU: ÜÇ SURET",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"Denetim raporunun bir sureti birim dosyasında, biri valilikte, biri (ilgisine göre) Bakanlıkta olmak üzere üç suret hazırlanır.",
+  "bulgular":[]},
+ {"gorsel":"yonozelguv/yonozelguv_m5_1","baslik":"Özel Güvenlik Yönetmeliği · M.5 — KOMİSYON YAPISI: KİM OTURUR",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Komisyon başkanı vali yardımcısı; emniyet, jandarma, ticaret ve sanayi odası temsilcileri üye, başvuran üye olarak toplantıya katılır.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Başkan vali yardımcısı; emniyet, jandarma, ticaret ve sanayi odası masada.","mehaz":"Sanayi odasının bulunmadığı illerde Komisyona, ticaret ve sanayi odası başkanlığının temsilcisi katılır.","aciklama":"Sanayi odası olmayan illerde ticaret ve sanayi odasının katıldığı istisna görselde yok; üyeler 'il' emniyet/jandarma/oda başkanlığı temsilcisi olarak değil kurum diye gösterilmiş. Ayrıca ticaret odası için dişli, sanayi odası için buğday simgesi karışık (simge-etiket uyumsuz)."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m5_2","baslik":"Özel Güvenlik Yönetmeliği · M.5 — Karar — TOPLANTI/KARAR YETER SAYISI",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Komisyon yarıdan bir fazla üyeyle toplanır, oy çokluğuyla karar verir; eşitlikte başkan tarafı kazanır, çekimser oy yok, izin valinin onayına bağlı.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Yarıdan bir fazla toplanır, çoğunluk karar; eşitlikte başkan, çekimser yok, son söz vali izni.","mehaz":"Oyların eşitliği halinde başkanın bulunduğu taraf çoğunluk sayılır ve çekimser oy kullanılamaz.","aciklama":"'Yarıdan bir fazla' ifadesi 'üye tam sayısının yarısının bir fazlası' demek; görsel 9 kişide 5>4 örneğiyle doğru ama 'üye tam sayısı' vurgusu yok. 'Son söz vali izni' mehazda izin verme kararının valinin onayına sunulması (m.8) ve 'komisyon kararı üzerine valinin iznine bağlı' olmasıdır; görsel bunu 'son söz' diye genelliyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m6_1","baslik":"Özel Güvenlik Yönetmeliği · M.6 — KOMİSYON NEYİ KARARA BAĞLAR",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Komisyonun personel sayısı, silah miktarı, görev alanı ve uygulamanın sona erdirilmesini karara bağladığını dört kutuyla gösteriyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"hepsi benim kararım","mehaz":"Komisyon ... azami personel sayısını, bulundurulabilecek veya taşınabilecek silah ve teçhizatın miktar ve niteliğini ... belirlemek; koruma ve güvenlik hizmetinin yerine getirileceği alanı belirlemek; ... özel güvenlik uygulamasının sona erdirilmesine ilişkin talepleri karara bağlamak","aciklama":"'Hepsi benim kararım' balonu komisyonu tek kişi gibi gösteriyor (karar oy çokluğuyla, kurul olarak alınır). Ayrıca 'personel sayısı' azami sayıdır; 'azami' görselde yok."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m8_1","baslik":"Özel Güvenlik Yönetmeliği · M.8 — İZİN SÜRELERİ (10 / 15 GÜN)",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"İzin müracaatı en geç 10 iş günü içinde sonuçlanır; personel listesi ve sigorta poliçesi göreve başlamadan itibaren 15 gün içinde valiliğe verilir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"izin müracaatı 10 iş günü; personel listesi ve sigorta poliçesi 15 gün içinde valiliğe.","mehaz":"Özel güvenlik izni için yapılan müracaatlar en geç on iş günü içinde neticelendirilir.","aciklama":"'En geç' ifadesi yok; ayrıca 15 gün 'personelin göreve başladığı tarihten' başlar (panel 4 doğru söylüyor, çivide yok). Geçici/acil izinde müracaat sırasında verilir istisnası da yok. Küçük eksik."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_m8_2","baslik":"Özel Güvenlik Yönetmeliği · M.8 — Yedek — %10 YEDEK PERSONEL",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"İzin/istirahat boşluğu için, kurum talebiyle ve komisyon izniyle, kadronun en fazla yüzde onu kadar yedek personel istihdam edilebilir.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İzin veya istirahat boşluğu için kadronun en fazla yüzde onu kadar yedek personel.","mehaz":"Komisyonca il genelinde verilen özel güvenlik görevlisi kadrosunun %10'unu aşmayacak şekilde personel ist...","aciklama":"Hükümde kadro 'il genelinde komisyonca verilen' kadrodur ve yedek, kurumun talebi üzerine verilir; görsel bu ayrıntıyı vermiyor ('kadro' tek bir birimin kadrosu gibi görünüyor). Ayrıca '%10 YEDEK' başlığı üç kez tekrarlanıyor."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_ozet_ozet","baslik":"Özel Güvenlik Yönetmeliği · ÖZET — TEK BAKIŞTA SAYILAR",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":6,"genel":7},
+  "ozet":"Komisyon karar/vali izin, süre sayıları (10 iş günü-15-30 gün, 6+2 ay, 5 yıl), eğitim 120/60, fişek 25/5 ve 15 isabet tek panoda özetleniyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Karar komisyon izin vali; süreler 10 iş günü-15-30 gün 6+2 ay 5 yıl; eğitim 120/60, fişek 25/5.","mehaz":"","aciklama":"Çivi cümlesi tam cümle değil, sayı yığını; hangi sayının neye bağlandığı (10 iş günü=izin, 15=liste/sigorta, 30=plan, 6+2=silah devri, 5 yıl=kimlik) görselde yazılı değil, ezberlenmesi zor. 'Tek bakışta sayılar' için sayıların eşleştirmesi eksik."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"120/60 saat, 25/5 fişek","mehaz":"Yenileme eğitimi ... en az altmış ders saatinden oluşur.","aciklama":"'60 saat' ders saati olarak yazılmalı (bkz. m.34); '25/5 fişek'te 25'in neye (silah başına istihkak / eğitim atışı) bağlandığı belirsiz, panelde 'EĞİTİM 25' yazıyor ama m.29 istihkakı ile m.33 eğitim atışı karışıyor. Hedef levhasında 15 isabet ile 'EĞİTİM 25 FİŞEK' birbiriyle ilişkilendirilmemiş."}
+  ]},
+ {"gorsel":"yonozelguv/yonozelguv_ozet_ozmaddexayirt","baslik":"ÖZEL GÜVENLİK YÖNETMELİĞİ · AYIRT — İZİN Mİ, KARAR MI, SAAT Mİ.",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":6,"genel":7},
+  "ozet":"Karar=komisyon, izin=vali ayrımını ve temel/yenileme eğitim saatleri ile eğitim/sınav fişek sayılarını üç sütunda karşılaştırıyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Komisyon karar verir vali izin verir; 120/20 temel, 60/8 yenileme; 25 eğitim, 5 sınav fişeği.","mehaz":"","aciklama":"Orta sütundaki '10 iş günü / 15 gün / 30 gün' → '6+2 ay' → '5 yıl' zincirinde hangi süre hangi işleme ait yazılı değil; ayırt kartı olmasına rağmen ayırt edilecek şey (hangi süre izin, hangi süre karar) belirsiz. Üç sütun tek temaya bağlı değil."},
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İZİN Mİ, KARAR MI, SAAT Mİ.","mehaz":"","aciklama":"Başlık sonunda nokta; 'SAAT Mİ' sütunun içeriği (süre+eğitim+fişek) ile uyuşmuyor, başlık yanıltıcı."}
+  ]}
+]

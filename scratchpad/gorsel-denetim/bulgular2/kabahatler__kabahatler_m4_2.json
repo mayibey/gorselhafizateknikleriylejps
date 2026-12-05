@@ -1,0 +1,7 @@
+{"gorsel":"kabahatler/kabahatler_m4_2","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.4 (1/1) — KANUNÎLİK: TÜR/SÜRE/MİKTAR",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Üç kilitli (tür/süre/miktar) 5326 kasası ve yalnızca 'KANUN' anahtarının uyması; yönetmelik tutan adam kilide yaklaştırılmıyor, yönetmelik ancak fiil tanımı defterine yönlendiriliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"fiil tanımı: yönetmelik dolabilir","mehaz":"kanunun kapsam ve koşulları bakımından belirlediği çerçeve hükmün içeriği, idarenin genel ve düzenleyici işlemleriyle de doldurulabilir.","aciklama":"Kanun, fiil tanımının idarenin işlemiyle doldurulabilmesini yalnız kanunun belirlediği çerçeve hüküm içinde kabul ediyor; görsel bu 'çerçeve' şartını vermiyor, yönetmelik serbestçe fiil tanımlayabilir gibi okunur. Ayrıca fiilin kanunda açıkça tanımlanabilmesi (1. fıkra ilk yarı) yok."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"5326 KABAHATLER KANUNU • M.4 (1/1) — KANUNÎLİK: TÜR/SÜRE/MİKTAR","mehaz":"","aciklama":"Dosya adı m4_2 iken başlıkta (1/1) yazıyor; numaralama tutarsız olabilir. Başlıkta 'KANUNÎLİK' şapkalı, mehazdaki 'Kanunîlik ilkesi' ile uyumlu."}
+]}

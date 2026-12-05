@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m61_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.61-64 — DİĞER MAKAMLARLA İLİŞKİLER",
+"puan":{"dogruluk":8,"yazim":6,"ogreticilik":8,"genel":7},
+"ozet":"Dört kapıyla Cumhuriyet savcılığı, adli kolluk, icra müdürlüğü (araç, 3 işgünü) ve askeri makamla (yalnız m.8 ve m.41) ilişkileri anlatır.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"CUMHURİYET İŞVCİLERİ","mehaz":"","aciklama":"Birinci kapıdaki tabela bozuk yazılmış; 'Cumhuriyet Savcılığı' olmalı. OCR da aynı bozukluğu veriyor (İŞVCILERI / IŞtVClLEğİ)."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"YAKALANAN ARAÇ → YEDİEMİN OTOPARKI","mehaz":"İcra müdürlüklerinin talebi üzerine kolluk kuvvetleri tarafından yakalanan araçlar, en yakın yediemin otoparkına teslim edilerek en geç üç işgünü içinde en yakın icra müdürlüğüne teslim alınması için bildirimde bulunulur.","aciklama":"'İcra müdürlüğünün talebi üzerine' koşulu görselde yok; her yakalanan araç icraya bildirilirmiş gibi okunabilir. Ayrıca 3 işgünü, icranın teslim alması için bildirim süresidir."}
+]}

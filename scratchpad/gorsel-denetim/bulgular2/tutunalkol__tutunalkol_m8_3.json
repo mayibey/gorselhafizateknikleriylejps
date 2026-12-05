@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_3",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — İDARÎ YAPTIRIMIN ZEMİNİ",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 7
+ },
+ "ozet": "Dev bir Bakanlık damgasıyla denetimin üretim, ithalat/ihracat, pazarlama ve alım-satımı kapsadığını, izinli olsa da izinsiz olsa da herkese idarî para cezası verilebileceğini anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Piyasada izinli izinsiz herkes idarî yaptırım defterine tabidir.",
+   "mehaz": "Tütün, tütün mamulleri, etil alkol, metanol ve alkollü içkiler piyasasında Gıda, Tarım ve Hayvancılık Bakanlığından gerekli izinleri alarak veya almadan mal veya hizmet üreten, işleyen, ihraç veya ithal eden, pazarlayan, alan veya satan gerçek ve tüzel kişilere aşağıda yazılı idarî yaptırımlar uygulanır:",
+   "aciklama": "Özün (izinli veya izinsiz herkes, üretim-ithalat-ihracat-pazarlama-alım-satım) doğru ama 'idarî yaptırım defteri' ve 'tek Bakanlık defteri' kanunda olmayan, anlamsız bir benzetme; çivi satırı tam, öğretici bir cümle değil. Kapsama giren ürünler (tütün, tütün mamulü, etil alkol, metanol, alkollü içki) de görselde yok."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "TARIM VE ORMAN BAKANLIĞI",
+   "mehaz": "Gıda, Tarım ve Hayvancılık Bakanlığından",
+   "aciklama": "Kanun metni 'Gıda, Tarım ve Hayvancılık Bakanlığı' diyor; kanunun sonraki değişikliklerinde 'Tarım ve Orman Bakanlığı' geçiyor (güncel ad). Doğru olabilir; mehazdaki eski ad farkı kullanıcıyı şaşırtabilir. Ayrıca bazı yaptırımları mahalli mülkî amir verir, görsel yalnız Bakanlığı gösteriyor."
+  }
+ ]
+}

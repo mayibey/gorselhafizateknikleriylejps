@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_m74_1","baslik":"2918 Karayolları Trafik Kanunu · M.74 — YAYAYA İLK GEÇİŞ HAKKI","acildi":true,
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Yayanın ağır bastığı bir terazi metaforuyla, ışıklı işaret/görevli olmayan yaya ve okul geçitlerinde sürücünün yavaşlayıp durarak yayaya ilk geçiş hakkı vermesini anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Yaya veya okul geçidinde yaya varsa sürücü yavaşlar ve durur.","mehaz":"trafik işareti veya levhalarıyla belirlenmiş kavşak giriş ve çıkışları ile yaya veya okul geçitlerine yaklaşırken yavaşlamak, varsa buralardan geçen veya geçmek üzere bulunan yayalara durarak ilk geçiş hakkını vermek zorundadırlar.","aciklama":"Kanun yaya/okul geçitlerinin yanında trafik işaretiyle belirlenmiş kavşak giriş ve çıkışlarını da kapsıyor; görselde kavşak yok. Ayrıca 'ışıklı işaret veya görevli yok' şartı yalnız üst tabelada, ÇİVİLE satırında yer almıyor."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"YAYAYA  İLK GEÇİŞ HAKKI","mehaz":"","aciklama":"Başlıkta 'YAYAYA' ile 'İLK' arasında çift boşluk var (dizgi kusuru, küçük)."}
+]}

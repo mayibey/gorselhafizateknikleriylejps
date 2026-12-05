@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_m6_1","baslik":"2918 Karayolları Trafik Kanunu · M.6 — Ayırt — TRAFİK ZABITASI ↔ GENEL ZABITA YETKİ SINIRI","acildi":true,
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Trafik zabıtası ile genel zabıta arasındaki yetki geçişini iki kapı ve anahtar metaforuyla (acil halde trafikten genele, trafik yokken genelden trafiğe) gösteren ayırt kartı.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Trafik zabıtası acil halde genele, genel zabıta trafik yokken trafiğe geçer.","mehaz":"Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde sorumluluk bölgesine göre genel zabıta","aciklama":"Genel zabıtanın trafiğe geçme şartı yalnız 'trafik yoksa' diye verilmiş; kanundaki 'yeterli olmadığı' hali eksik. Ayrıca trafik zabıtasının genele geçişi 'acil ve zorunlu' hal iki şartlı; görselde 'acil halde' diye kısaltılmış."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"ACİL/ZORUNLU","mehaz":"","aciklama":"Aynı ifade hem anahtarın üstünde hem altındaki etikette tekrar ediyor; gereksiz tekrar."}
+]}

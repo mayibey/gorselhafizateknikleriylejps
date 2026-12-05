@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m206_1","acildi":true,
+"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.206-207 – DELİLİN REDDİ VE GEÇ BİLDİRİM",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8.5},
+"ozet":"Hâkimin delil kapısında üç red nedenini (kanuna aykırı elde edilmiş, karara etkisiz, sadece davayı uzatmak için) ve 'geç bildirim tek başına red gerekçesi olamaz' kuralını levha ve çarpı işaretiyle gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"OYALAMA AMAÇLI → RED","mehaz":"c) İstem, sadece davayı uzatmak maksadıyla yapılmışsa.","aciklama":"Üst panelde 'SADECE DAVAYI UZATMAK İÇİN' doğru yazılmış; alt şerit ve ÇİVİLE 'oyalama amaçlı' diyerek 'sadece' kaydını düşürüyor, kapsamı genişletiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Delil hukuka aykırı etkisiz ya da oyalama ise reddedilir, geç gelmesi değil.","mehaz":"(3) Cumhuriyet savcısı ile sanık veya müdafii birlikte rıza gösterirlerse, tanığın dinlenmesinden veya başka herhangi bir delilin ortaya konulmasından vazgeçilebilir.","aciklama":"Madde 206/3 (savcı ve sanık/müdafii birlikte rıza ile delilden vazgeçme) ve delillerin sorgudan SONRA ortaya konulmaya başlanması (206/1) görselde yok; başlık 'M.206-207' diyor. ÇİVİLE aynı zamanda 'kanuna aykırı' yerine 'hukuka aykırı' diyor, kanun metni 'kanuna aykırı' der (ilk panelde ikisi birlikte yazılı)."}
+]}

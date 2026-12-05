@@ -1,0 +1,501 @@
+[
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m1_1",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.1 — GENEL ESASLAR: YETKİ CUMHURBAŞKANINDA, EKİM İZNE TABİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Esasları Cumhurbaşkanının koyduğunu, ekimin izne bağlı olduğunu ve yeni madde teklifini Bakanlığın yaptığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m2_1",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.2 — EKİM YERİNİ CUMHURBAŞKANI TESPİT EDER, KARAR EN GEÇ 1 TEMMUZ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Ekim yerinin her yıl Cumhurbaşkanınca en geç 1 Temmuza kadar belirlendiğini, karar çıkmazsa öncekinin sürdüğünü anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m2_2",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.2 — İZİN BELGESİ: 1 ÜRETİM YILI, DEVREDİLEMEZ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İzin belgesinin ilgili kuruluştan alındığını, tek üretim yılı geçerli olduğunu ve devredilemeyeceğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m2_3",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.2 — İZİN BELGESİ ENGELİ VE İPTALİ: AF GELSE BİLE.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kaçakçılık veya TCK mahkûmiyetinin af gelse bile belge verilmesini engellediğini, verilmişse iptal edildiğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kaçakçılık veya TCK mahkûmiyetine af gelse bile belge verilmez veya iptal edilir.",
+    "aciklama": "Hangi mahkûmiyetlerin engel olduğu (kesinleşmiş, hangi suç türleri) genel bırakılmış; mehazla tam doğrulanamadı, yalnızca özetin fazla kısa olabileceği not edildi."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m4_1",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.4 — İZİNSİZ HAŞHAŞ EKİMİ: 1-5 YIL HAPİS + ADLİ PARA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İzinsiz haşhaş ekiminin 1-5 yıl hapis ve adli para ile cezalandırıldığını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m4_2",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.4 — BELGE DIŞI / FAZLA YERDE EKİM: 6 AY-3 YIL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzni olsa bile belgedeki alandan fazla veya başka yerde ekimin 6 ay-3 yıl hapis gerektirdiğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "6AY—|YIL",
+    "aciklama": "Sahnede ceza etiketindeki 6 AY-3 YIL yazısı kısmen kesik/okunaksız, sahne karışık."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m4_3",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.4 — EKSİK TESLİM: MAHALLİ MÜLKİ AMİR, BAŞ ALIM FİYATININ 2 MİSLİ İDARİ PARA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Eksik teslimde suç oluşmuyorsa mahallî mülkî amirin baş alım fiyatının 2 katı idari para verdiğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MAHALLİ MÜLKİ AMİR",
+    "mehaz": "Bu maddede... mahallî mülkî amir tarafından eksik teslim edilen miktarların teslim anındaki baş alım fiyatının iki misli kadar idarî para cezası verilir.",
+    "aciklama": "Kanun metni 'mahallî mülkî' yazıyor; görselde şapkasız yazılmış, önemsiz yazım farkı."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_m4_4",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN • M.4 — İZİNSİZ HAM AFYON + DENETİMSİZ MUHTAR/KOLLUK → TCK.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İzinsiz ham afyon üreten ile denetimi yapmayan muhtar/kolluğun TCK'ya göre cezalandırıldığını gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "izinsiz ham afyon üreten de denetimi savsaklayan muhtar veya kolluk da TCK ile cezalanır.",
+    "mehaz": "Bu maddede tanımlanan suçların ekim bölgesi içinde işlenmesi halinde, ... 5607 sayılı Kaçakçılıkla Mücadele Kanununun 23 üncü maddesi hükümleri uygulanmaz.",
+    "aciklama": "ÇİVİLE satırı ekim bölgesinde 5607 m.23'ün uygulanmaması istisnasını vermiyor (sahnede etiket olarak var)."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_ozet_ozet",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN ÖZET — 3298 TEK BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "3298'in 1 Temmuz kararı, devredilemez belge, hapis ve 2 misli idari para özetini verir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1 Temmuz kararı, bir yıl devredilemez belge, hapis veya 2 misli idari para.",
+    "aciklama": "Cumhurbaşkanı ve yetkili makamlar anılmıyor; özet çok telgraf, tek başına öğretici değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_ozet_ozmakamxayirt",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN AYIRT — MAKAM — HANGİ MAKAM NE YAPAR?",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Cumhurbaşkanı, Sağlık Bakanlığı, ilgili kuruluş ve mülkî amirin görevlerini ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucu3298/uyusturucu3298_ozet_sucxcezaxayirt",
+  "baslik": "3298 — UYUŞTURUCU MADDELERLE İLGİLİ KANUN AYIRT — SUÇ / CEZA — HAPİS (ADLİ) İDARİ PARA CEZASI.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Suç olan fiilde mahkeme hapsi, suç olmayan eksik teslimde mülkî amir idari parasını ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "fiil SUÇSA|sol kapı açılır",
+    "aciklama": "Sahne iki kapı metaforuyla karışık, küçük yazılar çok."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m20_1",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN • M.20 — KİM ZAPTEDER, KİM MUHAFAZA EDER.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görevlilerden birinin tutanakla zaptettiğini, muhafazanın Cumhuriyet Savcılığınca yapıldığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m20_2",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.20 — MÜSADERE KARARINI KİM VERİR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kesin rapordan sonra müsadereye sulh ceza hâkimliğinin her safhada karar verdiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m20_3",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.20 — MAHALLİ MÜLKİ AMİRLİĞE TESLİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Müsadere edilen maddenin mühürlü olarak mülkî amirliğe teslim edildiğini, örneğin hüküm kesinleşince verildiğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Müsadere edilen madde mühürlü mülki amirliğe, örnek ancak hüküm kesinleşince teslim edilir.",
+    "aciklama": "Kanunda 'mühürlü' ifadesi var, uydurma değil; ÇİVİLE satırında 'hemen' teslim vurgusu eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m20_4",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN • M.20 — ARAMA EĞİTİMİ İSTİSNASI.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Köpek eğitimi için madde teslimini ilgili bakanın talebine bağlayan istisnayı anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Köpek eğitimi maddesi ilgili bakanın talebiyle içişleri TSK Gümrükler Muhafazaya teslim edilir.",
+    "aciklama": "Cümle telgraf biçiminde, virgül ve bağ eksik; hangi bakanlığın hangi kuruma ayrıldığı belirsiz. Mehazla tam doğrulanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m21_1",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.21 — MÜSADERE EDİLEN MADDEYİ KİM İMHA EDER.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İmhayı vali görevlisi başkanlığındaki heyetin yaptığını, savcının yalnız nezaret ettiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m23_1",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN • M.23 — İZİNSİZ KENEVİR YASAĞI VE İMHASI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İzinsiz kenevirin rapor, mülkî amir emri ve zabıta imhası zinciriyle yok edildiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m23_2",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.23 — İMHA ARAÇ-GEREÇ ÖDENEĞİ.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İmha araç-gerecinin Jandarma bütçesinden karşılandığını, masrafın ekiciden 6183'e göre tahsil edildiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m23_3",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.23 — KENEVİR YETİŞTİRİCİLİĞİ İZNİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzinli kenevir yetiştiriciliğinin Tarım ve Orman Bakanlığının iznine bağlı olduğunu anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İzinli kenevir yetiştiriciliği Tarım ve Orman|Bakanlığının iznine tabidir.",
+    "aciklama": "Amaç sınırı (lif, tohum, sap; tıbbî/sağlık/kişisel bakım ürünleri) yalnızca sahnede, ÇİVİLE satırında yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_m23_4",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN M.23 — CEZALAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Esrar amaçlı kenevir ekiminde ağır hapis ve adli para ile CMK 135-140 izleme tedbirlerini anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ESRAR AMAÇLI EKİM|4-11|HAPİS",
+    "mehaz": "Esrar elde etmek amacıyla kenevir ekimi yapan kişi dört yıldan on iki yıla kadar hapis ve beşyüz günden onbin güne kadar adlî para cezası ile cezalandırılır.",
+    "aciklama": "Sahnede ceza etiketleri (4-11 / 4-12 yıl) karışık ve tutarsız görünüyor; kanun 4-12 yıl diyor, görseldeki '4-11' okunaklı değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_ozet_ozet",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN • ÖZET — MURAKABE ZİNCİRİ BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Zapttan imhaya murakabe zincirini ve izinsiz kenevir yan yolunu tek sahnede toplar.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZAPT → SAVCILIK— HÂKİMLİK— MÜLKİ AMİRLİK— İMHA",
+    "aciklama": "Çok sayıda küçük etiket, sahne kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "uyusturucumurakabe/uyusturucumurakabe_ozet_ozmakamxayirt",
+  "baslik": "2313 UYUŞTURUCU MADDELERİN MURAKABESİ HAKKINDA KANUN MAKAM — AYIRT — HANGİ MAKAM NE YAPAR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zapt, muhafaza, müsadere, teslim ve imha makamlarının karıştırılmaması gereken tuzaklarını verir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_ayirt_m12",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.12 — Ayırt — AYIRT: ÖNLEME (PVSK) Mİ, ADLİ (CMK) ARAMA Mİ?",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Önleme (PVSK) ile adli (CMK) aramayı ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m12_1",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ M.12/1 - SPOR ALANINA SOKULMASI YASAK MADDELER (RUHSATLI DAHİ).",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ruhsatlı bile olsa silah, kesici, yanıcı, uyuşturucunun spor alanına sokulamayacağını, alkolün federasyonca belirlendiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m12_2",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.12/2-5 - ÜST/EŞYA ARAMASI + SEYYAR SATANI UZAKLAŞTIRMA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Giriş aramasının mülkî amirin yazılı emriyle yapıldığını, seyyar satıcıyı kolluk ve zabıtanın uzaklaştırdığını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "kolluk+2ablta UZAKLAŞTIRIR",
+    "aciklama": "Sahnede 'zabıta' sözcüğü bozuk görünüyor (OCR'da da bozuk), yazı kesin okunamıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m4_1",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.4 - KURULLAR: İL:VALİ / İLÇE:KAYMAKAM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İl kurulunun valinin, ilçe kurulunun kaymakamın başkanlığında toplandığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m6_1",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.6 - GÜVENLİK YÜKÜMÜ + ÖZEL GÜVENLİK SİLAH YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Özel güvenliğin kolluk yanında çalışıp ateşli silah taşıyamayacağını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m6_2",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ M.6/3 - 48 SAAT + ORAN ½⅔ + HARCIRAH ×3",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kimliklerin 48 saat önce bildirimini, normalde yarı, yüksek riskte üçte iki oranını ve harcırah 3 katını anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.6/3 — 48 SAAT + ORAN ½⅔ + HARCIRAH ×3",
+    "aciklama": "Başlıktaki ½⅔ yan yana yazıldığı için 'bir buçuk yirmi iki' gibi okunuyor, karışıklık yaratır."
+   }
+  ]
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m7_1",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.7/1-2 — AMİR KOORDİNE + GÖZLEMCİ KOLLUK (DEPLASMAN DAHİL)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amirin koordine ettiğini, gözlemci kolluğun deplasman dahil her maçı izlediğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_m7_2",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.7/3-4 — SAYI/YER = KURUL; TRİBÜN KOLLUĞU = AMİR.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Özel güvenliğin sayı ve yerinin kurulca belirlendiğini, tribün kolluğunu amirin artırdığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_ozet_ozet",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • ÖZET — 6222 TEK BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "6222'nin vali/kaymakam, kimlik 48 saat, oran yarı-üçte iki ve arama makamı özetini verir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "il vali, ilçe kaymakam, kimlik 48, oran yarı-üçte iki, arama mülki amir.",
+    "aciklama": "Telgraf cümle: 'kimlik 48' neye ait (saat, kimlik bildirimi) belirsiz."
+   }
+  ]
+ },
+ {
+  "gorsel": "spordasiddet/spordasiddet_ozet_ozmakamxayirt",
+  "baslik": "6222 — SPORDA ŞİDDET VE DÜZENSİZLİĞİN ÖNLENMESİ • M.4/7/12 — Ayırt — AYIRT: MAKAMLAR KARIŞMASIN.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Vali, kaymakam, spor güvenlik kurulu ve mülkî amirin görevlerini ayırt ettirir.",
+  "bulgular": []
+ }
+]

@@ -1,0 +1,7 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m10_ayirtx09x10","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.9–10 — Ayırt — TÜTÜN YASAK YERLERİ ↔ ALKOL YASAK YERLERİ",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Terazinin sol kefesinde tütün (sağlık, eğitim, kültür, spor; ayrıca internet, posta, makine, oyun), sağ kefesinde alkol (yurt, sağlık, stadyum, eğitim; kahvehane, akaryakıt, 100 m), ortada sağlık-eğitim köprüsü; iki maddenin listeleri mehazla uyuşuyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Tütünde kültür-internet-posta, alkolde kahvehane-akaryakıt-yüzmetre öne çıkar.","mehaz":"Bilgi toplumu hizmetleri vasıtasıyla ya da posta ve benzeri dağıtım hizmetleri yoluyla tütün mamulü satışı ve teslimi yapılamaz.","aciklama":"Çivile satırı makine ve oyun yasağını ve tütünde yalnız SATIŞ, alkolde SATIŞ VEYA SUNUM yasağı olduğunu anmıyor; ayrıca yurt/stadyumun yalnız alkole, spor/kültürün yalnız tütüne ait olduğu kısmı yok. Küçük eksik."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"KÜLTÜR - İNTERNET - POSTA MAKİNE - OYUN","mehaz":"","aciklama":"Alt kutuda 'POSTA' ile 'MAKİNE' arasında ayırıcı yok (satır sonu), 'kültür' ise 'sağlık-eğitim-spor' ile birlikte tütünün ilk dört alanından yalnız biri olarak öne çıkarılmış; okunurlukta küçük karışıklık."}
+]}

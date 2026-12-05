@@ -1,0 +1,21 @@
+{"gorsel": "trafik/trafik_m3_3", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.3 — Ayırt — KARIŞAN TEKNİK TANIMLAR",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 6, "genel": 7},
+ "ozet": "Üç sütunda banket/ada/ayırıcı, römork/yarı römork/hafif römork ve gabari/dingil ağırlığı kavramlarını sahneyle ayırt ettirmeye çalışıyor; tanımlar kısaltılmış, çapraz oklar ve X işaretleri karmaşık.",
+ "bulgular": [
+  {"tur": "uydurma", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "2,55 m",
+   "mehaz": "Gabari: Araçların, yüklü veya yüksüz olarak karayolunda güvenli seyirlerini temin amacı ile uzunluk, genişlik ve yüksekliklerini belirleyen ölçülerdir.",
+   "aciklama": "Gabari için 2,55 m / 4,00 m / 16,50 m ve dingil için 6500 kg sayıları görselde var ama kanun tanımında sayı yok; mehazda yok, yönetmelik değerleri olabilir. Sınavda kanun tanımıyla karışabilir; sayı kanuna aitmiş gibi duruyor."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "hafif römork 750 kg",
+   "mehaz": "Hafif römork: Azami yüklü ağırlığı 750 Kg'ı geçmeyen römork veya yarı römorkdur.",
+   "aciklama": "'750 kg' tek başına bırakılmış; 'azami yüklü ağırlığı geçmeyen' (en çok 750 kg) ölçütü ve 'römork veya yarı römork' kapsamı yazılmamış. Yarı römork tanımı (bir kısmı çekici üzerine oturur) da hiç verilmemiş, yalnız etiket var."},
+  {"tur": "yanlis_hukum", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "Banket yürünen kenar, ada araçsız koruma, ayırıcı yön böler;",
+   "mehaz": "Banket: Yaya yolu ayrılmamış karayolunda, taşıt yolu kenarı ile şev başı veya hendek iç üst kenarı arasında kalan ve olağan olarak yayaların ve hayvanların kullanacağı, zorunlu hallerde de araçların faydalanabileceği kısımdır.",
+   "aciklama": "Banket 'yürünen kenar' diye kısaltılmış; hayvanların kullanımı ve zorunlu hâlde araçların da faydalanabilmesi eksik. Ayırıcı 'yön böler' yerine taşıt yollarını/yol bölümlerini ayırıp geçişi engelleyen/zorlaştıran yapıdır."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "DİNGİL = dingile binen ağırlık",
+   "mehaz": "Dingil ağırlığı: Araçlarda aynı dingile bağlı tekerleklerden karayolu yapısına aktarılan ağırlıktır,",
+   "aciklama": "Altta çapraz oklarla bağlanmış X'li kutular neyi 'karıştırma' diye gösterdiğini anlatmıyor; etiketler çok küçük ve üç ayrı konu tek görselde sıkışık. 'Dingil ağırlığı' tanımı 'tekerleklerden yola aktarılan' yerine 'dingile binen' diye değişmiş."}
+ ]}

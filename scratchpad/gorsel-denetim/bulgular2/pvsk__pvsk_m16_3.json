@@ -1,0 +1,8 @@
+{"gorsel":"pvsk/pvsk_m16_3","acildi":true,"baslik":"2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) · M.16 — ATIŞ SIRASI (DUR / UYARI / YAKALAMA)",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Kaçan şüpheliye karşı 'dur' çağrısı, uyarı atışı ve yakalamaya yönelik atış sırasını dört panelde, zincir halkalarıyla sıranın bozulmaması vurgusuyla anlatıyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"kesin","alinti":"2) UYARI ATIŞI (havaya)","mehaz":"önce uyarı amacıyla silahla ateş edilebilir.","aciklama":"Kanun uyarı ateşinin yönünü ('havaya') belirtmiyor; parantez içi ekleme kanunda yok. Sınavda hükmün olmayan bir ayrıntıyı öğretir."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"sıra bozulmaz","mehaz":"Polis, ... silah kullanma yetkisini kullanırken, kendisine karşı silahla saldırıya teşebbüs edilmesi halinde, silahla saldırıya teşebbüs eden kişiye karşı saldırı tehlikesini etkisiz kılacak ölçüde duraksamadan silahla ateş edebilir.","aciklama":"'Arada atlama yok' genellemesi; dur-uyarı-yakalama sırası yalnız kaçan şüpheliyi yakalama (m.16/7-c) için geçerli. Silahlı saldırıya teşebbüste 'duraksamadan' ateş edilebilir, meşru savunmada da sıra aranmaz; görsel bunu belirtmiyor."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Yalnız yakalamayı sağlamaya yönelik ve ölçülüdür. Vurmak amaçlanmaz.","mehaz":"kişinin yakalanmasını sağlamak amacıyla ve sağlayacak ölçüde silahla ateş edilebilir.","aciklama":"'Vurmak amaçlanmaz' cümlesi kanunda yok; amaç-ölçü kuralının yorumu. Mehazda doğrulanamadı."}
+]}

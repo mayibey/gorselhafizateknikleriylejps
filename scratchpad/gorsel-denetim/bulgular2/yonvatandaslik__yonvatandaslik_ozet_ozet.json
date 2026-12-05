@@ -1,0 +1,9 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_ozet_ozet","acildi":true,
+"baslik":"TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · ÖZET — YÖNETMELİK PANOSU",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":4,"genel":6},
+"ozet":"Pano üç makam mührü, dört altın rakam (18, 11 rakam, 6 ay, 3 yıl) ve doğumla/sonradan ile varsa tescil/yoksa ret oklarını bir araya getiren özet kartı; sayıların neye ait olduğu belli değil.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"yuksek","kesinlik":"kesin","alinti":"Makamlar İçişleri-NVİ-Komisyon, sayılar on sekiz on bir altı ay üç yıl, yol doğumla veya sonradan.","mehaz":"Çocuk: Onsekiz yaşını tamamlamamış olan kişiyi,","aciklama":"ÇİVİLE satırı sayıları neye bağlandığını söylemeden art arda diziyor ('on sekiz on bir altı ay üç yıl'); 18 (çocuk yaşı), 11 (kimlik no hanesi), 6 ay (yabancı kimlik ikameti), 3 yıl (yeniden kazanmada ikamet) ilişkileri görselde de yazılı değil. Ezberde sayıları karıştırtır, tam cümle değil."},
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"İçişleri · NVİ · Komisyon","mehaz":"Genel Müdürlük: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü","aciklama":"'NVİ' kısaltması mehaz metninde geçmiyor (yönetmelik 'Genel Müdürlük' terimini kullanıyor); mühürde ise tam ad ('NÜFUS VE VATANDAŞLIK İŞLERİ') yazılı, yani üst şerit ve ÇİVİLE kısaltması tutarsız. Ayrıca '3 YIL' mehazda doğrulanamadı (m.22 mehazda yok)."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"VARSA → TESCİL / YOKSA → RET","mehaz":"Aranan şartları taşımayanların talepleri Bakanlıkça reddedilir.","aciklama":"Hangi şart ve hangi başvuru için tescil/ret olduğu belirtilmiyor (m.12 bağlamı yok); ÇİVİLE satırında da bu bölüm hiç yer almıyor."}
+]}

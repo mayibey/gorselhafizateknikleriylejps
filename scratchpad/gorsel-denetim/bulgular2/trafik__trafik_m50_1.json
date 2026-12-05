@@ -1,0 +1,14 @@
+{"gorsel":"trafik/trafik_m50_1","acildi":true,
+ "baslik":"2918 Karayolları Trafik Kanunu · M.50 ⭐ — AZAMİ HIZ SINIRLARI",
+ "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+ "ozet":"Üç kademeli kaya yoluyla otoyol 120, bölünmüş yol 110, çift yönlü yol 90 km/s sınırlarını ve İçişleri'nin otomobiller için +20 yetkisini gösteriyor; sayılar kanunla uyuşuyor ama 'şehirlerarası' kaydı yok.",
+ "bulgular":[
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"çift yönlü 90 km/s",
+  "mehaz":"şehirlerarası çift yönlü karayollarında 90 km/s, bölünmüş yollarda 110 km/s, otoyollarda 120 km/s hızı geçmemek üzere yönetmelikte belirlenir.",
+  "aciklama":"Kanundaki 90 sınırı 'şehirlerarası' çift yönlü yollar içindir; görselde 'şehirlerarası' ibaresi hiçbir yerde yok, yerleşim yeri içi 50 km/s ile karışabilir."},
+ {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"Çift yönlü doksan bölünmüş yüz on otoyol yüz yirmi; İçişleri otomobiller için yirmi artırabilir.",
+  "mehaz":"İçişleri Bakanlığı yol standartlarını dikkate alarak yukarıda belirtilen hız sınırlarını otomobiller için 20 km/s artırmaya yetkilidir.",
+  "aciklama":"ÇİVİLE satırı virgülsüz, birbirine yapışık sayı dizisi; birimsiz ve okuması zor. Ayrıca bu hızların yönetmelikle (en çok sınır) belirlendiği ve otomobil dışında araçların daha düşük sınırlara bağlı olabileceği belirtilmemiş."}
+ ]}

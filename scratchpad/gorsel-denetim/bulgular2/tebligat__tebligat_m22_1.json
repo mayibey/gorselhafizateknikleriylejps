@@ -1,0 +1,22 @@
+{
+ "gorsel": "tebligat/tebligat_m22_1",
+ "baslik": "7201 TEBLİGAT KANUNU · M.22 — YAŞ VE EHLİYET ŞARTI (18)",
+ "puan": {
+  "dogruluk": 10,
+  "yazim": 10,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Giriş eşiğindeki '18' levhası ve çevirmeli turnike metaforuyla, muhatap yerine tebliğin görünüşe göre 18 yaşından küçük olmayan ve bariz ehliyetsiz olmayan kişiye yapılabileceğini gösterir.",
+ "bulgular": [
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "bariz ehliyetsiz olmalı",
+   "mehaz": "Muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır.",
+   "aciklama": "Kırmızı kutuda 'bariz ehliyetsiz olmalı' yazıyor; anlam 'olmamalı' olmalı. Sağdaki üzerinde çarpı olan genç hem yaş hem ehliyet için kullanıldığından iki şart birbirine karışıyor. (Alt satırdaki ÇİVİLE cümlesi doğru.)"
+  }
+ ],
+ "acildi": true
+}

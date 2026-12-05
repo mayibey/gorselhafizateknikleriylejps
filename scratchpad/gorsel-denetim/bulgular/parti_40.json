@@ -1,0 +1,659 @@
+[
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m10_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.10 — TİCARET: SATIŞ ŞARTLARI + SATIŞ YERİNDE KEDİ-KÖPEK YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Satış şartları, satış yerinde kedi-köpek yasağı, film/reklam izni ve amaç dışı devir yasağını dört karelik sahnede anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Satışta sağlık-temizlik şart; satış yerinde kedi-köpek bulundurmak yasak.",
+    "mehaz": "Hasta, sakat ve yaşlı durumda bulunan veya iyileşemeyecek derecede ağrısı veya acısı olan bir hayvanı usulüne uygun kesmek ya da ağrısız öldürme amacından başka bir amaçla birine devretmek, satmak veya almak yasaktır.",
+    "aciklama": "ÇİVİLE satırı görselde işlenen film/reklam izni ve hasta-sakat-yaşlı hayvanın amaç dışı devri yasağını içermiyor; ayrıca kedi-köpek yasağının izinli üretim yeri istisnası satırda yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m11_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.11 — DÖVÜŞTÜRME YASAĞI / FOLKLORİK GÖSTERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hayvan dövüştürme yasağını ve folklorik gösteri istisnasını (Bakanlık görüşü + il kurulu izni) anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Dövüştürmek yasak; folklorik gösteriye Bakanlık görüşü artı il kurul izni.",
+    "mehaz": "Hayvanlar, doğal kapasitesini veya gücünü aşacak şekilde veya yaralanmasına, gereksiz acı çekmesine, kötü alışkanlıklara özendirilmesine neden olacak yöntemlerle eğitilemez.",
+    "aciklama": "Maddenin ilk fıkrası (doğal kapasiteyi aşan, yaralanmaya/kötü alışkanlığa yol açan eğitim yasağı) ÇİVİLE'de yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m12_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.12 — HAYVANLARIN KESİMİ: EN AZ ACI + EHLİYETLİ KİŞİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kesimin korkutmadan, en az acıyla, hijyenik, bir anda ve ehliyetli kişiyle yapılmasını; kurban kesimi yönetmeliğinin Diyanet'in bağlı olduğu Bakanlıkça çıkarılmasını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m13_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.13 — YAVRULAMA / GEBELİK / SÜT ANNELİĞİ KORUMASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yavrulama, gebelik ve süt anneliği döneminde öldürme yasağını ve istisna kapısını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Yavrulama-gebelik-süt anneliğinde öldürme yok; kapı yalnız zorunlu istisnaya.",
+    "mehaz": "Bakımevine alınan köpeklerden; insan ve hayvanların hayatı ve sağlığı için tehlike teşkil eden ve olumsuz davranışları kontrol edilemeyen, bulaşıcı veya tedavi edilemeyen hastalığı bulunan ya da sahiplenilmesi yasak olanlara",
+    "aciklama": "Madde 13'ün 7527 sayılı Kanunla eklenen asıl başlığı (bakımevine alınan köpeklerin ötanazisi ve koşulları) kartta hiç yok; kart yalnız üçüncü fıkrayı işliyor, bu 2024 değişikliği sınavda sorulabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m14_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.14 — YASAKLAR: 16 YAŞ + GEBELİĞİN 2/3'Ü",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "16 yaş altına ev hayvanı satışı, ödül/ikramiye olarak hayvan dağıtma, gebeliğin 2/3'ü ve bağımlılık yapan madde vermeyi toplu sahnede gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "On altı yaş altına ev hayvanı satışı yasak; gebeliğin üçte ikisini geçmiş hayvan çalıştırılamaz.",
+    "mehaz": "Hayvanları hasta, gebelik süresinin 2/3’ünü tamamlamış gebe ve yeni ana iken çalıştırmak, uygun olmayan koşullarda barındırmak.",
+    "aciklama": "Kanun 'gebelik süresinin 2/3'ünü tamamlamış gebe' diyor ve hasta ile yeni ana hayvanı da kapsıyor; ÇİVİLE yalnız gebeliği alıyor, hasta/yeni ana atlanmış."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m14_2",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.14 — YASAKLAR: TERK / İŞKENCE / CİNSEL SALDIRI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Ev hayvanını terk, işkence, cinsel saldırı ve bakımevi dışına bırakma yasaklarını dört karede gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Terk, işkence, cinsel saldırı ve bakımevi dışına bırakma yasak; suç sayılır.",
+    "mehaz": "Ev hayvanını terk etmek. / Yerel yönetimler adına toplanan sahipsiz hayvanları bakımevi dışında bir yere terk etmek veya bakımevinde barındırılan köpekleri bakımevi dışında bir yere bırakmak. (m.28 mehazda yok)",
+    "aciklama": "Madde 14 yasakları sayıyor; yaptırım maddesi (m.28) mehaz dosyasında yok. 'Suç sayılır' ve rozetteki 'CEZA m.28' doğrulanamadı; m.28 idari yaptırım maddesi olabilir (suç/idari ceza ayrımı karışmış olabilir), kontrol edilmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m20_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.20 — EĞİTİCİ YAYINLAR: TV 2 SAAT / RADYO YARIM SAAT",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Televizyonda aylık en az 2 saat, radyoda yarım saat eğitici yayın ve bunların %20'sinin en yüksek izlenme saatinde yapılması esasını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Televizyon ayda en az iki saat, radyo yarım saat eğitici yayın zorunlu.",
+    "mehaz": "Türkiye Radyo ve Televizyon Kurumu ile özel televizyon kanallarına ait televizyon programlarında ayda en az iki saat, özel radyo kanallarının programlarında ise ayda en az yarım saat eğitici yayınların yapılması zorunludur.",
+    "aciklama": "Kanun radyo yükümlülüğünü yalnız özel radyo kanalları için koyuyor (TV'de TRT + özel); ÇİVİLE 'radyo' diye genelliyor. %20 prime-time kuralı rozette var ama özet satırında yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m21_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.21 — TRAFİK KAZASI: SÜRÜCÜNÜN YÜKÜMLÜLÜĞÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hayvana çarpan sürücünün hayvanı en yakın veterinere götürme veya götürtme yükümlülüğünü gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m22_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.22 — HAYVANAT BAHÇELERİ / DOĞAL YAŞAM PARKLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hayvanat bahçesinin doğal ortama uygun tanzimini, doğal yaşam parkında serbest dolaşımı ve kuruluşun Bakanlık yönetmeliğine bağlı olduğunu anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m3_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.3 — TANIMLAR: SAHİPSİZ / YABANİ / BAKANLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sahipsiz ve yabani hayvan ayrımını ve 5199'daki 'Bakanlık'ın Tarım ve Orman Bakanlığı olduğunu gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m3_2",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.3 — TANIMLAR: DENEY · KESİM · GÜÇTEN DÜŞMÜŞ · ETOLOJİ · EKOSİSTEM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Etoloji, ekosistem, deney/deney hayvanı, kesim hayvanı ve güçten düşmüş (yalnız binek-yük) tanımlarını altı karede veriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m4_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.4 — İLKELER: KISIRLAŞTIRMA + DİJİTAL KİMLİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kontrolsüz üremeyi önleyen kısırlaştırma esası ve kedi-köpek için dijital kimlik kaydı ile diğer ilkeleri anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kedi-köpekte esas kısırlaştırma artı dijital kimlik kaydı.",
+    "mehaz": "Kontrolsüz üremeyi önlemek amacıyla, toplu yaşanan yerlerde beslenen ve barındırılan kedi ve köpeklerin sahiplerince kısırlaştırılması esastır.",
+    "aciklama": "Kısırlaştırma esası kanunda 'toplu yaşanan yerlerde beslenen ve barındırılan' kedi-köpek için; ÇİVİLE bu kapsamı vermeden genelliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m5_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.5 — SAHİPLENENİN YÜKÜMLÜLÜKLERİ + HACİZ YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sahiplenenin barındırma, etolojik ihtiyaç, sağlık ve zarar tazmin yükümlülüklerini; satıcı sertifikasını ve haciz yasağını gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m6_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.6 — ÖLDÜRME YASAĞI: KANUNİ İSTİSNA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Öldürme yasağını ve 'kanuni istisna' kapısını, güçten düşmüş hayvanın çalıştırılamamasını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Öldürmek yasak; yalnız kanuni istisna kapısı aralık.",
+    "mehaz": "Sahipsiz ya da güçten düşmüş hayvanların kanuni istisnalar hariç öldürülmeleri yasaktır.",
+    "aciklama": "Yasak kanunda yalnız 'sahipsiz ya da güçten düşmüş' hayvanlar için; özet satır kapsamı belirtmeden bütün hayvanlara yasak gibi okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m6_2",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.6 — EN HIZLI BAKIMEVİ → ÖNCE MÜŞAHEDE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sahipsiz/güçten düşmüş hayvanın en hızlı bakımevine götürülmesini, önce müşahedeyi ve Bakanlık veri sistemine kaydı dört adımda gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "YEREL YÖNETİM kurar",
+    "mehaz": "Sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesi zorunludur.",
+    "aciklama": "Kanun bakımevinin yerel yönetimlerce kurulan 'veya izin verilen' yerler olduğunu söylüyor; görsel yalnız 'kurar' diyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m7_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.7 — CERRAHİ MÜDAHALE: YALNIZ VETERİNER HEKİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tıbbî ve cerrahi müdahalenin yalnız veteriner hekimce yapılmasını ve acı vermeden kısırlaştırmayı anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m8_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.8 — YASAK MÜDAHALELER: ESTETİK KESİM YASAĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Estetik kuyruk-kulak kesimi, ses teli/tırnak-diş sökümü yasağını ve organ, doping, nesli yok etme yasaklarını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Estetik kuyruk-kulak kesimi yasak; istisna yalnız veteriner tıbbî gerekçesi.",
+    "mehaz": "Ancak bu yasaklamalara; bir veteriner hekimin, veteriner hekimliği uygulamaları ile ilgili tıbbî sebepler veya özel bir hayvanın yararı için gerektiğinde",
+    "aciklama": "İstisna kanunda iki gerekçe: tıbbî sebepler veya özel bir hayvanın yararı; ÇİVİLE yalnız tıbbî gerekçeyi veriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_m9_1",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · M.9 — HAYVAN DENEYLERİ: ETİK KURUL İZNİ / SON ÇARE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Bilimsel olmayan deney yasağını, başka seçenek yoksa deney hayvanı kullanımını ve etik kurul iznini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_ozet_ozet",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · ÖZET — 5199'UN SINAV ÇAPALARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Bakanlık, kısırlaştırma+kimlik, öldürme yasağı, müşahede, dövüş/folklorik izin, 16 ve 2/3, yavrulama ve veteriner çapalarını tek levhada topluyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Kim yapar, hangi sayı, neyi öldürme, neyi satma; 5199 bu dört eksende döner.",
+    "aciklama": "Özet satır soyut: sayıları (16, 2/3), kimin yaptığını söylemeden 'dört eksen' diyor; cümle kurgusu da bozuk ('neyi öldürme, neyi satma'). Öğretmiyor, yalnız hatırlatıyor."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "FOLKLORİK ETKİNLİK İZİN BELGESİ",
+    "aciklama": "Kanunda 'folklorik etkinlik izin belgesi' diye belge yok; Bakanlık görüşü + il hayvanları koruma kurulu izni var. Mehazda belge adı yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "hayvankoruma/hayvankoruma_ozet_ozmakamxayirt",
+  "baslik": "5199 HAYVANLARI KORUMA KANUNU · AYIRT — KİM YAPAR / KİM KARAR VERİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Veteriner, Bakanlık, yerel yönetim ve il hayvanları koruma kurulunun hangi işi yaptığını ayırt ettiriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_ayirt_m3",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.3 — Ayırt — SORUŞTURMA vs. KOVUŞTURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Soruşturma (şüpheden iddianame kabulüne) ile kovuşturma (iddianame kabulünden hükmün kesinleşmesine) ayrımını gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_ayirt_m6",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — Ayırt — SAVCI / EN ÜST AMİR / MÜLKİ İDARE AMİRİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Adlî emri savcının, gözetim-denetim-planlamayı en üst kolluk amirinin, görevlendirme ve rapor almayı mülki idare amirinin yaptığını ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Adlî emir savcının, gözetim amirin, görevlendirme mülki idare amirinindir.",
+    "aciklama": "Cümle telgraf üslubunda; 'gözetim amirin' ve 'görevlendirme mülki idare amirinindir' yarım kalmış, hangi amir olduğu ('en üst dereceli kolluk amiri') söylenmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m11_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.11 — YIL SONU DEĞERLENDİRME RAPORU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Başsavcının her yıl sonu adlî kolluk sorumlusu hakkında rapor düzenleyip mülki idare amirine göndermesini karne metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YETERLİK / DİKKAT VE ÖZEN / BAŞARI",
+    "mehaz": "Değerlendirme raporlarında, adli kolluk görevlilerinin soruşturma ve kovuşturma işlemlerindeki ehliyetiyle bu işlemlerde gösterdikleri çalışkanlık, iş disiplini ve başarı durumlarına yer verilir.",
+    "aciklama": "Rapor formundaki 'dikkat ve özen' ölçütü yönetmelikte yok; yönetmelik ehliyet, çalışkanlık, iş disiplini ve başarı diyor. Ayrıca görselde 'ARALIK 2024' yıl damgası var."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m13_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.13 — DENETİM: NEZARETHANE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Savcının adlî işlemleri her zaman denetlemesini ve nezarethane/gözaltı denetimini deftere kaydını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Savcı adlî işlemleri her zaman denetler, nezarethaneyi ve gözaltını deftere kaydeder.",
+    "mehaz": "sonucunu nezarethaneye alınanların kaydına ait deftere kaydeder.",
+    "aciklama": "Cümle denetim sonucunun deftere kaydedildiğini açık söylemiyor; ayrıca soruşturma dosyasını kolluk biriminde inceleme/eksiklerin tamamlanmasını emretme yetkisi yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m3_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.3 — TANIMLAR: SORUŞTURMA / KOVUŞTURMA / GECİKMESİNDE SAKINCA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Soruşturma ve kovuşturma tanımlarını, iddianamenin kabulünün tek sınır olduğunu ve gecikmesinde sakınca hâlini gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m3_2",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.3 — TANIMLAR — ADLÎ KOLLUK SORUMLUSU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Adlî kolluk sorumlusunu mülki idare amirinin görevlendirmesini ve en üst dereceli kolluk amirini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sorumluyu mülki idare amiri görevlendirir, en üst amir teşkilatın tepesidir.",
+    "mehaz": "En üst dereceli kolluk amiri: Emniyet Genel Müdürlüğünde; il emniyet müdürünü, ilçe emniyet müdürünü veya amirini, Jandarma Genel Komutanlığında il jandarma komutanını, il ve merkez ilçe jandarma komutanını,",
+    "aciklama": "Yönetmelikte en üst dereceli kolluk amiri il/ilçe düzeyindeki amirdir (il-ilçe emniyet müdürü, il-ilçe jandarma komutanı vb.), teşkilatın tepesi değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m3_3",
+  "baslik": "Adlî Kolluk Yönetmeliği · M.3 — ADLÎ KOLLUK GÖREVLİLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Adlî kolluk görevlilerinin tanımını ve Jandarma için dayanak olan 2803 m.7'yi kaide taşları üzerinde gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "JTGY YÖNETMELİĞİ",
+    "aciklama": "Levhadaki 'J' harfi bozuk çizilmiş (başında fazladan işaret var); ayrıca 'JTGY' kısaltması görselde ve yönetmelikte açıklanmıyor (Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği)."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Jandarmanın adlî kolluk sıfatının dayanağı 2803 sayılı Kanunun 7 nci maddesidir.",
+    "mehaz": "10/3/1983 tarihli ve 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanununun 7 nci maddesi",
+    "aciklama": "Dayanak yalnız 2803 m.7 gibi sunulmuş; tanım aynı zamanda JTGY Yönetmeliği, Gümrük KHK m.8 ve 2692 m.4'ü de sayıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m4_1",
+  "baslik": "Adlî Kolluk Yönetmeliği · M.4 — GÖREVLENDİRME YERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Jandarma adlî kolluğunun asgarî tam teşekküllü karakol bulunan yerlerde görevlendirilmesini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "EGM SGK GÜMRÜK",
+    "aciklama": "'SGK' kısaltması Sosyal Güvenlik Kurumu gibi okunabilir; burada Sahil Güvenlik Komutanlığı kastediliyor ve açılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m5_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.5 — ADLÎ GÖREVDE EMRİ KİM VERİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Adlî emrin savcılıktan geldiğini, adlî görevi olmayan üstün soruşturmaya emir veremeyeceğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m5_2",
+  "baslik": "Adlî Kolluk Yönetmeliği · M.5 — ESASLAR: ÖNCELİKLİ GÖREV: SUÇU ÖNLEMEK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Önceliğin suçu önlemek olduğunu, özlük haklarının bağlı teşkilatça yürütüldüğünü ve adlî olayın mülki idare amirine bildirilmesini gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — SORUŞTURMA SAVCININ EMRİYLE (GECİKMEKSİZİN)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Soruşturmanın savcının emriyle, öncelikle adlî kolluğa yaptırıldığını ve emrin gecikmeksizin yerine getirildiğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_2",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — ÇİFTE BİLDİRİM ZİNCİRİ (DERHÂL İKİ ADRES)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "El konulan olayın derhâl başsavcılığa ve en üst dereceli kolluk amirine bildirilmesini gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_3",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — YAZILI EMİR ESAS, ACELEDE SÖZLÜ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Emrin esasen yazılı olduğunu, acelede sözlü verilip sonra yazıya döndürüldüğünü ve görevlinin beklemeden yerine getirdiğini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "DELİL SAVCI TOPLA",
+    "aciklama": "Sahnedeki 'DELİL SAVCI TOPLA' etiketi anlamsız/bozuk bir tümce ve bu kartın konusuyla (emir şekli) ilgisiz; OCR de aynı metni veriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_4",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — SULH CEZA HÂKİMİ KAPISI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suçüstü ve gecikmesinde sakınca hâlinde savcıya erişilemezse veya iş gücünü aşarsa sulh ceza hâkiminin yedek kapı olduğunu anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_5",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — LEHE + ALEYHE: HEPSİ TOPLANIR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Adlî kolluğun şüphelinin lehine ve aleyhine tüm delilleri toplayıp fezlekeyle savcıya sunmasını ve hukuka aykırı delilin fezlekede belirtilmesini gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_6",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — ŞÜPHELİ ÖLÜM BİLDİRİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ölümün doğal olmadığı kuşkusu veya kimliğin belirlenememesi hâlinde derhâl başsavcılığa bildirimi ve emirle soruşturma başlamasını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m6_7",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.6 — OLAY YERİ KADEMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Olay yerinde sözlü ikaz, uyulmazsa zor kullanarak uzaklaştırma, ısrarda yakalama sırasını gösteriyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_m7_1",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · M.7 — DİĞER KOLLUĞUN ADLÎ GÖREVİ (CMK)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gerektiğinde veya savcının talebiyle diğer kolluk birimlerinin adlî kolluk görevini yapıp CMK hükümlerine tabi olduğunu anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savcı isterse her kolluk adlî kolluk olur ve CMK kuralları onu sarar.",
+    "mehaz": "Gerektiğinde veya Cumhuriyet savcısının talebi hâlinde, diğer kolluk birimleri de adli kolluk görevini yerine getirmekle yükümlüdür.",
+    "aciklama": "Kanunda iki koşul var: 'gerektiğinde' VEYA savcının talebi; ÇİVİLE yalnız savcı talebini veriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonadlikolluk/yonadlikolluk_ozet_ozet",
+  "baslik": "ADLÎ KOLLUK YÖNETMELİĞİ · ÖZET — ADLÎ KOLLUK ÇATISI BİR BAKIŞTA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Savcının emriyle çalışma, adlî emrin kaynağı, çifte bildirim, sulh ceza hâkimi, fezleke, denetim ve yıl sonu raporunu sekiz halkalı çemberde topluyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "7  RAPOR / YIL SONU BAŞSAVCI RAPORU m.11",
+    "aciklama": "Çemberde iki ayrı halka da '7' numaralı (aynı RAPOR simgesi tekrar); numaralandırma 1-7,7 şeklinde bozuk, sıra karışık."
+   }
+  ]
+ }
+]

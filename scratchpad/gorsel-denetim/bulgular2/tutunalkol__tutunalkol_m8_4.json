@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_4",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — Sarmalık Tütün Cezası — SARMALIK KIYILMIŞ TÜTÜN CEZA BASAMAKLARI",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Beş basamaklı merdiven ve terazi ile sarmalık kıyılmış tütünün miktarına göre idarî para cezasının 250/500/1.500/3.000/5.000 TL nominalinden 2026 tutarlarına çıktığını gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Sarmalık tütün cezası kiloyla basamaklanır — 2026: 6.052-12.196-36.709-73.530-122.660 TL.",
+   "mehaz": "Ticari amaçla sarmalık kıyılmış tütün üretenler ile satan veya satışa arz edenlere ürettikleri, sattıkları veya satışa arz ettikleri tütünün; 50 kilograma kadar (50 kilogram dâhil) olması halinde 250 TL.",
+   "aciklama": "Nominaller ve basamak sınırları doğru. Ancak görselde cezanın kime uygulandığı (ticari amaçla üreten, satan veya satışa arz eden) yazmıyor; 'dahil' sınırı yalnız 50 kg için belirtilmiş, 100/250/500 kg basamaklarının 'a kadar (dâhil)' olduğu ve '500+ kg' için 'fazla' denildiği anlaşılmıyor. Çivi tam cümle değil."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "6.052 TL",
+   "mehaz": "",
+   "aciklama": "2026 tutarlarının çarpanı basamaklar arasında hafif değişiyor (6.052/250=24,21; 12.196/500=24,39; 36.709/1.500=24,47; 122.660/5.000=24,53). Yuvarlama olabilir, güncel tutar mehazda yok, doğrulanamadı; tutarlar yıl damgalı olduğu için zamanla eskir."
+  }
+ ]
+}

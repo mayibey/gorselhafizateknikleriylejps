@@ -1,0 +1,518 @@
+[
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_ayirt_m11",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.11-12 — Ayırt — HANGİ EŞYA HANGİ MERCİE?",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "İki kapı metaforuyla silah/patlayıcıyı jandarma deposuna, araç ve diğer eşyayı mal memurluğuna ayırır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "araç + diğer eşya → MAL MEMURLUĞU",
+    "aciklama": "Mal memurluğuna giden yalnız araçlardır (m.12); diğer eşya genel kuralla emanette kalır. 'Diğer eşya' yalnız müsadere (m.18) veya fazla eşyanın gerisi (m.10/2) için mal memurluğuna gider. Aşırı genelleme, sınavda yanlış öğretebilir.",
+    "mehaz": "Elkonulan kara, deniz ve hava araçlarının ... mahallin en büyük mal memurluğuna ... teslim edilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "silah + patlayıcı → JANDARMA",
+    "aciklama": "Tüm silah/patlayıcı değil, başsavcılıkça 'sakıncalı görülen' ateşli silah, mermi ve patlayıcılar jandarma birlik deposuna gider; kartta bu koşul yok.",
+    "mehaz": "emanet bürolarında muhafazası Cumhuriyet başsavcılığınca sakıncalı görülen bu silâhlara ait mermilerle her türlü patlayıcı maddeler ... jandarma birlik komutanlıklarına ait mahfuz bina ve depolarda muhafaza altına alınırlar."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_ayirt_m23",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.23 — AYIRT: SULH HUKUK MU, SULH CEZA MI?",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İki kapıyla gaip/ölü sahipli eşyanın sulh hukuk, alınmayıp satılacak eşyanın sulh ceza hâkimine gittiğini ayırtlar.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "alınmayan satış → SULH CEZA",
+    "aciklama": "Her iki dalda da 'iadesine karar verilmiş eşya' ön koşulu ve 1 ay bekleme görselde yok; yalnız '2 AY' rozeti var, neye bağlı olduğu belirsiz.",
+    "mehaz": "İadesine karar verilmiş olup usulüne uygun meşruhatlı tebligata rağmen sahipleri tarafından bir ay içinde alınmayan ... eşya en geç iki ay içerisinde satılarak"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m10_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.10 — KIYMETLİ, BOZULACAK VE FAZLA EŞYA.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dört panelde kıymetli eşyanın iki kişiyle kasada tutulması, fazla eşyadan numune alınması ve bozulacak eşyanın hâkim kararıyla satılması anlatılır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kıymetli eşya kasada iki kişiyle, bozulacak eşya hâkim kararıyla erken satılır.",
+    "aciklama": "ÇİVİLE satırı numune/mal memurluğu kolunu (panel 2-3) kapsamıyor; ayrıca bozulacak eşya için hâkimin satış yanında teslim kararı da verebileceği belirtilmiyor.",
+    "mehaz": "numune alınması mümkün olan eşyadan yeterli kadar numune alınmasına müteakip geri kalan suç eşyası mahallin en büyük mal memurluğuna gönderilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m11_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.11 — ATEŞLİ SİLAH VE PATLAYICI → JANDARMA DEPOSU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "Başsavcılık yazılı emriyle silah ve patlayıcının üç nüsha tutanakla jandarma birlik deposuna teslimi anlatılır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Silah ve patlayıcı, karara kadar jandarma deposunda, başsavcılık yazılı emriyle.",
+    "aciklama": "Tüm silah/patlayıcı değil, yalnız emanette muhafazası sakıncalı görülenler jandarma deposuna gider; 'sakıncalı görülen' ölçütü kartta yok.",
+    "mehaz": "emanet bürolarında muhafazası Cumhuriyet başsavcılığınca sakıncalı görülen bu silâhlara ait mermilerle her türlü patlayıcı maddeler"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m12_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.12 — KARA/DENİZ/HAVA ARACI → MAL MEMURLUĞU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Araçların en büyük mal memurluğuna üç nüsha tutanakla teslimi, jandarma deposuna gitmeyeceği vurgulanır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m16_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.16-17 — KARAR İLETME SÜRELERİ: 2 GÜN / 1 HAFTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "İki yol metaforuyla kesinleşmeden önceki kararların 2 gün, kesinleşmiş kararların 1 hafta içinde başsavcılığa iletilmesi gösterilir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "kesinleşmeden önce → 2 GÜN",
+    "aciklama": "Mehazda 'kesinleşmeden önce' ifadesi yok; m.16 iade/elden çıkarma kararlarını kesinleşme şartı aramadan 2 gün olarak koyar, m.17 ise kesinleşen müsadere/iade kararları için 1 haftadır. 'Kesinleşmeden önce' çerçevesi yorum; doğrulanamadı.",
+    "mehaz": "Cumhuriyet savcısı, hâkim veya mahkeme tarafından emanet eşyasının iadesine veya elden çıkarılmasına ilişkin verilen kararlar, dosyadaki emanet makbuzu ile birlikte en geç iki gün içerisinde Cumhuriyet başsavcılığına tevdi edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m18_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.18 — MÜSADERE / İADE KARARININ İNFAZI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "Dört panelde savcı huzurunda imza/parmak izli teslim tutanağı ve karşılık müsaderesinin 6183'e göre yürütülmesi anlatılır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İade savcı huzurunda imza ve parmak iziyle, karşılık müsaderesi 6183'e göre.",
+    "aciklama": "Mehazda imza, mühür VEYA parmak izi seçenekli; görselde 'imza ve parmak iziyle' ile 'iade: parmak izi + tutanak' ikisini birlikte şart gibi gösteriyor, mühür hiç yok.",
+    "mehaz": "imza, mühür veya parmak izi alınmak suretiyle sahibine, yasal temsilcisine veya vekiline teslim ve tesellüm tutanağı ile teslim olunur."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m20_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.20 — KARAR VERİLMEMİŞ EŞYA: 1 YIL + 15 GÜN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Bir yılda karar yoksa mahkemeden sorulması ve mahkemenin 15 günde cevap vermesi dört panelde işlenir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1 yıl karar yoksa sorulur, mahkeme 15 günde cevap verir.",
+    "aciklama": "Soruyu emanet memurunun başsavcılık aracılığıyla yaptığı (aktör) ve 15 günün 'en geç' süre olduğu görselde yok.",
+    "mehaz": "Emanet memuru, emanet bürosuna teslim tarihinden itibaren bir yıl içerisinde, hakkında herhangi bir karar verilmemiş olan eşya veya paraları, ilgili mahkemeden sorulmak üzere, Cumhuriyet başsavcılığı soruşturma veya esas kaydı sayısını ihtiva eden bir yazı ile Cumhuriyet başsavcılığına bildirir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "1 yıl: karar yoksa sor",
+    "aciklama": "Üst iki panel neredeyse aynı sahneyi tekrar ediyor (takvim, '1 YIL'); dört panelin ikisi aynı bilgiyi veriyor, öğretici katkı az."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m21_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.21 — ALINMAYAN EŞYA: 1 AY BEKLE, 2 AYDA SAT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bir ay alınmayan iade eşyasının sulh ceza hâkimi kararıyla iki ayda satılması, masrafı çıkmazsa m.24 ile imhası gösterilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "1 ayda alınmazsa sulh ceza hâkimi kararıyla 2 ayda satılır, masrafı çıkmazsa imha.",
+    "aciklama": "'İadesine karar verilmiş' ve 'tebligata rağmen / tebligat yapılamayan' ön koşulları ile bedelin vadeli hesaba yatırılması ÇİVİLE'de ve etiketlerde yok; her suç eşyası 1 ayda satılır gibi okunabilir. 2 ay 'en geç' süredir.",
+    "mehaz": "İadesine karar verilmiş olup usulüne uygun meşruhatlı tebligata rağmen sahipleri tarafından bir ay içinde alınmayan veya kendilerine tebligat yapılamayan kimselere ait eşya en geç iki ay içerisinde satılarak bedeli millî bankalardan birinde ilgilisi adına açılacak vadeli hesaba yatırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m24_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.24 — DEĞERSİZ EŞYANIN İMHA KOMİSYONU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Savcı başkanlığında emanet memuru ve adalet komisyonunun seçtiği zabıt kâtibinden oluşan üçlü imha komisyonu gösterilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Üçlü imha: savcı başkan, emanet memuru, adalet komisyonunun seçtiği zabıt kâtibi.",
+    "aciklama": "Adalet komisyonu bulunmayan yerde zabıt kâtibini kıdemli hâkimin belirlediği görselde yok; ayrıca imha yalnız iadesine karar verilip alınmayan ve ekonomik değeri olmayan eşya içindir, bu koşul gösterilmemiş.",
+    "mehaz": "hangi zabıt kâtibinin katılacağı, adalet komisyonlarınca, bulunmayan yerlerde kıdemli hâkim tarafından belirlenir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m25_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.25 — EMANET BÜROSUNDA TUTULACAK 5 KAYIT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "UYAP ekranı ve beş defter üzerinden esas, kasa, muhabere, zimmet ve kıymetli eşya kayıtlarının e-imzayla tutulması anlatılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m3_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.3 — TANIMLAR: SUÇ EŞYASI / KAZANÇ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sandık ve kasa metaforuyla suç eşyasını 'delil', kazancı 'menfaat' diye tanımlar ve ikisinin muhafaza altına alındığını söyler.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "EŞYA = delil",
+    "aciklama": "Suç eşyası yalnız delil değildir; suçta kullanılan, suçtan meydana gelen, üretimi/bulundurulması suç olan eşya da tanıma girer. 'EŞYA = delil' ve ÇİVİLE 'Eşya delildir' tanımı daraltır, sınavda yanlış öğretir.",
+    "mehaz": "Suç eşyası: İspat aracı olarak yararlı görülen, suçta kullanılan veya suçun işlenmesine tahsis edilen yahut suçun işlenmesinde kullanılmak üzere hazırlanan, suçtan meydana gelen ya da üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan eşyayı"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KAZANÇ = menfaat",
+    "aciklama": "Kazanç tanımı 'maddî menfaat' ile sınırlı gösterilmiş; elde edilen/konusu olan/işlenmesi için sağlanan ve dönüştürülmüş-karşılık değerler eksik.",
+    "mehaz": "Kazanç: Suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddî menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan yahut bunların karşılığını oluşturan ekonomik malvarlığı değerlerini"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m4_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.4 — EMANET BÜROSU + BAŞSAVCILIK GÖZETİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Başsavcılık mührü ve kapı sahnesiyle tek büro, tek memur ve başsavcılığın sürekli gözetimi vurgulanır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Tek büro, tek memur, üstünde başsavcılığın  sürekli gözetimi.",
+    "aciklama": "ÇİVİLE satırında 'başsavcılığın' ile 'sürekli' arasında çift boşluk/dizgi boşluğu var; kapıdaki yazı 'EMANET DEPO' (büro değil depo, eksik ek)."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "tek emanet memuru",
+    "aciklama": "Mehazda 'tek' vurgusu yok; ağır ceza başsavcılıklarında ayrıca müdür görevlendirilir, atama yoksa görev geçici olarak yazı işleri müdürü/zabıt kâtibine verilir. 'Tek memur' sadeleştirme, kesin yanlış sayılmaz.",
+    "mehaz": "Emanet bürosunda emanet memuru görev yapar."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m4_2",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.4-II — MUHKEM YER + DEVLET SIRRI KASASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Çift kilitli demir kapı, kamera kontrolü ve devlet sırrı için ayrı yüksek güvenlikli kasa dört panelde gösterilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m5_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.5 — ELKOYMA YETKİ SIRALAMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Basamak metaforuyla elkoymada önce hâkim, gecikmede savcı, savcıya ulaşılamazsa yazılı emirle kolluk amiri sırası gösterilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m5_2",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.5 — 24 SAAT ONAYA, 48 SAAT KARARA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kum saatleriyle elkoymanın 24 saatte hâkim onayına sunulması ve hâkimin 48 saatte karar vermezse elkoymanın kalkması anlatılır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "24 saatte onaya sun, hâkim 48 saatte karar vermezse elkoyma kalkar.",
+    "aciklama": "24/48 saat kuralı yalnız 'hâkim kararı olmaksızın' yapılan elkoyma için geçerli; karttaki hiçbir etiket bu ön koşulu söylemiyor, 48 saatin elkoymadan itibaren başladığı da belirsiz.",
+    "mehaz": "Hâkim kararı olmaksızın yapılan elkoyma işlemi yirmi dört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırk sekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(sol alt köşede soluk, okunamayan damga benzeri iz)",
+    "aciklama": "Üçüncü panelin sol altında silik, anlamsız bir yazı/filigran izi var; gözle okunamıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m5_3",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.5 — MAĞDURA BİLDİRİM + ZİLYET TALEBİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mağdura gecikmeksizin bildirim ve zilyedin her zaman elkoymanın kaldırılmasını hâkimden isteyebilmesi dört panelde anlatılır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SUÇ EŞYASI YÖNETMELİĞİ · M.5 — MAĞDURA BİLDİRİM + ZİLYET TALEBİ",
+    "aciklama": "Başlık şeridi sağ kenardan taşmış: son kelime 'TALEBİ'nin son harfi (İ) kesik; OCR de tam okudu ama görselde harf yarım. Başlıkta okunurluk kusuru."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m7_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.7 — TESLİM ALINMAYACAK SUÇ EŞYASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 8
+  },
+  "ozet": "Depo kapısında mühürsüz/ambalajsız eşyayı geri çeviren ve mühürlü-ambalajlıyı alan memur sahnesi.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Mühürsüz ve ambalajsız eşya emanete giremez.",
+    "aciklama": "Mehazda 'ambalajlanmamış VEYA mühürlenmemiş': biri eksik olsa bile teslim alınmaz. ÇİVİLE'deki 've' ikisinin birlikte eksikliğini şart gibi gösteriyor (etiketteki 'mühürsüz/ambalajsız' da belirsiz).",
+    "mehaz": "Emanet memuru, 5 inci maddedeki usule göre ambalajlanmamış veya mühürlenmemiş olan suç eşyasını teslim alamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m8_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.8 — SUÇ EŞYASININ MUHAFAZASI: TASNİF + BARKOD",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Nitelik ve yıla göre raflama, barkodlu kayıt ve elektronik eşya için müstakil koruma alanı tek sahnede gösterilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "nem · ısı · manyetik alan",
+    "aciklama": "Mehazda dördüncü etken 'darbe' de sayılıyor; görselde yalnız nem, ısı, manyetik alan var.",
+    "mehaz": "bozulmalarını engelleyecek, nem, ısı, manyetik alan ve darbelerden korunmalarını sağlayacak müstakil uygun alanlarda muhafaza edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m9_1",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.9 — İNCELEMEYE GÖNDERME: SAVCI ONAYI + ZİMMET İMZASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Savcı onayı, zimmet imzası ve mahkeme isteğinin UYAP'tan e-imzalı olması dört adımda gösterilir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SAVCI onay mühürü",
+    "aciklama": "Savcı onayı büyük bir kırmızı 'mühür' damgası olarak, eşyanın kendi mührü üzerine basılıyor; kanunda savcı onayı bir mühür değil, eşya mührü ise incelemede sökülmeyen ayrı bir şey (m.9/2). İkisi karışabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_m9_2",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · M.9 — İADE EDİLMEYEN EŞYA: ÜÇER AYLIK SORGU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Üç aylık takvim çarkı ve 'Neden iade edilmedi?' notuyla iade edilmeyen eşyanın sebebinin ilgili merciye üç ayda bir sorulması anlatılır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "EMANET NO: 2025/0147",
+    "aciklama": "Etiketteki emanet numarası yıl damgalı uydurma örnek; öğretici değeri yok, güncel olmayan yıl içeriyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İLGİLİ MERCİ",
+    "aciklama": "Kırmızı mühürdeki 'İLGİLİ MERCİ' yazısının sonu el ve not kâğıdıyla örtülüyor; 'MERCİ' yarım görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_ozet_ozet",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ · ÖZET — SUÇ EŞYASI YÖNETMELİĞİ BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "Başsavcılık gözü altında emanet deposu, 5 UYAP kaydı, iki ayrı kapı ve 24/48s-1 yıl-1-2 ay sürelerini özetler.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Başsavcılık gözetiminde: doğru süre, doğru mühür, doğru kapı.",
+    "aciklama": "ÇİVİLE satırı içeriksiz slogan; 'doğru mühür' görselde hiç gösterilmiyor, süreler 24/48s-1 yıl-1-2 ay ile sınırlı (2 gün/1 hafta, 15 gün, 3 ay yok). Özet kart hangi sürenin neye bağlı olduğunu öğretmiyor."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "SUÇ EŞYASI YÖNETMELİĞİ · ÖZET — SUÇ EŞYASI YÖNETMELİĞİ BİR BAKIŞTA",
+    "aciklama": "Başlıkta 'SUÇ EŞYASI YÖNETMELİĞİ' iki kez tekrar ediyor; ayrıca kapıdaki 'EMANET DEPOSU' kavramı mevzuattaki 'emanet bürosu' yerine kullanılmış."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1-2 ay",
+    "aciklama": "'1-2 ay' ifadesi 1 ay bekleme + en geç 2 ay satış süresini belirsiz bir aralık gibi gösteriyor.",
+    "mehaz": "en geç iki ay içerisinde satılarak"
+   }
+  ]
+ },
+ {
+  "gorsel": "yonsucesyasi/yonsucesyasi_ozet_surexayirt",
+  "baslik": "SUÇ EŞYASI YÖNETMELİĞİ Süreler — Ayırt — YÖNETMELİĞİN SÜRELERİ BİR ARADA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 4,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Dört takvim/kum saati/çark sahnesiyle 24-48 saat hâkim, 3 ay merci, 1 yıl+15 gün mahkeme, 1+2 ay sulh ceza eşleşmesini verir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "EKI EYL ... EXL ... MAZ ... EĞU ... AĞU ... TEM",
+    "aciklama": "3 AY çarkındaki ay etiketleri bozuk ve yanlış sıralı: 'OCA ŞUB MAR NİS EXL MAZ AĞU TEM EĞU EYL EKİ'; MAY/HAZ yok, 'EXL', 'MAZ', 'EĞU' anlamsız, EYL tekrar, KAS/ARA eksik. OCR da 'EYL MAZ Ağu' okudu."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SUÇ EŞYASI YÖNETMELİĞİ · Süreler — Ayırt — YÖNETMELİĞİN SÜRELERİ BİR ARADA",
+    "aciklama": "Başlıkta kart türü etiketi ('Süreler — Ayırt —') yazılmış ve karışık büyük/küçük harfli, başlık yineliyor; başlık şeridi sola kayık."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "24-48 saat hâkim, 3 ay sorgu, 1 yıl takip, 1 ay al 2 ay sat.",
+    "aciklama": "'Bir arada süreler' kartında m.16 (2 gün) ve m.17 (1 hafta) süreleri yok; ayrıca '1 yıl takip' ve '1 ay al' kısaltmaları (1 yıl sonra mahkemeye sorulur; 1 ay içinde alınmazsa satış) neye bağlandığını açıklamıyor.",
+    "mehaz": "Mahkemelerce, emanet eşyasının müsaderesine veya sahibine iadesine ilişkin kesinleşen karar örneklerinden biri, dosyadaki emanet makbuzu ve kesinleşme şerhi ile birlikte bir hafta içerisinde UYAP'tan Cumhuriyet başsavcılığına gönderilir."
+   }
+  ]
+ }
+]

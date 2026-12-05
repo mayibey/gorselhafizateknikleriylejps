@@ -1,0 +1,30 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_m13_1",
+ "acildi": true,
+ "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.13-14 — KONU + MUHATAP",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Konunun dikey orta hizayı geçmeyip noktasız yazıldığını, muhatabın 'doğru hedef' olarak idarede büyük harf (birim parantez içinde), kişide 'Sayın Ad SOYAD' yazıldığını, çok muhatapta 'DAĞITIM YERLERİNE' denildiğini hedef tahtası metaforuyla gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Konu kısa ve noktasız; muhatap doğru hedef: idare büyük harf, kişi Sayın.",
+   "mehaz": "Muhatabın idare veya özel hukuk tüzel kişisi olması durumunda, adı büyük harflerle ve sonuna yönelme hâl eklerinden uygun olanı getirilerek yazılır.",
+   "aciklama": "Çivile satırı yönelme hâli ekini (-a/-e, örn. BAKANLIĞINA) ve konunun 'kelimelerin baş harfleri büyük' kuralını anmıyor; ikisi görselin içinde örnekle görünüyor ama özette yok."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "İdare: BÜYÜK (Kurum Birim)",
+   "mehaz": "birim adı bilgileri parantez içinde ilk harfleri büyük diğerleri küçük harflerle bir alt satıra yazılır",
+   "aciklama": "Alt şeritteki '(Kurum Birim)' etiketi belirsiz; birimin parantez içinde ve alt satırda, ilk harfleri büyük yazıldığı anlaşılmıyor. Örnek paneldeki '(Birim adı parantez içinde alt satırda)' daha açık."
+  }
+ ]
+}

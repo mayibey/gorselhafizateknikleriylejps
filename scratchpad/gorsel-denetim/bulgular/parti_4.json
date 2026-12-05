@@ -1,0 +1,647 @@
+[
+ {
+  "gorsel": "brtck/brtck_m102_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.102 — CİNSEL SALDIRI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Cinsel saldırı suçunu sahne ve ceza etiketleriyle anlatıyor; hükümle uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m103_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.103 — ÇOCUKLARIN CİNSEL İSTİSMARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Çocuğun cinsel istismarını temel, sarkıntılık, organ sokma ve 12 yaş altı cezalarıyla anlatıyor; sayılar mehazla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "NİTELİKLİ|CEBİR-TEHDİT-SİLAH|% ARTAR",
+    "mehaz": "yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır. (m.103/3: birden fazla kişi, toplu yaşam ortamı, hısımlık, vasi/bakıcı, kamu görevinin nüfuzu)",
+    "aciklama": "Nitelikli haller kutusu yalnız cebir-tehdit-silahı gösteriyor; m.103/3'teki birden fazla kişi, hısımlık, vasi/bakıcı, kamu görevi nüfuzu bentleri yok. Ayrıca artış oranı '% ARTAR' diye belirsiz; kanunda yarı oranı."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m104_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.104 — REŞİT OLMAYANLA CİNSEL İLİŞKİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Reşit olmayanla cinsel ilişki suçunu yaş sınırlarıyla anlatıyor; belirgin yanlış yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m105_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.105 — CİNSEL TACİZ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Cinsel taciz suçunu temel ve nitelikli halleriyle anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m106_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.106 — TEHDİT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tehdit suçunu ceza ve nitelikli hal etiketleriyle anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m107_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.107 — ŞANTAJ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Şantajı tehditten ayırarak anlatıyor; ceza doğru, ifşa tehdidinde yarar maksadı net değil.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ŞEREFE ZARAR|VERECEK|TEHDİDİ DE|ŞANTAJDIR.",
+    "mehaz": "Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.",
+    "aciklama": "Şeref tehdidinin şantaj sayılması için yarar sağlama maksadı şart; kutuda bu şart yok, cümle bunu her tehdit şantaj gibi gösterebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m108_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.108 — CEBİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Cebir kavramını örneklerle anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m109_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.109 —\nKişiyi HÜRRİYETİNDEN YOKSUN KILMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Hürriyetten yoksun kılma suçunu temel ceza, nitelikli haller ve etkin pişmanlıkla anlatıyor; nitelikli haller eksik ve kutular karışık.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KAMU|GÖREVLİSİNE",
+    "mehaz": "(3) ... c) Kişinin yerine getirdiği kamu görevi nedeniyle, d) Kamu görevinin sağladığı nüfuz kötüye kullanılmak suretiyle, e) Üstsoy, altsoy veya eşe ya da boşandığı eşe karşı, f) Çocuğa ya da ... kendini savunamayacak durumda bulunan kişiye karşı",
+    "aciklama": "Nitelikli hallerde 'kamu görevlisine' ifadesi yaklaşık; kanun 'kamu görevi nedeniyle/nüfuz kötüye kullanılarak' diyor. Boşandığı eş, savunamayan kişi eksik."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Hürriyetten yoksun kılma 1-5 yıl; pişmanlıkla ceza 2/3 iner.",
+    "mehaz": "Madde 110 (1) ... cezanın üçte ikisine kadarı indirilir.",
+    "aciklama": "Etkin pişmanlık m.110'dadır ve 'üçte ikisine kadar' indirimdir; çivide 'iner' kesin gibi. Ayrıca ekonomik kayıpta bin güne kadar adli para (m.109/4) yok."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "CİNSEL AMAÇLA|İŞLENİRSE|1/2 ARTAR",
+    "mehaz": "(5) Suçun cinsel amaçla işlenmesi halinde, yukarıdaki fıkralara göre verilecek cezalar yarı oranında artırılır.",
+    "aciklama": "Cinsel amaç artışı iki ayrı yerde tekrar ediyor (nitelikli hal kutusu ile ayrı kutu); karışıklık yaratıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m112_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.111-115 — HAK ENGELLEME SUÇLARI",
+  "puan": {
+   "dogruluk": 5,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Hak engelleme suçlarını özetliyor; m.111'in konusu yanlış verilmiş.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "m.111: BU SUÇLARDAN YARAR SAĞLAYAN TÜZEL KİŞİYE GÜVENLİK TEDBİRİ UYGULANIR",
+    "mehaz": "Madde 111- Tehdit, şantaj, cebir veya kişiyi hürriyetinden yoksun kılma suçlarının işlenmesi sonucunda yararına haksız menfaat sağlanan tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+    "aciklama": "m.111 hak engelleme suçlarına değil tehdit, şantaj, cebir ve hürriyetten yoksun kılma suçlarına ilişkindir. Başlıktaki 'M.111-115' ve bu satır yanlış kapsam öğretiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m116_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.116 — KONUT DOKUNULMAZLIĞININ İHLALİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konut dokunulmazlığı ihlalini temel ve nitelikli halleriyle anlatıyor; nitelikli halde şikâyet şartı belirsiz.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Rızasız konuta girmek şikâyete bağlı; gece/cebirle ceza artar.",
+    "mehaz": "Madde 116 (şikâyet şartı yalnız temel suçta aranır; nitelikli hallerde (m.116/4) şikâyet şartı metinde yer almıyor)",
+    "aciklama": "Görselde nitelikli halin ('SUÇ, MAĞDURUN ŞİKÂYETİNE BAĞLIDIR') de şikâyete bağlı olduğu izlenimi var; mehazda doğrulanamadı, nitelikli halde şikâyet aranmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m117_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.117 — İŞ VE ÇALIŞMA HÜRRİYETİNİN İHLALİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İş ve çalışma hürriyetinin ihlalini anlatıyor; cebir/tehdidin rolü yanlış verilmiş.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TEHDİT/CEBİR Fiziksel güç veya tehdit kullanımı suçun ağırlığını artırır",
+    "mehaz": "(1) Cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla, iş ve çalışma hürriyetini ihlal eden kişiye, mağdurun şikayeti halinde, altı aydan iki yıla kadar hapis veya adlî para cezası verilir.",
+    "aciklama": "Cebir/tehdit suçun unsurudur, ağırlaştırıcı neden değildir; yanlış öğretir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ortak nitelikli kutusu",
+    "mehaz": "(3) ... Yukarıdaki fıkrada belirtilen durumlara düşürmek üzere bir kimseyi tedarik veya sevk veya ... nakleden kişiye de aynı ceza verilir.",
+    "aciklama": "Tedarik/sevk/nakil fiili ve benzer bentler eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m118_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.118 — SENDİKAL HAKLARIN ENGELLENMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Sendikal hakların engellenmesini anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m120_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.120 — HAKSIZ ARAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Haksız arama suçunu anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m121_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.121-124 — DİLEKÇE VE HABERLEŞMENİN ENGELLENMESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Dilekçe ve haberleşmenin engellenmesi cezalarını anlatıyor; başlık kapsamı geniş.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "5237 TÜRK CEZA KANUNU • M.121-124 — DİLEKÇE VE HABERLEŞMENİN ENGELLENMESİ",
+    "mehaz": "Madde 121-124 (başlık kapsamı)",
+    "aciklama": "Başlık m.121-124'ü kapsıyor görünür fakat m.122 ve m.123 görselde anlatılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m122_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.122 — NEFRET VE AYIRIMCILIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Nefret ve ayırımcılık suçunu anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m123_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.123-123/A — HUZUR BOZMA VE ISRARLI TAKİP",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Huzur bozma ve ısrarlı takibi anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m125_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.125 — HAKARET",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Hakaret suçunu isnat, sövme ve gıyapta üç kişi şartıyla anlatıyor; temel ceza ve nitelikli haller eksik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Somut isnat ya da sövme şerefe saldırı; gıyapta üç kişi şart.",
+    "mehaz": "(1) ... üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.",
+    "aciklama": "Temel ceza (3 ay-2 yıl hapis veya adli para) yok. 'GÖREVİNDEN → ALT SINIR 1 YIL' belirsiz; dini/felsefi inanç bentleri eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m126_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.126 — MAĞDURUN BELİRLENMESİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kime yöneldiği belli olunca hakaretin oluştuğunu anlatıyor; m.125 kutuları ilgisiz.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "GİYAPTA|EN AZ 3 Kişi|ALENEN|GÖREVİNDEN|ALT SINIR|1 YIL",
+    "mehaz": "Madde 126- Hakaret suçunun mağduru belirlenmemişse ... (m.126 mağdurun belirlenmesi)",
+    "aciklama": "m.125 nitelikli hal kutuları m.126 sahnesinde ilgisiz karmaşa yaratıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m127_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.127- İSNADIN İSPATI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İspat isteminin koşullarını ve ispatlanmış fiilin yüze vurulmasını anlatıyor; koşul sayısı yanıltıcı.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İSPAT İSTEMİ YALNIZ BU İKİ KOŞULDA KABUL EDİLİR",
+    "mehaz": "Bu suç nedeniyle hakaret edilen hakkında kesinleşmiş bir mahkûmiyet kararı verilmesi halinde, isnat ispatlanmış sayılır.",
+    "aciklama": "Kesinleşmiş mahkûmiyette isnat ispatlanmış sayılır; 'yalnız iki koşul' ifadesi bu hükmü gizliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m128_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.128 - İDDİA VE SAVUNMA DOKUNULMAZLIĞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İddia ve savunma dokunulmazlığını anlatıyor; levhada bozuk harf var.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ADALET MÜuKÜN TEMELİDİR",
+    "mehaz": "(yazım bulgusu; mehaz gerekmez)",
+    "aciklama": "Levhada 'MÜLKÜN' yerine bozuk harfli yazım ('MÜuKÜN') izleniyor; arka plan yazısı."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m129_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.129 — HAKSIZ FİİLE KARŞILIK / KARŞILIKLI HAKARET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Haksız fiile karşılık ve karşılıklı hakareti anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m130_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.130 — KİŞİNİN HATIRASINA HAKARET",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ölünün hatırasına hakareti anlatıyor; ceza adli para seçeneğini içermiyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "3 AY–2 YIL HAPİS",
+    "mehaz": "(1) ... üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.",
+    "aciklama": "Hatıraya hakarette adli para seçeneği var; yalnız hapis yazılmış (kemik/ceset fiilinde yalnız hapis doğru)."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m132_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.132 — HABERLEŞMENİN GİZLİLİĞİNİ İHLAL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Haberleşmenin gizliliğini ihlali anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m133_1",
+  "baslik": "5237 TÜRK CEZA KANUNU • M.133 — KONUŞMALARIN DİNLENMESİ VE KAYDA ALINMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Aleni olmayan konuşmayı dinleme, katılanın kaydı ve ifşayı üç ayrı ceza kutusuyla anlatıyor; sayılar mehazla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KATILAN KAYDEDER → 6 AY–2 YIL",
+    "mehaz": "(2) ... altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.",
+    "aciklama": "Katılanın kaydında adli para seçeneği yazılmamış."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m134_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.134 — ÖZEL HAYATIN GİZLİLİĞİNİ İHLAL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Özel hayatın gizliliğini ihlal, kayıtla artış ve ifşayı üç kutuyla anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m135_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.135-136-138 — KİŞİSEL VERİLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kişisel verileri kaydetme, verme ve yok etmeme suçlarını anlatıyor; nitelikli haller eksik.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "BU ÜÇÜ ŞİKÂYETE BAĞLI DEĞİL",
+    "mehaz": "Madde 137- (1) Yukarıdaki maddelerde tanımlanan suçların; a) Kamu görevlisi tarafından ve görevinin verdiği yetki kötüye kullanılmak suretiyle, b) Belli bir meslek ve sanatın sağladığı kolaylıktan yararlanmak suretiyle, İşlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+    "aciklama": "m.137 nitelikli halleri (kamu görevlisi, meslek kolaylığı) ve m.136/2, m.138/2 CMK artırımları görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m141_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.141-142-143 — HIRSIZLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Hırsızlığın temel ve nitelikli cezalarını basamak sahnesiyle, geceyi yarı artışla anlatıyor; sayılar mehazla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KİLİTLİ BİNA/KAPKAÇ/HAYVAN → 5-10",
+    "mehaz": "(2) Suçun; a) Kişinin malını koruyamayacak durumda olmasından ... e) Bilişim sistemlerinin kullanılması suretiyle, f) Tanınmamak için tedbir alarak ... işlenmesi hâlinde, beş yıldan on yıla kadar hapis cezasına hükmolunur.",
+    "aciklama": "5-10 yıl bendlerinden bilişim, tanınmamak için tedbir, kilit açma gibi bentler yazıda yok (laptop ikonu dışında)."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m144_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.144-147 — HIRSIZLIKTA LEHE HALLER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Paydaş/alacak, değer azlığı, kullanma ve zorunluluk hallerini dört kutuyla anlatıyor; temiz.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "PAYDAŞ/ALACAK (m.144) 2 AY–1 YIL, ŞİKÂYETE BAĞLI",
+    "mehaz": "(1) ... şikayet üzerine, fail hakkında iki aydan bir yıla kadar hapis veya adlî para cezasına hükmolunur.",
+    "aciklama": "Adli para seçeneği yazılmamış."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m148_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.148 — YAĞMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yağmayı bıçaklı tehdit sahnesiyle anlatıyor; ceza doğru, cebir ve tehdit 've' gibi gösterilmiş.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "CEBİR + TEHDİT",
+    "mehaz": "Madde 148 (1) ... tehdit ederek veya cebir kullanarak, bir malı teslime veya malın alınmasına karşı koymamaya mecbur kılan kişi, altı yıldan on yıla kadar hapis cezası ile cezalandırılır.",
+    "aciklama": "Kanunda cebir VEYA tehdit yeter; '+' işareti ikisini birden şart gibi gösterir ve çivideki 'veya' ile çelişir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Yağma cebir veya tehditle malı zorla almaktır; 6-10 yıl.",
+    "mehaz": "(2) Cebir veya tehdit kullanılarak mağdurun, ... bir senedi ... vermeye ... mecbur edilmesi halinde de aynı ceza verilir.",
+    "aciklama": "Senet yağması ve tehdit içeriği (hayata/vücuda saldırı, büyük zarar) yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m149_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.149 — NİTELİKLİ YAĞMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Nitelikli yağmanın sekiz halini rozetlerle, cezayı 10-15 yılla anlatıyor; m.149/2 notu doğru.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "yağma sırasında kasten yaralamanın ağırlaşmış neticesi olursa AYRICA yaralama hükümleri uygulanır (m.149/2)",
+    "mehaz": "(2) Yağma suçunun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.",
+    "aciklama": "Not küçük punto, koyu zeminde okunması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m150_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.150 — DAHA AZ CEZA / DEĞER AZLIĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Alacak tahsilinde yağmanın uygulanmadığını ve değer azlığı indirimini anlatıyor; indirim zorunluymuş gibi verilmiş.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Malın değeri az ise ceza 1/3-1/2 oranında azaltılır.",
+    "mehaz": "(2) Yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle, verilecek ceza üçte birden yarıya kadar indirilebilir.",
+    "aciklama": "Kanun 'indirilebilir' (takdiri) der; görsel 'azaltılır/iner' diyerek zorunlu gösteriyor."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Alacağını zorla tahsil yağma değil",
+    "mehaz": "(yazım bulgusu; mehaz gerekmez)",
+    "aciklama": "OCR'da 'A[acağını' ve 'değiľ' bozukluğu var; çivi satırında 'l' harfi bozuk dizilmiş olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m151_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.151 — MALA ZARAR VERME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Mala zarar vermeyi yık-boz-kirlet, şikâyet ve cezayla anlatıyor; temiz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m152_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.152 — NİTELİKLİ MALA ZARAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kamu malına zararı, yakma/patlayıcı artışını ve kamu hizmeti aksamasını anlatıyor; artış oranı kesin gösterilmiş.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "YAKARAK / PATLAYICI → CEZA 1 KAT ARTAR",
+    "mehaz": "(2) ... a) Yakarak, yakıcı veya patlayıcı madde kullanarak, ... işlenmesi halinde, verilecek ceza bir katına kadar artırılır.",
+    "aciklama": "Kanun 'bir katına kadar artırılır' der; görsel '1 KAT ARTAR' diye kesin yazıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kamu malına zarar 1-4 yıl",
+    "mehaz": "(1) ... a) Kamu kurum ve kuruluşlarına ait ... b) ... korunmaya tahsis edilmiş ... c) ... dikili ağaç ... işlenmesi halinde, fail hakkında bir yıldan dört yıla kadar hapis cezasına hükmolunur.",
+    "aciklama": "Ağaç, sulama tesisi, grev/lokavt, siyasi parti, öç alma bentleri yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m153_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.153 — İBADETHANE VE MEZARLIĞA ZARAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İbadethane ve mezarlığa zararı yıkma ve kirletme cezalarıyla, tahkir artışıyla anlatıyor; temiz.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KİRLETME 3 AY-1 YIL",
+    "mehaz": "(2) ... üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.",
+    "aciklama": "Kirletmede adli para seçeneği yazılmamış."
+   }
+  ]
+ }
+]

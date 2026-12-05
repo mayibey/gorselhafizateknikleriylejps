@@ -1,0 +1,6 @@
+{"gorsel":"kabahatler/kabahatler_m30_1","acildi":true,"baslik":"5326 KABAHATLER KANUNU • M.30 (1/1) — VAZGEÇME / KABUL.",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Kapıdan çıkan başvuran ile mühür basan kurum görevlisi üzerinden başvurandan vazgeçme (tekrar başvuramaz) ve kurumun başvuruyu kabul edip yaptırımı geri alması iki kolda anlatılır.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"BİR DAHA BAŞVURAMAZ.","mehaz":"Vazgeçme halinde bir daha aynı konuda başvuruda bulunulamaz.","aciklama":"Yasak yalnız aynı konuda yeniden başvuruyla sınırlıdır; görsel 'aynı konuda' kaydını vermeyip genel 'bir daha başvuramaz' diyor, yanıltıcı olabilir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Başvuran, karar çıkmadan başvurusundan VAZGEÇER;","mehaz":"Kanun yoluna başvuran kişi, bu konuda karar verilinceye kadar başvurusundan vazgeçebilir.","aciklama":"Başvurunun 'kanun yolu' (mahkemeye) başvurusu olduğu ve kurumun geri alma süresinin 'mahkeme tarafından karar verilinceye kadar' olduğu görselde belirtilmiyor."}]}

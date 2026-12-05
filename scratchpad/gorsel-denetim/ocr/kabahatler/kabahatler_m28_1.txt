@@ -1,0 +1,42 @@
+﻿5326 KABAHATLER KANUNU M.28 (1/3) - RET SEBEPLERİ.
+511 ÖN İNCELEME
+12,
+YETKİSİZLİK
+77 SÜRESİNDE DEĞİL
+RET
+RET
+Dosya yetkili
+mahkemeye gider.
+RET: YETKİSİZLİK
+Dosya yetkili
+mahkemeye gönderilir.
+Süre geçmişse
+başvuru reddedilir.
+RET: SÜRESİNDE DEĞİL
+Süre geçmişse
+başvuru reddedilir.
+HAK /
+İNCELENEBİLİR
+KARAR YOK
+14-
+RET
+İncelenebilir bir hak
+veya karar yoksa
+başvuru reddedilir.
+RET: HAK YOK
+İncelenebilir bir hak
+veya karar yoksa
+başvuru reddedilir.
+USULDEN
+KABUL
+Aksi hâlde
+başvuru usulden
+kabul edilir.
+AKSİ: USULDEN KABUL
+Diğer hallerde
+başvuru usulden
+kabul edilir.
+KURAL: BU Üç HALDEN BİRİ VARSA BAŞVURU REDDEDİLİR.
+AKSİ HÂLDE USULDEN KABUL EDİLİR.
+A AKLINA çiviLE
+Süre geçmiş, yetki yok ya da hak yoksa başvuru reddedilir.

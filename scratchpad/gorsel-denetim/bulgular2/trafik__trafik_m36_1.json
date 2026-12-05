@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m36_1", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.36 — SÜRÜCÜ BELGESİ ALMA ZORUNLULUĞU",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 6, "genel": 7},
+ "ozet": "Barikata zincirli iki kilitle belgesiz süren ve araç sahibi/izin veren için ayrı ceza fikri veriliyor; tutarlar yok ve 'izin veren' tanımı daraltılmamış.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "anahtarı veren İZİN VEREN cezalı",
+   "mehaz": "Ayrıca, bu fıkra kapsamında motorlu araçların sürülmesine izin veren işletene de tescil plakası üzerinden 40.000 Türk lirası idari para cezası verilir.",
+   "aciklama": "Kanunda cezalandırılan kişi 'sürülmesine izin veren işleten'dir (cezası plakaya göre kesilir). Sahnede anahtarı uzatan sıradan biri gösteriliyor; 'işleten' kavramı eksik, anahtarı veren herkes cezalı sanılır."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "geçici/iptal halde sürmek ayrı ceza",
+   "mehaz": "b) Mahkemelerce veya Cumhuriyet savcılıklarınca ya da bu Kanunda belirtilen yetkililerce sürücü belgesi geçici olarak ya da tedbiren geri alındığı halde motorlu araçları kullananlara 200.000 Türk lirası, c) Sürücü belgesi iptal edildiği halde motorlu araçları kullananlara 200.000 Türk lirası",
+   "aciklama": "Üç ceza düzeyi (belgesiz 40.000 TL; geri alınmış/iptal 200.000 TL; izin veren işlettene 40.000 TL) hiç sayı verilmeden 'cezalı/ayrı ceza' denmiş; 'ayrı ceza' etiketinin neyin ayrı olduğu belirsiz."},
+  {"tur": "okunurluk", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "belgesiz SÜREN cezalı",
+   "mehaz": "",
+   "aciklama": "Sürücü elinde cüzdan/belge benzeri bir nesne tutuyor; 'belgesiz' mesajıyla çelişir ve sahne mesajı bulandırır. Ayrıca metinsel unsur çok az, madde numarası dışında kanuna dair veri yok."}
+ ]}

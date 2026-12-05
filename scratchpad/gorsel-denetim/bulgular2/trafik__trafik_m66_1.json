@@ -1,0 +1,22 @@
+{"gorsel":"trafik/trafik_m66_1","acildi":true,
+ "baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.66 – BİSİKLET / E-SKUTER / MOTOSİKLET KURALLARI",
+ "puan":{"dogruluk":7,"yazim":8,"ogreticilik":6,"genel":7},
+ "ozet":"Bisiklet yolu, yan yana en çok iki araç, el kuralı, e-skuter yasak yolları ve akrobatik sürüş olmak üzere beş kuralı üç bölümde ve alt şeritte tekrarlayarak gösteriyor; kurallar çoğunlukla doğru ama araç türleri karışıyor, numaralandırma bozuk ve görsel kalabalık.",
+ "bulgular":[
+ {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"BİSİKLET 1 EL",
+  "mehaz":"Bisiklet sürenlerin en az bir elleri, elektrikli skuter ve motorlu bisiklet sürenlerin manevra için işaret verme hali dışında iki elleri ve motosiklet sürenlerin devamlı iki eller ile taşıtlarını sürmeleri ve yönetmelikte belirtilen güvenlik şartlarına uymaları zorunludur.",
+  "aciklama":"Kanun 'en az bir el' diyor; '1 EL' kalıbı 'tek elle sürülür' gibi anlaşılabilir. Ayrıca skuter ve motorlu bisiklette iki el kuralının manevra işareti hariç olduğu görselde yok ('2 EL'), motosiklette ise 'devamlı' kaydı var, motorlu bisiklette yok; oysa kanunda motosiklet 'devamlı iki el', motorlu bisiklet 'manevra dışında iki el'."},
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"Ayrı yol varsa taşıt yolu yasak, bir şeritte en çok iki yan yana;",
+  "mehaz":"Ayrı bisiklet yolu veya bisiklet şeridi varsa, bisiklet ve elektrikli skuterlerin taşıt yolunda, Bisiklet, elektrikli skuter, motorlu bisiklet ve motosikletlerin yayaların kullanmasına ayrılmış yerlerde, Bunlardan ikiden fazlasının taşıt yolunun bir şeridinde yan yana, sürülmesi yasaktır.",
+  "aciklama":"Taşıt yolu yasağı yalnız bisiklet ve e-skuter içindir; ÇİVİLE satırı bunu belirtmiyor, motosikletliyi de kapsıyormuş gibi okunur. Yayaların kullandığı yerlerde sürme yasağı (kaldırım) görselde hiç yok. Yolcu/yük taşıma yasakları (c, d bentleri) ve akrobasinin 46.000 TL + 60 gün belge geri alma yaptırımı da yok."},
+ {"tur":"yazim","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"③ E-SKUTER YASAK YOLLAR",
+  "mehaz":"",
+  "aciklama":"Bölüm numaraları bozuk: '② EL KURALI', '③ E-SKUTER YASAK YOLLAR' ve '③ AKROBATİK SÜRÜŞ YASAK' diye iki tane 3 var; 1 numarası hiçbir yerde yok. Kullanıcıyı sıralama varmış gibi yanıltır."},
+ {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"e-skuter otoyol ve elli üstü yollarda ve akrobasi yasak.",
+  "mehaz":"Elektrikli skuter otoyol, şehirler arası karayolları ve azami hız sınırı 50 km/s üzerinde olan karayollarında kullanılamaz.",
+  "aciklama":"ÇİVİLE satırında 'şehirlerarası' yol düşmüş, 'elli üstü' birimsiz ve 've ... ve' tekrarıyla akıcı değil. Aynı kural görselde üç yerde tekrarlandığı için sahne kalabalık, yazılar küçük kalmış."}
+ ]}

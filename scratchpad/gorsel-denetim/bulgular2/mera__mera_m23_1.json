@@ -1,0 +1,6 @@
+{"gorsel":"mera/mera_m23_1","acildi":true,"baslik":"4342 — MERA KANUNU · M.23 — AŞIRI OTLATMANIN ÖNLENMESİ",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+"ozet":"Komisyonun belirlediği sayıyı gösteren sayaçlı döner kapı fazla hayvanı durduruyor; yanda ıslahla kapasite artarsa sayının artırılabileceği not edilmiş.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"0200","mehaz":"Mera, yaylak ve kışlağa, komisyonun tahsis kararında belirtilen miktardan fazla hayvan sokulamaz.","aciklama":"Sayaçtaki 0200 kanunda olmayan örnek bir sayı; süs olarak anlaşılabilir ama sayı öğrenilecek diye karışabilir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Komisyonun belirlediği sayıdan fazla hayvan meraya sokulamaz.","mehaz":"...köy veya belediyelerin teklifi üzerine veya doğrudan doğruya komisyonca yeniden tespit yapılarak otlatılacak hayvan miktarı artırılabilir.","aciklama":"ÇİVİLE satırında artırma istisnası ve yeniden tespiti komisyonun yapması yok; yalnız görselde küçük etiket var. Mera yanında yaylak ve kışlak da kapsam."}]}

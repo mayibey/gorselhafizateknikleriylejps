@@ -1,0 +1,7 @@
+{"gorsel":"yonkimlik/yonkimlik_m3_1","acildi":true,"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ • M.3 — TANIMLAR: AİLE REİSİ / EN YAKIN KOLLUK",
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Şehir/kırsal harita ikiye bölünmüş; polis ve jandarma karakollarına kimlik fişleri akıyor, önde yaşlı dede aile reisi olarak fişi tutuyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"aile reisi = yaşça en büyük","mehaz":"Aile reisi: Eşlerden biri, eşlerin yerleşim yerinin ayrı olması halinde ayrı ayrı eşleri ya da aynı konutu paylaşan aile fertlerinden yaşça en büyük olanı","aciklama":"Tanım eksik ve yanıltıcı: asıl tanımda eşlerden biri aile reisidir; yaşça en büyük ölçütü yalnız aynı konutu paylaşan aile fertleri için geçer. Sahnede dede, eşlerden biri değil."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"Bildirim hep en yakın kolluğa, merkezde polis kırsalda jandarma.","mehaz":"En yakın yetkili genel kolluk örgütü: Tesis, iş yeri veya konutun bulunduğu yerin sürekli olarak genel güvenliğini sağlayan polis veya jandarma karakollarını","aciklama":"Ölçüt 'bulunduğu yerin genel güvenliğini sağlayan' karakoldur; 'merkez=polis, kırsal=jandarma' bu ölçütün kaba bir kısaltması, kanun metninde bu ifade yok. Ayrıca 'kimlik fişi' adı yönetmelikte geçmiyor (kimlik bildirme belgesi)."}
+]}

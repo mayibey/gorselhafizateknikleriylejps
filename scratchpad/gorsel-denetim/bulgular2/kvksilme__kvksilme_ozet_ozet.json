@@ -1,0 +1,8 @@
+{"gorsel":"kvksilme/kvksilme_ozet_ozet","acildi":true,"baslik":"KVK — SİLME / YOK ETME / ANONİM YÖNETMELİĞİ · ÖZET — İMHA BİR BAKIŞTA (M.8-11).",
+"puan":{"dogruluk":6,"yazim":8,"ogreticilik":8,"genel":7},
+"ozet":"Sol yolda üç imha yöntemi (silme, yok etme, anonim) ve sağ yolda resen imha süreleri (6 ay / 3 ay / Kurul kısaltır) tek sahnede toplanmış; 3 ay kuralı yine 'politika yoksa' diye genellenmiş.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"politika yoksa","mehaz":"(3) Kişisel veri saklama ve imha politikası hazırlama yükümlülüğü olmayan veri sorumlusu, ... ortaya çıktığı tarihi takip eden üç ay içinde, kişisel verileri siler, yok eder veya anonim hale getirir.","aciklama":"3 ay yalnız politika hazırlama yükümlülüğü OLMAYAN veri sorumlusu için geçerli; 'politika yoksa' demek yükümlü olup hazırlamayanı da 3 aya sokuyor gibi öğretir."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"İmha üç yöntem silme, yok etme, anonim; periyodik en çok 6 ay, politikasız 3 ay, Kurul kısaltabilir.","mehaz":"Bu süre her halde altı ayı geçemez.","aciklama":"ÇİVİLE satırı 'politikasız 3 ay' hatasını taşıyor; ayrıca 6 ay periyodik imha aralığının sınırı, imha süresi değil. Cümle noktalamasız telgraf gibi (yöntem sayımından önce iki nokta yok)."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"politika yoksa","mehaz":"","aciklama":"Sağdaki iki kum saatinin üstündeki etiketler küçük; 'politika yoksa' kutusu kum saatinin altında kısmen kayboluyor."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"İMHA BİR BAKIŞTA (M.8-11).","mehaz":"","aciklama":"Başlık sonunda parantezden sonra gereksiz nokta var."}]}

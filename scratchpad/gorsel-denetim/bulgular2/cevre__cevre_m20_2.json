@@ -1,0 +1,7 @@
+{"gorsel":"cevre/cevre_m20_2","acildi":true,"baslik":"2872 ÇEVRE KANUNU · M.20 — DENİZ KİRLİLİĞİ: GROSTON + TEHLİKELİ MADDEDE ×10",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Denize atık boşaltan tanker, terazide groston ağırlıkları ve büyüyen paralarla cezanın grostona göre arttığını, tehlikeli madde işaretiyle ×10 çarpanını gösteriyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"100 GROSTON","mehaz":"bin (dahil) grostona kadar olanlar için groston başına 400 Türk lirası, bin ila beşbin (dahil) groston arasında olanlara, bu miktar ve ilave her groston başına 100 Türk lirası","aciklama":"Kanundaki dilim eşikleri 18, 50, 100, 150, 1.000 ve 5.000 grostondur; '1 / 10 / 100 groston' ağırlıkları sembolik ama kanundaki basamaklarla uyuşmuyor, öğrenciye yanlış eşik izlenimi verebilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Deniz cezası grostona göre artar, tehlikeli madde deşarjında on kat olur.","mehaz":"Tehlikeli madde ve atıkların deşarjı durumunda uygulanacak idarî para cezaları, petrol ve türevleri kategorisi esas alınarak on katı verilir.","aciklama":"Hüküm doğru. 'On kat'ın petrol ve türevleri cezası esas alınarak hesaplandığı ve 100 bin grostonluk üst sınır belirtilmemiş; ceza tutarı hiç verilmiyor."}
+]}

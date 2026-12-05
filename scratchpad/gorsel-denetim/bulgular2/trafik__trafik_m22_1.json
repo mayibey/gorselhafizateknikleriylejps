@@ -1,0 +1,38 @@
+{
+ "gorsel": "trafik/trafik_m22_1",
+ "acildi": true,
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.22 — BELGE VE PLAKA VERMEYE YETKİLİ KURULUŞLAR",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 7.5
+ },
+ "ozet": "Beş kapıda askeri araç, raylı araç, iş makinesi, motorsuz taşıt ve jandarma/sahil güvenlik araçlarının hangi kuruluşça tescil edildiği, diğer tüm araçların EGM'ye bağlandığı gösterilir.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Askeri araç TSK, iş makinesi oda, motorsuz belediye;",
+   "mehaz": "Kamu kurulu�lar�na ait olanlar ilgili kurulu�lar�nca ... tar�m kesiminde kullan�lanlar ziraat odalar�nca ... ticaret, sanayi veya ticaret ve sanayi odalar�nca,",
+   "aciklama": "ÇİVİLE 'iş makinesi oda' diyor; kamuya ait iş makinesi ilgili kuruluşça tescil edilir, oda yalnız özel/tüzel kişilerin makineleri için (tarımda ziraat odası, diğerinde ticaret/sanayi odası). Üstteki panoda bu doğru yazılmış, özet kutu ve ÇİVİLE eksik. Raylı sistem araçları ÇİVİLE'de yok."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "MOTORSUZ TAŞIT (İL TRAFİK KOMİSYONU KARARIYLA)",
+   "mehaz": "Tar�m kesiminde kullan�lanlar hari�, �l Trafik Komisyonlar�ndan karar al�nmak �art� ile motorsuz ta��tlardan gerekli g�r�lenlerin tescilleri belediyelerce,",
+   "aciklama": "'Tarım kesiminde kullanılanlar hariç' istisnası yok; 'motorsuz belediye' (ÇİVİLE) ise 'gerekli görülenler' ve komisyon kararı şartını da düşürüyor."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "SAHİL GÜVENLİK",
+   "mehaz": "Jandarma Genel Komutanl��� ile Sahil G�venlik Komutanl���na ait b�t�n ara�lar�n tescilleri Emniyet Genel M�d�rl���nce,",
+   "aciklama": "Sahnede sahil güvenlik teknesi gösterilmiş; madde karayolu araçlarını konu alır, tekne tescili bu madde kapsamı dışı olabilir (şüpheli, yalnız çizim)."
+  }
+ ]
+}

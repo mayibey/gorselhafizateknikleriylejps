@@ -1,0 +1,441 @@
+[
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_ayirt_m8",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.8 - HÂKİM Mi, MAHKEME Mi?",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kovuşturma var/yok ayrımıyla çocuk hâkimi ile mahkemenin yetkisini ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KOVUŞTURMA BAŞLADI MI?",
+    "mehaz": "",
+    "aciklama": "Büyük harfli yazıda 'MI' yazılmış; Türkçede 'Mİ' olmalı."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "acil korunma / Vali / il eşgüdüm / sekretarya ASP",
+    "mehaz": "(15) Çocuk hâkimi veya mahkeme, hakkında koruyucu ve destekleyici tedbir kararı verdiği çocuğun denetim altına alınmasına da karar verebilir.",
+    "aciklama": "Acil korunma, vali ve ASP ögeleri m.8 hükmünün dışında; hâkim/mahkeme ayrımını bulandırabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m11_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.11 - ON SEKİZDE SÖNER / UZATMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "On sekizde tedbirin kendiliğinden bittiğini, eğitim ve rıza şartıyla hâkimin uzatabileceğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m12_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.12 - DANIŞMANLIK: YOL GÖSTEREN REHBERLİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Danışmanlık tedbirini çocuğa ve aileye rehberlik olarak anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "MİLLİ EĞİTİM",
+    "mehaz": "",
+    "aciklama": "Mevzuattaki yazım 'Millî'; şapkasız yazılmış."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Danışmanlık ne para n",
+    "mehaz": "",
+    "aciklama": "Süre/altı ay gibi ayrıntı mehazda doğrulanamadı; görselde ayrıntı yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m13_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.13 - EĞİTİM TEDBİRİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "On beş altı/üstü ayrımıyla eğitim tedbirini ve uygulayan kurumları gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "On beş altı eğitime devam, on beş üstü meslek edinme; uygulayan MEB ile ÇSGB.",
+    "mehaz": "",
+    "aciklama": "İŞKUR gibi meslek edindirme kurumları görselde yok; mehazda doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m14_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.14 - BAKIM: SORUMLU YAPAMAYINCA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sorumlu görevini yapamayınca bakım tedbirinin devreye girdiğini, önce sağlık kontrolü yapıldığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m15_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.15 - BARINMA TEDBİRİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Barınacak yeri olmayana güvenli barınma, kimlik/adres gizliliği ve önce sağlık kontrolü.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KİMLİK/ ADRES GİZLİ",
+    "mehaz": "(1) hamile kadınlar da kapsamda; (2) talep hâlinde kimlik/adres gizli tutulur",
+    "aciklama": "Hamile kadınlar eksik; gizlilik talep şartına bağlı iken görselde koşulsuz görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m16_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.16 - SAĞLIK TEDBİRİ / RIZA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Sağlık tedbirinde rapor kuralı ve bağımlılıkta rızanın aranmaması.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "RIZA ARANMAZ (bağımlılık)",
+    "mehaz": "(13) ...tedavi için çocuğun rızası aranmaz.",
+    "aciklama": "Mehazda m.16(13) alkol/uyuşturucu bağımlısı için rıza aranmaz hükmü var; ancak görselin 'sağlık tedbirinde genel rıza' gibi sunumu fazla genel. Bağımlılık dışı durumlar için yanıltabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "kural: sağlık kurulu raporu",
+    "mehaz": "rapor olmadan da (açıkça belli hâllerde, talep/re'sen) sağlık tedbirine karar verilebilir",
+    "aciklama": "Raporsuz karar istisnası görselde yok."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İSTİSNASI",
+    "mehaz": "",
+    "aciklama": "Başlıktaki 'İ' harfi hafif bozuk görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m17_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.17 - KOLLUK GECİKTİRMEKSİZİN YARDIM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bakım ve barınmada kolluktan gecikmeksizin yardım istendiğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "yardım geciktirilmeksizin yerine get",
+    "mehaz": "",
+    "aciklama": "Başlık/etiket 'GECİKTİRMEKSİZİN', ÇİVİLE satırı 'geciktirilmeksizin': aynı kelimenin iki farklı biçimi."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m18_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.18 - PLAN 10 GÜN / DENETİM 3 AY / İNFAZ YOK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Plan on günde onaya, denetim üç ayda bir; ceza infaz kurumu görev almaz.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ceza infaz kurumu görev almaz",
+    "mehaz": "Ancak bu tedbirlerin yerine getirilmesinde ceza infaz kurumlarına herhangi bir görev yüklenemez.",
+    "aciklama": "Hüküm mehazda var; 'görev almaz' ifadesi 'görev yüklenemez' ile örtüşüyor, ifade hafifçe sadeleştirilmiş. Plan süresi 10 gün ve 3 aylık inceleme mehazla uyumlu."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m20_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.20 - İLLERDE KOORDİNASYON VALİDE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Valinin başkanlığında il eşgüdüm toplantısı, sekretarya ASP, on beş gün önceden bildirim.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m22_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ KAÇAN / BULUNAMAYAN ÇOCUK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Çocuk bulunamaz veya kuruluştan kaçarsa tutanak tutulur, kolluğa bildirilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "EN SERİ ARAÇLA KOLLUĞA BİLDİR",
+    "mehaz": "Durum, en seri iletişim araçları ile kolluk birimine bildirilir.",
+    "aciklama": "'İletişim' kelimesi eksik; tutanak yalnız izinsiz ayrılmada tutulur, görsel bulunamama için de gösteriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m26_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.26 - GİZLİLİK: AVUKAT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Çocuğa dair her bilgi gizli; tek istisna çocuğun avukatı.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "tek anahtar:",
+    "mehaz": "",
+    "aciklama": "'Tek anahtar' benzetmesi abartılı olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m4_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.4 — ÇOCUK VE İKİ HÂLİ, MAKAM.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "On sekiz yaşından küçük herkes çocuk; korunma ihtiyacı olan ve suça sürüklenen iki hâl, makam çocuk hâkimi.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m5_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.5 - BEŞ TEDBİR TÜRÜ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Beş tedbir türünü sıralar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m6_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.6 - HABERDAR OLAN BİLDİRİR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Korunma ihtiyacından haberdar olan herkes ASP müdürlüğüne bildirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m7_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.7 — ACİL KORUNMA SÜRELERİ 5-3-30",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Acil korunmada beş gün, üç gün, otuz gün sürelerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m8_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.8 — TEDBİRİ KİM VERİR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tedbiri çocuk hâkimi verir; kovuşturma başlamışsa mahkeme.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "kurumda bakım / barınma",
+    "mehaz": "kurumda bakım ve kurumda tutmanın son çare olarak görülmesi",
+    "aciklama": "Mehazda 'kurumda bakım son çare' ilkesi m.8(12)'de var; görseldeki tedbir sıralaması bu ilkeyi yansıtmıyor, doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m8_2",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.8 - YAŞ EŞİKLERİ 12-15-18",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Yaş eşiklerini 12-15-18 olarak gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "On iki altı, on iki-on beş idrak sınanan,",
+    "mehaz": "",
+    "aciklama": "'12 altı' etiketi sonuçsuz; on beş-on sekiz arası sağır/dilsiz hâli eksik; ÇİVİLE telgraf üslubunda."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m8_3",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.8 - KARAR ÇOCUĞUN GÖRÜŞÜ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Karar verilirken yeterli idrak gücü olan çocuğun görüşü alınır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1 veya birden fazla",
+    "mehaz": "(15) ...denetim altına alınmasına da karar verebilir.",
+    "aciklama": "'Denetim altına alma' görselde net değil; m.8 devamında doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_m9_1",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ M.9 - KARAR HANGİ KAPIYA GİDER + DERHÂL",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Tedbir kararının hangi kuruma gönderildiği ve kesinleşme beklenmeden derhâl uygulandığı.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bakım -ş ASP / Eğitim -ş Millî Eğitim",
+    "mehaz": "b) Eğitim tedbir kararları, il milli eğitim müdürlüğüne veya Çalışma ve Sosyal Güvenlik Bakanlığı bölge müdürlüğüne gönderilir",
+    "aciklama": "Eğitim kapısında ÇSGB bölge müdürlüğü eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_ozet_ozet",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ ÖZET - YÖNETMELİĞİN İSKELETİ",
+  "puan": {
+   "dogruluk": 4,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 5
+  },
+  "ozet": "Beş tedbir, hâkimin mührü, 5-3-30 süreleri, 18'de söner, gizli.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "5 SAAT / 3 SAAT / 30 SAAT ve 5-3-30 saati",
+    "mehaz": "en geç beş gün içinde çocuk hâkimine müracaat edilir. Hâkim tarafından, üç gün içinde talep hakkında karar verilir; en fazla otuz günlük süre",
+    "aciklama": "Süreler gün olmalı; görselde dişlilerde 'SAAT' yazıyor. Sınavda yanlış birim öğretir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocuktedbir/yoncocuktedbir_ozet_surexayirt",
+  "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ SÜRE - BÜTÜN SÜRELER BİR ARADA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Bütün süreleri bir arada gösterir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "danışmanlık usulü 6 ay",
+    "mehaz": "",
+    "aciklama": "Altı ay danışmanlık süresi mehazda doğrulanamadı."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Üç hâkim kararı, beş başvuru",
+    "mehaz": "en geç beş gün...üç gün...otuz günlük",
+    "aciklama": "Sayılara gün birimi yazılmamış."
+   }
+  ]
+ }
+]

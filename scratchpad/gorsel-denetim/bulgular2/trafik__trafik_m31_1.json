@@ -1,0 +1,21 @@
+{"gorsel": "trafik/trafik_m31_1", "acildi": true, "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.31 – TAKOGRAF / TAKSİMETRE / HIZ SINIRLAYICI",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 7, "genel": 7},
+ "ozet": "Kamyon+otobüs, taksi ve minibüs üzerinden takograf, taksimetre ve hız sınırlayıcı zorunluluğunu, ortada cihaza müdahale yasağıyla birlikte gösteriyor; eşik ve rakamlarda sorun var.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "17+ koltuk",
+   "mehaz": "sürücüsü dahil oturma yeri on yediden fazla olan motorlu taşıtlarda takograf",
+   "aciklama": "Kanun 'on yediden fazla' (en az 18 koltuk) der; '17+' 17 koltuğu da kapsıyormuş gibi okunur. Çivile satırındaki 'on yedi üstü' doğru, görseldeki '17+' tutarsız. Ayrıca 'sürücüsü dahil' bilgisi yok."},
+  {"tur": "uydurma", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "HIZ SINIRI 90 km/h",
+   "mehaz": "d) Özellikleri, model yılları ve cinsleri yönetmelikte belirtilen araçlarda hız sınırlayıcı",
+   "aciklama": "Kanun metninde 90 km/h sayısı yok; hız sınırı değeri yönetmeliğe bağlı. Örnek ekran olarak konmuş olsa da tek değer gibi öğretiyor; mehazda yok."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "MÜDAHALE EDEN YASAL İŞLEM GÖRÜR",
+   "mehaz": "Dördüncü fıkraya uymayan sürücülere 75.000 Türk lirası ... sürücü belgesi otuz gün süreyle geri alınır.",
+   "aciklama": "Müdahale yaptırımı belirsiz bırakılmış: 75.000 TL idari para cezası, 30 gün sürücü belgesi geri alma (tekrarda 90 gün) ve takograflı araç sürme yasağı hiç anılmıyor."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "Üç bin beş yüz kilo üstü yük ve on yedi üstü koltuk taşıtta",
+   "mehaz": "Yük taşımada kullanılan ve azami yüklü ağırlığı 3.500 kilogramdan fazla olan motorlu taşıtlar ile ... sürücüsü dahil oturma yeri on yediden fazla olan motorlu taşıtlarda takograf",
+   "aciklama": "Takograf için iki ayrı şart (yük taşıyan araçta 3.500 kg, yolcu taşımacılığında 17'den fazla koltuk) 've' ile tek şart gibi sunuluyor; 'azami yüklü ağırlık' vurgusu yok."}
+ ]}

@@ -1,0 +1,10 @@
+{"gorsel":"kulturtabiat/kulturtabiat_m26_2","acildi":true,
+"baslik":"2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.26 — KOLEKSİYONCU ESER DEĞİŞİMİ (15 GÜN)",
+"puan":{"dogruluk":6,"yazim":7,"ogreticilik":7,"genel":6},
+"ozet":"İki koleksiyoncunun heykelcik ile vazoyu takas ettiği sahnede 15 gün önce Bakanlığa haber ve Bakanlığın önceliği anlatılıyor; öncelik takasa bağlanmış gibi görünüyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Koleksiyoncu eseri değişimi 15 gün önce Bakanlığa bildirir, öncelik Bakanlığın.","mehaz":"Koleksiyoncular, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığına haber vermek şartı ile kendi aralarında değiştirebilir veya satabilirler. Satın almada öncelik Kültür ve Turizm Bakanlığına aittir.","aciklama":"Öncelik hakkı değişimde değil satın almada (satışta) Bakanlığındır. ÇİVİLE satırı ve sahne öncelik tabelasını takas sahnesine bağlıyor; değişimde öncelik yok, yanıltıcı."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"15 GÜN önce Bakanlığa haber","mehaz":"Koleksiyoncular, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığına haber vermek şartı ile kendi aralarında değiştirebilir veya satabilirler.","aciklama":"Görselde 'ilgili müzeye tescil ettirerek' şartı ve 'satabilirler' hükmü yok; yalnız değişim ve 15 gün anlatılıyor."},
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"BAKANLIK’ta","mehaz":"","aciklama":"Büyük harfle yazılmış, ek apostroflu ve Türkçe kuralına aykırı biçim (Bakanlık'ta olmalı); ayrıca ÇİVİLE satırındaki 'Bakanlığın' ile tutarsız."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"BAKANLIB","mehaz":"","aciklama":"Mühür üzerindeki küçük yazı bozuk görünüyor (BAKANLIK / BAKANLIB); dekoratif ve küçük, okunması güç."}
+]}

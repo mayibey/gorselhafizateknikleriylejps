@@ -1,0 +1,9 @@
+{"gorsel":"jandteskyon/jandteskyon_m5_1","acildi":true,
+"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. · M.5-6 — TEŞKİLAT, KURULUŞ VE KONUŞLANMA",
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":6},
+"ozet":"Ağaç metaforuyla merkez/taşra/doğrudan merkeze bağlı teşkilatı gösterir; solda Bakan kapısı (birlik kurma, konuş yeri), sağda Vali kapısı (karakol bölgesi) var.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"kesin","alinti":"OPERASYON BAŞKANLIĞI","mehaz":"5) Asayiş Başkanlığı.","aciklama":"Merkez teşkilatı sayımında 'Operasyon Başkanlığı' yok; mehazda Asayiş Başkanlığı geçer. Ayrıca 'Eğitim Başkanlığı' (doğrusu Eğitim ve Öğretim Daire Başkanlığı) ve 'Lojistik Başkanlığı' (doğrusu Lojistik Komutanlığı) adları da mehazdan farklı."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"JANDARMA ÖZEL HAREKAT KOMUTANLIĞI","mehaz":"5) Jandarma komando özel harekat tabur komutanlıkları.","aciklama":"Görselde Özel Harekat, Özel Asayiş ve Havacılık 'Komutanlığı' adıyla doğrudan merkeze bağlı gösteriliyor. Mehazda doğrudan merkeze bağlılar: asayiş kolordu, komando tugay, JÖAK Tugay ve havacılık grup/filo komutanlıkları; özel harekat ise taşra teşkilatında tabur düzeyindedir."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GEÇİCİ ASAYİŞ KARAKOLU / HİZMET MERKEZİ","mehaz":"Geçici asayiş karakolları ile jandarma asayiş noktaları, il jandarma komutanının önerisi üzerine valinin onayıyla teşkil edilir.","aciklama":"Güncel metinde 'hizmet merkezi' ibaresi 'jandarma asayiş noktaları' olarak değişmiş; görsel eski ifadeyi kullanıyor."}
+]}

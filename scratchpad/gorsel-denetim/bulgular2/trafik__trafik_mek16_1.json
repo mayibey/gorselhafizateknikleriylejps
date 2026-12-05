@@ -1,0 +1,7 @@
+{"gorsel":"trafik/trafik_mek16_1","acildi":true,"baslik":"2918 KARAYOLLARI TRAFİK KANUNU · EK M.16 – BELEDİYE ELEKTRONİK SİSTEMİ (EDS) PAYI",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Belediye EDS kamerasından EGM tutanağına, oradan cezanın %30'unun izleyen ay sonuna kadar belediyeye sistem kullanım bedeli olarak ödenmesine uzanan akışı gece sahnesiyle anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"cezanın yüzde otuzu sistem kullanım bedeli olarak belediyeye ödenir.","mehaz":"Elektronik sistemlerin belediyeler tarafından hasılat paylaşımı yoluyla kurdurulması ve işlettirilmesi hâlinde belediyelere ödenecek tutar, elektronik sistemlerin yatırım maliyetine ulaşıncaya kadar %30, sonrasında %15 olarak uygulanır.","aciklama":"Hasılat paylaşımı istisnası (yatırım maliyetine kadar %30, sonra %15) görselde yok; %30 mutlakmış gibi öğretiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İZLEYEN AYIN SONUNA KADAR","mehaz":"aylık dönemler halinde yapılan tespitlere dayanılarak düzenlenen trafik idari yaptırım karar tutanaklarında yer alan trafik idari para cezasının % 30’u oranındaki tutar, izleyen ayın sonuna kadar Emniyet Genel Müdürlüğü bütçesinden ilgili belediyelere","aciklama":"Ödemenin aylık dönemlik tespitlere göre ve EGM bütçesinden yapıldığı belirtilmiyor; sınavda 'kim öder' sorusuna zemin yok."}
+]}

@@ -1,0 +1,38 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_m16_1",
+ "acildi": true,
+ "baslik": "Resmî Yazışmalar Yönetmeliği · M.16 — ARZ / RİCA / ARZ VE RİCA",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "İki kıvrımlı merdiven sahnesinde üste/eşe 'arz', alta 'rica', karışık dağıtımda 'arz ve rica', gerçek kişiye 'Saygılarımla' ve Bakanlık + İdari İşler Başkanı istisnasında 'Rica' kuralı gösteriliyor.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Üste arz, alta rica; yön asıl makama göre, kim imzalarsa imzalasın.",
+   "mehaz": "ç) 1 sayılı Cumhurbaşkanlığı Kararnamesinin 6 ncı maddesi gereğince bakanlıklarla yapılan yazışmalar, Cumhurbaşkanlığı İdari İşler Başkanı tarafından veya adına imzalandığında “Rica ederim.” ibaresiyle bitirilir.",
+   "aciklama": "'Kim imzalarsa imzalasın' ifadesi mutlak; oysa m.16/12-ç'de bakanlıkla yazışmada İdari İşler Başkanı imzalarsa (asıl makam Cumhurbaşkanlığı olsa da) 'rica' kullanılır. Görselin 4. paneli bu istisnayı veriyor ama çivile ile çelişiyor."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "İdari İşler Başkanı a.",
+   "mehaz": "d) Belge, imza yetkisini devreden makam adına imzalandığında, yetkiyi devreden makamın hiyerarşik durumu dikkate alınarak arz veya rica ibarelerinden uygun olanı ile bitirilir.",
+   "aciklama": "3. panelde genel 'adına imza' kuralını anlatan belgeye 'İdari İşler Başkanı a.' yazılmış; bu, 4. paneldeki özel istisnanın kişisi. Genel kural ile istisna aynı kişiyle örneklenince karışıyor; 'a. imza fark etmez' etiketi de istisnayı gizliyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "2) ikisi birden → Arz ve rica",
+   "mehaz": "Üst, aynı düzey ve alt makamlara birlikte dağıtımlı olarak yapılan yazışmalar “… arz ve rica ederim.” veya “… arz/rica ederim.” ibaresiyle bitirilir.",
+   "aciklama": "'İkisi birden' ifadesi 'dağıtımlı yazışma (üst/eş ve alt makamlara birlikte)' koşulunu belirtmiyor; ayrıca 'arz/rica ederim' seçeneği ve muhatabın ikinci satırda parantezli birim olduğunda birinci satırdaki idareye göre karar verilmesi (m.16/12-c) yok."
+  }
+ ]
+}

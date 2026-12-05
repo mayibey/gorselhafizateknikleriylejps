@@ -1,0 +1,14 @@
+{"gorsel":"trafik/trafik_m47_1","acildi":true,
+ "baslik":"2918 Karayolları Trafik Kanunu · M.47 ★ — TRAFİK İŞARETLERİNE UYMA SIRASI",
+ "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+ "ozet":"Dört basamaklı merdiven ve aşağı inen oklarla uyma sırasını gösteriyor: görevli, ışık, levha/işaret, yönetmelik kuralı; sıra kanunla birebir uyuşuyor.",
+ "bulgular":[
+ {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"4 KURAL",
+  "mehaz":"d) Trafik güvenliği ve düzeni ile ilgili olan ve yönetmelikte gösterilen diğer kural, yasak, zorunluluk veya yükümlülüklere,",
+  "aciklama":"Dördüncü basamak etiketi yalnız 'KURAL'; 'yönetmelikte gösterilen' bilgisi sadece ÇİVİLE satırında var. Basamak numaraları da etiketlerde ikinci kez tekrarlanıyor (1 GÖREVLİ/YETKİLİ). Küçük kusur."},
+ {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"Önce görevli sonra ışık sonra levha en sonda yönetmelik kuralı gelir.",
+  "mehaz":"a) 3.000 Türk lirası, (b) bendine uymayan sürücüler 5.000 Türk lirası, (c) ve (d) bentlerine uymayan sürücüler 1.000 Türk lirası idari para cezası",
+  "aciklama":"Sıra doğru; ceza tutarları ve kırmızı ışık tekrar kuralı görselde yok. Maddenin asıl öğretisi sıra olduğu için düşük ağırlık."}
+ ]}

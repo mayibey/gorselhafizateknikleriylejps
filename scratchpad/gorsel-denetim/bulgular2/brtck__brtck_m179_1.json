@@ -1,0 +1,6 @@
+{"gorsel":"brtck/brtck_m179_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.179 — TRAFİK GÜVENLİĞİNİ TEHLİKEYE SOKMA",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Üç panelde işaret bozma (1-6 yıl), tehlikeli sevk (4 ay-2 yıl) ve alkol/uyuşturucu etkisiyle araç kullanma (6 ay-2 yıl) cezalarını ortadaki TEHLİKE kalkanıyla gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Alkol/uyuşturucu etkisiyle araç kullanmak trafik güvenliğini tehlikeye sokar: 6 ay-2 yıl.","mehaz":"Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.","aciklama":"ÇİVİLE satırı yalnız 3. fıkrayı özetliyor; 1. fıkra (işaret bozma) ve 2. fıkra sahnede var ama özet satırında yok. Ayrıca 'başka bir nedenle' ve 'emniyetli kullanamayacak halde' şartı yok; küçük eksik. Not: mehaz-esleme-v2 brtck için kısmi dosyayı (m.179 yok) gösteriyor, doğrulama tam TCK dosyasından (1.5237) yapıldı."}
+]}

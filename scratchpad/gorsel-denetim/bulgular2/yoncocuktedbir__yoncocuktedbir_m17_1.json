@@ -1,0 +1,30 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m17_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.17 — KOLLUK GECİKTİRMEKSİZİN YARDIM",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 7
+ },
+ "ozet": "ASP müdürlüğünden kolluğa giden talep okuyla koşan Kolluk polisi ve altta MEB/Sağlık/Diğer Kamu rozetleriyle, bakım-barınmada kolluk yardımının geciktirilmeden yapılacağını anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Bakım ve barınmada kolluktan istenen yardım geciktirilmeksizin yerine getirilir.",
+   "mehaz": "Kolluk birimleri, bu talepleri geciktirmeksizin yerine getirir.",
+   "aciklama": "ÇİVİLE yalnız birinci fıkrayı (kolluk) veriyor. İkinci fıkradaki asıl hüküm (ASP il/ilçe müdürlüklerinin yardım-destek talepleri MEB, İçişleri, Sağlık, diğer bakanlıklar ve kamu kurumlarınca geciktirilmeksizin yerine getirilir) metinde yok; MEB/SAĞLIK/DİĞER KAMU rozetleri etiketsiz kalıyor, İçişleri hiç yok."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "bakım/barınmada kolluk yardımı",
+   "mehaz": "",
+   "aciklama": "Alttaki üç rozette asma kilit simgesi var; anlamı belirsiz (kilit maddede yok), sahne iki fıkrayı karıştırıyor. Hukuken yanlış değil, kafa karıştırıcı."
+  }
+ ],
+ "acildi": true
+}

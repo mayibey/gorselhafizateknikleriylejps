@@ -1,0 +1,9 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m3_5","acildi":true,
+"baslik":"Türk Vatandaşlığı Yönetmeliği · M.3 — Tanımlar — İL MÜD. / NÜFUS MÜD. / MUTAD MESKEN / ÇOK VATANDAŞLIK",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":5,"genel":6},
+"ozet":"Tanımlar panosunda il/nüfus müdürlüğü, idari birim, mutad mesken, çok vatandaşlık, ikamet ve dış temsilcilik altı kutuda özetlenir; dış temsilcilik tanımsız kalmış.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"dış temsilcilik","mehaz":"Dış temsilcilik: Türkiye Cumhuriyetinin yabancı ülkelerde bulunan büyükelçiliğini, başkonsolosluğunu veya konsolosluğunu,","aciklama":"Dış temsilcilik kutusu terimi yalnızca tekrarlıyor, tanım vermiyor (yabancı ülkelerdeki büyükelçilik/başkonsolosluk/konsolosluk eksik)."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"İl müdürlüğü il, nüfus müdürlüğü ilçe, idari birim mahalle-köy, mutad mesken yerleşim yeri.","mehaz":"Çok vatandaşlık: Türk vatandaşının aynı anda birden çok vatandaşlığa sahip olmasını,","aciklama":"ÇİVİLE satırı ikamet, çok vatandaşlık ve dış temsilcilik tanımlarını içermiyor; 'il müdürlüğü il' tanımı da 'il nüfus ve vatandaşlık müdürlüğü' adını vermiyor. Panoda aynı bilgi iki kez yazılı (her kutuda hem büyük etiket hem alt şerit), karmaşık ve kalabalık."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"çok vatandaşlık = aynı anda birden çok","mehaz":"","aciklama":"Alt şerit yazıları çok küçük ve sıkıştırılmış; tanım 'aynı anda birden çok vatandaşlığa sahip olma' yerine 'birden çok' diye kesik bırakılmış."}
+]}

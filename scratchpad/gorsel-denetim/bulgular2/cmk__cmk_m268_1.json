@@ -1,0 +1,7 @@
+{"gorsel":"cmk/cmk_m268_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.268 — İTİRAZ: SÜRE VE MERCİ",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Hâkim yol ayrımında düşünürken sol yol 'yerinde görürse düzeltir', sağ yol 'en çok 3 günde mercie gönderir' diyor; kum saati 2 haftayı, alttaki merdiven itiraz mercilerini gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"SULH CEZA HÂKİMLİĞİ KARARI","mehaz":"Sulh ceza hâkimliğinin tutuklama ve adli kontrole ilişkin verdiği kararlara karşı yapılan itirazların incelenmesi, yargı çevresinde bulunduğu asliye ceza mahkemesi hâkimine aittir.","aciklama":"Merdivende sulh ceza kararı için tek merci (numarayı izleyen sulh ceza hâkimliği) gösterilmiş; tutuklama ve adli kontrol kararlarında merci asliye ceza hâkimidir. Bu en sık sorulan istisna görselde yok."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İtiraz iki hafta içinde yapılır, hâkim düzeltmezse üç günde mercie gönderir.","mehaz":"ilgililerin kararı öğrendiği günden itibaren iki hafta içinde kararı veren mercie verilecek bir dilekçe","aciklama":"ÇİVİLE satırında sürenin başlangıcı (kararı öğrenme günü) yok, 'en çok üç gün' ifadesi 'üç günde' diye sabit süreye çevrilmiş; sahnedeki yan etiket de 3 GÜNDE diyor."}
+]}

@@ -1,0 +1,10 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_ozet_ozet","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · ÖZET — SÖZLEŞMEDEN MUVAZZAFLIĞA YOLCULUK.",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Başvurudan ön sözleşmeye, 3-9 yıllık sözleşme, yenileme/fesih/sağlık işaretleri ve muvazzaflığa geçiş kapısı (subay 7-12, astsubay 4-12, %90 sicil, EK-C, mesleki sınav) tek yolculuk haritasında; yoğun ve küçük etiketli.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"30 AĞUSTOS","mehaz":"kararname takvim yılının 30 Ağustos'u itibar olunur.","aciklama":"30 Ağustos mehazda yalnız aday subay/astsubayların nasıp tarihi için geçiyor; görselde etiketsiz biçimde 'Geçiş şartları' bölgesinde duruyor, geçişle ilgili bir şart/tarih gibi okunuyor. Neye bağlandığı belirsiz."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"YENİLEME 6 AY BİTER 3 AY (M.14)","mehaz":"Her sözleşme süresinin sona erme tarihinden en az 3 ay önce taraflar sözleşmeyi yenileyeceklerine dair yazılı bildirimde bulunmadıkları taktirde sözleşme kendiliğinden sona erer.","aciklama":"6 ay (dilekçe başlangıcı) ve 3 ay (bildirim) sayıları doğru ama kısa yazım 'BİTER 3 AY' hangi işlem olduğunu söylemiyor (3 ay öncesine kadar yazılı bildirim yapılmazsa sözleşme kendiliğinden biter); öğretici değil."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GEÇİŞ: SUBAY 7-12 ASTSUBAY 4-12","mehaz":"Yedinci fiili hizmet yılına başlamış veya on ikinci fiili hizmet yılını bitirmemiş olmak.","aciklama":"Sayılar doğru (subay 7. yıla başlamış, astsubay 4. yıla başlamış, ikisi de 12. yılı bitirmemiş) ama 'başlamış / bitirmemiş' ayrımı görselde yok; aralık gibi okunuyor. Kontenjan ve sağlık şartı da yok."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"SAĞLIK 211 (M.22)","mehaz":"sosyal hakları ve sağlık işlemlerinde 4/1/1961 tarihli ve 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanununun muvazzaf subay ve astsubaylara ilişkin hükümleri uygulanır.","aciklama":"'211' hangi kanun olduğu yazılmadan veriliyor; öğrenciye anlamsız kalabilir. İçerik doğru."}
+]}

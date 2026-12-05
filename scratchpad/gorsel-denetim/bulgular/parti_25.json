@@ -1,0 +1,703 @@
+[
+ {
+  "gorsel": "yabancilar/yabancilar_m102_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.102 — İDARİ PARA CEZASI (1)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Dört kutuda m.102(1) ceza tutarlarını (2.000 / 1.000 / 1.000-10.000 TL) terazi sahnesiyle gösteriyor; tutarlar mehazla uyuşuyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Yasa dışı giriş-çıkış 2.000 lira, diğer ihlaller ve kaçan 1.000 lira.",
+    "mehaz": "d) ... 98 inci maddenin birinci ve ikinci fıkralarında yer alan yükümlülüklere uymayan taşıyıcılar hakkında, ... bin Türk Lirasından onbin Türk Lirasına kadar",
+    "aciklama": "ÇİVİLE satırı 'diğer ihlaller 1.000 lira' diyor; görselde 4. kutudaki taşıyıcı cezası (1.000-10.000 TL) satırda yok, satır tamamı değil."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "2.000 TL",
+    "mehaz": "a) ... Türkiye'ye yasa dışı giren veya Türkiye'yi yasa dışı terk eden ya da buna teşebbüs eden yabancılar hakkında iki bin Türk Lirası",
+    "aciklama": "Mehaz metnindeki tutarlar sabit yazılı; yeniden değerleme ile güncel tutar farklı olabilir, güncellik doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m102_2",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.102 — İDARİ PARA CEZASI (2)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "m.102(2)-(6): belgesiz yabancıya imkân cezası, tekrarda artış, uygulayan makam, 30 gün ödeme ve diğer tedbirlerin engellenmemesi anlatılıyor; hükümler mehazla uyuşuyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "yıl içinde tekrar → yarı oranında artar",
+    "mehaz": "(3) ... bir takvim yılı içinde gerçek kişiler tarafından tekrarı hâlinde, para cezaları yarı oranında artırılarak uygulanır.",
+    "aciklama": "'Gerçek kişiler tarafından' kaydı yok; tüzel kişilerde artış uygulanmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m3_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.3 — TANIMLAR: BAKAN / GENEL MÜDÜR / YABANCI / VİZE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Bakan, Genel Müdür, yabancı ve vize tanımlarını dört kutuda veriyor; hepsi mehazla uyuşuyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.3 — TANIMLAR: BAKAN / GENEL MÜDÜR / YABANCI / VİZE",
+    "mehaz": "",
+    "aciklama": "Başlık şeridi tek satıra sığdırılmak için aşırı sıkıştırılmış, harfler birbirine yakın."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "vatandaşlık bağı yok",
+    "mehaz": "ü) Yabancı: Türkiye Cumhuriyeti Devleti ile vatandaşlık bağı bulunmayan kişiyi",
+    "aciklama": "Aynı ifade hem başlıkta hem balonda tekrar ediyor; vize için 'transit geçiş' ve 'kalma hakkı' ayrımı verilmemiş, 90 gün tek başına vurgulanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m3_2",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.3 — TANIMLAR 2.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6.5,
+   "genel": 7.5
+  },
+  "ozet": "Göç, destekleyici, konsolosluk, refakatsiz çocuk, özel ihtiyaç sahibi, son karar ve kabul edilemeyen yolcu tanımlarını raf metaforuyla topluyor; çok yoğun.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ÖZEL İHTİYAÇ = çocuk-engelli-yaşlı-hamile-mağdur",
+    "mehaz": "l) Özel ihtiyaç sahibi: Başvuru sahibi ile uluslararası koruma statüsü sahibi kişilerden; refakatsiz çocuk, engelli, yaşlı, hamile, beraberinde çocuğu olan yalnız anne ya da baba veya işkence, cinsel saldırı ya da diğer ciddi psikolojik, bedensel ya da cinsel şiddete maruz kalmış kişiyi",
+    "aciklama": "Her çocuk değil 'refakatsiz çocuk'; 'yalnız anne/baba' eksik; ayrıca tanım yalnız başvuru sahibi ve uluslararası koruma statüsü sahipleri için. Bu sınırlama görselde yok."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "refakatsiz çocuk yetişkinsiz gelen çocuk.",
+    "mehaz": "m) ... Türkiye'ye gelen veya Türkiye'ye giriş yaptıktan sonra refakatsiz kalan çocuğu",
+    "aciklama": "Girişten sonra refakatsiz kalan çocuk da kapsamda; ÇİVİLE yalnız 'gelen' diyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Göç düzenli-düzensiz, destekleyici masrafı üstlenir, refakatsiz çocuk yetişkinsiz gelen çocuk.",
+    "mehaz": "",
+    "aciklama": "Sekiz tanım tek görselde; ÇİVİLE yalnız üçünü anıyor, küçük yazılar yoğun, öğretme gücü düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m4_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.4 — GERİ GÖNDERME YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hayatı tehdit altındaki kişiyi kalkanla koruyan ve 'GÖNDERİLEMEZ' damgalı sahneyle geri gönderme yasağını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Hayatı tehdit altındaki yere hiç kimse gönderilemez: geri gönderme yasağı.",
+    "mehaz": "hiç kimse, işkenceye, insanlık dışı ya da onur kırıcı ceza veya muameleye tabi tutulacağı veya ırkı, dini, tabiiyeti, belli bir toplumsal gruba mensubiyeti veya siyasi fikirleri dolayısıyla hayatının veya hürriyetinin tehdit altında bulunacağı bir yere gönderilemez.",
+    "aciklama": "Hükmün işkence/insanlık dışı muamele ve ırk-din-tabiiyet-grup-siyasi fikir sebepleri ile 'hürriyet' tehdidi görselde yok; 'ölüm riski' ifadesi m.4'te geçmiyor (m.55'te var)."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m52_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.52 — SINIR DIŞI ETME (MENŞE / TRANSİT / ÜÇÜNCÜ ÜLKE)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Sınır dışı edilecek kişinin menşe, transit ya da üçüncü ülke tabelalı üç yoldan birine gittiğini gösteriyor; mehazla uyuşuyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m53_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.53 — SINIR DIŞI ETME KARARI (VALİLİK / 7 GÜN / 15 GÜN / KESİN)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8.5,
+   "genel": 8.5
+  },
+  "ozet": "Kararı valilik verir, 7 günde idare mahkemesine itiraz, 15 günde kesin karar, süre içinde sınır dışı edilmeme; dört kutuda.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "kararı VALİLİK verir",
+    "mehaz": "(1) Sınır dışı etme kararı, Genel Müdürlüğün talimatı üzerine veya resen valiliklerce alınır.",
+    "aciklama": "Görselde yalnız valilik var; Genel Müdürlüğün talimatı yok. Özet kartı makam ayırtında GM'yi gösteriyor, bu kart eksik bırakıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "süresi içinde gönderilmem",
+    "mehaz": "Yabancının rızası saklı kalmak kaydıyla, dava açma süresi içinde veya yargı yoluna başvurulması hâlinde yargılama sonuçlanıncaya kadar yabancı sınır dışı edilmez.",
+    "aciklama": "Yargılama bitene kadar sınır dışı edilmeme ve rıza istisnası ifade edilmemiş; 'süresi içinde' yalnız dava açma süresini çağrıştırıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m54_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.54 — SINIR DIŞI ETME KARARI ALINACAKLAR.",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 8.5,
+   "ogreticilik": 7,
+   "genel": 7.5
+  },
+  "ozet": "Sınır dışı kararı alınacak başlıca durumları (örgüt, kamu tehdidi, sahte belge, 10 gün aşım, izinsiz çalışma, giriş yasağı, UK son karar) sahnelerle sıralıyor; kalabalık.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "UK DOSYASI",
+    "mehaz": "i) Uluslararası koruma başvurusu reddedilen, ... haklarında verilen son karardan sonra bu Kanunun diğer hükümlerine göre Türkiye'de kalma hakkı bulunmayanlar",
+    "aciklama": "'UK' kısaltması açıklanmıyor (uluslararası koruma); öğrenci yanlış anlayabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Örgüt, kamu tehdidi, izinsiz çalışma, süreyi 10 günden fazla aşan hakkında sınır dışı alınır.",
+    "mehaz": "ç) Türkiye'de bulunduğu süre zarfında geçimini meşru olmayan yollardan sağlayanlar",
+    "aciklama": "ÇİVİLE satırı sahte belge, giriş yasağı, ikamet izni iptali gibi unsurları saymıyor; 'sınır dışı alınır' kesik anlatım."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.54 — SINIR DIŞI ETME KARARI ALINACAKLAR.",
+    "mehaz": "",
+    "aciklama": "Başlık sonunda gereksiz nokta var."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m55_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.55 — SINIR DIŞI ETME KARARI ALINMAYACAKLAR",
+  "puan": {
+   "dogruluk": 7.5,
+   "yazim": 9,
+   "ogreticilik": 7.5,
+   "genel": 7.5
+  },
+  "ozet": "Kalkan içinde işkence/ölüm riski, ciddi hastalık-yaş-hamilelik ve insan ticareti/şiddet mağduru gösterilip 'ALINMAZ' damgası vuruluyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İşkence riski, ciddi hastalık-yaş-hamilelik, insan ticareti mağduruna sınır dışı alınmaz.",
+    "mehaz": "ç) Mağdur destek sürecinden yararlanmakta olan insan ticareti mağdurları d) Tedavileri tamamlanıncaya kadar, psikolojik, fiziksel veya cinsel şiddet mağdurları",
+    "aciklama": "İnsan ticareti mağdurunda 'mağdur destek sürecinden yararlanmakta olan' ve şiddet mağdurunda 'tedavileri tamamlanıncaya kadar' koşulları yok; koşulsuz koruma gibi öğretiyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "işkence/ölüm riski",
+    "mehaz": "a) Sınır dışı edileceği ülkede ölüm cezasına, işkenceye, insanlık dışı ya da onur kırıcı ceza veya muameleye maruz kalacağı konusunda ciddi emare bulunanlar",
+    "aciklama": "'Ölüm cezası' yerine 'ölüm' denmiş; hasta için 'tedavi imkânı yok' (c) bendi de görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m56_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.56 — TÜRKİYE'Yİ TERKE DAVET (15-30 GÜN)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Terke davet süresinin 15-30 gün olduğunu, harçsız çıkış izin belgesini ve riskli kişiye süre tanınmadığını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "riskli/tehdit → süre yok",
+    "mehaz": "Ancak, kaçma ve kaybolma riski bulunanlara, yasal giriş veya yasal çıkış kurallarını ihlal edenlere, sahte belge kullananlara, asılsız belgelerle ikamet izni almaya çalışanlara veya aldığı tespit edilenlere, kamu düzeni, kamu güvenliği veya kamu sağlığı açısından tehdit oluşturanlara bu süre tanınmaz.",
+    "aciklama": "Süre tanınmayan durumların çoğu (kaçma riski, giriş-çıkış ihlali, sahte belge) yok; yalnız riskli/tehdit yazılmış."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "15-30 GÜN",
+    "mehaz": "",
+    "aciklama": "'15-30 GÜN' başlıkta ve görselde dört kez tekrar ediyor; fazlalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m57_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.57 — İDARİ GÖZETİM VE SÜRESİ (48 SAAT / 6 AY)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8.5,
+   "genel": 8.5
+  },
+  "ozet": "Kolluk-valilik 48 saat, gözetim gerekçeleri, nakil 48 saat, 6 ay (+6 ay), aylık değerlendirme ve 57/A alternatifi dört kutuda anlatılıyor; mehazla uyuşuyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Karar ve nakil 48'er saat, gözetim 6 ayı geçmez, en çok 6 ay daha uzar.",
+    "mehaz": "en fazla altı ay daha uzatılabilir.",
+    "aciklama": "Altı ay uzatma yalnız iş birliği yapmama/yanlış bilgi hâlinde; kutu 3'te var ama ÇİVİLE satırı koşulu söylemiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m57_2",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.57 — GÖZETİMDE İTİRAZ VE CİHAZ İNCELEME.",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 8.5,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İdari gözetime itirazın sulh ceza hâkimine 5 günde, kesin olduğunu, başvurunun gözetimi durdurmadığını, ücretsiz avukatı ve cihaz incelemeyi anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Gözaltı Kararı",
+    "mehaz": "(6) İdari gözetim altına alınan kişi ... idari gözetim kararına karşı sulh ceza hâkimine başvurabilir.",
+    "aciklama": "Belgede 'Gözaltı Kararı' yazıyor; kanunda 'idari gözetim kararı' var, gözaltı ceza muhakemesi terimi, karışıklık yaratır."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ödeyemeyene ücretsiz avukat",
+    "mehaz": "(7) ... avukatlık ücretlerini karşılama imkânı bulunmayanlara, talepleri hâlinde 1136 sayılı Kanun hükümlerine göre avukatlık hizmeti sağlanır.",
+    "aciklama": "'Talepleri hâlinde' ve yargı yoluna başvuran kişi koşulu yok."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.57 — GÖZETİMDE İTİRAZ VE CİHAZ İNCELEME.",
+    "mehaz": "",
+    "aciklama": "Başlık sonunda gereksiz nokta; belgedeki küçük yazılar (Aylık İnceleme Sonucu) okunması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m57a_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.57/A — İDARİ GÖZETİME ALTERNATİF YÜKÜMLÜLÜKLER (24 AY)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7.5,
+   "genel": 7.5
+  },
+  "ozet": "Gözetim yerine adres, bildirim, teminat, elektronik izleme yükümlülükleri ve 24 ay tavan, açık kapı metaforuyla anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Gözetim yerine adres, bildirim, teminat, elektronik izleme; süre 24 ayı geçmez.",
+    "mehaz": "c) Aile temelli geri dönüş ç) Geri dönüş danışmanlığı d) Kamu yararına hizmetlerde gönüllülük esasıyla görev alma",
+    "aciklama": "Yedi yükümlülükten yalnız dördü gösterilmiş; aile temelli geri dönüş, geri dönüş danışmanlığı ve kamu yararına gönüllü hizmet yok, liste tam gibi sunuluyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m58_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.58 — GERİ GÖNDERME MERKEZLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Merkezin Bakanlıkça işletildiği, Kızılay ve uzman derneklerle protokolle işlettirilebildiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "protokolle işlettirebilir (Kızılay/dernek)",
+    "mehaz": "Bakanlık, kamu kurum ve kuruluşları, Türkiye Kızılay Derneği veya kamu yararına çalışan derneklerden göç alanında uzmanlığı bulunanlarla protokol yaparak bu merkezleri işlettirebilir.",
+    "aciklama": "'Kamu kurum ve kuruluşları' ve 'kamu yararına çalışan' nitelemesi yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m59_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.59 — GERİ GÖNDERME MERKEZLERİNDE HİZMETLER",
+  "puan": {
+   "dogruluk": 7.5,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Merkezde sağlık, avukat-noter-yakın erişimi, konsolosluk-BMMYK görüşmesi ve çocuk eğitimi dört kutuda.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Merkezde acil sağlık ücretsiz, avukat-konsolosluk-BMMYK erişimi, çocuğa eğitim sağlanır.",
+    "mehaz": "a) Yabancı tarafından bedeli karşılanamayan acil ve temel sağlık hizmetleri ücretsiz verilir,",
+    "aciklama": "Ücretsizlik yalnız bedeli yabancı tarafından karşılanamayan hizmetler için; görselde koşulsuz 'ÜCRETSİZ' yazıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "çocuk yüksek yararı + eğitim",
+    "mehaz": "ç) Çocukların yüksek yararları gözetilir, aileler ayrı yerlerde barındırılır",
+    "aciklama": "Ailelerin ayrı yerlerde barındırılması yok; ayrıca yasal temsilci ve ziyaretçi görüşmesi sadece simge olarak var."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m5_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.5 — TÜRKİYE'YE GİRİŞ VE ÇIKIŞ",
+  "puan": {
+   "dogruluk": 9.5,
+   "yazim": 9,
+   "ogreticilik": 8.5,
+   "genel": 9
+  },
+  "ozet": "Giriş ve çıkışın yalnız sınır kapısından ve geçerli pasaportla yapıldığını, kaçak yolun yasak olduğunu gösteriyor; mehazla uyuşuyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m60_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.60 — SINIR DIŞI KARARININ YERİNE GETİRİLMESİ",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Kolluğun yabancıyı sınır kapısına götürdüğü, masrafın kural olarak yabancıdan karşılandığı ve pasaportun tutulabildiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "seyahat masrafı kural olarak yabancıdan.",
+    "mehaz": "c) Yabancının mevcut parası seyahat masraflarının tamamını karşılamaya yetmiyorsa; 1) Seyahat masrafları Genel Müdürlükçe karşılanır",
+    "aciklama": "Parası yetmezse ya da hiç yoksa masrafı Genel Müdürlük karşılar; yan balonda 'Genel Müdürlük karşılar' var ama koşulu açık değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m61_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.61-63 — ULUSLARARASI KORUMA ÇEŞİTLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mülteci (Avrupa), şartlı mülteci (Avrupa dışı, üçüncü ülkeye kadar Türkiye'de kal) ve ikincil koruma üç kapıyla anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Mülteci Avrupa kaynaklı, şartlı mülteci Avrupa dışı, ikincil koruma ölüm-işkence-çatışma.",
+    "mehaz": "ırkı, dini, tabiiyeti, belli bir toplumsal gruba mensubiyeti veya siyasi düşüncelerinden dolayı zulme uğrayacağından haklı sebeplerle korktuğu için",
+    "aciklama": "Mülteci ve şartlı mültecinin asıl unsuru olan 'zulüm korkusu' (ırk, din, tabiiyet, grup, siyasi düşünce) görselde yok; yalnız coğrafi ayrım var."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İKİNCİL KORUMA = ÖLÜM-İŞKENCE-ÇATIŞMA",
+    "mehaz": "a) Ölüm cezasına mahkûm olacak veya ölüm cezası infaz edilecek",
+    "aciklama": "'Ölüm' yerine 'ölüm cezası' olmalı; alt kutudaki 'ÖLÜM' ifadesi yanlış anlaşılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m62_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.62 — ŞARTLI MÜLTECİ (AVRUPA DIŞI)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "Avrupa dışı olaylardan gelen şartlı mültecinin üçüncü ülkeye yerleştirilene kadar Türkiye'de kalacağı haritalı sahneyle anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Şartlı mülteci Avrupa dışı kaynaklı, üçüncü ülkeye kadar Türkiye'de kalır.",
+    "mehaz": "ırkı, dini, tabiiyeti, belli bir toplumsal gruba mensubiyeti veya siyasi düşüncelerinden dolayı zulme uğrayacağından haklı sebeplerle korktuğu için",
+    "aciklama": "Zulüm korkusu unsuru yok; haritada kırmızı kesikli ok ve X anlamı belirsiz."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m63_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.63 — İKİNCİL KORUMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8.5,
+   "genel": 8.5
+  },
+  "ozet": "Ölüm cezası, işkence/insanlık dışı muamele ve silahlı çatışmada ayrım gözetmeyen şiddet tehdidi üç kutuyla; mülteci/şartlı mülteci olmama koşulu gösteriliyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İKİNCİL KORUMA STIMA STATÜSÜ",
+    "mehaz": "",
+    "aciklama": "Kapı üzerindeki dairesel damgada okunmayan/bozuk bir kelime ('STIMA') görünüyor; 'MÜLTECİ DEĞİL' etiketi de dairenin dışına taşıyor, OCR'da 'DEĞİ' okundu."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m64_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.64 — KORUMANIN HARİCİNDE TUTULMA",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 8.5,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "BMMYK dışı BM koruması, vatandaş hakları tanınma ve 1/F suçları olmak üzere üç hariçte tutma sebebi kapı sahnesiyle veriliyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "CONFIDENTIAL",
+    "mehaz": "",
+    "aciklama": "Klasör damgasında Türkçe olmayan 'CONFIDENTIAL' yazısı var; Türkçe içerikte tutarsız."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "SÖZLEŞME 1/F SUÇLARI",
+    "mehaz": "c) Sözleşmenin 1 inci maddesinin (F) fıkrasında belirtilen fiillerden suçlu olduğuna dair ciddi kanaat varsa",
+    "aciklama": "'Suçlu olduğuna dair ciddi kanaat' ölçütü yok; suçlu olmak yeterli gibi anlaşılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m6_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.6 — BELGE KONTROLÜ / EN FAZLA 4 SAAT.",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 9,
+   "ogreticilik": 7.5,
+   "genel": 8
+  },
+  "ozet": "Kapsamlı kontrolde yabancının en fazla 4 saat bekletilebileceğini, istediği an dönebileceğini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SONUÇ BEKLEME ALANI",
+    "mehaz": "Yabancı, bu süre içerisinde her an ülkesine dönebileceği gibi dört saatlik süreyle sınırlı kalmaksızın ülkeye kabulle ilgili işlemlerin sonuçlanmasını da bekleyebilir.",
+    "aciklama": "'İşlemler bitene kadar bekle' yazısı m.7(3) kabul edilemeyen yolcu hükmüne ait; burada 4 saat sınırıyla karışıyor, yabancının isteğiyle 4 saati aşan bekleyişin mümkün olduğu belirtilmemiş."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.6 — BELGE KONTROLÜ / EN FAZLA 4 SAAT.",
+    "mehaz": "",
+    "aciklama": "Başlık sonunda gereksiz nokta."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_m7_1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · M.7 — GİRİŞİNE İZİN VERİLMEYECEKLER (60 GÜN)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Belgesiz, sahte belgeli ya da pasaportu 60 günden az geçerli yabancının kabul edilemeyen yolcu sayılıp geri çevrildiği anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Belgesiz, sahte ya da pasaportu 60 günden az geçerli yolcu geri çevrilir.",
+    "mehaz": "b) Vize, vize muafiyeti veya ikamet izin süresinin bitiminden itibaren en az altmış gün süreli pasaport veya pasaport yerine geçen belgesi olmayanlar",
+    "aciklama": "60 gün, vize/muafiyet/ikamet süresinin bitiminden itibaren aranıyor; ÇİVİLE ve 'pasaport en az 60 GÜN geçerli' etiketi bunu söylemiyor (takvim kısmen gösteriyor)."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "15 MAYIS 2025",
+    "mehaz": "",
+    "aciklama": "Örnek tarih yıl damgalı; mehazda yok, öğrenciye gerçek tarihmiş gibi görünebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_ozet_ozetx1",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · ÖZET — SINIR DIŞI BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8.5,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Geri gönderme esası, kabul edilemeyen yolcu, sınır dışı ve gözetim kararları, itiraz süreleri, süreler ve koruma çeşitlerini tek yolda toplayan çok yoğun özet.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sınır dışı valilikte itiraz mahkemede 7 gün, gözetim valilikte itiraz hâkimde 5 gün.",
+    "mehaz": "",
+    "aciklama": "Yedi bölüm ve alt akış şeridi aynı bilgiyi iki kez veriyor; çok kalabalık, küçük yazılar; ÇİVİLE telgraf üslubunda ('valilikte itiraz mahkemede')."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "6 AY (+6) GÖZETİM",
+    "mehaz": "(3) ... en fazla altı ay daha uzatılabilir.",
+    "aciklama": "+6 ay uzatmanın iş birliği yapmama koşulu yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_ozet_ozetx2",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · ÖZET — SINIR DIŞI BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7.5
+  },
+  "ozet": "Esas geri göndermeme, sınır dışı (valilik), idari gözetim (valilik), itiraz süreleri ve koruma statülerini daha sade bir akışla özetliyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "48 SAAT karar + nakil",
+    "mehaz": "(3) Geri gönderme merkezlerindeki idari gözetim süresi altı ayı geçemez.",
+    "aciklama": "48 saat, 6 ay ve 24 ay kutuları yan çizgilerle sınır dışı itiraz sütununa bağlanmış gibi duruyor; hangi işleme ait oldukları belirsiz."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Sınır dışı valilikte itiraz mahkemede 7 gün, gözetim valilikte itiraz hâkimde 5 gün.",
+    "mehaz": "",
+    "aciklama": "Telgraf üslubunda kesik cümle; x1 ile aynı özet, tekrar."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_ozet_ozmakamxayirt",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · MAKAM — AYIRT — KİM KARAR VERİR / HANGİ MAKAM",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 6.5,
+   "genel": 7
+  },
+  "ozet": "Valilik, Genel Müdürlük, idare mahkemesi ve sulh ceza hâkiminin görevlerini dört sütunda ayırıyor; alt akış okları karışık.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "GÖZETİM KARARI",
+    "mehaz": "hakkında valilik tarafından idari gözetim kararı alınır",
+    "aciklama": "Oklar Genel Müdürlük sütununu 'GÖZETİM KARARI' kutusuna bağlıyor; gözetim kararını valilik verir. Valilik yalnız sınır dışı kutusuna bağlanmış, yanıltıcı."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "GENEL MÜDÜRLÜK TALİMAT / SON KARAR + SEYAHAT MASRAFI",
+    "mehaz": "(1) Sınır dışı etme kararı, Genel Müdürlüğün talimatı üzerine veya resen valiliklerce alınır.",
+    "aciklama": "'Son karar' uluslararası koruma terimi, sınır dışı bağlamında karışık; kırmızı ok idare mahkemesi sütunundan sulh ceza kutusuna gidiyor, akış anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "yabancilar/yabancilar_ozet_surexayirt",
+  "baslik": "6458 YABANCILAR VE ULUSLARARASI KORUMA KANUNU · AYIRT — SÜRELER",
+  "puan": {
+   "dogruluk": 8.5,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8.5
+  },
+  "ozet": "5 gün sulh ceza hâkimi ve 7 gün idare mahkemesi karşıtlığı ile saat, gün ve ay süreleri raflarda toplanıyor; süreler mehazla uyuşuyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "5 gün hâkim gözetim, 7 gün mahkeme sınır dışı, 6 ay gözetim.",
+    "mehaz": "(3) ... en fazla altı ay daha uzatılabilir.",
+    "aciklama": "Raflarda 30 gün ödeme ve 24 ay dışında bazı süreler yok; satır '6 ay gözetim' diyor, +6 ay ve sınır dışı 15 gün sonuçlandırma yalnız rafta."
+   }
+  ]
+ }
+]

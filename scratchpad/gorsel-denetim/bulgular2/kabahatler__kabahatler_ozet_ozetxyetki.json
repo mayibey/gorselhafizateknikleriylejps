@@ -1,0 +1,9 @@
+{"gorsel":"kabahatler/kabahatler_ozet_ozetxyetki","acildi":true,
+"baslik":"5326 KABAHATLER KANUNU • ÖZET — YETKİ — YETKİLİ MAKAM (KİM NE KESER)",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":5,"genel":6.5},
+"ozet":"Ortada 'Yetkili Makam' çarkı, çevresinde kolluk, zabıta, mülki amir, vali, mahkeme ve savcı rozetleri; her makamı bir sembolle (düdük, tezgah, zar, 112, bina, sahte para) eşleştiren yetki özeti.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"MÜLKİ AMİR","mehaz":"(2) Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk görevlileri, mülkiyetin kamuya geçirilmesine mülkî amir karar verir.","aciklama":"Zar (kumar) simgesi mülki amire bağlanmış; oysa kumarda idari para cezasına kolluk karar verir, mülki amir yalnız gelirin kamuya geçirilmesine karar verir. Görsel bunu ayırmıyor, öğrenen para cezasını mülki amir keser sanabilir."},
+{"tur":"ogreticilik","agirlik":"orta","kesinlik":"kesin","alinti":"Kim ne keser: kolluk, zabıta, mülki amir, vali, mahkeme, savcı.","mehaz":"","aciklama":"Hangi makamın hangi kabahate baktığı yazıyla anlatılmıyor; kolluk (düdük) ve zabıta (tezgah) simgeleri belirsiz, hangi madde olduğu görselden çıkmıyor. Madde numarası ve ceza türü hiç yok, ezber için zayıf."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"VALİ (112)","mehaz":"(1) 112 Acil Çağrı Merkezini meşgul etmek amacıyla arayarak görevlilerle konuşan veya ısrarla çağrı bırakan kişiye, il valileri tarafından binbeşyüz Türk Lirası idari para cezası verilir.","aciklama":"Doğru eşleşme, ancak yalnız 112 yazılı; kanunda 'il valileri' denir. Genel mahkeme ve sulh ceza yetkisi (itiraz) ile genel kural (kolluk/zabıta/ilgili makam) anlatılmamış."}
+]}

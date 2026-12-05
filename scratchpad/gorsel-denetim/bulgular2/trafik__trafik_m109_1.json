@@ -1,0 +1,30 @@
+{
+ "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · M.109 — ZAMANAŞIMI",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 7,
+  "genel": 8
+ },
+ "ozet": "Maddi tazminatta öğrenmeden 2 yıl, kazadan 10 yıl, ceza zamanaşımı uzunsa o süre ve rücuda 2 yıl olmak üzere dört süreyi kum saatleriyle gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "rücu davası iki yılda zamanaşımına uğrar",
+   "mehaz": "Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar.",
+   "aciklama": "Rücu süresinin başlangıcı (yükümlülüğü tam yerine getirme ve rücu edilecek kişiyi öğrenme) görselde yok; 2 yıl sayısı doğru ama başlangıç belirsiz, ilk 2 yıllık süreyle karışabilir."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "ÖĞRENMEDEN 2 YIL",
+   "mehaz": "",
+   "aciklama": "Aynı dört bilgi sayfada üç kez (kum saati, açıklama kutusu, alt ikon şeridi) tekrar ediyor; 'ceza kanunu daha uzunsa o süre' bilgisi alt şeritte tek başına anlamsız kalıyor. Başlıkta 'maddi tazminat' kapsamı yok."
+  }
+ ],
+ "gorsel": "trafik/trafik_m109_1",
+ "acildi": true
+}

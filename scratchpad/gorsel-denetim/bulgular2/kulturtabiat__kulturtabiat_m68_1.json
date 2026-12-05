@@ -1,0 +1,18 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m68_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.68 — YURT DIŞINA KAÇIRMA (5-12 YIL)",
+ "puan": {"dogruluk": 8, "yazim": 8, "ogreticilik": 7, "genel": 7},
+ "ozet": "Sınır kapısında bavulundaki vazo, büst ve sikkelerle durdurulan kişiyi ve 5-12 yıl cezayı gösteriyor.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Varlığı yurt dışına kaçırmak en ağır suç, 5 ila 12 yıl hapis.",
+   "mehaz": "Kültür ve tabiat varlıklarını bu Kanuna aykırı olarak yurt dışına çıkaran kişi, beş yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.",
+   "aciklama": "Hapse eklenen 'beşbin güne kadar adli para cezası' görselde ve çivide yok. Ayrıca 'bu Kanuna aykırı olarak' (izinsiz) şartı belirtilmemiş; izinle (geçici ihracat vb.) çıkarma suç değil."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "TÜRKİYE GİRİŞ",
+   "mehaz": "",
+   "aciklama": "Tabela 'GİRİŞ' diyor ve yarısı kolun arkasında kalıp 'TÜRKİY' diye kesik görünüyor; sahne yurt dışına ÇIKIŞI anlatıyor, 'çıkış' olmalıydı. Küçük karışıklık."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "kültür varlığını kaçırma",
+   "mehaz": "",
+   "aciklama": "Altta 4 kutu aynı şeyi tekrarlıyor (yurt dışına çıkarma, kaçırma, ülke dışına çıkmak, en ağır suç); çıkarma ile kaçırma farkı (m.65'te kaçırma AMACI ayrı bir artırım) ve bildirilen/izinli eser ayrımı gibi öğreten bilgi yok."}
+ ]}

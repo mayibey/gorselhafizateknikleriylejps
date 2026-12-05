@@ -1,0 +1,9 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_m13_1","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.13 — RÜTBE BEKLEME SÜRELERİ (926’YA TABİ).",
+"puan":{"dogruluk":6,"yazim":8,"ogreticilik":6,"genel":6},
+"ozet":"Jandarma personeli 926 sayılı Kanun kitabını taşırken sağda 'kadro açığı yok' yazılı kilitli kapı, önünde 1-4. derece basamaklı merdiven var; rütbe bekleme süresinin muvazzafla aynı olduğu ve kadro yoksa derece ilerlemesi anlatılıyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Rütbe bekleme süresi muvazzafla aynı; kadro yoksa derece ilerler.","mehaz":"Sözleşmeli subaylardan üst rütbede kadro açığı bulunmadığı için terfi edemeyenler, terfi şartlarını haiz olmak kaydıyla sözleşme süresinin sonuna kadar derece ilerlemesi yaparlar.","aciklama":"Derece ilerlemesi yalnız sözleşmeli subaylar için ve 'terfi şartlarını haiz olmak kaydıyla'; astsubay ve şart kaydı görselde yok. Görsel ve ÇİVİLE tüm sözleşmelilere (astsubay dahil) 'kadro yoksa derece ilerler' dediği için yanıltıcı."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AÇIK KADEME BASAMAĞI","mehaz":"","aciklama":"'Açık kademe basamağı' kavramı mehazda yok; merdivende 1-4. derece gösterilmesi de mehazda geçmeyen bir sayıdır (derece sayısı belirtilmiyor). Uydurma terim/sayı."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"MUVAZZAFLA AYNI BEKLEME SÜRESİ","mehaz":"Sözleşmeli subaylar için emsallerinin harp okulu öğrenim süresinden ... yıl olarak daha fazla okudukları süreler ve muvazzaf askerlik hizmet süreleri rütbe bekleme sürelerinden düşülmez.","aciklama":"Süre muvazzafla aynıdır ama fazla öğrenim ve muvazzaf hizmet sürelerinin düşülmeme/düşülme kuralları görselde yok; 'aynı süre' mutlak sanılabilir. Ayrıca 926 sayılı kanunun adı (Türk Silahlı Kuvvetleri Personel Kanunu) yazılmamış."}
+]}

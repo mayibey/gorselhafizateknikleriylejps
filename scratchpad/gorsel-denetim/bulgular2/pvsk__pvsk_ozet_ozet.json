@@ -1,0 +1,46 @@
+{
+ "gorsel": "pvsk/pvsk_ozet_ozet",
+ "acildi": true,
+ "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) · ÖZET — PVSK ÇEKİRDEK",
+ "puan": {
+  "dogruluk": 6,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 6
+ },
+ "ozet": "Ölçülülük terazisi altında parmak izi saklama süresi, kademeli zor/silah, dur-uyarı-yakalama ve dinleme/kayıp çocuk sürelerini dört panelde özetleyen çekirdek kart.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "Parmak izi 10-80 yıl, çocuk bir artı bir ay, dinleme 24-48 saat üç ay.",
+   "mehaz": "Sisteme kayıtlı olan parmak izi ve fotoğraflar, kişinin ölümünden itibaren on yıl ve her halde kayıt tarihinden itibaren seksen yıl geçtikten sonra sistemden silinir.",
+   "aciklama": "'10-80 yıl' bir aralık gibi okunuyor; oysa 10 yıl ölümden sonra, 80 yıl ise her halde kayıt tarihinden itibaren (üst sınır). 'Parmak izi 10-80 yıl saklanır' yanlış öğretir. Ek m.7'deki dinleme için '24-48 saat' ve 'üç ay' de iki ayrı kavram (24s onay, 48s karar; 3 ay tedbir süresi) olarak karışık veriliyor."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "parmak izi 10-80 yıl",
+   "mehaz": "kişinin ölümünden itibaren on yıl ve her halde kayıt tarihinden itibaren seksen yıl geçtikten sonra sistemden silinir.",
+   "aciklama": "Etiket 'ölümden 10 yıl / kayıttan 80 yıl' ayrımını vermiyor; hangi sayının neye bağlı olduğu belirsiz."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "zor kademeli, silah 4 hâl",
+   "mehaz": "kademeli olarak artan nispette bedenî kuvvet, maddî güç ve kanunî şartları gerçekleştiğinde silah kullanılabilir.",
+   "aciklama": "Merdivende 1=el (bedenî kuvvet), 2=kelepçe (maddî güç), 3=pazı simgesi; silah ayrı kasada. 3. basamağın simgesi (pazı) yine bedenî kuvveti çağrıştırıyor, kademe sırası karışık; basamaklar adlandırılmamış. '4 hâl' sayısı 16. maddenin a-b-c-d bentleriyle uyuşuyor ama bentler yazılmamış."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "YAKALAMA",
+   "mehaz": "önce uyarı amacıyla silahla ateş edilebilir. Buna rağmen kaçmakta ısrar etmesi dolayısıyla ele geçirilmesinin mümkün olmaması halinde ise kişinin yakalanmasını sağlamak amacıyla ve sağlayacak ölçüde silahla ateş edilebilir.",
+   "aciklama": "1 DUR, 2 UYARI, 3 YAKALAMA etiketlerinde 2. ve 3. adımın 'silahla ateş' olduğu ve yalnız 16. maddenin 7(c) bendi (tutuklama/yakalama emri, suçüstü) için geçerli olduğu yazılmamış; sadece 'uyarı' ve 'yakalama' kelimeleri güvenli bir kurala benzetiyor."
+  }
+ ]
+}

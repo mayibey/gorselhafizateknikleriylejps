@@ -1,0 +1,9 @@
+{"gorsel":"cmk/cmk_m175_1","acildi":true,
+"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.175-177 – İDDİANAMENİN KABULÜ VE KOVUŞTURMA",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7.5,"genel":8},
+"ozet":"Mahkeme kapısındaki KABUL damgasıyla kovuşturmanın başlamasını, çağrı kâğıdı tebliği ile duruşma arasında en az 1 hafta ve savunma delili dilekçesi için duruşmadan en az 5 gün önce kuralını kum saatleriyle anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"GELMEZSEN ZORLA GETİRİLİRSİN!","mehaz":"(2) Tutuklu olmayan sanığa tebliğ olunacak çağrı kâğıdına mazereti olmaksızın gelmediğinde zorla getirileceği yazılır.","aciklama":"'Mazeretsiz' ve 'tutuklu olmayan sanık' şartı yok; mazeretle gelmeyen zorla getirilmez, tutuklu sanık ise zaten başka usulle (duruşma gününün tebliği) çağrılır. İfade mutlaklaşmış."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"İddianamenin kabulüyle kovuşturma başlar, sanığa çağrı en az bir hafta önce.","mehaz":"(1) İddianamenin kabulüyle, kamu davası açılmış olur ve kovuşturma evresi başlar.","aciklama":"'Kabulle kamu davası açılmış olur' unsuru yok; ayrıca duruşma gününü mahkemenin belirlediği, iddianamenin çağrı kâğıdı ile BİRLİKTE tebliğ edildiği (m.176/1) belirtilmiyor; görselde yalnız çağrı kâğıdı verilir."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ADLİ KOLLUK","mehaz":"(1) İddianame, çağrı kâğıdı ile birlikte sanığa tebliğ olunur.","aciklama":"Mehaz tebliğ edenin kim olduğunu söylemiyor; tebliği adli kolluğun yapıyormuş gibi gösterme sahnesi öğretici olarak yanıltıcı olabilir (tebligat mahkeme kararıyla genelde tebligat görevlisi/PTT yapar, mehazda yok). 'Sanık savunma delili/tanık isterse' kutusunda dilekçenin mahkeme başkanına/hâkime verileceği de yok."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"trafik/trafik_m81_1","baslik":"2918 Karayolları Trafik Kanunu · M.81 — KAZAYA KARIŞANIN YÜKÜMLÜLÜKLERİ","acildi":true,
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Cam fanus içindeki kazalı iki sürücü ve 'GÖREVLİ İZNİ' kilidi üzerinden durma, iz koruma, belge gösterme, bildirme ve izinsiz ayrılmama yükümlülüklerini; yalnız maddi hasarda yazılı anlaşmayla ayrılma istisnasını anlatıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"kimlik/belge/sigorta GÖSTER","mehaz":"c) Kazaya karışan kişiler tarafından istendiği takdirde kimliğini, adresini, sürücü ve tescil belgesi ile sigorta poliçe tarih ve numarasını bildirmek ve göstermek,","aciklama":"Belge gösterme 'kazaya karışan kişiler tarafından istendiği takdirde' şartına bağlı; görselde şart yok, koşulsuz zorunluluk gibi okunuyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"İZLERİ KORU","mehaz":"b) ... bu kaza trafiği, can ve mal güvenliğini etkilemiyorsa, sorumluluğun saptanmasında yararlı olacak kanıt ve izler dahil, kaza yerindeki durumu değiştirmemek,","aciklama":"İzleri koruma yükümü, kazanın trafiği/can ve mal güvenliğini etkilememesi şartına bağlı; görselde bu şart yok."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"HABER VER (112)","mehaz":"d) Kazayı; yetkili ve görevli memurlara bildirmek, bunlar gelinceye kadar veya bunların iznini almadan kaza yerinden ayrılmamak,","aciklama":"Kanun 'yetkili ve görevli memurlara bildirmek' diyor, 112 numarası kanunda geçmiyor (mehazda yok); örnek numara olarak makul ama kanun hükmü gibi sunulmuş."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"İZLERİ KORU","mehaz":"","aciklama":"Alt şeritte 'İZLERİ KORU' yazısı yanındaki simgeyle iç içe geçmiş, küçük ve sıkışık."}
+]}

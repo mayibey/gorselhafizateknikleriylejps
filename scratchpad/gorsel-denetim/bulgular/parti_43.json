@@ -1,0 +1,578 @@
+[
+ {
+  "gorsel": "pvsk/pvsk_m13a_1",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • M.13/A - KAYIP ÇOCUK TEDBİRİ (1+1 AY / 24 SAAT)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kayıp çocuk tedbirinin süresini (bir ay + bir kez uzatma) ve acilde mülki idare amiri/sulh ceza hâkimi akışını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_m16_1",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) M.16 - ZOR KULLANMADA KADEME.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zor kullanmada bedenî kuvvet, maddî güç, silah sırasını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_m16_2",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) M.16 - SİLAH KULLANMA HALLERİ (4 KAPI)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Silah kullanma hallerini dört kapı olarak gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_m16_3",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • M.16 — ATIŞ SIRASI (DUR / UYARI / YAKALAMA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dur ihtarı, uyarı atışı, yakalamaya yönelik atış sırasını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_m5_1",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • M.5 — PARMAK İZİ / FOTOĞRAF KAYDI (KİM-NE ZAMAN / NEDEN YOK)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Parmak izi kaydında kim ve ne zaman bilgisinin tutulduğunu, nedenin yazılmadığını anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Parmak izi kim ve ne zaman ile saklanır, neden yazılmaz.",
+    "aciklama": "Sahnedeki küçük etiketler (DOSYA NO, ZAMAN, NEDEN) kısmen okunaksız; çıkarım ÇİVİLE satırına dayanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/pvsk_m5_2",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) : M.5 - PARMAK İZİ KİMDEN ALINIR (6 HÂL)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Parmak izi alınan altı hâli sıralar.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Altı hâl: gönüllü, belge, kolluk, vatandaşlık, sığınma, gözaltı.",
+    "aciklama": "Ülkeye giriş yapan sair yabancı hâli görselde yok; mehaz metni (Word biçimli dosya) bozuk çıkarıldığı için madde tam doğrulanamadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/pvsk_m5_3",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • M.5 - KAYIT SİLİNME SÜRELERİ (10 / 80 YIL).",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kayıtların ölümden 10 yıl veya kayıttan 80 yıl sonra, hangisi önce gelirse silinmesini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x1",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) EK M.7 - İSTİHBARAT VE İLETİŞİM DENETİMİ (MAKAM)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Dinleme kararını Ankara ağır ceza hâkimine, acil hâlde EGM İstihbarat Dairesi Başkanına bağlar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x2",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) EK M.7 - SÜRE VE ONAY ZİNCİRİ (24 SAAT / 48 SAAT / 3 AY / 10 GÜN)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "24 saat, 48 saat, 3 ay, 10 gün imha sürelerini zincir olarak verir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "24 saatte hâkime, 48 saatte karar, en çok 3 ay, bitince 10 günde imha.",
+    "aciklama": "24 saatlik hâkime sunma yalnız acil hâlde geçerli; ÇİVİLE satırı bunu belirtmiyor, kural olarak dinleme önceden hâkim kararıyla yapılır. Mehaz dosyası bozuk çıktığı için şüpheli."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x3",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) EK M.7 - İSTİHBARAT FAALİYETİ VE GÖREVİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Polisin bilgi toplama, değerlendirme, ulaştırma ve işbirliği görevini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x4",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) - EK M.7 - İLETİŞİM DENETİMİ: KAPSAM VE SUÇLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İletişim denetimine konu suçları (TCK 250/1 a-b-c, bilişim, casusluk hariç) sayar.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Casusluk hariç 250/1 a-b-c ve bilişim suçlarında",
+    "aciklama": "Başlık şeridi sağ kenarda kesik görünüyor ve ÇİVİLE satırı altındaki küçük etiketler (hâkim, tespit, dinleme, sinyal) kalabalık; anlatım yoğun."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x5",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) EK M.7 - YETKİLİ HÂKİM VE ONAY ZİNCİRİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yetkili hâkim, 24 saatte onay ve 48 saatte karar zincirini gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ek7x6",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • EK M.7 - SÜRE, UZATMA VE İMHA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Üçer aylık süreler, en fazla 3 uzatma, terörde müteaddit uzatma ve 10 günde imhayı gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ozet",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • ÖZET - ÇEKİRDEK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "PVSK sayılarını (10/80 yıl, 1+1 ay, 24-48 saat, 3 ay, 10 gün) tek karede toplar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_ozmakamxayirt",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • AYIRT - MAKAM - KİM KARAR/EMİR VERİR (MAKAM)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Acil hâlde yetkili makamları (mülki amir, EGM) ve asıl yetkinin hâkimde kaldığını ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/pvsk_ozet_surexayirt",
+  "baslik": "2559 POLİS VAZİFE VE SALÂHİYET KANUNU (PVSK) • AYIRT — KARIŞAN SÜRELER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Karışan süreleri (1 ay, 3 ay, 10 gün, 10-80 yıl) yan yana ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_1",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İzinsiz Tesis — İZİNSİZ TESİS KURMA SUÇU",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İzinsiz tesis kurmanın 1-3 yıl hapis ve 5.000-10.000 gün adlî para cezası gerektirdiğini gösterir; sayılar kanunla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İzinsiz Tesis — İZİNSİZ TESİS KURMA SUÇU",
+    "aciklama": "Başlık şeridinin sağ ucu kesik; son kelime (SUÇU) tam görünmüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_2",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Şahsi Tüketim İstisnası — ŞAHSİ TÜKETİM İSTİSNASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ticari amaçsız, kendi ürettiğinden 50 kg tütün veya 350 L içkiye kadar suç olmadığını anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Ticari amaç yoksa 50 kg veya 350 L dahil üretim suç değil.",
+    "mehaz": "Ticari amaç olmaksızın, kendi ürettiği ürünleri kullanarak şahsi tüketimi için elli kilogramı aşmayan sarmalık kıyılmış tütün elde eden veya üçyüzelli litreyi aşmayan fermente alkollü içki imal edenler haricinde",
+    "aciklama": "Kanundaki istisna yalnız \"sarmalık kıyılmış tütün\" ve \"fermente alkollü içki\" için; görsel genel olarak \"tütün\" ve \"içki\" diyor, distile içki (rakı vb.) ve ürün türü sınırı verilmiyor; \"kendi ürettiği ürünleri kullanarak\" şartı da ÇİVİLE satırında yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_3",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İDARÎ YAPTIRIMIN ZEMİNİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Piyasadaki izinli izinsiz herkesin idarî yaptırıma tabi olduğunu ve Bakanlığın denetim alanlarını gösterir.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "tek Bakanlık defteri",
+    "aciklama": "Kanunda \"defter\" diye bir kavram yok; sahne metaforu olarak kullanılmış, öğretici değeri düşük ve karışıklığa yol açabilir (mehazda yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_4",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Sarmalık Tütün Cezası — SARMALIK KIYILMIŞ TÜTÜN CEZA BASAMAKLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sarmalık tütün cezasını beş kilo basamağı ve nominal tutarlarla gösterir; nominal tutarlar kanunla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2026 güncel — 50→6.052 · 100→12.196 · 250→36.709 · 500→73.530 · 500+→122.660 TL (kanun nominali 250/500/1.500/3.000/5.000)",
+    "mehaz": "50 kilograma kadar (50 kilogram dâhil) olması halinde 250 TL. ... 500 kilogramdan fazla olması halinde 5.000 TL.",
+    "aciklama": "Yıl damgalı yeniden değerlenmiş tutarlar kanun metninde yok, doğrulanamadı; oran 250 için ~24,2, 5.000 için ~24,5 çıkıyor, tutarsızlık olabilir. Yıl değişince güncelliğini yitirir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "2026 güncel — 50→6.052 · 100→12.196 · 250→36.709 · 500→73.530 · 500+→122.660 TL",
+    "aciklama": "Alt bilgi satırı çok küçük yazılmış, telefonda okunması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_5",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Tekrar / Belge İptali — TEKRAR VE BELGE İPTALİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tekrarda cezanın iki kat olmasını, beş yılda üçüncü ihlalde belge iptalini ve iki yıl yeni belge yasağını anlatır; kanunla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Tekrarda ceza iki katı; beş yılda üçüncü ihlal belgeyi iptal eder.",
+    "mehaz": "fiillerin tekrarı halinde, bir önceki cezanın iki katı olarak verilir. Beşinci fıkranın (c) bendinde sayılan fiillerin tekrarı halinde ayrıca ihlale konu ürünün piyasaya arzının bir yıla kadar durdurulmasına",
+    "aciklama": "Belge iptali yalnız sayılı bentler için geçerli; (c) bendinde tekrarda ayrıca ürünün piyasaya arzı bir yıla kadar durdurulur, görselde yok. 2 yıl yasağı yalnız satış belgesi iptali ve işyeri devri hâli için."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_6",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Yetki Paylaşımı — YETKÎ PAYLAŞIMI: MÜLKÎ AMİR / BAKANLIK.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mülkî amir ve Bakanlık yetkisini bent harfleriyle ayırır; bent listesi kanunla uyumlu.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Satış bentlerinde mülkî amir, kalanında Bakanlık, karar 15 günde iletilir.",
+    "mehaz": "Beşinci fıkranın (f), (g), (h), (ı), (j), (n), (o), (p), (r) ve (s) bentlerinde yazılı fiiller hakkında idarî yaptırım uygulamaya ... mahalli mülkî amirler, diğer bentlerde yazılı fiiller hakkında idarî para cezası vermeye ... Bakanlık yetkilidir.",
+    "aciklama": "\"Satış bentleri\" ifadesi yanıltıcı: mülkî amir bentleri f,g,h,ı,j,n,o,p,r,s; satışla ilgili (e) dökme alkol ve (k) internet satışı Bakanlıkta; (n),(p),(r),(s) ise doğrudan satış değil. Doğrusu bent harfiyle ezberlenmeli."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_7",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İdarî Yaptırıma İtiraz — İDARÎ YAPTIRIMA İTİRAZ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İdarî yaptırıma karşı idare mahkemesinde 15 günde dava açılacağını ve davanın yürütmeyi durdurmadığını anlatır.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SULH CEZA",
+    "mehaz": "Ancak, idare mahkemesinde dava, işlemin tebliği tarihinden itibaren onbeş gün içinde açılır. İdare mahkemesinde iptal davası açılmış olması, kararın yerine getirilmesini durdurmaz.",
+    "aciklama": "Kanun maddesinde sulh ceza hâkimliği geçmiyor; \"sulh ceza ✗\" sahne öğesi mehazda yok, 4733 m.8 yalnız 2577 sayılı Kanun yolunu anıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_8",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Belge Yasağı / Askı — MAHKÛMİYETTE BELGE YASAĞI VE ASKIYA ALMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kesinleşmiş mahkûmiyette belge iptalini, soruşturma-kovuşturmada askıyı, altı ayda bir gözden geçirmeyi ve mahkûmiyet dışı sonuçta askının kalkmasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Kesinleşen mahkûmiyette belge iptal, soruşturma-kovuşturmada yalnızca askıya alınır.",
+    "mehaz": "Bakanlıkça askıya alma işleminin kaldırılıp kaldırılmayacağı altı ayda bir değerlendirilir.",
+    "aciklama": "Hangi suçlar için geçerli olduğu (4733, 4250, VUK 359/d, 5607 m.3 bazı fıkralar) belirtilmiyor; ayrıca \"belge verilmez\" yan etkisi eksik."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_9",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — İnternetten Satış — İNTERNETTEN SATIŞ VE ERİŞİMİN ENGELLENMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İnternet, TV ve posta ile satışta 20.000-100.000 TL idarî para cezası ve internette erişim engeli getirildiğini gösterir.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "www.kacak-satis.com",
+    "aciklama": "Uydurma adres sahne öğesi olarak kullanılmış; gerçek bir site izlenimi verebilir."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "İnternetten tütün-alkol satışı idarî para artı erişim engeli getirir.",
+    "mehaz": "Satışın internet ortamında yapılması halinde, 4/5/2007 tarihli ve 5651 sayılı ... Kanunda öngörülen usullere göre erişimin engellenmesine karar verilir",
+    "aciklama": "Erişim engeli yalnız satışın internet ortamında yapılması hâlinde; TV/posta için yok. Görsel alt şeritte üçünü birlikte sayıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_10",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Satış Belgesiz Satış — SATIŞ BELGESİZ SATIŞ: TOPTAN / PERAKENDE.",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Belgesiz satışta sabit ceza: toptan 50.000 TL, perakende 5.000 TL; kanunla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "pvsk/tutunalkol_m8_11",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Belgesiz Alım-Satım — BELGESİZ ALIM-SATIM VE İŞYERİ DIŞI SATIŞ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Belgesizden alım/belgesize satım veya işyeri dışı satışta 1.000-10.000 TL idarî para ve mülkî amir yetkisini anlatır; kanunla uyumlu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_m8_12",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Diğer Bentler — DİĞER İDARÎ PARA BENTLERİ: TUTAR HARİTASI",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Diğer bentlerin tutarlarını ağır-orta-hafif üç katta gösterir; otomat-bahis hatalı gruplanmış.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "dökme alkol / otomat-bahis",
+    "mehaz": "n) Tütün mamulleri (…); otomatik satış makinesi ile satanlara veya bahis oynatmak veya ödül vermek gibi yollarla verenlere ... ellibin Yeni Türk Lirasından ikiyüzellibin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+    "aciklama": "ORTA katta otomat-bahis, dökme alkolle birlikte sabit 200.000 (6.051.949) TL gibi gösterilmiş; kanunda otomat/bahis (n) bendi 50.000-250.000 TL aralıktır, 200.000 sabit yalnız dökme alkol (e) için."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "1.512.926– 15.129.934 TL",
+    "aciklama": "Yıl damgalı yeniden değerlenmiş tutarlar (6.051.949; 30.138–302.484; 907.711; 151.192) mehazda yok, doğrulanamadı; nominal oranlar (≈30,26) kendi içinde tutarlı."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Diğer bentler idarî para (2026): büyük ihlal 15.129.934'e, açık satış 302.484'e, kimi tutar sabit.",
+    "mehaz": "p) ... etil alkolü bulunduranlara, satışa sunanlara veya satanlara yirmibin Türk Lirasından yüzbin Türk Lirasına kadar idari para cezası verilir.",
+    "aciklama": "(p) etil alkol 20.000-100.000 TL ve (ö) bentleri, (r)-(s) deneme üretimi bent tutarları haritada yok; \"diğer bentler\" bu hâliyle eksik."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(h) mülga · (m) AYM iptali — yürürlük 9/9/2026",
+    "aciklama": "(m) bendine ilişkin AYM iptali bilgisi kanun metnindeki dipnotla tam eşleşmiyor (dipnot \"fıkranın cümleleri\" diyor); doğrulanamadı."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "2026 güncel (kanun nominali parantezde) — üretim/denetim ihlali 1.512.926–15.129.934 (50.000–500.000)",
+    "aciklama": "Alt bilgi ve NOT kutusu çok küçük, yoğun ve kontrastı düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_m8_ayirtxmakam",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Ayırt: Makam — KİM CEZA VERİR: MÜLKÎ AMİR Mİ, BAKANLIK MI.",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Mülkî amir ve Bakanlık ayrımını teraziyle gösterir; ancak \"yanlış kefe geçersiz\" ifadesi kanunda yok.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "YANLIŞ KEFE GEÇERSİZ",
+    "mehaz": "Mahalli mülkî amirlerce uygulanan idarî yaptırımlar onbeş gün içinde Gıda, Tarım ve Hayvancılık Bakanlığına iletilir.",
+    "aciklama": "Kanun, yetkisiz makamın verdiği kararın geçersiz olduğunu belirtmiyor; yalnız mülkî amir yaptırımlarının 15 günde Bakanlığa iletileceğini söylüyor (mehazda yok)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Satış bentleri mülkî amir, kalanı Bakanlık; ikisi karıştırılmaz.",
+    "mehaz": "Beşinci fıkranın (f), (g), (h), (ı), (j), (n), (o), (p), (r) ve (s) bentlerinde yazılı fiiller hakkında idarî yaptırım uygulamaya ... mahalli mülkî amirler",
+    "aciklama": "\"Satış bentleri\" genellemesi yanıltıcı; (e) dökme alkol ve (k) internet satışı Bakanlıkta, (n),(p),(r),(s) satış dışı olduğu hâlde mülkî amirde."
+   }
+  ]
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_m8_ayirtxsucxidari",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Ayırt: Suç / İdarî — SUÇ MU, İDARÎ YAPTIRIM MI.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzinsiz tesisin suç, diğer ihlallerin idarî yaptırım olduğunu ve birinin ötekini engellemediğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "MÜLKÎ AMİR",
+    "aciklama": "Alttaki iki madalyonun alt kısmındaki küçük yazı bozuk/okunaksız görünüyor (MAHKEME ve BAKANLIK madalyonlarında)."
+   }
+  ]
+ },
+ {
+  "gorsel": "tutunalkol/tutunalkol_ozet_m8",
+  "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — ÖZET — 4733 M.8 TEK BAKIŞTA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "M.8'in beş ana başlığını tek karede özetler; süre kutuları yanlış makamlara bağlanmış.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "DAVA SÜRESİ 15 GÜN (İDARE MAHKEMESİ)",
+    "mehaz": "Mahalli mülkî amirlerce uygulanan idarî yaptırımlar onbeş gün içinde ... Bakanlığına iletilir. ... idare mahkemesinde dava, işlemin tebliği tarihinden itibaren onbeş gün içinde açılır.",
+    "aciklama": "Mülkî amir kutusu \"dava süresi\", Bakanlık kutusu \"iletim süresi (karar Bakanlığa)\" diyor; kanunda iletim süresi mülkî amirin kararlarını Bakanlığa bildirmek içindir, 15 günlük dava süresi ise her idarî yaptırım kararı için geçerlidir; Bakanlık kendine iletim yapmaz."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "5.000 TL 3.000 TL 1.500 TL 500 TL 250 TL",
+    "aciklama": "Tütün ceza merdiveninde kilo basamakları yazılmamış; yalnız tutarlar var, hangi kiloya karşılık geldiği anlaşılmıyor."
+   }
+  ]
+ }
+]

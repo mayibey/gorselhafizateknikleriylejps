@@ -1,0 +1,7 @@
+{"gorsel":"jandteskyon/jandteskyon_m4_1","baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.4 — BAĞLILIK","acildi":true,
+"puan":{"dogruluk":9,"yazim":7,"ogreticilik":7,"genel":7},
+"ozet":"Zincirle İçişleri Bakanlığı rozetine bağlı Jandarma Genel Komutanı figürüyle 'Bakanlığa bağlı, Bakana karşı sorumlu' ilişkisini anlatıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"İÇİŞLERI BAKANIĞI","mehaz":"","aciklama":"Arka plandaki bina tabelasında 'BAKANLIĞI' kelimesinde L harfi düşmüş (BAKANIĞI); rozet ve yan etiketteki yazılar doğru."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"JGK BAĞLI","mehaz":"Jandarma Genel Komutanlığı Bakanlığa bağlıdır. Jandarma Genel Komutanı, Bakana karşı sorumludur.","aciklama":"Görsel doğru özetliyor; ancak 'JGK BAĞLI' etiketi kısaltmayla ve eksik cümleyle (neye bağlı?) yazılmış, 'SANA KARŞI SORUMLUYUM' balonu ve 'TEK HAT TEK BAĞ' kanunda olmayan süs ifadeler. Mehazda madde adı 'İçişleri' demiyor, 'Bakanlık' diyor (tanım maddesine bağlı)."}
+]}

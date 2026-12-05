@@ -1,0 +1,62 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_12",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU · M.8 — Diğer Bentler — DİĞER İDARÎ PARA BENTLERİ: TUTAR HARİTASI",
+ "puan": {
+  "dogruluk": 5,
+  "yazim": 9,
+  "ogreticilik": 6,
+  "genel": 6
+ },
+ "ozet": "Madde 8'in diğer idarî para bentlerini ağır/orta/hafif üç kata dizip 2026 güncel tutarlarla veriyor; otomat-bahis ile dökme alkolü aynı sabit tutara bağlaması ve tutar tutarsızlıkları sorunlu.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "yuksek",
+   "kesinlik": "kesin",
+   "alinti": "6.051.949 TL",
+   "mehaz": "n) Tütün mamulleri (…); otomatik satış makinesi ile satanlara veya bahis oynatmak veya ödül vermek gibi yollarla verenlere, fiilleri suç oluşturmadığı takdirde ellibin Yeni Türk Lirasından ikiyüzellibin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+   "aciklama": "ORTA kattaki 'SABİT / nominal 200.000' yalnız (e) bendindeki dökme alkol için doğru ('ikiyüzbin Yeni Türk Lirası'). Otomat/bahis (n bendi) sabit değil 50.000-250.000 aralıktır; görsel ikisini tek sabit tutara bağlıyor. Ayrıca n bendi slot makinesi değil tütün mamulünü otomatla satma ya da bahis/ödül yoluyla verme fiilidir."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "1.512.926- 15.129.934 TL",
+   "mehaz": "",
+   "aciklama": "Güncel tutarlar tek çarpanla tutmuyor: 50.000→1.512.926 (x30,2585) ama 200.000→6.051.949 (x30,2597) ve 500.000→15.129.934 (x30,2599); alt sınırın 10 katı 15.129.260 olmalıydı. Benzer şekilde 1.000→30.138 iken 10.000→302.484, 30.000→907.711 iken 5.000→151.192. Güncel tutarlar mehazda yok; yeniden değerleme yuvarlaması olabilir, doğrulanamadı."
+  },
+  {
+   "tur": "uydurma",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "KAÇAK ÜRETİM",
+   "mehaz": "",
+   "aciklama": "AĞIR katta 'kaçak üretim' kutusu var; izinsiz tesis kurup üretim m.8 ilk fıkrada hapis+adlî para cezasıdır, idarî para bentleri değil. Katın 50.000-500.000 aralığı (a), (c), (d) bentlerinden (bilgi vermeme, ambalaj/girdi değişikliği, tadilat/nakil) geliyor; sahne bunu 'kaçak üretim' gibi gösteriyor."
+  },
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "(m) AYM iptali — yürürlük 9/9/2026",
+   "mehaz": "",
+   "aciklama": "Mehaz metninde (m) bendi yürürlükte görünüyor; AYM iptali/yürürlük tarihi mehazda yok, doğrulanamadı. Ayrıca tarih geçmişse 'yürürlük 9/9/2026' ifadesi güncel durumu net söylemiyor, kullanıcıyı belirsizlikte bırakıyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "Diğer bentler idarî para (2026): büyük ihlal 15.129.934'e, açık satış 302.484'e, kimi tutar sabit.",
+   "mehaz": "k) ... yirmibin Yeni Türk Lirasından yüzbin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+   "aciklama": "'Diğer bentler' başlığına rağmen (b) 10-50 bin, (k) internetle satış 20-100 bin, (o) sarmalık tütün, (p) etil alkol 20-100 bin, (r)/(s) bentleri haritada yok. Çivi satırı da ne fiillerin ne cezanın özünü tam cümleyle vermiyor, yalnız iki rakam sayıyor."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "2026 güncel (kanun nominali parantezde) — üretim/denetim ihlali 1.512.926–15.129.934 (50.000–500.000)",
+   "mehaz": "",
+   "aciklama": "Alt bilgi bandı çok küçük ve sıkışık, tutarlar tekrar ediyor; ayrıca yıl damgalı tutar zamanla eskir."
+  }
+ ]
+}

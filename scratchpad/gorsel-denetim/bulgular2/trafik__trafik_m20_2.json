@@ -1,0 +1,30 @@
+{
+ "gorsel": "trafik/trafik_m20_2",
+ "acildi": true,
+ "baslik": "2918 Karayolları Trafik Kanunu · M.20 — GÜMRÜK BİLDİRİMİ VE TESCİL BELGESİ GEÇERLİLİĞİ",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 8,
+  "ogreticilik": 8,
+  "genel": 8.5
+ },
+ "ozet": "Üç bölmede tescil gişesinde vergi kimlik no + belge, gümrüğün 15 günde bildirimi ve tescil belgesinin satış-devir, hurda, nitelik değişikliğine kadar geçerliliği anlatılır.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "GÜMRRK.",
+   "mehaz": "",
+   "aciklama": "Aracın plakası yerinde çok küçük bir yazı 'GÜMRRK.' gibi bozuk okunuyor (büyütülünce 'GÜMRÜK' olması gereken harfler bozuk). Dekoratif ve minik; öğretimi etkilemez."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Gümrük tescil kuruluşuna on beş günde bildirir;",
+   "mehaz": "Ara�lar�n giri� i�lemlerini yapan g�mr�k idareleri bu durumu 15 g�n i�inde ara� sahiplerinin beyan ettikleri tescil kurulu�una bildirmekle y�k�ml�d�rler.",
+   "aciklama": "Neyin bildirildiği (araç giriş işleminin) ve hangi tescil kuruluşuna (araç sahibinin beyan ettiği) bildirildiği yazılmamış; 'tescil kuruluşuna' tek başına yeterince açık değil. Hüküm doğru."
+  }
+ ]
+}

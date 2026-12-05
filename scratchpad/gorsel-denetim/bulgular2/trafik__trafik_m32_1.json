@@ -1,0 +1,17 @@
+{"gorsel": "trafik/trafik_m32_1", "acildi": true, "baslik": "2918 Karayolları Trafik Kanunu · M.32 — TEKNİK DEĞİŞİKLİĞİN BİLDİRİMİ",
+ "puan": {"dogruluk": 7, "yazim": 9, "ogreticilik": 7, "genel": 7},
+ "ozet": "İki yarılı sahnede mevzuata uygun değişikliğin 30 gün içinde tescile işlenmesi, aykırı değişikliğin ise trafikten men ile sonuçlanması anlatılıyor; para cezaları ve men ayrımı eksik.",
+ "bulgular": [
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "bildirmeyen işletene ceza",
+   "mehaz": "Bu fıkra hükmüne uymayan işletenlere 1.000 Türk lirası idari para cezası uygulanır.",
+   "aciklama": "Bildirmeyene verilen ceza tutarı (1.000 TL) ve aykırı değişiklikte 5.000 TL ile gürültüde sürücüye ek 16.000 TL cezası görselde hiç yok; 'ceza' sözcüğü kırmızı fişte tutarsız, 'aykırı değişiklik' tarafı yalnız MEN öğretiyor."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "işletilmeyen veya aykırı değişik araç trafikten men edilir.",
+   "mehaz": "Üzerinde mevzuata uygun olarak teknik değişiklik yapılan araçlar, değişikliğin mevzuata uygun olarak yapıldığı belgelenip bu durum ilgili tescil kuruluşunda araç tescil belgesine/kayıtlarına işletilinceye kadar trafikten menedilir.",
+   "aciklama": "Uygun değişikliğin tescile işlenmemesi için kanun 1.000 TL ceza verir; men ise işlenene kadar sürer (ve aykırı değişiklikte uygun hale gelene kadar). Çivile cümlesi 'aykırı değişik araç' diye bozuk/kısa kalıyor ve iki ayrı men sebebini karıştırıyor; sahnede uygun değişiklik tarafında men hiç gösterilmiyor."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "uygun değişiklik → 30 GÜN içinde tescile işle",
+   "mehaz": "Araçlar üzerinde mevzuata uygun şekilde yapılan her türlü değişikliğin işleten tarafından otuz gün içinde araç tescil belgesine/kayıtlarına işletilmesi zorunludur.",
+   "aciklama": "Yükümlünün 'işleten' olduğu belirtilmemiş; sahnede işlemi yapan kişi gösteriliyor ama 'işleten' kelimesi yalnız çivile satırında geçiyor."}
+ ]}

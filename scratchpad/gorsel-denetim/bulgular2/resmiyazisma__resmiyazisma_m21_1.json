@@ -1,0 +1,8 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m21_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ • M.21 — PARAF",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Parafın e-belgede üstveride tutulup muhataba gitmemesini, e-imza yerine elektronik onay kaydını, fiziksel belgede mavi kalemle sol kenara atılan el parafını ve yalnız idarede kalan nüshada bulunmasını dört panelde gösterir.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Strateji Uzmanı A.Y.","mehaz":"Paraf bölümünde tarih, unvan, ad ve soyad bilgileri kısaltma kullanılmadan ast-üst ilişkisine uygun olarak belirtilir.","aciklama":"Üstveri ekranında paraf bilgileri baş harflerle (A.Y., M.K., H.T.) gösterilmiş; kural ise paraf bölümünde unvan, ad ve soyadın kısaltmasız yazılmasıdır. Görsel kuralın tersini öğretir."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"e-imza yoksa: elektronik onay","mehaz":"Elektronik ortamda hazırlanan belgelerde paraf, güvenli elektronik imza veya elektronik onay ile atılır.","aciklama":"Kanun 'veya' diyor; görsel elektronik onayı 'e-imza yoksa' koşuluna bağlıyor (yedek yöntem gibi). Alternatif olduğu, zorunlu bir öncelik sırası olmadığı kaybolmuş."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Paraf üstveride muhataba gitmez; e-imza yoksa elektronik onay, fizikselde mavi kalem.","mehaz":"Zorunlu hâllerde veya olağanüstü durumlarda el yazısıyla atılan paraf, kaybolmayacak ve kâğıda işlemesini sağlayacak mavi kalemle atılır.","aciklama":"ÇİVİLE satırında mavi kalemin yalnız zorunlu/olağanüstü hâl için olduğu yazılmamış (alt şeritte var); ayrıca elektronik onayın günlük raporlarda kayda alınması eksik."}
+]}

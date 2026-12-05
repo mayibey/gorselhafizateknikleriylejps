@@ -1,0 +1,567 @@
+[
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_ayirt_m5",
+  "baslik": "Ayırt: m.5",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 5 kavramlarını ayırt eden kart.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m16_1",
+  "baslik": "m.16",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 16 ilk kart, genel çerçeve.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m16_2",
+  "baslik": "m.16",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 5,
+   "ogreticilik": 8,
+   "genel": 6
+  },
+  "ozet": "Şüpheli yakın kavramı.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ŞÜPHELİ YAKİN",
+    "mehaz": "",
+    "aciklama": "Doğrusu YAKIN; OCR da aynı bozukluğu gösteriyor.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m16_3",
+  "baslik": "m.16",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 16 devam kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m16_4",
+  "baslik": "m.16",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Madde 16 özet satırı.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "Özet satırı 'şüphelenilen' kelimesini düşürüyor; hüküm kapsamı genişlemiş okunuyor. Mehaz tam metni bozuk kodlu olduğu için şüpheli.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m16_5",
+  "baslik": "m.16",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Madde 16/6 özeti.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "Özet m.16/6'da çocuğun teslim edildiği izlenimi veriyor; hükümde yalnızca durumun bildirilmesi var.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m3_1",
+  "baslik": "m.3",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 3 tanımlar kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_1",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Soruşturmayı savcının bizzat yapması.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SORUŞTURMAYI SAVCI BİZZAT YAPA",
+    "mehaz": "",
+    "aciklama": "Başlık sağda kesik; 'YAPAR' tamamlanmamış. OCR 'BİZZATYAPI' diye okudu.",
+    "_ocr": 0.8,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_2",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Madde 5 çocuğun dinlenmesi.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "Başlık dinlenme koşulunu ve 'dinlenebilir' ifadesini düşürüyor.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_3",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Madde 5 uzman/bilirkişi.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TIP /",
+    "mehaz": "",
+    "aciklama": "Yazı kesik; ayrıca 🧠 emoji metin yerine kullanılmış. OCR teyitli.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "= BİLİRKİŞİ",
+    "mehaz": "",
+    "aciklama": "Eşitlik işareti kavramları özdeş gösteriyor; doğrulanamadı.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_4",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Madde 5 dosya ve rapor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "DOSYA (KOPYA)",
+    "mehaz": "",
+    "aciklama": "Sosyal inceleme raporu eksik, 'ister/isteyebilir' belirsiz; doğrulanamadı.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_5",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Madde 5 yaş durumu.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "12 yaş eşiği görselde yok.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_6",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Madde 5 ceza durumu.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "çocuğa ceza ✗",
+    "mehaz": "",
+    "aciklama": "Bu ifade mehazda doğrulanamadı.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_m5_7",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 5 son kart.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "yoncocukusul/yoncocukusul_ozet_ozet",
+  "baslik": "Özet",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yönetmelik genel özeti.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "bir defa dinlenir",
+    "mehaz": "",
+    "aciklama": "Genelleme; kolluk eksik.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m10_11",
+  "baslik": "m.10-11",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tedbirlerin uygulanması.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "'Tedbiri eğitimli kolluk uygular' genelleme.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m12_1",
+  "baslik": "m.12",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Madde 12 izleme.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "KONUM TAKİBİ EVET",
+    "mehaz": "",
+    "aciklama": "Mehazda açık hüküm doğrulanamadı.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m13_1",
+  "baslik": "m.13",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 13 kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m17_1",
+  "baslik": "m.17",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Geçici maddi yardım.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "Geçici maddi yardım karar ile ... asgari ücret tutarının otuzda birine kadar günlük ödeme yapılır. (Yönetmelik)",
+    "aciklama": "Kanun m.17 mehazda yok; Yönetmelikte 1/30, %20, 1,5 kat, %50, 6183, bir ay geçiyor. Görseldeki sayılar kanun metniyle doğrulanamadı.",
+    "_ocr": 0.0,
+    "_mehaz": 0.0
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m18_19",
+  "baslik": "m.18-19",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Nafaka ve sağlık sigortası.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "",
+    "aciklama": "Tablet yazısı bozuk görünüyor.",
+    "_ocr": 0.0,
+    "_mehaz": null
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "",
+    "mehaz": "...5510 sayılı ... 60 ıncı maddesinin birinci fıkrasının (c) bendinin (1) numaralı alt bendi... (Yönetmelik)",
+    "aciklama": "Kanun m.18-19 mehazda yok; hüküm doğrulanamadı.",
+    "_ocr": 0.0,
+    "_mehaz": 0.0
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m1_1",
+  "baslik": "m.1",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 1 amaç.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m3_1",
+  "baslik": "m.3",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 3 kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m4_1",
+  "baslik": "m.4",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ayrı konut.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "AYRI KONUT",
+    "mehaz": "",
+    "aciklama": "Evlilik şartı eksik.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m5_1",
+  "baslik": "m.5",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Önleyici tedbirler.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "VELAYET - KAYIM - NAFAKA",
+    "mehaz": "",
+    "aciklama": "Doğrusu KAYYIM.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ASLA YAKLAŞMAMA",
+    "mehaz": "",
+    "aciklama": "'ASLA YAKLAŞMAMA', 'ELEKTRONİK İZLEME' bentleri ve kolluk 'ilk 4' listesi mehaz m.5 ile birebir uyuşmuyor.",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m7_1",
+  "baslik": "m.7",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 7 kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m8_1",
+  "baslik": "m.8",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 8 kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_m9_1",
+  "baslik": "m.9",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Madde 9 kartı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_ozet_ozet",
+  "baslik": "Özet",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kanun genel özeti.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "tek yol: tedbir, itiraz, ihlal",
+    "mehaz": "",
+    "aciklama": "İtiraz adımı zorunluymuş gibi; adım numaraları 1,2,4,5,6 (3 yok).",
+    "_ocr": 1.0,
+    "_mehaz": null
+   }
+  ]
+ },
+ {
+  "gorsel": "ailekoruma/ailekoruma_ozet_tedbirxayirt",
+  "baslik": "Tedbir ayırt",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Tedbir ayırt özeti.",
+  "bulgular": []
+ }
+]

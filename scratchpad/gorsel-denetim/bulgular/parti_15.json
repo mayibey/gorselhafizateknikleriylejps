@@ -1,0 +1,624 @@
+[
+ {
+  "gorsel": "trafik/trafik_ayirt_m3",
+  "baslik": "2918 Karayolları Trafik Kanunu • AYIRT — KARIŞAN KAVRAMLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Hak üstünlük, durma/duraklama/park, trafik zabıtası/genel zabıta ve tespit tutanağı kavramlarını yan yana ayırtetmeye çalışıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Hak öncelik üstünlük görevde, tutanak trafik zabıtasının adli yön genelin.",
+    "aciklama": "ÇİVİLE satırı kesik, telgraf üslubunda; tam cümle değil, öğrenci neyin kime ait olduğunu çözemez. Doğrusu: kaza tespit tutanağını trafik zabıtası, adli işlemi genel zabıta yapar.",
+    "mehaz": "Trafik kazalarına; a) Adli yönden gereği yapılmak üzere mahalli genel zabıtaca, b) ... trafik kaza tespit tutanağı düzenlemek üzere de trafik zabıtasınca el konulur. (m.83)"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TESPİT TUTANAĞI / ADLİ YÖN",
+    "aciklama": "Sahnede çok sayıda kavram küçük etiketlerle üst üste; hangi etiketin hangi kavrama ait olduğu zor seçiliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m107_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.107 - ÇALINAN/GASBEDİLEN ARAÇTA SORUMLULUK",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Aracı çalan veya gasbedenin işleten gibi sorumlu olduğunu, bilen sürücünün müteselsil sorumluluğunu ve işletenin kusursuzluğu ispatla kurtulmasını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÇALAN / GASBEDEN İŞLETEN GİBİ",
+    "aciklama": "Aynı etiketler görselde birkaç kez tekrar ediyor; sahne gereksiz kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m109_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.109 - ZAMANAŞIMI",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Maddi tazminatta 2 yıl/10 yıl, ceza zamanaşımı uzunsa o süre ve rücuda 2 yıl kuralını dört adımda gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Maddi zarar tazmini öğrenmeden iki yıl, her halde kazadan on yıl;",
+    "aciklama": "Zamanaşımının tazminat yükümlüsüne karşı kesilince sigortacıya karşı da kesilmiş sayılması anlatılmıyor; küçük eksik.",
+    "mehaz": "Zamanaşımı, tazminat yükümlüsüne karşı kesilirse, sigortacıya karşı da kesilmiş olur."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m112_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.112 - AYIRT - BELGE GERİ ALMA/İPTAL YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Belge geri alma ve iptalde kural sulh ceza mahkemesi, istisna m.6 görevlileri (m.51 ihlali ve 100 ceza puanı) diye gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "13 km/h",
+    "aciklama": "Hız aşımı sahnesinde rakam etiketi bozuk/anlamsız okunuyor (OCR de aynı); asıl hükmü etkilemiyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "hız aşımı ve yüz ceza puanı hallerinde altıncı madde görevlileri yetkilidir.",
+    "aciklama": "Madde m.51'in ihlalini söylüyor; görsel bunu 'hız aşımı' diye daraltıyor. Hükümle uyumlu ama m.118 ikinci/üçüncü fıkra bağı kısaltılmış.",
+    "mehaz": "Bu Kanunun 51 inci maddesinin ihlali ve 118 inci maddesinin ikinci ve üçüncü fıkralarında yazılı “100 ceza puanını doldurmak” eylemi nedeniyle sürücü belgelerinin geri alınmasına yine bu Kanunun 6 ncı maddesinde sayılan görevliler yetkilidir."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m114_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.114 — SUÇ VE CEZA TUTANAKLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tutanağı düzenleyen kurumları, her suça ayrı ceza ve tanıtım numarası kuralını, yargı tutanağının 7 iş gününde mahkemeye gitmesini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "NHLAü",
+    "aciklama": "Tutanak formundaki küçük etiketlerin bir kısmı bozuk/okunmuyor (OCR: 'NHLAü', 'cağsı', 'Tül AN AK NO'). Form arka plan süsü olduğundan düşük ağırlık."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m115_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • 15 - PARA CEZALARININ ÖDENME SÜRESİ",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Cezanın tebliğden itibaren bir ay içinde ödenmesini, gecikmede aylık %5 faizi, en çok 2 katı ve 6183 sayılı Kanunla tahsili anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2918 Karayolları Trafik Kanunu • 15 - PARA CEZALARININ ÖDENME SÜRESİ",
+    "aciklama": "Başlıkta madde numarası 'M.115' yerine '15' okunuyor (OCR de aynı); 'M.1' kaybolmuş olabilir. Diğer kartlarda 'M.xxx' biçimi var."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "altmış yüz seksen üç sayılı Kanunla tahsil edilir",
+    "aciklama": "Kanun numarası yazıyla ('altmış yüz seksen üç') yazılmış; okunması ve akılda kalması zor, '6183 sayılı' daha anlaşılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m118_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.118 * - CEZA PUANI / BELGE GERİ ALMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Bir yılda 100 puanda belge geri alma kademelerini ve ölümlü kazada asli kusurda 1 yıl geri almayı gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Bir yılda 100 puan iki ay dört ay süresiz iptal, ölümlü kazaya asli kusur bir yıl.",
+    "aciklama": "ÇİVİLE satırı noktalama ve bağlaç yok, telgraf gibi; hangi seferde hangi sürenin geldiği (ilk 2 ay, ikinci 4 ay, üçüncü süresiz) belli değil.",
+    "mehaz": "Aynı yıl içinde ikinci defa 100 puanı dolduran sürücülerin sürücü belgeleri 4 ay süre ile geri alınarak psiko-teknik değerlendirmeye ... tabi tutulurlar."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "100 SÜRÜCÜ BELGESİ",
+    "aciklama": "İlk geri almada eğitime tabi tutulma ve dört aylıkta psiko-teknik/psikiyatri muayenesi görselde yok.",
+    "mehaz": "(2 ay) geri alınır ve eğitime tabi tutulurlar. ... 4 ay süre ile geri alınarak psiko-teknik değerlendirmeye ve psikiyatri uzmanının muayenesine tabi tutulurlar."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.118 * - CEZA PUANI",
+    "aciklama": "Başlıkta anlamsız yıldız işareti var."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m126_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.126 —",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Olağanüstü hal ve savaşta karayolu kullanımının Genelkurmay görüşüyle yönetmelikte, barışta manevra ve tatbikatta Genelkurmay isteğiyle özel uygulamayla düzenlendiğini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TEK YÖN",
+    "aciklama": "Sahnede alakasız 'TEK YÖN' levhası var; maddeyle ilgisi yok, dikkat dağıtıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m12_1",
+  "baslik": "2918 Karayolları Trafik Kanunu M.12 - İL VE İLÇE TRAFİK KOMİSYONLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 8
+  },
+  "ozet": "Komisyona ilde valinin, ilçede kaymakamın başkanlık ettiğini ve il kararlarının vali onayıyla yürürlüğe girdiğini söylüyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "yürürlük: VALİ onayı",
+    "aciklama": "İlçe komisyonu kararlarının önce İl Trafik Komisyonunca incelenmesi gerektiği eksik; görsel çok sade.",
+    "mehaz": "İlçe Trafik Komisyonu kararları, İl Trafik Komisyonunca incelenip vali tarafından onaylandıktan sonra yürürlüğe girer."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m12_2",
+  "baslik": "2918 Karayolları Trafik Kanunu M.12 — İL/İLÇE TRAFİK KOMİSYONU ÜYELERİ VE GÖREVLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Komisyonun altı sabit üyesini, en çok üç üniversite/vakıf/dernek temsilcisini ve görevlerini (tedbir, güzergâh, otopark) gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GÜZERGAH YOLCU/YÜK TAŞITI",
+    "aciklama": "Üye ve görev etiketleri aynı sahnede iç içe; hangisi üye hangisi görev karışabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m20_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.20 - ARAÇ TESCİL SÜRELERİ / NOTER.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yeni araç 3 ay, hurda 1 ay, elektronik ilk tescil 3 iş günü ve noterde yapılmayan satışın geçersizliğini gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "söz LZşMESi",
+    "aciklama": "Sözleşme etiketi bozuk okunuyor (OCR: 'söz LZşMESi')."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m20_2",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.20 — GÜMRÜK BİLDİRİMİ VE TESCİL BELGESİ GEÇERLİLİĞİ",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Gümrüğün 15 günde tescil kuruluşuna bildirimini ve tescil belgesinin satış-devir, hurda veya nitelik değişimine kadar geçerli olduğunu anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "X 75 GÜN",
+    "aciklama": "Gümrük süresi sahne etiketinde '75 GÜN' gibi okunuyor (OCR); asıl süre 15 gün. Kesin olarak görselde yanlış olduğu doğrulanamadı.",
+    "mehaz": "Araçların giriş işlemlerini yapan gümrük idareleri bu durumu 15 gün içinde araç sahiplerinin beyan ettikleri tescil kuruluşuna bildirmekle yükümlüdürler."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m20_3",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.20 - TESCİLDE CEZA VE MİRASÇI SÜRESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Süresinde tescil almayan alıcının ve kuralı ihlal eden noterin cezalandırılmasını, mirasçının 90 günde tescil yaptırmasını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Süresinde tescil almayan alıcı ve kuralı ihlal eden noter cezalı;",
+    "aciklama": "Alıcının süresi (1 ay) ve mirasçı ihlalinde cezanın sürücüye verildiği belirtilmiyor.",
+    "mehaz": "Bu araçların süresi sonunda mirasçılar adına tescil edilmeden karayoluna çıkarıldığının tespiti halinde sürücüye 3.000 Türk lirası idari para cezası verilir"
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m20_4",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.20 - SATIŞ-DEVİRDE BORÇ ŞARTI VE NOTER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 8
+  },
+  "ozet": "Satış-devir için vergi ve trafik ceza borcu olmaması, yalnız noterce yapılması, 3 iş günü bildirim ve 1 aylık geçici belgeyi gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BORÇ YOK + HACİZ/TEDBİR YOK",
+    "aciklama": "Sahne çok kalabalık: borç kontrolü, bildirim, geçici belge ve vergi dairesi aynı çizimde, küçük yazılarla; öğrenmesi yorucu."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m22_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.22 - BELGE VE PLAKA VERMEYE YETKİLİ KURULUŞLAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Askeri araçların TSK, iş makinelerinin oda/kuruluş, motorsuz taşıtların belediye, Jandarma-Sahil Güvenlik ve diğerlerinin EGM tarafından tescili anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ZAğjîÂ",
+    "aciklama": "Plaka/levha üzerinde bozuk karakterler (OCR); arka plan süsü, düşük ağırlık."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m23_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.23 - BELGE VE PLAKANIN ARAÇTA BULUNDURULMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Belge ve plakanın uygun bulundurulmasını, yanlış/eksik ve çarpıtılmış plaka cezalarını, plakasız kullanımda belge geri alma ve sahte plakada TCK 204'ü gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Belge ve plaka araçta uygun durur; plakasız kullanmak belgeyi otuz gün geri aldırır, sahte plaka TCK iki yüz dörde girer.",
+    "aciklama": "Plakasız kullanımda 30 gün men de geliyor, çarpıtılmışta idari para cezası var; ÇİVİLE yalnız belge geri almayı söylüyor.",
+    "mehaz": "plakasız: 46.000 TL + 30 gün sürücü belgesi geri alma + 30 gün trafikten men (m.23)"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "(9 HAKASIZ",
+    "aciklama": "Çok sayıda küçük, tekrar eden ve bozuk okunan etiket; metin yığılmış (OCR: 'HAKASIZ', 'GERİALMA')."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m31_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.31- TAKOGRAF / TAKSİMETRE / HIZ SINIRLAYICI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "3.500 kg üstü yük, 17'den fazla koltuklu yolcu taşıtında takograf, taksilerde taksimetre ve belirli araçlarda hız sınırlayıcı zorunluluğunu gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HIZ SINIRI 90 km/h",
+    "aciklama": "Hız sınırlayıcı sahnesinde 90 km/h rakamı mehazda yok (hız sınırlayıcı değeri yönetmelikte); 'mehazda yok'.",
+    "mehaz": "d) Özellikleri, model yılları ve cinsleri yönetmelikte belirtilen araçlarda hız sınırlayıcı,"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Üç bin beş yüz kilo üstü yük ve on yedi üstü koltuk taşıtta",
+    "aciklama": "'Azami yüklü ağırlığı' ve 'yolcu taşımacılığı' nitelemesi yok; 17 koltuk sürücü dahil sayılıyor, belirtilmemiş.",
+    "mehaz": "azami yüklü ağırlığı 3.500 kilogramdan fazla olan motorlu taşıtlar ile ... sürücüsü dahil oturma yeri on yediden fazla olan motorlu taşıtlarda takograf"
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m32_1",
+  "baslik": "2918 Karayolları Trafik Kanunu M 32 — TEKNİK DEĞİŞİKLİĞİN BİLDİRİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Uygun teknik değişikliğin 30 gün içinde tescile işletilmesini, işletilmezse ceza ve aykırı değişiklikte trafikten men edilmesini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "M 32 —",
+    "aciklama": "Başlık kısmında 'M.32' yerine 'M 32' (nokta yok), başlık şeridi ve ÇİVİLE satırı sol alt köşede yamalı duruyor; sade ama tutarsız."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "işletilmeyen veya aykırı değişik araç trafikten men edilir.",
+    "aciklama": "Görsel, işletilmemeyi 'işletene ceza' diyor; ÇİVİLE ise 'men' diyor; tutarsız. Mehazda süresinde işletmeyene 1.000 TL idari para cezası, aykırı değişikliğe men.",
+    "mehaz": "uygun değişikliği 30 gün içinde işletmemek 1.000 TL; aykırı değişiklik 5.000 TL ve men (m.32)"
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m34_1",
+  "baslik": "2918 Karayolları Trafik Kanunu M 34 — ARAÇ MUAYENESİ SÜREYE CEZA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Muayenesiz araca ceza ve süre, emniyetsiz raporlu araca men ve istasyona sevk olmak üzere iki kapıda gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "SÛRFşi 6FÇM/ş",
+    "aciklama": "Muayene sahnesinde bozuk, anlamsız harf dizileri (OCR: 'SÛRFşi', '6FÇM/ş'); büyük olasılıkla süre/çıkış belgesi yazısı bozulmuş."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "muayenesiz araç cezalı",
+    "aciklama": "Ceza tutarı ve verilen sürenin ne kadar olduğu görselde yok.",
+    "mehaz": "araç sahibine 488 Türk lirası idari para cezası verilir ... Bu araçlar trafikten men edilir ve en yakın muayene istasyonuna gönderilirler."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m36_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M 36 — SÜRÜCÜ BELGESİ ALMA ZORUNLULUĞU",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Belgesiz sürenin de belgesiz sürücüye aracı verenin de ayrı ayrı cezalandırıldığını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Belgesiz sürmek de belgesize aracı vermek de ayrı ayrı cezalandırılır.",
+    "aciklama": "Belge türü/sınıfı, geçici geri alma halinde sürmenin cezası ve ceza tutarı yok; madde özü çok kısa verilmiş."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "anahtarı veren",
+    "aciklama": "Çok az yazı, küçük etiketler; sahne sade ama bilgi yoğunluğu düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m37_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • MM — BELGE ZORUNLU OLMAYANLARIN YAŞI",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bisiklet 11, motorsuz taşıt ve hayvan sürücüsü 13, elektrikli bisiklet/skuter 15 yaş şartını gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2918 Karayolları Trafik Kanunu • MM —",
+    "aciklama": "Başlıkta madde numarası 'M.37' yerine 'MM' okunuyor (OCR de aynı); büyük olasılıkla bozuk numara."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Bisiklet on bir motorsuz on üç elektrikli on beş, belge yok yaş şart.",
+    "aciklama": "Bedensel ve ruhsal sağlık şartı belirtilmiyor.",
+    "mehaz": "bedensel ve ruhsal bakımdan sağlıklı bulunmaları zorunludur."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m3_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU - AYIRT - GEÇİŞ HAKKI * GEÇİŞ ÜSTÜNLÜĞÜ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Geçiş hakkı (sırada öncelik) ile geçiş üstünlüğünü (görevde yasaklara bağlı olmama) ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GEÇİŞ ijşTüNLüĞij",
+    "aciklama": "Başlık/etiket OCR'da bozuk okunuyor; görselde harfler bozulmuş olabilir."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Hak sırada öncelik, üstünlük görevde yasakların üstüne çıkmaktır.",
+    "aciklama": "Geçiş üstünlüğünün sınırı (can ve mal güvenliğini tehlikeye sokmamak şartı) eksik; 'yasakların üstüne çıkmak' sınırsız izlenim verir.",
+    "mehaz": "Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m3_2",
+  "baslik": "2918 Karayolları Trafik Kanunu - / / PARK ETME.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 5,
+   "genel": 7
+  },
+  "ozet": "Durma, duraklama ve park etme kavramlarını ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "2918 Karayolları Trafik Kanunu - / / PARK ETME.",
+    "aciklama": "Başlık şeridi bozuk: 'DURMA / DURAKLAMA / PARK ETME' yerine '/ /' işaretleri ve eksik başlık okunuyor (OCR de aynı)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Zorunluluk durma, kısa süre duraklama, geri kalanı park etmedir.",
+    "aciklama": "Tanımlar çok kısa ve 'geri kalanı' belirsiz; yolcu indirme-bindirme, bırakma ve süre sınırı gibi ayırt edici unsurlar yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m3_3",
+  "baslik": "2918 Karayolları Trafik Kanunu • M13 — Ayırt — KARIŞAN TEKNİK TANIMLAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Banket, ada, ayırıcı, römork türleri, gabari ve dingil ağırlığı gibi teknik tanımları ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "M13 —",
+    "aciklama": "Başlıkta 'M.3' yerine 'M13' okunuyor (OCR de aynı)."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "55nn UUkg,",
+    "aciklama": "Dingil sahnesinde anlamsız harf/rakam dizileri (OCR: '55nn', 'UUkg,'); okunamayan etiket."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "hafif römork 750 kg, gabari ölçü, dingil dingile binen ağırlık.",
+    "aciklama": "Hafif römork 750 kg doğru ('azami yüklü ağırlığı 750 Kg'ı geçmeyen'), ama 'azami yüklü' kaydı yok; gabari 2,55 m/16,50 m gibi ölçüler mehazda aranmadı, doğrulanamadı.",
+    "mehaz": "Hafif römork: Azami yüklü ağırlığı 750 Kg'ı geçmeyen römork veya yarı römorkdur."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m46_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.46 — TRAFİK SAĞDAN AKAR / ŞERİT",
+  "puan": {
+   "dogruluk": 10,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 8
+  },
+  "ozet": "Trafiğin sağdan aktığını ve en soldaki şeridi sürekli işgal etmenin yasak olduğunu gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Trafik sağdan akar, en soldaki şeridi sürekli işgal etmek yasaktır.",
+    "aciklama": "2026 değişikliğiyle gelen (e) bendi (motosiklet, otomobil vb. dışındaki araçların şerit kısıtı) ve şerit değiştirme kuralları yok.",
+    "mehaz": "Motosiklet, otomobil, kamyonet, panelvan, minibüs ve otobüs dışındaki araçları kullanırken aynı yönde; 1) İki şeridi bulunan yollarda geçme ve dönme dışında soldaki şeridi kullanmamak,"
+   }
+  ]
+ }
+]

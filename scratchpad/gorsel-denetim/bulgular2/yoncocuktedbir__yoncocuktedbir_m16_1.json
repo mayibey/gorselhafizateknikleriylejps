@@ -1,0 +1,9 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_m16_1","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.16 — SAĞLIK TEDBİRİ / RIZA İSTİSNASI",
+"puan":{"dogruluk":8,"yazim":8,"ogreticilik":8,"genel":8},
+"ozet":"Çocuk 'SAĞLIK KAPISI'ndan giriyor; resmî sağlık kurulu raporu panosu, 'RIZA ARANMAZ' damgası ve Sağlık Bakanlığı rozeti ile akıl hastalığında önce sağlık tedbiri, bağımlılıkta rıza aranmaması anlatılıyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"kural: sağlık kurulu raporu","mehaz":"Ancak, çocuğun akıl hastalığı veya madde bağımlılığının açıkça belli olduğu hallerde; kendisi veya anası, babası, vasisi, bakım ve gözetiminden sorumlu kimsenin tedavi talep etmesi üzerine veya re'sen rapor alınmadan da sağlık tedbirine karar verilebilir.","aciklama":"Rapor kuralı doğru ama 'açıkça belli ise rapor alınmadan da karar verilebilir' istisnası yok; başlıktaki 'istisna' kelimesi yalnız rıza için kullanılmış. Sınavda sık sorulan ince noktanın eksikliği."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"RIZA ARANMAZ (bağımlılık)","mehaz":"Alkol ya da uyuşturucu veya uyarıcı madde bağımlısı olan çocukların, koruyucu ve destekleyici sağlık tedbiri olarak, ... tedavi altına alınmasına yönelik olarak verilen kararların yerine getirilmesinde tedavi için çocuğun rızası aranmaz.","aciklama":"Doğru ama sağlık tedbirinin tamamı için rıza aranmıyormuş gibi okunabilir; kanun yalnız alkol/uyuşturucu/uyarıcı bağımlılığı tedavisini söyler. Büyük 'RIZA ARANMAZ' damgası koşulsuz görünüyor."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"SAĞLIK TEDBİRİ / RIZA İSTİSNASI","mehaz":"","aciklama":"Başlık şeridinde 'İSTİSNASI' kelimesinde 'T' ve 'İ' harfleri arasında renk/aralık kayması var (harf bozuk görünüyor); anlam okunuyor. Metinde bozulmuş bir harf mi yoksa sadece dizgi artefaktı mı net değil."}
+]}

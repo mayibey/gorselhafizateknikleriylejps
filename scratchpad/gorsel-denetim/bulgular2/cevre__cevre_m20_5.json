@@ -1,0 +1,7 @@
+{"gorsel":"cevre/cevre_m20_5","acildi":true,"baslik":"2872 ÇEVRE KANUNU · M.20 — ÖÇK ×2, KURUM ×3, CUMHURBAŞKANI ×10",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Ceza makbuzu üzerinde ÖÇK bölgesi ×2, kurum/işletme ×3 (yalnız sayılı bentler) ve kilitli artırma koluyla ×10'u yalnız Cumhurbaşkanının çevirebildiğini gösteriyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"ÖÇK iki kat kurum üç kat, on kata artırma yalnız Cumhurbaşkanında.","mehaz":"Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir.","aciklama":"Kanun 'on katına kadar artırma' yetkisi verir; görseldeki '×10' ve 'on kata artırma' ifadesi artırmanın her zaman on kat olacağı izlenimini verir. 'On katına kadar' (üst sınır) vurgulanmalı."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"kurum/işletme ×3","mehaz":"Bu maddenin (ı) bendinin (1), (2), (3) ve (4) numaralı alt bentleri ile (k), (l), (r), (s), (t), (u), (v) ve (y) bentlerinde öngörülen idarî para cezaları kurum, kuruluş ve işletmelere üç katı olarak verilir.","aciklama":"'Sayılı bentler' uyarısı var ama hangi bentler olduğu belirtilmiyor; 'kurum, kuruluş' ibaresi 'kurum/işletme'ye kısalmış. Hüküm genel olarak doğru."}
+]}

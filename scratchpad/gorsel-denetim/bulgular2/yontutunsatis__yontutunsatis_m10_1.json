@@ -1,0 +1,8 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m10_1","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.10 — ALKOLÜN YASAK MEKÂNLARI",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Sokak boyunca sıralanan altı tabelalı kapı (yurt, sağlık, stadyum/kapalı salon, eğitim, kahvehane grubu, akaryakıt) kırmızı YASAK damgalı, solda belgesiz işyerinde açık alkol yasağı; m.10 (1) ve (3) doğru veriliyor.",
+"bulgular":[
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"YA","mehaz":"","aciklama":"Eğitim kurumu sütununun alt zemin etiketinde 'YASAK' yazısı kesilmiş, yalnız 'YA' okunuyor; diğer sütunlarda tam."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"STADYUM KAPALI SALON","mehaz":"Spor müsabakası yapılan stadyum ve kapalı spor salonlarında.","aciklama":"Yasak yalnız spor müsabakası yapılan stadyum/kapalı salon için; görselde 'müsabaka' şartı yok. Yurt/sağlık/eğitimde 'münhasıran bu hizmet yapıları, eklenti, bahçe ve yerleşke' ayrıntısı da yok; sadeleştirme düzeyinde."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"KAHVEHANE/PASTANE/ BEZİK-BRİÇ/AKARYAKIT","mehaz":"Kahvehane, kıraathane, pastane, bezik ve briç salonları ile akaryakıt istasyonlarında.","aciklama":"Alt kutuda kıraathane düşmüş, ikonlar (bilgisayar, koli, zarf) maddeyle ilgisiz; üst tabelada kıraathane var. Alt şerit karışık."}
+]}

@@ -1,0 +1,7 @@
+{"gorsel":"resmiyazisma/resmiyazisma_m8_1","acildi":true,"baslik":"RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.8-9 — YAZI ALANI 1,5 CM + LOGO",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Ev biçimli kâğıt sahnesiyle yazı alanı kenar boşluğu 1,5 cm, logo varsa üst 0,5 cm, üst idare solda-alt idare sağda ve en fazla iki logo kuralını anlatıyor; birinci panelde alt kenara da 1,5 cm ölçüsü konmuş.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"1,5 cm","mehaz":"Belgenin yazı alanı sayfanın üst, sol ve sağ kenarından 1,5 cm boşluk bırakılarak düzenlenir.","aciklama":"1. panelde sayfanın alt kenarında da 1,5 cm ölçü oku var; kanun yalnız üst, sol ve sağ kenarı sayıyor, alt kenar yok. Yanlış öğretebilir. Aynı yerde alt etiket 'kenar 1,5 cm' ve çivi 'Kenar boşluğu 1,5 cm' hangi kenarlar olduğunu belirtmiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Kenar boşluğu 1,5 cm, logo varsa üst 0,5 cm; en fazla iki logo.","mehaz":"Belge üzerinde iki ayrı logo kullanıldığında ise “Başlık” alanını ortalayacak şekilde hiyerarşi yönünden üst olan idareye ait logo solda, alt olan idareye ait logo sağda kullanılır.","aciklama":"Çivi satırında üst idare solda, alt idare sağda bilgisi yok (3. panelde var); kenarların hangileri olduğu da yok."}
+]}

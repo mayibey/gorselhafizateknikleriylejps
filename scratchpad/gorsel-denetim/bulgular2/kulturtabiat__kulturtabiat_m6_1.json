@@ -1,0 +1,18 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m6_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.6 — KORUNMASI GEREKLİ TAŞINMAZ VARLIKLAR",
+ "puan": {"dogruluk": 6, "yazim": 10, "ogreticilik": 7, "genel": 7},
+ "ozet": "Üç binayı (19. yy, 'ÖZEL' mühürlü, Atatürk evi) koruma şemsiyesi altında, sit sınırı ve 'kurul gerek görmezse sayılmaz' kutusuyla m.6 sayımını gösteriyor.",
+ "bulgular": [
+  {"tur": "uydurma", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "ATATÜRK EVİ • 1930 •",
+   "mehaz": "Mustafa Kemal ATATÜRK tarafından kullanılmış evler.",
+   "aciklama": "Kanunda 1930 gibi bir yıl yok; yıl damgası uydurma. Tescilsiz korunma Atatürk'ün kullandığı evler için zamandan bağımsızdır; yıl, 'belirlenen tarihten sonra' kuralıyla (b bendi) karıştırılabilir."},
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "şüpheli",
+   "alinti": "19. yüzyıl sonuna kadarki taşınmazlar, sit içi varlıklar ve Atatürk evleri tescil aranmadan korunur.",
+   "mehaz": "Milli tarihimizdeki önemleri sebebiyle zaman kavramı ve tescil söz konusu olmaksızın Milli Mücadele ve Türkiye Cumhuriyetinin kuruluşunda büyük tarihi olaylara sahne olmuş binalar ... ile Mustafa Kemal ATATÜRK tarafından kullanılmış evler.",
+   "aciklama": "'Zaman kavramı ve tescil söz konusu olmaksızın' ifadesi yalnız d bendi (Milli Mücadele binaları, Atatürk evleri) için geçiyor. Çivi bunu 19. yy ve sit içi için de söylüyor; mehazda öyle bir ifade yok. Ayrıca 'Koruma Kurulu gerek görmezse sayılmaz' istisnası çivide yok."},
+  {"tur": "eksik_unsur", "agirlik": "dusuk", "kesinlik": "kesin",
+   "alinti": "Atatürk evi: tescil aranmaz",
+   "mehaz": "Milli Mücadele ve Türkiye Cumhuriyetinin kuruluşunda büyük tarihi olaylara sahne olmuş binalar ve tesbit edilecek alanlar",
+   "aciklama": "d bendinin ilk yarısı olan Milli Mücadele/Cumhuriyetin kuruluşuna sahne olmuş binalar ve alanlar görselde hiç yok; yalnız Atatürk evi anlatılıyor."}
+ ]}

@@ -1,0 +1,30 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_m11_1",
+ "acildi": true,
+ "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.11-12 — SAYI (E/Z/O) + TARİH",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 10,
+  "ogreticilik": 8,
+  "genel": 9
+ },
+ "ozet": "Sayının E/Z/O önekiyle başlayıp DETSİS no, dosya kodu ve kayıt no ile kısa çizgiyle devam ettiğini, tarihin sayı satırında en sağda 2+2+4 hane yazıldığını örnek bantla (E-67915368-903.07.02-4752) gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Sayı önekle başlar: elektronik E, zorunlu Z, olağanüstü O — sonra DETSİS.",
+   "mehaz": "“Sayı:” sırasıyla; ... “E”, zorunlu hâller için “Z” veya olağanüstü durumlar için “O” ibarelerinden uygun olanı, DETSİS’te belirtilen Türkiye Cumhuriyeti Devlet Teşkilatı Numarası, standart dosya planı kodu ile kayıt numarasından oluşur ve bunların arasına kısa çizgi işareti (-) konulur",
+   "aciklama": "Çivile satırı yalnız önek ve DETSİS'te kalıyor; standart dosya planı kodu, kayıt numarası ve tarihin en sağda yazılması (gün-ay-yıl, 2+2+4 hane) çiviye girmemiş, ancak görselin içinde var. Eksik değil ama özet yarım."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "örnek bant: E-67915368-903.07.02-4752",
+   "mehaz": "Zorunlu hâllerde hazırlanan belgenin kayıt numarası, el yazısıyla imzalandıktan sonra EBYS veya kurumsal belge kayıt sistemi üzerinden alınır",
+   "aciklama": "Z ve O için kayıt numarasının nasıl/ne zaman alındığı (Z: imzadan sonra; O: yetkili birim kurumsal sistemden) görselde anlatılmıyor; yalnız E örneği var. Önek harfleri doğru."
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+[
+ {
+  "gorsel": "kacakcilik/kacakcilik_ayirt_m10",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.9-16 — Ayırt — ELKOYMA / ALIKOYMA / MÜSADERE / TASFİYE.",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Dört kavramı (elkoyma, alıkoyma, müsadere, tasfiye) dört sahnede kısa tanımla ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ELKOYMA = eşyayı tutar / ALIKOYMA = taşıtı bekletir",
+    "aciklama": "Elkoyma taşıtı da kapsar; alıkoyma ise elkonulan taşıt için yalnız belirli hâllerde (13/1-a bendi, sicilsiz, tekrar kullanım) uygulanır. 'Elkoyma eşya, alıkoyma taşıt' ayrımı yanlış öğretir.",
+    "mehaz": "Bu Kanunda tanımlanan suçların işlenmesinde kullanılan taşıtlara, Ceza Muhakemesi Kanununun 128 inci maddesinin dördüncü fıkrası hükmüne göre elkonulur. / 13 üncü maddenin birinci fıkrasının (a) bendi kapsamına girmesi, Türkiye’de sicile kayıtlı olmaması ya da soruşturma ve "
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TASFİYE = eritir",
+    "aciklama": "Tasfiye satış, bedelsiz tahsis veya imha ile yapılır; 'eritir' metaforu yanıltıcıdır, hükmü öğretmez.",
+    "mehaz": "Satılarak tasfiye edilen eşya veya taşıtların satış bedeli emanet hesabına alınır."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "30 GÜN TEMİNAT",
+    "aciklama": "Ayırt kartında '30 gün teminat' bağlamsız duruyor; yalnız alıkoyma ile ilgili olduğu anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_ayirt_m16",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.5-17 — AYIRT — KİM KARAR VERİR / KİME TESLİM.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Karar, teslim ve ihtar için kimin yetkili olduğunu üç sütunlu panoda ayırt ettirir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Tasfiyeyi hâkim veya mahkeme, davayı asliye ya da ağır ceza belirler.",
+    "aciklama": "Başlık 'kime teslim'i de vaat ediyor ama ÇİVİLE satırı yalnız tasfiye ve davayı kapsıyor; teslim (gümrük idaresi, il özel idaresi/YİKOB) ve pişmanlık ihtarı (savcı/hâkim) özet satırında yok.",
+    "mehaz": "Aksi takdirde, tasfiye idaresi tarafından soruşturma ve kovuşturma sonucu beklenmeksizin derhal tasfiye olunur."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "tasfiye → hâkim / mahkeme",
+    "aciklama": "Alt şeritteki özet çipleri çok küçük; telefonda zor okunur."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m10_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.10 — TAŞITA ELKOYMA & 30 GÜN TEMİNAT",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Alıkonan taşıt için 30 gün teminat, alıkonmayan için 90 gün süresi ve olmazsa tasfiye akışını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Alıkonan taşıtta 30 gün teminat, alıkonmayanda 90 gün teslim yoksa tasfiye.",
+    "aciklama": "90 gün, taşıtın SAHİBİ tarafından teslim ALINMASI içindir (gümrük tebligatından itibaren); görseldeki 'ALIKONMAYAN TAŞIT → 90 GÜN TESLİM' ifadesi teslim edenin kim olduğunu belirsiz bırakır ve teminat teslimi gibi okunur.",
+    "mehaz": "gümrük idaresince yapılacak tebligattan itibaren doksan gün içinde muhafaza ve diğer masraflar karşılanmak suretiyle sahibi tarafından teslim alınmaması halinde, tasfiye idaresi tarafından ... derhal tasfiye olunur."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ALIKONMUŞ",
+    "aciklama": "Alıkoymanın şartları (13/1-a gizli tertibat, Türkiye'de sicilsiz olma, soruşturma sırasında tekrar kullanım) hiçbir yerde yok; her taşıt alıkonuyor izlenimi doğar.",
+    "mehaz": "13 üncü maddenin birinci fıkrasının (a) bendi kapsamına girmesi, Türkiye’de sicile kayıtlı olmaması ya da soruşturma ve kovuşturma devam ederken, kaçakçılık suçunun işlenmesinde tekrar kullanılması halinde, elkonulan taşıt, elkoyma kararı veren mercilerce alıkonulur."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m11_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.11/8 — KAÇAK AKARYAKIT KİME TESLİM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kaçak akaryakıtın il özel idaresine, yoksa YİKOB'a tutanakla teslimini iki kapı metaforuyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "YOKSA → YİKOB",
+    "aciklama": "YİKOB kısaltması açılmıyor (yatırım izleme ve koordinasyon başkanlığı); sınavda açık adı çıkabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m11_2",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.11 — ELKONULAN EŞYA NEREYE GİDER",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 7
+  },
+  "ozet": "Elkonulan eşya, deniz taşıtı, kapasiteyi aşan eşya ve bandrolsüz mal için gidilecek yerleri bant akışıyla gösterir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "aşan eşya → KAYMAKAM / VALİ",
+    "aciklama": "Kapasiteyi aşan veya özel tesis gerektiren eşya önce doğrudan ilgili idarelere, bu mümkün değilse kaymakam/valinin UYGUN GÖRECEĞİ YERLERE konur; eşya kaymakam/valiye teslim edilmez. Ara basamak da eksik.",
+    "mehaz": "Muhafazası özel tesis ve tertibatı gerektiren veya gümrük idaresinin depolama kapasitesini aşan eşya, özelliklerine göre doğrudan ilgili idarelere, bunun mümkün olmaması halinde ... kaymakam, illerde valinin uygun göreceği yerlere konulur."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "deniz taşıtı → LİMAN İŞLETME MÜD.",
+    "aciklama": "Deniz taşıtı limana yalnız alıkonulup teminatla teslim alınmazsa gider; şart görselde yok.",
+    "mehaz": "teminatla teslim alınmaması halinde, ... gümrük idaresince belirlenen liman işletme müdürlüğüne teslim edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m13_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.13 — MÜSADERE: ARACIN ÜÇ KOŞULU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Taşıtın müsaderesi için gizli bölme, yük ağırlıklı kaçak veya yasaklı madde koşullarından birini kapı-anahtar metaforuyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "BİRİ YETER → MÜSADERE",
+    "aciklama": "Kanun koşullardan birinin gerçekleşmesini müsadere EDİLEBİLMESİ için GEREK şart sayar ve aracın 'bilerek kullanılmış' olmasını arar; 'biri yeter → müsadere' kendiliğinden müsadere gibi okunur, 'bilerek' unsuru eksik.",
+    "mehaz": "kaçak eşya taşımasında bilerek kullanılan veya kullanılmaya teşebbüs edilen her türlü taşıma aracının müsadere edilebilmesi için aşağıdaki koşullardan birinin gerçekleşmesi gerekir"
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "YÜKÜN AĞIRLIĞI KAÇAK",
+    "aciklama": "Aynı koşul kapıda 'YÜKÜN AĞIRLIĞI KAÇAK', altta 'b: YÜK AĞIRLIKLI KAÇAK' diye iki farklı ifadeyle yazılmış; tutarsız."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m16_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.16 — TASFİYE: SÜRE VE KARAR MERCİİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Tasfiye süresini (6 ay, bozulacaksa 1 ay) ve karar merciini (soruşturmada hâkim, kovuşturmada mahkeme) iki kum saatiyle anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "HÂKİM",
+    "aciklama": "Kesikli çizgiler HÂKİM'i 6 AY kum saatine, MAHKEME'yi 1 AY kum saatine bağlıyor; oysa hâkim/mahkeme ayrımı aşamaya (soruşturma/kovuşturma) bağlıdır, süreyle ilgisi yoktur. Yanlış eşleşme öğretir.",
+    "mehaz": "soruşturma aşamasında hâkim, kovuşturma aşamasında mahkeme tarafından tasfiye kararı verilir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "1 AY",
+    "aciklama": "Kırmızı kum saatinde kırmızı '1 AY' yazısı düşük kontrastlı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m16_a",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.16/A — KAÇAK AKARYAKITIN TASFİYESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kaçak akaryakıtın teknik düzenlemeye uygunluğuna göre tahsis/satış ya da rafineriye satış/bertaraf akışını gösterir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Kaçak akaryakıtı il  özel idaresi veya YİKOB tasfiye eder;",
+    "aciklama": "ÇİVİLE satırında 'il' ile 'özel' arasında çift boşluk var."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "RAFİNERİYE SATIŞ veya BERTARAF",
+    "aciklama": "Bertaraf, rafineri işlem süreçlerine zarar vereceği anlaşılan akaryakıt için; şart görselde yok.",
+    "mehaz": "Yapılan analiz sonucunda rafineri işlem süreçlerine zarar vereceği anlaşılan kaçak akaryakıt, bertaraf ... ettirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m17_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.17/2 — YETKİLİ MAHKEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Kaçakçılık davasının asliye ceza, resmî belgede sahtecilik eklenince ağır ceza mahkemesinde görüleceğini iki kapıyla gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m18_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.18 — DAVAYA KATILMA: GÜMRÜK İDARESİ KATILAN OLUR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İddianamenin gümrük idaresine gönderilmesini ve başvuruyla katılan sıfatı kazanmasını mahkeme salonunda anlatır.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "BAŞVURUSUZ KATILAMAZ",
+    "aciklama": "Kanunda 'başvurusuz katılamaz' diye bir ifade yok; 'başvurusu üzerine ... katılan olarak kabul edilir' hükmünden çıkarım.",
+    "mehaz": "Başvurusu üzerine, ilgili gümrük idaresi açılan davaya katılan olarak kabul edilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m19_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.19 — KİM GÖREVLİ: ÖNLEME-İZLEME-ARAŞTIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Mülkî amir, gümrük, emniyet, jandarma ve sahil güvenliğin ortak görevli olduğunu dosya etrafında anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m20_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.20 — TUTANAĞIN ZORUNLU UNSURLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tutanağın üç unsurunu (tarih-yer-düzenleyen, olay-kanıt-eşya/araç, kimlik-ifade) ve imzayı kontrol listesiyle anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "1 TARİH-YER-DÜZENLEYEN + HÂKİM KARARI",
+    "aciklama": "Hâkim kararı/savcı emri tutanakta yalnız işlem bu kararla/emirle yapılmışsa yazılır; görsel bunu zorunlu unsur gibi gösteriyor ve Cumhuriyet savcısının yazılı emrini hiç anmıyor.",
+    "mehaz": "hâkim kararının tarih ve sayısı ile Cumhuriyet savcısının yazılı emri ile yapılması durumunda emrin tarih ve sayısını"
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "3 İLGİLİ KİMLİK + İFADE",
+    "aciklama": "Kanunda ifade 'varsa' aranır; ayrıca iş ve yerleşim yeri de sayılır, görselde yok.",
+    "mehaz": "İlgilinin kimlik, iş ve yerleşim yeri ile varsa ifadesini"
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m22_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.22 — SİLAH KULLANMA: DUR → HAVAYA → HEDEFE",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Dur uyarısı, havaya ateş ve şartlı hedefe ateş basamaklarını merdivenle anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SIRA ATLANMAZ! BASAMAK ATLAMAK YASAKTIR!",
+    "aciklama": "Kanun silahla karşılığa yeltenilmesi/meşru müdafaa hâlinde havaya ateş basamağı beklenmeden doğrudan hedefe ateşe izin verir; 'basamak atlamak yasaktır' bu istisnayı yalanlıyor. Ayrıca ateş 'saldırıyı etkisiz kılacak oranda' olmalı, görselde yok.",
+    "mehaz": "Ancak silâhla karşılığa yeltenilmesi ve sair surette meşru müdafaa durumuna düşülmesi halinde, yetkili memurlar saldırıyı etkisiz kılacak oranda doğrudan hedefe ateş edebilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m23_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.23/2 — İKRAMİYE: YARISI MUHBİRE, YARISI ELKOYMAYA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "İkramiyenin yarı muhbire yarı elkoyana paylaştırıldığını, ihbarsızlıkta tamamının elkoyana gittiğini madeni paralarla anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ihbarsız → tamamı elkoyma",
+    "aciklama": "Sağdaki paranın üzerinde 'ihbarsız → tamamı elkoyma' yazarken para '%50 ELKOYMA' diyor; ihbarsız olayda ikramiyenin TAMAMI (%100) elkoymaya gider, rakam çelişiyor.",
+    "mehaz": "İhbarsız yakalama olaylarında ikramiyenin tamamı elkoyma ikramiyesine hak kazananlara ödenir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.23/2 — İKRAMİYE: YARISI MUHBİRE, YARISI ELKOYMAYA",
+    "aciklama": "Başlık şeridinde yazı küçültülmüş ve kenara dayanmış, sağ uçta 'ELKOYMAYA' neredeyse kesiliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m2_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.2 — TANIMLAR: CIF / FOB → GÜMRÜKLENMİŞ DEĞER",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İthalde CIF, ihracatta FOB değerine gümrük vergisi eklenince gümrüklenmiş değerin oluştuğunu terazi metaforuyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Giriş CIF, çıkış FOB; vergi eklenince gümrüklenmiş değer doğar.",
+    "aciklama": "Eklenen şey her vergi değil 'gümrük vergileri'dir; 'vergi' genel okunur.",
+    "mehaz": "ithal eşyası için eşyanın CIF kıymeti ile gümrük vergileri toplamını, ihraç eşyası için FOB kıymeti ile gümrük vergileri toplamını"
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m3_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.3 — GÜMRÜKTEN KAÇIRMAK: SUÇUN DOĞUŞU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gümrük işlemi yapmadan sokmanın suç olduğunu, kapı dışından sokunca cezanın üçte birinden yarısına artmasını kapı/çit zıtlığıyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Gümrükten kaçırmak suçtur; kapı dışından geçersen ceza ⅓'ten yarıya artar.",
+    "aciklama": "Temel ceza (1-5 yıl hapis ve adli para cezası) hiç yok; artırım neye uygulanıyor belli olmuyor.",
+    "mehaz": "bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m3_2",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.3/10 — AKARYAKIT VE TÜTÜN: AĞIRLAŞAN YÜK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Akaryakıt ve tütünde cezanın yarısından iki katına artırılmasını ve 3 yıl alt sınırı terazi ve zincirle anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "akaryakıt + tütün",
+    "aciklama": "Artırım yalnız akaryakıt ve tütünle sınırlı gibi duruyor; kanun makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkileri de sayar.",
+    "mehaz": "akaryakıt ile tütün, tütün mamulleri, makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkiler olması halinde, ... cezalar yarısından iki katına kadar artırılır, ancak ... ceza üç yıldan az olamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m3_3",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.3 — DİĞER SUÇ TİPLERİ: ALDATMA · TİCARET · YASAK EŞYA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Aldatıcı işlem, kaçak eşya ticareti, yasak eşya ithali ve ihracı için hapis cezası aralıklarını dört gişede anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m3_4",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.3/22-23 — TEŞEBBÜS TAM CEZA & DEĞER CEZAYI OYNATIR.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Teşebbüsün tam ceza almasını, fahiş değerde artışı, hafif ve pek hafif değerde indirimi anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "HAFİF → ½'ye İNER",
+    "aciklama": "Kanun 'yarısına kadar / üçte birine kadar' der; 'kadar' kaybolmuş, indirim kesin oran gibi sunuluyor.",
+    "mehaz": "Eşyanın değerinin hafif olması hâlinde verilecek cezalar yarısına kadar, pek hafif olması hâlinde ise üçte birine kadar indirilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m4_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.4 — NİTELİKLİ HALLER: KALABALIK CEZAYI BÜYÜTÜR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Üç veya daha fazla kişide cezanın yarı oranında, örgütte iki kat artırılmasını dört panelle anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m4_2",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.4/6-7 — GÖZ YUMAN GÖREVLİ & DEVLETİN GÜVENLİĞİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Göz yuman görevlinin müşterek fail sayılmasını ve devlet güvenliğini bozan eşyada en az 10 yıl hapsi dört panelle anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Göz yuman görevli müşterek fail; devlet güvenliğini bozan eşyada ceza 10 yıldan az olamaz.",
+    "aciklama": "Göz yumma 'kasten' olmalı; 10 yıl alt sınırı yalnız devletin siyasî, iktisadî, askerî güvenliğini bozan veya çevre/toplum sağlığını tehdit eden eşya için ve daha ağır suç oluşmuyorsa geçerli. Çevre/toplum sağlığı ve 'kasten' unsuru yok.",
+    "mehaz": "Kaçakçılık suçunun konusunu oluşturan eşyanın, Devletin siyasî, iktisadî veya askerî güvenliğini bozacak ya da çevre veya toplum sağlığını tehdit edecek nitelikte olması halinde, ... verilecek hapis cezası on yıldan az olamaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m4_3",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.4/4 — GÖREVLİ VEYA MESLEK KOLAYLIĞI: CEZA ½ ARTAR.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Görevli kişi veya meslek kolaylığıyla işlenen suçta cezanın yarı oranında artmasını dört panelle anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "görevli kişi",
+    "aciklama": "Artırım her görevliye değil, kaçakçılığı önlemek, izlemek, araştırmak ve soruşturmakla görevli kişilere uygulanır; 'görevli kişi' genel bırakılmış.",
+    "mehaz": "kaçakçılık fiillerini önlemek, izlemek, araştırmak ve soruşturmakla görevli kişiler tarafından veya meslek ve sanatın sağladığı kolaylıklardan yararlanmak suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m5_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.5 — ETKİN PİŞMANLIK: ERKEN ÖDE, AZ YAT.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Değerin iki katını ödeyince soruşturmada yarı, kovuşturmada üçte bir indirimi kum saatiyle anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Değerin iki katını öde; soruşturmada yarı, kovuşturmada üçte bir indirim.",
+    "aciklama": "Yedinci fıkra (ithali yasak eşya) suçları bu indirimin dışındadır; çivi satırında yok (mükerrir/örgüt istisnası ayrı kartta).",
+    "mehaz": "Yedinci fıkrası hariç, 3 üncü maddede tanımlanan suçlardan birini işlemiş olan kişi"
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m5_2",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.5/1 — HABER VERME PİŞMANLIĞI: ÖNCE SÖYLE, KURTUL.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Resmî makam haber almadan önce bildirimde ceza yok, sonra yardımda üçte iki indirimi çan metaforuyla anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m5_3",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU M.5/3 — ETKİN PİŞMANLIK İSTİSNASI: MÜKERRİR VE ÖRGÜT",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Mükerrir ve örgüt failine iki kat bedel ödense bile indirim verilmeyeceğini kilitli kapıyla anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Parayı ödese bile mükerrir ve örgüt failine etkin pişmanlık indirimi yok.",
+    "aciklama": "Mükerrir/örgüt istisnası yalnız 5/2 (iki kat bedel ödeme indirimi) için geçerli; 5/1 haber verme pişmanlığı bu kişiler için de sürer. 'Etkin pişmanlık indirimi yok' genellemesi fazla geniş.",
+    "mehaz": "İkinci fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde uygulanmaz."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "×2 BEDEL ÖDE → İNDİRİM",
+    "aciklama": "Kırmızı çarpı 'İNDİRİM' kelimesinin üstüne biniyor; okunurluğu düşüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_m9_1",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · M.9 — ARAMA VE ELKOYMA: KAPI DIŞI YASAK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İzinli kapı dışından geçenin durdurulmasını ve bulunan kaçağa derhal elkonmasını kapı/patika zıtlığıyla anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kacakcilik/kacakcilik_ozet_ozet",
+  "baslik": "5607 — KAÇAKÇILIKLA MÜCADELE KANUNU · ÖZET — 5607'NİN SINAV ÇAPALARI.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Görevliler, mahkeme, 30 gün teminat, tasfiye süreleri, ikramiye ve akaryakıt tasfiyesini kitap etrafındaki altı daireyle özetler.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Kim görevli, hangi mahkeme, 30 gün teminat, 6/1 ay tasfiye, ikramiye yarı yarıya.",
+    "aciklama": "ÇİVİLE tam cümle değil, telgraf üslubu; '30 gün teminat' (alıkonan taşıt) ve 'ikramiye %50/%50' (muhbir/elkoyan) bağlamsız, tek başına öğretmiyor."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "5607'NİN SINAV ÇAPALARI.",
+    "aciklama": "'Sınav çapaları' alışılmadık/belirsiz bir ifade (çapa = demir); amaçlanan 'sınav ağırlık noktaları' anlamı net değil."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "tasfiye 6/1 ay",
+    "aciklama": "'Tasfiye 6 ay / 1 ay' dairesi ile aynı bilgiyi tekrarlayan 'tasfiye 6/1 ay' etiketi var; 'görevliler' ve 'mahkeme: asliye/ağır' etiketleri de daire içeriğini tekrar ediyor."
+   }
+  ]
+ }
+]

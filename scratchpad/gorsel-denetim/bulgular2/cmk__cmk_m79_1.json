@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m79_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.79-81 — MOLEKÜLER GENETİK VE FİZİK KİMLİK","acildi":true,
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Genetik inceleme kararı yalnız hâkimde, bulgu isimsiz verilir, fizik kimlik savcı emriyle, kayıtlar savcı huzurunda yok edilir; dört panelde net ama 'iki yıl üstü' ve 'beraatte' ifadeleri dar.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"fizik kimliği iki yıl üstü suçta savcı emreder","mehaz":"Üst sınırı iki yıl veya daha fazla hapis cezasını gerektiren bir suçtan dolayı şüpheli veya sanığın, kimliğinin teşhisi için gerekli olması halinde, Cumhuriyet savcısının emriyle","aciklama":"Kanun 'iki yıl veya daha fazla' der (iki yıl dahil, üst sınır ölçütü); ÇİVİLE'deki 'iki yıl üstü' tam iki yılı dışarıda bırakır. Panel 3'teki '2 yıl+' doğru."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"sonuçlar beraatte savcı huzurunda yok edilir.","mehaz":"Kovuşturmaya yer olmadığı kararına itiraz süresinin dolması, itirazın reddi, beraat veya ceza verilmesine yer olmadığı kararı verilip kesinleşmesi hâllerinde","aciklama":"Yok etme yalnız beraatte değil; kovuşturmaya yer olmadığı kararı, itirazın reddi ve ceza verilmesine yer olmadığı kararında da (kesinleşince) olur. Görsel yalnız beraat diyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"YOK ETME TUTANAĞI","aciklama":"Tutanak üzerindeki madde satırları ve 'TARİH / SAAT İMZA' çok küçük."}
+]}

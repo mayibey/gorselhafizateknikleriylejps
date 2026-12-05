@@ -1,0 +1,30 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m6_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.6 — HABERDAR OLAN BİLDİRİR.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 8,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Üç kişinin muhtar, kolluk ve öğretmen zarflarını ASP Müdürlüğü posta kutusuna atması, gazete duyumu ve büyüteçle araştırmayla bildirim yükümlülüğünü ve duyumun ihbar sayılmasını anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "KOLLUK SİLÜETİ",
+   "mehaz": "",
+   "aciklama": "Zarf üzerindeki 'KOLLUK SİLÜETİ' ifadesi anlamsız; kastedilen 'KOLLUK' görevlisi. Maddede 'silüet' yok."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "adres tek ASP müdürlüğü",
+   "mehaz": "durumu il ve ilçelerdeki Aile ve Sosyal Politikalar müdürlüklerine bildirmekle yükümlüdür.",
+   "aciklama": "Doğru ama 'il ve ilçe' ASP müdürlükleri denmeli; 'tek adres' ifadesi ve kilit simgesi bunu eksik veriyor. Ayrıca çocuğun veya bakımından sorumlu kişilerin de başvurabilmesi yok."
+  }
+ ],
+ "acildi": true
+}

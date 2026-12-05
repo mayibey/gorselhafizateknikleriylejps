@@ -1,0 +1,8 @@
+{"gorsel":"jandteskyon/jandteskyon_m3_3","acildi":true,"baslik":"JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ YÖN. • M.3 — TANIMLAR: BAKAN / BAKANLIK / KONUŞ / EMİR",
+"puan":{"dogruluk":8.5,"yazim":9,"ogreticilik":8,"genel":8.5},
+"ozet":"İçişleri çatısından sarkan Bakan madalyonu ve Bakanlık tabelası, altında dört simgeli konuş çadırı ve elde tutulan emir kâğıdıyla dört tanımı veriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"KONUŞ = BARINMA / EĞİTİM YERİ","mehaz":"Konuş: Birlik ve kurumların, hizmet barınma, eğitim, tatbikat ve harekata hazırlanma bakımından bulunduğu yeri,","aciklama":"Etiket yalnız barınma/eğitim diyor; tatbikat ve harekata hazırlanma yalnız çadırın altındaki simgelerde var. ÇİVİLE 'konuş birliğin durduğu yer' diyerek dört ölçütü (barınma, eğitim, tatbikat, harekata hazırlanma) söylemiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"= talep/yasağın söz-yazı ifadesi","mehaz":"Emir: Göreve ait bir talep ya da yasağın söz, yazı ve sair suretle ifadesini,","aciklama":"'Göreve ait' ve 'sair suretle' (söz-yazı dışı biçimler) düşmüş; 'göreve ait' olmaması emri her talep gibi gösterir."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bakan ve Bakanlık daima İçişleri, konuş birliğin durduğu yer.","mehaz":"Bakan: İçişleri Bakanını,","aciklama":"'Daima' kelimesi metinde yok; tanım yalnız bu Yönetmeliğin uygulanmasında geçerlidir. Hüküm özünde doğru."}
+]}

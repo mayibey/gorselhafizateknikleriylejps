@@ -1,0 +1,554 @@
+[
+ {
+  "gorsel": "cmk/cmk_ayirt_m119",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU M.119/127 — Ayırt — YAZILI EMRİ KİM VEREBİLİR (ARAMA / ELKOYMA)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Arama ve elkoymada yazılı emri kimin verebileceğini basamaklarla (hâkim, savcı, kolluk amiri) ayırır; konutta amir yetkisizdir.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Hâkim, gecikmede savcı, ulaşılamazsa kolluk amiri, konut işyerinde amir veremez.",
+    "aciklama": "ÇİVİLE satırı tam cümle değil, 'konut/işyerinde amir veremez' telgraf gibi; öğretici anlatım zayıf.",
+    "mehaz": "Hâkim kararı veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının yazılı emri"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m100_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.100 — TUTUKLAMA NEDENLERİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Tutuklamanın koşullarını simgelerle gösterir; ÇİVİLE satırı kaçma/delil karartma ve iki yıl sınırını verir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Tutuklama nedeni kaçma ya da delil tanık karartmadır, iki yıl ve altı suçta tutuklama yok.",
+    "aciklama": "m.100/4'te iki yıl kuralının istisnası var (vücut dokunulmazlığına karşı kasten işlenen suçlar); ÇİVİLE bunu vermiyor, mutlak yasak gibi öğretiyor.",
+    "mehaz": "hapis cezasının üst sınırı iki yıldan fazla olmayan suçlarda tutuklama kararı verilemez"
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ÜÇ KOŞUL DA VARSA",
+    "aciklama": "Başlıkta 'üç koşul' denirken altında dört simge görünüyor; sayı ile etiket tutarsız ve öğrenciyi karıştırabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m101_1",
+  "baslik": "M.101 — TUTUKLAMA KARARINI KİM VERİR?",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Soruşturmada sulh ceza hâkiminin, kovuşturmada mahkemenin tutuklama kararı verdiğini; savcının istem rolünü gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SAVCI SADECE İSTER",
+    "aciklama": "Kovuşturma evresinde mahkeme savcı istemi olmadan re'sen de tutuklama kararı verebilir; 'sadece ister' ifadesi bunu yok sayıyor.",
+    "mehaz": "kovuşturma evresinde sanığın tutuklanmasına Cumhuriyet savcısının istemi üzerine veya re'sen mahkemece karar verilir"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m102_1",
+  "baslik": "M.102 — TUTUKLULUKTA GEÇECEK AZAMÎ SÜRE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Asliye ve ağır ceza işlerinde tutukluluk azami sürelerini ve uzatmaları gösterir; çocuklarda oranlar verilir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Tutukluluk asliyelik işte bir yıl, ağır ceza işinde iki yıl, uzatmayla artar.",
+    "aciklama": "'Asliyelik' kanunda geçen ifade değil (kanun: ağır ceza mahkemesinin görevine girmeyen işler); ayrıca soruşturma evresi azami süreleri verilmemiş.",
+    "mehaz": "Ağır ceza mahkemesinin görevine girmeyen işlerde tutukluluk süresi en çok bir yıldır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m109_1",
+  "baslik": "M.109-110 — ADLÎ KONTROL: TUTUKLAMA YERİNE TEDBİR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Adlî kontrolü tutuklamaya alternatif tedbir olarak dört örnek yükümlülükle ve dört aylık gözden geçirmeyle anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m110a_1",
+  "baslik": "5271 CEZA MUHAKEMESİ KANUNU · M.110/A-112 — ADLÎ KONTROL SÜRESİ VE TEDBİRE UYMAMA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Adlî kontrol sürelerini (2 yıl, ağır ceza 3 yıl, çocukta yarı) ve ihlalde tutuklamayı gösterir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TEDBİRE UYMAMA.",
+    "aciklama": "Başlık sonunda gereksiz nokta var."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "3 YIL (+3/+4)",
+    "aciklama": "Uzatma gösterimi karışık: kanunda uzatmayla toplam süre üç yılı, belirli suçlarda dört yılı geçemez; '+3/+4' toplam gibi okunabilir.",
+    "mehaz": "uzatma süresi toplam üç yılı, ... dört yılı geçemez"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m116_1",
+  "baslik": "M.116 — ARAMA: MAKUL ŞÜPHE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Aramanın makul şüpheyle üst, eşya, konut ve işyerinde yapılabildiğini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m118_1",
+  "baslik": "M.118 — GECE ARAMASI YASAĞI + İSTİSNALAR",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Gece aramasının yasak olduğunu, üç istisnayı (suçüstü, gecikmesinde sakınca, firari) gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m119_1",
+  "baslik": "M.119 — ARAMA KARARI/EMRİ YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Arama emri yetkisini hâkim, savcı, kolluk amiri basamaklarıyla; konut ve işyerinde kolluk amirinin yetkisiz olduğunu gösterir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KOLLUK AMİRİ BAŞAMAĞI GEÇERSİZ",
+    "aciklama": "'BAŞAMAĞI' yanlış; doğrusu 'BASAMAĞI'."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m119_2",
+  "baslik": "M.119/2-5 — ARAMA KARAR/EMRİ İÇERİĞİ VE TUTANAK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Arama emrinin içeriğini, tutanağı ve savcı yokken iki kişinin hazır bulunmasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "tanık",
+    "aciklama": "Görselde 'tanık' denirken kanun savcı hazır değilse ihtiyar heyeti veya komşulardan iki kişi bulundurulmasını söyler; terim 'tanık' değil.",
+    "mehaz": "o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m122_1",
+  "baslik": "M.122 — BELGE/KÂĞIT İNCELEME YETKİSİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Belge ve kâğıtları yalnız hâkim ve savcının inceleyebileceğini, kolluğun inceleyemeyeceğini gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m127_1",
+  "baslik": "M.127 — ELKOYMA YETKİSİ + 24/48 SAAT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Elkoymada yetkili makamları, 24 saatte hâkim onayı ve 48 saatte karar süresini gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m128a_1",
+  "baslik": "M.128/A-134 — ELKOYMANIN ÖZEL HALLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Banka hesabı, posta, avukat bürosu ve bilgisayarda elkoymanın özel kurallarını tek sahnede toplar.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TR12 3456 7890 1234 5678 90",
+    "aciklama": "Görseldeki IBAN ve tutar örnek amaçlı uydurma; öğretici değeri yok, karmaşa yaratıyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "48 saat askıya, savcı 24 saat",
+    "aciklama": "Çok sayıda madde (128/A, 129, 130, 134) tek görselde; etiketler sıkışık ve öğrenme yükü fazla.",
+    "mehaz": "hesap sahibi ... Cumhuriyet başsavcılığına başvurabilir. Cumhuriyet savcısı, başvuru hakkında yirmidört saat içinde karar verir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m12_1",
+  "baslik": "M.12-15 — YER BAKIMINDAN YETKİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yetkinin kural olarak suçun işlendiği yer mahkemesine ait olduğunu ve özel hâlleri gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "belli değilse: yakalanan → yerleşim yeri",
+    "aciklama": "'İlk Türk limanı' kuralı yalnız Türk bayraklı taşıtın Türkiye dışında işlenen suçu içindir; ülke içinde ilk ulaştığı yer de yetkilidir. Görsel bunu sadeleştirmiş.",
+    "mehaz": "Suç, Türk bayrağını taşıma yetkisine sahip olan bir gemide veya böyle bir taşıt Türkiye dışında iken işlenmişse, geminin ilk uğradığı Türk limanında"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m135_1",
+  "baslik": "M.135 — İLETİŞİMİN DENETLENMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İletişimin dinlenmesinde hâkim kararı, gecikmede savcı kararı ve 24 saatte onayı anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m137_1",
+  "baslik": "M.137-138 — İLETİŞİM SONRASI VE TESADÜFİ DELİL",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kayıtların metne dökülmesini, onay yoksa 10 günde imhayı ve tesadüfi delili anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m139_1",
+  "baslik": "M.139 — GİZLİ SORUŞTURMACI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Gizli soruşturmacının hâkim kararıyla görevlendirildiğini ve kimliğinin gizli tutulduğunu anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Gizli soruşturmacıyı hâkim atar, yalnız örgüt ve kaçakçılık suçlarında olur.",
+    "aciklama": "Görevlendirmenin ön koşulu (kuvvetli şüphe ve başka surette delil elde edilememesi) ÇİVİLE'de yok; 'yalnız örgüt ve kaçakçılık' genellemesi kanun metniyle doğrulanamadı.",
+    "mehaz": "kamu görevlileri gizli soruşturmacı olarak görevlendirilebilir. Bu madde uyarınca yapılacak görevlendirmeye hâkim tarafından karar verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m140_1",
+  "baslik": "M.140 — TEKNİK ARAÇLARLA İZLEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Teknik izlemenin kamuya açık yer ve işyerinde, 3+1 hafta süreyle yapılabildiğini gösterir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "3 HAFTA +1 HAFTA",
+    "aciklama": "Kamera çizimi ve çok sayıda süre bir arada; 24 saat onay süresi ile izleme süresi karışabilir.",
+    "mehaz": "Teknik araçlarla izleme kararı en çok üç haftalık süre için verilebilir. Bu süre gerektiğinde bir hafta daha uzatılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m141_1",
+  "baslik": "M.141 — KORUMA TEDBİRLERİ NEDENİYLE TAZMİNAT.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Haksız koruma tedbirinde tazminatın Devletten istendiğini ve rücu hakkını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "TAZMİNAT.",
+    "aciklama": "Başlık sonunda gereksiz nokta var."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "devlet kusurluya 1 yılda rücu",
+    "aciklama": "Rücu yalnız görevi kötüye kullanan hâkim ve savcıya, görevin gereklerine aykırı hareketle; görsel genelleme yapıyor.",
+    "mehaz": "Devlet, ödediği tazminattan dolayı görevinin gereklerine aykırı hareket etmek suretiyle görevini kötüye kullanan hâkimler ve Cumhuriyet savcılarına bir yıl içinde rücu eder."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m145_1",
+  "baslik": "M.145-146 — ÇAĞRI VE ZORLA GETİRME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Davetiyede nedenin yazılmasını, gelmezse zorla getirmeyi ve 24 saat sınırını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m147_1",
+  "baslik": "M.147 — İFADE ALMA HAKLARI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İfade alırken kimlik, suç, müdafi ve susma hakkının bildirileceğini anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "ses kaydı",
+    "aciklama": "Kırmızı X'li ses kaydı cihazı yanlış okunabilir; kanun ifade kaydında teknik imkânlardan yararlanılmasını öngörür.",
+    "mehaz": "İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m148_1",
+  "baslik": "M.148 — YASAK İFADE USULLERİ.",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Yasak ifade usullerini ve müdafisiz kolluk ifadesinin doğrulanmadan esas alınamayacağını anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.148 — YASAK İFADE USULLERİ.",
+    "aciklama": "Başlık sonunda gereksiz nokta var."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m149_1",
+  "baslik": "M.149 — MÜDAFİ SEÇİMİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Her aşamada müdafi hakkını ve ifadede en çok üç avukatı anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m157_1",
+  "baslik": "M.157 — SORUŞTURMANIN GİZLİLİĞİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Soruşturmanın gizli, kovuşturmanın aleni olduğunu ve savunma hakkı sınırını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m158_1",
+  "baslik": "M.158 — İHBAR VE ŞİKÂYET",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İhbar ve şikâyetin kime yapılacağını, yazılı veya sözlü olabileceğini ve soruşturmaya yer olmadığı hâli anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m160_1",
+  "baslik": "M.160 — SAVCININ SORUŞTURMAYI BAŞLATMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Savcının suç izlenimini öğrenince hemen araştırmaya başladığını, lehe ve aleyhe delil topladığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cmk/cmk_m161_1",
+  "baslik": "M.160-161 — SAVCI –ADLÎ KOLLUK İLİŞKİSİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 4,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Savcı ile adlî kolluk ilişkisini; emrin yazılı, acelede sözlü olduğunu anlatır.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "EMİR NORMALLY YAZILI; ACELE HÂLDE SÖZLÜ (SONRA YAZIYA DÖKER)",
+    "aciklama": "İngilizce 'NORMALLY' kelimesi Türkçe metne karışmış; doğrusu 'normalde' olmalı."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ADLÎ KOLLU",
+    "aciklama": "Sahnedeki yazı yarım kalmış ('KOLLUK' olmalı); başlıkta 'SAVCI –ADLÎ' dizgisi de bozuk."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m161_2",
+  "baslik": "M.161 — SAVCININ GÖREV VE YETKİLERİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Savcının kamu görevlilerinden bilgi isteme ve kolluğa emir verme yetkisini anlatır.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "ÖZEL YETKİ: DEVLETİN GÜVENLİĞİ / ANAYASAL DÜZEN SUÇLARI (302, 309, 311-316) SAVCI DOĞRUDAN SORUŞTURUR",
+    "aciklama": "Bu özel yetki m.161'in okunan fıkralarında doğrulanamadı; madde numaraları m.128/140 katalog suç listeleriyle karışmış olabilir.",
+    "mehaz": "Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adlî kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir"
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m164_1",
+  "baslik": "M.164 — ADLÎ KOLLUK TANIMI (JANDARMA / SAHİL GÜVENLİK)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Adlî kolluğu oluşturan birimleri ve dayanak kanun maddelerini gösterir.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.164 — ADLÎ KOLLUK TANIMI (JANDARMA / SAHİL GÜVENLİK)",
+    "aciklama": "Başlık çok küçük puntoyla sıkışık yazılmış; okunurluk düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "cmk/cmk_m165_1",
+  "baslik": "M.165 — DİĞER KOLLUK BİRİMLERİNİN ADLÎ KOLLUK GÖREVİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Gerektiğinde veya savcı talebiyle diğer kolluk birimlerinin de adlî kolluk görevi yaptığını anlatır.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "M.165 — DİĞER KOLLUK BİRİMLERİNİN ADLÎ KOLLUK GÖREVİ",
+    "aciklama": "Başlık uzun olduğu için küçük puntoya sıkışmış."
+   }
+  ]
+ }
+]

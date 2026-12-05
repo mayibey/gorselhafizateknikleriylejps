@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_11",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Belgesiz Alım-Satım — BELGESİZ ALIM-SATIM VE İŞYERİ DIŞI SATIŞ",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Belgeli dükkân ile belgesiz seyyar satıcı karşıtlığıyla, belgesiz kişiyle alım-satımın ve işyeri dışı satışın 1.000-10.000 TL idarî para cezası, mülkî amir yetkisi ve eşyanın kamuya geçirilmesi sonucunu anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Belgesizle alışveriş veya işyeri dışı satış 1.000-10.000 TL idarî para.",
+   "mehaz": "belgesi almamış kişilerden ürün alan veya bu kişilere ürün satan ya da belgesinde belirtilen işyeri dışında satış yapan toptan veya perakende tütün mamulü, makaron, yaprak sigara kâğıdı, etil alkol, metanol veya alkollü içki satıcıları ya da açık içki satıcılarına bin Yeni Türk Lirasından onbin Yeni Türk Lirasına kadar idarî para cezası verilir.",
+   "aciklama": "Çivi satırı cezanın muhatabını (toptan/perakende satıcı, açık içki satıcısı) ve fiilin tekrarında cezanın iki kat olacağını söylemiyor; ayrıca 'belgesizle alışveriş' yerine 'belge almamış kişiden alan/ona satan satıcı' demek daha doğru. Ceza aralığı ve mülkî amir yetkisi doğru."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "işyeri SINIR ÇİZGİSİ",
+   "mehaz": "",
+   "aciklama": "Alt sıradaki ikinci ikonun içindeki sınır çizgisi yazısı çok küçük ve okunamıyor; başlıkta da 'Belgesiz Alım-Satım' iki kez tekrar ediyor."
+  }
+ ]
+}

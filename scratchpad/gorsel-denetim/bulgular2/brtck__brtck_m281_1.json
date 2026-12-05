@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m281_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.281 — SUÇ DELİLLERİNİ YOK ETME",
+"puan":{"dogruluk":9,"yazim":7,"ogreticilik":8,"genel":8},
+"ozet":"Olay yerinde kanı silen, dosyayı yakan ve belge parçalayan figürlerle 6 ay-5 yıl, kendi suçunda ceza yok, memurda yarı artar ve hükümden önce teslimde 4/5 indirimi tek sahnede toplanıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"OLAY YERİ GO GİRİLMEZ","mehaz":"","aciklama":"Sarı şerit yazısı bozuk: 'OLAY YERİ GİRİLMEZ' yerine araya anlamsız 'GO' girmiş, harfler eğri ve kesik."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Kendi suçunun delilini yok etmene ceza yok; hükümden önce teslim edersen ceza 4/5 iner.","mehaz":"Bu suçun kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.","aciklama":"ÇİVİLE satırında kamu görevlisi artırımı ve 6 ay-5 yıl yok (görselin başka yerlerinde var); 'mahkemeye' teslim ayrıntısı da yalnız sahnede."}
+]}

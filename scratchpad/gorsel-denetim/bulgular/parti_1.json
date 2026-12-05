@@ -1,0 +1,791 @@
+[
+ {
+  "gorsel": "disiplin/disiplin_m8_2x02",
+  "baslik": "7068 DİSİPLİN • KINAMA — USULSÜZ MÜRACAAT",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Şikâyet dilekçesinin sicil amirleri silsilesi atlanarak en üst makama gönderilmesinin usulsüz olduğunu merdiven metaforuyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": ":SİCİL AMİRİ",
+    "aciklama": "Üçüncü basamaktaki levhada '3.' numarası bozuk, yerine ':' benzeri işaret çıkmış; diğer basamaklar '1.', '2.' diye numaralı. Doğrusu '3. SİCİL AMİRİ'."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Usule aykırı şikâyet kınamalık.",
+    "mehaz": "Mevzuatta belirlenmiş usul ve kurallara riayet etmeden sözlü, yazılı veya elektronik olarak müracaat veya şikâyette bulunmak.",
+    "aciklama": "Madde 'mevzuatta belirlenmiş usul ve kurallara riayet etmeden sözlü, yazılı veya elektronik müracaat/şikâyet' der; görsel yalnızca 'silsile atlama'yı öne çıkarıyor. Sicil amiri silsilesi bu maddede geçmiyor (mehazda yok, doğrulanamadı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x03",
+  "baslik": "7068 DİSİPLİN • KINAMA — GEÇ DÖNME VE GEÇ İLETME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Nöbetten geç dönme ve bildirimi süresinde ulaştırmama kusurlarını saat, zarf ve kum saati ile anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "NÖBETTEN GEÇ DÖNME",
+    "mehaz": "Nöbeti teslimden sonra görev yerine özürsüz olarak geç dönmek.",
+    "aciklama": "Madde 'nöbeti teslimden sonra görev yerine özürsüz geç dönmek' der. 'Nöbetten geç dönme' ifadesi nöbete geç gelme gibi de anlaşılabilir; 'nöbeti teslimden sonra' ve 'özürsüz' unsurları görselde yok."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Nöbetten geç dönmek bildirimi geç iletmek kınamalık.",
+    "aciklama": "Özet cümlesi iki fiili bağlaçsız art arda diziyor, tam cümle değil; okuyan tek fiil sanabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x04",
+  "baslik": "7068 DİSİPLİN • KINAMA — İZİNSİZ TAKI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yüzük, kolye, bilezik ve rozetin mesleğin ciddiyetiyle bağdaşmadığını ve kınama gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İzinsiz takı ve rozet kınamalık.",
+    "mehaz": "Mevzuat veya talimatlarla taşınmasına veya bulundurulmasına izin verilmiş olanlar dışında, mesleğin ciddiyeti ile bağdaşmayacak biçimde yüzük, bilezik, kolye, madalyon, rozet ve benzeri şeyleri takmak.",
+    "aciklama": "Maddede yasak, 'mevzuat veya talimatlarla taşınmasına veya bulundurulmasına izin verilmiş olanlar dışında' takmaktır; özet yalnız 'izinsiz'. Rozet maddede 've benzeri şeyler' içinde sayılan bir örnek, özette ayrıca öne çıkarılmış; yüzük/kolye/bilezik özette yok."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "AKLINA ÇİVİLE",
+    "aciklama": "Çekiç simgesi 'AKLINA' yazısının önüne biniyor, başlık yazısı soluk ve kontrastı düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x05",
+  "baslik": "7068 DİSİPLİN • KINAMA — SAYGISIZLIK VE AYKIRI HİTAP",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Aynı rütbedekilere saygısızlık ve mesleki teamüllere aykırı hitabı, rahat duruşlu ve derli toplu iki personel karşılaştırmasıyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Akrana saygısızlık ve aykırı hitap kınamalık.",
+    "mehaz": "Görev sırasında veya dışında kendisi ile aynı rütbede çalışanlara veya mesai arkadaşlarına karşı saygısız davranmak.",
+    "aciklama": "'Akran' arkaik/az bilinen bir sözcük; madde 'aynı rütbede çalışanlara veya mesai arkadaşlarına' der. 'lâubali duruş = saygısızlık' ifadesi mehazda geçmiyor (uydurma yorum)."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x06",
+  "baslik": "7068 DİSİPLİN • KINAMA — YOKLUKTA KÖTÜLEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bir personelin yokluğunda onun hakkında olumsuz söz söylenmesi ve kötü intiba bırakılması anlatılıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "ZATEN İŞ  YAPMIYOR,",
+    "aciklama": "'İŞ' ile 'YAPMIYOR' arasında çift boşluk var."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x07",
+  "baslik": "7068 DİSİPLİN • KINAMA — TABANCAYA MÜDAHALE",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zati/demirbaş tabancanın orijinalliğini boya, gravür, desenle bozmanın kınama gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "EMANETTİR STANDARTTIR ORİJİNALLİĞİ BOZULAMAZ! CİDDİYETİN SEMBOLÜDÜR",
+    "mehaz": "Zati demirbaş tabanca veya geçici olarak verilen demirbaş tabancanın üzerinde orijinalliğini bozacak boya, kaplama, gravür veya ciddiyetle bağdaşmayacak şekil, desen, resim ve karakter gibi değişiklikler yapmak.",
+    "aciklama": "Pano metinleri mehazda yok (tamamlayıcı slogan). 'Zati demirbaş' ile 'geçici verilen demirbaş' ayrımı yok; 'emanettir' zati tabanca için doğru olmayabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_2x08",
+  "baslik": "7068 DİSİPLİN • KINAMA — İMTİNA VE SAVSAKLAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Sorumluluktan imtina ve görevi gevşek tutmayı (müsamaha/savsaklama) masada ayak uzatan personelle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sorumluluktan kaçmak savsaklamak kınamalık.",
+    "mehaz": "Bu fıkrada disiplinsizlik olarak saptanan eylem, işlem, tutum ve davranışlar dışında herhangi bir biçimde görevin takdir ve yerine getirilmesinde müsamaha ve savsaklama göstermek.",
+    "aciklama": "Madde 'görevin takdir ve yerine getirilmesinde müsamaha ve savsaklama' der; görsel 'işi gevşek tutma' diyor ama 'müsamaha' (hoşgörü) ve 'görevin takdiri' kavramlarını açıklamıyor. Özet cümlesi bağlaçsız."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax01",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — EKSİK KUŞAM",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Eksik kuşam-teçhizatla göreve çıkma ve kılık-kıyafet kurallarına uymamanın 3 güne kadar aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax02",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — UYARIYA UYMAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Amirin uyarılarına kayıtsız kalma ve sorulara yanıt vermemenin 3 güne kadar aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Amirin uyarısına kayıtsızlık maaştan keser.",
+    "mehaz": "Amir ve üstlerinin, görev ve mesleki konulara veya tutum ve davranışlarına ilişkin uyarılarına uymamak ya da bu uyarılara kayıtsız kalmak, amir ve üstleri tarafından sorulan soruları gereken süre içinde yanıtlamamak.",
+    "aciklama": "Madde 'uyarılarına uymamak ya da kayıtsız kalmak' ve 'sorulan soruları gereken süre içinde yanıtlamamak' der; özet yalnız kayıtsızlığı sayıyor, soruyu yanıtlamama görselde var ama çivilemede yok."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "UYARI TEKRAR EDİLİR, GEREĞİ YAPILIR. UYARIYA UYMAYAN SORUMLU TUTULUR.",
+    "aciklama": "Afiş metni mehazda yok; maddeye ek bir kural gibi okunabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax03",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — ÖNCELİK TALEBİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "Bir jandarmanın tanıdığı için sırada öne geçirmesini anlatıyor; ancak madde kişinin başkalarını aracı koyarak kendi özlük hakkı/menfaati için öncelik istemesidir.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "Aracıyla öncelik koparmak maaştan keser.",
+    "mehaz": "Özlük hakları ile ilgili veya başka bir kişisel menfaat temini için başkalarını aracı koyup öncelik ve ayrıcalık talep etmek.",
+    "aciklama": "Madde, personelin özlük hakları veya kişisel menfaat için BAŞKALARINI ARACI KOYUP öncelik/ayrıcalık talep etmesidir. Görselde jandarma, vatandaş adına sırayı atlatmaya çalışıyor (aracı kendisi), sahnenin sırası 'vatandaş işlemleri' gibi; özlük hakkı/menfaat unsuru yok. 'Aracıyla' ifadesi 'kendi aracı (vasıta) ile' diye de okunabilir; sınavda yanlış öğretir."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "VATA İŞLEMLERİ",
+    "aciklama": "Sol üstteki tabela kesik: 'VATA... İŞLEMLERİ' (VATANDAŞ yazısı yarım). Konuşma balonu tabelayı kapatıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax04",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — 24 SAAT GELMEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzinsiz/özürsüz 24 saate kadar göreve gelmemenin 3 güne kadar aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "24 saate kadar gelmemek maaştan keser.",
+    "mehaz": "İzinsiz veya kurumunca kabul edilebilir bir özrü olmaksızın yirmidört saate kadar göreve gelmemek.",
+    "aciklama": "Özet 'izinsiz ve özürsüz' koşulunu söylemiyor; kabul edilebilir özürle gelmemek ceza gerektirmez. Görselin içinde 'İZİNSİZ/ÖZÜRSÜZ' simgesi var ama çivilemede yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax05",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — GÖREV DIŞI SAYGISIZLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görev dışında (kafede) amire/üste saygısız davranmanın 3 güne kadar aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "UMURSAMAZ TAVIR",
+    "mehaz": "Görev dışında amir veya üstlerine saygısız davranmak.",
+    "aciklama": "Maddede 'umursamaz tavır' ifadesi yok; saygısızlık davranışı simge olarak yorumlanmış. Aynı fiil görev sırasında 4 ay kısa süreli durdurma, görev dışında 3 gün kesme olduğu karşılaştırması görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax06",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — NÖBET İHLALİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Nöbete gelmeme ve nöbet/nokta kurallarına aykırı davranmanın 3 güne kadar aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TUTANAK VE RAPOR İŞLEMLERİ",
+    "mehaz": "Nöbet görevine gelmemek veya nöbet ya da nokta görevinde mevzuatla ve/veya talimatlarla belirlenen kurallara aykırı hareket etmek.",
+    "aciklama": "Kurallar tablosunun dördüncü satırı alt kenarda kesilmiş; satırların yanındaki kırmızı çarpılar kuralın 'yapma' mı 'yapılması gereken' mi olduğunu karıştırıyor (örn. 'NÖBETE ZAMANINDA GEL ✗')."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "NÖBET-NOKTA KURALLARI",
+    "aciklama": "'Sürekli dikkat ve tedbir', 'Tutanak ve rapor işlemleri' gibi kurallar mehazda yok; kuralların kendisi mevzuata/talimata bırakılmış."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax07",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — RESMİ KIYAFETLE OTURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Görevliyken izinsiz resmi kıyafetle kahvehane/kıraathane/lokal/kulüpte oturmanın 3 güne kadar kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Görevliyken izinsiz resmi kıyafetle lokalde oturmak maaştan keser.",
+    "mehaz": "Görevli bulunduğu sırada görev gereği olmaksızın veya amirin izni olmadan resmi kıyafet ile kahvehane, kıraathane, lokal, kulüp ve benzeri yerlerde oturmak.",
+    "aciklama": "Madde 'görev gereği olmaksızın veya amirin izni olmadan' der ve yerleri 'kahvehane, kıraathane, lokal, kulüp ve benzeri' sayar; özet yalnız lokali anıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax08",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — İL DIŞI VE ARAÇ KÖTÜYE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Amirden izinsiz il dışına çıkma ile devlet aracını/emrindekileri özel işte kullanmayı, üç ayrı sahneyle tek kartta toplamış.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "7068 DİSİPLİN • AYLIKTAN KESME — İL DIŞI VE ARAÇ KÖTÜYE",
+    "aciklama": "Başlık yarım kalmış: 'ARAÇ KÖTÜYE' (kötüye kullanma) anlamsız; doğrusu 'ARAÇ KÖTÜYE KULLANMA' ya da 'ÖZEL İŞTE ARAÇ'."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İzinsiz il dışı ve aracı özele kullanmak maaştan keser.",
+    "mehaz": "Emrinde çalışanları veya Devletin araç ve gereçlerini idarece kabul edilebilir bir mazereti olmaksızın özel işlerinde kullanmak.",
+    "aciklama": "Tek kartta iki ayrı madde (3.a.8 il sınırı, 3.a.9 özel iş) var; 'aracı özele kullanmak' bozuk Türkçe ve 'emrinde çalışanları' kullanmayı özetten düşürüyor; görselde '3' yanındaki '1 1 1' madeni paralar anlamsız."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax09",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — KİMLİK KARTI KAYBI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Personel kimlik kartını kabul edilebilir neden olmadan kaybetmenin 3 güne kadar kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Kimlik kartını kaybetmek maaştan keser.",
+    "mehaz": "Kendisine verilmiş olan personel kimlik kartını kabul edilebilir bir neden olmaksızın kaybetmek.",
+    "aciklama": "Özet 'kabul edilebilir bir neden olmaksızın' koşulunu atlıyor; öğrenen her kayıp kimlik için kesme sanabilir. Panolarda koşul var, çivilemede yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax10",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — HASTALIĞI ABARTMA",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Hastalığı abartarak veya yokken varmış gibi gösterip mesaiye katılmamayı alışkanlık hâline getirmeyi anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "SAHTE HASTALIK DİSİPLİN SUÇUDUR!",
+    "mehaz": "Bazı isteklerini yerine getirmek, kişisel bir menfaat sağlamak, görev veya sorumluluktan kaçmak gibi amaçlarla hastalığını abartmak veya olmadığı halde bir rahatsızlığı varmış gibi göstererek günlük mesainin bir kısmına katılmamayı alışkanlık haline getirmek.",
+    "aciklama": "Pano tek seferlik sahte hastalığı suç sayıyormuş gibi; madde 'günlük mesainin bir kısmına katılmamayı alışkanlık haline getirmek' şartı arar."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Hastalığı bahane edip mesai kaçırmak maaştan keser.",
+    "aciklama": "Çivilemede 'alışkanlık haline getirmek' unsuru yok; tek sefer kaçırma da ceza sanılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax11",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — VATANDAŞI OYALAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yer/kişi soranlara cevap vermeme, baştan savma ve haksız yere bekletmenin 3 güne kadar kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "SORULARI BAŞTAN SAVMAK DİSİPLİN SUÇUDUR!",
+    "mehaz": "Herhangi bir yolu, yeri veya kişiyi arayıp soranlara cevap vermemek, baştan savmak.",
+    "aciklama": "Madde 'herhangi bir yolu, yeri veya kişiyi arayıp soranlara cevap vermemek, baştan savmak' der; görsel bunu genel 'sorular' diye genişletmiş. ('Haksız bekletme' doğru.)"
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3ax12",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — GÖREV SAVSAKLAMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Savsaklama, selamlama kuralına uymama, protokol ihlali ve görev dışı işle uğraşmayı dört kutuda anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "GÖR EV DİSİP LİNİ",
+    "mehaz": "Görevde kayıtsızlık göstermek, görevi savsaklamak veya geçerli bir özrü olmaksızın belirtilen sürede bitirmemek.",
+    "aciklama": "Ortadaki büyük levhada kırmızı çatlak harfleri ikiye bölüyor ('GÖR EV', 'DİSİP LİNİ'); başlık zor okunuyor."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Savsaklama selamlama protokol kusuru maaştan keser.",
+    "mehaz": "Resmi protokol kurallarına aykırı tavır ve davranışlarda bulunmak.",
+    "aciklama": "Dört fiilden 'görevdeyken ilgisiz işle uğraşma' özette yok; ifade bağlaçsız, telgraf üslubu. 'Resmi protokol sırasını bozma' maddenin 'resmi protokol kurallarına aykırı tavır' ifadesinden dar."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx01",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — ONUR KIRICI SÖZ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Aynı rütbedeki, ast veya mesai arkadaşına onur kırıcı söz ve hakaretin 4-10 gün aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+    "mehaz": "Kendisi ile aynı rütbede çalışanlara, astlarına veya mesai arkadaşlarına karşı onur kırıcı söz söylemek, davranışta bulunmak veya söz, yazı ya da eylemle hakaret etmek.",
+    "aciklama": "Bu bentte 'kabul edilebilir neden' koşulu yoktur; onur kırıcı söz için geçerli neden aranmaz. Panel yanlış koşul ekliyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Arkadaşa hakaret dört-on gün maaştan keser.",
+    "aciklama": "Ast ve 'davranış/yazı/eylem' yok; görev sırasında kişilere onur kırıcı söz (11-15 gün) ile ayrım da yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx02",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — BELGE VE MÜHÜR KAYBI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Resmi belge/evrak ile mühür veya beratın kaybının 4-10 gün aylıktan kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN KAYIP DİSİPLİN SUÇUDUR!",
+    "mehaz": "Mühür veya beratını kabul edilebilir bir neden olmaksızın kaybetmek.",
+    "aciklama": "'Kabul edilebilir neden' koşulu yalnız mühür/berat bendinde var; resmi belge/evrak kaybı bendinde yok. Tek panel her ikisine de uygulanıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Resmi evrak ve mühür kaybı dört-on gün keser.",
+    "aciklama": "Berat çivilemede yok; 've' ile iki ayrı bent birleştirilmiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx03",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — DEVLET MALI HASARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Önlem almama/tedbirsizlik yüzünden devlet malının hasar görmesi veya kaybolmasının 4-10 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+    "mehaz": "Önlem almamak veya tedbirli davranmamak yüzünden Devlet malı eşyanın hasar görmesine veya kaybolmasına neden olmak.",
+    "aciklama": "Bu bentte 'kabul edilebilir neden' koşulu yok; panel yanlış koşul ekliyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Tedbirsizlikle Devlet malına zarar dört-on gün keser.",
+    "aciklama": "'Kaybolma' çivilemede yok. Motorlu araç/makine için ağır kusurda 6 ay durdurma olduğu ayrımı verilmemiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx04",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — İZİNSİZ YERDE OYUN",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Personelin giremeyeceği kahvehane/lokal/kulüpte oyun oynamanın 4-10 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "İzinli yer dışında oyun oynamak dört-on gün keser.",
+    "mehaz": "İzinli olduğu zamanlarda resmi kıyafetle, izinli olmadığı zamanlarda görevli olmaksızın resmi veya sivil kıyafetle, personelin girmesine veya oturup eğlenmesine izin verilen yerler dışındaki kahvehane, lokal, kulüp veya benzeri yerlerde oyun oynamak.",
+    "aciklama": "Madde iki durum sayar: izinliyken resmi kıyafetle; izinli değilken görevli olmaksızın resmi veya sivil kıyafetle — 'personelin girmesine veya oturup eğlenmesine izin verilen yerler dışındaki' yerlerde. 'İzinli yer dışı' ifadesi izin (tatil) kavramıyla karışıyor, kıyafet/izin durumu görselde yok."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx05",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — 2 GÜNE KADAR GELMEME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 4,
+   "genel": 6
+  },
+  "ozet": "24 saatten fazla ve 2 güne kadar izinsiz gelmemenin 4-10 gün kesme gerektirdiğini anlatıyor; alt kutular önceki kartın içeriğini taşıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "İZİNLİ YER DIŞI",
+    "mehaz": "İzinsiz veya kurumunca kabul edilebilir bir özrü olmaksızın yirmidört saatten fazla ve iki güne kadar (ikinci gün dahil) göreve gelmemek.",
+    "aciklama": "Alt dört kutu ('İZİNLİ YER DIŞI', 'OYUN OYNAMA', 'KAHVEHANE / LOKAL / KÜLÜP') bu maddeyle ilgisiz; 'izinsiz yerde oyun' kartından kopyalanmış. Madde gelmeme süresiyle ilgili."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "DEVAMSIZ",
+    "aciklama": "Takvim üzerindeki daire ve çarpılar (2, 4, 6, 7-8-13) tutarsız, hangi günlerin devamsızlık olduğu anlaşılmıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx06",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — DEVİR-TESLİM VE İADE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Devir-teslim yapmadan veya süre dolmadan görevden ayrılma ve araç-gereci iade etmemeyi anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "2) tamamlanamazsa süresinde",
+    "mehaz": "Yükümlü bulunduğu devir ve teslim işlemlerini tamamlamadan ya da devir ve teslim işleri tamamlanamadığı takdirde ilgili mevzuatında belirtilen süre dolmadan görev yerinden ayrılmak.",
+    "aciklama": "Madde etiketi yarım: devir-teslim tamamlanamazsa 'mevzuatta belirtilen süre dolmadan ayrılma' denmeli; cümle bitmiyor. Ayrıca '3) araç-gereci iade etmeme' 'görev sonunda/istendiği halde' koşulunu içermiyor."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TAKVİP FORMU",
+    "aciklama": "Devir-teslim listesinde 'TAKVİP FORMU' anlamsız (muhtemelen 'TAKVİM'/'TAKİP'). Ayrıca saat 8:00 gösterirken 'NÖBET BİTTİ 23:59' yazıyor (tutarsız)."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Teslim yapmadan ayrılmak malı iade etmemek dört-on gün keser.",
+    "mehaz": "Görevle ilgili resmi belge, araç ve gereçleri görevin sona ermesine ya da kurumca istenmesine rağmen geri vermemek.",
+    "aciklama": "'malı' yerine araç-gereç/belge; 'görevin sona ermesine ya da kurumca istenmesine rağmen' koşulu yok; bağlaçsız cümle."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3bx07",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — ÜNİFORMA GİYMEME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İzin verilen haller dışında üniforma giymemenin 4-10 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+    "mehaz": "İzin verilen haller dışında üniforma giymemek.",
+    "aciklama": "Bu bentte 'kabul edilebilir geçerli neden' ifadesi yok; madde 'izin verilen haller dışında' der. Panel kavramı farklı kuruyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3cx01",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — 3 GÜNE KADAR GELMEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İki günden fazla, üç güne kadar (üçüncü gün dahil) izinsiz gelmemenin 11-15 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Üç güne kadar gelmemek en ağır kesmedir.",
+    "mehaz": "İzinsiz veya kurumunca kabul edilebilir bir özrü olmaksızın iki günden fazla ve üç güne kadar (üçüncü gün dahil) görevine gelmemek.",
+    "aciklama": "'İzinsiz veya özürsüz' koşulu çivilemede yok; 'en ağır kesme' ifadesi aylıktan kesmenin en üst kademesi (11-15 gün) olduğu için doğru ama tam cümle değil."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3cx02",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — ÇAĞRIYA DÖNMEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "İzinliyken çağrıldığı halde kabul edilebilir özrü olmadan makul sürede göreve dönmemenin 11-15 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Çağrıya rağmen dönmemek en ağır kesmedir.",
+    "aciklama": "Çivileme satırı alt şerit içinde çok küçük harfli; bu ekranda diğer kartlara göre daha az okunur."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3cx03",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — OLAYI İLETMEME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Amir ve üstlerine iletilmesi gereken olay, bilgi ve emirleri zamanında iletmemenin 11-15 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+    "mehaz": "Amir ve üstlerine iletilmesi gereken olay, bilgi ve emirleri zamanında iletmemek.",
+    "aciklama": "Bu bentte 'kabul edilebilir geçerli neden' koşulu yok; madde yalnız 'zamanında iletmemek' der."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Olayı zamanında iletmemek en ağır kesmedir.",
+    "aciklama": "Çivileme satırının sonu sağ alttaki '11-15 GÜN KESME' kutusuna çarpıyor; 'ÖNEMLİ OLAY / -BİLGİ / EMİR' etiketinde artık tire var."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3cx04",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — KİŞİYE ONUR KIRICI SÖZ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Görev sırasında kişilere onur kırıcı söz/davranışın 11-15 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "KABUL EDİLEBİLİR GEÇERLİ NEDEN OLMADAN DİSİPLİN SUÇUDUR!",
+    "mehaz": "Görev sırasında kişilere karşı onur kırıcı söz söylemek veya davranışta bulunmak.",
+    "aciklama": "Bu bentte 'kabul edilebilir geçerli neden' koşulu yok; panel yanlış koşul ekliyor."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Görevde kişiye onur kırıcı söz en ağır kesmedir.",
+    "aciklama": "Çivileme satırı sağ alttaki '11-15 GÜN KESME' kutusuyla çakışıyor, sonu kutuya değiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_3cx05",
+  "baslik": "7068 DİSİPLİN • AYLIKTAN KESME — SORUŞTURMAYI UZATMA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Denetleme/soruşturmayı uzatma, raporları süresinde vermeme ve soruşturmayı eksik bırakmanın 11-15 gün kesme gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Soruşturmayı uzatmak eksik bırakmak en ağır kesmedir.",
+    "mehaz": "Denetleme ve soruşturmaları uzatmak, denetleme raporları ve soruşturma raporlarını süresinde ilgili yerlere vermemek veya göndermemek ya da kabul edilebilir bir neden olmadan soruşturmayı eksik bırakmak.",
+    "aciklama": "Madde 'denetleme ve soruşturmaları uzatmak', 'raporları süresinde vermemek veya göndermemek' ve 'kabul edilebilir neden olmadan eksik bırakmak' der; görselde denetleme yok, 'rapor vermeme' çivilemeden düşmüş, 'kabul edilebilir neden' yalnız eksik bırakmada geçerli olduğu belirtilmemiş."
+   }
+  ]
+ },
+ {
+  "gorsel": "disiplin/disiplin_m8_4ax01",
+  "baslik": "7068 DİSİPLİN •  KISA DURDURMA — GÖREVLE İLGİLİ YALAN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Amir ve memurlara görevle ilgili yalan söylemenin kısa süreli durdurma (4 ay kademe ilerlemesi durması) gerektirdiğini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Görevle ilgili yalan kademeyi dört ay durdurur.",
+    "mehaz": "Amir ve memurlara görevle ilgili olarak yalan söylemek.",
+    "aciklama": "Kısa süreli durdurma 'kademe ilerlemesinin durdurulması' demektir (doğru), ancak 'kademe' kavramı ve hem 'kısa süreli durdurma' hem 'dört ay' ilişkisi açıklanmıyor; 'amir ve memurlara' yerine yalnız amir sahnesi var."
+   },
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "GÖREVLE İLGİLİ YALAN SÖYLEME SUÇTUR!",
+    "aciklama": "'Suçtur' ifadesi ceza hukuku suçu gibi okunur; mehaz disiplin cezası fiilidir. 'AMİR MÜHRÜ' rozeti uydurma."
+   }
+  ]
+ }
+]

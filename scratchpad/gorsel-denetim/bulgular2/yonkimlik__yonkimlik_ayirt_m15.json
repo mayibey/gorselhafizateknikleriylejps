@@ -1,0 +1,9 @@
+{"gorsel":"yonkimlik/yonkimlik_ayirt_m15","acildi":true,
+"baslik":"KİMLİK BİLDİRME YÖNETMELİĞİ · M.15 AYIRT — AYIRT: MİSAFİR / BARINAN / ÇALIŞAN",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Üç kapıyla misafir (konutta 30 günü aşan), barınan (iş yerinde çalışmadan yatan) ve çalışan (tezgâhtaki) ayrımı yapılıyor; hepsi için üç gün bildirim süresi ve 'barınıyor' hanesine tik notu veriliyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"ÜÇ GÜN","mehaz":"belgesi 24 saat, (b) bendi kapsamında olanların belgesi üç gün içinde en yakın yetkili genel kolluk örgütüne verilir.","aciklama":"Üç gün süresi misafir (m.15), barınan (m.10) ve 8(b) iş yerindeki çalışan için doğru; ancak m.6 kapsamındaki konaklama tesislerinde çalışan için süre 24 saattir (m.8/a). Görsel ayrımı belirtmeden tüm üçüne tek süre veriyor."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"FİZİKSEL ÇIKIŞ SERBEST","mehaz":"","aciklama":"Mehazda misafirin ayrılışında bildirim yapılmayacağına dair bir hüküm bulunmadı; 'ayrılış bildirimi' çarpılı belge yönetmelikte olmayan bir hükmü ima ediyor olabilir. Doğrulanamadı."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"AYNI KİŞİ BURADA YATIYORSA \"BARINIYOR\" HANESİNE TİK","mehaz":"kişi aynı zamanda o iş yerinde barınıyorsa, bu belgenin ilgili hanesi işaretlenir.","aciklama":"Kural m.10'dan gelir, başlıkta yalnız M.15 yazıyor; madde numarası eksik (başlık M.15, içerik m.8, 10 ve 15)."}
+]}

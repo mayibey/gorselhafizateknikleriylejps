@@ -1,0 +1,9 @@
+{"gorsel":"yoncocuktedbir/yoncocuktedbir_ozet_surexayirt","acildi":true,
+"baslik":"ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ • SÜRE — BÜTÜN SÜRELER BİR ARADA",
+"puan":{"dogruluk":7,"yazim":9,"ogreticilik":4,"genel":6},
+"ozet":"Altı kapının önünde duran adam, 3-5-10-30 gün ve 3-6 ay sürelerini kapı simgeleriyle sıralıyor; ancak gün/ay birimi yalnız bir kısmında var ve süreler hangi işleme bağlı belirtilmiyor.",
+"bulgular":[
+{"tur":"ogreticilik","agirlik":"yuksek","kesinlik":"kesin","alinti":"Üç hâkim kararı, beş başvuru, on plan, otuz azami acil, üç ay denetim, altı ay usul.","mehaz":"Kurum tarafından ... en geç beş gün içinde çocuk hâkimine müracaat edilir. Hâkim tarafından, üç gün içinde talep hakkında karar verilir.","aciklama":"ÇİVİLE satırı 3, 5, 10, 30 için 'gün' demiyor; 'üç hâkim kararı' üç tane karar gibi okunuyor, oysa hâkim üç gün içinde karar verir. Sınavda sayının neye bağlandığı sorulur; satır bunu vermiyor. 'Başvuru' kimin kime başvurusu olduğu da belirsiz."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"3 ay denetim","mehaz":"Tedbir kararını veren mahkeme veya çocuk hâkimi, tedbir kararlarının uygulanmasını ... en geç üçer aylık sürelerle incelettirir.","aciklama":"'En geç' (üst sınır) ve neyin denetlendiği (tedbirin uygulanması, mahkemenin incelettirmesi) belirtilmiyor."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"6 ay usul","mehaz":"Danışmanlık tedbirini yerine getirmekle sorumlu kurumlar, bu Yönetmeliğin yayımından itibaren altı ay içinde uygulama usul ve esaslarını oluşturarak ...","aciklama":"Bu altı ay yönetmeliğin yayımına bağlı geçmişte kalmış kurumsal süredir, çocuk için geçerli bir güncel süre değil; sınavlık süre sanılıp ezberlenebilir. Madde 8/akıl hastası çocuk için 'en geç altışar aylık' dönem ise ayrı bir süredir ve görselde yok."}
+]}

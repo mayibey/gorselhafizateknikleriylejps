@@ -1,0 +1,518 @@
+[
+ {
+  "gorsel": "cevre/cevre_m12_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.12 — DENETİM DEVRİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Denetimin DKMP'de, askerî bölge/tatbikatta ve diğer hükümlerde Bakanlıkta olduğu, devredilebildiği şemayla anlatılıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m12_2",
+  "baslik": "2872 ÇEVRE KANUNU • M.12 — BİLGİ/BELGE VERME + ANALİZ GİDERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Denetimde bilgi-belge verme ve analiz giderini karşılama zorunluluğu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m15_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.15 — DÜZELTME SÜRESİ: TEK DEFA, EN ÇOK 1 YIL.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tek defa en çok bir yıl düzeltme süresi, düzelmezse durdurma.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m15_2",
+  "baslik": "2872 ÇEVRE KANUNU • M.15 — TEHLİKE/İZİNSİZ → SÜRE VERİLMEKSİZİN DURDURMA.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Tehlike veya izinsiz faaliyette süre verilmeden derhal durdurma.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m15_3",
+  "baslik": "2872 ÇEVRE KANUNU • M.15 — ÇED VS PROJE TANITIM DOSYASI: KİM DURDURUR.",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "ÇED yoksa Bakanlık, proje tanıtım dosyası yoksa mülkî amir durdurur.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m20_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 — İDARİ PARA CEZASI REJİMİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Madde 20'nin idari para cezası rejimi olduğu, hapis içermediği vurgulanıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "her ihlal ayrı makbuz",
+    "aciklama": "Görselde 'her ihlal ayrı makbuz' diye vurgulanıyor; bu ifade mehazda doğrulanamadı, eklenmiş yorum olabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cevre/cevre_m20_2",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 — DENİZ KİRLİLİĞİ: GROSTON + TEHLİKELİ MADDEDE x10",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 6
+  },
+  "ozet": "Deniz kirliliğinde ceza grostona göre artar, tehlikeli maddede on kat.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Deniz cezası grostona göre artar, tehlikeli madde deşarjında on kat olur.",
+    "aciklama": "Görseldeki 1/10/100 groston basamakları ve 'on kat' bağlanışı mehazdaki groston dilimleriyle birebir doğrulanamadı; tutar basamakları şematik.",
+    "mehaz": "Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cevre/cevre_m20_3",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 — GEMİ KENDİ GİDERİRSE 1/3",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Gemi kirliliği kendisi giderirse cezanın üçte biri uygulanır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m20_4",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 — TEHLİKELİ ATIK: ÜLKEYE SOKMAK/ BİLDİRİMSİZ İHRAÇ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Tehlikeli atığın ülkeye sokulması, bildirimsiz ihraç ve transit en ağır idari para cezası.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m20_5",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 —",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "ÖÇK iki kat, kurum/işletme üç kat; on kata artırma yetkisi Cumhurbaşkanında.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ÖÇK iki kat kurum üç kat, on kata artırma yalnız Cumhurbaşkanında.",
+    "aciklama": "Cumhurbaşkanı yetkisi 'on katına KADAR' artırmadır; görsel 'on kata artırma' diyerek yetkiyi kesin on kat gibi gösteriyor.",
+    "mehaz": "Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir."
+   }
+  ]
+ },
+ {
+  "gorsel": "cevre/cevre_m26_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.26 — ADLİ CEZA: YANLIŞ/YANILTICI BİLGİ",
+  "puan": {
+   "dogruluk": 6,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 6
+  },
+  "ozet": "Yanlış/yanıltıcı bilgi 6 ay-1 yıl hapis; belgede TCK sahteciliği.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Yanıltıcı bilgi altı aydan bir yıla hapis, yanıltıcı belge ayrıca sahteciliktir.",
+    "aciklama": "Mehazda suç yalnız 12. maddedeki bildirim ve bilgi verme yükümlülüğüne aykırı yanlış bilgi içindir; kapsam görselde belirtilmiyor, 'yanıltıcı belge ayrıca sahtecilik' mehazda yok.",
+    "mehaz": "Bu Kanunun 12 nci maddesinde öngörülen bildirim ve bilgi verme yükümlülüğüne aykırı olarak yanlış ve yanıltıcı bilgi verenler, altı aydan bir yıla kadar hapis cezası ile cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "cevre/cevre_m26_ayirtx20x26",
+  "baslik": "2872 ÇEVRE KANUNU • M.20 - M.26 AYIRT — İDARİ CEZA (M.20) VS ADLİ CEZA (M.26)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "M.20 idari para, M.26 adli hapis ayrımı.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m27_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.27 — İDARİ CEZA + DİĞER KANUN CEZASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Çevre idari cezası diğer kanun cezasını engellemez, ikisi birlikte uygulanır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m28_1",
+  "baslik": "2872 ÇEVRE KANUNU • M.28 - KİRLETENİN KUSURSUZ SORUMLULUĞU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kirletenin kusuru olmasa da zarardan sorumlu olduğu.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_m28_2",
+  "baslik": "2872 ÇEVRE KANUNU • M.28 — TAZMİNAT ZAMANAŞIMI: 5 YIL",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Tazminat talebi öğrenme gününden 5 yılda zamanaşımına uğrar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "cevre/cevre_ozet_ozet",
+  "baslik": "2872 ÇEVRE KANUNU • ÖZET — 2872 ÇEVRE KANUNU ÇEKİRDEK",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "m.12, 15, 20, 26, 28 özeti.",
+  "bulgular": [
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "denetim aslen Bakanlıkta",
+    "aciklama": "Denetimin aslen Bakanlıkta olduğu söylenirken Devlet Su Müdürlüğü/DKMP gibi istisnalar atlanıyor; özette eksik kalıyor."
+   },
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "ÖÇK iki kat kurum üç kat, on kata artırma",
+    "aciklama": "'CB x10' etiketi 'on katına kadar' yetkisini mutlak on kat gösteriyor.",
+    "mehaz": "Bu maddede öngörülen ceza miktarlarını on katına kadar artırmaya Cumhurbaşkanı yetkilidir."
+   },
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "2872 ÇEVRE KANUNU ÖZET — 2872 ÇEVRE KANUNU ÇEKİRDEK",
+    "aciklama": "Başlıkta kanun adı ikinci kez tekrarlanıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m10_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • M.10 — YATISIZ İŞYERİNDE YATMA YASAĞI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Yatısız işyerinde yalnız sahip ve çalışan yatabilir, sabahçı kahvesi izin şartlı.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "TERMÖüE tL_7",
+    "aciklama": "Sahnedeki küçük tabela/etiketlerden biri okunaksız; sahne kalabalık."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m11_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • M.11 — YÖNETİCİ / KAPICI KONTROL YÜKÜMÜ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Yönetici ve kapıcı binayı kontrol eder, aykırılığı genel kolluğa bildirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m15_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • CEZA — İDARİ PARA CEZASI TABLOSU",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Ceza kademeleri (en ağır, temel, orta) ve cezayı mülki amirin verdiği.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Cezayı mahalli mülki amir verir, yalan belge ayrı cezadır.",
+    "aciklama": "Tabloda tutar yok (250/20/100 TL); yalnız kademe adı var, sınavda tutar sorulabilir.",
+    "mehaz": "3 ve 4 üncü maddelerdeki yükümlülüklerden her birine aykırı hareket edenlere ikiyüzelli Türk Lirası idari para cezası verilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m1_1",
+  "baslik": "1774 Kimlik Bildirme Kanunu • M.1 — KAPSAM: ASKERİ TESİS HARİÇ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kapsam; konaklama, işyeri, konut, marina, araç/gemi kiralama; askerî tesis hariç.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "1774 Kimlik Bildirme Kanunu • M.1 — KAPSAM: ASKERİ TESİS HARİÇ",
+    "aciklama": "Başlık büyük/küçük harf yönünden diğer kartlardan farklı."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m2_1",
+  "baslik": "M.2 — KONAKLAMA TESİSİ: GÜNÜ GÜNÜNE",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Konaklayanın kimlik ve giriş-çıkışı günü gününe tutulur.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "'LOS.24",
+    "aciklama": "Kayıt defterindeki örnek satır ve tarihler okunaksız."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m3_1",
+  "baslik": "1774 Kimlik Bildirme Kanunu M.3 - İŞLETİCİ BİLDİRİMİ: AÇILMADAN / 24 SAAT",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İşletici açılmadan önce, değişiklik 24 saatte bildirilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m4_1",
+  "baslik": "1774 Kimlik Bildirme Kanunu • M.4 - ÇALIŞAN BİLDİRİMİ: 24 SAAT + KİMLİK KARTI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Çalışanın işe giriş ve ayrılışı 24 saatte bildirilir, kimlik kartı verilir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m6_1",
+  "baslik": "1774 Kimlik Bildirme Kanunu • M.6 — İŞYERİ / YURT: 3 GÜN + MUHTAR ONAYI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "İşyeri/yurt girişi 3 günde bildirilir; kâğıtta muhtar onayı, e-ortamda yok.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m7_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU'M.7 - GEÇİCİ YER DEĞİŞTİRME: 30 GÜN / 3 GÜN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konutta 30 günden fazla misafir ve mevsimlik göçte 3 günde bildirim.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "\"30 GÜN” yalnızca EŞİK”tir.",
+    "aciklama": "Tırnak işaretleri dengesiz (açılış düz, kapanış kıvrık ve eksik)."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m7_2",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • M.7 - MEVSİMLİK TARIM İŞÇİSİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Mevsimlik tarım işçisinin kimliğini doğrudan kolluk alır, ÇSGB ile paylaşılır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_m9_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU M.9 — KİMLİK İSPATI ŞARTI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Kimliğini ispat edemeyen barındırılmaz, çalıştırılmaz.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_mek1_1",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU EK M.1 — KONAKLAMA TESİSİ: ANLIK BİLDİRİM",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konaklama tesisinden karakol terminaline anlık kayıt.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "AHMET YILMAZ 12345678901 30.06.2025",
+    "aciklama": "Örnek kayıt bellidir kurgu (sahte TC no, yıl damgalı tarih); yalnız örnek olduğu belirtilmiyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_mek1_2",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU EK M.1— TERMİNAL CEZASI VE TEKRAR",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Terminale bağlanmama en ağır ceza, tekrarda iki kat, aynı yıl dördüncüde ruhsat iptal.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "TEK22EDA RUHSAT 2 KAT",
+    "aciklama": "Sağ alttaki etiketin 'TEKRARDA' kelimesi bozulmuş, OCR da aynı bozukluğu veriyor; ayrıca 'tekrarda ruhsat 2 kat' etiketi hükmü karıştırıyor (2 kat ceza, ruhsat değil).",
+    "mehaz": "tekrarı hâlinde en son kesilen para cezasının iki katı uygulanır; dördüncüsünde işletme ruhsatları iptal edilir"
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_mek3_1",
+  "baslik": "1774 Kimlik Bildirme Kanunu • EK M.3 — ARAÇ / GEMİ KİRALAMA: GPS + ANLIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Kiralık araç/gemi kaydı, anlık bildirim, GPS ve 3 yıl konum saklama.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "sahte kimlik / veri sızdırma: TCK CEZA",
+    "aciklama": "Sağ üst köşedeki TCK cezası sahnesi ana hükümden dikkat dağıtıyor; TCK atfı mehazda yalnız genel atıf."
+   }
+  ]
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_ozet_ozet",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • ÖZET — KİMLİK BİLDİRME BİR BAKIŞTA",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kimlik bildirme akışı: günü gününe, 24 saat, 3 gün, 30 gün, ispatsız barındırma yasağı, anlık bildirim.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "kimlikbildirme/kimlikbildirme_ozet_surexayirt",
+  "baslik": "1774 KİMLİK BİLDİRME KANUNU • SÜRELER — AYIRT — SÜRELER: 24 SAAT / 3 GÜN / 30 GÜN",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "24 saat işletici-çalışan, 3 gün işyeri-yurt-göç, 30 gün misafir eşiği ayrımı.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "1774 KİMLİK BİLDİRME KANUNU • SÜRELER — AYIRT — SÜRELER: 24 SAAT / 3 GÜN / 30 GÜN",
+    "aciklama": "Başlıkta 'SÜRELER' iki kez geçiyor."
+   }
+  ]
+ }
+]

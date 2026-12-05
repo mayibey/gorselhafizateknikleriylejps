@@ -1,0 +1,22 @@
+{"gorsel": "kulturtabiat/kulturtabiat_m64_1", "acildi": true,
+ "baslik": "2863 KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU · M.64 — BULANLARA İKRAMİYE (%80 / %40)",
+ "puan": {"dogruluk": 7, "yazim": 10, "ogreticilik": 7, "genel": 7},
+ "ozet": "Terazinin iki kefesinde başkasının arazisinde %80'in yarı yarıya paylaşılmasını, Devlet arazisinde %40'ı; altta kendi mülkünde ikramiye olmamasını ve birden fazla bulanda eşit paylaşımı gösteriyor.",
+ "bulgular": [
+  {"tur": "yanlis_hukum", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Bakanlıkça uygun görülen eserler için geçerlidir.",
+   "mehaz": "Nerede bulunursa bulunsun haber verilen kültür varlığı korunması gerekli nitelikte olmadığı takdirde haber verenlere bu Kanunun 25 inci maddesindeki işlem uygulanır. Ayrıca ikramiye verilmez.",
+   "aciklama": "Madde 64'te 'Bakanlıkça uygun görülen eserler için geçerlidir' diye bir şart yok. Ikramiye, süresinde haber verilmesine bağlı; Bakanlık yalnız varlığın değerini dikkate alarak bedeli takdir eder. Korunması gerekli nitelikte olmayan varlıkta ikramiye verilmez, 'uygun görülen' ifadesi bunu doğru anlatmıyor."},
+  {"tur": "ogreticilik", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "BAŞKASININ ARAZİSİ → %80 yarı yarıya",
+   "mehaz": "takdir olunacak bedelin % 80'i ikramiye olarak bulan ile mülk sahibi arasında yarı yarıya paylaştırılır.",
+   "aciklama": "%80 bulan ile mülk sahibinin toplam payıdır (her biri %40); görsel ve 'ÇİVİLE' satırındaki 'başkasında 80 yarı yarıya' ifadesi, her birine %80 verilir gibi okunabilir. Takdir olunan bedelin yüzdesi olduğu ve toplam olduğu belirtilmemiş."},
+  {"tur": "eksik_unsur", "agirlik": "orta", "kesinlik": "kesin",
+   "alinti": "Kendi mülkünde ikramiye yok, başkasında 80 yarı yarıya, Devlet arazisinde 40 bulana.",
+   "mehaz": "Türkiye Cumhuriyeti sınırları içinde ... bulunan taşınır kültür varlıklarını 4 üncü maddede yazılı makam ve mercilere, aynı maddede yazılı süreler içerisinde haber verenlere:",
+   "aciklama": "İkramiyenin ön şartı olan 3 gün içinde haber verme (m.4) görselde ve özette hiç geçmiyor."},
+  {"tur": "ogreticilik", "agirlik": "dusuk", "kesinlik": "şüpheli",
+   "alinti": "BULUNTUNUN YERİ ikramiyeyi belirler.",
+   "mehaz": "",
+   "aciklama": "Ifade doğru yönde ama belirsiz; hangi yerin hangi oranı doğurduğunu söylemiyor, kenar kutuya sıkıştırılmış."}
+ ]}

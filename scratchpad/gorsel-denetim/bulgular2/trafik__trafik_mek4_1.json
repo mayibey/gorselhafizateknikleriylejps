@@ -1,0 +1,8 @@
+{"gorsel":"trafik/trafik_mek4_1","acildi":true,"baslik":"2918 Karayolları Trafik Kanunu · EK M.4 — ÖLÜMLÜ KAZADA OTOBÜS İŞLETİCİSİNİN TEŞHİRİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+"ozet":"Ölümlü otobüs kazasında sürücü, plaka ve işletici unvanının duyurulmasının sır/itibar ihlali sayılmadığını, panoda sürücü-plaka-firma üçlüsüyle gösteriyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"unvanının basında ilanı sırrın ifşaı veya ticari itibar ihlali sayılmaz.","mehaz":"kamuoyuna görüntülü ve yazılı olarak, kusur oranlarından söz edilmeksizin ilanı, sırrın ifşaı ve ticari itibarın ihlali sayılmaz.","aciklama":"Kanun 'televizyon ve basın organları aracılığı ile görüntülü ve yazılı' ilan der; görselde 'basında' denip televizyon ve görüntülü/yazılı unsuru verilmiyor, sahne ise büyük bir ilan panosu gibi (kanunda pano yok)."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Ölümlü otobüs kazasına karışan araç ve sürücüye ilişkin","mehaz":"Karayollarında yolcu taşımacılığı yapan otobüs ve benzeri taşıtların karışmış olduğu ölümlü trafik kazası sonuçlarının;","aciklama":"'Yolcu taşımacılığı yapan otobüs ve benzeri taşıtlar' kapsamı verilmiyor; yalnız otobüs görünüyor."},
+{"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KENT YOLCULUK","mehaz":"","aciklama":"Örnek firma adı (KENT YOLCULUK TURİZM VE TAŞIMACILIK A.Ş.) uydurma; gerçek firmayla karışabilir, örnek olduğu belirtilmemiş."}
+]}

@@ -1,0 +1,9 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_ayirt_m6","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.6/9 — SUBAY ↔ ASTSUBAY NİTELİKLERİ",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+"ozet":"Jandarma tulumlu genç iki başvuru masası arasında kalıyor; solda subay (en az 4 yıl, yaş 27/lisansüstü 32), sağda astsubay (branşa göre okul, 4+ yıl için 27, daha az için 24) ve ortak nitelikler listeleniyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Subay hep 4 yıl üniversite,","mehaz":"En az 4 yıl süreli fakülte veya yüksekokul mezunu olmak.","aciklama":"Üstte doğru 'EN AZ 4 YIL' yazıyor ama ÇİVİLE satırı 'hep 4 yıl üniversite' diyor: 'en az' kayboluyor, 'fakülte veya yüksekokul' yerine 'üniversite' deniyor. Sınavda yanlış sabitleme yaptırabilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"yaş 27 ya da 24.","mehaz":"müracaat yapılan yılın Ocak ayının ilk günü itibariyle yirmi yedi yaşını, lisansüstü öğrenimlerini tamamlamış olanlar için otuz iki yaşını bitirmemiş olmak.","aciklama":"Görselde yaş 'YAŞ 27' diye çıplak veriliyor; 'yaşını bitirmemiş olmak' (üst sınır) ve ölçüm tarihi (müracaat yılının 1 Ocak'ı) yok. ÇİVİLE'deki '27 ya da 24' ise subay için 32 lisansüstü ayrımını da silip iki sınıfı karıştırıyor."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GKB’nin belirlediği","mehaz":"Kuvvet komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının teklifi üzerine Genelkurmay Başkanlığınca tespit edilecek bölüm veya branşlarda","aciklama":"GKB kısaltması açılmıyor; Jandarma tulumlu karakterle birlikte 'Jandarma Genel Komutanlığı' sanılabilir, oysa mehazda belirleyen Genelkurmay Başkanlığıdır (teklif jandarma/kuvvet komutanlıklarından)."}
+]}

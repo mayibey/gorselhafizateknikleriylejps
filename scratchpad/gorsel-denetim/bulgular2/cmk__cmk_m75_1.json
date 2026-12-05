@@ -1,0 +1,10 @@
+{"gorsel":"cmk/cmk_m75_1","baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.75-78 — BEDEN MUAYENESİ VE ÖRNEK ALMA","acildi":true,
+"puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+"ozet":"Madde 75-78 dört panelde: örnek türleri, hâkim/savcı kararı ve 24+24 saat, iki yıl altı yasağı, mağdur rızası, kadın hekim, genetik inceleme; ancak 'sadece hekim' ve 'kadın hekim' ifadeleri kanundan sıkı.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"SADECE HEKİM YAPAR","mehaz":"alınması, ancak tabip veya sağlık mesleği mensubu diğer bir kişi tarafından yapılabilir.","aciklama":"Kanun yalnız hekime değil, tabip veya sağlık mesleği mensubu diğer kişiye de izin verir. 'Sadece hekim' yanlış öğretir."},
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"kadını kadın hekim muayene eder","mehaz":"Kadının muayenesi, istemi halinde ve olanaklar elverdiğinde bir kadın hekim tarafından yapılır.","aciklama":"Madde 77 kadının isteme bağlı ve olanaklar elverirse hükmüdür; görsel kesin kural gibi yazmış, 'istemi halinde' kaydı yok."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"iki yıl altı suçta yasaktır.","mehaz":"Üst sınırı iki yıldan daha az hapis cezasını gerektiren suçlarda, kişi üzerinde iç beden muayenesi yapılamaz;","aciklama":"Ölçüt suçun üst sınırıdır ('iki yıldan daha az'); görselde 'üst sınır' yok, iki yıl hapis dahil gibi okunabilir."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"AMAÇ DIŞI KULLANIM","mehaz":"moleküler genetik incelemeler yapılmasına sadece hâkim karar verebilir.","aciklama":"M.79 uyarınca genetik incelemeyi yalnız hâkim kararı ile yapılabileceği anlatılmıyor. Küçük eksik."},
+{"tur":"okunurluk","agirlik":"dusuk","kesinlik":"kesin","alinti":"TÜKÜRÜK","aciklama":"Tüp altı etiketleri (KAN, SAÇ, TÜKÜRÜK, TIRNAK) çok küçük; okunması zor."}
+]}

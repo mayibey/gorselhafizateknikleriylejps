@@ -1,0 +1,7 @@
+{"gorsel":"kvksilme/kvksilme_ayirt_m8","acildi":true,"baslik":"KVK — SİLME / YOK ETME / ANONİM YÖNETMELİĞİ M.8-10 — Ayırt — AYIRT: SİLME / YOK ETME / ANONİM HALE GETİRME",
+"puan":{"dogruluk":8,"yazim":7,"ogreticilik":8,"genel":8},
+"ozet":"Silme (ilgili kullanıcıya kapalı), yok etme (kimse erişemez, geri gelmez) ve anonim hâle getirme (kimlik kopar, veri kalır) üç dikey şeritte perde/parçalanma/zincir metaforlarıyla ayrıştırılıyor.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"M.8-10 — Ayırt — AYIRT: SİLME / YOK ETME / ANONİM HALE GETİRME","mehaz":"","aciklama":"Başlıkta 'Ayırt' ve 'AYIRT' kelimesi iki kez geçiyor; ikinci satır tekrarlı ve gereksiz uzun."},
+{"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"YALNIZ YETKİLİ ERİŞİM","mehaz":"(1)Kişisel verilerin silinmesi, kişisel verilerin ilgili kullanıcılar için hiçbir şekilde erişilemez ve tekrar kullanılamaz hale getirilmesi işlemidir.","aciklama":"Yönetmelik 'yalnız yetkili erişim' demez; silinen veri ilgili kullanıcılar için erişilemez ve tekrar kullanılamaz olur. Kapılı kasa sahnesi veriyi yetkili kişiye açık gibi gösteriyor; 'tekrar kullanılamaz' unsuru görselde yok."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"veri kalır, kimlik gider","mehaz":"kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemeyecek hale getirilmesidir.","aciklama":"Anonim kartta zincir simgesi 'kilitleme' çağrışımı yapıyor; 'başka verilerle eşleştirilse dahi' unsuru yalnız küçük kutuda."}]}

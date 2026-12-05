@@ -1,0 +1,212 @@
+[
+ {"gorsel":"disiplin/disiplin_m4_1","baslik":"7068 DİSİPLİN KANUNU • M.4 — DİSİPLİNSİZLİĞİN NİTELİĞİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Disiplinsizliğin niteliğini ve tek fiile tek ceza, çakışmada ağır cezanın uygulanması kuralını sahneyle anlatıyor; mehazla uyumlu.",
+  "bulgular":[]},
+ {"gorsel":"disiplin/disiplin_m5_1","baslik":"7068 DİSİPLİN KANUNU • M.5 — ADLİ VE DİSİPLİN BAĞIMSIZLIĞI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":9},
+  "ozet":"Adli soruşturma ile disiplin soruşturmasının birbirini beklemeden ayrı yürüdüğünü iki koridor metaforuyla veriyor.",
+  "bulgular":[]},
+ {"gorsel":"disiplin/disiplin_m6_1","baslik":"7068 DİSİPLİN KANUNU • M.6 — TAKDİR HAKKININ KULLANIMI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Ceza miktarının belirlenmesinde gözetilecek unsurları ve itiraz istisnasını gösteriyor; hüküm doğru.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AKLINA ÇİVİLE","mehaz":"","aciklama":"Takdir unsurlarını gösteren küçük etiketler yoğun ve küçük yazılı; telefonda zor okunabilir."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m7_1","baslik":"7068 DİSİPLİN KANUNU • M.7 — DİSİPLİN CEZALARI",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Ceza türlerini ve süre/oranlarını (uzun 12-16-20-24, kısa 4-6-10, kesme 3/4-10/11-15 gün) gösteriyor; sayılar mehazla uyumlu.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AKLINA ÇİVİLE","mehaz":"","aciklama":"Kum saatlerindeki 5 yıl / 10 yıl sürelerinin hangi cezanın silinmesine ait olduğu görselde belirsiz; ÇİVİLE satırında silme süreleri de yok."},
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"olumlu sicil bir derece hafifletir","mehaz":"","aciklama":"Mehazda olumlu sicil nedeniyle hafifletme 'uygulanabilir' (takdire bağlı); kart kesin kural gibi sunuyor. Alıntı görselden hatırlanan ifadedir, birebir doğrulanması gerek."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1","baslik":"7068 DİSİPLİN KANUNU • M.8 — CEZA VERİLECEK FİİLLER",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":7,"genel":8},
+  "ozet":"Göreve gelmeme gün sayısına göre ceza basamaklarını gösteriyor (24 saat, 2, 3, 5, 9 gün).",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"9 GÜN = 20 ay","mehaz":"","aciklama":"Mehazda 5 günden fazla ve 9 güne kadar kademeli düzen var; '9 GÜN = 20 ay' sınır değeri gibi okunup yanıltabilir."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"MÜLGA","mehaz":"","aciklama":"MÜLGA etiketi bağlamsız; öğrenciye ne anlattığı belli değil."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x01","baslik":"7068 DİSİPLİN • UYARMA — TEMİZLİK VE BAKIM",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Üniforma ve araç-gereç temizlik/bakım ihmalinin uyarma cezası gerektirdiğini gösteriyor.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Kirli silah ve kıyafet uyarmalık.","mehaz":"","aciklama":"Başlıktaki 'BAKIM' ifadesi mehazda aynen yok; araç-gerecin eksikliği de sahnede tam yansımıyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x02","baslik":"7068 DİSİPLİN • UYARMA — TASARRUF VE KAMU KAYNAĞI",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Tasarruf tedbirlerine uymamanın uyarma gerektirdiğini gösteriyor; ÇİVİLE 'israf' diyerek genelliyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"Kamu kaynağını israf etmek uyarmalık.","mehaz":"","aciklama":"Mehazda fiil 'tasarruf tedbirlerine riayet etmemek veya makul özeni göstermemek'; 'israf' ifadesi aşırı genelleme, ağır israf başka maddeye girebilir."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"TASARRUF BUGÜN ÖNLEM AL YARIN KAZAN!","mehaz":"","aciklama":"Kanunda olmayan slogan; araç plakası '06 JAA 01' de dekoratif uydurma."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x03","baslik":"7068 DİSİPLİN • UYARMA — GEÇ KALMA VE ERKEN AYRILMA",
+  "puan":{"dogruluk":8,"yazim":8,"ogreticilik":7,"genel":8},
+  "ozet":"İzinsiz geç gelme ve erken ayrılmanın uyarma cezası gerektirdiğini gösteriyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İzinsiz geç gelmek erken çıkmak uyarmalık.","mehaz":"","aciklama":"Faaliyete geç kalma bendi kartta yok; cümlede noktalama (virgül/ve) eksik."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x04","baslik":"7068 DİSİPLİN • UYARMA — NEZAKETSİZLİK",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Nezaketsiz davranışın uyarma gerektirdiğini anlatıyor; sahne fiziksel şiddet ima ediyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"Nezaketsiz kaba tavır uyarmalık.","mehaz":"","aciklama":"Sahnede amir yurttaşa el kaldırıp itiyor gibi; bu uyarma düzeyini aşan fiziksel şiddet izlenimi verir ve yanlış öğretebilir."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"GÜÇ NEZAKETLE ANLAM KAZANIR","mehaz":"","aciklama":"Kanunda olmayan slogan."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x05","baslik":"7068 DİSİPLİN • UYARMA — AMİRE BİLGİ VERMEME",
+  "puan":{"dogruluk":9,"yazim":8,"ogreticilik":8,"genel":8},
+  "ozet":"Amire bilgi vermemenin uyarma gerektirdiğini gösteriyor; mehazla uyumlu.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"JANDARM","mehaz":"","aciklama":"Gömlekteki yazı kenarda kesik (JANDARMA yerine JANDARM)."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_1x06","baslik":"7068 DİSİPLİN • UYARMA — EMRİ ALENEN ELEŞTİRME",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Emri alenen eleştirmenin uyarma gerektirdiğini anlatıyor; kart bazı ayrıntıları daraltıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"şüpheli","alinti":"HAKTIR, YAPILIR","mehaz":"","aciklama":"Mehazda emrin uygun olmadığı, yanlış verildiği, yapılamayacağı vb. beyanlar sayılıyor; kart 'yapılamayacağını beyan etmek'e daraltıyor ve itiraz/fikir savunma istisnasını tam vermiyor."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Emri uygulamamak ayrı, daha ağır","mehaz":"","aciklama":"Çok sayıda küçük etiket; yazı küçük ve yoğun."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m8_2x01","baslik":"7068 DİSİPLİN • KINAMA — GÖREVDE YASAK DAVRANIŞ",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Görevde yasak davranışın kınama gerektirdiğini gösteriyor; panodaki kaynak listesinde yanlış kanun adı var.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"JANDARMA DİSİPLİN KANUNU","mehaz":"7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun","aciklama":"Kanunun adı 'Genel Kolluk Disiplin Hükümleri'; 'Jandarma Disiplin Kanunu' diye bir kanun yok."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ÖRN. SİGARA","mehaz":"","aciklama":"Mehazda sigara örneği yok; mehazda yok, örnek olarak uydurma."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m10_1","baslik":"7068 DİSİPLİN KANUNU • M.10 — AĞIRLAŞTIRICI NEDENLER",
+  "puan":{"dogruluk":4,"yazim":9,"ogreticilik":5,"genel":5},
+  "ozet":"Zarar doğuran fiillerde cezanın ağırlaşmasını anlatıyor; 'bir üst basamak' kuralı mehazla örtüşmüyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"Zarar büyüdükçe ceza bir basamak yükselir; SG karasuları dışında bir üst.","mehaz":"zararın derecesine ya da durumun ağırlığına göre meslekten çıkarma cezası uygulanabilir.","aciklama":"Mehazda zarar halinde meslekten çıkarma 'uygulanabilir' (takdirî); 'zarar büyüdükçe bir basamak yükselir' kuralı yok."},
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"SG karasuları dışında bir üst.","mehaz":"yurtdışı liman ziyaretlerinde veya Türk karasuları dışında işlenmesi halinde, uyarma ve kınama cezası gerektiren fiillerde ... aylıktan kesme, kısa veya uzun süreli durdurma cezası","aciklama":"Mehazda uyarma/kınama gerektiren fiiller aylıktan kesme-durdurmaya, diğerleri meslekten çıkarmaya yükselir ve liman ziyareti de sayılır; kart bunu 'bir üst' diye basitleştiriyor."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"1-2-3-4 basamak etiketleri","mehaz":"","aciklama":"Basamak etiketleri neye karşılık geldiği belli olmadan veriliyor; öğreticiliği düşük."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m11_1","baslik":"7068 DİSİPLİN KANUNU • M.11 — GEÇİCİ KONTROL ALTINA ALMA",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":6,"genel":6},
+  "ozet":"Geçici kontrol altına almanın süresini ve sonuçlarını gösteriyor; yetkili yer ve koşullar eksik, 'bir üst ceza' koşulsuz verilmiş.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"Kontrol en çok 24 saat; 12'de aileye ve üst komutana haber ver; ceza bir üst.","mehaz":"eyleminin karşılığı olan cezanın üst sınırı ceza üst sınırdaysa veya cezanın üst sınırı yok ise bir üst ceza uygulanır.","aciklama":"Bir üst ceza koşulludur (üst sınır ceza üst sınırdaysa veya sınır yoksa); kart koşulsuz yazıyor."},
+   {"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"24 SAATTE SONUNDA KAPI OTOMATİK AÇILIR","mehaz":"","aciklama":"Mehazda 'otomatik açılma' ifadesi yok; mehazda yok."},
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Kontrol en çok 24 saat","mehaz":"Jandarma Genel Komutanlığının terörle mücadele harekatı kapsamındaki operasyonlarında ve Sahil Güvenlik Komutanlığının seyir halindeki gemi ve botlarında, bunların komutanları","aciklama":"Yetkinin yalnız terörle mücadele operasyonları ve seyirdeki SG gemi/botlarında olduğu ve (a,b,c) sebepleri kartta yok."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m12_1","baslik":"7068 DİSİPLİN KANUNU • M.12 — PUANA BAĞLI MESLEKTEN ÇIKARMA",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":6,"genel":6},
+  "ozet":"Alışkanlık haline getirme eşiklerini (1 yıl 20 puan/12 defa; 5 yıl 40 puan/25 defa) gösteriyor; 'iki farklı amir' şartı yanlış bağlanmış.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"1 yıl 20p/12; 5 yıl 40p/25; iki farklı amir → çıkarma.","mehaz":"son bir yıl içinde yirmi disiplin cezası puanı veya en az iki farklı disiplin amirinden toplam oniki defa veya daha fazla disiplin cezası almak.","aciklama":"İki farklı amir şartı yalnız ceza SAYISINA bağlı; kart ayrı kutu olarak tüm şartlara genelliyor."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"HER BİR DİSİPLİN CEZASI BİR TAŞTIR","mehaz":"","aciklama":"Cezaların puan farklarını (1-2-3-5-6) gizliyor; 'en son cezanın kesinleştiği tarihten geriye' ifadesi eksik."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m12_cetvel2","baslik":"7068 DİSİPLİN KANUNU • (2) SAYILI ÇİZELGE — CEZA PUANLARI",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":6,"genel":7},
+  "ozet":"Ceza puanlarını (uyarma 1, kınama 2, kesme 3, kısa 5, uzun 6) gösteriyor; çizelge mehaz metninde yok.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"CEZA PUANLARI","mehaz":"","aciklama":"Ekli (2) sayılı çizelge mehaz dosyasında yok; mehazda yok, doğrulanamadı."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"20 ve 40","mehaz":"","aciklama":"Tek kadranda 20 ve 40 eşiği birlikte gösterilmesi karışık; 12/25 sayısı verilmiyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m12_cetvel4","baslik":"7068 DİSİPLİN KANUNU • (4) SAYILI ÇİZELGE — AMİRİN CEZA YETKİSİ",
+  "puan":{"dogruluk":6,"yazim":9,"ogreticilik":5,"genel":6},
+  "ozet":"Amirin rütbesine göre ceza yetkisini gösteriyor; görselde iç çelişki ve ÇİVİLE ile tutarsızlık var.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"AYLIKTAN KESME CEZASININ EN AĞIR SÜRESİ, AMİRİN RÜTBESİYLE SINIRLIDIR","mehaz":"","aciklama":"Ekli (4) sayılı çizelge mehaz dosyasında yok; mehazda yok, doğrulanamadı."},
+   {"tur":"ogreticilik","agirlik":"orta","kesinlik":"şüpheli","alinti":"UYARMA / KINAMA HER AMİR VEREBİLİR","mehaz":"","aciklama":"Aynı görselde erbaş için 'HİÇ CEZA VEREMEZ' gösteriliyor; 'her amir verebilir' ile çelişiyor. ÇİVİLE'deki yetki sayıları (3, 10, 15) ile görseldeki rütbe grupları da uyuşmuyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m13_1","baslik":"7068 DİSİPLİN KANUNU • M.13 — DİSİPLİN AMİRİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Disiplin amirinin iki şartını ve kaymakam-vali-Bakan sıralamasını anlatıyor; mehazla uyumlu.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"çarpılı mühür","mehaz":"","aciklama":"Sol üstteki çarpılı mühürdeki yazı kısmen okunmuyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m14_1","baslik":"7068 DİSİPLİN KANUNU • M.14 — DİSİPLİN SORUŞTURMASI",
+  "puan":{"dogruluk":6,"yazim":6,"ogreticilik":6,"genel":6},
+  "ozet":"Disiplin soruşturmasını ve soruşturmacının yetkisini anlatıyor; yazım hatası ve abartılı yetki ifadesi var.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin","alinti":"NERDEYSE SAVCI KADAR YETKİ","mehaz":"","aciklama":"Doğrusu NEREDEYSE; OCR da aynı bozukluğu gösteriyor."},
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"şüpheli","alinti":"Soruşturmacı savcı kadar yetkili","mehaz":"Disiplin soruşturmacısı olarak görevlendirilebileceği belirtilenler, boşanmış olsalar dahi eşleri veya ikinci dereceye kadar kan ve kayın hısımları olan personel hakkında yürütülen soruşturmalarda görevlendirilemez.","aciklama":"Soruşturmacının yetkisi bilgi-belge toplama, ifade, tanık, bilirkişi, keşif gibi sınırlı yetkilerdir; 'savcı kadar yetki' abartıdır. Eş/hısım yasağında boşanmış ve kayın hısım unsuru kartta eksik."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m15_1","baslik":"7068 DİSİPLİN KANUNU • M.15 — CEZA VERME YETKİSİ",
+  "puan":{"dogruluk":8,"yazim":7,"ogreticilik":8,"genel":8},
+  "ozet":"Ceza verme yetkisinin vekile geçtiğini, eş/hısımda üst amirin kullandığını ve devredilemeyeceğini anlatıyor; etiketlerde yazım sorunu var.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"orta","kesinlik":"şüpheli","alinti":"EŞ/HİSİMDA ÜST AMİR","mehaz":"","aciklama":"Doğrusu HISIM (hısım); OCR da HİSİMDA okuyor. Dizgide i/ı karışıklığı."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"EŞ/HİSİMDA ÜST AMİR","mehaz":"Disiplin amirleri boşanmış olsalar dahi eşleri veya ikinci dereceye kadar kan ve kayın hısımları olan personel hakkında, bu sıfatlarından doğan yetkilerini kullanamazlar.","aciklama":"Boşanmış olsa dahi ve kayın hısım unsuru kartta yok; kenarda 'DİSİPLİN İŞLEM DOSYASI' kesik."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m19_1","baslik":"7068 DİSİPLİN KANUNU • M.19 — JANDARMA DİSİPLİN KURULLARI",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":9,"genel":9},
+  "ozet":"İl kurulunun vali yardımcısı başkanlığında 4 üyeyle kurulduğunu, merkez kurullarda en az tuğgeneral başkanı ve astsubay dosyasında kıdemli astsubay üyeyi (YDK hariç) net gösteriyor.",
+  "bulgular":[
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KİDEMLİ ASTSUBAY ÜYE","mehaz":"","aciklama":"Sağ alttaki YDK koltuğundaki yazı çarpının altında kısmen okunmuyor; küçük kusur."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m1_03","baslik":"7068 DİSİPLİN KANUNU • M.1-3 — AMAÇ KAPSAM TANIMLAR",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"Kanunun amacını, kapsamını ve tanımlarını tek sayfada özetliyor; m.1-3 mehaz dosyasında bulunmuyor.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Amaç disiplin düzeni; kapsam J/SG/EGM personeli; yükümlü er 6413'e tabi.","mehaz":"","aciklama":"m.1-3 mehaz dosyasında yok; mehazda yok, doğrulanamadı. 'Yükümlü er → 6413' kapsam dışı bilgisi ayrıca doğrulanmalı."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"KAMU GÜVENİ · HİZMET ONURU","mehaz":"","aciklama":"Plakadaki slogan kanunda yok; süs ifadesi."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m20_21","baslik":"7068 DİSİPLİN KANUNU • M.20-21 — KURUL YETKİSİ VE KESİNLEŞME",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kurul yetkisini (il, merkez, Bakanlık YDK) ve kesinleşme zincirini gösteriyor; ana hükümler doğru, bazı rütbe grupları eksik.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Yüzbaşı-altı il kurulu; albay-general Bakanlık YDK; çıkarmada Bakan mührü.","mehaz":"binbaşı ve yarbay rütbelerindeki subaylara meslekten çıkarma cezasını,","aciklama":"Binbaşı-yarbay için meslekten çıkarma yetkisi JGK Yüksek Disiplin Kurulundadır; kartta bu grup yok."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"kesinleşme: vali→JGK→Bakan; çıkarmada BAKAN mührü","mehaz":"","aciklama":"Zincir yalnız il kurulu için geçerli; merkez kurul kararları Jandarma Genel Komutanının onayıyla kesinleşir."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m25_26","baslik":"7068 DİSİPLİN KANUNU • M.25-26 — ÜST KOMUTAN SORUŞTURMASI VE YETKİLİ KURUL",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":8,"genel":7},
+  "ozet":"Üst komutan soruşturmasını (Bakan onaylı müfettiş) ve yetkili kurulun fiil tarihindeki çalışma yerine göre belirlenmesini anlatıyor; m.22-26 mehaz dosyasında yok.",
+  "bulgular":[
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Üst komutanı Bakan onaylı müfettiş soruşturur; yetkili kurul fiil tarihinde çalıştığı yere göre belirlenir.","mehaz":"","aciklama":"m.25 ve m.26 mehaz dosyasında yok; mehazda yok, doğrulanamadı. Salt çoğunlukla toplanma ve çekimser oy yasağı da doğrulanamadı."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m27_1","baslik":"7068 DİSİPLİN KANUNU • M.27 — SORUŞTURMA SONUCU KARAR",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Kurulun dört karar türünü (ceza yok, karar yok, ceza, yetkisizlik) ve gerekçeli-imzalı-tebliğli karar kuralını anlatıyor; doğru.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"CEZA YOK","mehaz":"","aciklama":"'Ceza verilmesine yer yok' ile 'karar verilmesine yer yok' farkı açıklanmıyor; yalnız etiket var. Başka disiplinsizliğe uygun ceza verilmesi (m.27/2) kartta yok."},
+   {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"DOSYA BAŞKA KURULA GÖNDERİLİR","mehaz":"","aciklama":"Mehazda yetkisizlik kararının sonucu belirtilmemiş; 'başka kurula gönderilir' çıkarım."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m28_1","baslik":"7068 DİSİPLİN KANUNU • M.28 — GÖREVDEN UZAKLAŞTIRMA",
+  "puan":{"dogruluk":8,"yazim":6,"ogreticilik":7,"genel":7},
+  "ozet":"Görevden uzaklaştırmanın 657'ye göre, çıkarmada geçici tedbir olarak uygulandığını ve cezanın hafifletilmesiyle kalktığını gösteriyor; bir etikette yazım hatası var.",
+  "bulgular":[
+   {"tur":"yazim","agirlik":"yuksek","kesinlik":"kesin","alinti":"CEZA HAFİEETİLDİ DERHAL KALKAR","mehaz":"","aciklama":"Doğrusu HAFİFLETİLDİ; OCR da aynı bozukluğu (HÂFİEETİLDİ) veriyor."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Çıkarmada sakınca varsa uzaklaştır; hafifletilince derhal kaldır.","mehaz":"Disiplin soruşturması nedeniyle görevden uzaklaştırma hususunda 657 sayılı Kanun hükümleri uygulanır.","aciklama":"Soruşturma nedeniyle uzaklaştırmanın da 657'ye göre yapıldığı (m.28/1) kartta yalnız çıkarma sahnesiyle veriliyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m29_1","baslik":"7068 DİSİPLİN KANUNU • M.29 — ZAMANAŞIMI",
+  "puan":{"dogruluk":7,"yazim":9,"ogreticilik":7,"genel":7},
+  "ozet":"1 ay / 6 ay / 2 yıl zamanaşımı sürelerini iki kum saatiyle gösteriyor; ilk iki süre soruşturmaya başlamaya ait, kartta ceza verme gibi görünüyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"DOLUNCA YETKİ DÜŞER CEZA VERİLEMEZ","mehaz":"disiplin soruşturmasına başlanmadığı takdirde disiplin cezası verme yetkisi zamanaşımına uğrar.","aciklama":"1 ay (hafif) ve 6 ay (çıkarma) süreleri öğrenildiği tarihten itibaren SORUŞTURMAYA BAŞLAMA süresidir; kart ceza verme süresi gibi gösteriyor. 2 yıl ise fiil tarihinden itibaren ceza verme süresidir."},
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"ÇIKARMA 6 AY","mehaz":"","aciklama":"Devlet memurluğundan çıkarma da 6 ay kapsamındadır; kartta yalnız 'ÇIKARMA' yazıyor."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m30_1","baslik":"7068 DİSİPLİN KANUNU • M.30 — CEZALARA İTİRAZ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Disiplin cezasına itiraz süresini (10 gün), karar süresini (30 gün), merciileri ve ağırlaştırma yasağını doğru gösteriyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"10 günde itiraz, 30 günde karar; ağırlaşmaz; kurul/Bakan yargıya.","mehaz":"cezanın tebliğ edilmesinden itibaren on gün içinde itiraz edilebilir.","aciklama":"10 günün tebliğden itibaren başladığı ve süresinde itiraz edilmeyen cezaların kesinleştiği ÇİVİLE'de yok."},
+   {"tur":"okunurluk","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"İTİRAZ MERCİLERİ","mehaz":"","aciklama":"Sağ paneldeki merci zinciri küçük yazılı ve yoğun."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m31_1","baslik":"7068 DİSİPLİN KANUNU • M.31 — SAVUNMA HAKKI",
+  "puan":{"dogruluk":4,"yazim":9,"ogreticilik":6,"genel":5},
+  "ozet":"Savunmasız ceza verilemeyeceğini, en az 7 gün süreyi ve çıkarmada vekil-tanık hakkını anlatıyor; vazgeçme kuralını ters veriyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"BU SÜREDEN AZ SAVUNMA ALINIRSA KİŞİ SAVUNMA HAKKINDAN VAZGEÇMİŞ SAYILIR","mehaz":"Süresi içinde savunmasını yapmayan personel, savunma hakkından vazgeçmiş sayılır.","aciklama":"Vazgeçmiş sayılma, süre içinde savunma YAPMAMAYA bağlıdır; 7 günden kısa süre verilmesi savunma hakkından vazgeçme sayılmaz, tam tersi hak ihlalidir."},
+   {"tur":"yanlis_hukum","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"VEKİL – TANIK YOK","mehaz":"Hakkında meslekten çıkarma cezası veya Devlet memurluğundan çıkarma cezası istenen personel, soruşturma evrakını incelemeye, tanık dinletmeye, disiplin kurulunda sözlü veya yazılı olarak kendisi veya vekili vasıtasıyla savunma yapma hakkına sahiptir.","aciklama":"Mehaz hafif cezalarda vekil-tanığı yasaklamıyor, yalnız çıkarmada açıkça hak veriyor; 'YOK' ifadesi çıkarım."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m32_1","baslik":"7068 DİSİPLİN KANUNU • M.32 — YARGI DENETİMİ",
+  "puan":{"dogruluk":5,"yazim":9,"ogreticilik":7,"genel":6},
+  "ozet":"Kesinleşen cezaya iptal davası açılabileceğini ve SG seyir istisnasını gösteriyor; seyirdeki süreyi 'durur' diye yanlış tarif ediyor.",
+  "bulgular":[
+   {"tur":"yanlis_hukum","agirlik":"yuksek","kesinlik":"kesin","alinti":"AÇIK DENİZDEYKEN DAVA SÜRESİ DURUR","mehaz":"Sahil Güvenlik Komutanlığının seyir halindeki gemi ve botlarında verilen cezalarda dava açma süresi, geminin bağlı bulunduğu üsse veya limana dönmesiyle başlar.","aciklama":"Süre durmaz, henüz başlamamıştır; dönüşle BAŞLAR. 'Durur' ifadesi süre işlerken kesilme izlenimi verir ve yanlış öğretir."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m33_1","baslik":"7068 DİSİPLİN KANUNU • M.33 — CEZANIN YERİNE GETİRİLMESİ",
+  "puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Cezanın kesinleşmeyle infazını, aylıktan kesmenin takip eden aybaşında uygulanmasını ve bildirimleri (üst amir, çıkarmada DPB) doğru gösteriyor.",
+  "bulgular":[
+   {"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"DPB","mehaz":"","aciklama":"DPB kısaltması (Devlet Personel Başkanlığı) kartta açılmıyor; takvimdeki 31 günlük ay ile takip eden ayın 1'i hafta günü bakımından tutarsız dizilmiş."}
+  ]},
+ {"gorsel":"disiplin/disiplin_m34_1","baslik":"7068 DİSİPLİN KANUNU • M.34 — UYGULANACAK HÜKÜMLER",
+  "puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+  "ozet":"Hüküm yoksa 657 disiplin hükümlerinin uygulanacağını ve kademe durdurmanın uzun süreli durdurma sayılacağını köprü metaforuyla anlatıyor.",
+  "bulgular":[
+   {"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"J/SG → m.8/7 MAAŞ KESİNTİSİ","mehaz":"kademe ilerlemesinin durdurulması cezası, 8 inci maddenin yedinci fıkrasının (a) ve (b) bentleri hükmüne göre yerine getirilir.","aciklama":"Kesinti yalnız 926, 3466, 3269, 6191 kapsamındaki J/SG personeline uygulanır ve oranlar (1/5-1/4; 1/3-1/2) kartta yok; 'J/SG' genelleme."}
+  ]}
+]

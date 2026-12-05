@@ -1,0 +1,7 @@
+{"gorsel":"yontutunsatis/yontutunsatis_m10_2","acildi":true,"baslik":"TÜTÜN VE ALKOL SATIŞ/SUNUM YÖNETMELİĞİ · M.10 — 100 METRE MESAFE + MUAFİYET",
+"puan":{"dogruluk":8,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Alkol satış noktasından örgün okul/dershane, yurt ve ibadethane binasına kapıdan kapıya 100 m şerit metreyle ölçülüyor; turizm belgeli ve 11/6/2013 öncesi işletmeler muaf rozetleriyle gösteriliyor.",
+"bulgular":[
+{"tur":"uydurma","agirlik":"orta","kesinlik":"şüpheli","alinti":"KAMU KURUMU","mehaz":"alkollü içkilerin perakende veya açık olarak satışının yapıldığı yerler ile örgün eğitim kurumları ve dershaneler, öğrenci yurtları ve ibadethaneler arasında kapıdan kapıya en az yüz metre mesafenin bulunması zorunludur.","aciklama":"Mesafe şartı kamu kurumları için değil örgün eğitim kurumu, dershane, yurt ve ibadethane için; binadaki 'KAMU KURUMU' tabelası kamu kurumuna da mesafe varmış izlenimi verebilir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Okul-yurt-ibadethaneye kapıdan kapıya en az yüz metre, turizm belgeli muaftır.","mehaz":"11/6/2013 tarihinden önce işyeri açma ve çalışma ruhsatı ve satış belgesi almış işletmeler için bu şart aranmaz.","aciklama":"Çivile satırında 11/6/2013 öncesi muafiyeti ve 'örgün' ile 'dershane' kayıp; ayrıca 11/6/2013 muafiyeti hem ruhsatı hem satış belgesini şart koşuyor, görselde yalnız '11/6/2013 ÖNCESİ = MUAF' yazıyor."}
+]}

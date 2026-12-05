@@ -1,0 +1,373 @@
+[
+ {
+  "gorsel": "trafik/trafik_m46_2",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.46 - AĞIR/DİĞER ARAÇLAR SAĞ ŞERİTTEN",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Hafif araç türleri dışındaki araçların iki şeritli yolda soldaki şeridi yalnız geçme/dönme için, çok şeritli yolda en sağdaki iki şeridi kullanmasını anlatır.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "EN SAĞDAKİ İKİ ŞERİTTEN DIŞINA ÇIKAMAZ.",
+    "mehaz": "e) (Değişik:12/2/2026-7574/10 md.) Motosiklet, otomobil, kamyonet, panelvan, minibüs ve otobüs dışındaki araçları kullanırken aynı yönde; 1) İki şeridi bulunan yollarda geçme ve dönme dışında soldaki şeridi kullanmamak,",
+    "aciklama": "Çok şeritli yol kuralı mehazın tam alt bendi bu satırda doğrulanmadı; 'dışına çıkamaz' ifadesi geçme/dönme istisnasını yalnız başka bir etikette veriyor, sadeleştirme yanıltabilir. Kesin yanlış kanıtlanmadı."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m47_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.47 - TRAFİK İŞARETLERİNE UYMA SIRASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Trafik işaretlerine uyma öncelik sırasını görevli, ışık, işaret levhası şeklinde gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m48_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.48 - ALKOLLÜ / UYUŞTURUCU ARAÇ SÜRME",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Alkollü araç sürmede belge geri alma ve iptal sürelerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m48_2",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.48 — PROMİL EŞİKLERİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Promil sınırlarını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m50_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.50 * — AZAMİ HIZ SINIRLARI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Azami hız sınırlarını ve İçişleri Bakanlığı yetkisini gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m51_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.51 * - HIZ SINIRINI AŞMA YAPTIRIMI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hız sınırı aşımında yerleşim içi ve dışı yaptırımları anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m5_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.5 - İÇİŞLERİ BAKANLIĞININ GÖREV VE YETKİLERİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 8,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "İçişleri Bakanlığının görevlerini üç etiketle (belge, denetim, tescil) özetler.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Tescil belge denetim ve kaza tutanağının tek çatısı İçişleri'dir.",
+    "mehaz": "Madde 5 – İçişleri Bakanlığı görev ve yetkileri (madde 149. satır)",
+    "aciklama": "Maddenin sayılan görevlerinin çoğu görselde yok; ÇİVİLE aşırı kısa ve 'tek çatı' ifadesi maddede geçmiyor, yetkiyi fazla genelleştiriyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m6_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.6 — Ayırt — TRAFİK ZABITASI GENEL ZABITA YETKİ SINIRI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Trafik zabıtası ile genel zabıta yetki sınırını ayırt ettirir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m57_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.57 - KAVŞAKLARDA GEÇİŞ HAKKI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Kavşakta geçiş hakkı sırasını sayar.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Kavşakta önce geçiş üstünlüğü ve tramvay; tali yol anayola, soldaki sağdan gelene, motorsuz motorluya yol verir.",
+    "mehaz": "6. Dönel kavşağa gelen sürücüler dönel kavşak içindeki araçlara,",
+    "aciklama": "Dönel kavşakta içteki araca yol verme kuralı görselde yok; ayrıca 'soldaki sağdan gelene' ancak işaretsiz ve kollar eşitse geçerli, bu koşul belirtilmemiş. Okunurluk: çok kalabalık yazı."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m66_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.66 - BİSİKLET / E-SKUTER / MOTOSİKLET KURALLARI",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 7,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Bisiklet, e-skuter ve motosiklet kurallarını sayar.",
+  "bulgular": [
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "EL KURALI",
+    "mehaz": "",
+    "aciklama": "Numaralama/etiketler tekrarlı ve karışık (aynı kural birden çok kez yazılmış); okunurluk düşük."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m69_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.69-70 - HAYVAN SÜRÜCÜLERİ VE YARIŞ/KOŞULAR",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 4,
+   "ogreticilik": 6,
+   "genel": 5
+  },
+  "ozet": "Başıboş hayvan kazası ve yarış/koşu izin, belge geri alma kurallarını bir arada verir.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "yuksek",
+    "kesinlik": "kesin",
+    "alinti": "BAASBS: BIRAKIP KAZAYA SEBEP",
+    "mehaz": "",
+    "aciklama": "Damga yazısı bozuk, anlamsız kelimeler; doğrusu 'BAŞIBOŞ BIRAKIP KAZAYA SEBEP'. OCR de bozuk okudu (ses:' / Q4YA)."
+   },
+   {
+    "tur": "yanlis_hukum",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "KURALA UYMADAN HAYVAN SÜRMEK YASAK 3 AY HAFİF HAPİS",
+    "mehaz": "Bu madde hükümlerine uymayanlar 1 800 000 lira para cezası ile cezalandırılırlar. Ancak, başıboş hayvan bırakma yasağına riayet etmeyerek trafik kazasına sebebiyet veren faile üç ay hafif hapis cezası uygulanır.",
+    "aciklama": "3 ay hafif hapis yalnız başıboş hayvanla kazaya sebep olana uygulanır; kurala uymadan hayvan sürme için para cezasıdır. Sahne iki durumu karıştırabiliyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m71_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.71 - GEÇİŞ ÜSTÜNLÜĞÜ SIRASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 6,
+   "ogreticilik": 6,
+   "genel": 7
+  },
+  "ozet": "Geçiş üstünlüğü olan araçların sırasını gösterir.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Sıra önce cankurtaran sonra itfaiye sonra zabıta, hep sesli ışıklı.",
+    "mehaz": "d) Bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar,",
+    "aciklama": "Sıralamada afet/acil durum araçları ve trafik görevlileri yok; zabıta hükmü 'acele olay yerine giden' koşulunu da belirtmiyor. Dizgide bozuk karakterler (ÜSTÜNLÜĞÜ yazımı) var."
+   }
+  ]
+ },
+ {
+  "gorsel": "trafik/trafik_m74_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.74 — YAYAYA İLK GEÇİŞ HAKKI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yayaya ilk geçiş hakkını gösterir.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m78_1",
+  "baslik": "KEMER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Emniyet kemeri kuralını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m81_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.81 — KAZAYA KARIŞANIN YÜKÜMLÜLÜKLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kazaya karışanın yükümlülüklerini sayar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m82_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.82 - KAZAYA EL KONMASINI SAĞLAMA YÜKÜMLÜLÜKLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kazaya el konmasını sağlama yükümlülüklerini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m83_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.83 — Ayırt — KAZAYA EL KOYMA (ZABITA AYRIMI)",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kazaya el koyma yetkisini zabıta türlerine göre ayırır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m84_1",
+  "baslik": "2918 Karayolları Trafik Kanunu • M.84 — ASLİ KUSUR SAYILAN HALLER",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Asli kusur sayılan halleri sayar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_m84_2",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU M.84 - EK ASLİ KUSUR HALLERİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ek asli kusur hallerini sayar.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_mek14_1",
+  "baslik": "2918 Karayolları Trafik Kanunu EK M.14 - ALIKONULAN ARAÇLARIN SATIŞI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Altı ay teslim alınmayan araçların Hazinece satılması, bedelin emanete alınması ve tebligat kuralını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_mek16_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU - EK M.16 – BELEDİYE ELEKTRONİK SİSTEMİ (EDS) PAYI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Belediye elektronik sistemiyle tespit edilen cezanın %30'unun izleyen ay sonuna kadar belediyeye ödenmesini anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_mek17_1",
+  "baslik": "2918 KARAYOLLARI TRAFİK KANUNU · EK M.17 – ADAY SÜRÜCÜLÜK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "İlk belge alanın en az bir yıl aday sürücü sayılmasını ve iptali m.6 görevlilerinin yapmasını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_mek4_1",
+  "baslik": "2918 Karayolları Trafik Kanunu · EK M.4 — ÖLÜMLÜ KAZADA OTOBÜS İŞLETİCİSİNİN TEŞHİRİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 9
+  },
+  "ozet": "Ölümlü otobüs kazasında sürücü, plaka ve işletici unvanının ilanının sır/itibar ihlali sayılmadığını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_mek6_1",
+  "baslik": "2918 Karayolları Trafik Kanunu · EK M.6 — FAHRİ TRAFİK MÜFETTİŞLİĞİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Fahri müfettişin atanması, ücretsizliği, bir hafta teslim ve kötüye kullanma cezasını anlatır.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "trafik/trafik_ozet_ozet",
+  "baslik": "2918 Karayolları Trafik Kanunu · ÖZET — SAYI & YETKİ PANELİ",
+  "puan": {
+   "dogruluk": 7,
+   "yazim": 9,
+   "ogreticilik": 5,
+   "genel": 6
+  },
+  "ozet": "Promil, hız, puan ve yetkili makam sayılarını tek panoda toplar.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Promil hız puan sayıları ve kim yapar mühürleri tek panoda kilitlenir.",
+    "mehaz": "",
+    "aciklama": "ÇİVİLE satırı hiçbir hükmü cümleyle vermiyor; 'puan 100→2-4 AY→İPTAL' kanun metninde değil yönetmelikte olabilir, mehazda doğrulanmadı."
+   }
+  ]
+ }
+]

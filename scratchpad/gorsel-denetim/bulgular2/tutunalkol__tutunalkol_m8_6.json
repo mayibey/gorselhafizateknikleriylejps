@@ -1,0 +1,30 @@
+{
+ "gorsel": "tutunalkol/tutunalkol_m8_6",
+ "acildi": true,
+ "baslik": "4733 TÜTÜN, TÜTÜN MAMULLERİ VE ALKOL PİYASASI KANUNU • M.8 — Yetki Paylaşımı — YETKÎ PAYLAŞIMI: MÜLKÎ AMİR / BAKANLIK.",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "f, g, h, ı, j, n, o, p, r, s bentlerinde yaptırım ve eşyanın kamuya geçirilmesi yetkisinin mahalli mülkî amirde, kalan bentlerde idarî para cezası yetkisinin Bakanlıkta olduğunu ve mülkî amir kararının 15 günde Bakanlığa iletildiğini gösteriyor.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "satış bentleri → MÜLKÎ AMİR",
+   "mehaz": "Beşinci fıkranın (f), (g), (h), (ı), (j), (n), (o), (p), (r) ve (s) bentlerinde yazılı fiiller hakkında idarî yaptırım uygulamaya ve bu fiillerin konusunu oluşturan her türlü eşyanın mülkiyetinin kamuya geçirilmesi kararını vermeye mahalli mülkî amirler, diğer bentlerde yazılı fiiller hakkında idarî para cezası vermeye Gıda, Tarım ve Hayvancılık Bakanlığı yetkilidir.",
+   "aciklama": "Bent listesi (f,g,h,ı,j,n,o,p,r,s) doğru; fakat bunlar 'satış bentleri' değil: r ve s deneme üretimi, p etil alkol bulundurma, n otomat/bahis. Çivi satırındaki 'satış bentlerinde mülkî amir' yanlış genelleme: doğru ifade 'sayılan on bentte mahalli mülkî amir'. Ayrıca h bendi mülga, yetki sayılan bentlerin içinde yalnız listede yer alıyor."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Satış bentlerinde mülkî amir, kalanında Bakanlık, karar 15 günde iletilir.",
+   "mehaz": "Mahalli mülkî amirlerce uygulanan idarî yaptırımlar onbeş gün içinde Gıda, Tarım ve Hayvancılık Bakanlığına iletilir.",
+   "aciklama": "Çivi 'mahalli' mülkî amir ve kamuya geçirme yetkisini, ayrıca kararın mülkî amirce Bakanlığa iletildiğini açık söylemiyor; kamuya geçirme kararı sandığı çivide yok."
+  }
+ ]
+}

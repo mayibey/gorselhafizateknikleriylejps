@@ -1,0 +1,38 @@
+{
+ "gorsel": "resmiyazisma/resmiyazisma_m10_1",
+ "acildi": true,
+ "baslik": "RESMÎ YAZIŞMALAR YÖNETMELİĞİ · M.10 — ANTET (T.C. BAŞLIK)",
+ "puan": {
+  "dogruluk": 9,
+  "yazim": 9,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Dört panelde antetin ortalanması, T.C./İDARE ADI/Birim adı üç satırı, DETSİS kaydının esas alınması ve il-ilçe için 5442 kuralı (Çankaya Kaymakamlığı örneği) anlatılıyor.",
+ "bulgular": [
+  {
+   "tur": "yazim",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "T.C.  T.C.",
+   "mehaz": "",
+   "aciklama": "Alt özet şeridinde 'T.C.' iki kez yan yana yazılmış (tekrar eden kelime); ikinci 'T.C.' anlamsız tekrar."
+  },
+  {
+   "tur": "okunurluk",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "İL ÖZEL İDARESİ",
+   "mehaz": "Belgenin üst kısmında ... ikinci satıra bağlı olunan mülki idarenin adı büyük harflerle",
+   "aciklama": "4. panelde binadaki tabela 'İL ÖZEL İDARESİ' iken yanındaki belge 'ÇANKAYA KAYMAKAMLIĞI' başlıklı; sahne ile örnek uyuşmuyor, kafa karıştırabilir. Kural (il/ilçede bağlı olunan mülki idare adı) doğru."
+  },
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "dusuk",
+   "kesinlik": "kesin",
+   "alinti": "Antet ortalı: T.C., idare adı büyük, birim adı; DETSİS esas.",
+   "mehaz": "Bağlı veya ilgili idarelerde ... dördüncü satıra da birimin adı ilk harfleri büyük diğerleri küçük harflerle ortalanarak yazılabilir",
+   "aciklama": "Bağlı/ilgili idarelerde dört satırlı antet seçeneği ve birim adının 'ilk harfleri büyük, diğerleri küçük' yazım kuralı çivide belirtilmemiş; yalnız 'birim adı' deniyor."
+  }
+ ]
+}

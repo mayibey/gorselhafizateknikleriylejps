@@ -1,0 +1,9 @@
+{"gorsel":"sozlesmeliyon/sozlesmeliyon_m26_1","acildi":true,
+"baslik":"SÖZLEŞMELİ SUBAY VE ASTSUBAY YÖNETMELİĞİ · M.26 — DİSİPLİN VE SORUŞTURMA USULLERİ.",
+"puan":{"dogruluk":9,"yazim":9,"ogreticilik":8,"genel":8},
+"ozet":"Disiplin kitabından üç hedefe giden oklarla personel-muvazzaf, subay adayı-yedek subay adayı, astsubay adayı-temel eğitimdeki astsubay adayı eşleşmeleri ve jandarma için 2803 istisnası gösteriliyor.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Sözleşmeliye muvazzaf disiplinini, adaylara aday disiplini uygulanır.","mehaz":"sözleşmeli subay adayları hakkında yedek subay adaylarına uygulanan disiplin ve ceza hükümleri; sözleşmeli astsubay adayları hakkında ise astsubay naspedilmek üzere temel askerlik eğitimine tabi tutulan adaylara uygulanan disiplin ve ceza hükümleri tatbik edilir.","aciklama":"ÇİVİLE satırı 'aday disiplini' diyerek hangi aday türüne hangi hükmün uygulandığını (subay adayı=yedek subay adayı, astsubay adayı=temel eğitimdeki aday) ve 2803 istisnasını vermiyor; görselde var ama özet satırı belirsiz."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"2803 sayılı Kanun (mülki hizmet suçları)","mehaz":"Sözleşmeli subay ve astsubay adayları ile sözleşmeli subay ve astsubaylardan yabancı uyruklu kişilerle evlenenlerden, evlilikleri ilgili mevzuatta belirtilen esaslar dahilinde Genelkurmay Başkanlığınca uygun görülmeyenler ... 926 sayılı Kanunun muvazzaf subay ve astsubaylar hakkındaki hükümlerine tabidir.","aciklama":"Maddenin ikinci fıkrası (yabancı uyruklu ile evlilik / vatandaşlık kaybı: 926 sayılı Kanun) görselde yok; yalnız 2803 yalnız Jandarma mensupları için, bu da görselde belirtilmemiş."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"kesin","alinti":"YÖNETMELİĞİ · M.26 — DİSİPLİN VE SORUŞTURMA USULLERİ.","mehaz":"","aciklama":"Başlık sonunda gereksiz nokta var; küçük dizgi kusuru."}
+]}

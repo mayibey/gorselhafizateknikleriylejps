@@ -1,0 +1,586 @@
+[
+ {
+  "gorsel": "brtck/brtck_m155_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.155 — GÜVENİ KÖTÜYE KULLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Emanet malı sahiplenme sahnesiyle güveni kötüye kullanmayı anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m156_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.156 — BEDELSİZ SENEDİ KULLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Ödenmiş senedin yeniden kullanılmasını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Alacakli:",
+    "aciklama": "Sahnedeki etiketin sonunda 'Alacakli' bozuk yazılmış (Alacaklı olmalı)."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m157_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.157 — DOLANDIRICILIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Hileyle aldatıp haksız yarar sağlamayı anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m158_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.158 — NİTELİKLİ DOLANDIRICILIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Nitelikli dolandırıcılık hâllerini ve 3-10 yılı gösteriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Sahte memur, bilişim veya din istismarıyla dolandırıcılık 3-10 yıl.",
+    "aciklama": "Nitelikli hâllerin yalnız üçü anılıyor; sigorta/kredi gibi başka hâller (j,k) görselde yok.",
+    "mehaz": "Dolandırıcılık suçunun; a) Dinî inanç ve duyguların istismar edilmesi suretiyle, b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,"
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m159_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.159 — DAHA AZ CEZA (DOLANDIRICILIK)",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Gerçek alacağı hileyle tahsil etme hâlindeki hafif cezayı anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m160_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.160 — KAYBOLMUŞ/HATA SONUCU ELE GEÇEN EŞYA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Bulunan veya yanlışlıkla gelen eşyayı sahiplenmeyi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m163_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.163 — KARŞILIKSIZ YARARLANMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kaçak yayın, sayaç ve enerji kullanımını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m168_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.168 — ETKİN PİŞMANLIK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Zararı giderince kovuşturma öncesi/sonrası indirimi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m170_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.170 — GENEL GÜVENLİĞİN KASTEN TEHLİKEYE SOKULMASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Yangın, çökme ve silahla ateşle genel güvenliği tehlikeye sokmayı anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "Yangın, çökme veya silahla ateş ile genel güvenliği kasten tehlikeye sokmak: 1–5 yıl.",
+    "aciklama": "Güncel değişiklikteki ses/gaz fişeği ve toplu yerde artırım hükmü görselde yok; özet kısmen eksik kalıyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m174_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.174 — TEHLİKELİ MADDELERİN İZİNSİZ BULUNDURULMASI",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Patlayıcı ve zehirli maddenin izinsiz bulundurulmasını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m179_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.179 — TRAFİK GÜVENLİĞİNİ TEHLİKEYE SOKMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Alkol veya uyuşturucu etkisiyle araç kullanmayı anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m188_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.188 — UYUŞTURUCU İMAL VE TİCARETİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Uyuşturucu imal, ithal ve satış cezalarını ve artırım hâllerini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m190_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.190 — KULLANMAYI KOLAYLAŞTIRMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kullanmayı kolaylaştırma ve özendirmeyi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m191_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.191 — KULLANMAK İÇİN SATIN ALMA/BULUNDURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Kullanım amaçlı bulundurma suçunu ve davanın ertelenmesini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m197_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.197 — PARADA SAHTECİLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sahte para üretme, sürme ve kabulü anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m204_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.204 — RESMÎ BELGEDE SAHTECİLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Resmî belgede sahtecilikte sivil kişi ve kamu görevlisi cezasını ayırıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "(RESMÎ SENET)",
+    "aciklama": "Parantez içindeki 'resmî senet' ifadesi madde metninde geçmiyor (mehazda yok)."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m206_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.206 — RESMÎ BELGENİN DÜZENLENMESİNDE YALAN BEYAN",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Memura yalan beyanla belge düzenletmeyi anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m207_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.207 — ÖZEL BELGEDE SAHTECİLİK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 7,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Özel belgede sahtecilik ve kullanma şartını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SÖZELŞME",
+    "aciklama": "Sahnedeki sözleşme belgesinde 'SÖZELŞME' yazılmış görünüyor (SÖZLEŞME olmalı); OCR bunu yakalamadı, yalnız gözle görüldü."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "Özel belgede sahtecilik 1-3 yıl; suçun oluşması için belgenin KULLANILMASI şart.",
+    "aciklama": "Özel/resmî belge ayrımı mühür gibi ölçütle gösterilmiş olabilir; ayrım ölçütü yanıltıcı, ayrıca sahte belgeyi bilerek kullanma da (f.2) aynı cezayı gerektirir.",
+    "mehaz": "Bir sahte özel belgeyi bu özelliğini bilerek kullanan kişi de yukarıdaki fıkra hükmüne göre cezalandırılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m220_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.220 — SUÇ İŞLEMEK İÇİN ÖRGÜT KURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Örgüt için asgari üye sayısı ve ceza aralıklarını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m226_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.226 — MÜSTEHCENLİK",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Müstehcen ürünün çocuğa verilmesi ve çocuk kullanımını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m227_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.227 — FUHUŞ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Fuhşa aracılıkta çocuk/yetişkin ayrımını anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m24_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.24 — KANUNUN HÜKMÜ VE AMİRİN EMRİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Konusu suç olan emrin yerine getirilmeyeceğini anlatıyor.",
+  "bulgular": []
+ },
+ {
+  "gorsel": "brtck/brtck_m25_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.25 — MEŞRU SAVUNMA VE ZORUNLULUK HALİ",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 9,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Meşru savunma ve zorunluluk hâlini orantılılık şartıyla anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Meşru savunma haksız saldırıya, zorunluluk tehlikeye karşı; ikisi de orantılı olmalı.",
+    "aciklama": "Zorunluluk hâlinin şartları (bilerek neden olmama, başka korunma imkânı olmaması, ağır ve muhakkak tehlike) görselde yok.",
+    "mehaz": "bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile"
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m267_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.267 — İFTİRA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 7,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suçsuzu bilerek ihbar etme ve delil uydurma artırımını sahneyle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "BAŞKASININ KIMLIĞI = İFTERA (m.268)",
+    "aciklama": "Köşedeki küçük kutuda 'İFTİRA' bozuk dizilmiş (İFTERA gibi okunuyor), 'KIMLIĞI' de noktasız I ile yazılmış; küçük puntolu ve okunması zor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m26_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.26 — HAKKIN KULLANILMASI VE İLGİLİNİN RIZASI",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Spor müsabakası ve eşyaya rıza sahneleriyle hak ve rızayı anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "uydurma",
+    "agirlik": "orta",
+    "kesinlik": "şüpheli",
+    "alinti": "HAYAT / AĞIR ZARAR",
+    "aciklama": "Maddede 'hayat/ağır zarar' ifadesi yok; madde yalnız 'mutlak surette tasarruf edebileceği hak' der. Etiket öğretiyi içtihada dayandırıyor (mehazda yok).",
+    "mehaz": "Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m271_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.271 — SUÇ UYDURMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Olmayan olay uydurma ve sahte delili sahneyle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Suç uydurmada kişi suçlanmaz; olmayan bir OLAY uydurulur (3 yıla kadar).",
+    "aciklama": "Yetkili makama ihbar veya soruşturma yapılmasını sağlayacak biçimde delil uydurma unsuru görselde belirtilmemiş.",
+    "mehaz": "İşlenmediğini bildiği bir suçu, yetkili makamlara işlenmiş gibi ihbar eden ya da işlenmeyen bir suçun delil veya emarelerini soruşturma yapılmasını sağlayacak biçimde uyduran kimseye üç yıla kadar hapis"
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m271_ayirtx267x270x271",
+  "baslik": "5237 TÜRK CEZA KANUNU · İFTİRA / SUÇ UYDURMA / SUÇ ÜSTLENME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Üç suçu kimi gösterdiğine göre yan yana ayırt ettiriyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "SUÇU ÜZERİNE ALMAK (SUÇLU OLMADIĞI HALDE)",
+    "aciklama": "Suç üstlenmede yakınları kurtarmak için indirim/kaldırma (f.1 son cümle) görselde yok.",
+    "mehaz": "verilecek cezanın dörtte üçü indirilebileceği gibi tamamen de kaldırılabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m272_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.272 — YALAN TANIKLIK",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Soruşturma ve mahkeme/yemin önünde yalan tanıklığın ceza basamaklarını anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Yetkili önünde yalan tanıklık suçtur; mahkeme/yemin önünde ceza ağırlaşır.",
+    "aciklama": "3 yıldan fazla hapis gerektiren suçta 2-4 yıl (f.3) ve aleyhine tanıklık edilen kişiye hapis dışı yaptırım uygulanmışsa 3-7 yıl (f.8) gibi ağırlaşmalar görselde yok.",
+    "mehaz": "Üç yıldan fazla hapis cezasını gerektiren bir suçun soruşturma veya kovuşturması kapsamında yalan tanıklık yapan kişi hakkında iki yıldan dört yıla kadar hapis cezasına hükmolunur."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "GER ÇEK",
+    "aciklama": "Konuşma balonundaki 'GERÇEK' yazısı çatlak çizgisiyle ikiye bölünüyor; Ç harfi zor okunuyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m277_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.277 — YARGI GÖREVİNİ ETKİLEMEYE TEŞEBBÜS",
+  "puan": {
+   "dogruluk": 8,
+   "yazim": 10,
+   "ogreticilik": 7,
+   "genel": 8
+  },
+  "ozet": "Hâkim, bilirkişi ve tanığa baskı ve rüşvet sahnesiyle etkileme teşebbüsünü anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Hâkimi, bilirkişiyi veya tanığı hukuka aykırı etkilemeye çalışmak suçtur (2-4 yıl).",
+    "aciklama": "'Teşebbüs iltimas derecesini geçmediği takdirde' ceza 6 ay-2 yıldır; bu hafif hâl ve 'görülmekte olan dava' şartı görselde yok.",
+    "mehaz": "Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır."
+   },
+   {
+    "tur": "ogreticilik",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "gizli baskı-rüşvet",
+    "aciklama": "Rüşvet ayrı bir suçtur; etiket m.277'yi rüşvetle karıştırabilir."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m278_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.278 — SUÇU BİLDİRMEME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "İşlenen suçu bildirmemeyi ve korumasız mağdurda artırımı sahneyle anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "İşlenmekte olan suçu bildirmemek suçtur; mağdur korumasızsa ceza yarı artar.",
+    "aciklama": "Çocuk yaş sınırı (15 yaşını bitirmemiş) ve tanıklıktan çekinebilecek yakınlara ceza verilmemesi (f.4) görselde yok.",
+    "mehaz": "Tanıklıktan çekinebilecek olan kişiler bakımından cezaya hükmolunmaz."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m279_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.279 — KAMU GÖREVLİSİNİN SUÇ BİLDİRMEMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 7,
+   "genel": 7
+  },
+  "ozet": "Kamu görevlisinin göreviyle öğrendiği suçu bildirmemesini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "ogreticilik",
+    "agirlik": "orta",
+    "kesinlik": "kesin",
+    "alinti": "Memur göreviyle öğrendiği suçu bildirmezse 6 ay-2 yıl; adli kollukta yarı artar.",
+    "aciklama": "Artırım, bildirmeyenin değil, suçun adli kolluk görevini yapan kişi tarafından işlenmesi hâlinde uygulanır; cümle bunu belirsiz bırakıyor.",
+    "mehaz": "Suçun, adlî kolluk görevini yapan kişi tarafından işlenmesi halinde, yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır."
+   },
+   {
+    "tur": "okunurluk",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "5237 TÜRK CEZA KANUNU · M.279 — KAMU GÖREVLİSİNİN SUÇ BİLDİRMEMESİ",
+    "aciklama": "Başlığın sağ ucu kenara dayanıyor, son harf kesilmiş görünüyor."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m280_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.280 — SAĞLIK MENSUBUNUN SUÇU BİLDİRMEMESİ",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 10,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Sağlık çalışanının suç belirtisini bildirmemesini anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "tabip · eczacı · ebe · hemşire",
+    "aciklama": "Diş tabibi ve 'sağlık hizmeti veren diğer kişiler' sayımda yok; ayrıca 'gecikme gösterme' hâli belirtilmemiş.",
+    "mehaz": "Sağlık mesleği mensubu deyiminden tabip, diş tabibi, eczacı, ebe, hemşire ve sağlık hizmeti veren diğer kişiler anlaşılır."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m281_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.281 — SUÇ DELİLLERİNİ YOK ETME",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 8,
+   "ogreticilik": 9,
+   "genel": 9
+  },
+  "ozet": "Delil yok etme, kendi suçunda ceza yokluğu, memur artırımı ve teslimde indirimi anlatıyor.",
+  "bulgular": [
+   {
+    "tur": "yazim",
+    "agirlik": "dusuk",
+    "kesinlik": "şüpheli",
+    "alinti": "OLAY YERİ GO GİRİLMEZ",
+    "aciklama": "Sarı şeritteki yazıda araya anlamsız 'GO' girmiş (OLAY YERİ GİRİLMEZ olmalı); arka plan yazısı."
+   }
+  ]
+ },
+ {
+  "gorsel": "brtck/brtck_m282_1",
+  "baslik": "5237 TÜRK CEZA KANUNU · M.282 — MALVARLIĞINI AKLAMA",
+  "puan": {
+   "dogruluk": 9,
+   "yazim": 9,
+   "ogreticilik": 8,
+   "genel": 8
+  },
+  "ozet": "Suç gelirini aklama makinesi metaforuyla anlatıyor; 3-7 yıl ve kaynak suç şartı doğru.",
+  "bulgular": [
+   {
+    "tur": "eksik_unsur",
+    "agirlik": "dusuk",
+    "kesinlik": "kesin",
+    "alinti": "Suç gelirini meşru göstermek ya da yurt dışına çıkarmak aklamadır (3-7 yıl).",
+    "aciklama": "Bilerek satın alma/bulundurma/kullanma hâli (2-5 yıl) ve memur/örgüt artırımları görselde yok.",
+    "mehaz": "bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır."
+   }
+  ]
+ }
+]

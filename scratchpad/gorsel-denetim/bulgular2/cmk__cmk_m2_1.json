@@ -1,0 +1,8 @@
+{"gorsel":"cmk/cmk_m2_1","acildi":true,"baslik":"5271 CEZA MUHAKEMESİ KANUNU • M.2 — TANIMLAR: ŞÜPHELİ / SANIK / SUÇÜSTÜ / TOPLU SUÇ.",
+"puan":{"dogruluk":7,"yazim":10,"ogreticilik":7,"genel":7},
+"ozet":"Bir genç İDDİANAME kapısından geçerken soldaki 'şüpheli', sağdaki 'sanık' olarak etiketleniyor; sağ altta çanta kapma sahnesiyle suçüstü, üç kişilik grupla toplu suç anlatılıyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"İDDİANAME","mehaz":"Kovuşturma: İddianamenin kabulüyle başlayıp, hükmün kesinleşmesine kadar geçen evreyi,","aciklama":"Soruşturma-kovuşturma sınırı iddianamenin kabulüdür; kapı üzerinde yalnız 'İDDİANAME' yazması sanığın iddianame düzenlenince doğduğunu düşündürür. Sanık, iddianamenin kabulünden hükmün kesinleşmesine kadar suç şüphesi altındaki kişidir."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"SUÇÜSTÜ","mehaz":"1. İşlenmekte olan suçu, 2. Henüz işlenmiş olan fiil ile fiilin işlenmesinden hemen sonra kolluk, suçtan zarar gören veya başkaları tarafından takip edilerek yakalanan kişinin işlediği suçu, 3. Fiilin pek az önce işlendiğini gösteren eşya veya delille yakalanan kimsenin işlediği suçu,","aciklama":"Suçüstü kutusunda yalnız çanta kapma resmi var; üç hâlden (işlenmekte olan, takip edilerek yakalanma, eşya/delille yakalanma) hiçbiri yazıyla öğretilmiyor, ÇİVİLE satırında da suçüstü hiç geçmiyor."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"Soruşturmada şüpheli, kovuşturmada sanık, toplu suç üç ve daha fazla kişi.","mehaz":"Toplu suç: Aralarında iştirak iradesi bulunmasa da üç veya daha fazla kişi tarafından işlenen suçu,","aciklama":"'İştirak iradesi bulunmasa da' kaydı yok; başlıktaki dört kavramdan suçüstü özette eksik."}
+]}

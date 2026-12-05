@@ -1,0 +1,22 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m26_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.26 — GİZLİLİK: AVUKAT HARİÇ",
+ "puan": {
+  "dogruluk": 7,
+  "yazim": 10,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "GİZLİ damgalı çocuk dosyası kasası, cam duvara çarpan eller ve altın anahtarı tutan avukat ile çocuğa ait bilgilerin gizliliğini ve avukat istisnasını anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "yanlis_hukum",
+   "agirlik": "orta",
+   "kesinlik": "şüpheli",
+   "alinti": "tek anahtar: AVUKAT",
+   "mehaz": "çocuğun avukatı hariç olmak üzere çocuğun kimliği, adresi, fotoğrafları, yaşadığı travmalar gibi çocuğa ve yakınlarına ait her türlü bilgi ... gizli tutulur.",
+   "aciklama": "Madde yalnız çocuğun avukatını gizlilikten hariç tutar; 'tek anahtar' ve 'herkese kapalı' ifadesi mahkeme, hâkim, tedbiri uygulayan kurum gibi yetkili merciler de bilgiye erişir gerçeğiyle çelişen aşırı basitleştirme. Ayrıca yazışmaların gizlilik ilkesine uygun yapılması hükmü yok."
+  }
+ ],
+ "acildi": true
+}

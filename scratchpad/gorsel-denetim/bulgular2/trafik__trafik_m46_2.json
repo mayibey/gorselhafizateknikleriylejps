@@ -1,0 +1,18 @@
+{"gorsel":"trafik/trafik_m46_2","acildi":true,
+ "baslik":"2918 KARAYOLLARI TRAFİK KANUNU · M.46 – AĞIR/DİĞER ARAÇLAR SAĞ ŞERİTTEN",
+ "puan":{"dogruluk":6,"yazim":9,"ogreticilik":7,"genel":7},
+ "ozet":"Motosiklet, otomobil, kamyonet, panelvan, minibüs ve otobüs dışındaki araçların iki şeritli ve çok şeritli yolda sol şerit kısıtını anlatıyor; çok şeritli yol kuralını tek cümleye sıkıştırıp geçme ile dönme ayrımını siliyor.",
+ "bulgular":[
+ {"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"EN SAĞDAKİ İKİ ŞERİTTEN DIŞINA ÇIKAMAZ. GEÇME/DÖNME DIŞINDA SOL ŞERİT YASAK!",
+  "mehaz":"2) İkiden fazla şeridi bulunan yollarda geçme dışında sağdan ikinci şeridi kullanmamak, 3) İkiden fazla şeridi bulunan yollarda sola dönme dışında en sağdaki iki şerit dışındaki şerit/şeritleri kullanmamak,",
+  "aciklama":"Kanunda çok şeritli yolda geçme yalnız sağdan ikinci şeride izin verir; en sağdaki iki şerit dışına yalnız sola dönmek için çıkılır. Görsel 'geçme/dönme' diye birleştirip geçmeyle daha soldaki şeritlere girilebilirmiş gibi öğretiyor."},
+ {"tur":"uydurma","agirlik":"dusuk","kesinlik":"şüpheli",
+  "alinti":"6 HAFİF ARAÇ TÜRÜ SERBEST",
+  "mehaz":"Motosiklet, otomobil, kamyonet, panelvan, minibüs ve otobüs dışındaki araçları kullanırken aynı yönde;",
+  "aciklama":"Kanunda 'hafif araç' diye bir tanım yok; altı araç türü sayılıyor. Otobüs ve minibüsü 'hafif' saymak yanıltıcı olabilir. Altı tür doğru."},
+ {"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin",
+  "alinti":"dışındaki araçlar geçme veya dönme dışında sol şeritleri kullanamaz, sağda kalır.",
+  "mehaz":"1) İki şeridi bulunan yollarda geçme ve dönme dışında soldaki şeridi kullanmamak,",
+  "aciklama":"ÇİVİLE satırı çok şeritli yoldaki ayrımı (geçme: sağdan ikinci şerit; sola dönme: tüm şeritler) vermiyor, yalnız iki şeritli yol kuralını genelliyor."}
+ ]}

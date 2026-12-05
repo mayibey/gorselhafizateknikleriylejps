@@ -1,0 +1,9 @@
+{"gorsel":"yonvatandaslik/yonvatandaslik_m3_1","acildi":true,
+"baslik":"TÜRK VATANDAŞLIĞI YÖNETMELİĞİ · M.3 — MAKAMLAR — MAKAMLAR: BAKANLIK / GENEL MÜDÜRLÜK / KOMİSYON",
+"puan":{"dogruluk":9,"yazim":7,"ogreticilik":8,"genel":8},
+"ozet":"Koridorda üç damga kürsüsüyle m.3 tanımları: Bakanlık = İçişleri, Genel Müdürlük = Nüfus ve Vatandaşlık İşleri, Komisyon = başvuru inceleme.",
+"bulgular":[
+{"tur":"yazim","agirlik":"orta","kesinlik":"kesin","alinti":"M.3 — MAKAMLAR — MAKAMLAR: BAKANLIK / GENEL MÜDÜRLÜK / KOMİSYON","mehaz":"","aciklama":"Başlıkta 'MAKAMLAR' kelimesi iki kez tekrarlanıyor (baslik şeridinde dizgi hatası)."},
+{"tur":"yazim","agirlik":"dusuk","kesinlik":"şüpheli","alinti":"Bakanlık = İÇİŞLERI","mehaz":"","aciklama":"Kürsü etiketinde sondaki 'I' noktasız görünüyor (İÇİŞLERİ olmalı); aynı hata kürsü yazısında 'Bakanlık =' altında. Görsel çözünürlüğü sınırlı olduğu için şüpheli."},
+{"tur":"ogreticilik","agirlik":"dusuk","kesinlik":"kesin","alinti":"Bakanlık İçişleri, Genel Müdürlük Nüfus-Vatandaşlık, Komisyon başvuru inceleme.","mehaz":"Genel Müdürlük: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü","aciklama":"ÇİVİLE satırı tam cümle değil, telgraf üslubu; Genel Müdürlüğün adı 'Nüfus ve Vatandaşlık İşleri' yerine 'Nüfus-Vatandaşlık' diye kısaltılmış; yalnızca üç tanım var, madde 3'ün diğer tanımları yok."}
+]}

@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m278_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.278 — SUÇU BİLDİRMEME",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":8,"genel":8},
+"ozet":"Sokakta çantası kapılan kadına tanık olup telefonu cebinde bırakan genç suçu bildirmemiş oluyor; ceza 1 yıla kadar, mağdur çocuk/engelli/hamileyse yarı artıyor.",
+"bulgular":[
+{"tur":"yanlis_hukum","agirlik":"orta","kesinlik":"kesin","alinti":"mağdur ÇOCUK/ ENGELLİ/ HAMİLE ise YARI ARTAR","mehaz":"Mağdurun onbeş yaşını bitirmemiş bir çocuk, bedensel veya ruhsal bakımdan engelli olan ya da hamileliği nedeniyle kendisini savunamayacak durumda bulunan kimse olması halinde, yukarıdaki fıkralara göre verilecek ceza, yarı oranında artırılır.","aciklama":"Kanun 'onbeş yaşını bitirmemiş çocuk' der; görselde yaş sınırı yok, sadece 'çocuk' yazıyor (18 yaş altı sanılabilir). Ayrıca engelli/hamilelikte 'kendini savunamayacak durumda' koşulu eksik; ÇİVİLE'deki 'mağdur korumasızsa' ifadesi de bu ayrıntıları vermiyor."},
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"işlenmekte olan suç","mehaz":"İşlenmiş olmakla birlikte, sebebiyet verdiği neticelerin sınırlandırılması halen mümkün bulunan bir suçu yetkili makamlara bildirmeyen kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.","aciklama":"m.278/2 (işlenmiş ama sonuçları sınırlandırılabilen suç) ve m.278/4 (tanıklıktan çekinebilecek kişilere ceza verilmemesi) görselde yok; yalnız 'işlenmekte olan suç' var."}
+]}

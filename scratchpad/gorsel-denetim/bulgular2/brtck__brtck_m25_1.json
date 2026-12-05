@@ -1,0 +1,7 @@
+{"gorsel":"brtck/brtck_m25_1","acildi":true,"baslik":"5237 TÜRK CEZA KANUNU · M.25 — MEŞRU SAVUNMA VE ZORUNLULUK HALİ",
+"puan":{"dogruluk":8,"yazim":10,"ogreticilik":7,"genel":8},
+"ozet":"Solda bıçaklı saldırganı kalkanla savuşturan kişi (meşru savunma), sağda dalgadan kapıyı kırıp kaçan kişi (zorunluluk hali); iki tarafta da orantı terazisi.",
+"bulgular":[
+{"tur":"eksik_unsur","agirlik":"orta","kesinlik":"kesin","alinti":"Meşru savunma haksız saldırıya, zorunluluk tehlikeye karşı; ikisi de orantılı olmalı.","mehaz":"bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.","aciklama":"Zorunluluk halinin asıl şartları (tehlikeye bilerek neden olmama, başka korunma yolunun bulunmaması, tehlikenin ağır ve muhakkak olması) görselde yok; yalnız 'tehlikeden kaçış' ve orantı var."},
+{"tur":"eksik_unsur","agirlik":"dusuk","kesinlik":"kesin","alinti":"SALDIRIYA KARŞI","mehaz":"gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.","aciklama":"Saldırının 'haksız', 'gerçekleşen/muhakkak' ve 'o anda' olması ile hem kendi hem başkasının hakkını koruma unsurları görselde yok."}
+]}

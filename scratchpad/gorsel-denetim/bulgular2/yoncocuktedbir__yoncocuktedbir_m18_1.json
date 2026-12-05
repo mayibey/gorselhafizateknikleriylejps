@@ -1,0 +1,30 @@
+{
+ "gorsel": "yoncocuktedbir/yoncocuktedbir_m18_1",
+ "baslik": "ÇOCUK KORUMA TEDBİR YÖNETMELİĞİ · M.18 — PLAN 10 GÜN / DENETİM 3 AY / İNFAZ YOK",
+ "puan": {
+  "dogruluk": 8,
+  "yazim": 10,
+  "ogreticilik": 8,
+  "genel": 8
+ },
+ "ozet": "Takvim (10 gün), saat (3 ay), çocuk hâkimi mührü ve çarpı işaretli ceza infaz kurumu kapısıyla uygulama planı, denetim aralığı ve infaz kurumuna görev yüklenememesini anlatıyor.",
+ "bulgular": [
+  {
+   "tur": "eksik_unsur",
+   "agirlik": "orta",
+   "kesinlik": "kesin",
+   "alinti": "denetim 3 ayda bir",
+   "mehaz": "en geç üçer aylık sürelerle incelettirir.",
+   "aciklama": "Kanun 'en geç üçer aylık' süre koyar (üst sınır); görsel 'ayda bir' diyerek kesin periyot gibi veriyor. Ayrıca incelemeyi mahkemedeki sosyal çalışma görevlileri yapar; görselde yok."
+  },
+  {
+   "tur": "ogreticilik",
+   "agirlik": "dusuk",
+   "kesinlik": "şüpheli",
+   "alinti": "takvim",
+   "mehaz": "Uygulama planında, kararın uygulanmasından sorumlu kişi, tedbirin türü ve süresi, hangi kurumlarla işbirliği yapılacağı ve hangi hizmetlerin sağlanacağı, nelerin amaçlandığı ve ilerlemenin nasıl ölçüleceğine ilişkin bilgilere yer verilir.",
+   "aciklama": "Plan kutusundaki 'hedef / yöntem / takvim' maddedeki unsur listesiyle birebir değil (sorumlu kişi, kurum işbirliği, ilerleme ölçümü yok). Not: 10 gün, çocuğun teslim/teslim alındığı tarihten itibaren sayılır; bu başlangıç da görselde yok."
+  }
+ ],
+ "acildi": true
+}
