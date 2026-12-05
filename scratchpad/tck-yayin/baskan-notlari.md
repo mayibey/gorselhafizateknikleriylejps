@@ -38,3 +38,4 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - (devam) Başkan: TCK 'teeceka' okunsun → ses metninde 'Te Ce Ka' (nihai/tck_m1_1.ses.txt); cümle: 'Türk Ceza Kanununu simgeleyen kale ve önündeki TCK kalkanı … değerleri korur'. Yeni ses: nihai/tck_m1_1-v2.mp3.
 - (devam) Başkan: sayılan değerler arasında duraklama + sakin anlatım istedi → her değer sonrası 0,6 sn, cümle sonu 0,8 sn, hız 0,9: nihai/tck_m1_1-v3.mp3 (47 sn; 8 duraklama ölçüldü).
 - (devam) Başkan: v3 çok yavaş/uzun es → v4: normal hız, yalnız 5 değer arasında 0,2 sn es, cümle sonu esi yok (39 sn).
+- (devam) v4'te break komutu 'devletini e kamu' diye fazladan ses uydurdu → v5: komutsuz temiz ses + zaman damgasıyla virgül yerlerine ffmpeg ile 0,25 sn sessizlik (4 es ölçüldü, 38 sn).
