@@ -33,3 +33,4 @@ Sonuç: 54 metnin hepsi yeniden yazılmalı; tek tek, m.21 v2 ölçü alınarak.
 - (devam) Başkan görseli şimdi düzeltmek istedi: ChatGPT'ye yeniden çizdirildi (m1-sancakli.png). Kuleler isimsiz, beş değer avludaki sancaklarda, teraziler + "CEZA TÜRLERİNİ DÜZENLER" tabelası kalktı, kutu "5 KORUNAN DEĞER". Metin "kalenin içindeki beş sancak" diye güncellendi. Uygulamaya konmadı.
 - (devam) Alttaki 4 açıklama kutusu + çivi şeridi kaldırıldı, ChatGPT temiz yeniden çizdi: m1-temiz.png (aileler tam boy). Bundan sonraki kartlar kutusuz ve şeritsiz istenecek.
 - (devam) Başkan: kale TCK olduğu belli olsun, suça karşı kalkan olsun → m1-kalkan.png (suç ile kale arasında TCK yazılı kalkan, pençeler kalkana çarpıyor). Metin kalkana göre güncellendi.
+- (devam) Başkan: kalkandan sonra korkan aile anlamsız → kaldırıldı, sevinen aile ortada: m1-kalkan2.png.
