@@ -7,8 +7,10 @@ Kart görsellerinin kalitesini ölçmek ve iyileştirmek. TCK'nin 54 kartında s
 
 ## 2. Son durum
 - 5 Ara: 1522 kart görseli denetimi bitti (yalnız ölçüm). Ortalama 8,0. 68 ağır + 325 orta kesin hata, 24 bulgu elle bakılacak. Rapor: claude.ai/artifact/481untH8RC4BxkPxraGksR
-- TCK 54 kart: görseller nihai (yalnız başkan önizlemesinde). Ses metinleri 5 Ara'da kanuna göre düzeltildi, 26 ses edge-tts ile yenilendi. Uygulamaya kalıcı olarak YAYINLANMADI.
+- TCK 54 kart: yeni görseller yalnız başkan önizlemesinde; NİHAİ DEĞİL — 6 kartta hata duruyor, tam denetimden geçmedi. Ses metinleri 5 Ara'da kanuna göre düzeltildi, 26 ses edge-tts ile yenilendi. Uygulamaya kalıcı olarak YAYINLANMADI.
 - 4 Ara 21:24 başkan: "kartları orijinal hâline döndür". Uygulamadaki kartlar orijinal hâlinde.
+
+- 5 Ara (3): TCK metin+görsel son durum raporu: claude.ai/artifact/2BzMkcQf78UgH1QYSdSAix. 54 ses metninin hepsi baştan yazılmalı (tarif, neden yok, "Sınavda" kapanışı).
 
 ## 3. İlgili dosyalar
 - scratchpad/gorsel-denetim/rapor/rapor.json: denetimin bütün sonuçları (kesin hatalar, elle bakılacaklar, kanun puanları)
@@ -32,7 +34,7 @@ Kart görsellerinin kalitesini ölçmek ve iyileştirmek. TCK'nin 54 kartında s
 - Uzun rapor → "okumaya üşeniyorum": 2-3 satır sonuç ver.
 
 ## 6. Sıradaki adım
-Başkan, denetimde bulunan hatalardan hangilerinin düzeltileceğine karar verecek. Öneri: önce 68 ağır hata.
+TCK ile başlanıyor (başkan 5 Ara). Önerilen sıra: (1) yeni 54 TCK kartını tam kanıtlı denetimden geçir, (2) hatalı 6 kartı yeniden çizdir, (3) 54 ses metnini m.21 v2 ölçüsünde tek tek yaz, önce 3 kartı dinlet, (4) önce başkanda, "yay" sonra herkese. Başkanın bu sırayı onaylaması bekleniyor.
 
 ## 7. Başkan kararı bekleyenler
 - Hangi kartlar yeniden üretilecek ya da düzeltilecek (denetim raporu)
