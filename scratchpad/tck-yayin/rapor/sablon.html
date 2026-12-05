@@ -21,13 +21,23 @@ ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
 .sayi span{font-size:.85rem;color:var(--soluk)}
 blockquote{margin:0;border-left:3px solid var(--altin);background:var(--altinYuzey);padding:10px 14px;font-size:.92rem}
 section{display:grid;gap:14px}
-.kart{display:grid;gap:8px;background:var(--kart);border:1px solid var(--kenar);border-radius:10px;padding:12px}
+.kart{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;display:grid;gap:8px;background:var(--kart);border:1px solid var(--kenar);border-radius:10px;padding:12px}
 .kart h3{margin:0;font-size:1rem}
 .etiket{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:99px;color:#fff;margin-right:6px}
 .duruyor{background:var(--kirmizi)}.duzeldi{background:var(--yesil)}
 .kart img{width:100%;border-radius:6px;display:block}
 .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
 .ust{display:flex;justify-content:space-between;font-size:.75rem;color:var(--soluk);font-weight:600;letter-spacing:.05em}
+.kart:hover,.kart:focus-visible{border-color:var(--altin);outline:none}
+.dokun{font-size:.8rem;font-weight:700;color:var(--altin)}
+dialog{border:none;padding:0;background:var(--kart);color:var(--metin);border-radius:12px;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.pencere{display:grid;gap:12px;padding:18px;overflow:auto;max-height:calc(100vh - 32px);box-sizing:border-box}
+.pencere h3{margin:0;font-family:var(--baslik);font-size:1.3rem}
+.pencere h4{margin:6px 0 0;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--altin)}
+.pencere p{font-size:1.02rem;line-height:1.7}
+.pencere img{width:100%;border-radius:6px}
+.kapat{position:sticky;top:0;justify-self:end;font:inherit;font-weight:700;background:var(--lacivert);color:var(--zemin);border:none;border-radius:99px;padding:6px 14px;cursor:pointer}
 ol{margin:0;padding-left:1.3em;display:grid;gap:8px}
 </style>
 <main>
@@ -60,7 +70,7 @@ ol{margin:0;padding-left:1.3em;display:grid;gap:8px}
 
 <section>
 <h2>2. Görseller: hâlâ hatalı olanlar</h2>
-<p>Her fotoğrafta solda uygulamadaki kart, sağda yeni (önizleme) kart var.</p>
+<p>Her fotoğrafta solda uygulamadaki kart, sağda yeni (önizleme) kart var. Karta dokununca sesli anlatım metinleri açılır.</p>
 <div class="izgara">%DURUYOR%</div>
 </section>
 
@@ -80,3 +90,10 @@ ol{margin:0;padding-left:1.3em;display:grid;gap:8px}
 </ol>
 </section>
 </main>
+<dialog id="pencere"><div class="pencere"><button class="kapat" type="button">Kapat ✕</button><div id="icerik"></div></div></dialog>
+<script>
+const d=document.getElementById('pencere'),ic=document.getElementById('icerik');
+document.querySelectorAll('.kart').forEach(b=>b.addEventListener('click',()=>{ic.replaceChildren(b.querySelector('template').content.cloneNode(true));ic.querySelector('.resim').append(b.querySelector('img').cloneNode());d.showModal();d.querySelector('.pencere').scrollTop=0;}));
+d.querySelector('.kapat').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close();});
+</script>
