@@ -181,7 +181,7 @@ const TAKIMLAR = [
     tip: 'GenelDeneme',
     baslik: (n) => `Müşterek Konular Deneme ${n}`,
     adet: 50,
-    sayi: 3,
+    sayi: 10,
     uygunMu: musterekMi,
     aciklama: 'Yalnız müşterek mevzuat (25 kanun).',
     tipSatiri: true,
@@ -192,7 +192,7 @@ const TAKIMLAR = [
     tip: 'GenelDeneme',
     baslik: (n) => `Branş Deneme ${n}`,
     adet: 50,
-    sayi: 5,
+    sayi: 10,
     uygunMu: jandarmaBransMi,
     aciklama: 'Yalnız Jandarma branş mevzuatı (seed law 26-67).',
   },
@@ -202,16 +202,27 @@ const TAKIMLAR = [
     tip: 'GenelDeneme',
     baslik: (n) => `Genel Deneme ${n}`,
     adet: 100,
-    sayi: 5,
+    sayi: 12,
     uygunMu: () => true,
     aciklama: 'Müşterek + branş karışık, gerçek sınav uzunluğu (100 soru).',
   },
 ];
 
 const tumId = new Set();
+// MEVCUT DENEMELER KORUNUR (6 Ara 2026, 13 → 32 deneme): çözenlerin geçmişi bozulmasın diye
+// eski denemeler AYNEN kalır, soruları "alındı" sayılır; yeniler kalan havuzdan sayi'ya kadar eklenir.
+const havuzId = new Map(havuz.map((h) => [h.q.id, h]));
+const eskiler = new Map();
 for (const t of TAKIMLAR) {
-  const denemeler = [];
-  for (let no = 1; no <= t.sayi; no++) {
+  let eski = [];
+  try { eski = veriOku(t.dosya, t.degisken).veri; } catch { eski = []; }
+  eskiler.set(t, eski);
+  for (const d of eski) for (const q of d.sorular) { tumId.add(q.id); const h = havuzId.get(q.id); if (h) h.alindi = true; }
+}
+for (const t of TAKIMLAR) {
+  const denemeler = [...eskiler.get(t)];
+  if (denemeler.length) console.log(`  (${denemeler.length} eski deneme korundu: ${t.baslik(1)}…)`);
+  for (let no = denemeler.length + 1; no <= t.sayi; no++) {
     const sorular = denemeKur(t.adet, t.uygunMu);
     denemeler.push({ no, baslik: t.baslik(no), sorular });
     for (const s of sorular) {
