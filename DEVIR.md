@@ -6,7 +6,7 @@
 - Uygulamadaki soru 5666 → 9237 (+3571), denemeler 13 → 32. Hepsi master'da (16+ parti). Ayrıntı: PROJE_DURUM.md "6 Ara — SORU ÇOĞALTMA GECESİ".
 - Kalite: kör çözüm + Opus kör örneklem (her turda cevap farkı 0); Ek-1 emir dışı 38 soru silindi.
 - Kaynaklar doydu: son turlarda yeni yazılanların çoğu tekrar diye elendi. Daha fazlası için tam resmî metin gerekir.
-- Bekleyen: başkan "yay" derse OTA (icerik:manifest → bayrak:denetle → eas update, TMPDIR=D:\Mevzu\ortak\easbuild-tmp).
+- OTA GİTTİ (6 Ara akşam, başkan "gönder"): 1.0.47 e2944f08 + 1.0.46 987bdf13. Betik scratchpad/ota-6ara.sh. Node 22.23.5 + eas-cli 28.2.0 yeniden kuruldu (eskisi silinmişti).
 - Reddedilen/tutmayan: "→" özet satırlarından soru üretmek (Opus özeti aşan bilgi buldu); kapsam kontrolünü SEED_KAPSAM ile yapmak (yanlış: 506 sahte alarm) — doğru tablo src/assets/emir-madde-kapsam.ts.
 - Ayrıca: TCK m.1 kartı TAMAM (ses+metin okey); m.2 önerisi başkan cevabını bekliyor.
 
