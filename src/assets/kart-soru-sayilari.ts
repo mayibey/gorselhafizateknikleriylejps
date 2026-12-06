@@ -2,7 +2,7 @@
 // Boot'ta soru bankası yüklenmeden metadata için (bkz. lib/sinav.ts lazy bank).
 export const KART_SORU_SAYILARI: Record<number, number> = {
   1: 253,
-  2: 149,
+  2: 206,
   3: 74,
   4: 49,
   5: 120,
