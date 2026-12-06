@@ -26,7 +26,7 @@ export const KART_SORU_SAYILARI: Record<number, number> = {
   23: 150,
   24: 58,
   25: 151,
-  26: 139,
+  26: 182,
   27: 46,
   28: 58,
   29: 60,
