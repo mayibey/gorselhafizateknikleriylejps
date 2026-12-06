@@ -2,7 +2,7 @@
 
 > Bu dosya projenin "seyir defteri"dir. Yeni bir Claude sohbeti açtığında bunu yapıştır → kaldığın yerden devam.
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
-> Son güncelleme: 6 Aralık 2026 (Soru çoğaltma gecesi: 5666 → 9237 soru, 32 deneme; OTA başkan onayında)
+> Son güncelleme: 6 Aralık 2026 (Başkan oturum düşmesi + siyah ekran görüntüsü düzeltildi d869893; soru çoğaltma 5666 → 9237; OTA başkan onayında)
 >
 > ### ▶ 6 Ara — SORU ÇOĞALTMA GECESİ (başkan tam yetki; 16+ parti, hepsi master'da)
 > - Uygulamadaki soru: **5666 → 9237 (+3571)**, hepsi kanıtlı (kaynak alıntısı + madde künyesi → karta bağlı). Denemeler **13 → 32** (10e6fda).
