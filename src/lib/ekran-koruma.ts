@@ -11,6 +11,7 @@ import { useEffect } from 'react';
 import { Platform } from 'react-native';
 
 import { kisiselOzellikAcikMi } from '@/lib/ozellik';
+import { supabase } from '@/lib/supabase';
 import { ayarOku } from '@/lib/uzak-ayar';
 
 // KİŞİYE ÖZEL MUAFİYET (21 Ağu 2026, başkan isteği): ekran görüntüsü yasağı HERKESTE
@@ -30,18 +31,29 @@ export function useEkranKoruma() {
   useEffect(() => {
     if (Platform.OS === 'web' || TEST_MODU) return;
     let iptal = false;
+    let tur = 0; // yalnız en son değerlendirme sonucu uygulanır (yarış yok)
     // Uzak bayrak 'ekran_koruma'='0' → koruma KAPALI (TestFlight'ta screenshot alınabilsin).
     // ÜRETİM ÖNCESİ bu bayrağı '1'e çek (yoksa canlıda içerik koruması kalkar).
-    void (async () => {
+    async function degerlendir() {
+      const benim = ++tur;
       const v = await ayarOku('ekran_koruma');
-      if (iptal || v === '0') return; // global şalter kapalı → koruma yok
+      if (iptal || benim !== tur) return;
       // Kişiye özel muafiyet: hata olursa (ağ yok / oturum yok) false döner → koruma AÇIK kalır.
-      if (await kisiselOzellikAcikMi('ekran-goruntusu-serbest')) return;
-      if (iptal) return;
-      void ScreenCapture.preventScreenCaptureAsync().catch(() => {});
-    })();
+      const serbest = v === '0' || (await kisiselOzellikAcikMi('ekran-goruntusu-serbest'));
+      if (iptal || benim !== tur) return;
+      if (serbest) void ScreenCapture.allowScreenCaptureAsync().catch(() => {});
+      else void ScreenCapture.preventScreenCaptureAsync().catch(() => {});
+    }
+    void degerlendir();
+    // GİRİŞ/ÇIKIŞTA YENİDEN DEĞERLENDİR (6 Ara 2026, başkan: oturum düşüp yeniden girince ekran
+    // görüntüsü siyah kaldı). Eskiden yalnız açılışta bir kez bakılıyordu: oturumsuz açılışta
+    // muafiyet okunamıyor → koruma açılıyor → girişten sonra uygulama kapatılıp açılana kadar kalıyordu.
+    const abonelik = supabase?.auth.onAuthStateChange((olay) => {
+      if (olay === 'SIGNED_IN' || olay === 'SIGNED_OUT') void degerlendir();
+    });
     return () => {
       iptal = true;
+      abonelik?.data.subscription.unsubscribe();
       void ScreenCapture.allowScreenCaptureAsync().catch(() => {});
     };
   }, []);

@@ -25,5 +25,7 @@ for (const [ad, email] of [['baskan', 'mayibey@gmail.com'], ['test', 'baskantest
   const gb = Buffer.from(await g.arrayBuffer());
   writeFileSync(`scratchpad/tck-yayin/olcum/${ad}_gorsel.webp`, gb);
   console.log(ad, 'gorsel', g.status, gb.length);
-  await c.auth.signOut();
+  // ⚠️ YALNIZ BU OTURUM: varsayılan signOut() 'global' → hesabın BÜTÜN cihazlarını kapatır
+  // (6 Ara 2026: başkanın telefonu bu satır yüzünden oturumdan düştü).
+  await c.auth.signOut({ scope: 'local' });
 }
