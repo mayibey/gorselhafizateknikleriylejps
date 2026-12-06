@@ -1216,9 +1216,9 @@ export const EMIR_SORU_SAYILARI: Record<string, Record<number, number>> = {
     "24": 58
   },
   "jandarma": {
-    "28": 39,
+    "28": 46,
     "29": 60,
-    "30": 56,
+    "30": 70,
     "31": 103,
     "32": 59,
     "33": 38,
