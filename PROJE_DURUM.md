@@ -4,6 +4,14 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 7 Ara — YENİ 3571 SORU TEK TEK OKUNDU (commit 5e594be)
+> - Başkan sordu: "hepsini tek tek kontrol ettin mi?" Cevap dürüstçe hayırdı; bunun üzerine 3571 sorunun hepsi okundu (1-13 arası paketler iki kez).
+> - 306 soru işaretlendi, hepsine elle karar verildi: 184 silindi, 80 düzeltildi, 42 sorunsuz bulundu. Ayrıca 46 kökte büyük harf ve "Kanuna göre" tekrarı düzeltildi.
+> - Denemeler: silinen 23 sorunun yerine aynı kanundan kullanılmamış soru kondu; düzeltilen 20 soru güncellendi.
+> - Soru 9237 → 9053. tsc 0, emir dışı 0. Fabrika yedeği D:/Mevzu/JSPS/yedek/soru-kontrol-7ara/.
+> - OTA GİTMEDİ: başkan onayı bekleniyor.
+> - Ders: kör çözüm ve örneklem saçma, metne atıflı ya da kâğıt üstü ayrıntı soran soruyu YAKALAMAZ; yeni soru partisi her zaman tam okumadan geçmeli.
+
 > ### ▶ 6 Ara — SORU ÇOĞALTMA GECESİ (başkan tam yetki; 16+ parti, hepsi master'da)
 > - Uygulamadaki soru: **5666 → 9237 (+3571)**, hepsi kanıtlı (kaynak alıntısı + madde künyesi → karta bağlı). Denemeler **13 → 32** (10e6fda).
 > - Hat: Sonnet yazıcı → denetim.mjs (tekrar/standart/uzun şık süzgeci) → Sonnet KÖR çözücü (cevap anahtarı yok) → karar.mjs (cevap farkı/bariz/ikinci doğru = itiraz) → bariz olanlara çeldirici güçlendirme + yeniden kör çözüm → **Opus kör örneklem son denetimi** (her turda cevap farkı 0; kusurlu/bariz/özet dayanaklı soru çıkarıldı) → birlestir.mjs (fabrikaya ekler, A-E dengeler; ilk hâl `D:\Mevzu\JSPS\yedek\soru-cogaltma-6ara\`) → `npm run soru:uret` → tsc.

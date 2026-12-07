@@ -2,6 +2,11 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## ⚡ 7 Ara: YENİ SORULAR TEK TEK OKUNDU (5e594be)
+- 3571 yeni sorunun hepsi okundu: 184 silindi, 80 düzeltildi; soru 9237 → 9053. Denemeler onarıldı.
+- OTA GİTMEDİ — başkanın "gönder" onayı bekleniyor (betik: scratchpad/ota-6ara.sh örnek alınır).
+- Ders: kör çözüm saçma/metne atıflı soruyu yakalamaz; tam okuma şart.
+
 ## ⚡ SORU ÇOĞALTMA (6 Ara) — BİTTİ, OTA başkan onayında
 - Uygulamadaki soru 5666 → 9237 (+3571), denemeler 13 → 32. Hepsi master'da (16+ parti). Ayrıntı: PROJE_DURUM.md "6 Ara — SORU ÇOĞALTMA GECESİ".
 - Kalite: kör çözüm + Opus kör örneklem (her turda cevap farkı 0); Ek-1 emir dışı 38 soru silindi.
