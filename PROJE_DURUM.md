@@ -9,7 +9,7 @@
 > - 306 soru işaretlendi, hepsine elle karar verildi: 184 silindi, 80 düzeltildi, 42 sorunsuz bulundu. Ayrıca 46 kökte büyük harf ve "Kanuna göre" tekrarı düzeltildi.
 > - Denemeler: silinen 23 sorunun yerine aynı kanundan kullanılmamış soru kondu; düzeltilen 20 soru güncellendi.
 > - Soru 9237 → 9053. tsc 0, emir dışı 0. Fabrika yedeği D:/Mevzu/JSPS/yedek/soru-kontrol-7ara/.
-> - OTA GİTMEDİ: başkan onayı bekleniyor.
+> - OTA GİTTİ 7 Ara (başkan "gönder"): 1.0.47 94fdc6f7 + 1.0.46 0426a454. Betik scratchpad/ota-7ara.sh.
 > - Ders: kör çözüm ve örneklem saçma, metne atıflı ya da kâğıt üstü ayrıntı soran soruyu YAKALAMAZ; yeni soru partisi her zaman tam okumadan geçmeli.
 
 > ### ▶ 6 Ara — SORU ÇOĞALTMA GECESİ (başkan tam yetki; 16+ parti, hepsi master'da)

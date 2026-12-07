@@ -4,7 +4,7 @@
 
 ## ⚡ 7 Ara: YENİ SORULAR TEK TEK OKUNDU (5e594be)
 - 3571 yeni sorunun hepsi okundu: 184 silindi, 80 düzeltildi; soru 9237 → 9053. Denemeler onarıldı.
-- OTA GİTMEDİ — başkanın "gönder" onayı bekleniyor (betik: scratchpad/ota-6ara.sh örnek alınır).
+- OTA GİTTİ 7 Ara: 1.0.47 94fdc6f7 + 1.0.46 0426a454 (scratchpad/ota-7ara.sh).
 - Ders: kör çözüm saçma/metne atıflı soruyu yakalamaz; tam okuma şart.
 
 ## ⚡ SORU ÇOĞALTMA (6 Ara) — BİTTİ, OTA başkan onayında
