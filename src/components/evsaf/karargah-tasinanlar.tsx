@@ -109,7 +109,7 @@ export function IstatistikKutulari() {
         onPress={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
         style={({ pressed }) => [st.kutu, gece && st.kutuGece, (pressed || bekleyen === 0) && st.soluk]}
         accessibilityRole="button"
-        accessibilityLabel="Zayıf mevzileri çalış">
+        accessibilityLabel="Zorlandığın kartları çalış">
         <View style={st.kutuDeger}>
           <MaterialCommunityIcons name="target" size={20} color={gece ? Palette.altinParlak : Palette.altinKoyu} />
           <AppText variant="dev" bold color={gece ? 'beyaz' : 'anaMetin'}>
@@ -117,7 +117,7 @@ export function IstatistikKutulari() {
           </AppText>
         </View>
         <AppText variant="etiket" bold={gece} color={gece ? 'beyaz' : 'solukMetin'} style={[st.kutuEtiket, gece && st.geceSoluk]} numberOfLines={2}>
-          Zayıf mevzi
+          Zorlandığın kart
         </AppText>
       </Pressable>
     </View>

@@ -92,7 +92,7 @@ function GorevAdim({ onTamam }: { onTamam: () => void }) {
         <View style={styles.profilUst}>
           <View style={styles.profilBaslikBlok}>
             <AppText variant="dev" bold color="lacivert">
-              Görev{'\n'}Bilgilerin
+              Rütbe ve Branş{'\n'}Bilgilerin
             </AppText>
             <AppText variant="kucuk" color="solukMetin" style={styles.altyazi}>
               Sana doğru mevzuatı göstermemiz için branş ve rütbeni seç.

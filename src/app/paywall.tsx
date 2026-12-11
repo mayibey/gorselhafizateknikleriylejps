@@ -45,8 +45,8 @@ const PLAY_ABONELIKLER = 'https://play.google.com/store/account/subscriptions';
 const KAPSAM = [
   'Tüm kanunların görsel hafıza kartları',
   'Sesli anlatımlar ve madde metinleri',
-  'Talim deneme sınavları + genel denemeler',
-  'Zayıf mevzi takibi ve kişisel gelişim sicili',
+  'Konu testleri + genel denemeler',
+  'Zorlandığın kart takibi ve kişisel gelişim sicili',
 ];
 
 export default function PaywallScreen() {

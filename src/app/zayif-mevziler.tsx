@@ -36,7 +36,7 @@ export default function ZayifMevzilerScreen() {
   );
 
   return (
-    <Screen title="Zayıf Mevziler" onGeri={() => router.back()} kompaktBaslik koyu={gece}>
+    <Screen title="Zorlandığın Kartlar" onGeri={() => router.back()} kompaktBaslik koyu={gece}>
       {/* Sekmeler — kaynak seçimi net ve büyük: Denemeler (kart/sınav) · Oyunlar. */}
       <View style={[st.sekmeler, gece && st.sekmelerGece]}>
         {(['denemeler', 'oyunlar'] as const).map((s) => (

@@ -226,8 +226,8 @@ function TatbikatIcerik() {
         <>
           <AppText variant="kucuk" color={geceTema ? 'kartMetinIkincil' : 'solukMetin'}>
             {brans === 'mebs'
-              ? 'Karma denemeler gerçek sınav düzenindedir: önce 50 müşterek, sonra 30 MEBS branş sorusu. Her soru 1 puan (toplam 80). Yanlışların zayıf mevzilerine düşer.'
-              : 'Karma denemeler gerçek sınav düzenindedir: önce 40 müşterek, sonra 40 branş sorusu. Her soru 1 puan (toplam 80). Yanlışların zayıf mevzilerine düşer.'}
+              ? 'Karma denemeler gerçek sınav düzenindedir: önce 50 müşterek, sonra 30 MEBS branş sorusu. Her soru 1 puan (toplam 80). Yanlışların Zorlandığın Kartlar listesine eklenir.'
+              : 'Karma denemeler gerçek sınav düzenindedir: önce 40 müşterek, sonra 40 branş sorusu. Her soru 1 puan (toplam 80). Yanlışların Zorlandığın Kartlar listesine eklenir.'}
           </AppText>
           {karmaBDenemeler.length === 0 ? (
             <DurumKutu
@@ -284,10 +284,10 @@ function TatbikatIcerik() {
         <>
           <AppText variant="kucuk" color={geceTema ? 'kartMetinIkincil' : 'solukMetin'}>
             {blok === 'karma'
-              ? 'Genel denemeler müşterek + branş konularından 100 sorudur (50 + 50) — gerçek sınav uzunluğu. Her soru 1 puan (toplam 100). Yanlışların zayıf mevzilerine düşer.'
+              ? 'Genel denemeler müşterek + branş konularından 100 sorudur (50 + 50) — gerçek sınav uzunluğu. Her soru 1 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'
               : blok === 'brans'
-                ? 'Branş denemeleri branş kanunlarından karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların zayıf mevzilerine düşer.'
-                : 'Müşterek Konular denemeleri 25 müşterek kanundan karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların zayıf mevzilerine düşer.'}
+                ? 'Branş denemeleri branş kanunlarından karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'
+                : 'Müşterek Konular denemeleri 25 müşterek kanundan karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'}
           </AppText>
           {genelDenemeler(blok === 'müşterek' ? undefined : blok, brans).map((d) => (
             <GenelDenemeSatir

@@ -37,7 +37,7 @@ export function GeriBeslemeEmri({
       <View style={styles.emirUst}>
         <MaterialCommunityIcons name="bugle" size={18} color={Palette.beyaz} />
         <AppText variant="kucuk" color="beyaz" bold>
-          GERİ BESLEME EĞİTİM EMRİ
+          TEKRAR ÇALIŞMASI
         </AppText>
       </View>
 
@@ -53,7 +53,7 @@ export function GeriBeslemeEmri({
       </View>
 
       <AppText variant="etiket" color="beyaz">
-        Bu süre içinde {zayifSayisi} zayıf mevzini kapatmazsan{' '}
+        Bu süre içinde {zayifSayisi} zorlandığın kartı listeden çıkarmazsan{' '}
         <AppText variant="etiket" color="beyaz" bold>
           {siradakiCeza}
         </AppText>{' '}

@@ -215,7 +215,7 @@ export default function TabsLayout() {
       }}>
       <Tabs.Screen
         name="index"
-        options={{ title: talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home') }}
+        options={{ title: 'Ana Sayfa', tabBarIcon: icon('home') }}
       />
       <Tabs.Screen
         name="mevzuat"
@@ -236,11 +236,11 @@ export default function TabsLayout() {
         name="tatbikat"
         options={
           talimMevzuata
-            ? { href: null, title: 'Talim' }
-            : { title: 'Talim', tabBarIcon: icon('target') }
+            ? { href: null, title: 'Denemeler' }
+            : { title: 'Denemeler', tabBarIcon: icon('target') }
         }
       />
-      <Tabs.Screen name="sicil" options={{ title: 'Evsaf', tabBarIcon: icon('account') }} />
+      <Tabs.Screen name="sicil" options={{ title: 'Profil', tabBarIcon: icon('account') }} />
       {/* Ara — bar'dan gizli (href:null); üstteki büyüteç ikonundan açılır. */}
       <Tabs.Screen name="ara" options={{ href: null, title: 'Ara' }} />
     </Tabs>

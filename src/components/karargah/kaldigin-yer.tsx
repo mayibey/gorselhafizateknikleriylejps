@@ -154,10 +154,10 @@ export function TatbikatYarim() {
       onPress={() => router.push('/tatbikat')}
       style={({ pressed }) => [st.yarim, pressed && st.basili]}
       accessibilityRole="button"
-      accessibilityLabel="Genel Tatbikat — deneme sınavları">
+      accessibilityLabel="Deneme Sınavları — karma denemeler">
       <MaterialCommunityIcons name="target" size={28} color={Palette.altin} />
       <AppText variant="kucuk" bold color="beyaz" style={st.yarimBaslik}>
-        GENEL TATBİKAT
+        DENEME SINAVLARI
       </AppText>
       <AppText variant="kucuk" bold color="altinAcik2" style={st.yarimAlt}>
         Karma sınavlarla kendini sına
@@ -178,13 +178,13 @@ export function TatbikatGirisi() {
       onPress={() => router.push('/tatbikat')}
       style={({ pressed }) => [st.kart, pressed && st.basili]}
       accessibilityRole="button"
-      accessibilityLabel="Genel Tatbikat — deneme sınavları">
+      accessibilityLabel="Deneme Sınavları — karma denemeler">
       <View style={st.monogram}>
         <MaterialCommunityIcons name="target" size={20} color={Palette.altin} />
       </View>
       <View style={st.orta}>
         <AppText variant="kucuk" bold color="anaMetin" numberOfLines={1}>
-          Genel Tatbikat
+          Deneme Sınavları
         </AppText>
         <AppText variant="etiket" color="solukMetin">
           Karma deneme sınavları — kendini dene

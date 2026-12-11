@@ -28,8 +28,8 @@ const DEGERLER: { ikon: Ikon; baslik: string; metin: string }[] = [
 const TUR: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
   {
     ikon: 'home-variant-outline',
-    ekran: 'KARARGÂH',
-    baslik: 'Karargâh — her şeyin başladığı yer',
+    ekran: 'ANA SAYFA',
+    baslik: 'Ana Sayfa — her şeyin başladığı yer',
     metin: 'Günlük görevin, tekrar zamanın ve eksik konuların hep burada. Güne buradan başlarsın.',
   },
   {
@@ -40,15 +40,15 @@ const TUR: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
   },
   {
     ikon: 'clipboard-check-outline',
-    ekran: 'TALİM',
-    baslik: 'Talim — kendini dene',
+    ekran: 'KONU TESTLERİ',
+    baslik: 'Konu Testleri — kendini dene',
     metin: 'Denemelerle ne kadar hazır olduğunu gör. Bir kanunun bütün testlerini eksiksiz çözersen Takdir Belgesi kazanırsın.',
   },
   {
     ikon: 'target',
-    ekran: 'ZAYIF MEVZİ',
-    baslik: 'Zayıf mevzi — açığını kapat',
-    metin: 'Yanlış yaptığın maddeler burada toplanır. Üzerine çalış, sonra o maddenin sorusunu doğru çöz; mevzi kapanır.',
+    ekran: 'ZORLANDIĞIN KARTLAR',
+    baslik: 'Zorlandığın kartlar — açığını kapat',
+    metin: 'Yanlış yaptığın maddeler burada toplanır. Üzerine çalış, sonra o maddenin sorusunu doğru çöz; kart listeden çıkar.',
   },
 ];
 

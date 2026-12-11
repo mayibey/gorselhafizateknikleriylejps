@@ -1013,7 +1013,7 @@ function SinematikHarita({
             {/* TEK SATIR olmalı: "SIRADAKİ MEVZİ · MADDE 35" iki satıra sarınca alt panel
                 uzayıp kart sayacını ekranın dışına itiyordu (canlı cihazda görüldü). */}
             <AppText variant="etiket" bold color="kartMetinIkincil" numberOfLines={1} style={st.altUst}>
-              {aktifIndex >= 0 ? `SIRADAKİ · ${aktif.bolum.ad.toLocaleUpperCase('tr')}` : 'ŞU ANKİ MEVZİ'}
+              {aktifIndex >= 0 ? `SIRADAKİ · ${aktif.bolum.ad.toLocaleUpperCase('tr')}` : 'ŞU ANKİ KONU'}
             </AppText>
             <AppText variant="govde" bold color="beyaz" numberOfLines={1}>
               {kanunAd ?? aktif.bolum.ad}

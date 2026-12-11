@@ -941,7 +941,7 @@ function Sonuc({
         <Pressable style={({ pressed }) => [styles.zayifBtn, pressed && styles.pressed]} onPress={onZayif}>
           <MaterialCommunityIcons name="target" size={18} color={Palette.beyaz} />
           <AppText variant="govde" bold color="beyaz">
-            Yanlış mevzileri çalış
+            Yanlış kartları çalış
           </AppText>
         </Pressable>
       ) : null}

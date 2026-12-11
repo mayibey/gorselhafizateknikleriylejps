@@ -453,7 +453,7 @@ export default function AkisScreen() {
     }
   }
   // Patika/kanun modunda geri = patika (Mevzuat → patika → akış); günlükte Karargah.
-  const geriEtiket = tekKanun ? 'Geri dön' : "Karargah'a dön";
+  const geriEtiket = tekKanun ? 'Geri dön' : "Ana Sayfa'ya dön";
   const ozetMetin = tekKanun
     ? `${cozulen.tekrar + cozulen.yeni} kart çalıştın.`
     : `Bugün ${cozulen.tekrar} tekrar · ${cozulen.yeni} yeni kart çalıştın.`;
@@ -612,10 +612,10 @@ export default function AkisScreen() {
           <EmptyState
             ikon={zayifModu ? 'shield-check-outline' : 'clock-outline'}
             ikonRenk={zayifModu ? 'yesil' : undefined}
-            baslik={zayifModu ? 'Zayıf mevzin yok' : tekKanun ? 'Yakında' : 'Bugünlük bitti'}
+            baslik={zayifModu ? 'Zorlandığın kart yok' : tekKanun ? 'Yakında' : 'Bugünlük bitti'}
             aciklama={
               zayifModu
-                ? 'Tüm mevziler sağlam — geri besleme eğitimi gerekmiyor. 🎖️'
+                ? 'Zorlandığın kart kalmadı — tekrar çalışması gerekmiyor.'
                 : tekKanun
                   ? 'Bu bölümün kartları yakında eklenecek.'
                   : 'Bugün için vakti gelmiş kart yok.'
@@ -630,7 +630,7 @@ export default function AkisScreen() {
           <HatirlaQuiz
             sorular={teyitListe!.map((t) => t.soru)}
             baslik="TEYİT"
-            altyazi="Çalıştığın mevzileri gerçekten öğrendin mi? Doğru çözersen mevzi kapanır."
+            altyazi="Çalıştığın kartları gerçekten öğrendin mi? Doğru çözersen kart listeden çıkar."
             onSonuc={(soruId, dogruMu) => void teyitSonuc(soruId, dogruMu)}
             onTamamla={() => setTeyitBitti(true)}
           />

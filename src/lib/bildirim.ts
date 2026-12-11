@@ -106,8 +106,8 @@ const KANALLAR = {
 } as const;
 
 // Günlük hatırlatma içerikleri (sınav-odaklı, kısa, motive edici).
-const SABAH = { title: 'Günaydın 🎖️', body: 'Bugünün etüdü seni bekliyor — bir mevzi de bugün düşsün.' };
-const GECE = { title: 'Gece eğitimi vakti', body: 'Bugün çalıştın mı? 5 dakika ayır, zayıf mevzilerini tekrar et.' };
+const SABAH = { title: 'Günaydın 🎖️', body: 'Bugünün tekrarı seni bekliyor — bugün de birkaç kart çalış.' };
+const GECE = { title: 'Gece eğitimi vakti', body: 'Bugün çalıştın mı? 5 dakika ayır, zorlandığın kartları tekrar et.' };
 const FIRSAT = { title: 'Fırsat eğitimi', body: 'Boş bir anın mı var? Bir madde tekrar et, sınava bir adım daha.' };
 
 /** Android'de isimli kanalı (HIGH önem = sesli/heads-up) oluşturur. Web/iOS'ta no-op. */

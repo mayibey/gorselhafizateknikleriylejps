@@ -209,7 +209,7 @@ export default function MasaEkrani() {
           <MaterialCommunityIcons name="arrow-left" size={24} color="#ECE6D8" />
         </Pressable>
         <AppText variant="govde" bold style={styles.baslik}>
-          Harekât Merkezi
+          Eksik Taraması
         </AppText>
       </View>
       {hazir ? (
@@ -251,7 +251,7 @@ export default function MasaEkrani() {
                 <MaterialCommunityIcons name="radar" size={46} color="#F8D57A" />
               </View>
               <AppText variant="baslik" style={styles.yuklemeBaslik}>
-                Harekât Merkezi hazırlanıyor
+                Eksik Taraması hazırlanıyor
               </AppText>
               <AppText variant="govde" bold style={styles.yuklemeSatir}>
                 {HAZIRLIK_SATIRLARI[satir]}
