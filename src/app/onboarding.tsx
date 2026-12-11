@@ -16,6 +16,7 @@ import { useAuth } from '@/lib/auth-context';
 import { useBrans } from '@/lib/brans-context';
 import { type Rutbe, RUTBELER } from '@/lib/rutbe-store';
 import { useRutbe } from '@/lib/rutbe-context';
+import { useKisiselOzellik } from '@/lib/ozellik';
 
 /**
  * İlk açılış akışı: ZORUNLU giriş/kayıt (AuthEkrani) → GÖREV (branş/rütbe) → (sonra _layout Tanıtım
@@ -45,6 +46,7 @@ export default function OnboardingScreen() {
 
 // --- Görev adımı: yalnız branş/rütbe (işlevsel; hangi mevzuatın gösterileceğini belirler) ---
 function GorevAdim({ onTamam }: { onTamam: () => void }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const { setBrans } = useBrans();
   const { setRutbe } = useRutbe();
   const [brans, setBransSec] = useState<string | null>(null);
@@ -92,7 +94,7 @@ function GorevAdim({ onTamam }: { onTamam: () => void }) {
         <View style={styles.profilUst}>
           <View style={styles.profilBaslikBlok}>
             <AppText variant="dev" bold color="lacivert">
-              Rütbe ve Branş{'\n'}Bilgilerin
+              {yeniAd ? 'Rütbe ve Branş\nBilgilerin' : 'Görev\nBilgilerin'}
             </AppText>
             <AppText variant="kucuk" color="solukMetin" style={styles.altyazi}>
               Sana doğru mevzuatı göstermemiz için branş ve rütbeni seç.

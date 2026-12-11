@@ -53,6 +53,10 @@ function TatbikatIcerik() {
   // Başkan (23 Ağu): "bu alandaki arka planı uygulamada neyse öyle yap." Karargâh ve
   // Mevzuat gece temasındayken Denemeler krem kalıyordu — aynı bayrağa bağlandı.
   const geceTema = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
+  const yanlisSonu = yeniAd
+    ? 'Yanlışların Zorlandığın Kartlar listesine eklenir.'
+    : 'Yanlışların zayıf mevzilerine düşer.';
   // PREMIUM DENEMELER (başkan, 25 Eyl 2026): ayrı sekme YOK — denemelerin altına aynı satırlarla
   // sıralanır, sağda altın premium kilidi. Premium üye girer, ücretsiz dokununca paywall.
   // Önce yalnız başkanda ('on-izleme'), onaydan sonra herkese.
@@ -226,8 +230,8 @@ function TatbikatIcerik() {
         <>
           <AppText variant="kucuk" color={geceTema ? 'kartMetinIkincil' : 'solukMetin'}>
             {brans === 'mebs'
-              ? 'Karma denemeler gerçek sınav düzenindedir: önce 50 müşterek, sonra 30 MEBS branş sorusu. Her soru 1 puan (toplam 80). Yanlışların Zorlandığın Kartlar listesine eklenir.'
-              : 'Karma denemeler gerçek sınav düzenindedir: önce 40 müşterek, sonra 40 branş sorusu. Her soru 1 puan (toplam 80). Yanlışların Zorlandığın Kartlar listesine eklenir.'}
+              ? 'Karma denemeler gerçek sınav düzenindedir: önce 50 müşterek, sonra 30 MEBS branş sorusu. Her soru 1 puan (toplam 80). ' + yanlisSonu
+              : 'Karma denemeler gerçek sınav düzenindedir: önce 40 müşterek, sonra 40 branş sorusu. Her soru 1 puan (toplam 80). ' + yanlisSonu}
           </AppText>
           {karmaBDenemeler.length === 0 ? (
             <DurumKutu
@@ -284,10 +288,10 @@ function TatbikatIcerik() {
         <>
           <AppText variant="kucuk" color={geceTema ? 'kartMetinIkincil' : 'solukMetin'}>
             {blok === 'karma'
-              ? 'Genel denemeler müşterek + branş konularından 100 sorudur (50 + 50) — gerçek sınav uzunluğu. Her soru 1 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'
+              ? 'Genel denemeler müşterek + branş konularından 100 sorudur (50 + 50) — gerçek sınav uzunluğu. Her soru 1 puan (toplam 100). ' + yanlisSonu
               : blok === 'brans'
-                ? 'Branş denemeleri branş kanunlarından karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'
-                : 'Müşterek Konular denemeleri 25 müşterek kanundan karma 50 sorudur. Her soru 2 puan (toplam 100). Yanlışların Zorlandığın Kartlar listesine eklenir.'}
+                ? 'Branş denemeleri branş kanunlarından karma 50 sorudur. Her soru 2 puan (toplam 100). ' + yanlisSonu
+                : 'Müşterek Konular denemeleri 25 müşterek kanundan karma 50 sorudur. Her soru 2 puan (toplam 100). ' + yanlisSonu}
           </AppText>
           {genelDenemeler(blok === 'müşterek' ? undefined : blok, brans).map((d) => (
             <GenelDenemeSatir

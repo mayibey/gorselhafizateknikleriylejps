@@ -63,7 +63,7 @@ Hesap verin ve buluta yedeklenen çalışma verin, hesabın aktif olduğu sürec
 Erişim, düzeltme, SİLME, itiraz ve zararın giderilmesini talep edebilirsin: iletisim@mevzujsps.com.
 
 6) HESAP ve VERİ SİLME
-• Hesabını UYGULAMA İÇİNDEN, tek tuşla silebilirsin: Profil → Ayarlar → Hesap → "Hesabı Sil".
+• Hesabını UYGULAMA İÇİNDEN, tek tuşla silebilirsin: Evsaf → Ayarlar → Hesap → "Hesabı Sil".
   Hesabın silinmek üzere işaretlenir ve 30 gün içinde tekrar giriş yapmazsan hesabın ve hesabına
   bağlı tüm verin OTOMATİK olarak KALICI silinir. 30 gün içinde girersen hesabın geri gelir.
 • Cihazdaki yerel çalışma verisini, uygulamayı kaldırarak (veya cihaz ayarlarından temizleyerek) silebilirsin.

@@ -252,6 +252,7 @@ export default function KarargahScreen() {
   const router = useRouter();
   // Bayraklı modda arama TEK yerde (Mevzuat'taki kutu → /ara) → buradaki büyüteç gizlenir.
   const aramaMevzuatta = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   // Sayaç yerine duyuru (24 Eki) — bkz. KarargahDuyuru.
   const duyuruAcik = useKisiselOzellik('karargah-duyuru');
   // ALTIN ÖZET GİRİŞİ (başkan, 23 Eyl 2026; aynı gün "herkese yay"): "Genel deneme çöz" şeridi
@@ -498,7 +499,7 @@ export default function KarargahScreen() {
 
   if (hata) {
     return (
-      <Screen title="Ana Sayfa">
+      <Screen title={yeniAd ? 'Ana Sayfa' : 'Karargah'}>
         <EmptyState
           ikon="alert-circle-outline"
           ikonRenk="kirmizi"
@@ -512,7 +513,7 @@ export default function KarargahScreen() {
 
   if (queue === null) {
     return (
-      <Screen title="Ana Sayfa">
+      <Screen title={yeniAd ? 'Ana Sayfa' : 'Karargah'}>
         <Loading metin="Yükleniyor…" />
       </Screen>
     );
@@ -520,7 +521,7 @@ export default function KarargahScreen() {
 
   return (
     <Screen
-      title="Ana Sayfa"
+      title={yeniAd ? 'Ana Sayfa' : aramaMevzuatta ? 'Karargâh' : 'Karargah'}
       koyu={aramaMevzuatta}
       marka={aramaMevzuatta}
       kompaktBaslik={aramaMevzuatta}
@@ -671,12 +672,34 @@ export default function KarargahScreen() {
                   {bos ? (
                     hicCalisilan ? (
                       <>
-                        <AppText variant="baslik" bold color="beyaz" style={styles.emirManset}>
-                          BURADAN
-                        </AppText>
-                        <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
-                          BAŞLA
-                        </AppText>
+                        {yeniAd ? (
+                          <>
+                            <AppText variant="baslik" bold color="beyaz" style={styles.emirManset}>
+                              BURADAN
+                            </AppText>
+                            <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
+                              BAŞLA
+                            </AppText>
+                          </>
+                        ) : (
+                          <>
+                            <AppText variant="baslik" bold color="beyaz" style={styles.emirManset}>
+                              {'KEŞİF VE '}
+                              <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
+                                GÖZETLEME
+                              </AppText>
+                            </AppText>
+                            <AppText
+                              variant="baslik"
+                              bold
+                              color="beyaz"
+                              numberOfLines={1}
+                              adjustsFontSizeToFit
+                              style={styles.emirManset}>
+                              GÖREVİ
+                            </AppText>
+                          </>
+                        )}
                       </>
                     ) : (
                       <>
@@ -695,9 +718,9 @@ export default function KarargahScreen() {
                        Sayı, rakamları Inter olan alt meta panelinde ("N kart · N dk"). */
                     <>
                       <AppText variant="baslik" bold color="beyaz" numberOfLines={1} adjustsFontSizeToFit style={styles.emirManset}>
-                        {'ZORLANDIĞIN '}
+                        {yeniAd ? 'ZORLANDIĞIN ' : 'ZAYIF '}
                         <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
-                          KARTLARI
+                          {yeniAd ? 'KARTLARI' : 'MEVZİNİ'}
                         </AppText>
                       </AppText>
                       <AppText variant="baslik" bold color="beyaz" style={styles.emirManset}>
@@ -707,7 +730,7 @@ export default function KarargahScreen() {
                   )}
                   {bos && !hicCalisilan ? (
                     <AppText variant="kucuk" bold color="beyaz" style={styles.emirAlt}>
-                      Tekrar edilecek kart kalmadı — yeni konu çalış
+                      {yeniAd ? 'Tekrar edilecek kart kalmadı — yeni konu çalış' : 'Tekrar edilecek mevzi kalmadı — yeni konu çalış'}
                     </AppText>
                   ) : null}
                 </View>
@@ -776,9 +799,9 @@ export default function KarargahScreen() {
                   accessibilityLabel={
                     bos
                       ? hicCalisilan
-                        ? 'Çalışmaya başla — ücretsiz Türk Ceza Kanunu'
+                        ? yeniAd ? 'Çalışmaya başla — ücretsiz Türk Ceza Kanunu' : 'Keşfe başla — ücretsiz Türk Ceza Kanunu'
                         : 'Mevzuata git'
-                      : 'Zorlandığın kartları çalış'
+                      : yeniAd ? 'Zorlandığın kartları çalış' : 'Taarruza başla — zayıf kartları çalış'
                   }>
                   <LinearGradient
                     colors={['#F5C34F', '#EFB12F', '#E29B17']}
@@ -787,7 +810,7 @@ export default function KarargahScreen() {
                     style={StyleSheet.absoluteFill}
                   />
                   <AppText variant="govde" bold style={styles.ctaYazi}>
-                    {bos ? (hicCalisilan ? 'ÇALIŞMAYA BAŞLA' : 'YENİ KONU SEÇ') : 'KARTLARI ÇALIŞ'}
+                    {bos ? (hicCalisilan ? (yeniAd ? 'ÇALIŞMAYA BAŞLA' : 'KEŞFE BAŞLA') : 'YENİ KONU SEÇ') : yeniAd ? 'KARTLARI ÇALIŞ' : 'TAARRUZA BAŞLA'}
                   </AppText>
                   <MaterialCommunityIcons
                     name="arrow-right"
@@ -805,7 +828,7 @@ export default function KarargahScreen() {
                     {/* 24 Ağu (başkan): "8 kart · ≈8 dk" UYDURMAYDI (ilk turun kart sayısı
                         kanuna göre değişir) — meta paneli kalktı, DOĞRU bilgi bu satırda:
                         keşif ücretsiz TCK'da başlar. Bir satır da yer kazandırdı. */}
-                    Çalışma ücretsiz Türk Ceza Kanunu'nda başlar.
+                    {yeniAd ? "Çalışma ücretsiz Türk Ceza Kanunu'nda başlar." : "Keşif ücretsiz Türk Ceza Kanunu'nda başlar."}
                   </AppText>
                   <View style={styles.notNokta} />
                 </View>
@@ -855,7 +878,7 @@ export default function KarargahScreen() {
             bekleyen === 0 && styles.pressed,
           ]}
           accessibilityRole="button"
-          accessibilityLabel="Zorlandığın kartları çalış">
+          accessibilityLabel={yeniAd ? 'Zorlandığın kartları çalış' : 'Zayıf mevzileri çalış'}>
           <View style={styles.kutuDeger}>
             <MaterialCommunityIcons name="target" size={20} color={Palette.altinKoyu} />
             <AppText variant="dev" bold color="anaMetin">
@@ -863,7 +886,7 @@ export default function KarargahScreen() {
             </AppText>
           </View>
           <AppText variant="etiket" color="solukMetin">
-            Zorlandığın kart
+            {yeniAd ? 'Zorlandığın kart' : 'Zayıf mevzi'}
           </AppText>
         </Pressable>
       </View>
@@ -939,15 +962,15 @@ export default function KarargahScreen() {
                 çalışmamış birine "Tüm görevleri yaptın" demek yanlış — nereden başlayacağını
                 söylemek gerekiyor. (Başkan tespiti, 7 Ağu 2026.) */}
             <AppText variant="etiket" color={aramaMevzuatta ? 'altinMetin' : 'altin'} bold>
-              {aramaMevzuatta ? 'BUGÜNÜN HEDEFİ 🎖️' : hicCalisilan ? 'BURADAN BAŞLA 🎖️' : 'GÜNÜ TAMAMLADIN 🎖️'}
+              {aramaMevzuatta ? (yeniAd ? 'BUGÜNÜN HEDEFİ 🎖️' : 'BUGÜNÜN EMRİ 🎖️') : hicCalisilan ? 'BURADAN BAŞLA 🎖️' : 'GÜNÜ TAMAMLADIN 🎖️'}
             </AppText>
             <AppText variant="baslik" color={aramaMevzuatta ? 'lacivert' : 'beyaz'} bold>
-              {hicCalisilan ? 'İlk konunu seç' : 'Tüm görevleri yaptın'}
+              {hicCalisilan ? (yeniAd ? 'İlk konunu seç' : 'İlk mevzini seç') : 'Tüm görevleri yaptın'}
             </AppText>
             <AppText variant="kucuk" color={aramaMevzuatta ? 'solukMetin' : 'kenarlik'}>
               {hicCalisilan
                 ? "Mevzuat'tan bir kanun aç, kartları çalışmaya başla ›"
-                : "Tekrar edilecek kart kalmadı — Mevzuat'tan yeni konu çalış ›"}
+                : yeniAd ? "Tekrar edilecek kart kalmadı — Mevzuat'tan yeni konu çalış ›" : "Tekrar edilecek mevzi kalmadı — Mevzuat'tan yeni konu çalış ›"}
             </AppText>
           </View>
           <MaterialCommunityIcons
@@ -962,14 +985,14 @@ export default function KarargahScreen() {
           style={({ pressed }) => [styles.hero, pressed && styles.pressed]}
           onPress={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
           accessibilityRole="button"
-          accessibilityLabel="Tekrar Çalışması — zorlandığın kartları çalış">
+          accessibilityLabel={yeniAd ? 'Tekrar Çalışması — zorlandığın kartları çalış' : 'Geri Besleme — zayıf mevzileri çalış'}>
           <View style={styles.heroUst}>
             <View style={styles.heroMetin}>
               {/* GECE KARARI K1+K7 (bayraklı): "ZAYIF MEVZİLER" değil "BUGÜNÜN EMRİ";
                   alarm dili yerine altın "güçlendir" dili. Zemin KREM (başkan, 10 Ağu:
                   "koyu içimizi karartıyor — Codex'te onaylanan renk dili"). */}
               <AppText variant="etiket" color={aramaMevzuatta ? 'altinMetin' : 'altin'} bold>
-                {aramaMevzuatta ? 'BUGÜNÜN HEDEFİ 🎖️' : 'ZORLANDIĞIN KARTLAR'}
+                {aramaMevzuatta ? (yeniAd ? 'BUGÜNÜN HEDEFİ 🎖️' : 'BUGÜNÜN EMRİ 🎖️') : yeniAd ? 'ZORLANDIĞIN KARTLAR' : 'ZAYIF MEVZİLER'}
               </AppText>
               <AppText variant="baslik" color={aramaMevzuatta ? 'lacivert' : 'beyaz'} bold>
                 {aramaMevzuatta ? `Zorlandığın ${bekleyen} kartı güçlendir` : 'Kart Çalışması'}
@@ -980,8 +1003,8 @@ export default function KarargahScreen() {
               </AppText>
               <AppText variant="kucuk" color={aramaMevzuatta ? 'solukMetin' : 'kenarlik'}>
                 {bekleyen > 0
-                  ? `${bekleyen} zorlandığın kart seni bekliyor`
-                  : 'Şu an düzeltilecek kart yok'}
+                  ? (yeniAd ? `${bekleyen} zorlandığın kart seni bekliyor` : `${bekleyen} zayıf mevzi seni bekliyor`)
+                  : yeniAd ? 'Şu an düzeltilecek kart yok' : 'Şu an düzeltilecek mevzi yok'}
               </AppText>
             </View>
             {/* Metalik altın play diski — gradyan + gölge, lacivert play */}
@@ -1167,13 +1190,13 @@ export default function KarargahScreen() {
               onPress={() => { hafifDokun(); router.push('/masa'); }}
               style={({ pressed }) => [styles.gecePanel, styles.tekrarSatir, styles.blokArasi, pressed && styles.pressed]}
               accessibilityRole="button"
-              accessibilityLabel="Eksik Taraması">
+              accessibilityLabel={yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi ve eksik taraması'}>
               <View style={styles.emirIkonHalka}>
                 <MaterialCommunityIcons name="radar" size={24} color={Palette.altinParlak} />
               </View>
               <View style={[styles.erMetin, styles.tekrarYaziAlani]}>
                 <AppText variant="kucuk" bold color="beyaz" numberOfLines={1}>
-                  Eksik Taraması
+                  {yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'}
                 </AppText>
                 <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1}>
                   Röntgen · Check-up
@@ -1192,7 +1215,7 @@ export default function KarargahScreen() {
               onPress={() => { hafifDokun(); router.push('/tatbikat'); }}
               style={({ pressed }) => [styles.gorselPanel, pressed && styles.pressed]}
               accessibilityRole="button"
-              accessibilityLabel="Deneme Merkezi — karma deneme sınavları">
+              accessibilityLabel={altinOzetAcik || yeniAd ? 'Deneme Merkezi — karma deneme sınavları' : 'Tatbikat Merkezi — karma deneme sınavları'}>
               {/* SEMBOL ÜSTTE, küçültülmüş (contain) — başkan: "logoyu küçült, yukarı taşı".
                   Yazılar ALTTA: başlık, hemen altında açıklama. */}
               {/* Sembol bloğun ÜST tarafına çekildi (başkan, 13 Ağu): görselin daha ALT
@@ -1211,7 +1234,7 @@ export default function KarargahScreen() {
               />
               <View style={styles.panelYazi}>
                 <AppText variant="baslik" bold color="altinParlak" style={styles.gorselBaslik} numberOfLines={2}>
-                  DENEME MERKEZİ
+                  {altinOzetAcik || yeniAd ? 'DENEME MERKEZİ' : 'TATBİKAT MERKEZİ'}
                 </AppText>
                 <AppText variant="kucuk" bold color="beyaz" style={styles.gorselAciklama} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
                   Karma sınavlarla kendini sına.
@@ -1285,7 +1308,7 @@ export default function KarargahScreen() {
           ) : null}
           {!premium ? (
             <>
-              <AppText variant="kucuk" color="anaMetin">Bu konuları çalışıp zorlandığın kartları güçlendir.</AppText>
+              <AppText variant="kucuk" color="anaMetin">{yeniAd ? 'Bu konuları çalışıp zorlandığın kartları güçlendir.' : 'Bu konuları çalışıp zayıf mevzini güçlendir.'}</AppText>
               <Pressable
                 style={({ pressed }) => [styles.gbPremiumBtn, pressed && styles.pressed]}
                 onPress={() => router.push('/paywall')}>

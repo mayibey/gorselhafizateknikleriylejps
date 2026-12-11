@@ -25,7 +25,7 @@ const DEGERLER: { ikon: Ikon; baslik: string; metin: string }[] = [
 
 // Uygulama turu slaytları (kapaktan sonra) — her bölümü + kartların nasıl çalıştığını tanıtır.
 // `ekran` = spotlight'ın vurguladığı bölümün adı (üst rozet).
-const TUR: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
+const TUR_YENI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
   {
     ikon: 'home-variant-outline',
     ekran: 'ANA SAYFA',
@@ -51,6 +51,33 @@ const TUR: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
     metin: 'Yanlış yaptığın maddeler burada toplanır. Üzerine çalış, sonra o maddenin sorusunu doğru çöz; kart listeden çıkar.',
   },
 ];
+// sade-adlar bayrağı kapalıyken (herkes) eski askerî adlar.
+const TUR_ESKI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] = [
+  {
+    ikon: 'home-variant-outline',
+    ekran: 'KARARGÂH',
+    baslik: 'Karargâh — her şeyin başladığı yer',
+    metin: 'Günlük görevin, tekrar zamanın ve eksik konuların hep burada. Güne buradan başlarsın.',
+  },
+  {
+    ikon: 'card-text-outline',
+    ekran: 'KARTLAR',
+    baslik: 'Kartlar — her madde bir sahne',
+    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
+  },
+  {
+    ikon: 'clipboard-check-outline',
+    ekran: 'TALİM',
+    baslik: 'Talim — kendini dene',
+    metin: 'Denemelerle ne kadar hazır olduğunu gör. Bir kanunun bütün testlerini eksiksiz çözersen Takdir Belgesi kazanırsın.',
+  },
+  {
+    ikon: 'target',
+    ekran: 'ZAYIF MEVZİ',
+    baslik: 'Zayıf mevzi — açığını kapat',
+    metin: 'Yanlış yaptığın maddeler burada toplanır. Üzerine çalış, sonra o maddenin sorusunu doğru çöz; mevzi kapanır.',
+  },
+];
 
 /** Merkezde parlayan ışık halkası içinde bir simge (karart-ve-parlat spotlight çekirdeği). */
 function Spot({ ikon, gece }: { ikon: Ikon; gece?: boolean }) {
@@ -68,6 +95,8 @@ function Spot({ ikon, gece }: { ikon: Ikon; gece?: boolean }) {
 export function UygulamaTuru({ onTamam }: { onTamam: () => void }) {
   // Gece dili (bayraklı): sahne lacivertten petrol geceye döner, vurgular parlak altın.
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
+  const TUR = yeniAd ? TUR_YENI : TUR_ESKI;
   const insets = useSafeAreaInsets();
   const [adim, setAdim] = useState(0);
   const toplam = 1 + TUR.length; // 0 = kapak, 1..TUR.length = tur slaytları

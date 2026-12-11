@@ -27,6 +27,7 @@ import { getAllCards, getBolumKartIds, getLaws, getPerformans, getStudyCards } f
 import type { LawWithCount } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { sonCalisilanKanun } from '@/lib/devamet';
+import { useKisiselOzellik } from '@/lib/ozellik';
 
 type Durum = { law: LawWithCount; calisilan: number; toplam: number; siradaki: boolean } | null;
 
@@ -148,16 +149,17 @@ function SarjBari({ yuzde }: { yuzde: number }) {
 
 /** GENEL TATBİKAT — yarım kart (yan yana ikili düzen; 10 Ağu gece yerleşimi). */
 export function TatbikatYarim() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   return (
     <Pressable
       onPress={() => router.push('/tatbikat')}
       style={({ pressed }) => [st.yarim, pressed && st.basili]}
       accessibilityRole="button"
-      accessibilityLabel="Deneme Sınavları — karma denemeler">
+      accessibilityLabel={yeniAd ? 'Deneme Sınavları — karma denemeler' : 'Genel Tatbikat — deneme sınavları'}>
       <MaterialCommunityIcons name="target" size={28} color={Palette.altin} />
       <AppText variant="kucuk" bold color="beyaz" style={st.yarimBaslik}>
-        DENEME SINAVLARI
+        {yeniAd ? 'DENEME SINAVLARI' : 'GENEL TATBİKAT'}
       </AppText>
       <AppText variant="kucuk" bold color="altinAcik2" style={st.yarimAlt}>
         Karma sınavlarla kendini sına
@@ -172,19 +174,20 @@ export function TatbikatYarim() {
  * artık Kaldığın Yer'in altındaki bu ince satır. /tatbikat rotası yaşıyor (href:null).
  */
 export function TatbikatGirisi() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   return (
     <Pressable
       onPress={() => router.push('/tatbikat')}
       style={({ pressed }) => [st.kart, pressed && st.basili]}
       accessibilityRole="button"
-      accessibilityLabel="Deneme Sınavları — karma denemeler">
+      accessibilityLabel={yeniAd ? 'Deneme Sınavları — karma denemeler' : 'Genel Tatbikat — deneme sınavları'}>
       <View style={st.monogram}>
         <MaterialCommunityIcons name="target" size={20} color={Palette.altin} />
       </View>
       <View style={st.orta}>
         <AppText variant="kucuk" bold color="anaMetin" numberOfLines={1}>
-          Deneme Sınavları
+          {yeniAd ? 'Deneme Sınavları' : 'Genel Tatbikat'}
         </AppText>
         <AppText variant="etiket" color="solukMetin">
           Karma deneme sınavları — kendini dene

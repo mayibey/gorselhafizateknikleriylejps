@@ -48,6 +48,13 @@ const KAPSAM = [
   'Konu testleri + genel denemeler',
   'Zorlandığın kart takibi ve kişisel gelişim sicili',
 ];
+// sade-adlar bayrağı kapalıyken (herkes) eski askerî adlar.
+const KAPSAM_ESKI = [
+  'Tüm kanunların görsel hafıza kartları',
+  'Sesli anlatımlar ve madde metinleri',
+  'Talim deneme sınavları + genel denemeler',
+  'Zayıf mevzi takibi ve kişisel gelişim sicili',
+];
 
 export default function PaywallScreen() {
   const router = useRouter();
@@ -87,6 +94,7 @@ function WebNot() {
 function PaywallIcerik() {
   // GECE KARARLARI S2+S3 (bayraklı): taç → kalkan-yıldız; saniyeli geri sayım yasak.
   const sakinSatis = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   // AYLIK→YILLIK GEÇİŞ V2 (21 Kas 2026, başkan; bayrak 'yillik-gecis-v2'): Android'de tek geçiş
   // modu (CHARGE_FULL_PRICE) + düğme üstünde iade/ek gün açıklaması. Kapalıyken eski davranış.
   const yeniGecis = useKisiselOzellik('yillik-gecis-v2');
@@ -530,7 +538,7 @@ function PaywallIcerik() {
         </View>
 
         <View style={styles.kapsam}>
-          {KAPSAM.map((k) => (
+          {(yeniAd ? KAPSAM : KAPSAM_ESKI).map((k) => (
             <View key={k} style={styles.kapsamSatir}>
               <MaterialCommunityIcons name="check" size={16} color={Palette.yesil} />
               <AppText variant="etiket" color="anaMetin" style={styles.esnek}>

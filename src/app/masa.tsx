@@ -16,6 +16,7 @@ import { useBrans } from '@/lib/brans-context';
 import { imzaliUrller } from '@/lib/imzali-url';
 import { supabase } from '@/lib/supabase';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useKisiselOzellik } from '@/lib/ozellik';
 
 /**
  * HAREKÂT MERKEZİ (eski adı Harekât Masası; başkan, 29 Eyl 2026: "bunu uygulamaya ekle, sadece ben göreyim").
@@ -60,6 +61,7 @@ async function kullaniciId(): Promise<string | null> {
 }
 
 export default function MasaEkrani() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   const { brans, yukleniyor: bransYukleniyor } = useBrans();
   // PREMİUM KAPISI (başkan, 30 Eyl): "kilit soru çözümünden hemen önce; içeride gezebilsin ama Altın Özet'i göremesin."
@@ -209,7 +211,7 @@ export default function MasaEkrani() {
           <MaterialCommunityIcons name="arrow-left" size={24} color="#ECE6D8" />
         </Pressable>
         <AppText variant="govde" bold style={styles.baslik}>
-          Eksik Taraması
+          {yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'}
         </AppText>
       </View>
       {hazir ? (
@@ -251,7 +253,7 @@ export default function MasaEkrani() {
                 <MaterialCommunityIcons name="radar" size={46} color="#F8D57A" />
               </View>
               <AppText variant="baslik" style={styles.yuklemeBaslik}>
-                Eksik Taraması hazırlanıyor
+                {yeniAd ? 'Eksik Taraması hazırlanıyor' : 'Harekât Merkezi hazırlanıyor'}
               </AppText>
               <AppText variant="govde" bold style={styles.yuklemeSatir}>
                 {HAZIRLIK_SATIRLARI[satir]}

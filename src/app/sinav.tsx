@@ -864,6 +864,7 @@ function Sonuc({
   sonraki: { etiket: string } | null;
   onSonraki: () => void;
 }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const [ozetAcik, setOzetAcik] = useState(false);
   const { dogru, toplam, yuzde, puan, toplamPuan } = puanlaSinav(cevaplar, sorular, katsayi);
   // Takdir Belgesi yalnız KANUN denemesinde + kanunun tümü %100 ise.
@@ -941,7 +942,7 @@ function Sonuc({
         <Pressable style={({ pressed }) => [styles.zayifBtn, pressed && styles.pressed]} onPress={onZayif}>
           <MaterialCommunityIcons name="target" size={18} color={Palette.beyaz} />
           <AppText variant="govde" bold color="beyaz">
-            Yanlış kartları çalış
+            {yeniAd ? 'Yanlış kartları çalış' : 'Yanlış mevzileri çalış'}
           </AppText>
         </Pressable>
       ) : null}

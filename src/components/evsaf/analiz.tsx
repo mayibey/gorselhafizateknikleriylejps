@@ -28,6 +28,7 @@ import type { LawWithCount, SinavSonuc } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { type GecmisMac, gecmisOzet, macGecmisi } from '@/lib/er-meydani';
 import { bugunISO } from '@/lib/srs';
+import { useKisiselOzellik } from '@/lib/ozellik';
 import { SINAV_TARIHI } from '@/constants/sinav-tarihi';
 
 
@@ -224,6 +225,7 @@ export function KanunHaritasi() {
 /* ============ 3) DENEME GEÇMİŞİ ============ */
 
 export function DenemeGecmisi() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const { brans } = useBrans();
   const [sonuclar, setSonuclar] = useState<SinavSonuc[] | null>(null);
   const [lawAd, setLawAd] = useState<Map<number, string>>(new Map());
@@ -257,7 +259,7 @@ export function DenemeGecmisi() {
       }>
       {son.length === 0 ? (
         <AppText variant="kucuk" color="kartMetinIkincil">
-          Kanun kartlarındaki "Testler" ile ilk denemeni çöz — sonuçların burada birikir.
+          {yeniAd ? 'Kanun kartlarındaki "Testler" ile ilk denemeni çöz — sonuçların burada birikir.' : 'Kanun kartlarındaki "Talim Yap" ile ilk denemeni çöz — sonuçların burada birikir.'}
         </AppText>
       ) : (
         son.map((s) => {

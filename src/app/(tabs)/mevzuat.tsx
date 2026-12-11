@@ -799,6 +799,7 @@ function KanunSatir({
   /** Yarım kalmış sınavlar ("lawId.test") — tüm kanunlar için ortak küme. */
   testYarim?: Set<string>;
 }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const { brans } = useBrans();
   // Durum TAM SAYI sayımıyla (yuvarlama YOK) → filtreyle BİREBİR tutarlı (sınır
   // durumlarında çoklu/yanlış sekme sorunu biter). yüzde yalnız bar/etiket için.
@@ -1121,14 +1122,14 @@ function KanunSatir({
               }}
               style={({ pressed }) => [st.talimBtn, talimAc && st.talimBtnGece, pressed && st.pressed]}
               accessibilityRole="button"
-              accessibilityLabel="Testler">
+              accessibilityLabel={yeniAd ? 'Testler' : 'Talim yap'}>
               <MaterialCommunityIcons
                 name="target"
                 size={16}
                 color={talimAc ? Palette.altinParlak : Palette.altinKoyu}
               />
               <AppText variant="kucuk" bold color={talimAc ? 'altinParlak' : 'altinMetin'}>
-                Testler · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
+                {yeniAd ? `Testler · ${cozulenTestSayisi(testSonuclari, testAdedi)}/${testAdedi}` : `Talim Yap · ${testAdedi}`}
               </AppText>
             </Pressable>
           ) : null}
@@ -1224,6 +1225,7 @@ function BransKitapListe({
   testSonuc?: Map<number, Map<number, SinavSonuc>>;
   testYarim?: Set<string>;
 }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const { premium } = useUyelik();
   const kilitli = KILIT_AKTIF && !premium;
   return (
@@ -1234,7 +1236,7 @@ function BransKitapListe({
           bold={gece}
           color={gece ? 'beyaz' : 'solukMetin'}
           style={[st.aciklama, gece && st.geceAciklama]}>
-          Branşına özel konular. "Çalış" özet kitabı açar, "Testler" o konunun testlerini.
+          {yeniAd ? 'Branşına özel konular. "Çalış" özet kitabı açar, "Testler" o konunun testlerini.' : 'Branşına özel konular. "Çalış" özet kitabı açar, "Talim Yap" o konunun testlerini.'}
         </AppText>
       </View>
       {kitaplar.map((k) => (
@@ -1273,6 +1275,7 @@ function BransKitapKart({
   testSonuclari?: Map<number, SinavSonuc>;
   testYarim?: Set<string>;
 }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const { brans } = useBrans();
   const router = useRouter();
   const [testlerAcik, setTestlerAcik] = useState(false);
@@ -1319,14 +1322,14 @@ function BransKitapKart({
             onPress={() => (kilitli ? paywall() : setTestlerAcik((a) => !a))}
             style={({ pressed }) => [st.talimBtn, gece && st.talimBtnGece, pressed && st.pressed]}
             accessibilityRole="button"
-            accessibilityLabel="Testler">
+            accessibilityLabel={yeniAd ? 'Testler' : 'Talim yap'}>
             <MaterialCommunityIcons
               name="target"
               size={16}
               color={gece ? Palette.altinParlak : Palette.altinKoyu}
             />
             <AppText variant="kucuk" bold color={gece ? 'altinParlak' : 'altinMetin'}>
-              Testler · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
+              {yeniAd ? `Testler · ${cozulenTestSayisi(testSonuclari, testAdedi)}/${testAdedi}` : `Talim Yap · ${testAdedi}`}
             </AppText>
           </Pressable>
         ) : null}

@@ -19,6 +19,7 @@ import { zayifKartlar } from '@/lib/performans';
 import { degerlendirGeriBes, type KanunDurum, odulDegerlendir, type YeniSicilKaydi } from '@/lib/sicil';
 import { testSayisi, testSoruSayisi } from '@/lib/sinav';
 import { bugunISO } from '@/lib/srs';
+import { kisiselOzellikAcikMi } from '@/lib/ozellik';
 
 export type SicilSonuc = { yeniKayitlar: YeniSicilKaydi[] };
 
@@ -40,8 +41,8 @@ export async function degerlendirSicil(): Promise<SicilSonuc> {
   const zayifSayisi = calisilabilirZayifMevzi(zayifKartlar(perf, allCards)).length;
   const { durum: yeniDurum, ceza } = degerlendirGeriBes(zayifSayisi, durum, bugun);
   await setGeriBesDurum(yeniDurum);
-  // CEZA KALDIRILDI (başkan, 11 Ara 2026): ceza kaydı artık yazılmaz; ödül sürer.
-  void ceza;
+  // CEZA: sade-adlar bayrağında (başkan, 11 Ara 2026) ceza kaydı yazılmaz; ödül sürer.
+  if (ceza && !(await kisiselOzellikAcikMi('sade-adlar'))) yeniKayitlar.push(ceza);
 
   // ÖDÜL — kanunun TÜM testleri %100 geçilince → Takdir (test bazlı; başkan kararı: her testi
   // %100 yapan kanunu bitirmiş sayılır). Bir test-kaydı "aced" = dogru===toplam VE toplam o testin

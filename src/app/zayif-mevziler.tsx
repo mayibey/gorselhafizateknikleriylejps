@@ -24,6 +24,7 @@ export default function ZayifMevzilerScreen() {
   const router = useRouter();
   const { kanunErisilebilir } = useUyelik();
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const [veri, setVeri] = useState<ZayifVeri | null>(null);
   const [sekme, setSekme] = useState<'denemeler' | 'oyunlar'>('denemeler');
 
@@ -36,7 +37,7 @@ export default function ZayifMevzilerScreen() {
   );
 
   return (
-    <Screen title="Zorlandığın Kartlar" onGeri={() => router.back()} kompaktBaslik koyu={gece}>
+    <Screen title={yeniAd ? 'Zorlandığın Kartlar' : 'Zayıf Mevziler'} onGeri={() => router.back()} kompaktBaslik koyu={gece}>
       {/* Sekmeler — kaynak seçimi net ve büyük: Denemeler (kart/sınav) · Oyunlar. */}
       <View style={[st.sekmeler, gece && st.sekmelerGece]}>
         {(['denemeler', 'oyunlar'] as const).map((s) => (

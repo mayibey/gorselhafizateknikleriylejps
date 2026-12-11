@@ -29,9 +29,6 @@ import {
   rumuzGetir,
 } from '@/lib/er-meydani';
 
-/** Lig (dereceli maç + lig tablosu) gizli — başkan, 11 Ara 2026. */
-const LIG_GORUNUR = false;
-
 const SORU_SECENEK = [5, 10, 15, 20];
 const SURE_SECENEK = [20, 30, 45, 60];
 const KANUN_AD = new Map(DUELLO_KANUNLAR.map((k) => [k.id, k.ad] as const));
@@ -48,6 +45,9 @@ function kanunlarMetni(ids: number[]): string {
  * Ekranın kendisi aynen korundu (maç/oda/lig yolları, derin bağlantı akışı değişmedi);
  * yalnız yeri değişti. Sekmedeki `katilKod` bu ekrana aktarılıyor. */
 export default function ErMeydaniLobiScreen() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
+  // Lig (dereceli maç + lig tablosu) sade-adlar bayrağında gizli — başkan, 11 Ara 2026.
+  const ligGorunur = !yeniAd;
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
   const gece = useKisiselOzellik('gece-er-meydani');
@@ -253,12 +253,12 @@ export default function ErMeydaniLobiScreen() {
         <MaterialCommunityIcons name="flash" size={24} color={Palette.beyaz} />
         <View style={styles.btnMetin}>
           <AppText variant="govde" color="beyaz" bold>Hızlı Eşleş</AppText>
-          <AppText variant="etiket" color="beyaz">Hemen bir rakiple 10 soru</AppText>
+          <AppText variant="etiket" color="beyaz">{ligGorunur ? 'Hemen bir rakiple 10 soru (dereceye saymaz)' : 'Hemen bir rakiple 10 soru'}</AppText>
         </View>
       </Pressable>
 
-      {/* Dereceli maç (lig) — GİZLİ (başkan, 11 Ara 2026: lig tutmadı). Açmak için LIG_GORUNUR = true. */}
-      {LIG_GORUNUR ? (
+      {/* Dereceli maç (lig) — GİZLİ (başkan, 11 Ara 2026: lig tutmadı). Yalnız sade-adlar bayrağında gizli. */}
+      {ligGorunur ? (
       <Pressable
         disabled={!playAktif || eslesiyor}
         onPress={() => router.push('/dereceli-kuyruk')}
@@ -381,7 +381,7 @@ export default function ErMeydaniLobiScreen() {
         </View>
       </Pressable>
 
-      {LIG_GORUNUR ? (
+      {ligGorunur ? (
       <Pressable
         onPress={() => router.push('/er-meydani-lig')}
         style={({ pressed }) => [styles.ikincilBtn, pressed && styles.basili]}>

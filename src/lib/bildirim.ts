@@ -19,6 +19,8 @@ import * as Device from 'expo-device';
 import * as Notifications from 'expo-notifications';
 import { Linking, Platform } from 'react-native';
 
+import { kisiselOzellikAcikMi } from '@/lib/ozellik';
+
 export type BildirimAyar = {
   aktif: boolean;
   /** Sabah İçtiması saati (0-23). */
@@ -108,6 +110,9 @@ const KANALLAR = {
 // Günlük hatırlatma içerikleri (sınav-odaklı, kısa, motive edici).
 const SABAH = { title: 'Günaydın 🎖️', body: 'Bugünün tekrarı seni bekliyor — bugün de birkaç kart çalış.' };
 const GECE = { title: 'Gece eğitimi vakti', body: 'Bugün çalıştın mı? 5 dakika ayır, zorlandığın kartları tekrar et.' };
+// sade-adlar bayrağı kapalıyken (herkes) eski metinler.
+const SABAH_ESKI = { title: 'Günaydın 🎖️', body: 'Bugünün etüdü seni bekliyor — bir mevzi de bugün düşsün.' };
+const GECE_ESKI = { title: 'Gece eğitimi vakti', body: 'Bugün çalıştın mı? 5 dakika ayır, zayıf mevzilerini tekrar et.' };
 const FIRSAT = { title: 'Fırsat eğitimi', body: 'Boş bir anın mı var? Bir madde tekrar et, sınava bir adım daha.' };
 
 /** Android'de isimli kanalı (HIGH önem = sesli/heads-up) oluşturur. Web/iOS'ta no-op. */
@@ -152,8 +157,9 @@ export async function planla(ayar: BildirimAyar): Promise<PlanSonuc> {
     await kanalKur(KANALLAR.gece);
     if (ayar.firsatAktif) await kanalKur(KANALLAR.firsat);
 
-    await gunlukKur(ayar.sabahSaat, ayar.sabahDakika, SABAH, KANALLAR.sabah);
-    await gunlukKur(ayar.geceSaat, ayar.geceDakika, GECE, KANALLAR.gece);
+    const yeniAd = await kisiselOzellikAcikMi('sade-adlar');
+    await gunlukKur(ayar.sabahSaat, ayar.sabahDakika, yeniAd ? SABAH : SABAH_ESKI, KANALLAR.sabah);
+    await gunlukKur(ayar.geceSaat, ayar.geceDakika, yeniAd ? GECE : GECE_ESKI, KANALLAR.gece);
 
     if (ayar.firsatAktif) {
       // Sabah+1 ile Gece-1 arası rastgele bir saat; her planlamada tazelenir.

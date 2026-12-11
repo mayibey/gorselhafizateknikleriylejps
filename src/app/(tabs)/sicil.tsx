@@ -131,6 +131,7 @@ export default function SicilScreen() {
   const router = useRouter();
   const { kanunErisilebilir, premium } = useUyelik();
   const karargahTasindi = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   // ÖNİZLEME (19 Ağu): free (standart) hesapta Evsaf'ta premium yönlendirmesi YOKTU (başkan).
   // Künyenin altına "Tam Erişim'e Geç" çağrısı — yalnız premium OLMAYANDA + önizlemede.
   const onIzleme = useKisiselOzellik('on-izleme');
@@ -206,7 +207,7 @@ export default function SicilScreen() {
 
   return (
     <Screen
-      title="Profil"
+      title={yeniAd ? 'Profil' : 'Evsaf'}
       koyu={karargahTasindi}
       marka={karargahTasindi}
       markaKucukHarf
@@ -337,7 +338,7 @@ export default function SicilScreen() {
           <View style={styles.istatistikKart}>
             <BolumBaslik
               baslik="İLERLEME"
-              bilgi="Çalışılan = en az 1 kez gördüğün kart. Hazırlık % = oturmuş (zorlandığın kartlarda olmayan) kart ÷ toplam, sınava hazırlık oranın. Kalan % = 100 − hazırlık, daha sağlamlaştırılacak kısım."
+              bilgi={`Çalışılan = en az 1 kez gördüğün kart. Hazırlık % = oturmuş (${yeniAd ? 'zorlandığın kartlarda' : 'zayıf mevzilerde'} olmayan) kart ÷ toplam, sınava hazırlık oranın. Kalan % = 100 − hazırlık, daha sağlamlaştırılacak kısım.`}
             />
             <View style={styles.statSatir}>
               <Stat deger={`${calisilanN}/${toplamN}`} etiket="Çalışılan" />
@@ -363,14 +364,14 @@ export default function SicilScreen() {
               ]}
               onPress={() => router.push('/zayif-mevziler')}
               accessibilityRole="button"
-              accessibilityLabel="Zorlandığın kartlar — tümünü gör">
+              accessibilityLabel={yeniAd ? 'Zorlandığın kartlar — tümünü gör' : 'Zayıf mevziler — tümünü gör'}>
               <View style={styles.kategoriBaslik}>
                 <View style={[styles.kategoriIkon, styles.kategoriIkonGece]}>
                   <MaterialCommunityIcons name="target" size={22} color={Palette.altinParlak} />
                 </View>
                 <View style={styles.kategoriAd}>
                   <AppText variant="govde" bold color="beyaz">
-                    Zorlandığın Kartlar
+                    {yeniAd ? 'Zorlandığın Kartlar' : 'Zayıf Mevziler'}
                   </AppText>
                 </View>
                 <MaterialCommunityIcons name="chevron-right" size={22} color={Palette.altinParlak} />
@@ -380,7 +381,7 @@ export default function SicilScreen() {
           <View style={styles.istatistikKart}>
             <View style={styles.zayifBaslikSatir}>
               <AppText variant="etiket" color="solukMetin" bold>
-                ZORLANDIĞIN KARTLAR
+                {yeniAd ? 'ZORLANDIĞIN KARTLAR' : 'ZAYIF MEVZİLER'}
               </AppText>
             </View>
             <ZayifBolum
@@ -404,11 +405,17 @@ export default function SicilScreen() {
           {karargahTasindi ? (
             <EvsafKategori
               ikon="medal-outline"
-              baslik="Ödüllerim"
+              baslik={yeniAd ? 'Ödüllerim' : 'Ödül-Ceza Sicili'}
               altYazi={(() => {
-                // Ceza kaldırıldı (başkan, 11 Ara 2026): yalnız ödül sayısı.
+                // Sicil notu (10 Ağu): tek bakışta durum — dikkat çeksin, defteri açtırsın.
+                // sade-adlar bayrağında (başkan, 11 Ara 2026) ceza yok: yalnız ödül sayısı.
                 const o = sicil?.kayitlar.filter((k) => k.tip === 'odul').length ?? 0;
-                return o === 0 ? 'İlk takdirini kazan' : `${o} ödül`;
+                if (yeniAd) return o === 0 ? 'İlk takdirini kazan' : `${o} ödül`;
+                const c = sicil?.kayitlar.filter((k) => k.tip === 'ceza').length ?? 0;
+                if (o === 0 && c === 0) return 'Tertemiz — ilk takdirini kazan';
+                const not =
+                  c === 0 ? 'Pekiyi' : o > c ? 'İyi' : o === c ? 'Orta' : 'Gelişmeye açık';
+                return `Sicil notun: ${not} · ${o} ödül · ${c} ceza`;
               })()}>
               <SicilBolum
                 sicil={sicil}
@@ -419,7 +426,7 @@ export default function SicilScreen() {
           ) : (
           <View style={styles.istatistikKart}>
             <AppText variant="etiket" color="solukMetin" bold>
-              ÖDÜLLERİM
+              {yeniAd ? 'ÖDÜLLERİM' : 'ÖDÜL-CEZA SİCİLİ'}
             </AppText>
             <SicilBolum
               sicil={sicil}
@@ -491,6 +498,7 @@ export default function SicilScreen() {
 // Dokununca altında kişisel bilgi + üyelik detayı (mevcut gomulu bileşenler) açılır.
 
 function KunyeBandi() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   const { kullanici, hazir } = useAuth();
   const { aktifHaklar } = useUyelik();
@@ -541,7 +549,7 @@ function KunyeBandi() {
         style={({ pressed }) => [styles.kunye, pressed && styles.pressed]}
         onPress={() => setAcik((v) => !v)}
         accessibilityRole="button"
-        accessibilityLabel="Hesap Bilgilerim — kişisel bilgi ve üyelik detayını aç/kapat">
+        accessibilityLabel={yeniAd ? 'Hesap Bilgilerim — kişisel bilgi ve üyelik detayını aç/kapat' : 'Künye — kişisel bilgi ve üyelik detayını aç/kapat'}>
         <View style={styles.kunyeUst}>
           <Image
             source={require('../../../assets/images/mock-arma.webp')}
@@ -597,12 +605,12 @@ function KunyeBandi() {
             style={styles.kunyeIst}
             onPress={() => router.push('/zayif-mevziler')}
             accessibilityRole="button"
-            accessibilityLabel="Zorlandığın kartlar">
+            accessibilityLabel={yeniAd ? 'Zorlandığın kartlar' : 'Zayıf mevziler'}>
             <AppText variant="dev" bold color="altinParlak">
               {bekleyen}
             </AppText>
             <AppText variant="etiket" bold color="beyaz" style={styles.kunyeIstEtiket}>
-              Zorlandığın kart
+              {yeniAd ? 'Zorlandığın kart' : 'Zayıf mevzi'}
             </AppText>
           </Pressable>
         </View>
@@ -1277,6 +1285,7 @@ function SicilBolum({
   // Bayraklı (başkan 10 Ağu): kırmızı emir kartı Evsaf'tan da kalkar — aynı işi
   // Karargah'taki altın "Bugünün Emri" yapıyor; burada sicil DEFTERİ kalır.
   const sadeEvsaf = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   const [secili, setSecili] = useState<SicilKaydi | null>(null);
   if (sicil === null) {
@@ -1286,8 +1295,8 @@ function SicilBolum({
       </AppText>
     );
   }
-  // Ceza kaldırıldı (başkan, 11 Ara 2026): eski ceza kayıtları da gösterilmez.
-  const kayitlar = sicil.kayitlar.filter((k) => k.tip === 'odul');
+  // sade-adlar bayrağında ceza yok (başkan, 11 Ara 2026): eski ceza kayıtları da gösterilmez.
+  const kayitlar = yeniAd ? sicil.kayitlar.filter((k) => k.tip === 'odul') : sicil.kayitlar;
   const { durum } = sicil;
   // Emri yerine getirmek için KALAN SÜRE (gün) + süre dolunca gelecek ceza kademesi.
   const kalanGun = durum.sonTarih
@@ -1412,7 +1421,7 @@ function SicilBolum({
 
       {kayitlar.length === 0 ? (
         <AppText variant="kucuk" color="kartMetinIkincil">
-          Henüz ödülün yok. Bir kanunun testlerini tam puanla geçince takdir burada görünür.
+          {yeniAd ? 'Henüz ödülün yok. Bir kanunun testlerini tam puanla geçince takdir burada görünür.' : 'Sicilin tertemiz. Mevzileri öğrendikçe takdir, ihmal edince ceza burada işlenir.'}
         </AppText>
       ) : sadeEvsaf ? (
         <>
@@ -1462,6 +1471,7 @@ export function ZayifBolum({
   /** Bayraklı (10 Ağu, ChatGPT fikri): satıra dokun → YALNIZ o maddeyi çalış (tek kart oturumu). */
   karttanCalis?: (lawId: number, cardId: number) => void;
 }) {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
   // Sade mod: kanun grupları katlanır; ilk grup açık başlar (10 Ağu).
@@ -1488,14 +1498,16 @@ export function ZayifBolum({
         <>
           {zayif.kilitli > 0 ? (
             <AppText variant="kucuk" color={gece ? 'altinParlak' : 'amber'}>
-              {zayif.kilitli} zorlandığın kart, üyelik gerektiren kanunlarda. Üyeliğini aldığında bu
-              kartlar açılır ve burada çalışabilirsin.
+              {yeniAd
+                ? `${zayif.kilitli} zorlandığın kart, üyelik gerektiren kanunlarda. Üyeliğini aldığında bu kartlar açılır ve burada çalışabilirsin.`
+                : `${zayif.kilitli} zayıf mevzin, üyelik gerektiren kanunlarda. Üyeliğini aldığında bu mevziler açılır ve burada çalışabilirsin.`}
             </AppText>
           ) : null}
           {zayif.inebilir > 0 ? (
             <AppText variant="kucuk" color={gece ? 'altinParlak' : 'amber'}>
-              {zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları
-              indirince burada çalışabilirsin.
+              {yeniAd
+                ? `${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`
+                : `${zayif.inebilir} zayıf mevzin, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`}
             </AppText>
           ) : null}
         </>
@@ -1508,9 +1520,9 @@ export function ZayifBolum({
           onPress={() => router.push('/tatbikat')}
           style={({ pressed }) => [styles.sicilHedef, gece && styles.istatistikKartGece, pressed && styles.pressed]}
           accessibilityRole="button"
-          accessibilityLabel="Denemelere git">
+          accessibilityLabel={yeniAd ? 'Denemelere git' : 'Tatbikata git'}>
           <AppText variant="kucuk" color={gece ? 'beyaz' : 'anaMetin'} style={styles.sicilHedefMetin}>
-            Zorlandığın kart kalmadı 🎖️ — Denemelerde kendini dene.
+            {yeniAd ? 'Zorlandığın kart kalmadı 🎖️ — Denemelerde kendini dene.' : 'Tüm mevziler sağlam 🎖️ — Tatbikatta kendini dene.'}
           </AppText>
           <MaterialCommunityIcons name="chevron-right" size={16} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
         </Pressable>
@@ -1518,7 +1530,7 @@ export function ZayifBolum({
     }
     return (
       <AppText variant="kucuk" color="yesil" bold>
-        Zorlandığın kart yok 🎖️
+        {yeniAd ? 'Zorlandığın kart yok 🎖️' : 'Zayıf mevzin yok 🎖️'}
       </AppText>
     );
   }
@@ -1554,7 +1566,7 @@ export function ZayifBolum({
         {kapat ? (
           <AppText variant="etiket" color={gece ? 'altinParlak' : 'altinMetin'} bold>
             Geçen hafta {zayif.haftaOnce} zayıftın, bugün {zayif.simdiki} —{' '}
-            {zayif.haftaOnce - zayif.simdiki} kartı listeden çıkardın 🎖️
+            {zayif.haftaOnce - zayif.simdiki} {yeniAd ? 'kartı listeden çıkardın' : 'mevzi kapattın'} 🎖️
           </AppText>
         ) : zayif.ozet.enZayifKanun ? (
           <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>
@@ -1660,14 +1672,14 @@ export function ZayifBolum({
           {(!sade || karisik) && z.kaynaklar.tatbikat ? (
             <View style={[styles.kaynakRozet, styles.kaynakTatbikat]}>
               <AppText variant="etiket" color={gece ? 'altinParlak' : 'amber'} bold>
-                Deneme
+                {yeniAd ? 'Deneme' : 'Tatbikat'}
               </AppText>
             </View>
           ) : null}
           {(!sade || karisik) && z.kaynaklar.talim ? (
             <View style={[styles.kaynakRozet, styles.kaynakTalim]}>
               <AppText variant="etiket" color={gece ? 'altinParlak' : 'lacivert'} bold>
-                Konu Testi
+                {yeniAd ? 'Konu Testi' : 'Talim'}
               </AppText>
             </View>
           ) : null}

@@ -109,6 +109,7 @@ export default function AkisScreen() {
   const onIzleme = useKisiselOzellik('on-izleme');
   // 4 Ara (başkan): iki buton arasında durdur/başlat + kalın, noktalı, süreli sarma çubuğu.
   const sesDugme = useKisiselOzellik('ses-dugme');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   // Patika/kanun/zayıf modu = günlük kuyruk DEĞİL (mesaj/etiket bunu kullanır).
   const tekKanun = bolumModu || kanunModu || zayifModu;
   // Öğrenme modu (kanun/bölüm) → akış bitince "aktif hatırlama" mini-quiz çıkar (zayıf'ta YOK).
@@ -453,7 +454,7 @@ export default function AkisScreen() {
     }
   }
   // Patika/kanun modunda geri = patika (Mevzuat → patika → akış); günlükte Karargah.
-  const geriEtiket = tekKanun ? 'Geri dön' : "Ana Sayfa'ya dön";
+  const geriEtiket = tekKanun ? 'Geri dön' : yeniAd ? "Ana Sayfa'ya dön" : "Karargah'a dön";
   const ozetMetin = tekKanun
     ? `${cozulen.tekrar + cozulen.yeni} kart çalıştın.`
     : `Bugün ${cozulen.tekrar} tekrar · ${cozulen.yeni} yeni kart çalıştın.`;
@@ -612,10 +613,12 @@ export default function AkisScreen() {
           <EmptyState
             ikon={zayifModu ? 'shield-check-outline' : 'clock-outline'}
             ikonRenk={zayifModu ? 'yesil' : undefined}
-            baslik={zayifModu ? 'Zorlandığın kart yok' : tekKanun ? 'Yakında' : 'Bugünlük bitti'}
+            baslik={zayifModu ? (yeniAd ? 'Zorlandığın kart yok' : 'Zayıf mevzin yok') : tekKanun ? 'Yakında' : 'Bugünlük bitti'}
             aciklama={
               zayifModu
-                ? 'Zorlandığın kart kalmadı — tekrar çalışması gerekmiyor.'
+                ? yeniAd
+                  ? 'Zorlandığın kart kalmadı — tekrar çalışması gerekmiyor.'
+                  : 'Tüm mevziler sağlam — geri besleme eğitimi gerekmiyor. 🎖️'
                 : tekKanun
                   ? 'Bu bölümün kartları yakında eklenecek.'
                   : 'Bugün için vakti gelmiş kart yok.'
@@ -630,7 +633,7 @@ export default function AkisScreen() {
           <HatirlaQuiz
             sorular={teyitListe!.map((t) => t.soru)}
             baslik="TEYİT"
-            altyazi="Çalıştığın kartları gerçekten öğrendin mi? Doğru çözersen kart listeden çıkar."
+            altyazi={yeniAd ? 'Çalıştığın kartları gerçekten öğrendin mi? Doğru çözersen kart listeden çıkar.' : 'Çalıştığın mevzileri gerçekten öğrendin mi? Doğru çözersen mevzi kapanır.'}
             onSonuc={(soruId, dogruMu) => void teyitSonuc(soruId, dogruMu)}
             onTamamla={() => setTeyitBitti(true)}
           />

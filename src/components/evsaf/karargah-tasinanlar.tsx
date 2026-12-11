@@ -50,6 +50,7 @@ export function useEvsafIstatistik(): {
 }
 
 export function IstatistikKutulari() {
+  const yeniAd = useKisiselOzellik('sade-adlar');
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
   const { hazirlik, streak, bekleyen } = useEvsafIstatistik();
@@ -109,7 +110,7 @@ export function IstatistikKutulari() {
         onPress={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
         style={({ pressed }) => [st.kutu, gece && st.kutuGece, (pressed || bekleyen === 0) && st.soluk]}
         accessibilityRole="button"
-        accessibilityLabel="Zorlandığın kartları çalış">
+        accessibilityLabel={yeniAd ? 'Zorlandığın kartları çalış' : 'Zayıf mevzileri çalış'}>
         <View style={st.kutuDeger}>
           <MaterialCommunityIcons name="target" size={20} color={gece ? Palette.altinParlak : Palette.altinKoyu} />
           <AppText variant="dev" bold color={gece ? 'beyaz' : 'anaMetin'}>
@@ -117,7 +118,7 @@ export function IstatistikKutulari() {
           </AppText>
         </View>
         <AppText variant="etiket" bold={gece} color={gece ? 'beyaz' : 'solukMetin'} style={[st.kutuEtiket, gece && st.geceSoluk]} numberOfLines={2}>
-          Zorlandığın kart
+          {yeniAd ? 'Zorlandığın kart' : 'Zayıf mevzi'}
         </AppText>
       </Pressable>
     </View>

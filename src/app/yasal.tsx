@@ -13,7 +13,11 @@ export default function YasalScreen() {
   const gece = useKisiselOzellik('talim-mevzuata');
   const { tip } = useLocalSearchParams<{ tip?: string }>();
   const sartlar = tip === 'sartlar';
-  const hamMetin = sartlar ? SARTLAR_METNI : GIZLILIK_METNI;
+  const yeniAd = useKisiselOzellik('sade-adlar');
+  const hamMetin = (sartlar ? SARTLAR_METNI : GIZLILIK_METNI).replace(
+    'Evsaf → Ayarlar',
+    yeniAd ? 'Profil → Ayarlar' : 'Evsaf → Ayarlar',
+  );
   // Metinler Android-first yazıldı ("Google Play"). iOS'ta mağaza App Store → uyarlanır.
   const metin = Platform.OS === 'ios' ? hamMetin.split('Google Play').join('App Store') : hamMetin;
   const url = sartlar ? SARTLAR_URL : GIZLILIK_URL;

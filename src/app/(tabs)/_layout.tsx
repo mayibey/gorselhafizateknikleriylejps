@@ -144,6 +144,7 @@ export default function TabsLayout() {
   // GECE KARARI K4 (kişiye özel deneme): dört sekme — Talim bardan kalkar, Mevzuat'ın
   // içinden ulaşılır. Bayrak yalnız başkanda açık; kapalıyken bugünkü beş sekme aynen.
   const talimMevzuata = useKisiselOzellik('talim-mevzuata');
+  const yeniAd = useKisiselOzellik('sade-adlar');
   // KOMPAKT SEKME ÇUBUĞU (bayraklı, 17 Ağu — başkan: "alt taraftan tasarruf").
   // iPhone'da ev çizgisi güvenli alanı çubuğu şişiriyordu; ikon-yazı arası da genişti.
   const kompakt = useKisiselOzellik('gece-er-meydani');
@@ -215,7 +216,7 @@ export default function TabsLayout() {
       }}>
       <Tabs.Screen
         name="index"
-        options={{ title: 'Ana Sayfa', tabBarIcon: icon('home') }}
+        options={{ title: yeniAd ? 'Ana Sayfa' : talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home') }}
       />
       <Tabs.Screen
         name="mevzuat"
@@ -236,11 +237,11 @@ export default function TabsLayout() {
         name="tatbikat"
         options={
           talimMevzuata
-            ? { href: null, title: 'Denemeler' }
-            : { title: 'Denemeler', tabBarIcon: icon('target') }
+            ? { href: null, title: yeniAd ? 'Denemeler' : 'Talim' }
+            : { title: yeniAd ? 'Denemeler' : 'Talim', tabBarIcon: icon('target') }
         }
       />
-      <Tabs.Screen name="sicil" options={{ title: 'Profil', tabBarIcon: icon('account') }} />
+      <Tabs.Screen name="sicil" options={{ title: yeniAd ? 'Profil' : 'Evsaf', tabBarIcon: icon('account') }} />
       {/* Ara — bar'dan gizli (href:null); üstteki büyüteç ikonundan açılır. */}
       <Tabs.Screen name="ara" options={{ href: null, title: 'Ara' }} />
     </Tabs>
