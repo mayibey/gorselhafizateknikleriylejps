@@ -4,6 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 12 Ara — Ana sayfa kutuları ekranın kalanını dolduruyor (alt boşluk kalktı; kutu en çok 170). OTA 1.0.47 2fd78974 + 1.0.46 8e24a5c8. Cihazda görülmedi.
+>
 > ### ▶ 11 Ara (7) — Ana sayfa tek ekrana sığsın (giris-kutular): duyuru tek satır başlık (dokununca metin açılır), kutular 3 sütun × 2 satır yalnız simge + ad. OTA 1.0.47 c6803126 + 1.0.46 6cb13646. Cihazda görülmedi.
 >
 > ### ▶ 11 Ara (6) — Giriş kutuları + "Ders & Test" sekmesi (2302c73, bayrak giris-kutular yalnız başkanda). Ana sayfada Altın Özet/Eksik Taraması satırları + Deneme/Oyun büyük kutuları yerine 6 eşit kutu; paslanma satırı ve bugünün hedefi kartı aynen. OTA 1.0.47 ceb2b1bd + 1.0.46 77043f43. Cihazda görülmedi.
