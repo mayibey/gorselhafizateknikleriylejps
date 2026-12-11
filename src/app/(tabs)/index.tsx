@@ -637,7 +637,7 @@ export default function KarargahScreen() {
                   <AppText variant="etiket" bold color="altinParlak" style={styles.plakaUst}>
                     BUGÜNÜN
                   </AppText>
-                  <AppText variant="baslik" bold color="beyaz" style={styles.plakaAlt}>
+                  <AppText variant="baslik" bold color="beyaz" style={[styles.plakaAlt, yeniAd && styles.plakaAltHedef]}>
                     {yeniAd ? 'HEDEFİ' : 'EMRİ'}
                   </AppText>
                 </View>
@@ -1224,7 +1224,7 @@ export default function KarargahScreen() {
                 source={TATBIKAT_ARKA}
                 style={StyleSheet.absoluteFill}
                 contentFit="cover"
-                contentPosition={{ top: yeniAd ? -24 : -46 }}
+                contentPosition={{ top: yeniAd ? -4 : -46 }}
               />
               <LinearGradient
                 colors={['rgba(4,26,40,0)', 'rgba(4,26,40,0.55)', 'rgba(4,26,40,0.96)']}
@@ -1236,8 +1236,8 @@ export default function KarargahScreen() {
                 /* Başkan (11 Ara 2026, sade-adlar): başlık kutunun ÜSTÜNDE; üstte koyu degrade. */
                 <>
                   <LinearGradient
-                    colors={['rgba(4,26,40,0.92)', 'rgba(4,26,40,0)']}
-                    locations={[0, 0.38]}
+                    colors={['rgba(4,26,40,0.94)', 'rgba(4,26,40,0.6)', 'rgba(4,26,40,0)']}
+                    locations={[0, 0.3, 0.5]}
                     style={StyleSheet.absoluteFill}
                     pointerEvents="none"
                   />
@@ -1245,19 +1245,22 @@ export default function KarargahScreen() {
                     <AppText variant="baslik" bold color="altinParlak" style={styles.gorselBaslik} numberOfLines={2}>
                       {altinOzetAcik || yeniAd ? 'DENEME MERKEZİ' : 'TATBİKAT MERKEZİ'}
                     </AppText>
+                    <AppText variant="kucuk" bold color="beyaz" style={styles.gorselAciklama} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
+                      Karma sınavlarla kendini sına.
+                    </AppText>
                   </View>
                 </>
               ) : null}
+              {yeniAd ? null : (
               <View style={styles.panelYazi}>
-                {yeniAd ? null : (
                 <AppText variant="baslik" bold color="altinParlak" style={styles.gorselBaslik} numberOfLines={2}>
                   {altinOzetAcik || yeniAd ? 'DENEME MERKEZİ' : 'TATBİKAT MERKEZİ'}
                 </AppText>
-                )}
                 <AppText variant="kucuk" bold color="beyaz" style={styles.gorselAciklama} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
                   Karma sınavlarla kendini sına.
                 </AppText>
               </View>
+              )}
             </Pressable>
             <Pressable
               onPress={() => { hafifDokun(); router.push('/er-meydani'); }}
@@ -1268,7 +1271,7 @@ export default function KarargahScreen() {
                 source={OYUN_ARKA}
                 style={StyleSheet.absoluteFill}
                 contentFit="cover"
-                contentPosition={{ top: yeniAd ? -30 : -52 }}
+                contentPosition={{ top: yeniAd ? -10 : -52 }}
               />
               <LinearGradient
                 colors={['rgba(4,26,40,0)', 'rgba(4,26,40,0.55)', 'rgba(4,26,40,0.96)']}
@@ -1280,8 +1283,8 @@ export default function KarargahScreen() {
                 /* Başkan (11 Ara 2026, sade-adlar): başlık kutunun ÜSTÜNDE; üstte koyu degrade. */
                 <>
                   <LinearGradient
-                    colors={['rgba(4,26,40,0.92)', 'rgba(4,26,40,0)']}
-                    locations={[0, 0.38]}
+                    colors={['rgba(4,26,40,0.94)', 'rgba(4,26,40,0.6)', 'rgba(4,26,40,0)']}
+                    locations={[0, 0.3, 0.5]}
                     style={StyleSheet.absoluteFill}
                     pointerEvents="none"
                   />
@@ -1289,19 +1292,22 @@ export default function KarargahScreen() {
                     <AppText variant="baslik" bold color="altinParlak" style={styles.gorselBaslik} numberOfLines={2}>
                       OYUN MERKEZİ
                     </AppText>
+                    <AppText variant="kucuk" bold color="beyaz" style={styles.gorselAciklama} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
+                      Oynayarak öğren, pekiştir.
+                    </AppText>
                   </View>
                 </>
               ) : null}
+              {yeniAd ? null : (
               <View style={styles.panelYazi}>
-                {yeniAd ? null : (
                 <AppText variant="baslik" bold color="altinParlak" style={styles.gorselBaslik} numberOfLines={2}>
                   OYUN MERKEZİ
                 </AppText>
-                )}
                 <AppText variant="kucuk" bold color="beyaz" style={styles.gorselAciklama} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
                   Oynayarak öğren, pekiştir.
                 </AppText>
               </View>
+              )}
             </Pressable>
           </View>
         </>
@@ -1923,6 +1929,10 @@ const styles = StyleSheet.create({
     fontSize: 20,
     lineHeight: 23,
   },
+  plakaAltHedef: {
+    fontSize: 17,
+    lineHeight: 21,
+  },
   zayifPlakaSar: {
     position: 'absolute',
     top: 10,
@@ -2249,6 +2259,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#05202F',
   },
   panelUstYazi: {
+    gap: 3,
     position: 'absolute',
     top: 0,
     left: 0,
