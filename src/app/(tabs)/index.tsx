@@ -264,6 +264,7 @@ export default function KarargahScreen() {
   const altinOzetAcik = true;
   // HAREKÂT MERKEZİ + eksik taraması (29 Eyl 2026): yalnız başkanda (kişisel bayrak), deneme aşaması.
   const masaAcik = useKisiselOzellik('eksik-tarama');
+  const kutular = useKisiselOzellik('giris-kutular');
   // Tekrar Zamanı yarım kartı: dokununca paslanan kanun listesi açılır (10 Ağu gece yerleşimi).
   const [tekrarAcik, setTekrarAcik] = useState(false);
   // PASLANAN LİSTE YERİ (başkan, 13 Eyl 2026): liste tıklanan satırın HEMEN ALTINDA açılır,
@@ -1142,6 +1143,12 @@ export default function KarargahScreen() {
               Genel denemeler Tatbikat Merkezi'nin içinde ikinci sekmede duruyordu, kimse
               bulamıyordu — başkan bile aradı. Buradan doğrudan o sekme açılır; müşterek/branş
               seçimi orada kullanıcıya bırakılır. */}
+          {/* GİRİŞ KUTULARI (başkan, 11 Ara 2026; bayrak giris-kutular): satırlar + iki büyük
+              kutu yerine eşit kutular — her bölüm girişte yan yana görünür. */}
+          {kutular ? (
+            <GirisKutulari masaAcik={masaAcik} bekleyen={bekleyen} />
+          ) : (
+          <>
           {altinOzetAcik ? (
             <Pressable
               onPress={() => { hafifDokun(); router.push('/altin-ozet'); }}
@@ -1310,6 +1317,8 @@ export default function KarargahScreen() {
               )}
             </Pressable>
           </View>
+          </>
+          )}
         </>
       ) : null}
 
@@ -1489,6 +1498,48 @@ export default function KarargahScreen() {
 }
 
 /** Hero içi bilgi SÜTUNU: üstte ikon+etiket (soluk), altta değer (beyaz). 3'ü yan yana. */
+/** GİRİŞ KUTULARI (başkan, 11 Ara 2026) — her bölüm eşit kutu; dokununca o bölüm açılır. */
+function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: number }) {
+  const router = useRouter();
+  const kutular: { ad: string; alt: string; ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; git: () => void }[] = [
+    { ad: 'Ders & Test', alt: 'Konu anlatımı ve testler', ikon: 'book-open-variant', git: () => router.push('/mevzuat') },
+    { ad: 'Deneme Merkezi', alt: 'Karma deneme sınavları', ikon: 'clipboard-check-outline', git: () => router.push('/tatbikat') },
+    { ad: 'Oyun Merkezi', alt: 'Oynayarak öğren', ikon: 'gamepad-variant', git: () => router.push('/er-meydani') },
+    { ad: 'Altın Özet', alt: 'Özet kitaplar', ikon: 'book-open-page-variant', git: () => router.push('/altin-ozet') },
+    ...(masaAcik
+      ? [{ ad: 'Eksik Taraması', alt: 'Röntgen · Check-up', ikon: 'radar' as const, git: () => router.push('/masa') }]
+      : []),
+    {
+      ad: 'Zorlandığın Kartlar',
+      alt: bekleyen > 0 ? `${bekleyen} kart bekliyor` : 'Şu an kart yok',
+      ikon: 'target',
+      git: () => router.push('/zayif-mevziler'),
+    },
+  ];
+  return (
+    <View style={[styles.kutuIzgara, styles.blokArasi]}>
+      {kutular.map((k) => (
+        <Pressable
+          key={k.ad}
+          onPress={() => { hafifDokun(); k.git(); }}
+          style={({ pressed }) => [styles.gecePanel, styles.girisKutu, pressed && styles.pressed]}
+          accessibilityRole="button"
+          accessibilityLabel={`${k.ad} — ${k.alt}`}>
+          <View style={styles.emirIkonHalka}>
+            <MaterialCommunityIcons name={k.ikon} size={24} color={Palette.altinParlak} />
+          </View>
+          <AppText variant="kucuk" bold color="beyaz" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+            {k.ad}
+          </AppText>
+          <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
+            {k.alt}
+          </AppText>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
 function HeroBilgi({
   ikon,
   etiket,
@@ -2257,6 +2308,17 @@ const styles = StyleSheet.create({
     // yazılar dibe yaslanır, üstlerine koyu degrade biner.
     justifyContent: 'flex-end',
     backgroundColor: '#05202F',
+  },
+  kutuIzgara: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: Spacing.two,
+  },
+  girisKutu: {
+    width: '48%',
+    flexGrow: 1,
+    minHeight: 112,
+    justifyContent: 'center',
   },
   panelUstYazi: {
     gap: 3,

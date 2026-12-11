@@ -16,6 +16,7 @@ const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Bilerek herkese AÇILMAYAN bayraklar — sebebiyle birlikte.
 const KASITLI_KAPALI = {
+  'giris-kutular': 'GİRİŞ KUTULARI (11 Ara 2026, başkan) — ana sayfada satırlar + iki büyük kutu yerine eşit kutular (Ders & Test, Deneme, Oyun, Altın Özet, Eksik Taraması, Zorlandığın Kartlar); Mevzuat sekmesi "Ders & Test". ÖNCE BAŞKAN DENEYECEK; "yay" gelince ozellik_herkes.',
   'sade-adlar': 'SADE ADLAR (11 Ara 2026, başkan) — askerî adlar sadeleşti (Ana Sayfa, Profil, Denemeler, Zorlandığın Kartlar, Eksik Taraması, Buradan Başla, Bugünün Hedefi…), Mevzuat düğmesi "Testler · 2/12", Er Meydanı ligi gizli, ödül-ceza sicilinden ceza kalktı. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir.',
   'indirme-arka': 'ARKA PLANDA İNDİRME (4 Ara 2026, başkan) — kanun indirmesi başka uygulamaya geçince de sürer; iPhone telefonun kendi indiricisine sıraya verir. Yalnız başkanda; yay gelince herkese.',
   'ses-dugme': 'SES DURDUR/BAŞLAT + KALIN SARMA ÇUBUĞU (4 Ara 2026, başkan) — kart akışında Sesli Anlatım ile Madde Metni arasında yuvarlak durdur/başlat; alttaki çubuk kalın, noktalı, geçen/toplam süreli. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes.',

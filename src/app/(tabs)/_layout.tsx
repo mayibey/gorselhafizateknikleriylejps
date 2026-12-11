@@ -145,6 +145,7 @@ export default function TabsLayout() {
   // içinden ulaşılır. Bayrak yalnız başkanda açık; kapalıyken bugünkü beş sekme aynen.
   const talimMevzuata = useKisiselOzellik('talim-mevzuata');
   const yeniAd = useKisiselOzellik('sade-adlar');
+  const kutular = useKisiselOzellik('giris-kutular');
   // KOMPAKT SEKME ÇUBUĞU (bayraklı, 17 Ağu — başkan: "alt taraftan tasarruf").
   // iPhone'da ev çizgisi güvenli alanı çubuğu şişiriyordu; ikon-yazı arası da genişti.
   const kompakt = useKisiselOzellik('gece-er-meydani');
@@ -220,7 +221,7 @@ export default function TabsLayout() {
       />
       <Tabs.Screen
         name="mevzuat"
-        options={{ title: 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
+        options={{ title: kutular ? 'Ders & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
       />
       {/* ORTA — Oyunlar (altın vurgulu). Er Meydanı bu bölümün ilk oyunu. */}
       <Tabs.Screen

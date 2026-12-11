@@ -65,6 +65,7 @@ export default function MevzuatScreen() {
 function MevzuatIcerik() {
   // GECE KARARI K4 (kişiye özel deneme): Talim sekmesi kalkınca denemelerin kapısı burası.
   const talimBurada = useKisiselOzellik('talim-mevzuata');
+  const kutular = useKisiselOzellik('giris-kutular');
   const router = useRouter();
   const { brans } = useBrans();
   const { rutbe } = useRutbe();
@@ -255,7 +256,7 @@ function MevzuatIcerik() {
 
   return (
     <Screen
-      title="Mevzuat"
+      title={kutular ? 'Ders & Test' : 'Mevzuat'}
       // GECE TEMASI (IMG_3129 mock, 11 Ağu): bayraklıda Mevzuat da petrol gece + marka başlık.
       koyu={talimBurada}
       marka={talimBurada}
