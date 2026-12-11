@@ -600,7 +600,7 @@ export default function KarargahScreen() {
       {aramaMevzuatta ? (
         /* Doğal yerleşim (başkan, 10 Ağu gece): panel/kutu YOK — içerik doğrudan gece
            göğünde; bölümleri ince altın ayraçlar ve nefes boşlukları ayırır. */
-        <View style={styles.gokAkis}>
+        <View style={[styles.gokAkis, kutular && styles.gokAkisDolu]}>
             {/* ═══ ÜST BLOK — sol: sınav takvimi · sağ: dev geri sayım (11 Ağu "%100 aynısı"
                 ekran görüntüsü). Arkada SVG ufuk silüeti — fotoğraf yok, OTA-güvenli. */}
             {/* SVG dağ silüeti kaldırıldı (11 Ağu): arka planda artık GERÇEK dağ görseli var
@@ -1541,7 +1541,7 @@ function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: nu
     },
   ];
   return (
-    <View style={[styles.kutuIzgara, styles.blokArasi]}>
+    <View style={[styles.kutuIzgara, styles.blokArasi, styles.kutuIzgaraDolu]}>
       {kutular.map((k) => (
         <Pressable
           key={k.ad}
@@ -2330,6 +2330,15 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-end',
     backgroundColor: '#05202F',
   },
+  // 12 Ara (başkan: "alta sığmamış boşluk kalmış"): kutular ekranın kalanını doldursun —
+  // sayfa uzar, ızgara büyür, satırlar eşit esner. Büyük ekranda kutu 170'te durur.
+  gokAkisDolu: {
+    flexGrow: 1,
+  },
+  kutuIzgaraDolu: {
+    flexGrow: 1,
+    alignContent: 'stretch',
+  },
   kutuIzgara: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -2340,6 +2349,7 @@ const styles = StyleSheet.create({
     width: '31%',
     flexGrow: 1,
     minHeight: 92,
+    maxHeight: 170,
     paddingHorizontal: 6,
     paddingVertical: 10,
     alignItems: 'center',
