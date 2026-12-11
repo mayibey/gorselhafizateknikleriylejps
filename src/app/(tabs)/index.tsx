@@ -94,8 +94,11 @@ const VARSAYILAN_DUYURU = {
   metin:
     'Gelecek JSPS sınavına yönelik uygulama güncelleme çalışmalarımız başlamıştır. Yeni içerik ve geliştirmeleri hazır oldukça buradan duyuracağız.',
 };
-function KarargahDuyuru() {
+function KarargahDuyuru({ kompakt }: { kompakt?: boolean }) {
   const [duyuru, setDuyuru] = useState(VARSAYILAN_DUYURU);
+  // kompakt (giris-kutular, 11 Ara): yalnız başlık görünür; dokununca metin açılır —
+  // ana sayfa kaydırmadan tek ekrana sığsın (başkan).
+  const [acik, setAcik] = useState(false);
   useEffect(() => {
     let iptal = false;
     ayarOku('karargah_duyuru').then((ham) => {
@@ -110,6 +113,27 @@ function KarargahDuyuru() {
       iptal = true;
     };
   }, []);
+  if (kompakt) {
+    return (
+      <Pressable
+        onPress={() => setAcik((a) => !a)}
+        style={styles.duyuruKompakt}
+        accessibilityRole="button"
+        accessibilityLabel={`Duyuru: ${duyuru.baslik}`}>
+        <AppText variant="etiket" bold color="altinParlak" style={styles.duyuruEtiket}>
+          DUYURU
+        </AppText>
+        <AppText variant="govde" bold color="beyaz" style={styles.duyuruKompaktBaslik} numberOfLines={acik ? undefined : 1}>
+          {duyuru.baslik} <AppText variant="govde" bold color="altinParlak">{acik ? '▴' : '›'}</AppText>
+        </AppText>
+        {acik ? (
+          <AppText variant="kucuk" color="beyaz" style={styles.duyuruMetin}>
+            {duyuru.metin}
+          </AppText>
+        ) : null}
+      </Pressable>
+    );
+  }
   return (
     <View style={styles.duyuruMerkez}>
       <AppText variant="etiket" bold color="altinParlak" style={styles.duyuruEtiket}>
@@ -586,7 +610,7 @@ export default function KarargahScreen() {
                 mühür + "JSPS sınavına kalan süre". Başvuru tarihi küçük satır — 23 Ağustos
                 geçince kendiliğinden kaybolur. */}
             {duyuruAcik ? (
-              <KarargahDuyuru />
+              <KarargahDuyuru kompakt={kutular} />
             ) : (
             <View style={styles.sayacMerkez}>
               {/* Başkan (23 Ağu): açıklama ve başvuru bandı sayacın ALTINDA üç satır yer
@@ -838,7 +862,7 @@ export default function KarargahScreen() {
         </View>
       ) : duyuruAcik ? (
         <View style={styles.geriSayim}>
-          <KarargahDuyuru />
+          <KarargahDuyuru kompakt={kutular} />
         </View>
       ) : (
         <SinavGeriSayim />
@@ -1528,11 +1552,8 @@ function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: nu
           <View style={styles.emirIkonHalka}>
             <MaterialCommunityIcons name={k.ikon} size={24} color={Palette.altinParlak} />
           </View>
-          <AppText variant="kucuk" bold color="beyaz" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+          <AppText variant="kucuk" bold color="beyaz" numberOfLines={2} style={styles.girisKutuYazi}>
             {k.ad}
-          </AppText>
-          <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.85}>
-            {k.alt}
           </AppText>
         </Pressable>
       ))}
@@ -2315,10 +2336,27 @@ const styles = StyleSheet.create({
     gap: Spacing.two,
   },
   girisKutu: {
-    width: '48%',
+    // 3 sütun × 2 satır, yalnız simge + ad (11 Ara: tek ekrana sığsın, kaydırma olmasın).
+    width: '31%',
     flexGrow: 1,
-    minHeight: 112,
+    minHeight: 92,
+    paddingHorizontal: 6,
+    paddingVertical: 10,
+    alignItems: 'center',
     justifyContent: 'center',
+    gap: 6,
+  },
+  girisKutuYazi: {
+    textAlign: 'center',
+    lineHeight: 17,
+  },
+  duyuruKompakt: {
+    alignItems: 'center',
+    paddingHorizontal: Spacing.three,
+    gap: 2,
+  },
+  duyuruKompaktBaslik: {
+    textAlign: 'center',
   },
   panelUstYazi: {
     gap: 3,
