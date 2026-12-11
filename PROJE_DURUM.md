@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 11 Ara (2) — Askerî adlar sadeleşti + sesli nöbet silindi + lig gizlendi + ceza kalktı
+> - 1bbcd5c: Karargâh→Ana Sayfa, Evsaf→Profil, Tatbikat→Denemeler, Talim→Konu Testleri, zayıf mevzi→Zorlandığın Kartlar, Harekât Merkezi→Eksik Taraması, Geri Besleme→Tekrar Çalışması, Künye→Hesap Bilgilerim, Keşfe/Taarruza başla→Çalışmaya başla. Er Meydanı, İçtima, komutan, Rütbe Merdiveni KALDI (başkan).
+> - Sesli nöbet ekranı (hiçbir yerden açılmıyordu) ve kodu silindi. Lig: lobide Dereceli Maç + Lig Tablosu gizli (er-meydani-lobi.tsx LIG_GORUNUR=false), kod duruyor. Ceza: yeni ceza kaydı yazılmaz, eski cezalar gösterilmez, ceza emri kartı kalktı; bölüm adı "Ödüllerim".
+> - Bekleyen başkan kararı: ana sayfada kalan KEŞİF VE GÖZETLEME GÖREVİ / BUGÜNÜN EMRİ / TÜM GÖREVLERİ YAPTIN. OTA GİTMEDİ, cihazda görülmedi.
+
 > ### ▶ 11 Ara — Mevzuat: "Talim Yap · 12" → "Testler · 2/12" (başkan isteği)
 > - Kanun ve branş konu kartlarındaki düğme artık çözülen test sayısını da gösteriyor (en az bir kez bitirilen test). Evsaf analiz metni de "Testler" oldu. tsc 0. OTA GİTMEDİ, başkan onayı bekleniyor; cihazda görülmedi.
 

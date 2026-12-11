@@ -30,7 +30,6 @@ import {
 } from '@/db/database';
 import type { CardWithLaw, GeriBesDurum } from '@/db/schema';
 import { degerlendirSicil } from '@/lib/sicil-servis';
-import { GeriBeslemeEmri } from '@/components/sicil/geri-besleme-emri';
 import { calisilabilirZayif } from '@/lib/gorsel-kaynak';
 import { lawErisilebilirSaf } from '@/lib/icerik-kilidi';
 import { useUyelik } from '@/lib/uyelik-context';
@@ -927,12 +926,7 @@ export default function KarargahScreen() {
         </AppText>
       </View>
 
-      {/* ÖDÜL-CEZA EMRİ — Evsaf'takiyle aynı kart; süre/ceza uyarısı burada da görünür. */}
-      <GeriBeslemeEmri
-        durum={geriBesDurum}
-        zayifSayisi={bekleyen}
-        onBasla={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
-      />
+      {/* Ceza emri kartı kaldırıldı (başkan, 11 Ara 2026). */}
       </>
       )}
 

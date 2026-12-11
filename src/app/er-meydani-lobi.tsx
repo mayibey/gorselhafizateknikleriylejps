@@ -29,6 +29,9 @@ import {
   rumuzGetir,
 } from '@/lib/er-meydani';
 
+/** Lig (dereceli maç + lig tablosu) gizli — başkan, 11 Ara 2026. */
+const LIG_GORUNUR = false;
+
 const SORU_SECENEK = [5, 10, 15, 20];
 const SURE_SECENEK = [20, 30, 45, 60];
 const KANUN_AD = new Map(DUELLO_KANUNLAR.map((k) => [k.id, k.ad] as const));
@@ -250,11 +253,12 @@ export default function ErMeydaniLobiScreen() {
         <MaterialCommunityIcons name="flash" size={24} color={Palette.beyaz} />
         <View style={styles.btnMetin}>
           <AppText variant="govde" color="beyaz" bold>Hızlı Eşleş</AppText>
-          <AppText variant="etiket" color="beyaz">Hemen bir rakiple 10 soru (dereceye saymaz)</AppText>
+          <AppText variant="etiket" color="beyaz">Hemen bir rakiple 10 soru</AppText>
         </View>
       </Pressable>
 
-      {/* Dereceli maç (lig) — seviyeye yakın rakip, puan kazan/kaybet */}
+      {/* Dereceli maç (lig) — GİZLİ (başkan, 11 Ara 2026: lig tutmadı). Açmak için LIG_GORUNUR = true. */}
+      {LIG_GORUNUR ? (
       <Pressable
         disabled={!playAktif || eslesiyor}
         onPress={() => router.push('/dereceli-kuyruk')}
@@ -272,6 +276,7 @@ export default function ErMeydaniLobiScreen() {
         </View>
         {eslesiyor ? <ActivityIndicator color={(gece ? Palette.altinParlak : Palette.altinKoyu)} /> : null}
       </Pressable>
+      ) : null}
 
       {/* Oda kur (ayarlı) */}
       {odaKurAcik ? (
@@ -376,6 +381,7 @@ export default function ErMeydaniLobiScreen() {
         </View>
       </Pressable>
 
+      {LIG_GORUNUR ? (
       <Pressable
         onPress={() => router.push('/er-meydani-lig')}
         style={({ pressed }) => [styles.ikincilBtn, pressed && styles.basili]}>
@@ -385,6 +391,7 @@ export default function ErMeydaniLobiScreen() {
           <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>Dereceli sıralama · her ay sıfırlanır</AppText>
         </View>
       </Pressable>
+      ) : null}
 
       <Pressable
         onPress={() => router.push('/er-meydani-gecmis')}

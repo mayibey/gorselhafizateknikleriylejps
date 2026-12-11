@@ -406,7 +406,6 @@ function RootNavigator() {
         <Stack.Screen name="zor-detay" />
         <Stack.Screen name="akis" />
         <Stack.Screen name="sinav" />
-        <Stack.Screen name="sesli-nobet" />
         <Stack.Screen name="patika" />
         <Stack.Screen name="geri-bildirim" />
         <Stack.Screen name="egitim-plani" />

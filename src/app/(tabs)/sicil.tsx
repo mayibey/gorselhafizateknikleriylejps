@@ -4,7 +4,6 @@ import { type ReactNode, useCallback, useEffect, useRef, useState } from 'react'
 import { ActivityIndicator, Alert, Animated, Easing, Image, Modal, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { SicilBelgesi } from '@/components/sicil/takdir-belgesi';
-import { GeriBeslemeEmri } from '@/components/sicil/geri-besleme-emri';
 import { LinearGradient } from 'expo-linear-gradient';
 
 import { AppText } from '@/components/ui/app-text';
@@ -405,15 +404,11 @@ export default function SicilScreen() {
           {karargahTasindi ? (
             <EvsafKategori
               ikon="medal-outline"
-              baslik="Ödül-Ceza Sicili"
+              baslik="Ödüllerim"
               altYazi={(() => {
-                // Sicil notu (10 Ağu): tek bakışta durum — dikkat çeksin, defteri açtırsın.
+                // Ceza kaldırıldı (başkan, 11 Ara 2026): yalnız ödül sayısı.
                 const o = sicil?.kayitlar.filter((k) => k.tip === 'odul').length ?? 0;
-                const c = sicil?.kayitlar.filter((k) => k.tip === 'ceza').length ?? 0;
-                if (o === 0 && c === 0) return 'Tertemiz — ilk takdirini kazan';
-                const not =
-                  c === 0 ? 'Pekiyi' : o > c ? 'İyi' : o === c ? 'Orta' : 'Gelişmeye açık';
-                return `Sicil notun: ${not} · ${o} ödül · ${c} ceza`;
+                return o === 0 ? 'İlk takdirini kazan' : `${o} ödül`;
               })()}>
               <SicilBolum
                 sicil={sicil}
@@ -424,7 +419,7 @@ export default function SicilScreen() {
           ) : (
           <View style={styles.istatistikKart}>
             <AppText variant="etiket" color="solukMetin" bold>
-              ÖDÜL-CEZA SİCİLİ
+              ÖDÜLLERİM
             </AppText>
             <SicilBolum
               sicil={sicil}
@@ -1291,7 +1286,9 @@ function SicilBolum({
       </AppText>
     );
   }
-  const { kayitlar, durum } = sicil;
+  // Ceza kaldırıldı (başkan, 11 Ara 2026): eski ceza kayıtları da gösterilmez.
+  const kayitlar = sicil.kayitlar.filter((k) => k.tip === 'odul');
+  const { durum } = sicil;
   // Emri yerine getirmek için KALAN SÜRE (gün) + süre dolunca gelecek ceza kademesi.
   const kalanGun = durum.sonTarih
     ? Math.max(
@@ -1383,9 +1380,6 @@ function SicilBolum({
 
   return (
     <>
-      {sadeEvsaf ? null : (
-        <GeriBeslemeEmri durum={durum} zayifSayisi={zayifSayisi} onBasla={onGeriBes} />
-      )}
 
       {/* SİCİL NOTU + YOL GÖSTERME (sade mod) — defter pasif kalmasın, koçluk yapsın. */}
       {sadeEvsaf ? (
@@ -1418,7 +1412,7 @@ function SicilBolum({
 
       {kayitlar.length === 0 ? (
         <AppText variant="kucuk" color="kartMetinIkincil">
-          Sicilin tertemiz. Kartları öğrendikçe takdir, ihmal edince ceza burada işlenir.
+          Henüz ödülün yok. Bir kanunun testlerini tam puanla geçince takdir burada görünür.
         </AppText>
       ) : sadeEvsaf ? (
         <>

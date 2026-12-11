@@ -40,7 +40,8 @@ export async function degerlendirSicil(): Promise<SicilSonuc> {
   const zayifSayisi = calisilabilirZayifMevzi(zayifKartlar(perf, allCards)).length;
   const { durum: yeniDurum, ceza } = degerlendirGeriBes(zayifSayisi, durum, bugun);
   await setGeriBesDurum(yeniDurum);
-  if (ceza) yeniKayitlar.push(ceza);
+  // CEZA KALDIRILDI (başkan, 11 Ara 2026): ceza kaydı artık yazılmaz; ödül sürer.
+  void ceza;
 
   // ÖDÜL — kanunun TÜM testleri %100 geçilince → Takdir (test bazlı; başkan kararı: her testi
   // %100 yapan kanunu bitirmiş sayılır). Bir test-kaydı "aced" = dogru===toplam VE toplam o testin
