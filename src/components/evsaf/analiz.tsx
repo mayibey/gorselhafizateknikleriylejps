@@ -257,7 +257,7 @@ export function DenemeGecmisi() {
       }>
       {son.length === 0 ? (
         <AppText variant="kucuk" color="kartMetinIkincil">
-          Kanun kartlarındaki "Talim Yap" ile ilk denemeni çöz — sonuçların burada birikir.
+          Kanun kartlarındaki "Test Çöz" ile ilk denemeni çöz — sonuçların burada birikir.
         </AppText>
       ) : (
         son.map((s) => {
