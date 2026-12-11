@@ -4,6 +4,9 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 11 Ara (4) — Deneme/Oyun Merkezi başlıkları kutunun üstünde + plaka "BUGÜNÜN HEDEFİ" (6a252cb, sade-adlar bayrağında)
+> - OTA GİTTİ: 1.0.47 15b25a79 + 1.0.46 eee69256. Cihazda görülmedi. Açık: sağdaki kırmızı "ZAYIF MEVZİLER" etiketi resim (mock-zayif-etiket.webp), yazı koddan değişmiyor.
+>
 > ### ▶ 11 Ara (3) — Bütün 11 Ara arayüz değişiklikleri 'sade-adlar' kişisel bayrağının arkasında (ae9f4ab)
 > - Ana sayfa "Buradan Başla" + "Bugünün Hedefi" (03b089d), askerî adlar, Testler · 2/12, lig gizleme, ceza kaldırma: hepsi YALNIZ bayrak açıkken. Kapalıyken (herkes) eski metin/lig/ceza aynen. Sesli nöbet silme bayraksız (zaten hiçbir yerden açılmıyordu).
 > - Bayrak yalnız başkan hesabında açık (uygulama_ayar.ozellik_kisi; scratchpad/kisi-bayrak-rest.mjs — yönetim anahtarı 401 verdi, servis anahtarıyla PostgREST). bayrak-denetle KASITLI_KAPALI'ya yazıldı.
