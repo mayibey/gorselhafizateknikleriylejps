@@ -4,6 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 11 Ara (6) — Giriş kutuları + "Ders & Test" sekmesi (2302c73, bayrak giris-kutular yalnız başkanda). Ana sayfada Altın Özet/Eksik Taraması satırları + Deneme/Oyun büyük kutuları yerine 6 eşit kutu; paslanma satırı ve bugünün hedefi kartı aynen. OTA 1.0.47 ceb2b1bd + 1.0.46 77043f43. Cihazda görülmedi.
+>
 > ### ▶ 11 Ara (5) — Kutu açıklamaları başlığın altında (üstte), HEDEFİ 17 punto (81074d8, sade-adlar). OTA 1.0.47 3ff954f7 + 1.0.46 7b092093. Bekleyen karar: Mevzuat sekmesinin yeni adı; giriş sayfası kutu düzeni fikri.
 >
 > ### ▶ 11 Ara (4) — Deneme/Oyun Merkezi başlıkları kutunun üstünde + plaka "BUGÜNÜN HEDEFİ" (6a252cb, sade-adlar bayrağında)
