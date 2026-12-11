@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 11 Ara (3) — Bütün 11 Ara arayüz değişiklikleri 'sade-adlar' kişisel bayrağının arkasında (ae9f4ab)
+> - Ana sayfa "Buradan Başla" + "Bugünün Hedefi" (03b089d), askerî adlar, Testler · 2/12, lig gizleme, ceza kaldırma: hepsi YALNIZ bayrak açıkken. Kapalıyken (herkes) eski metin/lig/ceza aynen. Sesli nöbet silme bayraksız (zaten hiçbir yerden açılmıyordu).
+> - Bayrak yalnız başkan hesabında açık (uygulama_ayar.ozellik_kisi; scratchpad/kisi-bayrak-rest.mjs — yönetim anahtarı 401 verdi, servis anahtarıyla PostgREST). bayrak-denetle KASITLI_KAPALI'ya yazıldı.
+> - OTA GİTTİ 11 Ara: 1.0.47 887da971 + 1.0.46 28942d52. Cihazda henüz görülmedi. "yay" gelince: ozellik_herkes dizisine "sade-adlar" eklenir (OTA gerekmez).
+>
 > ### ▶ 11 Ara (2) — Askerî adlar sadeleşti + sesli nöbet silindi + lig gizlendi + ceza kalktı
 > - 1bbcd5c: Karargâh→Ana Sayfa, Evsaf→Profil, Tatbikat→Denemeler, Talim→Konu Testleri, zayıf mevzi→Zorlandığın Kartlar, Harekât Merkezi→Eksik Taraması, Geri Besleme→Tekrar Çalışması, Künye→Hesap Bilgilerim, Keşfe/Taarruza başla→Çalışmaya başla. Er Meydanı, İçtima, komutan, Rütbe Merdiveni KALDI (başkan).
 > - Sesli nöbet ekranı (hiçbir yerden açılmıyordu) ve kodu silindi. Lig: lobide Dereceli Maç + Lig Tablosu gizli (er-meydani-lobi.tsx LIG_GORUNUR=false), kod duruyor. Ceza: yeni ceza kaydı yazılmaz, eski cezalar gösterilmez, ceza emri kartı kalktı; bölüm adı "Ödüllerim".
