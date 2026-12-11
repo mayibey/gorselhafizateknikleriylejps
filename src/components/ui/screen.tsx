@@ -56,6 +56,10 @@ export function Screen({
   // YENİ ZEMİN (bayraklı, 16 Ağu — yalnız başkan + Kemalettin): Oyun Merkezi'ndeki
   // uzun dağ görseli BÜTÜN koyu ekranların zemini olur. Bayrak kapalıysa eski görsel.
   const yeniZemin = useKisiselOzellik('gece-er-meydani');
+  // 12 Ara (başkan: "menülerin üstünde şerit şeklinde koyuluk"): resim yüzdeyle boyutlanınca
+  // iOS'ta üst güvenli alan payı kadar kısa kalıyor, altta düz şerit bırakıyordu.
+  // Bayrak açıkken resim dört kenara yaslanır, ekranın dibine kadar iner.
+  const tamZemin = useKisiselOzellik('giris-kutular');
   const body = <View style={styles.body}>{children}</View>;
 
   // Aktif sekmeye tekrar dokununca içeriği EN ÜSTE kaydır (React Navigation davranışı).
@@ -92,7 +96,7 @@ export function Screen({
             source={yeniZemin
               ? require('../../../assets/images/oyun-yukleme.webp')
               : require('../../../assets/images/karargah-arka-turkuaz.webp')}
-            style={styles.arkaGorsel}
+            style={tamZemin ? styles.arkaGorselTam : styles.arkaGorsel}
             resizeMode="cover"
           />
           {/* KARARTMA PERDESİ (başkan eleştirisi, 11 Ağu): dağ kırpılınca tepe fazla
@@ -186,6 +190,13 @@ const styles = StyleSheet.create({
     // 27 Eyl 2026: iPad/geniş ekranda (web) görsel doğal boyutunda kalıp sağ/altta boşluk bırakıyordu → tam kapla.
     width: '100%',
     height: '100%',
+  },
+  arkaGorselTam: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
   },
   tepePerde: {
     position: 'absolute',

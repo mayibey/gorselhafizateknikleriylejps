@@ -600,7 +600,7 @@ export default function KarargahScreen() {
       {aramaMevzuatta ? (
         /* Doğal yerleşim (başkan, 10 Ağu gece): panel/kutu YOK — içerik doğrudan gece
            göğünde; bölümleri ince altın ayraçlar ve nefes boşlukları ayırır. */
-        <View style={[styles.gokAkis, kutular && styles.gokAkisDolu]}>
+        <View style={styles.gokAkis}>
             {/* ═══ ÜST BLOK — sol: sınav takvimi · sağ: dev geri sayım (11 Ağu "%100 aynısı"
                 ekran görüntüsü). Arkada SVG ufuk silüeti — fotoğraf yok, OTA-güvenli. */}
             {/* SVG dağ silüeti kaldırıldı (11 Ağu): arka planda artık GERÇEK dağ görseli var
@@ -2332,9 +2332,6 @@ const styles = StyleSheet.create({
   },
   // 12 Ara (başkan: "alta sığmamış boşluk kalmış"): kutular ekranın kalanını doldursun —
   // sayfa uzar, ızgara büyür, satırlar eşit esner. Büyük ekranda kutu 170'te durur.
-  gokAkisDolu: {
-    flexGrow: 1,
-  },
   kutuIzgaraDolu: {
     flexGrow: 1,
     alignContent: 'stretch',
