@@ -672,19 +672,10 @@ export default function KarargahScreen() {
                     hicCalisilan ? (
                       <>
                         <AppText variant="baslik" bold color="beyaz" style={styles.emirManset}>
-                          {'KEŞİF VE '}
-                          <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
-                            GÖZETLEME
-                          </AppText>
+                          BURADAN
                         </AppText>
-                        <AppText
-                          variant="baslik"
-                          bold
-                          color="beyaz"
-                          numberOfLines={1}
-                          adjustsFontSizeToFit
-                          style={styles.emirManset}>
-                          GÖREVİ
+                        <AppText variant="baslik" bold color="altinParlak" style={styles.emirManset}>
+                          BAŞLA
                         </AppText>
                       </>
                     ) : (
@@ -948,7 +939,7 @@ export default function KarargahScreen() {
                 çalışmamış birine "Tüm görevleri yaptın" demek yanlış — nereden başlayacağını
                 söylemek gerekiyor. (Başkan tespiti, 7 Ağu 2026.) */}
             <AppText variant="etiket" color={aramaMevzuatta ? 'altinMetin' : 'altin'} bold>
-              {aramaMevzuatta ? 'BUGÜNÜN EMRİ 🎖️' : hicCalisilan ? 'BURADAN BAŞLA 🎖️' : 'GÜNÜ TAMAMLADIN 🎖️'}
+              {aramaMevzuatta ? 'BUGÜNÜN HEDEFİ 🎖️' : hicCalisilan ? 'BURADAN BAŞLA 🎖️' : 'GÜNÜ TAMAMLADIN 🎖️'}
             </AppText>
             <AppText variant="baslik" color={aramaMevzuatta ? 'lacivert' : 'beyaz'} bold>
               {hicCalisilan ? 'İlk konunu seç' : 'Tüm görevleri yaptın'}
@@ -978,7 +969,7 @@ export default function KarargahScreen() {
                   alarm dili yerine altın "güçlendir" dili. Zemin KREM (başkan, 10 Ağu:
                   "koyu içimizi karartıyor — Codex'te onaylanan renk dili"). */}
               <AppText variant="etiket" color={aramaMevzuatta ? 'altinMetin' : 'altin'} bold>
-                {aramaMevzuatta ? 'BUGÜNÜN EMRİ 🎖️' : 'ZORLANDIĞIN KARTLAR'}
+                {aramaMevzuatta ? 'BUGÜNÜN HEDEFİ 🎖️' : 'ZORLANDIĞIN KARTLAR'}
               </AppText>
               <AppText variant="baslik" color={aramaMevzuatta ? 'lacivert' : 'beyaz'} bold>
                 {aramaMevzuatta ? `Zorlandığın ${bekleyen} kartı güçlendir` : 'Kart Çalışması'}
