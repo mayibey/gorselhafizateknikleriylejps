@@ -553,7 +553,7 @@ function MevzuatIcerik() {
  * ekranda eski skor değil "devam ediyor" görünmeli). Müşterek satırı ve branş kitabı
  * AYNI fonksiyonu kullanır → iki yerde ayrı kural olmaz.
  */
-/** Kanunun testlerinden kaçı en az bir kez bitirilmiş (başkan, 11 Ara 2026: "Test Çöz · 2/12"). */
+/** Kanunun testlerinden kaçı en az bir kez bitirilmiş (başkan, 11 Ara 2026: "Testler · 2/12"). */
 function cozulenTestSayisi(sonuclar: Map<number, SinavSonuc> | undefined, adet: number): number {
   let n = 0;
   for (let i = 0; i < adet; i++) if ((sonuclar?.get(i)?.toplam ?? 0) > 0) n++;
@@ -1121,14 +1121,14 @@ function KanunSatir({
               }}
               style={({ pressed }) => [st.talimBtn, talimAc && st.talimBtnGece, pressed && st.pressed]}
               accessibilityRole="button"
-              accessibilityLabel="Test çöz">
+              accessibilityLabel="Testler">
               <MaterialCommunityIcons
                 name="target"
                 size={16}
                 color={talimAc ? Palette.altinParlak : Palette.altinKoyu}
               />
               <AppText variant="kucuk" bold color={talimAc ? 'altinParlak' : 'altinMetin'}>
-                Test Çöz · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
+                Testler · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
               </AppText>
             </Pressable>
           ) : null}
@@ -1234,7 +1234,7 @@ function BransKitapListe({
           bold={gece}
           color={gece ? 'beyaz' : 'solukMetin'}
           style={[st.aciklama, gece && st.geceAciklama]}>
-          Branşına özel konular. "Çalış" özet kitabı açar, "Test Çöz" o konunun testlerini.
+          Branşına özel konular. "Çalış" özet kitabı açar, "Testler" o konunun testlerini.
         </AppText>
       </View>
       {kitaplar.map((k) => (
@@ -1319,14 +1319,14 @@ function BransKitapKart({
             onPress={() => (kilitli ? paywall() : setTestlerAcik((a) => !a))}
             style={({ pressed }) => [st.talimBtn, gece && st.talimBtnGece, pressed && st.pressed]}
             accessibilityRole="button"
-            accessibilityLabel="Test çöz">
+            accessibilityLabel="Testler">
             <MaterialCommunityIcons
               name="target"
               size={16}
               color={gece ? Palette.altinParlak : Palette.altinKoyu}
             />
             <AppText variant="kucuk" bold color={gece ? 'altinParlak' : 'altinMetin'}>
-              Test Çöz · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
+              Testler · {cozulenTestSayisi(testSonuclari, testAdedi)}/{testAdedi}
             </AppText>
           </Pressable>
         ) : null}

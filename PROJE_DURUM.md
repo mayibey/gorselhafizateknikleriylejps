@@ -4,8 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### ▶ 11 Ara — Mevzuat: "Talim Yap · 12" → "Test Çöz · 2/12" (başkan isteği)
-> - Kanun ve branş konu kartlarındaki düğme artık çözülen test sayısını da gösteriyor (en az bir kez bitirilen test). Evsaf analiz metni de "Test Çöz" oldu. tsc 0. OTA GİTMEDİ, başkan onayı bekleniyor; cihazda görülmedi.
+> ### ▶ 11 Ara — Mevzuat: "Talim Yap · 12" → "Testler · 2/12" (başkan isteği)
+> - Kanun ve branş konu kartlarındaki düğme artık çözülen test sayısını da gösteriyor (en az bir kez bitirilen test). Evsaf analiz metni de "Testler" oldu. tsc 0. OTA GİTMEDİ, başkan onayı bekleniyor; cihazda görülmedi.
 
 > ### ▶ 7 Ara — YENİ 3571 SORU TEK TEK OKUNDU (commit 5e594be)
 > - Başkan sordu: "hepsini tek tek kontrol ettin mi?" Cevap dürüstçe hayırdı; bunun üzerine 3571 sorunun hepsi okundu (1-13 arası paketler iki kez).
