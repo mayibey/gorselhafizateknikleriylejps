@@ -291,6 +291,8 @@ export default function KarargahScreen() {
   const kutular = useKisiselOzellik('giris-kutular');
   // Tekrar Zamanı yarım kartı: dokununca paslanan kanun listesi açılır (10 Ağu gece yerleşimi).
   const [tekrarAcik, setTekrarAcik] = useState(false);
+  // 12 Ara (başkan: "+24'e basınca bir şey açılmıyor"): bayrakta '+N kanun daha' dokununca hepsi açılır.
+  const [tekrarHepsi, setTekrarHepsi] = useState(false);
   // PASLANAN LİSTE YERİ (başkan, 13 Eyl 2026): liste tıklanan satırın HEMEN ALTINDA açılır,
   // merkez kartları aşağı iner (eskiden kartların altındaydı, kaydırmadan görünmüyordu).
   // ŞAFAK SAHNESİ verileri (bayraklı): kalan gün + başvuru penceresi + haftalık gün halkaları.
@@ -1141,7 +1143,7 @@ export default function KarargahScreen() {
           )}
           {tekrarAcik && unutulan.length > 0 ? (
             <View style={styles.tekrarListe}>
-              {unutulan.slice(0, 5).map((u) => (
+              {unutulan.slice(0, kutular && tekrarHepsi ? unutulan.length : 5).map((u) => (
                 <Pressable
                   key={u.lawId}
                   style={({ pressed }) => [styles.unutSatir, styles.unutSatirGece, pressed && styles.pressed]}
@@ -1156,7 +1158,22 @@ export default function KarargahScreen() {
                   <MaterialCommunityIcons name="chevron-right" size={18} color={Palette.kenarlik} />
                 </Pressable>
               ))}
-              {unutulan.length > 5 ? (
+              {unutulan.length > 5 && kutular ? (
+                <Pressable
+                  onPress={() => { hafifDokun(); setTekrarHepsi((h) => !h); }}
+                  hitSlop={8}
+                  accessibilityRole="button"
+                  style={({ pressed }) => [styles.tekrarDahaSatir, pressed && styles.pressed]}>
+                  <AppText variant="kucuk" bold color="altinAcik2">
+                    {tekrarHepsi ? 'Daha az göster' : `+${unutulan.length - 5} kanun daha — hepsini gör`}
+                  </AppText>
+                  <MaterialCommunityIcons
+                    name={tekrarHepsi ? 'chevron-up' : 'chevron-down'}
+                    size={18}
+                    color={Palette.altinParlak}
+                  />
+                </Pressable>
+              ) : unutulan.length > 5 ? (
                 <AppText variant="kucuk" bold color="altinAcik2">
                   +{unutulan.length - 5} kanun daha
                 </AppText>
@@ -2332,6 +2349,12 @@ const styles = StyleSheet.create({
   },
   // 12 Ara (başkan: "alta sığmamış boşluk kalmış"): kutular ekranın kalanını doldursun —
   // sayfa uzar, ızgara büyür, satırlar eşit esner. Büyük ekranda kutu 170'te durur.
+  tekrarDahaSatir: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingVertical: 6,
+  },
   kutuIzgaraDolu: {
     flexGrow: 1,
     alignContent: 'stretch',
