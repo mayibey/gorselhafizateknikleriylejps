@@ -163,8 +163,8 @@ function Fisek({
   );
 }
 
-const ISIM_SATIR = 52;
-const LISTE_SATIR = 60;
+const ISIM_SATIR = 74;
+const LISTE_SATIR = 68;
 
 /** Bir isim satırı: topun açısına göre kayar, ortadan uzaklaştıkça söner ve küçülür. */
 function IsimSatiri({
@@ -186,15 +186,16 @@ function IsimSatiri({
     const d = i + aci.value / ADIM; // 0 = ortada
     const m = Math.abs(d);
     return {
-      opacity: m > 3.2 ? 0 : Math.max(0.18, 1 - m * 0.32),
-      transform: [{ translateY: orta - ISIM_SATIR / 2 + d * ISIM_SATIR }, { scale: Math.max(0.86, 1 - m * 0.06) }],
+      // Soluk satır yok: önceki/seçili/sonraki tam okunur, daha uzaktakiler görünmez.
+      opacity: m <= 1.05 ? 1 : Math.max(0, 1 - (m - 1.05) * 3),
+      transform: [{ translateY: orta - ISIM_SATIR / 2 + d * ISIM_SATIR }],
     };
   });
   return (
     <Reanimated.View style={[st.isimSatir, { height: ISIM_SATIR }, stil]}>
       <Pressable onPress={() => onSec(i)} style={st.isimBas} accessibilityRole="button" accessibilityLabel={`${i + 1}. ${k.ad}`}>
-        <Yazi boyut={secili ? 14 : 13} agirlik="cokKalin" renk={secili ? '#0B1F3A' : '#3B4660'} numberOfLines={2}>
-          <Yazi boyut={secili ? 14 : 13} agirlik="cokKalin" renk="#B88917">
+        <Yazi boyut={13} agirlik="cokKalin" renk={secili ? '#0B1F3A' : '#1B2A4A'} numberOfLines={3} style={{ lineHeight: 17 }}>
+          <Yazi boyut={13} agirlik="cokKalin" renk="#B88917">
             {i + 1}.{' '}
           </Yazi>
           {k.ad}
@@ -289,6 +290,8 @@ export function KanunCarki({
   const tik = useTikSesi();
   const [taban, setTaban] = useState(secili);
   const sonSecim = useRef(secili);
+  // Dönerken bildirdiğimiz seçimler: ekran bir adım geriden gelirse bunlar 'dış seçim' sayılmaz.
+  const bildirilen = useRef(new Map<number, number>());
   const [listeAcik, setListeAcik] = useState(false);
 
   const gecis = (i: number) => {
@@ -297,6 +300,7 @@ export function KanunCarki({
     setTaban(i);
     if (i !== sonSecim.current) {
       sonSecim.current = i;
+      bildirilen.current.set(i, Date.now());
       onSecim(i);
     }
   };
@@ -327,7 +331,9 @@ export function KanunCarki({
 
   // Dışarıdan seçim değişirse (liste yenilendi) topu oraya çevir.
   useEffect(() => {
-    if (secili !== sonSecim.current) {
+    const t = bildirilen.current.get(secili);
+    const bayat = t !== undefined && Date.now() - t < 4000;
+    if (secili !== sonSecim.current && !bayat) {
       sonSecim.current = secili;
       setTaban(secili);
       aci.value = withSpring(-secili * ADIM, yay);
@@ -588,9 +594,6 @@ export function KanunCarki({
           <MaterialCommunityIcons name="rotate-right" size={20} color="#0B1F3A" />
         </Bas>
       </View>
-      <Yazi boyut={12} agirlik="kalin" renk="#6E6047" style={st.ipucuYazi}>
-        Topu ya da isimleri çevir · topa basılı tut: bütün liste
-      </Yazi>
 
       <Modal visible={listeAcik} transparent animationType="slide" onRequestClose={() => setListeAcik(false)}>
         <Pressable style={st.perde} onPress={() => setListeAcik(false)} accessibilityLabel="Listeyi kapat" />
@@ -625,7 +628,7 @@ export function KanunCarki({
                       {index + 1}
                     </Yazi>
                   </View>
-                  <Yazi boyut={14} agirlik="kalin" renk="#0B1F3A" numberOfLines={2} style={st.listeAd}>
+                  <Yazi boyut={14} agirlik="kalin" renk="#0B1F3A" numberOfLines={3} style={st.listeAd}>
                     {item.ad}
                   </Yazi>
                   <Yazi boyut={13} agirlik="cokKalin" renk={item.yuzde >= 100 ? '#2E7D32' : '#8A5A12'}>
@@ -707,7 +710,6 @@ const st = StyleSheet.create({
     borderRadius: 22,
     backgroundColor: '#0B1F3A',
   },
-  ipucuYazi: { textAlign: 'center' },
   perde: { flex: 1, backgroundColor: 'rgba(11,31,58,0.45)' },
   sayfa: {
     backgroundColor: '#FFFCF5',

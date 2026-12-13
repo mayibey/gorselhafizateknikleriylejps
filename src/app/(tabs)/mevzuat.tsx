@@ -1476,7 +1476,7 @@ function YeniKanunKart({
           </Yazi>
         </View>
       </View>
-      <Yazi boyut={24} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={3} style={yst.kanunAd}>
+      <Yazi boyut={22} agirlik="cokKalin" renk={YR.beyaz} style={yst.kanunAd}>
         {law.ad}
       </Yazi>
       <View style={yst.bilgiBlok}>
