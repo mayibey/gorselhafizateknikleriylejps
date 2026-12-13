@@ -164,7 +164,7 @@ function Fisek({
   );
 }
 
-const ISIM_SATIR = 74;
+const ISIM_SATIR = 66;
 const LISTE_SATIR = 68;
 
 /** Bir isim satırı: topun açısına göre kayar, ortadan uzaklaştıkça söner ve küçülür. */
@@ -279,7 +279,7 @@ export function KanunCarki({
 }) {
   const { width, height: ekranYuk } = useWindowDimensions();
   // Top solda, isim sütunu sağda: top ekranın yarısı kadar.
-  const cap = Math.min(Math.round((width - 40) * 0.5), 240);
+  const cap = Math.min(Math.round((width - 40) * 0.46), 210);
   const olcek = cap / VB;
   const n = kanunlar.length;
   const enAz = -(n - 1) * ADIM; // en son kanun tepede
@@ -691,7 +691,7 @@ const st = StyleSheet.create({
   sutunSolma: { position: 'absolute', left: 0, right: 0, height: 40 },
   isimSatir: { position: 'absolute', left: 0, right: 0, top: 0, justifyContent: 'center' },
   isimBas: { flex: 1, justifyContent: 'center', paddingHorizontal: 10 },
-  kontrol: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, marginTop: 4 },
+  kontrol: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10 },
   kucukDugme: {
     width: 44,
     height: 44,
