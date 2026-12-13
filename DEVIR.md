@@ -8,6 +8,11 @@
 - SIRA: MEBS → Havacılık → Personel → Bakım; sonra Jandarma'da emir maddesi az işlenenler.
 - HAT (6 Ara'nın aynısı): Temp scratchpad'de `soru/` klasörü (C:/Users/Administrator/AppData/Local/Temp/claude/e3aa17838e3b08ce/4efed380-.../scratchpad/soru). PLAN.md + PLAN_BRANS.md. Yazıcı Sonnet (YAZICI_TALIMAT.md) → denetim.mjs → kor_hazirla.mjs → kör çözücü Sonnet → karar.mjs → (güçlendirme) → Opus örneklem → birlestir.mjs (BRANS_DIGER destekli) → emir_kontrol.mjs --sil → `npm run soru:uret` → `npm run emir:kapsam` → TAM OKUMA (7 Ara dersi) → deneme → OTA (başkan onayı).
 - Kaynak: branş mevzuatı resmî metni fabrikada `BRANS_DIGER/_KAYNAK_METIN/*.txt` (+ bot arşivi maddeler.json). Emir madde süzgeci: src/assets/emir-madde-kapsam.ts — yalnız emirdeki maddelerden soru.
+- İLERLEME (13 Ara akşam): MEBS'te yalnız law 103 BİG Rehberi açık (diğer 8 doymuş). Rehber 10 parçaya bölündü (kaynak/103_a..j, PLAN_BRANS.md). g,f,c,d BİTTİ → 93 yeni soru onaylı (kör çözüm farkı 0, ana oturum tek tek okudu). Sırada e (yazılıyor), h, i, b, a, j. Henüz birleştirilmedi/uygulamaya girmedi.
+- YEDEK: D:/Mevzu/JSPS/yedek/brans-soru-13ara (onay/havuz/uretim/cozum/kaynak + PLAN_BRANS). Temp silinirse buradan devam.
+- DÜZELTİLDİ (cb15049): soru-standart.mjs "Rehberi'e göre" eki + vaka kökünde çift ad; 31039-S-011 kara listede. Soru 9052.
+- DİKKAT: elle_onay.json 13 Ara'da üzerine yazıldı; 6 Ara kanunlarında karar.mjs yeniden çalıştırma. Güçlendirme çözüm dosyaları cozum/103_g1,g2,g3 — yeni turda g4 kullan (üzerine yazma).
+- Eski 30 Rehber sorusu (R-BIG-S-*) çoğu "kaç alan/kaç başlık" künye ezberi → birleştirmede tam okumada ele.
 - Kurallar: kanun kanun, toplu paralel ajan yok; üretim Sonnet, Opus yalnız son örneklem; her partiden sonra hiçbir kanunun soru sayısı azalmamalı.
 
 ## ⚡ 7 Ara: YENİ SORULAR TEK TEK OKUNDU (5e594be)
