@@ -1,6 +1,14 @@
-# DEVİR NOTU — Mevzu JSPS (5 Ara 2026)
+# DEVİR NOTU — Mevzu JSPS (13 Ara 2026)
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
+
+## ⚡ 13 Ara: BRANŞ SORU ÇOĞALTMA — DEVAM EDİYOR (başkan: "ilk 5 branşa hazırla, profesyonelce, hata yapmadan")
+- Üye sayısı (13 Ara ölçüm, premium): jandarma 163, mebs 8, havacılık 5, personel 4, bakım 2.
+- BULGU: Jandarma (law 26-67) 6 Ara'da zaten çoğaltıldı (parti 3-17), 2400 soru. Çoğaltılmayan: MEBS (9 mevzuat/267), Havacılık (3/152), Personel (17/797), Bakım (25/1499).
+- SIRA: MEBS → Havacılık → Personel → Bakım; sonra Jandarma'da emir maddesi az işlenenler.
+- HAT (6 Ara'nın aynısı): Temp scratchpad'de `soru/` klasörü (C:/Users/Administrator/AppData/Local/Temp/claude/e3aa17838e3b08ce/4efed380-.../scratchpad/soru). PLAN.md + PLAN_BRANS.md. Yazıcı Sonnet (YAZICI_TALIMAT.md) → denetim.mjs → kor_hazirla.mjs → kör çözücü Sonnet → karar.mjs → (güçlendirme) → Opus örneklem → birlestir.mjs (BRANS_DIGER destekli) → emir_kontrol.mjs --sil → `npm run soru:uret` → `npm run emir:kapsam` → TAM OKUMA (7 Ara dersi) → deneme → OTA (başkan onayı).
+- Kaynak: branş mevzuatı resmî metni fabrikada `BRANS_DIGER/_KAYNAK_METIN/*.txt` (+ bot arşivi maddeler.json). Emir madde süzgeci: src/assets/emir-madde-kapsam.ts — yalnız emirdeki maddelerden soru.
+- Kurallar: kanun kanun, toplu paralel ajan yok; üretim Sonnet, Opus yalnız son örneklem; her partiden sonra hiçbir kanunun soru sayısı azalmamalı.
 
 ## ⚡ 7 Ara: YENİ SORULAR TEK TEK OKUNDU (5e594be)
 - 3571 yeni sorunun hepsi okundu: 184 silindi, 80 düzeltildi; soru 9237 → 9053. Denemeler onarıldı.
