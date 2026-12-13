@@ -238,11 +238,14 @@ export function IlerlemeHalka({
   toplam,
   etiket,
   boyut = 92,
+  ortaMetin,
 }: {
   deger: number;
   toplam: number;
   etiket: string;
   boyut?: number;
+  /** Ortadaki büyük yazı (verilmezse "deger/toplam"). */
+  ortaMetin?: string;
 }) {
   const k = o(boyut);
   const kalinlik = 8;
@@ -273,11 +276,49 @@ export function IlerlemeHalka({
         />
       </Svg>
       <Yazi boyut={19} agirlik="cokKalin" renk={YR.beyaz}>
-        {deger}/{toplam}
+        {ortaMetin ?? `${deger}/${toplam}`}
       </Yazi>
       <Yazi boyut={11} agirlik="kalin" renk="rgba(255,255,255,0.7)">
         {etiket}
       </Yazi>
+    </View>
+  );
+}
+
+/** Küçük ilerleme halkası (liste satırı): altın yay, ortada yüzde; bitince yeşil tik. */
+export function MiniHalka({ yuzde, boyut = 42 }: { yuzde: number; boyut?: number }) {
+  const k = o(boyut);
+  const kalinlik = 4;
+  const r = (k - kalinlik) / 2;
+  const cevre = 2 * Math.PI * r;
+  const oran = Math.min(1, Math.max(0, yuzde / 100));
+  const bitti = yuzde >= 100;
+  return (
+    <View style={{ width: k, height: k, alignItems: 'center', justifyContent: 'center' }}>
+      <Svg width={k} height={k} style={StyleSheet.absoluteFill}>
+        <Circle cx={k / 2} cy={k / 2} r={r} stroke="rgba(14,27,51,0.10)" strokeWidth={kalinlik} fill="none" />
+        {oran > 0 ? (
+          <Circle
+            cx={k / 2}
+            cy={k / 2}
+            r={r}
+            stroke={bitti ? YR.zumrut : YR.altinButonAlt}
+            strokeWidth={kalinlik}
+            strokeLinecap="round"
+            fill="none"
+            strokeDasharray={`${cevre} ${cevre}`}
+            strokeDashoffset={cevre * (1 - oran)}
+            transform={`rotate(-90 ${k / 2} ${k / 2})`}
+          />
+        ) : null}
+      </Svg>
+      {bitti ? (
+        <MaterialCommunityIcons name="check-bold" size={o(18)} color={YR.zumrut} />
+      ) : (
+        <Yazi boyut={11} agirlik="cokKalin" renk={YR.metin}>
+          %{Math.round(yuzde)}
+        </Yazi>
+      )}
     </View>
   );
 }
