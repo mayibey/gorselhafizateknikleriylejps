@@ -368,7 +368,7 @@ function MevzuatIcerik() {
                 const bolum = (baslik: string, liste: LawWithCount[]) =>
                   liste.length === 0 ? null : (
                     <View key={baslik} style={yst.bolum}>
-                      <Yazi boyut={13} agirlik="cokKalin" renk={YR.metinSoluk} style={yst.bolumBaslik}>
+                      <Yazi boyut={16} agirlik="cokKalin" renk="#14264D" style={yst.bolumBaslik}>
                         {baslik.toLocaleUpperCase('tr')} · {liste.length}
                       </Yazi>
                       {liste.map((law) => (
@@ -1503,7 +1503,8 @@ function OzetDugme({
 }
 
 /** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
-const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, YR.kehribar, YR.kirmizi] as const;
+// Kehribar burada koyu tonda (#B8781A): açık #E2A63A üstünde beyaz yazı okunmuyordu (13 Ara web ölçümü).
+const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, '#B8781A', YR.kirmizi] as const;
 
 /**
  * YENİ AÇIK TEMA — kanun kartı (13 Ara 2026, ikinci düzen). Renkli degrade, durumu yazıyla
@@ -1564,30 +1565,25 @@ function YeniKanunKart({
   return (
     <View style={yst.kanunKart}>
       <LinearGradient colors={[renk, koyulas(renk, 0.32)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-      {/* Süs daireleri ayrı, kesilmiş katmanda: kartın kendisi taşmasın (web'de odaklanınca kayıyordu). */}
-      <View style={yst.susKatman} pointerEvents="none">
-        <View style={yst.susBuyuk} />
-        <View style={yst.susKucuk} />
-      </View>
       <View style={yst.kanunUst}>
         <View style={yst.beyazEtiket}>
-          <Yazi boyut={12} agirlik="kalin" renk={YR.beyaz}>
+          <Yazi boyut={11} agirlik="kalin" renk={YR.beyaz}>
             {no ? `${no} sayılı kanun` : 'Mevzuat'}
           </Yazi>
         </View>
         <View style={[yst.beyazEtiket, tekrarZamani && yst.altinEtiket]}>
-          <Yazi boyut={12} agirlik="cokKalin" renk={tekrarZamani ? '#3A2A05' : YR.beyaz}>
+          <Yazi boyut={11} agirlik="kalin" renk={tekrarZamani ? '#3A2A05' : YR.beyaz}>
             {durum}
           </Yazi>
         </View>
       </View>
-      <Yazi boyut={19} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={2}>
+      <Yazi boyut={21} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={2} style={yst.kanunAd}>
         {ad}
       </Yazi>
-      <View>
+      <View style={yst.bilgiBlok}>
         {satirlar.map(([etiket, deger]) => (
           <View key={etiket} style={yst.bilgiSatir}>
-            <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.78)">
+            <Yazi boyut={13} agirlik="kalin" renk={YR.beyaz}>
               {etiket}
             </Yazi>
             <Yazi boyut={13} agirlik="cokKalin" renk={YR.beyaz} style={yst.bilgiDeger}>
@@ -1634,10 +1630,10 @@ function YeniKanunKart({
                 <Yazi boyut={14} agirlik="kalin" renk={YR.beyaz} style={yst.esnek}>
                   Test {indeks + 1}
                 </Yazi>
-                <Yazi boyut={12} agirlik="yari" renk="rgba(255,255,255,0.75)">
+                <Yazi boyut={12} agirlik="kalin" renk={YR.beyaz}>
                   {testSoruSayisi(law.id, indeks, m.brans)} soru
                 </Yazi>
-                <Yazi boyut={12} agirlik="cokKalin" renk={d.renk === 'yesil' ? '#BFF5DD' : d.renk === 'amber' ? YR.altinEtiket : YR.beyaz}>
+                <Yazi boyut={12} agirlik="cokKalin" renk={YR.beyaz}>
                   {d.metin}
                 </Yazi>
               </Bas>
@@ -2400,45 +2396,20 @@ const yst = StyleSheet.create({
   bosKutu: { alignItems: 'center', gap: 10 },
   ozet: { gap: 12, padding: 18 },
   ozetUst: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  bolum: { gap: 12 },
-  bolumBaslik: { letterSpacing: 0.6, marginTop: 4 },
-  kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 16, gap: 10 },
-  susKatman: { ...StyleSheet.absoluteFillObject, overflow: 'hidden', borderRadius: 22 },
-  susBuyuk: {
-    position: 'absolute',
-    width: 170,
-    height: 170,
-    borderRadius: 85,
-    top: -60,
-    right: -50,
-    backgroundColor: 'rgba(255,255,255,0.08)',
-  },
-  susKucuk: {
-    position: 'absolute',
-    width: 80,
-    height: 80,
-    borderRadius: 40,
-    top: 40,
-    right: 30,
-    backgroundColor: 'rgba(255,255,255,0.06)',
-  },
+  bolum: { gap: 16, marginTop: 10 },
+  bolumBaslik: { letterSpacing: 0.4 },
+  kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 18, gap: 12 },
+  kanunAd: { lineHeight: 27, marginBottom: 4 },
+  bilgiBlok: { gap: 3 },
   kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   beyazEtiket: {
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    paddingHorizontal: 8,
+    paddingVertical: 3,
     borderRadius: 999,
     backgroundColor: 'rgba(255,255,255,0.18)',
   },
   altinEtiket: { backgroundColor: '#F6D98A' },
-  bilgiSatir: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    gap: 12,
-    paddingVertical: 7,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    borderTopColor: 'rgba(255,255,255,0.28)',
-  },
+  bilgiSatir: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12 },
   bilgiDeger: { flexShrink: 1, textAlign: 'right' },
   kanunDugmeler: { flexDirection: 'row', gap: 10, marginTop: 2 },
   kanunDugme: { flex: 1, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
@@ -2451,6 +2422,6 @@ const yst = StyleSheet.create({
     gap: 8,
     paddingVertical: 10,
     borderTopWidth: StyleSheet.hairlineWidth,
-    borderTopColor: 'rgba(255,255,255,0.28)',
+    borderTopColor: 'rgba(255,255,255,0.35)',
   },
 });
