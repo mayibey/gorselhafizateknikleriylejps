@@ -4,6 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 13 Ara (18) — Konu Anlatımı & Test kompakt kart: ad 3 satır sabit, bilgiler yan yana kutular, top küçüldü; telefonda düğmeler alt çubuğun arkasında kalıyordu ("ergonomik yap"). Web 551x749: her şey tek ekranda. OTA yalnız başkan. Cihazda görülmedi.
+>
 > ### ▶ 13 Ara (17) — "Ders & Test" adı "Konu Anlatımı & Test" oldu (Ana Sayfa karesi + ekran başlığı; alt sekme "Konu & Test"). Yalnız giris-kutular / yeni-acik-tema bayraklı (ikisi de yalnız 98be2c62). OTA yalnız başkan. Cihazda görülmedi.
 >
 > ### ▶ 13 Ara (16) — Ders & Test: aramada kanun numarası + kart rengi sabit (kaliciNo, süzülmemiş listedeki yer). Web: "Jandarma" aramasında 2/17/22/23 korunuyor. OTA yalnız başkan. Cihazda görülmedi.
