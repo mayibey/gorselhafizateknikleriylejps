@@ -15,8 +15,6 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { oyunKapsami } from '@/lib/oyun-kapsam';
-import { useNewUI } from '@/lib/yeni-ui';
-import { YeniOyunlar } from '@/components/yeni-ui/oyunlar';
 
 /**
  * OYUN MERKEZİ — sekmenin kendisi.
@@ -30,40 +28,7 @@ import { YeniOyunlar } from '@/components/yeni-ui/oyunlar';
  * derin bağlantı (mevzujsps.com/oda/KOD) buraya düşüyor. Oda koduyla gelen kullanıcı oyun
  * menüsünde takılmasın diye doğrudan lobiye aktarılıyor.
  */
-/**
- * YENİ AÇIK TEMA (13 Ara 2026; yalnız geliştiricide — lib/yeni-ui): oyun menüsü uygulamanın
- * kendi ekranında (YeniOyunlar) çizilir; oyun sayfası (WebView) ARKADA hazır bekler, bir oyun
- * seçilince menü kalkar ve sayfaya `oyunAc(id)` gönderilir. Oyundan menüye dönülünce yeni
- * menü yeniden görünür. Bayrak kapalıyken sekme BİREBİR eski hâli.
- */
-export default function OyunlarSekmesi() {
-  const yeniUI = useNewUI();
-  const params = useLocalSearchParams<{ katilKod?: string; oyunKod?: string }>();
-  const [secim, setSecim] = useState<{ id: string; n: number } | null>(null);
-  // Derin bağlantıyla gelen oyun daveti: sayfa kendisi açar → yeni menü örtmesin.
-  const linkle = !!params.oyunKod;
-  if (!yeniUI) return <OyunMerkeziScreen />;
-  return (
-    <View style={styles.kap}>
-      <OyunMerkeziScreen acOyun={secim} onMenu={() => setSecim(null)} />
-      {!secim && !linkle ? (
-        <View style={StyleSheet.absoluteFill}>
-          <YeniOyunlar onSec={(id) => setSecim({ id, n: Date.now() })} />
-        </View>
-      ) : null}
-    </View>
-  );
-}
-
-function OyunMerkeziScreen({
-  acOyun,
-  onMenu,
-}: {
-  /** Yeni temada seçilen oyun (n: aynı oyunu tekrar açmak için sayaç). */
-  acOyun?: { id: string; n: number } | null;
-  /** Yeni temada oyundan menüye dönülünce. */
-  onMenu?: () => void;
-} = {}) {
+export default function OyunMerkeziScreen() {
   // Oyun merkezine girildi → indirim hatırlatma tetiği (V2).
   useEffect(() => {
     indirimEylemIsaretle();
@@ -125,18 +90,6 @@ function OyunMerkeziScreen({
       );
     }
   }, [hazir, params.oyunKod]);
-
-  // YENİ TEMA: seçilen oyunu sayfa hazır olunca aç. Oyun açıldıktan sonra sayfa menüye
-  // dönerse (geri oku / sekmeye tekrar basma) yeni menüye haber ver.
-  const oyundaMi = useRef(false);
-  const onMenuRef = useRef(onMenu);
-  onMenuRef.current = onMenu;
-  useEffect(() => {
-    if (!hazir || !acOyun) return;
-    web.current?.injectJavaScript(
-      `(function(){try{if(typeof oyunAc==='function')oyunAc(${JSON.stringify(acOyun.id)});}catch(e){}})(); true;`,
-    );
-  }, [hazir, acOyun]);
 
   // Kayıt sayfa yüklenmeden ÖNCE hazır olmalı (oyun açılışta okuyor) → önce yükle, sonra bas.
   useEffect(() => {
@@ -214,14 +167,7 @@ function OyunMerkeziScreen({
           soru?: string;
         };
         if (m.tip === 'hazir') setHazir(true);
-        else if (m.tip === 'nerede') {
-          menudeMi.current = !m.ad;
-          if (m.ad) oyundaMi.current = true;
-          else if (oyundaMi.current) {
-            oyundaMi.current = false;
-            onMenuRef.current?.();
-          }
-        }
+        else if (m.tip === 'nerede') menudeMi.current = !m.ad;
         else if (m.tip === 'ekran' && m.ad === 'ermeydani') router.push('/er-meydani-lobi');
         else if (m.tip === 'ekran' && m.ad === 'paywall') router.push('/paywall');
         else if (m.tip === 'geribildirim') {

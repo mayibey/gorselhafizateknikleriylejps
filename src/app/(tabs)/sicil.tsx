@@ -60,8 +60,6 @@ import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { RUTBELER } from '@/lib/rutbe-store';
 import { getBranches } from '@/db/database';
-import { useNewUI } from '@/lib/yeni-ui';
-import { YeniProfil } from '@/components/yeni-ui/profil';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { SinavSonucSatiri } from '@/components/profil/sinav-sonuc-satiri';
 
@@ -137,7 +135,6 @@ export default function SicilScreen() {
   // ÖNİZLEME (19 Ağu): free (standart) hesapta Evsaf'ta premium yönlendirmesi YOKTU (başkan).
   // Künyenin altına "Tam Erişim'e Geç" çağrısı — yalnız premium OLMAYANDA + önizlemede.
   const onIzleme = useKisiselOzellik('on-izleme');
-  const yeniUI = useNewUI();
   // Zayıf Mevziler sekmesi: Denemeler (kart/sınav) · Oyunlar (Er Meydanı yanlışları).
   const [zayifSekme, setZayifSekme] = useState<'denemeler' | 'oyunlar'>('denemeler');
   // Zayıf Mevziler ana kartı: özet + ilk 3 hep açık; tam detay (sekmeler) ok ile açılır.
@@ -181,9 +178,6 @@ export default function SicilScreen() {
 
   // GECE KARARI E1 (bayraklı): teknik satırlar başı işgal etmesin — Ayarlar sağ üst
   // dişliye, Hata Bildir + Destek en alttaki "YARDIM" grubuna. Bayraksızda hepsi eski yerinde.
-  // YENİ AÇIK TEMA (13 Ara 2026): yalnız geliştiricide; kapalıyken ekran birebir eski.
-  if (yeniUI) return <YeniProfil />;
-
   const yardimSatirlari = (
     <>
       {/* Genel hata/öneri bildirimi (kart-bağımsız) — karttaki bildirimle aynı yere (Supabase

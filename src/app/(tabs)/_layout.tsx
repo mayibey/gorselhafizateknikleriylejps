@@ -16,7 +16,6 @@ import Animated, {
 
 import { FontFamily, Palette } from '@/constants/theme';
 import { useKisiselOzellik } from '@/lib/ozellik';
-import { useNewUI } from '@/lib/yeni-ui';
 
 /** Kompakt sekme çubuğu yüksekliği; tablette büyüyen simge+yazı sığsın diye biraz daha yüksek. */
 const KOMPAKT_H = EKRAN_OLCEK > 1 ? o(52) : 44;
@@ -151,8 +150,6 @@ export default function TabsLayout() {
   // iPhone'da ev çizgisi güvenli alanı çubuğu şişiriyordu; ikon-yazı arası da genişti.
   const kompakt = useKisiselOzellik('gece-er-meydani');
   const kenar = useSafeAreaInsets();
-  // YENİ AÇIK TEMA (13 Ara 2026; yalnız geliştiricide): yüzen cam alt bar, köşe 22.
-  const yeniUI = useNewUI();
   const [sisSinyal, setSisSinyal] = useState(0);
   const bekleyenGecis = useRef<(() => void) | null>(null);
   const sisOrtada = useCallback(() => {
@@ -163,7 +160,7 @@ export default function TabsLayout() {
     <View style={sisSt2.kap}>
     <Tabs
       screenListeners={({ navigation }) =>
-        talimMevzuata && !yeniUI
+        talimMevzuata
           ? {
               tabPress: (e: { target?: string; preventDefault: () => void }) => {
                 const hedefKey = e.target;
@@ -184,30 +181,9 @@ export default function TabsLayout() {
         headerShown: false,
         // 11 Ağu "%100 aynısı" (bayraklı): sekme çubuğu da gece — koyu petrol zemin,
         // aktif ALTIN, pasif kırık beyaz. Bayraksızda krem krom aynen.
-        tabBarActiveTintColor: yeniUI ? '#1D3566' : talimMevzuata ? Palette.altinParlak : Palette.lacivert,
-        tabBarInactiveTintColor: yeniUI ? 'rgba(14,27,51,0.5)' : talimMevzuata ? 'rgba(226,236,240,0.75)' : Palette.solukMetin,
-        tabBarStyle: yeniUI
-          ? {
-              position: 'absolute',
-              left: 16,
-              right: 16,
-              bottom: Math.max(kenar.bottom, 12),
-              height: 64,
-              paddingTop: 6,
-              paddingBottom: 6,
-              borderRadius: 22,
-              borderTopWidth: 1,
-              borderWidth: 1,
-              borderColor: 'rgba(255,255,255,0.9)',
-              borderTopColor: 'rgba(255,255,255,0.9)',
-              backgroundColor: 'rgba(255,255,255,0.72)',
-              shadowColor: '#0E1B33',
-              shadowOpacity: 0.12,
-              shadowRadius: 20,
-              shadowOffset: { width: 0, height: 8 },
-              elevation: 8,
-            }
-          : talimMevzuata
+        tabBarActiveTintColor: talimMevzuata ? Palette.altinParlak : Palette.lacivert,
+        tabBarInactiveTintColor: talimMevzuata ? 'rgba(226,236,240,0.75)' : Palette.solukMetin,
+        tabBarStyle: talimMevzuata
           ? {
               backgroundColor: '#04283A', // handoff: koyu petrol sekme çubuğu
               borderTopColor: 'rgba(126,205,218,0.2)',
@@ -241,11 +217,11 @@ export default function TabsLayout() {
       }}>
       <Tabs.Screen
         name="index"
-        options={{ title: yeniUI || yeniAd ? 'Ana Sayfa' : talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home') }}
+        options={{ title: yeniAd ? 'Ana Sayfa' : talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home') }}
       />
       <Tabs.Screen
         name="mevzuat"
-        options={{ title: yeniUI || kutular ? 'Ders & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
+        options={{ title: kutular ? 'Ders & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
       />
       {/* ORTA — Oyunlar (altın vurgulu). Er Meydanı bu bölümün ilk oyunu. */}
       <Tabs.Screen
@@ -266,11 +242,11 @@ export default function TabsLayout() {
             : { title: yeniAd ? 'Denemeler' : 'Talim', tabBarIcon: icon('target') }
         }
       />
-      <Tabs.Screen name="sicil" options={{ title: yeniUI || yeniAd ? 'Profil' : 'Evsaf', tabBarIcon: icon('account') }} />
+      <Tabs.Screen name="sicil" options={{ title: yeniAd ? 'Profil' : 'Evsaf', tabBarIcon: icon('account') }} />
       {/* Ara — bar'dan gizli (href:null); üstteki büyüteç ikonundan açılır. */}
       <Tabs.Screen name="ara" options={{ href: null, title: 'Ara' }} />
     </Tabs>
-    {talimMevzuata && !yeniUI ? <SisPerdesi sinyal={sisSinyal} ortada={sisOrtada} /> : null}
+    {talimMevzuata ? <SisPerdesi sinyal={sisSinyal} ortada={sisOrtada} /> : null}
     </View>
   );
 }
