@@ -92,7 +92,8 @@ export function Yazi({
 /** Zemin: açık degrade + mavi, zümrüt, altın yumuşak ışıklar. Ekranın arkasına konur. */
 export function YeniZemin() {
   return (
-    <View style={StyleSheet.absoluteFill} pointerEvents="none">
+    // overflow hidden: ekran dışına taşan ışık lekeleri sayfayı yana kaydırılabilir yapıyordu (web ölçümü).
+    <View style={[StyleSheet.absoluteFill, { overflow: 'hidden' }]} pointerEvents="none">
       <LinearGradient
         colors={[YR.zeminUst, YR.zeminAlt]}
         start={{ x: 0.5, y: 0 }}
@@ -324,10 +325,10 @@ export function MiniHalka({ yuzde, boyut = 42 }: { yuzde: number; boyut?: number
 }
 
 /** Altın ilerleme çubuğu. */
-export function IlerlemeCubuk({ yuzde }: { yuzde: number }) {
+export function IlerlemeCubuk({ yuzde, koyu = false, ince = false }: { yuzde: number; /** Koyu zeminde (hero) iz rengi. */ koyu?: boolean; ince?: boolean }) {
   const w = Math.min(100, Math.max(0, yuzde));
   return (
-    <View style={st.cubukIz}>
+    <View style={[st.cubukIz, koyu && { backgroundColor: 'rgba(255,255,255,0.16)' }, ince && { height: 6, borderRadius: 3 }]}>
       {w > 0 ? (
         <LinearGradient
           colors={[YR.altinButonUst, YR.altinButonAlt]}
@@ -476,7 +477,7 @@ export const ALT_BAR_PAYI = 112;
 
 export const st = StyleSheet.create({
   esnek: { flex: 1 },
-  ekran: { flex: 1, backgroundColor: YR.zeminUst },
+  ekran: { flex: 1, backgroundColor: YR.zeminUst, overflow: 'hidden' },
   ekranIcerik: { flexGrow: 1, alignItems: 'center', paddingBottom: 112 },
   ekranGovde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 8, gap: 14 },
   cam: {

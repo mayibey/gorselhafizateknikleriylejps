@@ -36,9 +36,7 @@ import {
   CamKart,
   EkranBaslik,
   HeroKart,
-  IlerlemeHalka,
-  KARO_RENKLERI,
-  MiniHalka,
+  IlerlemeCubuk,
   YR,
   Yazi,
   YeniEkran,
@@ -52,17 +50,8 @@ const CIPLER = [
   { k: 'baslamadi', ad: 'Başlamadıklarım' },
   { k: 'tamam', ad: 'Tamamlananlar' },
 ] as const;
-// 'tekrar' yalnız YENİ AÇIK TEMA'da seçilebilir (eski çip şeridi bu listeyi kullanmıyor).
-type Cip = (typeof CIPLER)[number]['k'] | 'tekrar';
-/** Yeni açık tema çipleri (13 Ara 2026): "Tekrar zamanı" = son çalışması 30+ gün önce. */
-const YENI_CIPLER: { k: Cip; ad: string }[] = [
-  { k: 'tumu', ad: 'Tümü' },
-  { k: 'tekrar', ad: 'Tekrar zamanı' },
-  { k: 'devam', ad: 'Devam ettiklerim' },
-  { k: 'baslamadi', ad: 'Başlamadıklarım' },
-  { k: 'tamam', ad: 'Tamamladıklarım' },
-];
-/** Son çalışmanın üzerinden bu kadar gün geçince kanun "tekrar zamanı"na girer. */
+type Cip = (typeof CIPLER)[number]['k'];
+/** YENİ AÇIK TEMA: son çalışmanın üzerinden bu kadar gün geçince kanun "Tekrar zamanı" etiketi alır. */
 const TEKRAR_GUN = 30;
 
 /**
@@ -251,10 +240,6 @@ function MevzuatIcerik() {
         return d === 'bos';
       case 'tamam':
         return d === 'tamam';
-      case 'tekrar': {
-        const g = sonGun(l.id);
-        return g !== null && g >= TEKRAR_GUN;
-      }
       default:
         return true;
     }
@@ -323,10 +308,9 @@ function MevzuatIcerik() {
                 kanunlar={musterek}
                 ilerleme={lawIlerleme}
                 sonGun={sonGun}
-                onTekrar={() => {
-                  setAktifCip('tekrar');
-                  setCipGoster(true);
-                }}
+                onKanun={kanunaGit}
+                testSonuc={testSonuc}
+                testYarim={testYarim}
               />
             ) : null}
             <View style={yst.aramaSatir}>
@@ -354,33 +338,7 @@ function MevzuatIcerik() {
                 style={yst.filtreBtn}>
                 <MaterialCommunityIcons name="text-search" size={22} color={YR.lacivert} />
               </Bas>
-              <Bas
-                onPress={() => setCipGoster((v) => !v)}
-                accessibilityRole="button"
-                accessibilityLabel="Filtreleri aç/kapat"
-                style={[yst.filtreBtn, cipGoster && yst.filtreBtnAktif]}>
-                <MaterialCommunityIcons name="filter-variant" size={22} color={cipGoster ? YR.beyaz : YR.lacivert} />
-              </Bas>
             </View>
-            {cipGoster ? (
-              <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={yst.cipSerit}>
-                {YENI_CIPLER.map((c) => {
-                  const aktif = aktifCip === c.k;
-                  return (
-                    <Bas
-                      key={c.k}
-                      onPress={() => setAktifCip(c.k)}
-                      accessibilityRole="button"
-                      accessibilityLabel={c.ad}
-                      style={[yst.cip, aktif && yst.cipAktif]}>
-                      <Yazi boyut={13} agirlik="kalin" renk={aktif ? YR.beyaz : YR.metin}>
-                        {c.ad}
-                      </Yazi>
-                    </Bas>
-                  );
-                })}
-              </ScrollView>
-            ) : null}
             {hata ? (
               <CamKart style={yst.bosKutu}>
                 <Yazi boyut={15} agirlik="kalin">
@@ -396,25 +354,46 @@ function MevzuatIcerik() {
               </CamKart>
             ) : gosterilen.length === 0 ? (
               <Yazi boyut={14} renk={YR.metinSoluk}>
-                {q ? 'Eşleşen kanun yok.' : aktifCip !== 'tumu' ? 'Bu filtrede kanun yok.' : 'Bu bölümde kanun yok.'}
+                {q ? 'Eşleşen kanun yok.' : 'Bu bölümde kanun yok.'}
               </Yazi>
             ) : (
-              <CamKart style={yst.liste}>
-                {gosterilen.map((law, i) => (
-                  <YeniKanunSatir
-                    key={law.id}
-                    law={law}
-                    sira={i}
-                    ilk={i === 0}
-                    calisilan={ilerleme?.get(law.id) ?? 0}
-                    toplam={toplamKart(law.id)}
-                    sonGun={sonGun(law.id)}
-                    onPress={kanunaGit}
-                    testSonuclari={testSonuc.get(law.id)}
-                    testYarim={testYarim}
-                  />
-                ))}
-              </CamKart>
+              (() => {
+                // Üç bölüm: yarım kalanlar → tamamlananlar (son çalışması en eski önce) → başlanmamışlar.
+                const devamlar = gosterilen.filter((l) => lawDurum(l) === 'devam');
+                const tekrarlar = gosterilen
+                  .filter((l) => lawDurum(l) === 'tamam')
+                  .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
+                const baslanmayanlar = gosterilen.filter((l) => lawDurum(l) === 'bos');
+                let sira = 0;
+                const bolum = (baslik: string, liste: LawWithCount[]) =>
+                  liste.length === 0 ? null : (
+                    <View key={baslik} style={yst.bolum}>
+                      <Yazi boyut={13} agirlik="cokKalin" renk={YR.metinSoluk} style={yst.bolumBaslik}>
+                        {baslik.toLocaleUpperCase('tr')} · {liste.length}
+                      </Yazi>
+                      {liste.map((law) => (
+                        <YeniKanunKart
+                          key={law.id}
+                          law={law}
+                          sira={sira++}
+                          calisilan={ilerleme?.get(law.id) ?? 0}
+                          toplam={toplamKart(law.id)}
+                          sonGun={sonGun(law.id)}
+                          onPress={kanunaGit}
+                          testSonuclari={testSonuc.get(law.id)}
+                          testYarim={testYarim}
+                        />
+                      ))}
+                    </View>
+                  );
+                return (
+                  <>
+                    {bolum('Devam ettiklerin', devamlar)}
+                    {bolum('Tekrar sırası', tekrarlar)}
+                    {bolum('Başlamadıkların', baslanmayanlar)}
+                  </>
+                );
+              })()
             )}
           </>
         )}
@@ -1398,71 +1377,141 @@ function KanunSatir({
   );
 }
 
+/** Gün sayısını okunur metne çevirir ("bugün", "dün", "74 gün önce"). */
+function gunMetni(g: number | null): string {
+  if (g === null) return 'Henüz yok';
+  if (g <= 0) return 'Bugün';
+  if (g === 1) return 'Dün';
+  return `${g} gün önce`;
+}
+
+/** "5237 sayılı Türk Ceza Kanunu" → { no: '5237', ad: 'Türk Ceza Kanunu' }. */
+function kanunAdiBol(tamAd: string): { no: string | null; ad: string } {
+  const no = tamAd.match(/^(\d+)/)?.[1] ?? null;
+  const ad = tamAd.replace(/^\d+\s+sayılı\s+/i, '').trim() || tamAd;
+  return { no, ad };
+}
+
 /**
- * YENİ AÇIK TEMA — Ders & Test özet kartı (13 Ara 2026). Görünen bölümdeki (Müşterek/Branş)
- * bütün kanunlardan hesaplanır, filtre ve aramadan etkilenmez.
+ * YENİ AÇIK TEMA — Ders & Test özet kartı (13 Ara 2026, sadeleşmiş). Görünen bölümdeki bütün
+ * kanunlardan hesaplanır (aramadan etkilenmez). "Sıradaki tekrar" = tamamlanmış kanunlardan
+ * son çalışması en eski olan; yoksa yarım kalan en son kanun, o da yoksa ilk kanun.
  */
 function YeniOzetKart({
   kanunlar,
   ilerleme,
   sonGun,
-  onTekrar,
+  onKanun,
+  testSonuc,
+  testYarim,
 }: {
   kanunlar: LawWithCount[];
   ilerleme: Map<number, { calisilan: number; toplam: number }>;
   sonGun: (id: number) => number | null;
-  onTekrar: () => void;
+  onKanun: (law: LawWithCount) => void;
+  testSonuc: Map<number, Map<number, SinavSonuc>>;
+  testYarim?: Set<string>;
 }) {
   let calisilan = 0;
   let toplam = 0;
   let biten = 0;
-  let tekrar = 0;
+  let tekrarKanun: LawWithCount | null = null;
+  let devamKanun: LawWithCount | null = null;
   for (const l of kanunlar) {
     const il = ilerleme.get(l.id);
     const c = il?.calisilan ?? 0;
     const t = il?.toplam ?? 0;
     calisilan += Math.min(c, t);
     toplam += t;
-    if (t > 0 && c >= t) biten++;
-    const g = sonGun(l.id);
-    if (g !== null && g >= TEKRAR_GUN) tekrar++;
+    const g = sonGun(l.id) ?? -1;
+    if (t > 0 && c >= t) {
+      biten++;
+      if (!tekrarKanun || g > (sonGun(tekrarKanun.id) ?? -1)) tekrarKanun = l;
+    } else if (c > 0) {
+      if (!devamKanun || g < (sonGun(devamKanun.id) ?? Infinity)) devamKanun = l;
+    }
   }
   const yuzde = toplam > 0 ? Math.round((calisilan / toplam) * 100) : 0;
+  const hedef = tekrarKanun ?? devamKanun ?? kanunlar[0];
+  const etiket = tekrarKanun ? 'Sıradaki tekrar' : devamKanun ? 'Kaldığın yer' : 'Başlangıç';
+  const dugme = tekrarKanun ? 'Tekrara başla' : devamKanun ? 'Kaldığın yerden devam' : 'Çalışmaya başla';
   return (
     <HeroKart style={yst.ozet}>
       <View style={yst.ozetUst}>
-        <IlerlemeHalka deger={calisilan} toplam={toplam} etiket="ilerleme" ortaMetin={`%${yuzde}`} boyut={84} />
+        <Yazi boyut={40} agirlik="cokKalin" renk={YR.beyaz}>
+          %{yuzde}
+        </Yazi>
         <View style={yst.esnek}>
-          <Yazi boyut={22} agirlik="serif" renk={YR.beyaz}>
+          <Yazi boyut={16} agirlik="cokKalin" renk={YR.beyaz}>
             {biten} / {kanunlar.length} kanun bitti
           </Yazi>
           <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.72)">
-            {calisilan} / {toplam} kart çalışıldı
+            {calisilan} / {toplam} kart
           </Yazi>
         </View>
       </View>
-      {tekrar > 0 ? (
-        <AltinButon metin={`${tekrar} kanun tekrar bekliyor`} ikon="history" onPress={onTekrar} />
-      ) : (
-        <View style={yst.ozetBos}>
-          <MaterialCommunityIcons name="check-circle-outline" size={16} color={YR.altinEtiket} />
-          <Yazi boyut={13} agirlik="kalin" renk={YR.altinEtiket}>
-            Tekrar bekleyen kanun yok
+      <IlerlemeCubuk yuzde={yuzde} koyu ince />
+      {hedef ? (
+        <>
+          <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.8)" numberOfLines={2}>
+            {etiket}:{' '}
+            <Yazi boyut={13} agirlik="cokKalin" renk={YR.altinEtiket}>
+              {kanunAdiBol(hedef.ad).ad}
+            </Yazi>
           </Yazi>
-        </View>
-      )}
+          <OzetDugme
+            law={hedef}
+            metin={dugme}
+            calisilan={ilerleme.get(hedef.id)?.calisilan ?? 0}
+            toplam={ilerleme.get(hedef.id)?.toplam ?? 0}
+            onKanun={onKanun}
+            testSonuclari={testSonuc.get(hedef.id)}
+            testYarim={testYarim}
+          />
+        </>
+      ) : null}
     </HeroKart>
   );
 }
 
+/** Özet kartının düğmesi: o kanunun satırıyla AYNI kapıdan (kilit, indirme) çalışmayı açar. */
+function OzetDugme({
+  law,
+  metin,
+  calisilan,
+  toplam,
+  onKanun,
+  testSonuclari,
+  testYarim,
+}: {
+  law: LawWithCount;
+  metin: string;
+  calisilan: number;
+  toplam: number;
+  onKanun: (law: LawWithCount) => void;
+  testSonuclari?: Map<number, SinavSonuc>;
+  testYarim?: Set<string>;
+}) {
+  const m = useKanunMantik({ law, calisilan, toplam, onPress: onKanun, talimAc: true, testSonuclari, testYarim });
+  return (
+    <AltinButon
+      metin={m.indirme.durum === 'iniyor' ? `İniyor %${m.indirme.yuzde}` : metin}
+      ikon="play"
+      onPress={m.satiraBas}
+    />
+  );
+}
+
+/** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
+const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, YR.kehribar, YR.kirmizi] as const;
+
 /**
- * YENİ AÇIK TEMA — tek satırlık kanun (13 Ara 2026). Mantık useKanunMantik'ten (eski satırla
- * aynı: kilit, indirme, ücretsiz, testler). Satıra dokun = Çalış; sağdaki kutu = Testler.
+ * YENİ AÇIK TEMA — kanun kartı (13 Ara 2026, ikinci düzen). Renkli degrade, durumu yazıyla
+ * anlatır. Mantık useKanunMantik'ten (eski satırla aynı: kilit, indirme, ücretsiz, testler).
  */
-function YeniKanunSatir({
+function YeniKanunKart({
   law,
   sira,
-  ilk,
   calisilan,
   toplam,
   sonGun,
@@ -1472,7 +1521,6 @@ function YeniKanunSatir({
 }: {
   law: LawWithCount;
   sira: number;
-  ilk: boolean;
   calisilan: number;
   toplam: number;
   sonGun: number | null;
@@ -1482,85 +1530,100 @@ function YeniKanunSatir({
 }) {
   const m = useKanunMantik({ law, calisilan, toplam, onPress, talimAc: true, testSonuclari, testYarim });
   const yuzde = toplam > 0 ? Math.min(100, Math.round((calisilan / toplam) * 100)) : 0;
-  const no = law.ad.match(/^(\d+)/)?.[1] ?? null;
-  // "5237 sayılı Türk Ceza Kanunu" → "Türk Ceza Kanunu" (numara zaten rozette).
-  const ad = law.ad.replace(/^\d+\s+sayılı\s+/i, '').trim() || law.ad;
-  const renk = KARO_RENKLERI[sira % KARO_RENKLERI.length];
-  const testVar = !m.kilitli && sinavVarMi(law.id, m.brans);
+  const { no, ad } = kanunAdiBol(law.ad);
+  const renk = KANUN_RENKLERI[sira % KANUN_RENKLERI.length];
+  const testVar = sinavVarMi(law.id, m.brans);
+  const testToplam = testVar ? testSayisi(law.id, m.brans) : 0;
 
-  // Durum etiketi: tekrar zamanı > başlamadın > tamamlandı > devam ediyor.
-  let durum: { metin: string; renk: string };
-  if (m.indirme.durum === 'iniyor') durum = { metin: `İniyor %${m.indirme.yuzde}`, renk: YR.lacivert };
-  else if (sonGun !== null && sonGun >= TEKRAR_GUN) durum = { metin: `Tekrar zamanı · ${sonGun} gün`, renk: '#C26A12' };
-  else if (m.bos) durum = { metin: 'Başlamadın', renk: 'rgba(14,27,51,0.5)' };
-  else if (m.tam) durum = { metin: 'Tamamlandı', renk: YR.zumrut };
-  else durum = { metin: 'Devam ediyor', renk: YR.lacivert };
+  const tekrarZamani = sonGun !== null && sonGun >= TEKRAR_GUN;
+  const durum = tekrarZamani ? 'Tekrar zamanı' : m.bos ? 'Başlamadın' : m.tam ? 'Tamamlandı' : 'Devam ediyor';
+  const anaMetin =
+    m.indirme.durum === 'iniyor'
+      ? `İniyor %${m.indirme.yuzde}`
+      : m.bos
+        ? 'Çalışmaya başla'
+        : m.tam
+          ? 'Kartları tekrar et'
+          : 'Kaldığın yerden devam';
+
+  const satirlar: [string, string][] = [
+    ['Kartlar', `${calisilan} / ${toplam} çalışıldı (%${yuzde})`],
+    ['Son çalışma', gunMetni(sonGun)],
+    [
+      'Testler',
+      !testVar
+        ? 'Henüz yok'
+        : m.kilitli
+          ? `${testToplam} test`
+          : `${cozulenTestSayisi(testSonuclari, m.testAdedi)} / ${m.testAdedi} çözüldü`,
+    ],
+  ];
+  if (m.ucretsiz) satirlar.push(['Erişim', 'Ücretsiz']);
+  else if (m.kilitli) satirlar.push(['Erişim', "Tam Erişim'de"]);
 
   return (
-    <View style={!ilk && yst.ayrac}>
-      <View style={yst.satir}>
-        <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel={`${law.ad}, çalış`} style={yst.satirAna}>
-          <LinearGradient colors={[renk, koyulas(renk)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={yst.rozet}>
-            {no ? (
-              <Yazi boyut={13} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
-                {no}
-              </Yazi>
-            ) : (
-              <MaterialCommunityIcons name="book-outline" size={20} color={YR.beyaz} />
-            )}
-          </LinearGradient>
-          <View style={yst.esnek}>
-            <Yazi boyut={14} agirlik="cokKalin" numberOfLines={2}>
-              {ad}
+    <View style={yst.kanunKart}>
+      <LinearGradient colors={[renk, koyulas(renk, 0.32)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
+      {/* Süs daireleri ayrı, kesilmiş katmanda: kartın kendisi taşmasın (web'de odaklanınca kayıyordu). */}
+      <View style={yst.susKatman} pointerEvents="none">
+        <View style={yst.susBuyuk} />
+        <View style={yst.susKucuk} />
+      </View>
+      <View style={yst.kanunUst}>
+        <View style={yst.beyazEtiket}>
+          <Yazi boyut={12} agirlik="kalin" renk={YR.beyaz}>
+            {no ? `${no} sayılı kanun` : 'Mevzuat'}
+          </Yazi>
+        </View>
+        <View style={[yst.beyazEtiket, tekrarZamani && yst.altinEtiket]}>
+          <Yazi boyut={12} agirlik="cokKalin" renk={tekrarZamani ? '#3A2A05' : YR.beyaz}>
+            {durum}
+          </Yazi>
+        </View>
+      </View>
+      <Yazi boyut={19} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={2}>
+        {ad}
+      </Yazi>
+      <View>
+        {satirlar.map(([etiket, deger]) => (
+          <View key={etiket} style={yst.bilgiSatir}>
+            <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.78)">
+              {etiket}
             </Yazi>
-            <View style={yst.durumSatir}>
-              {m.kilitli ? (
-                <>
-                  <MaterialCommunityIcons name="lock" size={12} color="#9A6B12" />
-                  <Yazi boyut={12} agirlik="kalin" renk="#9A6B12">
-                    Tam Erişim&apos;de
-                  </Yazi>
-                </>
-              ) : (
-                <Yazi boyut={12} agirlik="kalin" renk={durum.renk}>
-                  {durum.metin}
-                </Yazi>
-              )}
-              <Yazi boyut={12} agirlik="yari" renk={YR.metinSoluk}>
-                · {calisilan}/{toplam} kart
-              </Yazi>
-              {m.ucretsiz ? (
-                <Yazi boyut={11} agirlik="kalin" renk={YR.zumrut}>
-                  · Ücretsiz
-                </Yazi>
-              ) : null}
-            </View>
+            <Yazi boyut={13} agirlik="cokKalin" renk={YR.beyaz} style={yst.bilgiDeger}>
+              {deger}
+            </Yazi>
           </View>
-          <MiniHalka yuzde={yuzde} />
+        ))}
+      </View>
+      <View style={yst.kanunDugmeler}>
+        <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel={`${law.ad}, ${anaMetin}`} style={[yst.kanunDugme, yst.kanunDugmeAltin]}>
+          <Yazi boyut={14} agirlik="cokKalin" renk="#2A1E05" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+            {anaMetin}
+          </Yazi>
         </Bas>
-        {testVar ? (
+        {m.kilitli ? (
+          <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel="Tam Erişim" style={[yst.kanunDugme, yst.kanunDugmeBeyaz]}>
+            <Yazi boyut={14} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={1}>
+              Tam Erişim&apos;de
+            </Yazi>
+          </Bas>
+        ) : testVar ? (
           <Bas
             onPress={() => m.setTestlerAcik((a) => !a)}
             accessibilityRole="button"
             accessibilityLabel={`${law.ad} testleri`}
-            style={[yst.testKutu, m.testlerAcik && yst.testKutuAcik]}>
-            <MaterialCommunityIcons name="target" size={18} color={YR.altinEtiket} />
-            <Yazi boyut={11} agirlik="cokKalin" renk={YR.beyaz}>
-              {cozulenTestSayisi(testSonuclari, m.testAdedi)}/{m.testAdedi}
+            style={[yst.kanunDugme, yst.kanunDugmeBeyaz]}>
+            <Yazi boyut={14} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={1}>
+              {m.testlerAcik ? 'Testleri gizle' : 'Testleri çöz'}
             </Yazi>
           </Bas>
-        ) : m.kilitli ? (
-          <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel="Tam Erişim" style={yst.testKutu}>
-            <MaterialCommunityIcons name="lock" size={18} color={YR.altinEtiket} />
-          </Bas>
-        ) : (
-          <View style={yst.testKutuBos} />
-        )}
+        ) : null}
       </View>
-      {testVar && m.testlerAcik
-        ? Array.from({ length: m.testAdedi }, (_, indeks) => indeks).map((indeks) => {
+      {!m.kilitli && testVar && m.testlerAcik ? (
+        <View style={yst.testListe}>
+          {Array.from({ length: m.testAdedi }, (_, indeks) => indeks).map((indeks) => {
             const d = testDurumEtiketi(law.id, indeks, testSonuclari, testYarim, false);
-            const dRenk = d.renk === 'yesil' ? YR.zumrut : d.renk === 'amber' ? '#9A6B12' : YR.metinSoluk;
             return (
               <Bas
                 key={indeks}
@@ -1568,20 +1631,20 @@ function YeniKanunSatir({
                 accessibilityRole="button"
                 accessibilityLabel={`Test ${indeks + 1}`}
                 style={yst.testSatir}>
-                <Yazi boyut={14} agirlik="kalin" style={yst.esnek}>
+                <Yazi boyut={14} agirlik="kalin" renk={YR.beyaz} style={yst.esnek}>
                   Test {indeks + 1}
                 </Yazi>
-                <Yazi boyut={12} agirlik="yari" renk={YR.metinSoluk}>
+                <Yazi boyut={12} agirlik="yari" renk="rgba(255,255,255,0.75)">
                   {testSoruSayisi(law.id, indeks, m.brans)} soru
                 </Yazi>
-                <Yazi boyut={12} agirlik="kalin" renk={dRenk}>
+                <Yazi boyut={12} agirlik="cokKalin" renk={d.renk === 'yesil' ? '#BFF5DD' : d.renk === 'amber' ? YR.altinEtiket : YR.beyaz}>
                   {d.metin}
                 </Yazi>
-                <MaterialCommunityIcons name="chevron-right" size={18} color={YR.metinSoluk} />
               </Bas>
             );
-          })
-        : null}
+          })}
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -2334,46 +2397,60 @@ const yst = StyleSheet.create({
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.9)',
   },
-  filtreBtnAktif: { backgroundColor: '#1D3566', borderColor: '#1D3566' },
-  cipSerit: { gap: 8, paddingRight: 8 },
-  cip: {
-    paddingHorizontal: 14,
-    height: 36,
-    borderRadius: 999,
-    justifyContent: 'center',
-    backgroundColor: 'rgba(255,255,255,0.62)',
-    borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.9)',
-  },
-  cipAktif: { backgroundColor: '#2B4F9E', borderColor: '#2B4F9E' },
   bosKutu: { alignItems: 'center', gap: 10 },
-  ozet: { gap: 14, padding: 18 },
-  ozetUst: { flexDirection: 'row', alignItems: 'center', gap: 16 },
-  ozetBos: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'center', paddingVertical: 4 },
-  liste: { paddingVertical: 4, paddingHorizontal: 12, gap: 0 },
-  ayrac: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: 'rgba(14,27,51,0.14)' },
-  satir: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10 },
-  satirAna: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 12 },
-  rozet: { width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 3 },
-  durumSatir: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 4, marginTop: 3 },
-  testKutu: {
-    width: 44,
-    height: 52,
-    borderRadius: 12,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 2,
-    backgroundColor: '#1D3566',
+  ozet: { gap: 12, padding: 18 },
+  ozetUst: { flexDirection: 'row', alignItems: 'center', gap: 14 },
+  bolum: { gap: 12 },
+  bolumBaslik: { letterSpacing: 0.6, marginTop: 4 },
+  kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 16, gap: 10 },
+  susKatman: { ...StyleSheet.absoluteFillObject, overflow: 'hidden', borderRadius: 22 },
+  susBuyuk: {
+    position: 'absolute',
+    width: 170,
+    height: 170,
+    borderRadius: 85,
+    top: -60,
+    right: -50,
+    backgroundColor: 'rgba(255,255,255,0.08)',
   },
-  testKutuAcik: { backgroundColor: '#0A1426' },
-  testKutuBos: { width: 44 },
+  susKucuk: {
+    position: 'absolute',
+    width: 80,
+    height: 80,
+    borderRadius: 40,
+    top: 40,
+    right: 30,
+    backgroundColor: 'rgba(255,255,255,0.06)',
+  },
+  kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
+  beyazEtiket: {
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 999,
+    backgroundColor: 'rgba(255,255,255,0.18)',
+  },
+  altinEtiket: { backgroundColor: '#F6D98A' },
+  bilgiSatir: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 12,
+    paddingVertical: 7,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: 'rgba(255,255,255,0.28)',
+  },
+  bilgiDeger: { flexShrink: 1, textAlign: 'right' },
+  kanunDugmeler: { flexDirection: 'row', gap: 10, marginTop: 2 },
+  kanunDugme: { flex: 1, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
+  kanunDugmeAltin: { backgroundColor: '#F6D98A' },
+  kanunDugmeBeyaz: { backgroundColor: 'rgba(255,255,255,0.2)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.35)' },
+  testListe: { marginTop: 2 },
   testSatir: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
     paddingVertical: 10,
-    paddingLeft: 58,
     borderTopWidth: StyleSheet.hairlineWidth,
-    borderTopColor: 'rgba(14,27,51,0.12)',
+    borderTopColor: 'rgba(255,255,255,0.28)',
   },
 });
