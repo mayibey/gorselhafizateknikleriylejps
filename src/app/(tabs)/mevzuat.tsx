@@ -41,6 +41,7 @@ import {
   koyulas,
 } from '@/components/yeni-ui/ortak';
 import { KanunCarki } from '@/components/yeni-ui/kanun-carki';
+import Reanimated, { FadeInDown } from 'react-native-reanimated';
 
 // Filtre çipleri (ilerleme bazlı, elde süzme — yeni sorgu yok).
 const CIPLER = [
@@ -97,6 +98,7 @@ function MevzuatIcerik() {
   const [sonCalisma, setSonCalisma] = useState<Map<number, string>>(new Map());
   // YENİ AÇIK TEMA: kanun çarkında seçili kanun (id; sıra değişse de seçim korunur).
   const [carkSecId, setCarkSecId] = useState<number | null>(null);
+  const [carkTutuyor, setCarkTutuyor] = useState(false);
   // card_id → law_id (Devam Et için) ve kronolojik performans log'u (son çalışma).
   const [cardLawMap, setCardLawMap] = useState<Map<number, number> | null>(null);
   const [perf, setPerf] = useState<PerformansSatir[] | null>(null);
@@ -275,7 +277,7 @@ function MevzuatIcerik() {
 
   if (yeniUI) {
     return (
-      <YeniEkran>
+      <YeniEkran kaydirmaKapali={carkTutuyor}>
         <EkranBaslik baslik="Ders & Test" />
         <View style={yst.segment}>
           {(['müşterek', 'brans'] as const).map((b) => {
@@ -371,8 +373,13 @@ function MevzuatIcerik() {
                       kanunlar={sirali.map((l) => ({ id: l.id, ad: l.ad, yuzde: yuzdeOf(l) }))}
                       secili={secili}
                       onSecim={(i) => setCarkSecId(sirali[i]?.id ?? null)}
+                      onDokunma={setCarkTutuyor}
                     />
+                    <Yazi boyut={12} renk={YR.metinSoluk} style={yst.carkIpucu}>
+                      Makarayı parmağınla çevir, kanun seç
+                    </Yazi>
                     {law ? (
+                      <Reanimated.View key={law.id} entering={FadeInDown.springify().damping(16)}>
                       <YeniKanunKart
                         key={law.id}
                         law={law}
@@ -385,6 +392,7 @@ function MevzuatIcerik() {
                         testSonuclari={testSonuc.get(law.id)}
                         testYarim={testYarim}
                       />
+                      </Reanimated.View>
                     ) : null}
                   </>
                 );
@@ -2302,7 +2310,7 @@ const yst = StyleSheet.create({
   bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
   kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 18, gap: 12 },
   kanunAd: { lineHeight: 30, marginBottom: 6 },
-  ruletKap: { marginBottom: 4 },
+  carkIpucu: { textAlign: 'center', marginTop: -4 },
   bilgiBlok: { gap: 3 },
   kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   beyazEtiket: {

@@ -436,11 +436,14 @@ export function YeniEkran({
   children,
   ust,
   kaydirma,
+  kaydirmaKapali,
 }: {
   children?: ReactNode;
   ust?: ReactNode;
   /** Verilirse dikey kaydırma konumu bu değere akar (kaydırmaya bağlı efektler için). */
   kaydirma?: Animated.Value;
+  /** true iken sayfa kaydırması durur (ör. parmak kanun çarkının üstündeyken). */
+  kaydirmaKapali?: boolean;
 }) {
   return (
     <SafeAreaView style={st.ekran} edges={['top', 'left', 'right']}>
@@ -450,6 +453,7 @@ export function YeniEkran({
       <Animated.ScrollView
         contentContainerStyle={st.ekranIcerik}
         keyboardShouldPersistTaps="handled"
+        scrollEnabled={!kaydirmaKapali}
         scrollEventThrottle={16}
         onScroll={
           kaydirma

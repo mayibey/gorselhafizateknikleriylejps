@@ -1,52 +1,58 @@
 /**
- * KANUN ÇARKI (yeni açık tema, başkan isteği 13 Ara 2026).
- * Dikey "tambur": 5 satır görünür, ortadaki seçili. Kaydırınca satırlar tambur gibi eğilir,
- * her satır geçişinde "çıt" sesi + seçim titreşimi gelir, bırakınca en yakın satıra oturur.
- * Kaydırma native sürücüde (Animated.event); JS tarafı yalnız satır DEĞİŞİNCE çalışır.
+ * KANUN MAKARASI (yeni açık tema, başkan isteği 13 Ara 2026: "gerçek oyun animasyonu gibi, 3D").
+ *
+ * Slot makinesi makarası: kanun plakaları gerçek bir SİLİNDİRİN üstünde durur. Her plaka
+ * silindir açısına göre konumlanır (y = R·sinθ), kendi ekseninde eğilir (rotateX = θ) ve
+ * arkaya döndükçe kararır (gölge = 1 − cosθ). Parmakla fırlatılır; bırakınca hız korunarak
+ * savrulur, dişliye oturur gibi yayla (hafif esneyerek) en yakın plakaya oturur.
+ * Her plaka geçişinde "çıt" sesi + seçim titreşimi, oturunca tok titreşim.
+ * Bütün hareket UI iş parçacığında (Reanimated); JS yalnız plaka değişince ve oturunca çalışır.
  */
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useEffect, useRef } from 'react';
-import {
-  Animated,
-  Platform,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  View,
-  type NativeScrollEvent,
-  type NativeSyntheticEvent,
-} from 'react-native';
+import { Platform, StyleSheet, View } from 'react-native';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import Reanimated, {
+  cancelAnimation,
+  runOnJS,
+  useAnimatedReaction,
+  useAnimatedStyle,
+  useReducedMotion,
+  useSharedValue,
+  withSpring,
+  type SharedValue,
+} from 'react-native-reanimated';
 
 import { o } from '@/lib/ekran-olcek';
 
-import { Bas, Yazi, YR } from './ortak';
+import { Yazi } from './ortak';
 
-// Satır yüksekliği EKRAN ÖLÇEĞİNE göre (olcek-yama StyleSheet ölçülerini çarpar; kaydırma
-// hesabı da aynı sayıyı kullanmalı, yoksa seçili satır banttan kayar). Bu yüzden satıra bağlı
-// bütün ölçüler aşağıda StyleSheet'te DEĞİL, bu sabitten satır içi verilir.
-export const CARK_SATIR = o(66);
-const GORUNEN = 5;
-const YARIM = (GORUNEN - 1) / 2;
-const ZEMIN = '#FBF7EE';
+// Geometri ekran ölçeğine bağlı (olcek-yama StyleSheet'i çarpar; hareket hesabı da aynı sayıyı
+// kullanmalı). Bu yüzden geometriye bağlı ölçüler StyleSheet'te değil, satır içi verilir.
+const H = o(64); // plaka adımı
+const ADIM = (24 * Math.PI) / 180; // komşu plakalar arası silindir açısı
+const R = H / (2 * Math.sin(ADIM / 2)); // silindir yarıçapı (komşu plakalar tam bitişik)
+const MAKARA_YUK = Math.round(2 * R * Math.sin((76 * Math.PI) / 180)); // ±76° görünür
+const PLAKA = H - 4;
+const RAY = o(16);
 
 export type CarkKanun = { id: number; ad: string; yuzde: number };
 
-/** "Çıt" sesi: küçük oynatıcı havuzu (hızlı kaydırmada sesler üst üste binebilsin). */
+/** "Çıt" sesi: küçük oynatıcı havuzu (hızlı savurmada sesler üst üste binebilsin). */
 function useTikSesi() {
   const havuz = useRef<AudioPlayer[]>([]);
   const sira = useRef(0);
   useEffect(() => {
     try {
-      for (let i = 0; i < 3; i++) {
+      for (let i = 0; i < 4; i++) {
         const p = createAudioPlayer(require('../../../assets/ui/cark-tik.wav'));
-        p.volume = 0.45;
+        p.volume = 0.5;
         havuz.current.push(p);
       }
     } catch {
-      // Ses açılamazsa çark sessiz çalışır.
+      // Ses açılamazsa makara sessiz döner.
     }
     const liste = havuz.current;
     return () => {
@@ -69,253 +75,320 @@ function useTikSesi() {
   };
 }
 
-function secimTitresimi() {
-  if (Platform.OS === 'web') return;
-  Haptics.selectionAsync().catch(() => {});
+/** Silindir üstündeki tek plaka. */
+function Plaka({ i, k, off }: { i: number; k: CarkKanun; off: SharedValue<number> }) {
+  const konum = useAnimatedStyle(() => {
+    const th = ((i * H - off.value) / H) * ADIM;
+    if (Math.abs(th) > 1.45) return { opacity: 0, transform: [{ translateY: 0 }] };
+    const c = Math.cos(th);
+    return {
+      opacity: 1,
+      zIndex: Math.round(c * 100),
+      transform: [
+        { perspective: 1000 },
+        { translateY: R * Math.sin(th) },
+        { rotateX: `${(-th * 180) / Math.PI}deg` },
+        { scale: 0.88 + 0.12 * c * c * c },
+      ],
+    };
+  });
+  const golge = useAnimatedStyle(() => {
+    const th = ((i * H - off.value) / H) * ADIM;
+    return { opacity: Math.min(0.88, (1 - Math.cos(th)) * 3.2) };
+  });
+  return (
+    <Reanimated.View
+      style={[st.plakaKap, { top: (MAKARA_YUK - PLAKA) / 2, height: PLAKA }, konum]}
+      accessible
+      accessibilityLabel={`${i + 1}. ${k.ad}, yüzde ${k.yuzde}`}>
+      <LinearGradient colors={['#FFFDF7', '#F6EEDB', '#E9DCBC']} locations={[0, 0.55, 1]} style={st.plaka}>
+        <LinearGradient colors={['#F6D98A', '#C9A227', '#9A7413']} style={st.madalya}>
+          <Yazi boyut={14} agirlik="cokKalin" renk="#0B1F3A">
+            {i + 1}
+          </Yazi>
+        </LinearGradient>
+        <Yazi boyut={15} agirlik="cokKalin" renk="#0B1F3A" numberOfLines={2} style={st.ad}>
+          {k.ad}
+        </Yazi>
+        <Yazi boyut={14} agirlik="cokKalin" renk="#8A5A12">
+          %{k.yuzde}
+        </Yazi>
+      </LinearGradient>
+      {/* Plakanın üst kenarı parlak, alt kenarı koyu: kabartma hissi. */}
+      <View pointerEvents="none" style={st.plakaUstIsik} />
+      <Reanimated.View pointerEvents="none" style={[st.plakaGolge, golge]} />
+    </Reanimated.View>
+  );
+}
+
+function Percin() {
+  return <LinearGradient colors={['#FFF1C2', '#B88917', '#5E4308']} style={st.percin} />;
+}
+
+function Ray({ sag }: { sag?: boolean }) {
+  return (
+    <LinearGradient
+      colors={sag ? ['#7A5A0C', '#E9C766', '#B88917', '#5E4308'] : ['#5E4308', '#B88917', '#E9C766', '#7A5A0C']}
+      start={{ x: 0, y: 0.5 }}
+      end={{ x: 1, y: 0.5 }}
+      style={[st.ray, { width: RAY }]}>
+      <Percin />
+      <Percin />
+      <Percin />
+      <Percin />
+    </LinearGradient>
+  );
 }
 
 export function KanunCarki({
   kanunlar,
   secili,
   onSecim,
+  onDokunma,
 }: {
   kanunlar: CarkKanun[];
   secili: number;
+  /** Makara bir plakaya OTURUNCA çağrılır (savrulurken değil). */
   onSecim: (i: number) => void;
+  /** Parmak makaraya değince true, kalkınca false (sayfa kaydırmasını durdurmak için). */
+  onDokunma?: (aktif: boolean) => void;
 }) {
-  const kaydirma = useRef(new Animated.Value(secili * CARK_SATIR)).current;
-  const scrollRef = useRef<ScrollView>(null);
-  const sonSatir = useRef(secili);
-  const ilkKonum = useRef(false);
+  const n = kanunlar.length;
+  const enCok = Math.max(0, (n - 1) * H);
+  const azHareket = useReducedMotion();
+  // Açılışta makara birkaç plaka geriden dönerek gelir (oyun makinesi gibi).
+  const off = useSharedValue(azHareket ? secili * H : Math.min(n - 1, secili + 6) * H);
+  const bas = useSharedValue(0);
   const tik = useTikSesi();
+  const sonSecim = useRef(secili);
 
-  // Dışarıdan seçim değişirse (ok tuşu, arama) çarkı oraya çevir.
-  useEffect(() => {
-    if (!ilkKonum.current) return;
-    if (sonSatir.current !== secili) {
-      sonSatir.current = secili;
-      scrollRef.current?.scrollTo({ y: secili * CARK_SATIR, animated: true });
-    }
-  }, [secili]);
-
-  const satiraGit = (i: number) => {
-    const hedef = Math.max(0, Math.min(kanunlar.length - 1, i));
-    scrollRef.current?.scrollTo({ y: hedef * CARK_SATIR, animated: true });
+  const gecis = () => {
+    tik();
+    if (Platform.OS !== 'web') Haptics.selectionAsync().catch(() => {});
   };
-
-  // Kaydırma durunca (son olaydan 140 ms sonra) en yakın satıra otur. Telefonda snapToInterval
-  // zaten oturtur (fark < 1 → bir şey yapmaz); web'de ve yavaş bırakmada bu yedek devreye girer.
-  const durTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  useEffect(() => () => {
-    if (durTimer.current) clearTimeout(durTimer.current);
-  }, []);
-
-  const kaydirmaDinle = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
-    const y = e.nativeEvent.contentOffset.y;
-    if (durTimer.current) clearTimeout(durTimer.current);
-    durTimer.current = setTimeout(() => {
-      const k = Math.max(0, Math.min(kanunlar.length - 1, Math.round(y / CARK_SATIR)));
-      if (Math.abs(y - k * CARK_SATIR) > 1) scrollRef.current?.scrollTo({ y: k * CARK_SATIR, animated: true });
-    }, 140);
-    const i = Math.max(0, Math.min(kanunlar.length - 1, Math.round(y / CARK_SATIR)));
-    if (i !== sonSatir.current) {
-      sonSatir.current = i;
-      tik();
-      secimTitresimi();
+  const otur = (i: number) => {
+    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => {});
+    if (i !== sonSecim.current) {
+      sonSecim.current = i;
       onSecim(i);
     }
   };
+  const dokunma = (a: boolean) => onDokunma?.(a);
 
-  // Bırakınca tam satıra otur (snapToInterval'ın çalışmadığı yerlerde de).
-  const yerineOtur = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
-    const y = e.nativeEvent.contentOffset.y;
-    const i = Math.round(y / CARK_SATIR);
-    if (Math.abs(y - i * CARK_SATIR) > 1) satiraGit(i);
+  const oturt = (hedef: number, hiz = 0) => {
+    'worklet';
+    const t = Math.max(0, Math.min(n - 1, hedef));
+    off.value = withSpring(t * H, { velocity: hiz, damping: 17, stiffness: 150, mass: 1 }, (bitti) => {
+      if (bitti) runOnJS(otur)(t);
+    });
   };
 
+  // Açılış dönüşü.
+  useEffect(() => {
+    if (!azHareket) {
+      off.value = withSpring(secili * H, { damping: 15, stiffness: 55, mass: 1.2 });
+    }
+    // yalnız ilk açılışta
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Dışarıdan seçim değişirse (liste yenilendi) makarayı oraya çevir.
+  useEffect(() => {
+    if (secili !== sonSecim.current) {
+      sonSecim.current = secili;
+      off.value = withSpring(secili * H, { damping: 17, stiffness: 150 });
+    }
+  }, [secili, off]);
+
+  // Her plaka geçişi → çıt + titreşim.
+  useAnimatedReaction(
+    () => Math.max(0, Math.min(n - 1, Math.round(off.value / H))),
+    (simdi, once) => {
+      if (once !== null && simdi !== once) runOnJS(gecis)();
+    },
+  );
+
+  const surukle = Gesture.Pan()
+    .activeOffsetY([-4, 4])
+    .onBegin(() => {
+      cancelAnimation(off);
+      bas.value = off.value;
+      runOnJS(dokunma)(true);
+    })
+    .onUpdate((e) => {
+      const x = bas.value - e.translationY;
+      // Uçlarda lastik gibi direnç.
+      off.value = x < 0 ? x * 0.35 : x > enCok ? enCok + (x - enCok) * 0.35 : x;
+    })
+    .onEnd((e) => {
+      const hiz = -e.velocityY;
+      const tahmin = off.value + hiz * 0.2;
+      oturt(Math.round(tahmin / H), hiz);
+    })
+    .onFinalize(() => {
+      runOnJS(dokunma)(false);
+    });
+
+  // Üstteki/alttaki plakaya dokununca oraya döner.
+  const dokun = Gesture.Tap().onEnd((e) => {
+    const dy = e.y - MAKARA_YUK / 2;
+    const th = Math.asin(Math.max(-0.99, Math.min(0.99, dy / R)));
+    const k = Math.round(th / ADIM);
+    const simdiki = Math.round(off.value / H);
+    if (k !== 0) oturt(simdiki + k);
+  });
+
+  const hareket = Gesture.Race(surukle, dokun);
+
   return (
-    <View style={st.kap}>
-      <Bas
-        onPress={() => satiraGit(secili - 1)}
-        disabled={secili <= 0}
-        accessibilityRole="button"
-        accessibilityLabel="Önceki kanun"
-        style={st.ok}>
-        <MaterialCommunityIcons name="chevron-up" size={26} color={secili <= 0 ? '#E7DCC7' : '#B88917'} />
-      </Bas>
-      <View style={[st.tambur, { height: GORUNEN * CARK_SATIR + 2 }]}>
-        {/* Seçili satır bandı (çarkın arkasında, ortada sabit). */}
-        <View pointerEvents="none" style={[st.band, { top: YARIM * CARK_SATIR + 3, height: CARK_SATIR - 6 }]} />
-        <Animated.ScrollView
-          ref={scrollRef as never}
-          style={st.liste}
-          nestedScrollEnabled
-          showsVerticalScrollIndicator={false}
-          snapToInterval={CARK_SATIR}
-          decelerationRate="fast"
-          scrollEventThrottle={16}
-          contentContainerStyle={{ paddingVertical: YARIM * CARK_SATIR }}
-          onLayout={() => {
-            if (ilkKonum.current) return;
-            ilkKonum.current = true;
-            scrollRef.current?.scrollTo({ y: secili * CARK_SATIR, animated: false });
-          }}
-          onScroll={Animated.event([{ nativeEvent: { contentOffset: { y: kaydirma } } }], {
-            useNativeDriver: true,
-            listener: kaydirmaDinle,
-          })}
-          onMomentumScrollEnd={yerineOtur}
-          onScrollEndDrag={(e) => {
-            // Hız yoksa momentum olayı gelmez; burada otur.
-            if (Math.abs(e.nativeEvent.velocity?.y ?? 0) < 0.05) yerineOtur(e);
-          }}>
-          {kanunlar.map((k, i) => {
-            const merkez = i * CARK_SATIR;
-            const aralik = [-3, -2, -1, 0, 1, 2, 3].map((d) => merkez + d * CARK_SATIR);
-            const stil = {
-              opacity: kaydirma.interpolate({
-                inputRange: aralik,
-                outputRange: [0.15, 0.4, 0.75, 1, 0.75, 0.4, 0.15],
-                extrapolate: 'clamp',
-              }),
-              transform: [
-                { perspective: 700 },
-                {
-                  rotateX: kaydirma.interpolate({
-                    inputRange: aralik,
-                    outputRange: ['-62deg', '-44deg', '-24deg', '0deg', '24deg', '44deg', '62deg'],
-                    extrapolate: 'clamp',
-                  }),
-                },
-                {
-                  scale: kaydirma.interpolate({
-                    inputRange: aralik,
-                    outputRange: [0.8, 0.86, 0.93, 1, 0.93, 0.86, 0.8],
-                    extrapolate: 'clamp',
-                  }),
-                },
-              ],
-            };
-            const aktif = i === secili;
-            return (
-              <Pressable
-                key={k.id}
-                onPress={() => (aktif ? undefined : satiraGit(i))}
-                accessibilityRole="button"
-                accessibilityLabel={`${i + 1}. ${k.ad}, yüzde ${k.yuzde}`}
-                accessibilityState={{ selected: aktif }}>
-                <Animated.View style={[st.satir, { height: CARK_SATIR }, stil]}>
-                  <View style={[st.no, aktif && st.noAktif]}>
-                    <Yazi boyut={14} agirlik="cokKalin" renk={aktif ? YR.lacivert : '#B88917'}>
-                      {i + 1}
-                    </Yazi>
-                  </View>
-                  <Yazi
-                    boyut={aktif ? 16 : 15}
-                    agirlik="cokKalin"
-                    renk={aktif ? '#0B1F3A' : '#3B4660'}
-                    numberOfLines={2}
-                    style={st.ad}>
-                    {k.ad}
-                  </Yazi>
-                  <Yazi boyut={14} agirlik="cokKalin" renk={aktif ? '#B88917' : YR.metinSoluk}>
-                    %{k.yuzde}
-                  </Yazi>
-                </Animated.View>
-              </Pressable>
-            );
-          })}
-        </Animated.ScrollView>
-        {/* Üst/alt sönme: tamburun kenarları gölgede kalır. */}
-        <LinearGradient
-          pointerEvents="none"
-          colors={[ZEMIN, 'rgba(251,247,238,0)']}
-          style={[st.solma, st.solmaUst, { height: CARK_SATIR * 1.3 }]}
-        />
-        <LinearGradient
-          pointerEvents="none"
-          colors={['rgba(251,247,238,0)', ZEMIN]}
-          style={[st.solma, st.solmaAlt, { height: CARK_SATIR * 1.3 }]}
-        />
-      </View>
-      <Bas
-        onPress={() => satiraGit(secili + 1)}
-        disabled={secili >= kanunlar.length - 1}
-        accessibilityRole="button"
-        accessibilityLabel="Sonraki kanun"
-        style={st.ok}>
-        <MaterialCommunityIcons
-          name="chevron-down"
-          size={26}
-          color={secili >= kanunlar.length - 1 ? '#E7DCC7' : '#B88917'}
-        />
-      </Bas>
-      <View style={st.ipucu}>
-        <MaterialCommunityIcons name="gesture-swipe-vertical" size={18} color={YR.metinSoluk} />
-        <Yazi boyut={12} renk={YR.metinSoluk}>
-          Kanunlar arasında yukarı aşağı kaydırarak gez
-        </Yazi>
-      </View>
+    <View style={st.kasaGolge}>
+      <LinearGradient colors={['#2A4A7E', '#0E2444', '#091A33', '#1B3A6B']} locations={[0, 0.3, 0.75, 1]} style={st.kasa}>
+        <View style={st.icCerceve}>
+          <Ray />
+          <GestureDetector gesture={hareket}>
+            <View style={[st.makara, { height: MAKARA_YUK }]}>
+              {/* Silindir yatağı: uçlar karanlık, orta aydınlık → kavis hissi. */}
+              <LinearGradient
+                pointerEvents="none"
+                colors={['#02060D', '#10284A', '#1E4478', '#10284A', '#02060D']}
+                locations={[0, 0.25, 0.5, 0.75, 1]}
+                style={StyleSheet.absoluteFill}
+              />
+              {kanunlar.map((k, i) => (
+                <Plaka key={k.id} i={i} k={k} off={off} />
+              ))}
+              {/* Üst/alt derinlik gölgesi. */}
+              <LinearGradient
+                pointerEvents="none"
+                colors={['rgba(2,6,13,0.92)', 'rgba(2,6,13,0)']}
+                style={[st.derinlik, { top: 0, height: MAKARA_YUK * 0.3 }]}
+              />
+              <LinearGradient
+                pointerEvents="none"
+                colors={['rgba(2,6,13,0)', 'rgba(2,6,13,0.92)']}
+                style={[st.derinlik, { bottom: 0, height: MAKARA_YUK * 0.3 }]}
+              />
+              {/* Seçim penceresi: altın çerçeve + cam yansıması. */}
+              <View
+                pointerEvents="none"
+                style={[st.pencere, { top: (MAKARA_YUK - (PLAKA + 10)) / 2, height: PLAKA + 10 }]}>
+                <LinearGradient
+                  colors={['rgba(255,255,255,0.32)', 'rgba(255,255,255,0.04)', 'rgba(255,255,255,0)']}
+                  locations={[0, 0.45, 1]}
+                  style={st.cam}
+                />
+              </View>
+            </View>
+          </GestureDetector>
+          <Ray sag />
+        </View>
+        {/* Seçim okları (kasanın iki yanında). */}
+        <View pointerEvents="none" style={[st.okSol, { top: 10 + MAKARA_YUK / 2 - 9 }]} />
+        <View pointerEvents="none" style={[st.okSag, { top: 10 + MAKARA_YUK / 2 - 9 }]} />
+      </LinearGradient>
     </View>
   );
 }
 
 const st = StyleSheet.create({
-  kap: { alignItems: 'stretch', gap: 2 },
-  ok: { alignSelf: 'center', width: 52, height: 32, alignItems: 'center', justifyContent: 'center' },
-  tambur: {
-    borderRadius: 26,
-    backgroundColor: ZEMIN,
-    borderLeftWidth: 4,
-    borderRightWidth: 4,
-    borderTopWidth: 1,
-    borderBottomWidth: 1,
-    borderLeftColor: '#C9A227',
-    borderRightColor: '#C9A227',
-    borderTopColor: '#E7DCC7',
-    borderBottomColor: '#E7DCC7',
-    overflow: 'hidden',
+  kasaGolge: {
+    borderRadius: 28,
     shadowColor: '#0B1F3A',
-    shadowOpacity: 0.12,
-    shadowRadius: 14,
-    shadowOffset: { width: 0, height: 6 },
-    elevation: 4,
+    shadowOpacity: 0.35,
+    shadowRadius: 18,
+    shadowOffset: { width: 0, height: 10 },
+    elevation: 10,
   },
-  liste: { flex: 1 },
-  band: {
-    position: 'absolute',
-    left: 8,
-    right: 8,
-    borderRadius: 16,
-    backgroundColor: '#F3E7C1',
+  kasa: {
+    borderRadius: 28,
+    padding: 10,
     borderWidth: 1.5,
     borderColor: '#C9A227',
   },
-  satir: {
+  icCerceve: {
+    flexDirection: 'row',
+    borderRadius: 18,
+    overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: 'rgba(246,217,138,0.55)',
+  },
+  ray: { justifyContent: 'space-evenly', alignItems: 'center' },
+  percin: {
+    width: 7,
+    height: 7,
+    borderRadius: 4,
+    borderWidth: 0.5,
+    borderColor: 'rgba(0,0,0,0.45)',
+  },
+  makara: { flex: 1, overflow: 'hidden', backgroundColor: '#02060D' },
+  plakaKap: { position: 'absolute', left: 6, right: 6 },
+  plaka: {
+    flex: 1,
+    borderRadius: 10,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
-    paddingHorizontal: 18,
+    gap: 10,
+    paddingHorizontal: 12,
+    borderBottomWidth: 2,
+    borderBottomColor: '#B9A57A',
   },
-  no: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
+  plakaUstIsik: {
+    position: 'absolute',
+    left: 8,
+    right: 8,
+    top: 1,
+    height: 1.5,
+    borderRadius: 1,
+    backgroundColor: 'rgba(255,255,255,0.95)',
+  },
+  plakaGolge: { ...StyleSheet.absoluteFillObject, borderRadius: 10, backgroundColor: '#02060D' },
+  madalya: {
+    width: 30,
+    height: 30,
+    borderRadius: 15,
     alignItems: 'center',
     justifyContent: 'center',
-    borderWidth: 1.5,
-    borderColor: 'rgba(184,137,23,0.55)',
+    borderWidth: 1,
+    borderColor: 'rgba(255,241,194,0.9)',
   },
-  noAktif: { backgroundColor: '#FFFCF5', borderColor: '#B88917' },
-  ad: { flex: 1, lineHeight: 20 },
-  solma: { position: 'absolute', left: 0, right: 0 },
-  solmaUst: { top: 0 },
-  solmaAlt: { bottom: 0 },
-  ipucu: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 6,
-    marginTop: 2,
+  ad: { flex: 1, lineHeight: 19 },
+  derinlik: { position: 'absolute', left: 0, right: 0 },
+  pencere: {
+    position: 'absolute',
+    left: 2,
+    right: 2,
+    borderRadius: 13,
+    borderWidth: 2.5,
+    borderColor: '#E9C766',
+    shadowColor: '#F6D98A',
+    shadowOpacity: 0.9,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 0 },
+    overflow: 'hidden',
+  },
+  cam: { position: 'absolute', left: 0, right: 0, top: 0, height: '55%' },
+  okSol: {
+    position: 'absolute',
+    left: -1,
+    width: 0,
+    height: 0,
+    borderTopWidth: 9,
+    borderBottomWidth: 9,
+    borderLeftWidth: 12,
+    borderTopColor: 'transparent',
+    borderBottomColor: 'transparent',
+    borderLeftColor: '#F6D98A',
+  },
+  okSag: {
+    position: 'absolute',
+    right: -1,
+    width: 0,
+    height: 0,
+    borderTopWidth: 9,
+    borderBottomWidth: 9,
+    borderRightWidth: 12,
+    borderTopColor: 'transparent',
+    borderBottomColor: 'transparent',
+    borderRightColor: '#F6D98A',
   },
 });
