@@ -4,6 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 13 Ara — Yeni açık tema, YALNIZ geliştirici (07ec480 + ESLint f95f11c). Bayrak `useNewUI()` (src/lib/yeni-ui.ts): __DEV__ ya da AsyncStorage `jsps_new_ui_unlocked="1"`; Ayarlar en alttaki "Sürüm x" satırına 3 sn içinde 7 dokunuş açar/kapatır. Yeni bileşenler src/components/yeni-ui (ana-sayfa, oyunlar, profil, ortak); Ders & Test yeni kartı mevzuat.tsx içinde (YeniKanunKart, mantık useKanunMantik — eski KanunSatir da bunu kullanıyor). Oyunlar: yeni menü üstte, oyun sayfası arkada; seçince oyunAc(id), menüye dönünce yeni menü. BlurView YOK (expo-blur derlemede değil; yeni build ister). Bayrak kapalıyken tek görünen fark: Ayarlar'ın altındaki sürüm yazısı. OTA GÖNDERİLMEDİ. Cihazda/ekranda görülmedi (web girişe yönlendiriyor). Lint: dokunulan dosyalarda yeni uyarı yok; projede eskiden kalma 33 lint hatası var.
+>
 > ### ▶ 12 Ara (3) — Paslanan kanun listesinde "+N kanun daha" düz yazıydı, basınca bir şey olmuyordu; bayrakta (giris-kutular) dokununca hepsi açılır / "Daha az göster". OTA 1.0.47 06da87a6 + 1.0.46 01c9ba71. Cihazda görülmedi.
 >
 > ### ▶ 12 Ara (2) — Menü üstündeki koyu şerit: gece zemin resmi yüzde boyuyla iOS'ta üst güvenli alan kadar kısa kalıyordu; bayrakta dört kenara yaslandı (screen.tsx arkaGorselTam). Hedef kartı altındaki istenmeyen boşluk (gokAkis büyüyordu) kalktı. OTA 1.0.47 1b6e0237 + 1.0.46 17dd9746. Cihazda görülmedi. Not: düzeltme bütün gece ekranlarını etkiler; yayında herkese açılınca hepsinde şerit gider.
