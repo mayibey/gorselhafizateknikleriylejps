@@ -1476,9 +1476,19 @@ function YeniKanunKart({
           </Yazi>
         </View>
       </View>
-      <Yazi boyut={22} agirlik="cokKalin" renk={YR.beyaz} style={yst.kanunAd}>
-        {law.ad}
-      </Yazi>
+      {/* Sabit yükseklik: ad 1-4 satır da olsa kart boyu değişmesin; daha uzun ad küçülerek sığar. */}
+      <View style={yst.kanunAdKutu}>
+        <Yazi
+          boyut={22}
+          agirlik="cokKalin"
+          renk={YR.beyaz}
+          numberOfLines={4}
+          adjustsFontSizeToFit
+          minimumFontScale={0.7}
+          style={yst.kanunAd}>
+          {law.ad}
+        </Yazi>
+      </View>
       <View style={yst.bilgiBlok}>
         {satirlar.map(([etiket, deger, vurgu]) => (
           <View key={etiket} style={yst.bilgiSatir}>
@@ -2303,8 +2313,10 @@ const yst = StyleSheet.create({
   bolum: { gap: 16, marginTop: 10 },
   bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
   kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 18, gap: 12 },
-  kanunAd: { lineHeight: 30, marginBottom: 6 },
-  bilgiBlok: { gap: 3 },
+  kanunAd: { lineHeight: 30 },
+  kanunAdKutu: { height: 124, justifyContent: 'center', marginBottom: 6 },
+  // 4 bilgi satırına yer: 'Erişim' satırı olan/olmayan kanunda kart boyu aynı kalsın.
+  bilgiBlok: { gap: 3, minHeight: 4 * 17 + 3 * 3 },
   kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   beyazEtiket: {
     paddingHorizontal: 8,
