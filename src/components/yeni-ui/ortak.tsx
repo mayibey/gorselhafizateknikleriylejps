@@ -129,7 +129,14 @@ function RadyalIsik({ id, renk }: { id: string; renk: string }) {
   );
 }
 
-/** Basınca 0.97'ye küçülen dokunulabilir kap. */
+/** Pressable'ın canlandırılabilir hâli: ölçek dönüşümü kabın KENDİSİNE uygulanır. */
+const CanliPressable = Animated.createAnimatedComponent(Pressable);
+
+/**
+ * Basınca 0.97'ye küçülen dokunulabilir kap. Stil (genişlik, flex, kenar) doğrudan dokunulan
+ * kaba verilir; ara bir katman yok — yoksa yüzde genişlikler (ör. %47 karo) iç katmana gidip
+ * dış kap daralıyordu (13 Ara web kontrolünde görüldü).
+ */
 export function Bas({
   style,
   children,
@@ -140,9 +147,14 @@ export function Bas({
   const git = (v: number) =>
     Animated.spring(olcek, { toValue: v, useNativeDriver: true, speed: 40, bounciness: 0 }).start();
   return (
-    <Pressable onPress={onPress} onPressIn={() => git(0.97)} onPressOut={() => git(1)} {...rest}>
-      <Animated.View style={[style, { transform: [{ scale: olcek }] }]}>{children}</Animated.View>
-    </Pressable>
+    <CanliPressable
+      onPress={onPress}
+      onPressIn={() => git(0.97)}
+      onPressOut={() => git(1)}
+      {...rest}
+      style={[style, { transform: [{ scale: olcek }] }]}>
+      {children}
+    </CanliPressable>
   );
 }
 
