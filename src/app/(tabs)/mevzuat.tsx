@@ -1502,6 +1502,13 @@ function OzetDugme({
   );
 }
 
+/** Rengi beyazla karıştırır (oran 0 = aynı renk, 1 = beyaz): kart üstündeki etiketler için. */
+function acikTon(hex: string, oran: number): string {
+  const n = parseInt(hex.slice(1), 16);
+  const k = (c: number) => Math.round(c + (255 - c) * oran);
+  return `#${((1 << 24) | (k((n >> 16) & 255) << 16) | (k((n >> 8) & 255) << 8) | k(n & 255)).toString(16).slice(1)}`;
+}
+
 /** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
 // Kehribar burada koyu tonda (#B8781A): açık #E2A63A üstünde beyaz yazı okunmuyordu (13 Ara web ölçümü).
 const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, '#B8781A', YR.kirmizi] as const;
@@ -1538,6 +1545,16 @@ function YeniKanunKart({
 
   const tekrarZamani = sonGun !== null && sonGun >= TEKRAR_GUN;
   const durum = tekrarZamani ? 'Tekrar zamanı' : m.bos ? 'Başlamadın' : m.tam ? 'Tamamlandı' : 'Devam ediyor';
+  // Renkler (başkan, 13 Ara: "tek renk olmasın"): etiketler kartın açık tonu, değerler beyaz,
+  // vurgu altın; durum etiketi her durumda ayrı renk.
+  const etiketRengi = acikTon(renk, 0.6);
+  const durumRenk = tekrarZamani
+    ? { zemin: '#F6D98A', yazi: '#3A2A05' }
+    : m.bos
+      ? { zemin: '#E6E9F0', yazi: '#3B4660' }
+      : m.tam
+        ? { zemin: '#C8F2DF', yazi: '#0B5A3F' }
+        : { zemin: '#D6E4FF', yazi: '#1D3566' };
   const anaMetin =
     m.indirme.durum === 'iniyor'
       ? `İniyor %${m.indirme.yuzde}`
@@ -1547,9 +1564,9 @@ function YeniKanunKart({
           ? 'Kartları tekrar et'
           : 'Kaldığın yerden devam';
 
-  const satirlar: [string, string][] = [
-    ['Kartlar', `${calisilan} / ${toplam} çalışıldı (%${yuzde})`],
-    ['Son çalışma', gunMetni(sonGun)],
+  const satirlar: [string, string, boolean?][] = [
+    ['Kartlar', `${calisilan} / ${toplam} çalışıldı`],
+    ['Son çalışma', gunMetni(sonGun), tekrarZamani],
     [
       'Testler',
       !testVar
@@ -1559,20 +1576,20 @@ function YeniKanunKart({
           : `${cozulenTestSayisi(testSonuclari, m.testAdedi)} / ${m.testAdedi} çözüldü`,
     ],
   ];
-  if (m.ucretsiz) satirlar.push(['Erişim', 'Ücretsiz']);
+  if (m.ucretsiz) satirlar.push(['Erişim', 'Ücretsiz', true]);
   else if (m.kilitli) satirlar.push(['Erişim', "Tam Erişim'de"]);
 
   return (
     <View style={yst.kanunKart}>
       <LinearGradient colors={[renk, koyulas(renk, 0.32)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
       <View style={yst.kanunUst}>
-        <View style={yst.beyazEtiket}>
-          <Yazi boyut={11} agirlik="kalin" renk={YR.beyaz}>
+        <View style={[yst.beyazEtiket, yst.noEtiket]}>
+          <Yazi boyut={11} agirlik="cokKalin" renk="#F6D98A">
             {no ? `${no} sayılı kanun` : 'Mevzuat'}
           </Yazi>
         </View>
-        <View style={[yst.beyazEtiket, tekrarZamani && yst.altinEtiket]}>
-          <Yazi boyut={11} agirlik="kalin" renk={tekrarZamani ? '#3A2A05' : YR.beyaz}>
+        <View style={[yst.beyazEtiket, { backgroundColor: durumRenk.zemin }]}>
+          <Yazi boyut={11} agirlik="cokKalin" renk={durumRenk.yazi}>
             {durum}
           </Yazi>
         </View>
@@ -1581,13 +1598,18 @@ function YeniKanunKart({
         {ad}
       </Yazi>
       <View style={yst.bilgiBlok}>
-        {satirlar.map(([etiket, deger]) => (
+        {satirlar.map(([etiket, deger, vurgu]) => (
           <View key={etiket} style={yst.bilgiSatir}>
-            <Yazi boyut={13} agirlik="kalin" renk={YR.beyaz}>
+            <Yazi boyut={13} agirlik="kalin" renk={etiketRengi}>
               {etiket}
             </Yazi>
-            <Yazi boyut={13} agirlik="cokKalin" renk={YR.beyaz} style={yst.bilgiDeger}>
+            <Yazi boyut={13} agirlik="cokKalin" renk={vurgu ? '#F6D98A' : YR.beyaz} style={yst.bilgiDeger}>
               {deger}
+              {etiket === 'Kartlar' ? (
+                <Yazi boyut={13} agirlik="cokKalin" renk="#F6D98A">
+                  {`  %${yuzde}`}
+                </Yazi>
+              ) : null}
             </Yazi>
           </View>
         ))}
@@ -2408,7 +2430,7 @@ const yst = StyleSheet.create({
     borderRadius: 999,
     backgroundColor: 'rgba(255,255,255,0.18)',
   },
-  altinEtiket: { backgroundColor: '#F6D98A' },
+  noEtiket: { backgroundColor: 'rgba(0,0,0,0.2)' },
   bilgiSatir: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12 },
   bilgiDeger: { flexShrink: 1, textAlign: 'right' },
   kanunDugmeler: { flexDirection: 'row', gap: 10, marginTop: 2 },
