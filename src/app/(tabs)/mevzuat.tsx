@@ -1,7 +1,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { useCallback, useRef, useState, type ReactNode } from 'react';
+import { Alert, Animated, Pressable, ScrollView, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
 
 import { DogrulamaKapisi } from '@/components/auth/dogrulama-kapisi';
 import { AppText } from '@/components/ui/app-text';
@@ -96,6 +96,9 @@ function MevzuatIcerik() {
   const [toplamMap, setToplamMap] = useState<Map<number, number> | null>(null);
   // law_id → SON çalışma tarihi (YYYY-MM-DD); yoksa kanun hiç çalışılmamış.
   const [sonCalisma, setSonCalisma] = useState<Map<number, string>>(new Map());
+  // YENİ AÇIK TEMA: kaydırma konumu (kanun kartlarının "rulet tamburu" efekti için).
+  const kaydirma = useRef(new Animated.Value(0)).current;
+  const { height: ekranYuk } = useWindowDimensions();
   // card_id → law_id (Devam Et için) ve kronolojik performans log'u (son çalışma).
   const [cardLawMap, setCardLawMap] = useState<Map<number, number> | null>(null);
   const [perf, setPerf] = useState<PerformansSatir[] | null>(null);
@@ -274,7 +277,7 @@ function MevzuatIcerik() {
 
   if (yeniUI) {
     return (
-      <YeniEkran>
+      <YeniEkran kaydirma={kaydirma}>
         <EkranBaslik baslik="Ders & Test" />
         <View style={yst.segment}>
           {(['müşterek', 'brans'] as const).map((b) => {
@@ -364,28 +367,33 @@ function MevzuatIcerik() {
                   .filter((l) => lawDurum(l) === 'tamam')
                   .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
                 const baslanmayanlar = gosterilen.filter((l) => lawDurum(l) === 'bos');
-                let sira = 0;
+                // Renk sırası bütün liste boyunca sürer; numara her bölümde 1'den başlar.
+                // Bölüm başlığı ve kartlar ekran gövdesinin DOĞRUDAN çocukları: kartın onLayout y'si
+                // kaydırma içeriğindeki konumu verir (rulet efekti bunu kullanır).
+                let renkSira = 0;
                 const bolum = (baslik: string, liste: LawWithCount[]) =>
-                  liste.length === 0 ? null : (
-                    <View key={baslik} style={yst.bolum}>
-                      <Yazi boyut={16} agirlik="cokKalin" renk="#14264D" style={yst.bolumBaslik}>
-                        {baslik.toLocaleUpperCase('tr')} · {liste.length}
-                      </Yazi>
-                      {liste.map((law) => (
-                        <YeniKanunKart
-                          key={law.id}
-                          law={law}
-                          sira={sira++}
-                          calisilan={ilerleme?.get(law.id) ?? 0}
-                          toplam={toplamKart(law.id)}
-                          sonGun={sonGun(law.id)}
-                          onPress={kanunaGit}
-                          testSonuclari={testSonuc.get(law.id)}
-                          testYarim={testYarim}
-                        />
-                      ))}
-                    </View>
-                  );
+                  liste.length === 0
+                    ? null
+                    : [
+                        <Yazi key={`b-${baslik}`} boyut={16} agirlik="cokKalin" renk="#14264D" style={yst.bolumBaslik}>
+                          {baslik.toLocaleUpperCase('tr')} · {liste.length}
+                        </Yazi>,
+                        ...liste.map((law, i) => (
+                          <RuletKart key={law.id} kaydirma={kaydirma} ekranYuk={ekranYuk}>
+                            <YeniKanunKart
+                              law={law}
+                              sira={renkSira++}
+                              numara={i + 1}
+                              calisilan={ilerleme?.get(law.id) ?? 0}
+                              toplam={toplamKart(law.id)}
+                              sonGun={sonGun(law.id)}
+                              onPress={kanunaGit}
+                              testSonuclari={testSonuc.get(law.id)}
+                              testYarim={testYarim}
+                            />
+                          </RuletKart>
+                        )),
+                      ];
                 return (
                   <>
                     {bolum('Devam ettiklerin', devamlar)}
@@ -1509,6 +1517,54 @@ function acikTon(hex: string, oran: number): string {
   return `#${((1 << 24) | (k((n >> 16) & 255) << 16) | (k((n >> 8) & 255) << 8) | k(n & 255)).toString(16).slice(1)}`;
 }
 
+/**
+ * "Rulet tamburu" efekti (başkan, 13 Ara): ekranın ortasındaki kart tam boy ve parlak; ortadan
+ * uzaklaştıkça hafifçe küçülür, eğilir ve söner. Kartın içerikteki konumu onLayout'tan
+ * (ekran gövdesinin doğrudan çocuğu olduğu için y = içerik konumu), kaydırma native sürücüyle.
+ */
+function RuletKart({
+  kaydirma,
+  ekranYuk,
+  children,
+}: {
+  kaydirma: Animated.Value;
+  ekranYuk: number;
+  children: ReactNode;
+}) {
+  const [konum, setKonum] = useState<{ y: number; h: number } | null>(null);
+  let stil = null;
+  if (konum) {
+    // Kart ortası ekranın ortasına (biraz yukarısına: alt bar payı) geldiğinde kaydırma değeri.
+    const orta = konum.y + konum.h / 2 - ekranYuk * 0.45;
+    const yay = ekranYuk * 0.55;
+    const aralik = [orta - yay, orta, orta + yay];
+    stil = {
+      opacity: kaydirma.interpolate({ inputRange: aralik, outputRange: [0.6, 1, 0.6], extrapolate: 'clamp' }),
+      transform: [
+        { perspective: 900 },
+        { scale: kaydirma.interpolate({ inputRange: aralik, outputRange: [0.92, 1, 0.92], extrapolate: 'clamp' }) },
+        {
+          rotateX: kaydirma.interpolate({
+            inputRange: aralik,
+            outputRange: ['-10deg', '0deg', '10deg'],
+            extrapolate: 'clamp',
+          }),
+        },
+      ],
+    };
+  }
+  return (
+    <Animated.View
+      onLayout={(e) => {
+        const { y, height } = e.nativeEvent.layout;
+        if (!konum || konum.y !== y || konum.h !== height) setKonum({ y, h: height });
+      }}
+      style={[yst.ruletKap, stil]}>
+      {children}
+    </Animated.View>
+  );
+}
+
 /** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
 // Kehribar burada koyu tonda (#B8781A): açık #E2A63A üstünde beyaz yazı okunmuyordu (13 Ara web ölçümü).
 const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, '#B8781A', YR.kirmizi] as const;
@@ -1520,6 +1576,7 @@ const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, '#B8781A',
 function YeniKanunKart({
   law,
   sira,
+  numara,
   calisilan,
   toplam,
   sonGun,
@@ -1529,6 +1586,8 @@ function YeniKanunKart({
 }: {
   law: LawWithCount;
   sira: number;
+  /** Bölüm içindeki sıra numarası (1'den). */
+  numara: number;
   calisilan: number;
   toplam: number;
   sonGun: number | null;
@@ -1538,7 +1597,6 @@ function YeniKanunKart({
 }) {
   const m = useKanunMantik({ law, calisilan, toplam, onPress, talimAc: true, testSonuclari, testYarim });
   const yuzde = toplam > 0 ? Math.min(100, Math.round((calisilan / toplam) * 100)) : 0;
-  const { no, ad } = kanunAdiBol(law.ad);
   const renk = KANUN_RENKLERI[sira % KANUN_RENKLERI.length];
   const testVar = sinavVarMi(law.id, m.brans);
   const testToplam = testVar ? testSayisi(law.id, m.brans) : 0;
@@ -1583,9 +1641,9 @@ function YeniKanunKart({
     <View style={yst.kanunKart}>
       <LinearGradient colors={[renk, koyulas(renk, 0.32)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
       <View style={yst.kanunUst}>
-        <View style={[yst.beyazEtiket, yst.noEtiket]}>
-          <Yazi boyut={11} agirlik="cokKalin" renk="#F6D98A">
-            {no ? `${no} sayılı kanun` : 'Mevzuat'}
+        <View style={yst.numara}>
+          <Yazi boyut={17} agirlik="cokKalin" renk="#F6D98A">
+            {numara}
           </Yazi>
         </View>
         <View style={[yst.beyazEtiket, { backgroundColor: durumRenk.zemin }]}>
@@ -1594,8 +1652,8 @@ function YeniKanunKart({
           </Yazi>
         </View>
       </View>
-      <Yazi boyut={21} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={2} style={yst.kanunAd}>
-        {ad}
+      <Yazi boyut={24} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={3} style={yst.kanunAd}>
+        {law.ad}
       </Yazi>
       <View style={yst.bilgiBlok}>
         {satirlar.map(([etiket, deger, vurgu]) => (
@@ -2419,9 +2477,10 @@ const yst = StyleSheet.create({
   ozet: { gap: 12, padding: 18 },
   ozetUst: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   bolum: { gap: 16, marginTop: 10 },
-  bolumBaslik: { letterSpacing: 0.4 },
+  bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
   kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 18, gap: 12 },
-  kanunAd: { lineHeight: 27, marginBottom: 4 },
+  kanunAd: { lineHeight: 30, marginBottom: 6 },
+  ruletKap: { marginBottom: 4 },
   bilgiBlok: { gap: 3 },
   kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   beyazEtiket: {
@@ -2430,7 +2489,16 @@ const yst = StyleSheet.create({
     borderRadius: 999,
     backgroundColor: 'rgba(255,255,255,0.18)',
   },
-  noEtiket: { backgroundColor: 'rgba(0,0,0,0.2)' },
+  numara: {
+    width: 36,
+    height: 36,
+    borderRadius: 18,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: 'rgba(0,0,0,0.22)',
+    borderWidth: 1.5,
+    borderColor: 'rgba(246,217,138,0.7)',
+  },
   bilgiSatir: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12 },
   bilgiDeger: { flexShrink: 1, textAlign: 'right' },
   kanunDugmeler: { flexDirection: 'row', gap: 10, marginTop: 2 },

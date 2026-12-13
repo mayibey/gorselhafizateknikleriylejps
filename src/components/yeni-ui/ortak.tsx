@@ -23,7 +23,7 @@ import {
 import Svg, { Circle, Defs, LinearGradient as SvgGradient, RadialGradient, Stop } from 'react-native-svg';
 
 import { StatusBar } from 'expo-status-bar';
-import { ActivityIndicator, ScrollView } from 'react-native';
+import { ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { MaxContentWidth } from '@/constants/theme';
@@ -432,15 +432,32 @@ export function EkranBaslik({ baslik, sag }: { baslik: string; sag?: ReactNode }
 }
 
 /** Yeni tema ekran kabı: açık zemin + kaydırılan içerik (alt bar payı dahil). */
-export function YeniEkran({ children, ust }: { children?: ReactNode; ust?: ReactNode }) {
+export function YeniEkran({
+  children,
+  ust,
+  kaydirma,
+}: {
+  children?: ReactNode;
+  ust?: ReactNode;
+  /** Verilirse dikey kaydırma konumu bu değere akar (kaydırmaya bağlı efektler için). */
+  kaydirma?: Animated.Value;
+}) {
   return (
     <SafeAreaView style={st.ekran} edges={['top', 'left', 'right']}>
       <YeniZemin />
       <StatusBar style="dark" />
       {ust}
-      <ScrollView contentContainerStyle={st.ekranIcerik} keyboardShouldPersistTaps="handled">
+      <Animated.ScrollView
+        contentContainerStyle={st.ekranIcerik}
+        keyboardShouldPersistTaps="handled"
+        scrollEventThrottle={16}
+        onScroll={
+          kaydirma
+            ? Animated.event([{ nativeEvent: { contentOffset: { y: kaydirma } } }], { useNativeDriver: true })
+            : undefined
+        }>
         <View style={st.ekranGovde}>{children}</View>
-      </ScrollView>
+      </Animated.ScrollView>
     </SafeAreaView>
   );
 }
