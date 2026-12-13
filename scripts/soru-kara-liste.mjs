@@ -51,4 +51,11 @@ export const SORU_KARA_LISTE = new Set([
   // 6 Eki 2026 — kullanıcı bildirimi (Metehan Güler): bent harfi ezberletiyor ((l)/(h)/(i)/(j)/(ı)), anlamsız trivia.
   '5809-S-018',  // 5809 m.4 "bilgi güvenliği ve haberleşme gizliliğinin gözetilmesi" hangi bentte
   '31039-S-011', // Kimlik Kartı Yön. "geçici ... inci maddesi" boşluğuna madde NUMARASI (13 Ara)
+  'R-BIG-S-001', // BİG Rehberi künye ezberi: yayımlayan kurum, kökte zaten yazıyor (13 Ara)
+  'R-BIG-S-002', // BİG Rehberi künye ezberi: yayım tarihi (13 Ara)
+  'R-BIG-S-006', // BİG Rehberi künye ezberi: kaç alan (13 Ara)
+  'R-BIG-S-007', // BİG Rehberi künye ezberi: kaç ana başlık (13 Ara)
+  'R-BIG-S-008', // BİG Rehberi künye ezberi: kaç tedbir maddesi (13 Ara)
+  'R-BIG-S-009', // BİG Rehberi künye ezberi: en çok maddeli başlık sayısı (13 Ara)
+  'R-BIG-S-012', // BİG Rehberi künye ezberi: İngilizce terimin Türkçesi (13 Ara)
 ]);

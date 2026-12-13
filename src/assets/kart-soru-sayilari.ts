@@ -103,7 +103,7 @@ export const KART_SORU_SAYILARI: Record<number, number> = {
   100: 24,
   101: 27,
   102: 41,
-  103: 30,
+  103: 229,
   104: 47,
   105: 34,
   106: 36,
