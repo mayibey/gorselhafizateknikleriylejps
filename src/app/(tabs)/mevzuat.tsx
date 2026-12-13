@@ -1,7 +1,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useRef, useState, type ReactNode } from 'react';
-import { Alert, Animated, Pressable, ScrollView, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
+import { useCallback, useState } from 'react';
+import { Alert, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { DogrulamaKapisi } from '@/components/auth/dogrulama-kapisi';
 import { AppText } from '@/components/ui/app-text';
@@ -35,13 +35,12 @@ import {
   Bas,
   CamKart,
   EkranBaslik,
-  HeroKart,
-  IlerlemeCubuk,
   YR,
   Yazi,
   YeniEkran,
   koyulas,
 } from '@/components/yeni-ui/ortak';
+import { KanunCarki } from '@/components/yeni-ui/kanun-carki';
 
 // Filtre çipleri (ilerleme bazlı, elde süzme — yeni sorgu yok).
 const CIPLER = [
@@ -96,9 +95,8 @@ function MevzuatIcerik() {
   const [toplamMap, setToplamMap] = useState<Map<number, number> | null>(null);
   // law_id → SON çalışma tarihi (YYYY-MM-DD); yoksa kanun hiç çalışılmamış.
   const [sonCalisma, setSonCalisma] = useState<Map<number, string>>(new Map());
-  // YENİ AÇIK TEMA: kaydırma konumu (kanun kartlarının "rulet tamburu" efekti için).
-  const kaydirma = useRef(new Animated.Value(0)).current;
-  const { height: ekranYuk } = useWindowDimensions();
+  // YENİ AÇIK TEMA: kanun çarkında seçili kanun (id; sıra değişse de seçim korunur).
+  const [carkSecId, setCarkSecId] = useState<number | null>(null);
   // card_id → law_id (Devam Et için) ve kronolojik performans log'u (son çalışma).
   const [cardLawMap, setCardLawMap] = useState<Map<number, number> | null>(null);
   const [perf, setPerf] = useState<PerformansSatir[] | null>(null);
@@ -277,7 +275,7 @@ function MevzuatIcerik() {
 
   if (yeniUI) {
     return (
-      <YeniEkran kaydirma={kaydirma}>
+      <YeniEkran>
         <EkranBaslik baslik="Ders & Test" />
         <View style={yst.segment}>
           {(['müşterek', 'brans'] as const).map((b) => {
@@ -306,16 +304,6 @@ function MevzuatIcerik() {
           />
         ) : (
           <>
-            {laws !== null && !hata && musterek.length > 0 ? (
-              <YeniOzetKart
-                kanunlar={musterek}
-                ilerleme={lawIlerleme}
-                sonGun={sonGun}
-                onKanun={kanunaGit}
-                testSonuc={testSonuc}
-                testYarim={testYarim}
-              />
-            ) : null}
             <View style={yst.aramaSatir}>
               <CamKart style={yst.aramaKutu}>
                 <MaterialCommunityIcons name="magnify" size={20} color={YR.metinSoluk} />
@@ -367,38 +355,37 @@ function MevzuatIcerik() {
                   .filter((l) => lawDurum(l) === 'tamam')
                   .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
                 const baslanmayanlar = gosterilen.filter((l) => lawDurum(l) === 'bos');
-                // Renk sırası bütün liste boyunca sürer; numara her bölümde 1'den başlar.
-                // Bölüm başlığı ve kartlar ekran gövdesinin DOĞRUDAN çocukları: kartın onLayout y'si
-                // kaydırma içeriğindeki konumu verir (rulet efekti bunu kullanır).
-                let renkSira = 0;
-                const bolum = (baslik: string, liste: LawWithCount[]) =>
-                  liste.length === 0
-                    ? null
-                    : [
-                        <Yazi key={`b-${baslik}`} boyut={16} agirlik="cokKalin" renk="#14264D" style={yst.bolumBaslik}>
-                          {baslik.toLocaleUpperCase('tr')} · {liste.length}
-                        </Yazi>,
-                        ...liste.map((law, i) => (
-                          <RuletKart key={law.id} kaydirma={kaydirma} ekranYuk={ekranYuk}>
-                            <YeniKanunKart
-                              law={law}
-                              sira={renkSira++}
-                              numara={i + 1}
-                              calisilan={ilerleme?.get(law.id) ?? 0}
-                              toplam={toplamKart(law.id)}
-                              sonGun={sonGun(law.id)}
-                              onPress={kanunaGit}
-                              testSonuclari={testSonuc.get(law.id)}
-                              testYarim={testYarim}
-                            />
-                          </RuletKart>
-                        )),
-                      ];
+                // Çark sırası: yarım kalanlar → tekrar sırası → başlanmamışlar. Başta kaldığın kanun seçili.
+                const sirali = [...devamlar, ...tekrarlar, ...baslanmayanlar];
+                let secili = sirali.findIndex((l) => l.id === carkSecId);
+                if (secili < 0) secili = Math.max(0, sirali.findIndex((l) => l.id === devamLaw?.id));
+                const law = sirali[secili];
+                const yuzdeOf = (l: LawWithCount) => {
+                  const t = toplamKart(l.id);
+                  return t > 0 ? Math.min(100, Math.round(((ilerleme?.get(l.id) ?? 0) / t) * 100)) : 0;
+                };
                 return (
                   <>
-                    {bolum('Devam ettiklerin', devamlar)}
-                    {bolum('Tekrar sırası', tekrarlar)}
-                    {bolum('Başlamadıkların', baslanmayanlar)}
+                    <KanunCarki
+                      key={`${blok}|${q}`}
+                      kanunlar={sirali.map((l) => ({ id: l.id, ad: l.ad, yuzde: yuzdeOf(l) }))}
+                      secili={secili}
+                      onSecim={(i) => setCarkSecId(sirali[i]?.id ?? null)}
+                    />
+                    {law ? (
+                      <YeniKanunKart
+                        key={law.id}
+                        law={law}
+                        sira={secili}
+                        numara={secili + 1}
+                        calisilan={ilerleme?.get(law.id) ?? 0}
+                        toplam={toplamKart(law.id)}
+                        sonGun={sonGun(law.id)}
+                        onPress={kanunaGit}
+                        testSonuclari={testSonuc.get(law.id)}
+                        testYarim={testYarim}
+                      />
+                    ) : null}
                   </>
                 );
               })()
@@ -1393,176 +1380,11 @@ function gunMetni(g: number | null): string {
   return `${g} gün önce`;
 }
 
-/** "5237 sayılı Türk Ceza Kanunu" → { no: '5237', ad: 'Türk Ceza Kanunu' }. */
-function kanunAdiBol(tamAd: string): { no: string | null; ad: string } {
-  const no = tamAd.match(/^(\d+)/)?.[1] ?? null;
-  const ad = tamAd.replace(/^\d+\s+sayılı\s+/i, '').trim() || tamAd;
-  return { no, ad };
-}
-
-/**
- * YENİ AÇIK TEMA — Ders & Test özet kartı (13 Ara 2026, sadeleşmiş). Görünen bölümdeki bütün
- * kanunlardan hesaplanır (aramadan etkilenmez). "Sıradaki tekrar" = tamamlanmış kanunlardan
- * son çalışması en eski olan; yoksa yarım kalan en son kanun, o da yoksa ilk kanun.
- */
-function YeniOzetKart({
-  kanunlar,
-  ilerleme,
-  sonGun,
-  onKanun,
-  testSonuc,
-  testYarim,
-}: {
-  kanunlar: LawWithCount[];
-  ilerleme: Map<number, { calisilan: number; toplam: number }>;
-  sonGun: (id: number) => number | null;
-  onKanun: (law: LawWithCount) => void;
-  testSonuc: Map<number, Map<number, SinavSonuc>>;
-  testYarim?: Set<string>;
-}) {
-  let calisilan = 0;
-  let toplam = 0;
-  let biten = 0;
-  let tekrarKanun: LawWithCount | null = null;
-  let devamKanun: LawWithCount | null = null;
-  for (const l of kanunlar) {
-    const il = ilerleme.get(l.id);
-    const c = il?.calisilan ?? 0;
-    const t = il?.toplam ?? 0;
-    calisilan += Math.min(c, t);
-    toplam += t;
-    const g = sonGun(l.id) ?? -1;
-    if (t > 0 && c >= t) {
-      biten++;
-      if (!tekrarKanun || g > (sonGun(tekrarKanun.id) ?? -1)) tekrarKanun = l;
-    } else if (c > 0) {
-      if (!devamKanun || g < (sonGun(devamKanun.id) ?? Infinity)) devamKanun = l;
-    }
-  }
-  const yuzde = toplam > 0 ? Math.round((calisilan / toplam) * 100) : 0;
-  const hedef = tekrarKanun ?? devamKanun ?? kanunlar[0];
-  const etiket = tekrarKanun ? 'Sıradaki tekrar' : devamKanun ? 'Kaldığın yer' : 'Başlangıç';
-  const dugme = tekrarKanun ? 'Tekrara başla' : devamKanun ? 'Kaldığın yerden devam' : 'Çalışmaya başla';
-  return (
-    <HeroKart style={yst.ozet}>
-      <View style={yst.ozetUst}>
-        <Yazi boyut={40} agirlik="cokKalin" renk={YR.beyaz}>
-          %{yuzde}
-        </Yazi>
-        <View style={yst.esnek}>
-          <Yazi boyut={16} agirlik="cokKalin" renk={YR.beyaz}>
-            {biten} / {kanunlar.length} kanun bitti
-          </Yazi>
-          <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.72)">
-            {calisilan} / {toplam} kart
-          </Yazi>
-        </View>
-      </View>
-      <IlerlemeCubuk yuzde={yuzde} koyu ince />
-      {hedef ? (
-        <>
-          <Yazi boyut={13} agirlik="yari" renk="rgba(255,255,255,0.8)" numberOfLines={2}>
-            {etiket}:{' '}
-            <Yazi boyut={13} agirlik="cokKalin" renk={YR.altinEtiket}>
-              {kanunAdiBol(hedef.ad).ad}
-            </Yazi>
-          </Yazi>
-          <OzetDugme
-            law={hedef}
-            metin={dugme}
-            calisilan={ilerleme.get(hedef.id)?.calisilan ?? 0}
-            toplam={ilerleme.get(hedef.id)?.toplam ?? 0}
-            onKanun={onKanun}
-            testSonuclari={testSonuc.get(hedef.id)}
-            testYarim={testYarim}
-          />
-        </>
-      ) : null}
-    </HeroKart>
-  );
-}
-
-/** Özet kartının düğmesi: o kanunun satırıyla AYNI kapıdan (kilit, indirme) çalışmayı açar. */
-function OzetDugme({
-  law,
-  metin,
-  calisilan,
-  toplam,
-  onKanun,
-  testSonuclari,
-  testYarim,
-}: {
-  law: LawWithCount;
-  metin: string;
-  calisilan: number;
-  toplam: number;
-  onKanun: (law: LawWithCount) => void;
-  testSonuclari?: Map<number, SinavSonuc>;
-  testYarim?: Set<string>;
-}) {
-  const m = useKanunMantik({ law, calisilan, toplam, onPress: onKanun, talimAc: true, testSonuclari, testYarim });
-  return (
-    <AltinButon
-      metin={m.indirme.durum === 'iniyor' ? `İniyor %${m.indirme.yuzde}` : metin}
-      ikon="play"
-      onPress={m.satiraBas}
-    />
-  );
-}
-
 /** Rengi beyazla karıştırır (oran 0 = aynı renk, 1 = beyaz): kart üstündeki etiketler için. */
 function acikTon(hex: string, oran: number): string {
   const n = parseInt(hex.slice(1), 16);
   const k = (c: number) => Math.round(c + (255 - c) * oran);
   return `#${((1 << 24) | (k((n >> 16) & 255) << 16) | (k((n >> 8) & 255) << 8) | k(n & 255)).toString(16).slice(1)}`;
-}
-
-/**
- * "Rulet tamburu" efekti (başkan, 13 Ara): ekranın ortasındaki kart tam boy ve parlak; ortadan
- * uzaklaştıkça hafifçe küçülür, eğilir ve söner. Kartın içerikteki konumu onLayout'tan
- * (ekran gövdesinin doğrudan çocuğu olduğu için y = içerik konumu), kaydırma native sürücüyle.
- */
-function RuletKart({
-  kaydirma,
-  ekranYuk,
-  children,
-}: {
-  kaydirma: Animated.Value;
-  ekranYuk: number;
-  children: ReactNode;
-}) {
-  const [konum, setKonum] = useState<{ y: number; h: number } | null>(null);
-  let stil = null;
-  if (konum) {
-    // Kart ortası ekranın ortasına (biraz yukarısına: alt bar payı) geldiğinde kaydırma değeri.
-    const orta = konum.y + konum.h / 2 - ekranYuk * 0.45;
-    const yay = ekranYuk * 0.55;
-    const aralik = [orta - yay, orta, orta + yay];
-    stil = {
-      opacity: kaydirma.interpolate({ inputRange: aralik, outputRange: [0.6, 1, 0.6], extrapolate: 'clamp' }),
-      transform: [
-        { perspective: 900 },
-        { scale: kaydirma.interpolate({ inputRange: aralik, outputRange: [0.92, 1, 0.92], extrapolate: 'clamp' }) },
-        {
-          rotateX: kaydirma.interpolate({
-            inputRange: aralik,
-            outputRange: ['-10deg', '0deg', '10deg'],
-            extrapolate: 'clamp',
-          }),
-        },
-      ],
-    };
-  }
-  return (
-    <Animated.View
-      onLayout={(e) => {
-        const { y, height } = e.nativeEvent.layout;
-        if (!konum || konum.y !== y || konum.h !== height) setKonum({ y, h: height });
-      }}
-      style={[yst.ruletKap, stil]}>
-      {children}
-    </Animated.View>
-  );
 }
 
 /** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
