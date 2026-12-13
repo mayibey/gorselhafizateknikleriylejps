@@ -134,6 +134,12 @@ export function kunye(ad) {
     [/Genelgesi$/, "'ne"],
     [/Kararname(si)?$/, "'ye"],
     [/Esasları$/, "'na"],
+    // 13 Ara: "…Güvenlik Rehberi'e göre" kırığı (MEBS Rehber soruları) — eksik kurallar.
+    [/Rehberi$/, "'ne"],
+    [/Rehber$/, "'e"],
+    [/Talimatı$/, "'na"],
+    [/Kılavuzu$/, "'na"],
+    [/Planı$/, "'na"],
   ];
   for (const [r, ek] of kural) if (r.test(t)) return t + ek + ' göre';
   return t + "'e göre";
@@ -632,7 +638,9 @@ export function denetle(q, lawId) {
   // Karşılaştırma BÜYÜK/küçük harf duyarsız: kaynak metinde ad bazen TAMAMI BÜYÜK yazılı
   // ve künye ikinci kez ekleniyordu.
   const iz = ad.slice(0, Math.min(28, ad.length)).toLocaleLowerCase('tr');
-  if (!nihai.slice(0, 260).toLocaleLowerCase('tr').includes(iz)) {
+  // 13 Ara: vaka köklerinde ad olaydan SONRA gelir (gerçek sınav kalıbı); 260 karakter sınırı
+  // uzun olaylarda adı göremiyor, başa ikinci kez ekliyordu. Bütün kökte aranır.
+  if (!nihai.toLocaleLowerCase('tr').includes(iz)) {
     nihai = onEkle(kunye(ad), nihai);
   }
   // Son kapı: kopuk atıf ("… Yönetmeliği -c: '…'") düzeltmeden SONRA oluşuyor; ezber
