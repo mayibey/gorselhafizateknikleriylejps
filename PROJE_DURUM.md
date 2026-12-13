@@ -4,6 +4,8 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### ▶ 13 Ara (15) — Ders & Test kanun kartı sabit boy: ad kutusu 4 satır sabit (uzun ad küçülür), bilgi bloğu 4 satır yeri. Web: 7 kanunda kart 320 px. OTA yalnız başkan. Cihazda görülmedi.
+>
 > ### ▶ 13 Ara (14) — Ders & Test: soluk isim yok, adlar 3 satır, kartta tam ad + listeden seçim hatası düzeltildi (79edef6). İsim sütunu yalnız önceki/seçili/sonraki tam renk; ipucu satırı kalktı; kart başlığı kesilmiyor. Hata: dönerken ekranın geriden gelen seçimi topun dönüşünü kesiyordu; son 4 sn'de bildirilen seçimler yok sayılıyor. Web: 1→20, 20→2, 2→25, 25→9 doğru. OTA yalnız başkan: 1.0.47 04430dde + 1.0.46 7fb761bc. Cihazda görülmedi.
 >
 > ### ▶ 13 Ara (13) — Ders & Test: TABANCA TOPU GERİ + İSİM SÜTUNU + TÜM KANUNLAR LİSTESİ (762f84d). Başkan ekran görüntüsünde topu "güzel olmuş gibi" buldu; istek: hepsini bir arada hızlı görmek. Top solda, sağında isim sütunu (seçili ortada altın bant, öncekiler üstte, sonrakiler altta sönerek; birlikte kayar; sütunu çekince top döner; isme dokununca oraya döner). Topa basılı tut ya da "Tüm kanunlar (N)" → alttan tam liste (numara, ad, yüzde), seçince top dönerek gelir. Web'de ölçüldü: sütun çekme 1→5, listeden 10→24 ve 24→7, basılı tutma listeyi açıyor. Bir kez koordinatla tıklamada 23 yerine 10 seçildi, tekrarlanmadı (web kaydırma kaynaklı olabilir; cihazda bak). Diğer ekranlar + alt çubuk eski hâlinde (898fdc3). OTA GİTTİ yalnız başkan: 1.0.47 2bec79c2 + 1.0.46 2a406fda. Cihazda görülmedi.
