@@ -277,7 +277,7 @@ function MevzuatIcerik() {
   if (yeniUI) {
     return (
       <YeniEkran kaydirmaKapali={carkTutuyor}>
-        <EkranBaslik baslik="Ders & Test" />
+        <EkranBaslik baslik="Konu Anlatımı & Test" />
         <View style={yst.segment}>
           {(['müşterek', 'brans'] as const).map((b) => {
             const aktif = blok === b;
@@ -407,7 +407,7 @@ function MevzuatIcerik() {
 
   return (
     <Screen
-      title={kutular ? 'Ders & Test' : 'Mevzuat'}
+      title={kutular ? 'Konu Anlatımı & Test' : 'Mevzuat'}
       // GECE TEMASI (IMG_3129 mock, 11 Ağu): bayraklıda Mevzuat da petrol gece + marka başlık.
       koyu={talimBurada}
       marka={talimBurada}

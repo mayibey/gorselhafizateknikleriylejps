@@ -1606,7 +1606,7 @@ export default function KarargahScreen() {
 function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: number }) {
   const router = useRouter();
   const kutular: { ad: string; alt: string; ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; git: () => void }[] = [
-    { ad: 'Ders & Test', alt: 'Konu anlatımı ve testler', ikon: 'book-open-variant', git: () => router.push('/mevzuat') },
+    { ad: 'Konu Anlatımı & Test', alt: 'Kanun kanun çalış, test çöz', ikon: 'book-open-variant', git: () => router.push('/mevzuat') },
     { ad: 'Deneme Merkezi', alt: 'Karma deneme sınavları', ikon: 'clipboard-check-outline', git: () => router.push('/tatbikat') },
     { ad: 'Oyun Merkezi', alt: 'Oynayarak öğren', ikon: 'gamepad-variant', git: () => router.push('/er-meydani') },
     { ad: 'Altın Özet', alt: 'Özet kitaplar', ikon: 'book-open-page-variant', git: () => router.push('/altin-ozet') },

@@ -221,7 +221,7 @@ export default function TabsLayout() {
       />
       <Tabs.Screen
         name="mevzuat"
-        options={{ title: kutular ? 'Ders & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
+        options={{ title: kutular ? 'Konu & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
       />
       {/* ORTA — Oyunlar (altın vurgulu). Er Meydanı bu bölümün ilk oyunu. */}
       <Tabs.Screen

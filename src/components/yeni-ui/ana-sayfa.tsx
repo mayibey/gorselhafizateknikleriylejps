@@ -50,7 +50,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   const [hepsi, setHepsi] = useState(false);
 
   const karolar = [
-    { ad: 'Ders & Test', alt: 'Konu anlatımı ve testler', ikon: 'book-open-variant' as const, renk: YR.lacivert, git: () => router.push('/mevzuat') },
+    { ad: 'Konu Anlatımı & Test', alt: 'Kanun kanun çalış, test çöz', ikon: 'book-open-variant' as const, renk: YR.lacivert, git: () => router.push('/mevzuat') },
     { ad: 'Deneme Merkezi', alt: 'Karma deneme sınavları', ikon: 'clipboard-check-outline' as const, renk: YR.zumrut, git: () => router.push('/tatbikat') },
     { ad: 'Oyun Merkezi', alt: 'Oynayarak öğren', ikon: 'gamepad-variant' as const, renk: YR.petrol, git: () => router.push('/er-meydani') },
     { ad: 'Altın Özet', alt: 'Özet kitaplar', ikon: 'book-open-page-variant' as const, renk: YR.kehribar, git: () => router.push('/altin-ozet') },
