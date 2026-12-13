@@ -41,6 +41,9 @@ import { LAW_KLASOR } from '@/db/seed';
 import { maddeEtiket } from '@/lib/madde-etiket';
 import { hafifDokun, ortaDokun } from '@/lib/dokunus';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
+import { YeniAnaSayfa } from '@/components/yeni-ui/ana-sayfa';
+import { YeniDurum } from '@/components/yeni-ui/ortak';
 import { ayarOku } from '@/lib/uzak-ayar';
 // KaldiginYerKarti/TatbikatYarim: 11 Ağu "%100 aynısı" yerleşiminde ekrandan kalktı
 // (bileşenler duruyor — geri istenirse import edip yerine koy).
@@ -94,6 +97,27 @@ const VARSAYILAN_DUYURU = {
   metin:
     'Gelecek JSPS sınavına yönelik uygulama güncelleme çalışmalarımız başlamıştır. Yeni içerik ve geliştirmeleri hazır oldukça buradan duyuracağız.',
 };
+/** Duyuru verisi (sunucu ayarı, yoksa varsayılan). `aktif` false iken sunucuya gitmez. */
+function useKarargahDuyuru(aktif = true) {
+  const [duyuru, setDuyuru] = useState(VARSAYILAN_DUYURU);
+  useEffect(() => {
+    if (!aktif) return;
+    let iptal = false;
+    ayarOku('karargah_duyuru').then((ham) => {
+      try {
+        const d = ham ? (JSON.parse(ham) as { baslik?: string; metin?: string }) : null;
+        if (!iptal && d?.baslik && d?.metin) setDuyuru({ baslik: d.baslik, metin: d.metin });
+      } catch {
+        // bozuk JSON → varsayılan kalır
+      }
+    });
+    return () => {
+      iptal = true;
+    };
+  }, [aktif]);
+  return duyuru;
+}
+
 function KarargahDuyuru({ kompakt }: { kompakt?: boolean }) {
   const [duyuru, setDuyuru] = useState(VARSAYILAN_DUYURU);
   // kompakt (giris-kutular, 11 Ara): yalnız başlık görünür; dokununca metin açılır —
@@ -289,6 +313,9 @@ export default function KarargahScreen() {
   // HAREKÂT MERKEZİ + eksik taraması (29 Eyl 2026): yalnız başkanda (kişisel bayrak), deneme aşaması.
   const masaAcik = useKisiselOzellik('eksik-tarama');
   const kutular = useKisiselOzellik('giris-kutular');
+  // YENİ AÇIK TEMA (13 Ara 2026): yalnız geliştiricide (lib/yeni-ui). Kapalıyken ekran birebir eski.
+  const yeniUI = useNewUI();
+  const yeniDuyuru = useKarargahDuyuru(yeniUI && duyuruAcik);
   // Tekrar Zamanı yarım kartı: dokununca paslanan kanun listesi açılır (10 Ağu gece yerleşimi).
   const [tekrarAcik, setTekrarAcik] = useState(false);
   // 12 Ara (başkan: "+24'e basınca bir şey açılmıyor"): bayrakta '+N kanun daha' dokununca hepsi açılır.
@@ -523,6 +550,42 @@ export default function KarargahScreen() {
   // GÜNLÜK DİLİM: emir günlüktür — halka = bugün bitirilen zayıf mevzi / bugünkü hedef (en çok GUNLUK_DILIM).
   const hedef = Math.min(GUNLUK_DILIM, bugunZayif + bekleyen);
   const kalan = Math.max(0, hedef - bugunZayif);
+
+  // Hedef kartının düğmesi — eski ekrandaki eylemin AYNISI (yeni tema da bunu çağırır).
+  const hedefCalis = () => {
+    ortaDokun();
+    if (bos && hicCalisilan) {
+      kapidanGec(TCK_LAW_ID, 'Türk Ceza Kanunu', () =>
+        router.push({ pathname: '/patika', params: { lawId: String(TCK_LAW_ID) } }),
+      );
+    } else if (bos) router.push('/mevzuat');
+    else router.push({ pathname: '/akis', params: { mod: 'zayif', adet: String(kalan > 0 ? kalan : GUNLUK_DILIM) } });
+  };
+
+  if (yeniUI) {
+    if (hata || queue === null) return <YeniDurum baslik="Ana Sayfa" hata={hata} onTekrar={yukle} />;
+    return (
+      <>
+        <IndirimHatirlatma />
+        <YeniAnaSayfa
+          baslik="Ana Sayfa"
+          duyuru={duyuruAcik ? yeniDuyuru : null}
+          bos={bos}
+          hicCalisilan={hicCalisilan}
+          bugunZayif={bugunZayif}
+          hedef={hedef}
+          kalan={kalan}
+          bekleyen={bekleyen}
+          sonKonu={sonKonu}
+          ctaMetin={bos ? (hicCalisilan ? 'Çalışmaya başla' : 'Yeni konu seç') : 'Kartları çalış'}
+          onCalis={hedefCalis}
+          unutulan={unutulan}
+          masaAcik={masaAcik}
+        />
+        <IndirModal />
+      </>
+    );
+  }
 
   if (hata) {
     return (

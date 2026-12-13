@@ -1,7 +1,8 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
-import { Platform, Pressable, StyleSheet, View } from 'react-native';
+import { useCallback, useRef, useState } from 'react';
+import Constants from 'expo-constants';
+import { Alert, Platform, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
@@ -15,6 +16,7 @@ import { useKisiselOzellik } from '@/lib/ozellik';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { RUTBELER } from '@/lib/rutbe-store';
+import { yeniUiCevir } from '@/lib/yeni-ui';
 
 type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -123,7 +125,34 @@ export default function AyarlarScreen() {
           onPress={() => router.push('/admin')}
         />
       ) : null}
+      <SurumSatiri gece={gece} />
     </Screen>
+  );
+}
+
+/**
+ * SÜRÜM SATIRI (13 Ara 2026). Geliştirici kapısı: 3 sn içinde 7 dokunuş yeni açık temayı
+ * (lib/yeni-ui) bu cihazda açar/kapatır. Normal kullanıcı için yalnız sürüm yazısıdır.
+ */
+function SurumSatiri({ gece }: { gece: boolean }) {
+  const dokunuslar = useRef<number[]>([]);
+  const surum = Constants.expoConfig?.version ?? '';
+  const bas = () => {
+    const simdi = Date.now();
+    dokunuslar.current = [...dokunuslar.current.filter((t) => simdi - t < 3000), simdi];
+    if (dokunuslar.current.length >= 7) {
+      dokunuslar.current = [];
+      void yeniUiCevir().then((acik) =>
+        Alert.alert('Yeni tasarım', acik ? 'Yeni açık tema bu cihazda açıldı.' : 'Yeni açık tema kapatıldı.'),
+      );
+    }
+  };
+  return (
+    <Pressable onPress={bas} style={styles.surum} accessibilityRole="text" accessibilityLabel={`Sürüm ${surum}`}>
+      <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>
+        Sürüm {surum}
+      </AppText>
+    </Pressable>
   );
 }
 
@@ -187,6 +216,10 @@ function Satir({
 const styles = StyleSheet.create({
   baslikUst: {
     marginTop: Spacing.three,
+  },
+  surum: {
+    alignItems: 'center',
+    paddingVertical: Spacing.three,
   },
   satir: {
     flexDirection: 'row',
