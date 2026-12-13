@@ -1,46 +1,52 @@
 /**
- * KANUN MAKARASI (yeni açık tema, başkan isteği 13 Ara 2026: "gerçek oyun animasyonu gibi, 3D").
+ * KANUN TOPU (yeni açık tema, başkan isteği 13 Ara 2026: "rulet silahının yuvası gibi, 3D").
  *
- * Slot makinesi makarası: kanun plakaları gerçek bir SİLİNDİRİN üstünde durur. Her plaka
- * silindir açısına göre konumlanır (y = R·sinθ), yüksekliği cosθ ile basılır (silindir izdüşümü) ve
- * arkaya döndükçe kararır (gölge = 1 − cosθ). Parmakla fırlatılır; bırakınca hız korunarak
- * savrulur, dişliye oturur gibi yayla (hafif esneyerek) en yakın plakaya oturur.
- * Her plaka geçişinde "çıt" sesi + seçim titreşimi, oturunca tok titreşim.
- * Bütün hareket UI iş parçacığında (Reanimated); JS yalnız plaka değişince ve oturunca çalışır.
+ * Önden görülen altı yuvalı tabanca topu. Mavi çelik gövde, kenarda oluklar, kalınlık (arka disk),
+ * ortada mil; yuvalarda pirinç fişek dipleri ve üstlerinde kanun numarası. Tepedeki yuva namlu
+ * hizasında (altın çerçeve) = seçili kanun.
+ *
+ * Çevirme: parmak topun etrafında daire çizer, top parmağın AÇISINI birebir izler. Bırakınca açısal
+ * hızla savrulur, sert yayla yuvaya "klak" diye oturur. Her yuva geçişinde çıt + titreşim ve
+ * seçim ANINDA bildirilir (alttaki kart beklemeden değişir).
+ *
+ * Yuva sayısı 6, kanun sayısı daha fazla: yuva içerikleri seçili kanuna göre kaydırılır (tepe = seçili,
+ * saat yönünde +1, +2, +3; ters yönde −1, −2). Listenin uçlarında yuvalar boş kalır (gerçek top gibi).
+ * Not: gerçek 3D eğim (rotateX) KULLANILMAZ; iOS'ta katman kesilmesi yapıyor (13 Ara kaydı).
+ * Derinlik çizimle verilir: arka disk (kalınlık), sabit ışık, iç gölgeli yuvalar.
  */
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useEffect, useRef } from 'react';
-import { Platform, StyleSheet, View } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { Platform, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import Reanimated, {
   cancelAnimation,
   runOnJS,
   useAnimatedReaction,
   useAnimatedStyle,
-  useReducedMotion,
   useSharedValue,
   withSpring,
   type SharedValue,
 } from 'react-native-reanimated';
+import Svg, { Circle, ClipPath, Defs, Ellipse, G, LinearGradient as SvgLG, Path, RadialGradient, Stop } from 'react-native-svg';
 
-import { o } from '@/lib/ekran-olcek';
-
-import { Yazi } from './ortak';
-
-// Geometri ekran ölçeğine bağlı (olcek-yama StyleSheet'i çarpar; hareket hesabı da aynı sayıyı
-// kullanmalı). Bu yüzden geometriye bağlı ölçüler StyleSheet'te değil, satır içi verilir.
-const H = o(68); // plaka adımı
-const ADIM = (21 * Math.PI) / 180; // komşu plakalar arası silindir açısı
-const R = H / (2 * Math.sin(ADIM / 2)); // silindir yarıçapı (komşu plakalar tam bitişik)
-const MAKARA_YUK = Math.round(2 * R * Math.sin((70 * Math.PI) / 180)); // ±70° görünür
-const PLAKA = H - 4;
-const RAY = o(16);
+import { Bas, Yazi } from './ortak';
 
 export type CarkKanun = { id: number; ad: string; yuzde: number };
 
-/** "Çıt" sesi: küçük oynatıcı havuzu (hızlı savurmada sesler üst üste binebilsin). */
+const YUVA = 6;
+const ADIM = 360 / YUVA; // derece
+// Çizim viewBox ölçüleri (300 birimlik kare, altta kalınlık için +22).
+const VB = 300;
+const KALINLIK = 22;
+const MERKEZ = 150;
+const DIS_R = 140;
+const HALKA_R = 84; // yuva merkezlerinin yarıçapı
+const YUVA_R = 35;
+
+/** "Çıt" sesi: küçük oynatıcı havuzu. */
 function useTikSesi() {
   const havuz = useRef<AudioPlayer[]>([]);
   const sira = useRef(0);
@@ -48,11 +54,11 @@ function useTikSesi() {
     try {
       for (let i = 0; i < 4; i++) {
         const p = createAudioPlayer(require('../../../assets/ui/cark-tik.wav'));
-        p.volume = 0.5;
+        p.volume = 0.55;
         havuz.current.push(p);
       }
     } catch {
-      // Ses açılamazsa makara sessiz döner.
+      // Ses açılamazsa top sessiz döner.
     }
     const liste = havuz.current;
     return () => {
@@ -75,66 +81,85 @@ function useTikSesi() {
   };
 }
 
-/** Silindir üstündeki tek plaka. */
-function Plaka({ i, k, off }: { i: number; k: CarkKanun; off: SharedValue<number> }) {
-  const konum = useAnimatedStyle(() => {
-    const th = ((i * H - off.value) / H) * ADIM;
-    if (Math.abs(th) > 1.5) return { opacity: 0, transform: [{ translateY: 0 }, { scaleY: 1 }, { scaleX: 1 }] };
-    const c = Math.cos(th);
-    // GERÇEK rotateX KULLANILMAZ: iOS'ta eğik katmanın arkaya düşen yarısı düz kardeş katmanların
-    // arkasına gömülüp plaka yarıdan kesiliyordu (13 Ara telefon kaydı). Silindir izdüşümü:
-    // yükseklik cosθ ile basılır (iOS tarih seçicisinin yaptığı gibi), kenarlar hafif daralır.
-    return {
-      opacity: 1,
-      zIndex: Math.round(c * 100),
-      transform: [{ translateY: R * Math.sin(th) }, { scaleY: Math.max(0.05, c) }, { scaleX: 0.9 + 0.1 * c }],
-    };
-  });
-  const golge = useAnimatedStyle(() => {
-    const th = ((i * H - off.value) / H) * ADIM;
-    return { opacity: Math.min(0.8, (1 - Math.cos(th)) * 2.2) };
-  });
+/** Topun dönen gövdesi (çelik, oluklar, boş yuva delikleri, mil). */
+function Govde() {
+  const oluklar = [];
+  const delikler = [];
+  for (let k = 0; k < YUVA; k++) {
+    const a = k * ADIM;
+    oluklar.push(
+      <G key={`o${k}`} rotation={a + ADIM / 2} origin={`${MERKEZ}, ${MERKEZ}`}>
+        <Ellipse cx={MERKEZ} cy={MERKEZ - 136} rx={13} ry={26} fill="url(#oluk)" clipPath="url(#govdeKes)" />
+      </G>,
+    );
+    const r = (a * Math.PI) / 180;
+    const x = MERKEZ + HALKA_R * Math.sin(r);
+    const y = MERKEZ - HALKA_R * Math.cos(r);
+    delikler.push(
+      <G key={`d${k}`}>
+        <Circle cx={x} cy={y} r={YUVA_R + 3} fill="url(#pah)" />
+        <Circle cx={x} cy={y} r={YUVA_R} fill="url(#delik)" />
+      </G>,
+    );
+  }
   return (
-    <Reanimated.View
-      style={[st.plakaKap, { top: (MAKARA_YUK - PLAKA) / 2, height: PLAKA }, konum]}
-      accessible
-      accessibilityLabel={`${i + 1}. ${k.ad}, yüzde ${k.yuzde}`}>
-      <LinearGradient colors={['#FFFDF7', '#F6EEDB', '#E9DCBC']} locations={[0, 0.55, 1]} style={st.plaka}>
-        <LinearGradient colors={['#F6D98A', '#C9A227', '#9A7413']} style={st.madalya}>
-          <Yazi boyut={14} agirlik="cokKalin" renk="#0B1F3A">
-            {i + 1}
-          </Yazi>
-        </LinearGradient>
-        <Yazi boyut={15} agirlik="cokKalin" renk="#0B1F3A" numberOfLines={2} style={st.ad}>
-          {k.ad}
-        </Yazi>
-        <Yazi boyut={14} agirlik="cokKalin" renk="#8A5A12">
-          %{k.yuzde}
-        </Yazi>
-      </LinearGradient>
-      {/* Plakanın üst kenarı parlak, alt kenarı koyu: kabartma hissi. */}
-      <View pointerEvents="none" style={st.plakaUstIsik} />
-      <Reanimated.View pointerEvents="none" style={[st.plakaGolge, golge]} />
-    </Reanimated.View>
+    <>
+      <Defs>
+        <ClipPath id="govdeKes">
+          <Circle cx={MERKEZ} cy={MERKEZ} r={DIS_R} />
+        </ClipPath>
+      </Defs>
+      <Circle cx={MERKEZ} cy={MERKEZ} r={DIS_R} fill="url(#celik)" />
+      <Circle cx={MERKEZ} cy={MERKEZ} r={DIS_R - 6} fill="none" stroke="rgba(255,255,255,0.10)" strokeWidth={2} />
+      {oluklar}
+      {delikler}
+      <Circle cx={MERKEZ} cy={MERKEZ} r={24} fill="url(#mil)" />
+      <Circle cx={MERKEZ} cy={MERKEZ} r={9} fill="#0A0F18" />
+      <Circle cx={MERKEZ - 3} cy={MERKEZ - 3} r={3} fill="rgba(255,255,255,0.35)" />
+    </>
   );
 }
 
-function Percin() {
-  return <LinearGradient colors={['#FFF1C2', '#B88917', '#5E4308']} style={st.percin} />;
-}
-
-function Ray({ sag }: { sag?: boolean }) {
+/** Bir yuvadaki fişek dibi (dik durur, yalnız konumu döner). */
+function Fisek({
+  k,
+  aci,
+  olcek,
+  no,
+  secili,
+}: {
+  k: number;
+  aci: SharedValue<number>;
+  olcek: number;
+  no: number | null;
+  secili: boolean;
+}) {
+  const boy = (YUVA_R - 5) * 2 * olcek;
+  const stil = useAnimatedStyle(() => {
+    const r = ((aci.value + k * ADIM) * Math.PI) / 180;
+    return {
+      transform: [
+        { translateX: (MERKEZ + HALKA_R * Math.sin(r)) * olcek - boy / 2 },
+        { translateY: (MERKEZ - HALKA_R * Math.cos(r)) * olcek - boy / 2 },
+      ],
+    };
+  });
+  if (no === null) return null;
   return (
-    <LinearGradient
-      colors={sag ? ['#7A5A0C', '#E9C766', '#B88917', '#5E4308'] : ['#5E4308', '#B88917', '#E9C766', '#7A5A0C']}
-      start={{ x: 0, y: 0.5 }}
-      end={{ x: 1, y: 0.5 }}
-      style={[st.ray, { width: RAY }]}>
-      <Percin />
-      <Percin />
-      <Percin />
-      <Percin />
-    </LinearGradient>
+    <Reanimated.View pointerEvents="none" style={[st.fisekKap, { width: boy, height: boy }, stil]}>
+      <LinearGradient
+        colors={['#FFF1C2', '#E2B048', '#A87C14', '#6E4F08']}
+        locations={[0, 0.35, 0.75, 1]}
+        start={{ x: 0.2, y: 0 }}
+        end={{ x: 0.8, y: 1 }}
+        style={[st.fisek, { borderRadius: boy / 2 }]}>
+        <View style={[st.fisekIc, { borderRadius: boy / 2 }]}>
+          <Yazi boyut={secili ? 19 : 16} agirlik="cokKalin" renk="#2A1C02" style={st.fisekNo}>
+            {no}
+          </Yazi>
+        </View>
+      </LinearGradient>
+    </Reanimated.View>
   );
 }
 
@@ -146,265 +171,326 @@ export function KanunCarki({
 }: {
   kanunlar: CarkKanun[];
   secili: number;
-  /** Makara bir plakaya OTURUNCA çağrılır (savrulurken değil). */
+  /** Seçili kanun değiştiği AN çağrılır (çevirirken her yuva geçişinde). */
   onSecim: (i: number) => void;
-  /** Parmak makaraya değince true, kalkınca false (sayfa kaydırmasını durdurmak için). */
+  /** Parmak topa değince true, kalkınca false (sayfa kaydırmasını durdurmak için). */
   onDokunma?: (aktif: boolean) => void;
 }) {
+  const { width } = useWindowDimensions();
+  const cap = Math.min(width - 96, 300);
+  const olcek = cap / VB;
   const n = kanunlar.length;
-  const enCok = Math.max(0, (n - 1) * H);
-  const azHareket = useReducedMotion();
-  // Açılışta makara birkaç plaka geriden dönerek gelir (oyun makinesi gibi).
-  const off = useSharedValue(azHareket ? secili * H : Math.min(n - 1, secili + 6) * H);
-  const bas = useSharedValue(0);
-  // Bırakınca gidilen plaka (-1 = yok). Makara gözle oraya varınca tok titreşim verilir.
-  const hedefSv = useSharedValue(-1);
+  const enAz = -(n - 1) * ADIM; // en son kanun tepede
+
+  // Açı (derece, saat yönü +). Kanun i tepedeyken aci = −i·60.
+  // Açılışta top hafifçe sallanır: çevrilebilir olduğu anlaşılsın.
+  const aci = useSharedValue(-secili * ADIM + 22);
+  const oncekiAci = useSharedValue(0);
   const tik = useTikSesi();
+  const [taban, setTaban] = useState(secili);
   const sonSecim = useRef(secili);
 
-  const gecis = () => {
+  const gecis = (i: number) => {
     tik();
     if (Platform.OS !== 'web') Haptics.selectionAsync().catch(() => {});
-  };
-  const otur = () => {
-    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => {});
-  };
-  // Alttaki kart parmak kalktığı AN hedef kanuna geçer (yayın uzun sönüm kuyruğunu beklemez;
-  // 13 Ara web ölçümü: withSpring "bitti" geri çağrısı gözle durduktan 3+ sn sonra geliyordu).
-  const secimBildir = (i: number) => {
+    setTaban(i);
     if (i !== sonSecim.current) {
       sonSecim.current = i;
       onSecim(i);
     }
   };
+  const klak = () => {
+    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy).catch(() => {});
+  };
   const dokunma = (a: boolean) => onDokunma?.(a);
 
-  const oturt = (hedef: number, hiz = 0) => {
+  const yay = { damping: 24, stiffness: 420, mass: 0.7 };
+
+  const yuvayaOtur = (hedef: number, hiz = 0) => {
     'worklet';
     const t = Math.max(0, Math.min(n - 1, hedef));
-    hedefSv.value = t;
-    runOnJS(secimBildir)(t);
-    off.value = withSpring(t * H, { velocity: hiz, damping: 17, stiffness: 150, mass: 1 });
+    aci.value = withSpring(-t * ADIM, { ...yay, velocity: hiz }, (bitti) => {
+      if (bitti) runOnJS(klak)();
+    });
   };
 
-  // Açılış dönüşü.
   useEffect(() => {
-    if (!azHareket) {
-      off.value = withSpring(secili * H, { damping: 15, stiffness: 55, mass: 1.2 });
-    }
+    aci.value = withSpring(-secili * ADIM, { damping: 9, stiffness: 260, mass: 0.6 });
     // yalnız ilk açılışta
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Dışarıdan seçim değişirse (liste yenilendi) makarayı oraya çevir.
+  // Dışarıdan seçim değişirse (liste yenilendi) topu oraya çevir.
   useEffect(() => {
     if (secili !== sonSecim.current) {
       sonSecim.current = secili;
-      off.value = withSpring(secili * H, { damping: 17, stiffness: 150 });
+      setTaban(secili);
+      aci.value = withSpring(-secili * ADIM, yay);
     }
-  }, [secili, off]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [secili]);
 
-  // Her plaka geçişi → çıt + titreşim.
+  // Her yuva geçişi → çıt + titreşim + seçim (anında).
   useAnimatedReaction(
-    () => Math.max(0, Math.min(n - 1, Math.round(off.value / H))),
+    () => Math.max(0, Math.min(n - 1, Math.round(-aci.value / ADIM))),
     (simdi, once) => {
-      if (once !== null && simdi !== once) runOnJS(gecis)();
+      if (once !== null && simdi !== once) runOnJS(gecis)(simdi);
     },
   );
 
-  // Makara hedefe ilk vardığı an "klak" (tok titreşim).
-  useAnimatedReaction(
-    () => hedefSv.value >= 0 && Math.abs(off.value - hedefSv.value * H) < 2,
-    (vardi, once) => {
-      if (vardi && !once) {
-        hedefSv.value = -1;
-        runOnJS(otur)();
-      }
-    },
-  );
-
-  const surukle = Gesture.Pan()
-    .activeOffsetY([-4, 4])
-    .onBegin(() => {
-      cancelAnimation(off);
-      hedefSv.value = -1;
-      bas.value = off.value;
+  const merkezPx = MERKEZ * olcek;
+  const cevir = Gesture.Pan()
+    .minDistance(2)
+    .onBegin((e) => {
+      cancelAnimation(aci);
+      oncekiAci.value = (Math.atan2(e.x - merkezPx, -(e.y - merkezPx)) * 180) / Math.PI;
       runOnJS(dokunma)(true);
     })
     .onUpdate((e) => {
-      const x = bas.value - e.translationY;
-      // Uçlarda lastik gibi direnç.
-      off.value = x < 0 ? x * 0.35 : x > enCok ? enCok + (x - enCok) * 0.35 : x;
+      const a = (Math.atan2(e.x - merkezPx, -(e.y - merkezPx)) * 180) / Math.PI;
+      let d = a - oncekiAci.value;
+      if (d > 180) d -= 360;
+      if (d < -180) d += 360;
+      oncekiAci.value = a;
+      let yeni = aci.value + d;
+      // Uçlarda direnç.
+      if (yeni > 0) yeni = aci.value + d * 0.3;
+      if (yeni < enAz) yeni = aci.value + d * 0.3;
+      aci.value = yeni;
     })
     .onEnd((e) => {
-      const hiz = -e.velocityY;
-      const tahmin = off.value + hiz * 0.32;
-      oturt(Math.round(tahmin / H), hiz);
+      const rx = e.x - merkezPx;
+      const ry = e.y - merkezPx;
+      const r2 = Math.max(400, rx * rx + ry * ry);
+      const w = (((rx * e.velocityY - ry * e.velocityX) / r2) * 180) / Math.PI; // derece/sn, saat yönü +
+      const tahmin = aci.value + w * 0.22;
+      yuvayaOtur(Math.round(-tahmin / ADIM), w);
     })
     .onFinalize(() => {
       runOnJS(dokunma)(false);
     });
 
-  // Üstteki/alttaki plakaya dokununca oraya döner.
+  // Bir yuvaya dokununca o yuva tepeye gelir.
   const dokun = Gesture.Tap().onEnd((e) => {
-    const dy = e.y - MAKARA_YUK / 2;
-    const th = Math.asin(Math.max(-0.99, Math.min(0.99, dy / R)));
-    const k = Math.round(th / ADIM);
-    const simdiki = Math.round(off.value / H);
-    if (k !== 0) oturt(simdiki + k);
+    const rx = e.x - merkezPx;
+    const ry = e.y - merkezPx;
+    const r = Math.sqrt(rx * rx + ry * ry) / olcek;
+    if (Math.abs(r - HALKA_R) > YUVA_R + 8) return;
+    const a = (Math.atan2(rx, -ry) * 180) / Math.PI;
+    const d = Math.round(a / ADIM);
+    if (d === 0) return;
+    const simdi = Math.round(-aci.value / ADIM);
+    yuvayaOtur(simdi + d);
   });
 
-  const hareket = Gesture.Race(surukle, dokun);
+  const hareket = Gesture.Race(cevir, dokun);
+
+  const govdeStil = useAnimatedStyle(() => ({ transform: [{ rotate: `${aci.value}deg` }] }));
+
+  // Yuva k'nin gösterdiği kanun: tepe = taban, saat yönünde +1..+3, ters yönde −1..−2.
+  const yuvaKanun = (k: number) => {
+    let d = (((k - taban) % YUVA) + YUVA) % YUVA;
+    if (d > 3) d -= YUVA;
+    const i = taban + d;
+    return i >= 0 && i < n ? i : null;
+  };
+
+  const adimAt = (yon: number) => {
+    const t = Math.max(0, Math.min(n - 1, sonSecim.current + yon));
+    aci.value = withSpring(-t * ADIM, yay, (bitti) => {
+      if (bitti) runOnJS(klak)();
+    });
+  };
+
+  const yuk = (VB + KALINLIK) * olcek;
 
   return (
-    <View style={st.kasaGolge}>
-      <LinearGradient colors={['#2A4A7E', '#0E2444', '#091A33', '#1B3A6B']} locations={[0, 0.3, 0.75, 1]} style={st.kasa}>
-        <View style={st.icCerceve}>
-          <Ray />
-          <GestureDetector gesture={hareket}>
-            <View style={[st.makara, { height: MAKARA_YUK }]}>
-              {/* Silindir yatağı: uçlar karanlık, orta aydınlık → kavis hissi. */}
-              <LinearGradient
-                pointerEvents="none"
-                colors={['#02060D', '#10284A', '#1E4478', '#10284A', '#02060D']}
-                locations={[0, 0.25, 0.5, 0.75, 1]}
-                style={StyleSheet.absoluteFill}
+    <View style={st.kap}>
+      <View style={st.sira}>
+        <Bas
+          onPress={() => adimAt(-1)}
+          disabled={secili <= 0}
+          accessibilityRole="button"
+          accessibilityLabel="Önceki kanun"
+          style={[st.yanDugme, secili <= 0 && st.pasif]}>
+          <MaterialCommunityIcons name="rotate-left" size={24} color="#0B1F3A" />
+          <Yazi boyut={11} agirlik="cokKalin" renk="#0B1F3A">
+            Önceki
+          </Yazi>
+        </Bas>
+
+        <GestureDetector gesture={hareket}>
+          <View style={{ width: cap, height: yuk }}>
+            {/* Zemin gölgesi + kalınlık (arka disk) — sabit. */}
+            <Svg width={cap} height={yuk} viewBox={`0 0 ${VB} ${VB + KALINLIK}`} style={StyleSheet.absoluteFill}>
+              <Defs>
+                <RadialGradient id="zemin" cx="50%" cy="50%" r="50%">
+                  <Stop offset="0" stopColor="#0B1F3A" stopOpacity="0.45" />
+                  <Stop offset="1" stopColor="#0B1F3A" stopOpacity="0" />
+                </RadialGradient>
+                <SvgLG id="yan" x1="0" y1="0" x2="1" y2="0">
+                  <Stop offset="0" stopColor="#0A1220" />
+                  <Stop offset="0.3" stopColor="#2C3E5E" />
+                  <Stop offset="0.55" stopColor="#4A6088" />
+                  <Stop offset="0.8" stopColor="#1C2A44" />
+                  <Stop offset="1" stopColor="#070C16" />
+                </SvgLG>
+              </Defs>
+              <Ellipse cx={MERKEZ} cy={MERKEZ + KALINLIK + 8} rx={DIS_R + 6} ry={DIS_R - 10} fill="url(#zemin)" />
+              <Circle cx={MERKEZ} cy={MERKEZ + KALINLIK} r={DIS_R} fill="url(#yan)" />
+              {/* Arka diskte de oluk izleri: kalınlık hissi. */}
+              <Path
+                d={`M ${MERKEZ - DIS_R} ${MERKEZ} L ${MERKEZ - DIS_R} ${MERKEZ + KALINLIK} M ${MERKEZ + DIS_R} ${MERKEZ} L ${MERKEZ + DIS_R} ${MERKEZ + KALINLIK}`}
+                stroke="#05080E"
+                strokeWidth={1}
               />
-              {kanunlar.map((k, i) => (
-                <Plaka key={k.id} i={i} k={k} off={off} />
-              ))}
-              {/* Üst/alt derinlik gölgesi. */}
-              <LinearGradient
-                pointerEvents="none"
-                colors={['rgba(2,6,13,0.85)', 'rgba(2,6,13,0)']}
-                style={[st.derinlik, { top: 0, height: MAKARA_YUK * 0.2 }]}
-              />
-              <LinearGradient
-                pointerEvents="none"
-                colors={['rgba(2,6,13,0)', 'rgba(2,6,13,0.85)']}
-                style={[st.derinlik, { bottom: 0, height: MAKARA_YUK * 0.2 }]}
-              />
-              {/* Seçim penceresi: altın çerçeve + cam yansıması. */}
-              <View
-                pointerEvents="none"
-                style={[st.pencere, { top: (MAKARA_YUK - (PLAKA + 10)) / 2, height: PLAKA + 10 }]}>
-                <LinearGradient
-                  colors={['rgba(255,255,255,0.32)', 'rgba(255,255,255,0.04)', 'rgba(255,255,255,0)']}
-                  locations={[0, 0.45, 1]}
-                  style={st.cam}
+            </Svg>
+
+            {/* Dönen gövde. */}
+            <Reanimated.View style={[{ width: cap, height: cap }, govdeStil]}>
+              <Svg width={cap} height={cap} viewBox={`0 0 ${VB} ${VB}`}>
+                <Defs>
+                  <RadialGradient id="celik" cx="38%" cy="32%" r="75%">
+                    <Stop offset="0" stopColor="#8A9CBF" />
+                    <Stop offset="0.35" stopColor="#4C6189" />
+                    <Stop offset="0.75" stopColor="#22314F" />
+                    <Stop offset="1" stopColor="#0C1424" />
+                  </RadialGradient>
+                  <SvgLG id="oluk" x1="0" y1="0" x2="1" y2="0">
+                    <Stop offset="0" stopColor="#060B14" />
+                    <Stop offset="0.5" stopColor="#1A2740" />
+                    <Stop offset="1" stopColor="#5D7298" />
+                  </SvgLG>
+                  <RadialGradient id="delik" cx="50%" cy="50%" r="50%">
+                    <Stop offset="0" stopColor="#000000" />
+                    <Stop offset="0.75" stopColor="#05080E" />
+                    <Stop offset="1" stopColor="#2A3550" />
+                  </RadialGradient>
+                  <SvgLG id="pah" x1="0" y1="0" x2="1" y2="1">
+                    <Stop offset="0" stopColor="#0A1220" />
+                    <Stop offset="1" stopColor="#9DB0D2" />
+                  </SvgLG>
+                  <RadialGradient id="mil" cx="40%" cy="35%" r="65%">
+                    <Stop offset="0" stopColor="#C9D4E8" />
+                    <Stop offset="0.5" stopColor="#6A7DA2" />
+                    <Stop offset="1" stopColor="#1A2540" />
+                  </RadialGradient>
+                </Defs>
+                <Govde />
+              </Svg>
+            </Reanimated.View>
+
+            {/* Fişek dipleri (dik durur, topla birlikte konum değiştirir). */}
+            {Array.from({ length: YUVA }, (_, k) => {
+              const i = yuvaKanun(k);
+              return (
+                <Fisek
+                  key={k}
+                  k={k}
+                  aci={aci}
+                  olcek={olcek}
+                  no={i === null ? null : i + 1}
+                  secili={i === taban}
                 />
-              </View>
-            </View>
-          </GestureDetector>
-          <Ray sag />
-        </View>
-        {/* Seçim okları (kasanın iki yanında). */}
-        <View pointerEvents="none" style={[st.okSol, { top: 10 + MAKARA_YUK / 2 - 9 }]} />
-        <View pointerEvents="none" style={[st.okSag, { top: 10 + MAKARA_YUK / 2 - 9 }]} />
-      </LinearGradient>
+              );
+            })}
+
+            {/* Sabit ışık (metal döner, ışık dönmez) + namlu hizası. */}
+            <Svg
+              pointerEvents="none"
+              width={cap}
+              height={cap}
+              viewBox={`0 0 ${VB} ${VB}`}
+              style={StyleSheet.absoluteFill}>
+              <Defs>
+                <SvgLG id="parlama" x1="0" y1="0" x2="1" y2="1">
+                  <Stop offset="0" stopColor="#FFFFFF" stopOpacity="0.38" />
+                  <Stop offset="0.45" stopColor="#FFFFFF" stopOpacity="0" />
+                </SvgLG>
+              </Defs>
+              <Circle cx={MERKEZ} cy={MERKEZ} r={DIS_R} fill="url(#parlama)" />
+              <Circle cx={MERKEZ} cy={MERKEZ} r={DIS_R} fill="none" stroke="#0A1220" strokeWidth={2} />
+              <Circle
+                cx={MERKEZ}
+                cy={MERKEZ - HALKA_R}
+                r={YUVA_R + 6}
+                fill="none"
+                stroke="#F6D98A"
+                strokeWidth={4}
+              />
+              <Circle
+                cx={MERKEZ}
+                cy={MERKEZ - HALKA_R}
+                r={YUVA_R + 10}
+                fill="none"
+                stroke="rgba(246,217,138,0.35)"
+                strokeWidth={3}
+              />
+              {/* Namlu işareti (tepede altın üçgen). */}
+              <Path
+                d={`M ${MERKEZ - 12} 0 L ${MERKEZ + 12} 0 L ${MERKEZ} 14 Z`}
+                fill="#F6D98A"
+                stroke="#8A5A12"
+                strokeWidth={1}
+              />
+            </Svg>
+          </View>
+        </GestureDetector>
+
+        <Bas
+          onPress={() => adimAt(1)}
+          disabled={secili >= n - 1}
+          accessibilityRole="button"
+          accessibilityLabel="Sonraki kanun"
+          style={[st.yanDugme, secili >= n - 1 && st.pasif]}>
+          <MaterialCommunityIcons name="rotate-right" size={24} color="#0B1F3A" />
+          <Yazi boyut={11} agirlik="cokKalin" renk="#0B1F3A">
+            Sonraki
+          </Yazi>
+        </Bas>
+      </View>
+      <View style={st.ipucu}>
+        <MaterialCommunityIcons name="gesture-swipe" size={18} color="#6E6047" />
+        <Yazi boyut={13} agirlik="kalin" renk="#6E6047">
+          Topu parmağınla çevir, tepedeki yuva seçili kanun
+        </Yazi>
+      </View>
     </View>
   );
 }
 
 const st = StyleSheet.create({
-  kasaGolge: {
-    borderRadius: 28,
-    shadowColor: '#0B1F3A',
-    shadowOpacity: 0.35,
-    shadowRadius: 18,
-    shadowOffset: { width: 0, height: 10 },
-    elevation: 10,
-  },
-  kasa: {
-    borderRadius: 28,
-    padding: 10,
-    borderWidth: 1.5,
+  kap: { alignItems: 'center', gap: 6 },
+  sira: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 },
+  yanDugme: {
+    width: 42,
+    paddingVertical: 10,
+    borderRadius: 14,
+    alignItems: 'center',
+    gap: 2,
+    backgroundColor: '#F3E7C1',
+    borderWidth: 1,
     borderColor: '#C9A227',
   },
-  icCerceve: {
-    flexDirection: 'row',
-    borderRadius: 18,
-    overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: 'rgba(246,217,138,0.55)',
-  },
-  ray: { justifyContent: 'space-evenly', alignItems: 'center' },
-  percin: {
-    width: 7,
-    height: 7,
-    borderRadius: 4,
-    borderWidth: 0.5,
-    borderColor: 'rgba(0,0,0,0.45)',
-  },
-  makara: { flex: 1, overflow: 'hidden', backgroundColor: '#02060D' },
-  plakaKap: { position: 'absolute', left: 6, right: 6 },
-  plaka: {
+  pasif: { opacity: 0.35 },
+  fisekKap: { position: 'absolute', left: 0, top: 0 },
+  fisek: {
     flex: 1,
-    borderRadius: 10,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 10,
-    paddingHorizontal: 12,
-    borderBottomWidth: 2,
-    borderBottomColor: '#B9A57A',
+    padding: 4,
+    shadowColor: '#000',
+    shadowOpacity: 0.5,
+    shadowRadius: 3,
+    shadowOffset: { width: 1, height: 2 },
+    elevation: 3,
   },
-  plakaUstIsik: {
-    position: 'absolute',
-    left: 8,
-    right: 8,
-    top: 1,
-    height: 1.5,
-    borderRadius: 1,
-    backgroundColor: 'rgba(255,255,255,0.95)',
-  },
-  plakaGolge: { ...StyleSheet.absoluteFillObject, borderRadius: 10, backgroundColor: '#02060D' },
-  madalya: {
-    width: 30,
-    height: 30,
-    borderRadius: 15,
+  fisekIc: {
+    flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: 'rgba(255,241,194,0.9)',
+    borderWidth: 1.5,
+    borderColor: 'rgba(110,79,8,0.7)',
+    backgroundColor: 'rgba(255,241,194,0.18)',
   },
-  ad: { flex: 1, lineHeight: 19 },
-  derinlik: { position: 'absolute', left: 0, right: 0 },
-  pencere: {
-    position: 'absolute',
-    left: 2,
-    right: 2,
-    borderRadius: 13,
-    borderWidth: 2.5,
-    borderColor: '#E9C766',
-    shadowColor: '#F6D98A',
-    shadowOpacity: 0.9,
-    shadowRadius: 10,
-    shadowOffset: { width: 0, height: 0 },
-    overflow: 'hidden',
-  },
-  cam: { position: 'absolute', left: 0, right: 0, top: 0, height: '55%' },
-  okSol: {
-    position: 'absolute',
-    left: -1,
-    width: 0,
-    height: 0,
-    borderTopWidth: 9,
-    borderBottomWidth: 9,
-    borderLeftWidth: 12,
-    borderTopColor: 'transparent',
-    borderBottomColor: 'transparent',
-    borderLeftColor: '#F6D98A',
-  },
-  okSag: {
-    position: 'absolute',
-    right: -1,
-    width: 0,
-    height: 0,
-    borderTopWidth: 9,
-    borderBottomWidth: 9,
-    borderRightWidth: 12,
-    borderTopColor: 'transparent',
-    borderBottomColor: 'transparent',
-    borderRightColor: '#F6D98A',
-  },
+  fisekNo: { textAlign: 'center' },
+  ipucu: { flexDirection: 'row', alignItems: 'center', gap: 6 },
 });

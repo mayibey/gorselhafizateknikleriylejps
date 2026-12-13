@@ -41,7 +41,6 @@ import {
   koyulas,
 } from '@/components/yeni-ui/ortak';
 import { KanunCarki } from '@/components/yeni-ui/kanun-carki';
-import Reanimated, { FadeInDown } from 'react-native-reanimated';
 
 // Filtre çipleri (ilerleme bazlı, elde süzme — yeni sorgu yok).
 const CIPLER = [
@@ -375,11 +374,7 @@ function MevzuatIcerik() {
                       onSecim={(i) => setCarkSecId(sirali[i]?.id ?? null)}
                       onDokunma={setCarkTutuyor}
                     />
-                    <Yazi boyut={12} renk={YR.metinSoluk} style={yst.carkIpucu}>
-                      Makarayı parmağınla çevir, kanun seç
-                    </Yazi>
                     {law ? (
-                      <Reanimated.View key={law.id} entering={FadeInDown.springify().damping(16)}>
                       <YeniKanunKart
                         key={law.id}
                         law={law}
@@ -392,7 +387,6 @@ function MevzuatIcerik() {
                         testSonuclari={testSonuc.get(law.id)}
                         testYarim={testYarim}
                       />
-                      </Reanimated.View>
                     ) : null}
                   </>
                 );
@@ -2310,7 +2304,6 @@ const yst = StyleSheet.create({
   bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
   kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 18, gap: 12 },
   kanunAd: { lineHeight: 30, marginBottom: 6 },
-  carkIpucu: { textAlign: 'center', marginTop: -4 },
   bilgiBlok: { gap: 3 },
   kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   beyazEtiket: {
