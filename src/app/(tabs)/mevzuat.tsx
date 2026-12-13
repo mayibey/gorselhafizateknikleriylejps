@@ -1427,6 +1427,11 @@ function YeniKanunKart({
   testYarim?: Set<string>;
 }) {
   const m = useKanunMantik({ law, calisilan, toplam, onPress, talimAc: true, testSonuclari, testYarim });
+  // 13 Ara: iPhone'un kendiliğinden küçültmesi uzun adı çok küçültüyor, satır aralığı ise büyük kalıyordu.
+  // Artık ad, görünmez bir kopyayla 20 puntoda ölçülür: 3 satıra sığıyorsa büyük, sığmıyorsa 16 punto 4 satır.
+  // Ölçüm gelene kadar (ve web'de) uzunluğa göre tahmin edilir.
+  const [adOlcum, setAdOlcum] = useState<{ id: number; uzun: boolean } | null>(null);
+  const uzunAd = adOlcum?.id === law.id ? adOlcum.uzun : law.ad.length > 112;
   const yuzde = toplam > 0 ? Math.min(100, Math.round((calisilan / toplam) * 100)) : 0;
   const renk = KANUN_RENKLERI[sira % KANUN_RENKLERI.length];
   const testVar = sinavVarMi(law.id, m.brans);
@@ -1485,14 +1490,24 @@ function YeniKanunKart({
       </View>
       {/* Sabit yükseklik: ad 1-4 satır da olsa kart boyu değişmesin; daha uzun ad küçülerek sığar. */}
       <View style={yst.kanunAdKutu}>
+        <View style={yst.kanunAdOlcu} pointerEvents="none" importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+          <Yazi
+            boyut={20}
+            agirlik="cokKalin"
+            style={yst.kanunAd}
+            onTextLayout={(e) => {
+              const uzun = e.nativeEvent.lines.length > 3;
+              if (adOlcum?.id !== law.id || adOlcum.uzun !== uzun) setAdOlcum({ id: law.id, uzun });
+            }}>
+            {law.ad}
+          </Yazi>
+        </View>
         <Yazi
-          boyut={20}
+          boyut={uzunAd ? 16 : 20}
           agirlik="cokKalin"
           renk={YR.beyaz}
-          numberOfLines={3}
-          adjustsFontSizeToFit
-          minimumFontScale={0.65}
-          style={yst.kanunAd}>
+          numberOfLines={uzunAd ? 4 : 3}
+          style={uzunAd ? yst.kanunAdKucuk : yst.kanunAd}>
           {law.ad}
         </Yazi>
       </View>
@@ -2322,9 +2337,11 @@ const yst = StyleSheet.create({
   bolum: { gap: 16, marginTop: 10 },
   bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
   kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 16, gap: 10 },
-  kanunAd: { lineHeight: 25 },
+  kanunAd: { lineHeight: o(25) },
+  kanunAdKucuk: { lineHeight: o(18.5) },
+  kanunAdOlcu: { position: 'absolute', left: 0, right: 0, top: 0, opacity: 0 },
   // Sabit 3 satır: ad kısa da uzun da olsa kart boyu aynı.
-  kanunAdKutu: { height: 75, justifyContent: 'center' },
+  kanunAdKutu: { height: o(75), justifyContent: 'center' },
   bilgiBlok: { flexDirection: 'row', gap: 6 },
   bilgiKutu: {
     flex: 1,
