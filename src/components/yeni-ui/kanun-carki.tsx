@@ -2,7 +2,7 @@
  * KANUN MAKARASI (yeni açık tema, başkan isteği 13 Ara 2026: "gerçek oyun animasyonu gibi, 3D").
  *
  * Slot makinesi makarası: kanun plakaları gerçek bir SİLİNDİRİN üstünde durur. Her plaka
- * silindir açısına göre konumlanır (y = R·sinθ), kendi ekseninde eğilir (rotateX = θ) ve
+ * silindir açısına göre konumlanır (y = R·sinθ), yüksekliği cosθ ile basılır (silindir izdüşümü) ve
  * arkaya döndükçe kararır (gölge = 1 − cosθ). Parmakla fırlatılır; bırakınca hız korunarak
  * savrulur, dişliye oturur gibi yayla (hafif esneyerek) en yakın plakaya oturur.
  * Her plaka geçişinde "çıt" sesi + seçim titreşimi, oturunca tok titreşim.
@@ -31,10 +31,10 @@ import { Yazi } from './ortak';
 
 // Geometri ekran ölçeğine bağlı (olcek-yama StyleSheet'i çarpar; hareket hesabı da aynı sayıyı
 // kullanmalı). Bu yüzden geometriye bağlı ölçüler StyleSheet'te değil, satır içi verilir.
-const H = o(64); // plaka adımı
-const ADIM = (24 * Math.PI) / 180; // komşu plakalar arası silindir açısı
+const H = o(68); // plaka adımı
+const ADIM = (21 * Math.PI) / 180; // komşu plakalar arası silindir açısı
 const R = H / (2 * Math.sin(ADIM / 2)); // silindir yarıçapı (komşu plakalar tam bitişik)
-const MAKARA_YUK = Math.round(2 * R * Math.sin((76 * Math.PI) / 180)); // ±76° görünür
+const MAKARA_YUK = Math.round(2 * R * Math.sin((70 * Math.PI) / 180)); // ±70° görünür
 const PLAKA = H - 4;
 const RAY = o(16);
 
@@ -79,22 +79,20 @@ function useTikSesi() {
 function Plaka({ i, k, off }: { i: number; k: CarkKanun; off: SharedValue<number> }) {
   const konum = useAnimatedStyle(() => {
     const th = ((i * H - off.value) / H) * ADIM;
-    if (Math.abs(th) > 1.45) return { opacity: 0, transform: [{ translateY: 0 }] };
+    if (Math.abs(th) > 1.5) return { opacity: 0, transform: [{ translateY: 0 }, { scaleY: 1 }, { scaleX: 1 }] };
     const c = Math.cos(th);
+    // GERÇEK rotateX KULLANILMAZ: iOS'ta eğik katmanın arkaya düşen yarısı düz kardeş katmanların
+    // arkasına gömülüp plaka yarıdan kesiliyordu (13 Ara telefon kaydı). Silindir izdüşümü:
+    // yükseklik cosθ ile basılır (iOS tarih seçicisinin yaptığı gibi), kenarlar hafif daralır.
     return {
       opacity: 1,
       zIndex: Math.round(c * 100),
-      transform: [
-        { perspective: 1000 },
-        { translateY: R * Math.sin(th) },
-        { rotateX: `${(-th * 180) / Math.PI}deg` },
-        { scale: 0.88 + 0.12 * c * c * c },
-      ],
+      transform: [{ translateY: R * Math.sin(th) }, { scaleY: Math.max(0.05, c) }, { scaleX: 0.9 + 0.1 * c }],
     };
   });
   const golge = useAnimatedStyle(() => {
     const th = ((i * H - off.value) / H) * ADIM;
-    return { opacity: Math.min(0.88, (1 - Math.cos(th)) * 3.2) };
+    return { opacity: Math.min(0.8, (1 - Math.cos(th)) * 2.2) };
   });
   return (
     <Reanimated.View
@@ -159,6 +157,8 @@ export function KanunCarki({
   // Açılışta makara birkaç plaka geriden dönerek gelir (oyun makinesi gibi).
   const off = useSharedValue(azHareket ? secili * H : Math.min(n - 1, secili + 6) * H);
   const bas = useSharedValue(0);
+  // Bırakınca gidilen plaka (-1 = yok). Makara gözle oraya varınca tok titreşim verilir.
+  const hedefSv = useSharedValue(-1);
   const tik = useTikSesi();
   const sonSecim = useRef(secili);
 
@@ -166,8 +166,12 @@ export function KanunCarki({
     tik();
     if (Platform.OS !== 'web') Haptics.selectionAsync().catch(() => {});
   };
-  const otur = (i: number) => {
+  const otur = () => {
     if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => {});
+  };
+  // Alttaki kart parmak kalktığı AN hedef kanuna geçer (yayın uzun sönüm kuyruğunu beklemez;
+  // 13 Ara web ölçümü: withSpring "bitti" geri çağrısı gözle durduktan 3+ sn sonra geliyordu).
+  const secimBildir = (i: number) => {
     if (i !== sonSecim.current) {
       sonSecim.current = i;
       onSecim(i);
@@ -178,9 +182,9 @@ export function KanunCarki({
   const oturt = (hedef: number, hiz = 0) => {
     'worklet';
     const t = Math.max(0, Math.min(n - 1, hedef));
-    off.value = withSpring(t * H, { velocity: hiz, damping: 17, stiffness: 150, mass: 1 }, (bitti) => {
-      if (bitti) runOnJS(otur)(t);
-    });
+    hedefSv.value = t;
+    runOnJS(secimBildir)(t);
+    off.value = withSpring(t * H, { velocity: hiz, damping: 17, stiffness: 150, mass: 1 });
   };
 
   // Açılış dönüşü.
@@ -208,10 +212,22 @@ export function KanunCarki({
     },
   );
 
+  // Makara hedefe ilk vardığı an "klak" (tok titreşim).
+  useAnimatedReaction(
+    () => hedefSv.value >= 0 && Math.abs(off.value - hedefSv.value * H) < 2,
+    (vardi, once) => {
+      if (vardi && !once) {
+        hedefSv.value = -1;
+        runOnJS(otur)();
+      }
+    },
+  );
+
   const surukle = Gesture.Pan()
     .activeOffsetY([-4, 4])
     .onBegin(() => {
       cancelAnimation(off);
+      hedefSv.value = -1;
       bas.value = off.value;
       runOnJS(dokunma)(true);
     })
@@ -222,7 +238,7 @@ export function KanunCarki({
     })
     .onEnd((e) => {
       const hiz = -e.velocityY;
-      const tahmin = off.value + hiz * 0.2;
+      const tahmin = off.value + hiz * 0.32;
       oturt(Math.round(tahmin / H), hiz);
     })
     .onFinalize(() => {
@@ -260,13 +276,13 @@ export function KanunCarki({
               {/* Üst/alt derinlik gölgesi. */}
               <LinearGradient
                 pointerEvents="none"
-                colors={['rgba(2,6,13,0.92)', 'rgba(2,6,13,0)']}
-                style={[st.derinlik, { top: 0, height: MAKARA_YUK * 0.3 }]}
+                colors={['rgba(2,6,13,0.85)', 'rgba(2,6,13,0)']}
+                style={[st.derinlik, { top: 0, height: MAKARA_YUK * 0.2 }]}
               />
               <LinearGradient
                 pointerEvents="none"
-                colors={['rgba(2,6,13,0)', 'rgba(2,6,13,0.92)']}
-                style={[st.derinlik, { bottom: 0, height: MAKARA_YUK * 0.3 }]}
+                colors={['rgba(2,6,13,0)', 'rgba(2,6,13,0.85)']}
+                style={[st.derinlik, { bottom: 0, height: MAKARA_YUK * 0.2 }]}
               />
               {/* Seçim penceresi: altın çerçeve + cam yansıması. */}
               <View
