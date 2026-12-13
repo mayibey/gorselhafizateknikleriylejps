@@ -358,6 +358,13 @@ function MevzuatIcerik() {
                 const baslanmayanlar = gosterilen.filter((l) => lawDurum(l) === 'bos');
                 // Çark sırası: yarım kalanlar → tekrar sırası → başlanmamışlar. Başta kaldığın kanun seçili.
                 const sirali = [...devamlar, ...tekrarlar, ...baslanmayanlar];
+                // Numara aramadan bağımsız: aynı sıralama süzülmemiş listede yapılır, kanunun yeri sabit kalır.
+                const tumDevam = cipli.filter((l) => lawDurum(l) === 'devam');
+                const tumTekrar = cipli
+                  .filter((l) => lawDurum(l) === 'tamam')
+                  .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
+                const tumBos = cipli.filter((l) => lawDurum(l) === 'bos');
+                const kaliciNo = new Map([...tumDevam, ...tumTekrar, ...tumBos].map((l, i) => [l.id, i + 1]));
                 let secili = sirali.findIndex((l) => l.id === carkSecId);
                 if (secili < 0) secili = Math.max(0, sirali.findIndex((l) => l.id === devamLaw?.id));
                 const law = sirali[secili];
@@ -369,7 +376,7 @@ function MevzuatIcerik() {
                   <>
                     <KanunCarki
                       key={`${blok}|${q}`}
-                      kanunlar={sirali.map((l) => ({ id: l.id, ad: l.ad, yuzde: yuzdeOf(l) }))}
+                      kanunlar={sirali.map((l) => ({ id: l.id, ad: l.ad, yuzde: yuzdeOf(l), no: kaliciNo.get(l.id) }))}
                       secili={secili}
                       onSecim={(i) => setCarkSecId(sirali[i]?.id ?? null)}
                       onDokunma={setCarkTutuyor}
@@ -378,8 +385,8 @@ function MevzuatIcerik() {
                       <YeniKanunKart
                         key={law.id}
                         law={law}
-                        sira={secili}
-                        numara={secili + 1}
+                        sira={(kaliciNo.get(law.id) ?? secili + 1) - 1}
+                        numara={kaliciNo.get(law.id) ?? secili + 1}
                         calisilan={ilerleme?.get(law.id) ?? 0}
                         toplam={toplamKart(law.id)}
                         sonGun={sonGun(law.id)}

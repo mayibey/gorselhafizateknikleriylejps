@@ -34,7 +34,8 @@ import Svg, { Circle, ClipPath, Defs, Ellipse, G, LinearGradient as SvgLG, Path,
 
 import { Bas, Yazi } from './ortak';
 
-export type CarkKanun = { id: number; ad: string; yuzde: number };
+/** no: kanunun TAM listedeki sıra numarası (aramada süzülse de değişmez). Yoksa sıradaki yeri. */
+export type CarkKanun = { id: number; ad: string; yuzde: number; no?: number };
 
 const YUVA = 6;
 const ADIM = 360 / YUVA; // derece
@@ -193,10 +194,10 @@ function IsimSatiri({
   });
   return (
     <Reanimated.View style={[st.isimSatir, { height: ISIM_SATIR }, stil]}>
-      <Pressable onPress={() => onSec(i)} style={st.isimBas} accessibilityRole="button" accessibilityLabel={`${i + 1}. ${k.ad}`}>
+      <Pressable onPress={() => onSec(i)} style={st.isimBas} accessibilityRole="button" accessibilityLabel={`${k.no ?? i + 1}. ${k.ad}`}>
         <Yazi boyut={13} agirlik="cokKalin" renk={secili ? '#0B1F3A' : '#1B2A4A'} numberOfLines={3} style={{ lineHeight: 17 }}>
           <Yazi boyut={13} agirlik="cokKalin" renk="#B88917">
-            {i + 1}.{' '}
+            {k.no ?? i + 1}.{' '}
           </Yazi>
           {k.ad}
         </Yazi>
@@ -508,7 +509,7 @@ export function KanunCarki({
                   k={k}
                   aci={aci}
                   olcek={olcek}
-                  no={i === null ? null : i + 1}
+                  no={i === null ? null : (kanunlar[i]?.no ?? i + 1)}
                   secili={i === taban}
                 />
               );
@@ -621,11 +622,11 @@ export function KanunCarki({
                     kanunaCevir(index);
                   }}
                   accessibilityRole="button"
-                  accessibilityLabel={`${index + 1}. ${item.ad}, yüzde ${item.yuzde}`}
+                  accessibilityLabel={`${item.no ?? index + 1}. ${item.ad}, yüzde ${item.yuzde}`}
                   style={[st.listeSatir, aktif && st.listeSatirAktif]}>
                   <View style={[st.listeNo, aktif && st.listeNoAktif]}>
                     <Yazi boyut={13} agirlik="cokKalin" renk={aktif ? '#FFFFFF' : '#8A5A12'}>
-                      {index + 1}
+                      {item.no ?? index + 1}
                     </Yazi>
                   </View>
                   <Yazi boyut={14} agirlik="kalin" renk="#0B1F3A" numberOfLines={3} style={st.listeAd}>
