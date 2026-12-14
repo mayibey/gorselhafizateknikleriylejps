@@ -4,7 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### 14 Ara (1) — Konu Anlatımı & Test: "Konular" başlığı + "Çalışmaya devam et"
+> ### 14 Ara (2) — Konu Anlatımı & Test: sabit kanun sırası
+- Başkan: "Sabit olsun, en son nerede kaldığımı hatırlasın". Eski düzen (yarım → biten → başlanmamış) kalktı; sıra ve numara tam listedeki yer (law id sırası, TCK hep 1). Ekrana her dönüşte çark en son çalışılan kanuna döner (devamLaw).
+- Commit c477827. OTA (yeni sorular HARİÇ): 1.0.47 4917e6e2, 1.0.46 a4b23a34. Cihazda GÖRÜLMEDİ.
+
+## 14 Ara (1) — Konu Anlatımı & Test: "Konular" başlığı + "Çalışmaya devam et"
 - Başkan isteği: topun sağındaki isim sütununun üstüne "Konular" başlığı; mavi karttaki "Kaldığın yerden devam" → "Çalışmaya devam et".
 - kanun-carki.tsx: başlık 26 birim, isim alanı yüksekliği aynı, satır alta hizalı. Commit f29944a.
 - OTA (yeni sorular HARİÇ, 6dc117d soru dosyalarıyla): 1.0.47 6e709cce, 1.0.46 5f8d60e4. Cihazda GÖRÜLMEDİ.
