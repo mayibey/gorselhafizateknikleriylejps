@@ -1456,7 +1456,7 @@ function YeniKanunKart({
         ? 'Çalışmaya başla'
         : m.tam
           ? 'Kartları tekrar et'
-          : 'Kaldığın yerden devam';
+          : 'Çalışmaya devam et';
 
   const satirlar: [string, string, boolean?][] = [
     ['Kartlar', `${calisilan} / ${toplam} çalışıldı`],

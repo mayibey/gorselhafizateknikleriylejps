@@ -165,6 +165,8 @@ function Fisek({
 }
 
 const ISIM_SATIR = 66;
+/** İsim sütununun üstündeki "Konular" başlığının yüksekliği. */
+const BASLIK_YUK = 26;
 const LISTE_SATIR = 68;
 
 /** Bir isim satırı: topun açısına göre kayar, ortadan uzaklaştıkça söner ve küçülür. */
@@ -226,7 +228,9 @@ function IsimSutunu({
 }) {
   const n = kanunlar.length;
   const bas = useSharedValue(0);
-  const orta = yuk / 2;
+  // Üstte sabit "Konular" başlığı; isim alanı topun boyunda kalır (başlık topun üstüne taşar).
+  const sutunYuk = yuk;
+  const orta = sutunYuk / 2;
   const surukle = Gesture.Pan()
     .activeOffsetY([-6, 6])
     .onBegin(() => {
@@ -251,16 +255,23 @@ function IsimSutunu({
       runOnJS(onDokunma)(false);
     });
   return (
-    <GestureDetector gesture={surukle}>
-      <View style={[st.sutun, { height: yuk }]}>
-        <View pointerEvents="none" style={[st.sutunBant, { top: orta - ISIM_SATIR / 2, height: ISIM_SATIR }]} />
-        {kanunlar.map((k, i) =>
-          Math.abs(i - secili) > 4 ? null : (
-            <IsimSatiri key={k.id} i={i} k={k} aci={aci} orta={orta} secili={i === secili} onSec={onSec} />
-          ),
-        )}
+    <View style={st.sutunKap}>
+      <View style={[st.sutunBaslik, { height: BASLIK_YUK }]}>
+        <Yazi boyut={15} agirlik="cokKalin" renk="#6E6047" style={st.sutunBaslikYazi}>
+          Konular
+        </Yazi>
       </View>
-    </GestureDetector>
+      <GestureDetector gesture={surukle}>
+        <View style={[st.sutun, { height: sutunYuk }]}>
+          <View pointerEvents="none" style={[st.sutunBant, { top: orta - ISIM_SATIR / 2, height: ISIM_SATIR }]} />
+          {kanunlar.map((k, i) =>
+            Math.abs(i - secili) > 4 ? null : (
+              <IsimSatiri key={k.id} i={i} k={k} aci={aci} orta={orta} secili={i === secili} onSec={onSec} />
+            ),
+          )}
+        </View>
+      </GestureDetector>
+    </View>
   );
 }
 
@@ -647,7 +658,7 @@ export function KanunCarki({
 
 const st = StyleSheet.create({
   kap: { alignItems: 'center', gap: 6 },
-  sira: { flexDirection: 'row', alignItems: 'center', alignSelf: 'stretch', gap: 8 },
+  sira: { flexDirection: 'row', alignItems: 'flex-end', alignSelf: 'stretch', gap: 8 },
   yanDugme: {
     width: 42,
     paddingVertical: 10,
@@ -678,7 +689,10 @@ const st = StyleSheet.create({
     backgroundColor: 'rgba(255,241,194,0.18)',
   },
   fisekNo: { textAlign: 'center' },
-  sutun: { flex: 1, overflow: 'hidden' },
+  sutunKap: { flex: 1 },
+  sutunBaslik: { justifyContent: 'center', paddingHorizontal: 10 },
+  sutunBaslikYazi: { letterSpacing: 0.3 },
+  sutun: { overflow: 'hidden' },
   sutunBant: {
     position: 'absolute',
     left: 0,
