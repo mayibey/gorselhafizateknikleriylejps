@@ -194,6 +194,12 @@ function MevzuatIcerik() {
   };
 
   useFocusEffect(yukle);
+  // Ekrana her dönüşte çark en son çalışılan kanuna döner (başkan 14 Ara: "nerede kaldığımı hatırlasın").
+  useFocusEffect(
+    useCallback(() => {
+      setCarkSecId(null);
+    }, []),
+  );
 
   // Gösterilecek kanunlar. Müşterek sekmesi: yalnız içeriği OLAN müşterek (DEĞİŞMEDİ).
   // Branş sekmesi: branş kanunları — isimler İÇERİK GELMEDEN de görünsün (kart şartı YOK;
@@ -350,21 +356,11 @@ function MevzuatIcerik() {
               </Yazi>
             ) : (
               (() => {
-                // Üç bölüm: yarım kalanlar → tamamlananlar (son çalışması en eski önce) → başlanmamışlar.
-                const devamlar = gosterilen.filter((l) => lawDurum(l) === 'devam');
-                const tekrarlar = gosterilen
-                  .filter((l) => lawDurum(l) === 'tamam')
-                  .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
-                const baslanmayanlar = gosterilen.filter((l) => lawDurum(l) === 'bos');
-                // Çark sırası: yarım kalanlar → tekrar sırası → başlanmamışlar. Başta kaldığın kanun seçili.
-                const sirali = [...devamlar, ...tekrarlar, ...baslanmayanlar];
-                // Numara aramadan bağımsız: aynı sıralama süzülmemiş listede yapılır, kanunun yeri sabit kalır.
-                const tumDevam = cipli.filter((l) => lawDurum(l) === 'devam');
-                const tumTekrar = cipli
-                  .filter((l) => lawDurum(l) === 'tamam')
-                  .sort((x, y) => (sonGun(y.id) ?? -1) - (sonGun(x.id) ?? -1));
-                const tumBos = cipli.filter((l) => lawDurum(l) === 'bos');
-                const kaliciNo = new Map([...tumDevam, ...tumTekrar, ...tumBos].map((l, i) => [l.id, i + 1]));
+                // Sabit sıra (başkan 14 Ara): kanunlar hep aynı sırada, numarası değişmez.
+                // Açılışta en son çalışılan kanun seçili gelir (devamLaw).
+                const sirali = gosterilen;
+                // Numara süzgeçten/aramadan bağımsız: tam listedeki yeri.
+                const kaliciNo = new Map(musterek.map((l, i) => [l.id, i + 1]));
                 let secili = sirali.findIndex((l) => l.id === carkSecId);
                 if (secili < 0) secili = Math.max(0, sirali.findIndex((l) => l.id === devamLaw?.id));
                 const law = sirali[secili];
