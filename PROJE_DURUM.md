@@ -4,7 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### ▶ 13 Ara (20) — Konu Anlatımı & Test: uzun kanun adı (6284 Yönetmeliği) iPhone'da minicik + geniş satır aralığıyla görünüyordu (adjustsFontSizeToFit çok küçültüyor, lineHeight sabit kalıyordu). Artık görünmez kopyayla ölçülüyor: 3 satıra sığarsa 20 punto, sığmazsa 16 punto 4 satır. OTA 1.0.47 871df803 + 1.0.46 0e90d6bc — YENİ SORULAR HARİÇ (soru dosyaları 6dc117d hâliyle paketlendi; scratchpad/ota-13ara-ad.sh). Cihazda görülmedi.
+> ### 14 Ara (1) — Konu Anlatımı & Test: "Konular" başlığı + "Çalışmaya devam et"
+- Başkan isteği: topun sağındaki isim sütununun üstüne "Konular" başlığı; mavi karttaki "Kaldığın yerden devam" → "Çalışmaya devam et".
+- kanun-carki.tsx: başlık 26 birim, isim alanı yüksekliği aynı, satır alta hizalı. Commit f29944a.
+- OTA (yeni sorular HARİÇ, 6dc117d soru dosyalarıyla): 1.0.47 6e709cce, 1.0.46 5f8d60e4. Cihazda GÖRÜLMEDİ.
+
+## ▶ 13 Ara (20) — Konu Anlatımı & Test: uzun kanun adı (6284 Yönetmeliği) iPhone'da minicik + geniş satır aralığıyla görünüyordu (adjustsFontSizeToFit çok küçültüyor, lineHeight sabit kalıyordu). Artık görünmez kopyayla ölçülüyor: 3 satıra sığarsa 20 punto, sığmazsa 16 punto 4 satır. OTA 1.0.47 871df803 + 1.0.46 0e90d6bc — YENİ SORULAR HARİÇ (soru dosyaları 6dc117d hâliyle paketlendi; scratchpad/ota-13ara-ad.sh). Cihazda görülmedi.
 >
 > ### ▶ 13 Ara (19) — BRANŞ SORU ÇOĞALTMA / MEBS BİTTİ (04c3ea6): Bilgi ve İletişim Güvenliği Rehberi (law 103) 30 → 229 soru (+206 yeni, 7 künye ezberi kara listede). Kör çözüm farkı 0, Opus 20 örneklem farkı 0, ana oturum her soruyu kaynakla okudu. Eski R-BIG köklerindeki çift kurum adı düzeltildi. MEBS branş denemeleri yeniden üretildi (5 deneme içeriği değişti). Toplam soru 9052 → 9251. OTA YOK — başkanın "gönder" onayını bekliyor. Düello bankası (ayrı dosya) dokunulmadı. Diğer 8 MEBS mevzuatı zaten doymuş. Sırada: Havacılık → Personel → Bakım → Jandarma zayıf maddeler.
 >
