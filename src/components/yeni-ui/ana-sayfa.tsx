@@ -4,8 +4,8 @@
  * (yeni kullanıcıda "JSPS yolculuğun başlasın"), Etüt + Altın Özet, Bugünün Hedefi
  * (yeni kullanıcıda "Mevzu'yu Keşfet"), Duyurular (kaydırmalı).
  *
- * Görseller şimdilik tasarım görselinden kesildi (assets/ui/anasayfa); ChatGPT'den temiz,
- * saydam ve yazısız hâlleri gelince aynı adlarla değiştirilecek.
+ * Görseller ChatGPT'de üretildi (15 Ara; saydam, yazısız, terazisiz, lacivert bereli): assets/ui/anasayfa.
+ * Kapaktaki slogan görselde değil, yazıyla basılır.
  * Veri: zayıf havuz sayıları index.tsx'ten prop; kaldığın yer, kimlik ve duyurular burada okunur.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -31,14 +31,15 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { Bas, Yazi, YeniEkran } from './ortak';
 
 const GORSEL = {
-  kapak: require('../../../assets/ui/anasayfa/hero.png'),
+  kapak: require('../../../assets/ui/anasayfa/hero.jpg'),
   kitaplar: require('../../../assets/ui/anasayfa/kitaplar.png'),
   altinKitap: require('../../../assets/ui/anasayfa/altin-kitap.png'),
   takvim: require('../../../assets/ui/anasayfa/takvim.png'),
   pusula: require('../../../assets/ui/anasayfa/pusula.png'),
   dagBayrak: require('../../../assets/ui/anasayfa/dag-bayrak.png'),
+  yolBayrak: require('../../../assets/ui/anasayfa/yol-bayrak.png'),
 };
-const KAPAK_ORAN = 852 / 307;
+const KAPAK_ORAN = 1200 / 594;
 
 /** Tasarımın renkleri (yalnız bu ekran). */
 const R = {
@@ -207,7 +208,9 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   const kaldigin = useKaldiginYer();
   const { width } = useWindowDimensions();
   const ekranGen = Math.min(width, MaxContentWidth);
-  const yeniKullanici = kaldigin.hazir && !kaldigin.veri && !kaldigin.hepsiBitti && p.hicCalisilan;
+  // Kaldığı konu yoksa (yalnız test çözmüş olsa da) başlangıç kartı görünür; boş kart kalmaz.
+  const konuYok = kaldigin.hazir && !kaldigin.veri && !kaldigin.hepsiBitti;
+  const yeniKullanici = konuYok && p.hicCalisilan;
 
   const etutAc = () => {
     hafifDokun();
@@ -222,9 +225,18 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
       <View style={[s.kapakKap, { width: ekranGen, height: ekranGen / KAPAK_ORAN }]}>
         <Image source={GORSEL.kapak} style={s.kapak} resizeMode="cover" accessibilityIgnoresInvertColors />
         <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
+        <View style={s.slogan} pointerEvents="none">
+          <Yazi boyut={21} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
+            Bilgiyi öğren.
+          </Yazi>
+          <Yazi boyut={21} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
+            Hafızana kazı.
+          </Yazi>
+          <View style={s.sloganCizgi} />
+        </View>
       </View>
 
-      {yeniKullanici ? (
+      {konuYok ? (
         <View style={[s.kart, s.anaKart]}>
           <Image source={GORSEL.kitaplar} style={s.kitapGorsel} resizeMode="contain" />
           <View style={s.anaMetin}>
@@ -416,6 +428,7 @@ function GenisKart({ gorsel, baslik, metin, onPress }: { gorsel: number; baslik:
       accessibilityRole="button"
       accessibilityLabel={baslik}
       style={[s.genis, { backgroundColor: R.yesilAcik, borderColor: R.yesilAcikKenar }]}>
+      <Image source={GORSEL.yolBayrak} style={s.yolBayrak} resizeMode="contain" />
       <Image source={gorsel} style={s.genisGorsel} resizeMode="contain" />
       <View style={s.esnek}>
         <Yazi boyut={18} agirlik="cokKalin" renk={R.metin}>
@@ -564,7 +577,7 @@ function Duyurular() {
                   accessibilityRole="button"
                   accessibilityLabel={`Duyuru: ${d.baslik}`}
                   style={[s.duyuru, { width: gen }]}>
-                  <Image source={GORSEL.dagBayrak} style={s.dagBayrak} resizeMode="cover" />
+                  <Image source={GORSEL.dagBayrak} style={s.dagBayrak} resizeMode="contain" />
                   {yeni ? (
                     <View style={s.yeniCip}>
                       <Yazi boyut={12} agirlik="cokKalin" renk={R.yesilKoyu}>
@@ -645,6 +658,9 @@ const s = StyleSheet.create({
   kapakKap: { marginHorizontal: -16, marginTop: -4 },
   kapak: { width: '100%', height: '100%' },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '28%' },
+  slogan: { position: 'absolute', right: 18, top: '7%', alignItems: 'flex-end' },
+  sloganYazi: { textShadowColor: 'rgba(255,248,230,0.85)', textShadowRadius: 8, lineHeight: o(25) },
+  sloganCizgi: { marginTop: 4, width: o(110), height: 3, borderRadius: 2, backgroundColor: R.altin },
 
   kart: {
     backgroundColor: R.kart,
@@ -715,7 +731,7 @@ const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  altinGorsel: { width: o(46), height: o(46) },
+  altinGorsel: { width: o(54), height: o(40) },
   ok: { marginLeft: -4 },
 
   genis: {
@@ -730,6 +746,7 @@ const s = StyleSheet.create({
     ...golge,
   },
   genisGorsel: { width: o(62), height: o(62) },
+  yolBayrak: { position: 'absolute', right: o(30), bottom: o(4), width: o(150), height: o(40), opacity: 0.7 },
 
   duyuruBaslik: { marginTop: 4, marginBottom: 10 },
   duyuru: {
@@ -745,7 +762,7 @@ const s = StyleSheet.create({
     minHeight: o(96),
     overflow: 'hidden',
   },
-  dagBayrak: { position: 'absolute', right: 0, top: 0, bottom: 0, width: o(120), height: '100%' },
+  dagBayrak: { position: 'absolute', right: 4, bottom: 4, width: o(110), height: o(60) },
   yeniCip: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 14, backgroundColor: R.altinZemin },
   noktalar: { flexDirection: 'row', justifyContent: 'center', gap: 8, marginTop: 10 },
   nokta: { width: 8, height: 8, borderRadius: 4, backgroundColor: R.iz },
