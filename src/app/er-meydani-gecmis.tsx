@@ -6,6 +6,8 @@ import { ActivityIndicator, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { YeniGecmis, type GecmisKaydi } from '@/components/yeni-ui/siralama';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { type GecmisMac, gecmisOzet, macGecmisi, modAdi } from '@/lib/er-meydani';
 
@@ -17,6 +19,7 @@ import { type GecmisMac, gecmisOzet, macGecmisi, modAdi } from '@/lib/er-meydani
 export default function ErMeydaniGecmisScreen() {
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('gece-er-meydani');
   const styles = useMemo(() => stilOlustur(gece), [gece]);
   const router = useRouter();
@@ -36,6 +39,16 @@ export default function ErMeydaniGecmisScreen() {
 
   const ozet = liste ? gecmisOzet(liste) : null;
   const oran = ozet && ozet.toplam ? Math.round((ozet.galibiyet / ozet.toplam) * 100) : 0;
+
+  if (yeniUI)
+    return (
+      <YeniGecmis
+        onGeri={() => router.back()}
+        liste={liste === null ? null : liste.map(yeniKayit)}
+        ozet={ozet && ozet.toplam > 0 ? { ...ozet, oran } : null}
+        sinirda={(liste?.length ?? 0) >= 60}
+      />
+    );
 
   return (
     <Screen koyu={gece} title="Geçmiş Maçlar" onGeri={() => router.back()} headerAltinCizgi>
@@ -106,6 +119,21 @@ function tarihYaz(iso: string): string {
   const dd = String(d.getMinutes()).padStart(2, '0');
   const yil = d.getFullYear() === new Date().getFullYear() ? '' : ` ${d.getFullYear()}`;
   return `${d.getDate()} ${ay}${yil} · ${ss}:${dd}`;
+}
+
+/** Yeni tema satırı. Sunucu beraberliği ayrı yazmaz: eşit skorlu, kazanılmamış rakipli maç berabere sayılır. */
+function yeniKayit(mac: GecmisMac): GecmisKaydi {
+  const oda = mac.mod === 'oda';
+  const rakip = mac.rakip_rumuz?.trim() || (mac.golge ? 'Gölge rakip' : 'Rakip');
+  const sonuc = mac.kazandim ? 'kazandi' : !oda && mac.benim_puan === mac.rakip_puan ? 'berabere' : 'kaybetti';
+  return {
+    id: mac.id,
+    sonuc,
+    baslik: oda ? modAdi(mac.mod) : rakip,
+    alt: oda ? tarihYaz(mac.created_at) : `${modAdi(mac.mod)}${mac.golge ? ' · bot' : ''} · ${tarihYaz(mac.created_at)}`,
+    benim: mac.benim_puan,
+    rakip: oda ? null : mac.rakip_puan,
+  };
 }
 
 function MacSatiri({ mac }: { mac: GecmisMac }) {

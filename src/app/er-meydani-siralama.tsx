@@ -6,6 +6,8 @@ import { ActivityIndicator, Alert, Pressable, StyleSheet, View } from 'react-nat
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { YeniSiralama } from '@/components/yeni-ui/siralama';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import {
   type LiderlikSatir,
@@ -21,6 +23,7 @@ import {
 export default function ErMeydaniSiralamaScreen() {
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('gece-er-meydani');
   const styles = useMemo(() => stilOlustur(gece), [gece]);
   const router = useRouter();
@@ -65,6 +68,17 @@ export default function ErMeydaniSiralamaScreen() {
       ],
     );
   }
+
+  if (yeniUI)
+    return (
+      <YeniSiralama
+        onGeri={() => router.back()}
+        liste={liste === null ? null : liste.map((r) => ({ sira: r.sira, rumuz: r.rumuz, puan: r.puan, alt: `${r.mac_sayisi} maç`, ben: r.ben }))}
+        siram={siram}
+        sampiyon={sampiyon}
+        onSikayet={sikayetSor}
+      />
+    );
 
   return (
     <Screen koyu={gece} title="Sıralama" onGeri={() => router.back()} headerAltinCizgi>

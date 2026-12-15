@@ -6,6 +6,8 @@ import { ActivityIndicator, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { YeniLig } from '@/components/yeni-ui/siralama';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { type LigDurum, type LigTabloSatir, ligDurum, ligTablo } from '@/lib/er-meydani';
 
@@ -13,6 +15,7 @@ import { type LigDurum, type LigTabloSatir, ligDurum, ligTablo } from '@/lib/er-
 export default function ErMeydaniLigScreen() {
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('gece-er-meydani');
   const styles = useMemo(() => stilOlustur(gece), [gece]);
   const router = useRouter();
@@ -33,6 +36,20 @@ export default function ErMeydaniLigScreen() {
       };
     }, []),
   );
+
+  if (yeniUI)
+    return (
+      <YeniLig
+        onGeri={() => router.back()}
+        sezonYazi={durum ? `Sezon ${durum.sezon} · her ay sıfırlanır` : 'Dereceli lig · her ay sıfırlanır'}
+        durum={durum}
+        liste={
+          tablo === null
+            ? null
+            : tablo.map((r) => ({ sira: r.sira, rumuz: r.rumuz, puan: r.puan, alt: `${r.kademe} · ${r.mac} maç · ${r.galip} galibiyet`, ben: r.ben }))
+        }
+      />
+    );
 
   return (
     <Screen koyu={gece} title="Lig" onGeri={() => router.back()} headerAltinCizgi>
