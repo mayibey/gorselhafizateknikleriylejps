@@ -9,6 +9,7 @@
 > - Görünüm `src/components/yeni-ui/`, mantık eski dosyalarda. Seçimler DEVIR.md başında, görüntüler `tasarim-yenileme/gece-16ara/`, masaüstünde "Mevzu Yeni Tema Ekranlar".
 > - OTA: 1.0.47 5f218e18, 1.0.46 1ccb57f9 (yeni sorular HARİÇ). Pakette sunucu bağlantısı doğrulandı.
 > - Kontrol: tsc 0 hata; bayrak AÇIKKEN 41 sayfa 402/320/820 eninde, KAPALIYKEN aynı sayfalar 402 eninde tarayıcıda açıldı. Telefonda GÖRÜLMEDİ: mağaza fiyatlı ödeme, iOS Apple düğmesi, klavye, yükleme anları, promosyon başarı hâli.
+> - KANIT TURU (01.30): başkan "Ayarlar değişmemiş" dedi → istemci_surum ölçümü: iPhone'u en son 00.47'de ESKİ paketle (gemi, 15 Ara) açılmış, yeni paket ondan sonra çıktı. Yamasız paket + yerel sunucuda giriş + başkanın bayrak listesiyle 41 sayfa ve Ayarlar'ın 9 alt ekranı gezildi: hepsi yeni tema. 1.0.46 paketi Android emülatöründe 3 kez çökmeden açıldı. iPhone'da GÖRÜLMEDİ. Araçlar: scratchpad/_gercek_kur.mjs, _gercek.py, ota-kim.mjs (telefon hangi pakette).
 > - OTA'dan SONRA düzeltilen (bir sonraki OTA ile gider): sınav sonucu penceresinde "Uzman Jandarma" iki satıra sarıyor.
 > - BEKLEYEN: Ceza Terazisi oyununda otomatik geçiş çalışmıyor (`tOnay` sonunda `otoGec('tI', ok)`, `ok` tanımsız; herkeste var) → düzeltmek için "yay"; bulut efekti "yay"; 206 MEBS sorusu "gönder".
 > - Araç: `scratchpad/_exp.sh` + `_tarama.py` + `_pano.py` (durağan web çıktısından bütün ekranları çeker; geliştirme sunucusundan çok hızlı).
