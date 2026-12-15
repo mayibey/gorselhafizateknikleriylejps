@@ -14,13 +14,17 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - ChatGPT sekmesi: sayfada `window.kuyruk` (çizim sırası), `window.gunluk`, `window.goster('NN-ad.png')` → ekran görüntüsü save_to_disk → `tasarim-yenileme/gece-16ara/NN-ad.jpg`. Dosya indirme Chrome iznine takılıyor, ZORLAMA.
 - Ortak parçalar: `src/components/yeni-ui/parcalar.tsx`. Giriş öncesi: `useNewUIGiris()`.
 
+- Sunucu 8098'de (`gece.sh ac`); curl ile yoklama/bekleme döngüsü YASAK (sayfayı baştan çizdirip çökertti: EMFILE + bellek). gece_cek.py kilitli, tek tek çeker.
+- **YEŞİL ÖLÇÜLÜ (başkan, 16 Ara gece): "her yer yemyeşil olmasın, orantılı kullan".** Dolu yeşil ekran başına tek yer (ana düğme), büyük yeşil üst bölüm yok. Bittikten sonra HER ekranda (önceden bitenler dahil) buna bak.
+- SEÇİMLER: 02 lobi B (açık odalar kaydırmadan görünür) · 03a maç A (oyuncular ayrı, okunur) · 03b sonuç B · 04 oda A (kod+paylaş tek satır) · 05 sıralama B (uzun takma ad sığar) · 06 giriş A (anka krem zeminde) · 07 şifre A (adımlar net) · 08 kurulum A (rütbe 2x2, branşa yer). Yardımcılar (Sonnet) 02-08 ve 14/19/20 çerçevelerini yazıyor; hepsi `src/components/yeni-ui/`. Bitince gözle bak → gece_kayit.sh.
+
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
 - [ ] 02 Er Meydanı ana + lobi  - [ ] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
 - [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu
-- [ ] 10 Ayarlar  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [ ] 14 Yasal, kanun seç
+- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [ ] 14 Yasal, kanun seç
 - [ ] 15 Ödeme (paywall)
 - [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
 - [ ] 19 Altın Özet + kitap okuyucu  - [ ] 20 Eksik Taraması (masa)

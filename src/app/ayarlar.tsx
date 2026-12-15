@@ -1,10 +1,12 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import Constants from 'expo-constants';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { YeniAyarlar, type AyarSatiri } from '@/components/yeni-ui/ayarlar';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { getBranches } from '@/db/database';
 import type { Branch } from '@/db/schema';
@@ -14,6 +16,7 @@ import { okunmamisCevapVarMi } from '@/lib/destek';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
+import { useNewUI } from '@/lib/yeni-ui';
 import { RUTBELER } from '@/lib/rutbe-store';
 
 type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
@@ -21,6 +24,7 @@ type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 /** Ayarlar — Evsaf'tan açılır. Profil (branş/rütbe) + bildirim + yasal girişleri burada toplanır. */
 export default function AyarlarScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('talim-mevzuata');
   const { brans } = useBrans();
   const { rutbe } = useRutbe();
@@ -49,6 +53,48 @@ export default function AyarlarScreen() {
 
   const bransAd = branches?.find((b) => b.slug === brans)?.ad ?? '—';
   const rutbeAd = RUTBELER.find((r) => r.slug === rutbe)?.ad ?? '—';
+
+  if (yeniUI) {
+    const calisma: AyarSatiri[] = [
+      { ikon: 'account-group-outline', ad: 'Branş', deger: bransAd === '—' ? 'Seçilmedi' : bransAd, onPress: () => router.push('/brans-sec') },
+      { ikon: 'chevron-triple-up', ad: 'Rütbe', deger: rutbeAd === '—' ? 'Seçilmedi' : rutbeAd, kilitli: true },
+      { ikon: 'bell-outline', ad: 'Hatırlatmalar', onPress: () => router.push('/egitim-plani') },
+    ];
+    const hesap: AyarSatiri[] = [];
+    if (hazir) {
+      hesap.push({
+        ikon: 'account-outline',
+        ad: 'Hesap',
+        deger: kullanici ? (kullanici.email ?? 'Hesabım') : 'Giriş yap',
+        onPress: () => router.push('/giris'),
+      });
+    }
+    hesap.push({ ikon: 'star-circle-outline', ad: 'Üyelik', onPress: () => router.push('/paywall') });
+    // Promosyon kodu iOS'ta gizli (Apple 3.1.1).
+    if (Platform.OS !== 'ios') hesap.push({ ikon: 'ticket-percent-outline', ad: 'Promosyon kodu', onPress: () => router.push('/promo-kod') });
+    const yardim: AyarSatiri[] = [
+      { ikon: 'message-text-outline', ad: 'Destek', yeni: destekRozet ? 'Yeni cevabın var' : null, onPress: () => router.push('/destek') },
+      { ikon: 'send-circle-outline', ad: 'Telegram', onPress: () => router.push('/telegram-baglan') },
+      { ikon: 'play-circle-outline', ad: 'Tanıtımı tekrar izle', onPress: () => router.push('/tanitim') },
+      {
+        ikon: 'file-document-outline',
+        ad: 'Gizlilik ve Kullanım Şartları',
+        onPress: () => router.push({ pathname: '/yasal', params: { tip: 'gizlilik' } }),
+      },
+    ];
+    if (admin) yardim.push({ ikon: 'shield-account-outline', ad: 'Yönetim Paneli', onPress: () => router.push('/admin') });
+    return (
+      <YeniAyarlar
+        gruplar={[
+          { ad: 'Çalışma', satirlar: calisma },
+          { ad: 'Hesap', satirlar: hesap },
+          { ad: 'Yardım', satirlar: yardim },
+        ]}
+        surum={Constants.expoConfig?.version ?? ''}
+        onGeri={() => router.back()}
+      />
+    );
+  }
 
   return (
     <Screen title="Ayarlar" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
