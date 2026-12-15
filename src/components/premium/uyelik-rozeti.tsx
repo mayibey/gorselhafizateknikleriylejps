@@ -14,6 +14,7 @@ import { Palette, Radius, Spacing } from '@/constants/theme';
 import { urunBilgi } from '@/constants/urunler';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Küçük altın taç rozeti — premium değilse hiç render edilmez. Dokununca Üyelik ekranı. */
 export function UyelikTaci({ boyut = 16 }: { boyut?: number }) {
@@ -48,6 +49,7 @@ export function UyelikKarti({ gomulu }: { gomulu?: boolean } = {}) {
   // GECE KARARI S2 + başkan 10 Ağu ("amatör"): taç yasak → kalkan-yıldız; yeşil tik gibi
   // ikinci ikon dili yok; "hep senin" tekrarı yok. Bayraksızda eski hâl aynen.
   const sade = useKisiselOzellik('talim-mevzuata');
+  const yeni = useNewUI();
   // Başkan 10 Ağu: kategoriler tıklayınca aşağı açılsın — bayraklıda başlık satırı
   // kapalı başlar (özet altyazıyla), dokununca detay iner.
   const [acik, setAcik] = useState(false);
@@ -64,7 +66,7 @@ export function UyelikKarti({ gomulu }: { gomulu?: boolean } = {}) {
   if (gomulu) {
     return (
       <View style={styles.gomuluBlok}>
-        <AppText variant="etiket" color="kartMetinIkincil" bold>
+        <AppText variant="etiket" color={yeni ? 'solukMetin' : 'kartMetinIkincil'} bold>
           ÜYELİK
         </AppText>
         {aktifHaklar.map((h) => {
@@ -76,10 +78,10 @@ export function UyelikKarti({ gomulu }: { gomulu?: boolean } = {}) {
           return (
             <View key={h.urun} style={styles.satir}>
               <View style={styles.satirMetin}>
-                <AppText variant="kucuk" bold color="beyaz">
+                <AppText variant="kucuk" bold color={yeni ? 'anaMetin' : 'beyaz'}>
                   {bilgi ? bilgi.ad : h.urun}
                 </AppText>
-                <AppText variant="etiket" color="kartMetinIkincil">
+                <AppText variant="etiket" color={yeni ? 'solukMetin' : 'kartMetinIkincil'}>
                   {alt}
                 </AppText>
               </View>
@@ -91,10 +93,10 @@ export function UyelikKarti({ gomulu }: { gomulu?: boolean } = {}) {
           hitSlop={8}
           accessibilityRole="button"
           style={({ pressed }) => [styles.yonet, pressed && styles.pressed]}>
-          <AppText variant="etiket" bold color="altinParlak">
+          <AppText variant="etiket" bold color={yeni ? 'altinMetin' : 'altinParlak'}>
             Üyeliği yönet
           </AppText>
-          <MaterialCommunityIcons name="chevron-right" size={16} color={Palette.altinParlak} />
+          <MaterialCommunityIcons name="chevron-right" size={16} color={yeni ? Palette.altinMetin : Palette.altinParlak} />
         </Pressable>
       </View>
     );

@@ -4,6 +4,15 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (14) — Profil: B seçildi, uygulandı (başkan: "B")
+> - Yeni `yeni-ui/profil.tsx`: kimlik kartı, yeşil İlerlemem kartı ve yüzde halkası, Zorlandıkların, Son deneme, Ödüllerim, altta Üyeliğim / JSPS sonucum / Ayarlar / Destek / Hata bildir ve yasal bilgilendirme. Tek ekrana sığar. Taç simgesi yok.
+> - Yeni sayfa `/profil-detay?b=ilerleme|hesap|odul`: İlerlemem (Müşterek / Branş / Testlerim + çalışma hızı), Hesabım (kişisel bilgiler, üyelik), Ödüllerim. Kişisel bilgi ve sicil parçaları sicil.tsx'teki aynı bileşenler, yeni temada krem renkli.
+> - Yüzde yeni `lib/kanun-ilerleme.ts`ten gelir: yalnız kişinin branş + rütbesine açık kartlar. Eski ekran bütün kartlara bölüyordu, o yüzden yüzde eskisinden farklı görünebilir.
+> - Sınav Projeksiyonu, İlerlemem sayfasında "bu hızla kaç günde biter" cümlesi oldu; SINAV_TARIHI geçmiş olduğu için sınava kalan gün yazmaz, yeni tarih girilince kendiliğinden yazar.
+> - Tarayıcıda 402, 360, 320, 820 eninde, dolu ve yeni kullanıcıyla bakıldı (sahte kayıtla). Zorlandıkların sayısı tarayıcıda ölçülemedi (inmiş görsel ister). Telefonda GÖRÜLMEDİ.
+> - Denemeler OTA kimlikleri: 1.0.47 f9921e32, 1.0.46 fc46ca6e.
+> - Sıradaki seçim: Kanunun içi (6-kanunun-ici.png).
+
 > ### 15 Ara (13) — Denemeler: B seçildi, uygulandı (başkan: "B daha iyi gibi") + alt çubuk krem
 > - Yeni `yeni-ui/denemeler.tsx`: Karma / Müşterek / Branş sekmesi, numara kareleri (çözülen yeşil + son puan, yarım kalan "Yarım", kilitli premium ayrı sıra), seçilen denemenin kartı (son puan, rekor, Başla / Devam et / Yeniden çöz / Premium ile aç), Sonuçlarım ve Sıralama. Liste, kilit ve adresler tatbikat.tsx'te, eski ekran aynen.
 > - Yeni temada alt sekme çubuğu krem, seçili sekme koyu yeşil kutu; adlar Ana Sayfa, Konu & Test, Oyunlar, Denemeler, Profil. Eski temada değişmedi.

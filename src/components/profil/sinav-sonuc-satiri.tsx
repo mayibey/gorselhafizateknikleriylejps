@@ -1,5 +1,4 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Modal, Pressable, StyleSheet, View } from 'react-native';
@@ -7,6 +6,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { SinavSonucSor } from '@/components/profil/sinav-sonuc-sor';
 import { AppText } from '@/components/ui/app-text';
+import { R, Yazi } from '@/components/yeni-ui/ortak';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { puanYaz, type SinavSonucum, sinavSonucumuGetir } from '@/lib/sinav-sonuc';
@@ -16,7 +16,7 @@ import { puanYaz, type SinavSonucum, sinavSonucumuGetir } from '@/lib/sinav-sonu
  * düzeltmek için. Yalnız cevap vermiş hesapta ve 'sinav-sonuc-sor' bayrağı açıkken görünür.
  * Dokununca aynı ekran önceki cevapla dolu açılır; kayıt üstüne yazılır (RPC upsert).
  */
-export function SinavSonucSatiri({ koyu = false, yeni = false }: { koyu?: boolean; /** Yeni açık tema: zümrüt satır (13 Ara 2026). */ yeni?: boolean }) {
+export function SinavSonucSatiri({ koyu = false, yeni = false }: { koyu?: boolean; /** Yeni açık tema: Profil listesindeki krem satır (15 Ara 2026). */ yeni?: boolean }) {
   const acik = useKisiselOzellik('sinav-sonuc-sor');
   const [kayit, setKayit] = useState<SinavSonucum | null>(null);
   const [duzenle, setDuzenle] = useState(false);
@@ -38,22 +38,17 @@ export function SinavSonucSatiri({ koyu = false, yeni = false }: { koyu?: boolea
   const kart = yeni ? (
     <Pressable
       onPress={() => setDuzenle(true)}
-      style={({ pressed }) => [styles.kartYeni, pressed && styles.basili]}
+      style={({ pressed }) => [styles.satirYeni, pressed && styles.basili]}
       accessibilityRole="button"
       accessibilityLabel={`JSPS sınav sonucum: ${ozet}. Düzenle`}>
-      <LinearGradient colors={['#16946F', '#0F6A4F']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-      <View style={styles.ikonYeni}>
-        <MaterialCommunityIcons name="clipboard-check-outline" size={22} color={Palette.beyaz} />
-      </View>
-      <View style={styles.metin}>
-        <AppText variant="govde" bold color="beyaz">
-          JSPS sonucum: {ozet}
-        </AppText>
-        <AppText variant="etiket" color="beyaz" style={styles.yeniAlt}>
-          10 Ekim 2026 · Düzenle
-        </AppText>
-      </View>
-      <MaterialCommunityIcons name="pencil-outline" size={20} color={Palette.beyaz} />
+      <MaterialCommunityIcons name="clipboard-check-outline" size={21} color={R.altinKoyu} />
+      <Yazi boyut={14.5} agirlik="kalin" style={styles.metin} numberOfLines={1}>
+        JSPS sonucum
+      </Yazi>
+      <Yazi boyut={12.5} renk={R.soluk} numberOfLines={1}>
+        {ozet}
+      </Yazi>
+      <MaterialCommunityIcons name="pencil-outline" size={17} color={R.metin} />
     </Pressable>
   ) : null;
 
@@ -136,22 +131,6 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(126,205,218,0.3)',
   },
   metin: { flex: 1, gap: 1 },
-  kartYeni: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: Spacing.two,
-    borderRadius: 22,
-    overflow: 'hidden',
-    padding: Spacing.three,
-  },
-  ikonYeni: {
-    width: 44,
-    height: 44,
-    borderRadius: 14,
-    backgroundColor: 'rgba(255,255,255,0.18)',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  yeniAlt: { opacity: 0.85 },
+  satirYeni: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 46, borderBottomWidth: 1, borderBottomColor: R.kenar },
   basili: { opacity: 0.85 },
 });

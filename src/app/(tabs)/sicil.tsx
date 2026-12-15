@@ -61,12 +61,21 @@ import { useRutbe } from '@/lib/rutbe-context';
 import { RUTBELER } from '@/lib/rutbe-store';
 import { getBranches } from '@/db/database';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniProfil } from '@/components/yeni-ui/profil';
 import { SinavSonucSatiri } from '@/components/profil/sinav-sonuc-satiri';
 
 // liste = ÇALIŞILABİLİR (indirilmiş) zayıflar; kilitli = üyelik gerektiren kanunlarda (indirilemez);
 // inebilir = erişilebilir ama henüz indirilmemiş (Mevzuat'tan inince çalışılır).
 // ZayifVeri + yükleyici lib/zayif-veri.ts'e taşındı (10 Ağu) — /zayif-mevziler sayfası da kullanıyor.
-type SicilVeri = { kayitlar: SicilKaydi[]; durum: GeriBesDurum };
+export type SicilVeri = { kayitlar: SicilKaydi[]; durum: GeriBesDurum };
+/** Koyu zemin rengi → krem zemindeki okunur karşılığı (yeni tema). */
+const KREM_KARSILIK: Partial<Record<PaletteColor, PaletteColor>> = {
+  beyaz: 'anaMetin',
+  kartMetinIkincil: 'solukMetin',
+  altinParlak: 'altinMetin',
+};
 type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 
 const DERECE_BILGI: Record<SicilDerece, { ikon: IconName; renk: PaletteColor }> = {
@@ -128,6 +137,11 @@ function PremiumParilti() {
 }
 
 export default function SicilScreen() {
+  // YENİ AÇIK TEMA (15 Ara 2026, başkan B'yi seçti). Kapalıyken eski ekran birebir.
+  return useNewUI() ? <YeniProfil /> : <EskiSicil />;
+}
+
+function EskiSicil() {
   const router = useRouter();
   const { kanunErisilebilir, premium } = useUyelik();
   const karargahTasindi = useKisiselOzellik('talim-mevzuata');
@@ -940,7 +954,7 @@ function isoTarih(d: Date): string {
 }
 
 /** Evsaf üst kartı: hesap + ad/soyad/telefon/doğum/cinsiyet (profilden çekilir). */
-function KisiselBilgiler({
+export function KisiselBilgiler({
   gomulu,
   onProfil,
   onDegisti,
@@ -952,6 +966,10 @@ function KisiselBilgiler({
   onDegisti?: (p: Profil | null) => void;
 } = {}) {
   const { kullanici, hazir } = useAuth();
+  // YENİ AÇIK TEMA (15 Ara 2026): aynı bölüm krem ayrıntı sayfasında açılır (app/profil-detay) → koyu zemin
+  // renkleri krem karşılığına çevrilir. Eski temada renkler aynen.
+  const yeni = useNewUI();
+  const rk = (c: PaletteColor): PaletteColor => (yeni ? (KREM_KARSILIK[c] ?? c) : c);
   const [profil, setProfil] = useState<Profil | null>(null);
   const [duzenle, setDuzenle] = useState(false);
   // GECE KARARI E1 (bayraklı): e-posta/telefon gibi kişisel bilgiler VARSAYILAN GİZLİ —
@@ -960,6 +978,7 @@ function KisiselBilgiler({
   // ÖNİZLEME (18 Ağu): yeni düzenleme penceresi (gece tema + telefon/doğum/cinsiyet) yalnız
   // başkan+Kemalettin'de; herkeste eski "Ad ve Soyad" penceresi. Onaylanınca genele açılır.
   const onIzleme = useKisiselOzellik('on-izleme');
+  const gece = onIzleme && !yeni;
   const [bilgiGoster, setBilgiGoster] = useState(false);
   // Başkan (10 Ağu): bilgiler ekranda dizili durmasın — tek "Kişisel Bilgiler" satırı,
   // dokununca AÇILIR (akordeon). Bayraksızda eski açık hâl.
@@ -1045,12 +1064,12 @@ function KisiselBilgiler({
     <View style={gomulu ? styles.gomuluBlok : styles.istatistikKart}>
       {gomulu ? (
         <View style={styles.gomuluBaslik}>
-          <AppText variant="etiket" color="kartMetinIkincil" bold style={styles.gomuluBaslikAd}>
+          <AppText variant="etiket" color={rk('kartMetinIkincil')} bold style={styles.gomuluBaslikAd}>
             KİŞİSEL BİLGİLER
           </AppText>
           {!isimYok ? (
             <Pressable hitSlop={10} onPress={duzenleAc} accessibilityRole="button" accessibilityLabel="Adını düzenle">
-              <AppText variant="kucuk" color="altinParlak" bold>
+              <AppText variant="kucuk" color={rk('altinParlak')} bold>
                 Düzenle
               </AppText>
             </Pressable>
@@ -1064,19 +1083,19 @@ function KisiselBilgiler({
         accessibilityRole={varsayilanGizli ? 'button' : undefined}
         accessibilityLabel="Kişisel bilgileri aç/kapat">
         <View style={styles.kisiAvatar}>
-          <MaterialCommunityIcons name="account" size={28} color={Palette.altinParlak} />
+          <MaterialCommunityIcons name="account" size={28} color={Palette[rk('altinParlak')]} />
         </View>
         <View style={styles.kisiAdBlok}>
-          <AppText variant="govde" bold color="altinParlak" numberOfLines={1}>
+          <AppText variant="govde" bold color={rk('altinParlak')} numberOfLines={1}>
             {adSoyad || 'Hesabım'}
           </AppText>
-          <AppText variant="etiket" color="kartMetinIkincil">
+          <AppText variant="etiket" color={rk('kartMetinIkincil')}>
             KİŞİSEL BİLGİLER
           </AppText>
         </View>
         {!isimYok && !kapali ? (
           <Pressable hitSlop={10} onPress={duzenleAc} accessibilityRole="button" accessibilityLabel="Adını düzenle">
-            <AppText variant="kucuk" color="altinParlak" bold>
+            <AppText variant="kucuk" color={rk('altinParlak')} bold>
               Düzenle
             </AppText>
           </Pressable>
@@ -1085,13 +1104,13 @@ function KisiselBilgiler({
           <MaterialCommunityIcons
             name={kapali ? 'chevron-down' : 'chevron-up'}
             size={22}
-            color={Palette.kartMetinIkincil}
+            color={Palette[rk('kartMetinIkincil')]}
           />
         ) : null}
       </Pressable>
       )}
       {kapali ? null : !profilHazir ? (
-        <AppText variant="etiket" color="kartMetinIkincil">
+        <AppText variant="etiket" color={rk('kartMetinIkincil')}>
           Yükleniyor…
         </AppText>
       ) : (
@@ -1104,22 +1123,24 @@ function KisiselBilgiler({
           style={({ pressed }) => [styles.adCagri, pressed && styles.adCagriBasili]}
           accessibilityRole="button"
           accessibilityLabel="Ad ve soyadını gir">
-          <MaterialCommunityIcons name="account-edit-outline" size={20} color={Palette.altinParlak} />
-          <AppText variant="kucuk" color="beyaz" bold style={styles.adCagriMetin}>
-            Ad ve soyadını gir — sicilin, takdir/başarı belgelerin ve kişisel takibin için.
+          <MaterialCommunityIcons name="account-edit-outline" size={20} color={Palette[rk('altinParlak')]} />
+          <AppText variant="kucuk" color={rk('beyaz')} bold style={styles.adCagriMetin}>
+            {yeni
+              ? 'Ad ve soyadını gir. Takdir ve başarı belgelerinde bu isim yazar.'
+              : 'Ad ve soyadını gir — sicilin, takdir/başarı belgelerin ve kişisel takibin için.'}
           </AppText>
-          <MaterialCommunityIcons name="chevron-right" size={20} color={Palette.kartMetinIkincil} />
+          <MaterialCommunityIcons name="chevron-right" size={20} color={Palette[rk('kartMetinIkincil')]} />
         </Pressable>
       ) : null}
 
       <View style={styles.kisiAyrac} />
       {satirlar.map((s) => (
         <View key={s.etiket} style={styles.kisiSatir}>
-          <MaterialCommunityIcons name={s.ikon} size={18} color={Palette.altinParlak} />
-          <AppText variant="kucuk" color="kartMetinIkincil" style={styles.kisiEtiket}>
+          <MaterialCommunityIcons name={s.ikon} size={18} color={Palette[rk('altinParlak')]} />
+          <AppText variant="kucuk" color={rk('kartMetinIkincil')} style={styles.kisiEtiket}>
             {s.etiket}
           </AppText>
-          <AppText variant="kucuk" bold color="beyaz" numberOfLines={1} style={styles.kisiDeger}>
+          <AppText variant="kucuk" bold color={rk('beyaz')} numberOfLines={1} style={styles.kisiDeger}>
             {varsayilanGizli && !bilgiGoster && s.deger ? '••••••••' : (s.deger ?? '—')}
           </AppText>
         </View>
@@ -1134,9 +1155,9 @@ function KisiselBilgiler({
           <MaterialCommunityIcons
             name={bilgiGoster ? 'eye-off-outline' : 'eye-outline'}
             size={16}
-            color={Palette.kartMetinIkincil}
+            color={Palette[rk('kartMetinIkincil')]}
           />
-          <AppText variant="etiket" color="kartMetinIkincil" bold>
+          <AppText variant="etiket" color={rk('kartMetinIkincil')} bold>
             {bilgiGoster ? 'Gizle' : 'Göster'}
           </AppText>
         </Pressable>
@@ -1146,12 +1167,12 @@ function KisiselBilgiler({
 
       <Modal visible={duzenle} transparent animationType="fade" onRequestClose={() => setDuzenle(false)}>
         <View style={styles.adPerde}>
-          <View style={[styles.adKutu, onIzleme && styles.adKutuGece]}>
-            <MaterialCommunityIcons name="account-circle-outline" size={38} color={Palette.altinParlak} />
-            <AppText variant="baslik" bold color="altinParlak" style={styles.adOrtali}>
+          <View style={[styles.adKutu, gece && styles.adKutuGece]}>
+            <MaterialCommunityIcons name="account-circle-outline" size={38} color={Palette[rk('altinParlak')]} />
+            <AppText variant="baslik" bold color={rk('altinParlak')} style={styles.adOrtali}>
               {onIzleme ? 'Bilgilerini Düzenle' : 'Ad ve Soyad'}
             </AppText>
-            <AppText variant="kucuk" color="kartMetinIkincil" style={styles.adOrtali}>
+            <AppText variant="kucuk" color={rk('kartMetinIkincil')} style={styles.adOrtali}>
               {onIzleme
                 ? 'Ad ve soyad belgende/sicilinde görünür. Telefon isteğe bağlıdır. İstediğin zaman değiştirebilirsin.'
                 : 'Belgende ve sicilinde görünecek. İstediğin zaman değiştirebilirsin.'}
@@ -1162,21 +1183,21 @@ function KisiselBilgiler({
               showsVerticalScrollIndicator={false}
               keyboardShouldPersistTaps="handled">
               <TextInput
-                style={[styles.adGirdi, onIzleme && styles.adGirdiGece]}
+                style={[styles.adGirdi, gece && styles.adGirdiGece]}
                 value={adG}
                 onChangeText={setAdG}
                 placeholder="Ad"
-                placeholderTextColor={onIzleme ? Palette.kartMetinIkincil : Palette.solukMetin}
+                placeholderTextColor={gece ? Palette.kartMetinIkincil : Palette.solukMetin}
                 autoCapitalize="words"
                 maxLength={40}
                 editable={!kaydediliyor}
               />
               <TextInput
-                style={[styles.adGirdi, onIzleme && styles.adGirdiGece]}
+                style={[styles.adGirdi, gece && styles.adGirdiGece]}
                 value={soyadG}
                 onChangeText={setSoyadG}
                 placeholder="Soyad"
-                placeholderTextColor={onIzleme ? Palette.kartMetinIkincil : Palette.solukMetin}
+                placeholderTextColor={gece ? Palette.kartMetinIkincil : Palette.solukMetin}
                 autoCapitalize="words"
                 maxLength={40}
                 editable={!kaydediliyor}
@@ -1186,25 +1207,25 @@ function KisiselBilgiler({
               {onIzleme ? (
                 <>
                   <TextInput
-                    style={[styles.adGirdi, styles.adGirdiGece]}
+                    style={[styles.adGirdi, gece && styles.adGirdiGece]}
                     value={telG}
                     onChangeText={setTelG}
                     placeholder="Telefon (isteğe bağlı)"
-                    placeholderTextColor={Palette.kartMetinIkincil}
+                    placeholderTextColor={Palette[rk('kartMetinIkincil')]}
                     keyboardType="phone-pad"
                     maxLength={20}
                     editable={!kaydediliyor}
                   />
                   {/* Doğum tarihi — dokununca TR seçici açılır. */}
                   <Pressable
-                    style={[styles.adGirdi, styles.adSecimSatir, styles.adGirdiGece]}
+                    style={[styles.adGirdi, styles.adSecimSatir, gece && styles.adGirdiGece]}
                     onPress={() => setDogumAcik(true)}
                     disabled={kaydediliyor}>
-                    <MaterialCommunityIcons name="calendar-outline" size={18} color={Palette.altinParlak} />
-                    <AppText variant="kucuk" color="beyaz" style={styles.adSecimMetin}>
+                    <MaterialCommunityIcons name="calendar-outline" size={18} color={Palette[rk('altinParlak')]} />
+                    <AppText variant="kucuk" color={rk('beyaz')} style={styles.adSecimMetin}>
                       {dogumG ? (tarihTR(isoTarih(dogumG)) ?? 'Doğum tarihi') : 'Doğum tarihi (isteğe bağlı)'}
                     </AppText>
-                    <MaterialCommunityIcons name="chevron-right" size={18} color={Palette.kartMetinIkincil} />
+                    <MaterialCommunityIcons name="chevron-right" size={18} color={Palette[rk('kartMetinIkincil')]} />
                   </Pressable>
                   {/* Cinsiyet — üç seçenek çipi. */}
                   <View style={styles.cinsSatir}>
@@ -1215,8 +1236,8 @@ function KisiselBilgiler({
                           key={c}
                           onPress={() => setCinsG(sec ? null : c)}
                           disabled={kaydediliyor}
-                          style={[styles.cinsCip, styles.cinsCipGece, sec && styles.cinsCipSeciliGece]}>
-                          <AppText variant="etiket" bold color={sec ? 'lacivert' : 'kartMetinIkincil'}>
+                          style={[styles.cinsCip, gece && styles.cinsCipGece, sec && (gece ? styles.cinsCipSeciliGece : styles.cinsCipSeciliYeni)]}>
+                          <AppText variant="etiket" bold color={sec ? (gece ? 'lacivert' : 'beyaz') : rk('kartMetinIkincil')}>
                             {CINSIYET_AD[c]}
                           </AppText>
                         </Pressable>
@@ -1230,27 +1251,28 @@ function KisiselBilgiler({
               <Pressable
                 style={({ pressed }) => [
                   styles.adVazgec,
-                  onIzleme && styles.adVazgecGece,
+                  gece && styles.adVazgecGece,
                   pressed && styles.adCagriBasili,
                 ]}
                 onPress={() => setDuzenle(false)}
                 disabled={kaydediliyor}>
-                <AppText variant="govde" color="kartMetinIkincil" bold>
+                <AppText variant="govde" color={rk('kartMetinIkincil')} bold>
                   Vazgeç
                 </AppText>
               </Pressable>
               <Pressable
                 style={({ pressed }) => [
                   styles.adKaydet,
-                  onIzleme && styles.adKaydetGece,
+                  gece && styles.adKaydetGece,
+                  yeni && styles.adKaydetYeni,
                   pressed && styles.adCagriBasili,
                 ]}
                 onPress={() => void adKaydet()}
                 disabled={kaydediliyor}>
                 {kaydediliyor ? (
-                  <ActivityIndicator color={onIzleme ? Palette.lacivert : Palette.beyaz} />
+                  <ActivityIndicator color={gece ? Palette.lacivert : Palette.beyaz} />
                 ) : (
-                  <AppText variant="govde" color={onIzleme ? 'lacivert' : 'beyaz'} bold>
+                  <AppText variant="govde" color={gece ? 'lacivert' : 'beyaz'} bold>
                     Kaydet
                   </AppText>
                 )}
@@ -1273,7 +1295,7 @@ function KisiselBilgiler({
 }
 
 /** Geri-bes emir uyarısı + sicil defteri (ödül/ceza kayıtları; tıkla → temsili metin). */
-function SicilBolum({
+export function SicilBolum({
   sicil,
   zayifSayisi,
   onGeriBes,
@@ -1282,15 +1304,19 @@ function SicilBolum({
   zayifSayisi: number;
   onGeriBes: () => void;
 }) {
+  // YENİ AÇIK TEMA (15 Ara 2026): aynı bölüm krem ayrıntı sayfasında açılır (app/profil-detay) → koyu zemin
+  // renkleri krem karşılığına çevrilir. Eski temada renkler aynen.
+  const yeni = useNewUI();
+  const rk = (c: PaletteColor): PaletteColor => (yeni ? (KREM_KARSILIK[c] ?? c) : c);
   // Bayraklı (başkan 10 Ağu): kırmızı emir kartı Evsaf'tan da kalkar — aynı işi
   // Karargah'taki altın "Bugünün Emri" yapıyor; burada sicil DEFTERİ kalır.
-  const sadeEvsaf = useKisiselOzellik('talim-mevzuata');
-  const yeniAd = useKisiselOzellik('sade-adlar');
+  const sadeEvsaf = useKisiselOzellik('talim-mevzuata') || yeni;
+  const yeniAd = useKisiselOzellik('sade-adlar') || yeni;
   const router = useRouter();
   const [secili, setSecili] = useState<SicilKaydi | null>(null);
   if (sicil === null) {
     return (
-      <AppText variant="kucuk" color="kartMetinIkincil">
+      <AppText variant="kucuk" color={rk('kartMetinIkincil')}>
         Yükleniyor…
       </AppText>
     );
@@ -1345,13 +1371,13 @@ function SicilBolum({
             <View
               style={[
                 styles.sicilNokta,
-                styles.sicilNoktaGece,
-                odulMu ? styles.sicilNoktaOdulGece : null,
+                yeni ? (odulMu ? styles.sicilNoktaOdul : styles.sicilNoktaCeza) : styles.sicilNoktaGece,
+                odulMu && !yeni ? styles.sicilNoktaOdulGece : null,
               ]}>
               <MaterialCommunityIcons
                 name={odulMu ? 'medal' : b.ikon}
                 size={16}
-                color={odulMu ? Palette.altinParlak : Palette.kirmiziParlak}
+                color={odulMu ? Palette[rk('altinParlak')] : yeni ? Palette.kirmizi : Palette.kirmiziParlak}
               />
             </View>
           ) : (
@@ -1360,7 +1386,7 @@ function SicilBolum({
           <AppText
             variant="kucuk"
             bold
-            color={sadeEvsaf ? 'beyaz' : 'anaMetin'}
+            color={sadeEvsaf ? rk('beyaz') : 'anaMetin'}
             style={styles.sicilAd}
             numberOfLines={1}>
             {k.baslik}
@@ -1368,20 +1394,20 @@ function SicilBolum({
           </AppText>
           {damga ? (
             <View style={styles.telafiDamga}>
-              <AppText variant="etiket" bold color="altinParlak">
+              <AppText variant="etiket" bold color={rk('altinParlak')}>
                 TELAFİ EDİLDİ
               </AppText>
             </View>
           ) : null}
-          <AppText variant="etiket" color="kartMetinIkincil">
+          <AppText variant="etiket" color={rk('kartMetinIkincil')}>
             {tarihFmt(k.tarih)}
           </AppText>
         </View>
         <View style={styles.sicilAltSatir}>
-          <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1} style={styles.sicilSebep}>
+          <AppText variant="etiket" color={rk('kartMetinIkincil')} numberOfLines={1} style={styles.sicilSebep}>
             {k.sebep}
           </AppText>
-          <MaterialCommunityIcons name="chevron-right" size={18} color={Palette.kartMetinIkincil} />
+          <MaterialCommunityIcons name="chevron-right" size={18} color={Palette[rk('kartMetinIkincil')]} />
         </View>
       </Pressable>
     );
@@ -1396,19 +1422,21 @@ function SicilBolum({
           {oduller.length === 0 ? (
             <Pressable
               onPress={() => router.push('/tatbikat')}
-              style={({ pressed }) => [styles.sicilHedef, styles.sicilHedefGece, pressed && styles.pressed]}
+              style={({ pressed }) => [styles.sicilHedef, !yeni && styles.sicilHedefGece, pressed && styles.pressed]}
               accessibilityRole="button"
               accessibilityLabel="Denemelere git">
-              <MaterialCommunityIcons name="medal-outline" size={18} color={Palette.altinParlak} />
-              <AppText variant="etiket" color="beyaz" style={styles.sicilHedefMetin}>
-                🎖 İlk <AppText variant="etiket" bold color="altinParlak">Takdir Belgen</AppText> için:
+              <MaterialCommunityIcons name="medal-outline" size={18} color={Palette[rk('altinParlak')]} />
+              <AppText variant="etiket" color={rk('beyaz')} style={styles.sicilHedefMetin}>
+                {yeni ? '' : '🎖 '}İlk <AppText variant="etiket" bold color={rk('altinParlak')}>Takdir Belgen</AppText> için:
                 bir kanunun deneme sınavını tam puanla geç.
               </AppText>
-              <MaterialCommunityIcons name="chevron-right" size={16} color={Palette.kartMetinIkincil} />
+              <MaterialCommunityIcons name="chevron-right" size={16} color={Palette[rk('kartMetinIkincil')]} />
             </Pressable>
           ) : (
-            <AppText variant="etiket" color="kartMetinIkincil">
-              {TAKDIR_PER_BASARI - (oduller.length % TAKDIR_PER_BASARI)} takdir daha → Başarı Belgesi.
+            <AppText variant="etiket" color={rk('kartMetinIkincil')}>
+              {yeni
+                ? `Başarı Belgesi için ${TAKDIR_PER_BASARI - (oduller.length % TAKDIR_PER_BASARI)} takdir daha kazanmalısın.`
+                : `${TAKDIR_PER_BASARI - (oduller.length % TAKDIR_PER_BASARI)} takdir daha → Başarı Belgesi.`}
             </AppText>
           )}
           {cezalar.length > 0 && !telafiEdildi ? (
@@ -1420,7 +1448,7 @@ function SicilBolum({
       ) : null}
 
       {kayitlar.length === 0 ? (
-        <AppText variant="kucuk" color="kartMetinIkincil">
+        <AppText variant="kucuk" color={rk('kartMetinIkincil')}>
           {yeniAd ? 'Henüz ödülün yok. Bir kanunun testlerini tam puanla geçince takdir burada görünür.' : 'Sicilin tertemiz. Mevzileri öğrendikçe takdir, ihmal edince ceza burada işlenir.'}
         </AppText>
       ) : sadeEvsaf ? (
@@ -2021,6 +2049,8 @@ const styles = StyleSheet.create({
     borderRadius: Radius.m,
     backgroundColor: Palette.lacivert,
   },
+  adKaydetYeni: { backgroundColor: R.yesilKoyu },
+  cinsCipSeciliYeni: { borderColor: R.yesilKoyu, backgroundColor: R.yesilKoyu },
   adKaydetGece: { backgroundColor: Palette.altinParlak },
   kisiSatir: {
     flexDirection: 'row',
