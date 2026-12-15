@@ -21,6 +21,8 @@ import { ActivityIndicator, Linking, Platform, Pressable, StyleSheet, View } fro
 import { Arma } from '@/components/auth/arma';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { YeniPaywall, type YeniPlan } from '@/components/yeni-ui/paywall';
+import { BosDurum, YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import {
   ABONELIK_URUNLERI,
@@ -37,6 +39,7 @@ import { type IndirimDurumu, indirimDurumuOku } from '@/lib/indirim';
 import { DogrulamaReddi, satinAlmaDogrula } from '@/lib/satinalma';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Google Play abonelik yönetimi (yükseltme sonrası yıllığı iptal için). */
 const PLAY_ABONELIKLER = 'https://play.google.com/store/account/subscriptions';
@@ -56,10 +59,34 @@ const KAPSAM_ESKI = [
   'Zayıf mevzi takibi ve kişisel gelişim sicili',
 ];
 
+// Yeni açık tema: aynı kapsam, sade cümlelerle.
+const KAPSAM_YENI = [
+  'Bütün kanunların görsel kartları',
+  'Sesli anlatımlar ve madde metinleri',
+  'Konu testleri ve denemeler',
+  'Altın Özet kitapları',
+  'Zorlandığın kartların takibi',
+];
+
 export default function PaywallScreen() {
   const router = useRouter();
   // GECE KARARI S2 (bayraklı): "MEVZU Premium" değil "Tam Erişim" — satış sakin, değer önce.
   const tamErisim = useKisiselOzellik('talim-mevzuata');
+  // YENİ AÇIK TEMA: sayfanın tamamını içerik bileşeni çizer (ana düğme altta sabit).
+  const yeniUI = useNewUI();
+  if (yeniUI) {
+    return Platform.OS === 'web' ? (
+      <YeniSayfa baslik="Tam Erişim" onGeri={() => router.back()} geriIkon="close" ortala>
+        <BosDurum
+          ikon="cellphone-arrow-down"
+          baslik="Satın alma telefonda yapılır"
+          metin="Tam Erişimi App Store ya da Google Play uygulamasından alabilirsin."
+        />
+      </YeniSayfa>
+    ) : (
+      <PaywallIcerik />
+    );
+  }
   return (
     <Screen title={tamErisim ? 'Tam Erişim' : 'Premium'} onGeri={() => router.back()} headerAltinCizgi>
       <View style={styles.marka}>
@@ -92,6 +119,7 @@ function WebNot() {
 }
 
 function PaywallIcerik() {
+  const yeniUI = useNewUI();
   // GECE KARARLARI S2+S3 (bayraklı): taç → kalkan-yıldız; saniyeli geri sayım yasak.
   const sakinSatis = useKisiselOzellik('talim-mevzuata');
   const yeniAd = useKisiselOzellik('sade-adlar');
@@ -468,6 +496,138 @@ function PaywallIcerik() {
     } finally {
       setDurum(null);
     }
+  }
+
+  if (yeniUI) {
+    const pasif = (urun: string) => !connected || (!!islemUrun && islemUrun !== urun);
+    const plan = (id: string, ad: string, f: string, alt: string, dugme: string, onAl: () => void, eski?: string): YeniPlan => ({
+      id,
+      ad,
+      fiyat: f === '—' ? '' : f,
+      eski,
+      alt,
+      dugme,
+      mesgul: islemUrun === id,
+      pasif: pasif(id),
+      onAl,
+    });
+    const planlar: YeniPlan[] = [];
+    const aciklama: string[] = [];
+    let sahip: string | null = null;
+    if (sahipOmur) {
+      sahip = 'Ömür boyu tam erişimin var. Her şey açık.';
+    } else if (sahipAbone) {
+      sahip = sahipAylik ? 'Aylık planın aktif.' : 'Yıllık planın aktif.';
+      if (sahipAylik) {
+        planlar.push(
+          plan(
+            URUN_YILLIK,
+            'Yıllık',
+            fiyat(URUN_YILLIK),
+            !yeniGecis ? 'Kalan süren yıllığa aktarılır' : ios ? 'Kullanmadığın günler iade edilir' : 'Kalan günlerin yıllığa eklenir',
+            'Yıllığa geç',
+            () => void yilligaGec(),
+          ),
+        );
+        if (yeniGecis) {
+          aciklama.push(
+            ios
+              ? 'Yıllığa geçince yıllık ücretin tamamı alınır. Aylık planında kullanmadığın günlerin ücreti Apple tarafından kartına iade edilir. Yıllık planın hemen başlar.'
+              : 'Yıllığa geçince yıllık ücretin tamamı alınır. Aylık planında kullanmadığın günler yıllığın sonuna eklenir, hiçbir günün boşa gitmez.',
+          );
+        }
+      }
+      planlar.push(
+        plan(
+          yukseltUrun,
+          'Ömür boyu',
+          fiyat(yukseltUrun),
+          farkliYukseltme ? 'Yalnız aradaki farkı bir kez ödersin' : 'Tek ödeme, yenilenmez',
+          farkliYukseltme ? 'Ömür boyuna yükselt' : 'Ömür boyuna geç',
+          () => void satinAl(yukseltUrun, false),
+        ),
+      );
+      aciklama.push(
+        ios
+          ? 'Ömür boyuna geçince aboneliğin kendiliğinden durmaz. Çift ödeme olmaması için Ayarlar, Abonelikler bölümünden aboneliğini iptal et. Kalan süren zaten ömür boyu erişimin içinde.'
+          : 'Ömür boyuna geçtiğinde aboneliğinin yenilenmesini biz durdururuz, bir daha ücret alınmaz. Kalan süren zaten ömür boyu erişiminin içinde.',
+      );
+    } else {
+      if (!aylikGizle) {
+        planlar.push(plan(URUN_AYLIK, 'Aylık', fiyat(URUN_AYLIK), 'Her ay yenilenir', 'Aylık planla devam et', () => void satinAl(URUN_AYLIK, true)));
+      }
+      const yi = !!yillikIndirimliTeklif();
+      planlar.push(
+        plan(
+          URUN_YILLIK,
+          'Yıllık',
+          yillikGosterFiyat(),
+          yi ? `Her yıl yenilenir, %${indirim?.yuzde} indirimli` : 'Her yıl yenilenir',
+          'Yıllık planla devam et',
+          () => void satinAl(URUN_YILLIK, true),
+          yi ? fiyat(URUN_YILLIK) : undefined,
+        ),
+      );
+      const oi = !!omurboyuIndirimliTeklif();
+      planlar.push({
+        ...plan(
+          omurboyuSku(),
+          'Ömür boyu',
+          omurboyuGosterFiyat(),
+          oi ? `Tek ödeme, %${indirim?.yuzde} indirimli` : 'Tek ödeme, yenilenmez',
+          'Ömür boyu planla devam et',
+          () => void satinAl(omurboyuSku(), false),
+          oi ? fiyat(URUN_OMURBOYU) : undefined,
+        ),
+        // Seçim kimliği SABİT: indirimli ürün (iOS) sonradan yüklenince seçim başka plana kaymasın.
+        id: URUN_OMURBOYU,
+      });
+    }
+    const uyarilar: { ikon: 'clock-outline' | 'store-off-outline' | 'shield-alert-outline'; metin: string; eylem?: string; onPress?: () => void }[] = [];
+    if (!hazir) uyarilar.push({ ikon: 'clock-outline', metin: 'Üyelik altyapısı yakında açılacak. Şu an tüm içerik girişsiz de kullanılabilir.' });
+    if (hazir && !connected) {
+      uyarilar.push({
+        ikon: 'store-off-outline',
+        metin: `${ios ? 'App Store' : 'Google Play'} bağlantısı kurulamadı. İnternetini kontrol et; fiyatlar bağlantı kurulunca görünür.`,
+      });
+    }
+    if (cihazKilit) {
+      uyarilar.push({
+        ikon: 'shield-alert-outline',
+        metin: 'Hesabın kısa sürede çok fazla farklı cihazda kullanıldığı için güvenlik amacıyla geçici olarak kilitlendi. Üyeliğin geçerli. Açmak için bize yaz.',
+        eylem: 'iletisim@mevzujsps.com',
+        onPress: () => void Linking.openURL('mailto:iletisim@mevzujsps.com?subject=Hesap%20kilidi'),
+      });
+    }
+    return (
+      <YeniPaywall
+        kapsam={KAPSAM_YENI}
+        planlar={planlar}
+        ilkSecili={sahipAbone && !sahipAylik ? yukseltUrun : URUN_YILLIK}
+        sahip={sahip}
+        uyarilar={uyarilar}
+        indirim={
+          !sahip && indirimUygulanabilir && indirim
+            ? `%${indirim.yuzde} indirimin uygulanıyor, ${indirimKapsam} geçerli.${
+                indirim.kaynak === 'kampanya' ? ' Kampanya indirimi.' : indirim.kaynak === 'ilk_giris' ? ' İlk gün indirimi.' : ''
+              }`
+            : null
+        }
+        aciklama={aciklama}
+        mesaj={mesaj}
+        dogrulaniyor={durum === 'dogrulaniyor'}
+        abonelikBaglantisi={sahipAbone ? (ios ? 'Aboneliklerimi aç' : 'Google Play aboneliklerimi aç') : null}
+        yasal={`Aylık ve yıllık planlar abonelik olarak otomatik yenilenir; dilediğin zaman ${
+          ios ? 'Ayarlar, Abonelikler' : 'Google Play, Abonelikler'
+        } bölümünden iptal edebilirsin. Ömür boyu plan tek seferlik ödemedir. Ödemeler ${ios ? 'App Store' : 'Google Play'} üzerinden alınır.`}
+        onAbonelik={() => void Linking.openURL(ABONELIK_YONETIM)}
+        onGeriYukle={() => void geriYukle()}
+        onKod={() => (ios ? void iosIndirimKodu() : router.push('/promo-kod'))}
+        onSartlar={() => router.push({ pathname: '/yasal', params: { tip: 'sartlar' } })}
+        onGizlilik={() => router.push({ pathname: '/yasal', params: { tip: 'gizlilik' } })}
+        onGeri={() => router.back()}
+      />
+    );
   }
 
   return (
