@@ -1,5 +1,5 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { useFocusEffect, usePathname, useRouter } from 'expo-router';
+import { useFocusEffect, useLocalSearchParams, usePathname, useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Alert,
@@ -59,7 +59,9 @@ export default function AraScreen() {
   const kokYiginda = usePathname() === '/arama';
   const { brans } = useBrans();
   const { kanunErisilebilir } = useUyelik();
-  const [sorgu, setSorgu] = useState(sonSorgu);
+  // Konu & Test'teki arama kutusundan kelimeyle gelinebilir (?q=).
+  const { q: gelen } = useLocalSearchParams<{ q?: string }>();
+  const [sorgu, setSorgu] = useState(gelen || sonSorgu);
   const [aktifCip, setAktifCip] = useState<CipKey | null>(null);
   const [cards, setCards] = useState<CardWithLaw[] | null>(null);
   const [laws, setLaws] = useState<LawWithCount[]>([]);

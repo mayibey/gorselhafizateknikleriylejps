@@ -14,8 +14,9 @@ import { type BransKitap, bransKitaplari } from '@/lib/brans-kitap';
 import { bugunISO } from '@/lib/srs';
 import { sonCalisilanKanun } from '@/lib/devamet';
 import { o } from '@/lib/ekran-olcek';
+import { darAd } from '@/lib/kanun-adi';
 import { useKisiselOzellik } from '@/lib/ozellik';
-import { sinavVarMi, testSayisi, testSoruSayisi } from '@/lib/sinav';
+import { sinavSoruSayisi, sinavVarMi, testSayisi, testSoruSayisi } from '@/lib/sinav';
 import { sinavIlerlemeAnahtarlari } from '@/lib/sinav-ilerleme';
 import { GununMaddesiKarti } from '@/components/mevzuat/gunun-maddesi';
 import { KanunIndirButon } from '@/components/mevzuat/kanun-indir-buton';
@@ -24,23 +25,21 @@ import { KILIT_AKTIF, ucretsizKanun } from '@/constants/urunler';
 import { LAW_KLASOR } from '@/db/seed';
 import { useKanunIndirme } from '@/hooks/use-kanun-indirme';
 import { getFavoriler, toggleFavori } from '@/lib/favori';
-import { indirmeDestekli, kanunIndirilmisMi, kanunTahminiBoyut } from '@/lib/indirme';
+import { boyutMetni, indirmeDestekli, kanunIndirilmisMi, kanunTahminiBoyut } from '@/lib/indirme';
 import { useRutbe } from '@/lib/rutbe-context';
 import { rutbeGorur } from '@/lib/rutbe-kapsam';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useNewUI } from '@/lib/yeni-ui';
-import { LinearGradient } from 'expo-linear-gradient';
 import {
-  AltinButon,
-  Bas,
-  CamKart,
-  EkranBaslik,
-  YR,
-  Yazi,
-  YeniEkran,
-  koyulas,
-} from '@/components/yeni-ui/ortak';
-import { KanunCarki } from '@/components/yeni-ui/kanun-carki';
+  BlokSecimi,
+  KonuSatiri,
+  type KonuSuzgec,
+  OzetKart,
+  SuzgecSeridi,
+  TEKRAR_GUN,
+} from '@/components/yeni-ui/konu-test';
+import { Bas, DurumKart, EkranBaslik, R, Yazi, YeniEkran } from '@/components/yeni-ui/ortak';
+import { zayifKartlar } from '@/lib/performans';
 
 // Filtre çipleri (ilerleme bazlı, elde süzme — yeni sorgu yok).
 const CIPLER = [
@@ -50,8 +49,6 @@ const CIPLER = [
   { k: 'tamam', ad: 'Tamamlananlar' },
 ] as const;
 type Cip = (typeof CIPLER)[number]['k'];
-/** YENİ AÇIK TEMA: son çalışmanın üzerinden bu kadar gün geçince kanun "Tekrar zamanı" etiketi alır. */
-const TEKRAR_GUN = 30;
 
 /**
  * Mevzuat ekranı ODAKTA mı? "İndir ve başla" akışı indirme bitince o kanunun patikasını
@@ -95,9 +92,10 @@ function MevzuatIcerik() {
   const [toplamMap, setToplamMap] = useState<Map<number, number> | null>(null);
   // law_id → SON çalışma tarihi (YYYY-MM-DD); yoksa kanun hiç çalışılmamış.
   const [sonCalisma, setSonCalisma] = useState<Map<number, string>>(new Map());
-  // YENİ AÇIK TEMA: kanun çarkında seçili kanun (id; sıra değişse de seçim korunur).
-  const [carkSecId, setCarkSecId] = useState<number | null>(null);
-  const [carkTutuyor, setCarkTutuyor] = useState(false);
+  // YENİ AÇIK TEMA: açık satır (undefined = kaldığın kanun açık gelir, null = hepsi kapalı), süzgeç, zor kartlar.
+  const [acikSatir, setAcikSatir] = useState<number | null | undefined>(undefined);
+  const [suzgec, setSuzgec] = useState<KonuSuzgec>('tumu');
+  const [zorMap, setZorMap] = useState<Map<number, number>>(new Map());
   // card_id → law_id (Devam Et için) ve kronolojik performans log'u (son çalışma).
   const [cardLawMap, setCardLawMap] = useState<Map<number, number> | null>(null);
   const [perf, setPerf] = useState<PerformansSatir[] | null>(null);
@@ -142,6 +140,11 @@ function MevzuatIcerik() {
         for (const c of allCards) clm.set(c.id, c.law_id);
         setCardLawMap(clm);
         setPerf(p);
+        if (yeniUI) {
+          const zm = new Map<number, number>();
+          for (const z of zayifKartlar(p, allCards)) zm.set(z.card.law_id, (zm.get(z.card.law_id) ?? 0) + 1);
+          setZorMap(zm);
+        }
         // law_id → SON çalışma tarihi (calisma logundan) → "en son ... çalıştın" satırı.
         const sc = new Map<number, string>();
         for (const satir of p) {
@@ -187,20 +190,13 @@ function MevzuatIcerik() {
     void bransKitaplari(brans)
       .then(setKitaplar)
       .catch(() => setKitaplar([]));
-  }, [brans]);
+  }, [brans, yeniUI]);
 
   const favoriToggle = (lawId: number) => {
     void toggleFavori(lawId).then((yeni) => setFavoriler(new Set(yeni)));
   };
 
   useFocusEffect(yukle);
-  // Ekrana her dönüşte çark en son çalışılan kanuna döner (başkan 14 Ara: "nerede kaldığımı hatırlasın").
-  useFocusEffect(
-    useCallback(() => {
-      setCarkSecId(null);
-    }, []),
-  );
-
   // Gösterilecek kanunlar. Müşterek sekmesi: yalnız içeriği OLAN müşterek (DEĞİŞMEDİ).
   // Branş sekmesi: branş kanunları — isimler İÇERİK GELMEDEN de görünsün (kart şartı YOK;
   // kanunlar yavaş yavaş üretildikçe otomatik dolacak). Rütbe kapsamı ikisinde de uygulanır.
@@ -281,120 +277,126 @@ function MevzuatIcerik() {
       : undefined;
 
   if (yeniUI) {
+    const kitapli = blok === 'brans' && !!kitaplar && kitaplar.length > 0;
+    const suzgecte = (l: LawWithCount, k: KonuSuzgec) =>
+      k === 'tumu' || (k === 'tekrar' ? (sonGun(l.id) ?? 0) >= TEKRAR_GUN : lawDurum(l) === (k === 'baslamadi' ? 'bos' : k));
+    const say = (k: KonuSuzgec) => musterek.filter((l) => suzgecte(l, k)).length;
+    const bitenTest = (id: number) => cozulenTestSayisi(testSonuc.get(id), testSayisi(id, brans));
+    const topla = (f: (id: number) => number) => musterek.reduce((n, l) => n + f(l.id), 0);
+    // Sıra ve numara sabit (başkan 14 Ara): süzgeç ya da arama numarayı değiştirmez.
+    const konular = musterek
+      .map((law, i) => ({ law, no: i + 1 }))
+      .filter(({ law }) => (q ? law.ad.toLocaleLowerCase('tr').includes(q) : suzgecte(law, suzgec)));
+    const kitapListe = (kitapli ? kitaplar : [])
+      .map((kitap, i) => ({ kitap, no: i + 1 }))
+      .filter(({ kitap }) => !q || kitap.baslik.toLocaleLowerCase('tr').includes(q));
+    const acikId = acikSatir === undefined && !q ? (devamLaw?.id ?? (kitapli ? null : musterek[0]?.id)) : acikSatir;
+    const satirAc = (id: number) => setAcikSatir(acikId === id ? null : id);
     return (
-      <YeniEkran kaydirmaKapali={carkTutuyor}>
-        <EkranBaslik baslik="Konu Anlatımı & Test" />
-        <View style={yst.segment}>
-          {(['müşterek', 'brans'] as const).map((b) => {
-            const aktif = blok === b;
-            return (
-              <Bas
-                key={b}
-                onPress={() => setBlok(b)}
-                accessibilityRole="button"
-                accessibilityLabel={b === 'müşterek' ? 'Müşterek konular' : 'Branş konuları'}
-                style={[yst.segmentDugme, aktif && yst.segmentAktif]}>
-                <Yazi boyut={14} agirlik="cokKalin" renk={aktif ? YR.beyaz : YR.metin}>
-                  {b === 'müşterek' ? 'Müşterek' : 'Branş'}
-                </Yazi>
-              </Bas>
-            );
-          })}
-        </View>
-        {blok === 'brans' && kitaplar && kitaplar.length > 0 ? (
-          <BransKitapListe
-            kitaplar={kitaplar}
-            gece={false}
-            testSonuc={testSonuc}
-            testYarim={testYarim}
-            onAc={(k) => router.push({ pathname: '/kitap', params: { yol: k.dosyaYolu, baslik: k.baslik } })}
+      <YeniEkran>
+        <EkranBaslik baslik="Konu & Test" />
+        <BlokSecimi
+          blok={blok}
+          onSec={(b) => {
+            setBlok(b);
+            setAcikSatir(undefined);
+            setSuzgec('tumu');
+          }}
+        />
+        <View style={yst.aramaKutu}>
+          <MaterialCommunityIcons name="magnify" size={22} color={R.soluk} />
+          <TextInput
+            style={yst.aramaInput}
+            value={arama}
+            onChangeText={setArama}
+            placeholder="Kanun, madde veya kelime ara"
+            placeholderTextColor={R.soluk}
+            returnKeyType="search"
+            autoCorrect={false}
+            onSubmitEditing={() => {
+              if (q) router.push({ pathname: '/arama', params: { q: arama.trim() } });
+            }}
           />
+          {arama.length > 0 ? (
+            <Pressable onPress={() => setArama('')} hitSlop={12} accessibilityRole="button" accessibilityLabel="Aramayı temizle">
+              <MaterialCommunityIcons name="close-circle" size={20} color={R.soluk} />
+            </Pressable>
+          ) : null}
+        </View>
+        {q ? (
+          <Bas
+            onPress={() => router.push({ pathname: '/arama', params: { q: arama.trim() } })}
+            accessibilityRole="button"
+            accessibilityLabel={`Maddelerin içinde ara: ${arama.trim()}`}
+            style={yst.icindeAra}>
+            <MaterialCommunityIcons name="text-search" size={20} color={R.altinKoyu} />
+            <Yazi boyut={14} agirlik="yari" style={yst.esnek} numberOfLines={1}>
+              Maddelerin içinde ara: {arama.trim()}
+            </Yazi>
+            <MaterialCommunityIcons name="chevron-right" size={20} color={R.metin} />
+          </Bas>
+        ) : null}
+
+        {hata ? (
+          <DurumKart hata onTekrar={yukle} />
+        ) : laws === null || ilerleme === null || toplamMap === null ? (
+          <DurumKart />
+        ) : kitapli ? (
+          <>
+            {kitapListe.map(({ kitap, no }) => (
+              <YeniKitapSatiri
+                key={kitap.id}
+                kitap={kitap}
+                no={no}
+                acik={acikId === kitap.id}
+                onAc={() => satirAc(kitap.id)}
+                testSonuclari={kitap.lawId != null ? testSonuc.get(kitap.lawId) : undefined}
+                testYarim={testYarim}
+              />
+            ))}
+            {kitapListe.length === 0 ? <Yazi renk={R.soluk}>Bu adla konu bulunamadı.</Yazi> : null}
+          </>
         ) : (
           <>
-            <View style={yst.aramaSatir}>
-              <CamKart style={yst.aramaKutu}>
-                <MaterialCommunityIcons name="magnify" size={20} color={YR.metinSoluk} />
-                <TextInput
-                  style={yst.aramaInput}
-                  value={arama}
-                  onChangeText={setArama}
-                  placeholder="Kanun ara…"
-                  placeholderTextColor={YR.metinSoluk}
-                  returnKeyType="search"
-                  autoCorrect={false}
+            {q || musterek.length === 0 ? null : (
+              <>
+                <OzetKart
+                  baslik={blok === 'brans' ? 'Branş ilerlemen' : 'Müşterek ilerlemen'}
+                  kart={{ biten: topla((id) => ilerleme.get(id) ?? 0), toplam: topla(toplamKart) }}
+                  test={{ biten: topla(bitenTest), toplam: topla((id) => testSayisi(id, brans)) }}
+                  kanun={{ biten: say('tamam'), toplam: musterek.length }}
+                  kaldigin={
+                    devamLaw
+                      ? { ad: darAd(devamLaw.id, devamLaw.ad), onPress: () => kanunaGit(devamLaw) }
+                      : undefined
+                  }
                 />
-                {arama.length > 0 ? (
-                  <Pressable onPress={() => setArama('')} hitSlop={8} accessibilityLabel="Aramayı temizle">
-                    <MaterialCommunityIcons name="close-circle" size={18} color={YR.metinSoluk} />
-                  </Pressable>
-                ) : null}
-              </CamKart>
-              <Bas
-                onPress={() => router.push('/arama')}
-                accessibilityRole="button"
-                accessibilityLabel="Madde ve kart ara"
-                style={yst.filtreBtn}>
-                <MaterialCommunityIcons name="text-search" size={22} color={YR.lacivert} />
-              </Bas>
-            </View>
-            {hata ? (
-              <CamKart style={yst.bosKutu}>
-                <Yazi boyut={15} agirlik="kalin">
-                  Yüklenemedi
-                </Yazi>
-                <AltinButon metin="Tekrar dene" ikon="refresh" onPress={yukle} />
-              </CamKart>
-            ) : laws === null ? (
-              <CamKart style={yst.bosKutu}>
-                <Yazi boyut={14} renk={YR.metinSoluk}>
-                  Yükleniyor…
-                </Yazi>
-              </CamKart>
-            ) : gosterilen.length === 0 ? (
-              <Yazi boyut={14} renk={YR.metinSoluk}>
-                {q ? 'Eşleşen kanun yok.' : 'Bu bölümde kanun yok.'}
-              </Yazi>
-            ) : (
-              (() => {
-                // Sabit sıra (başkan 14 Ara): kanunlar hep aynı sırada, numarası değişmez.
-                // Açılışta en son çalışılan kanun seçili gelir (devamLaw).
-                const sirali = gosterilen;
-                // Numara süzgeçten/aramadan bağımsız: tam listedeki yeri.
-                const kaliciNo = new Map(musterek.map((l, i) => [l.id, i + 1]));
-                let secili = sirali.findIndex((l) => l.id === carkSecId);
-                if (secili < 0) secili = Math.max(0, sirali.findIndex((l) => l.id === devamLaw?.id));
-                const law = sirali[secili];
-                const yuzdeOf = (l: LawWithCount) => {
-                  const t = toplamKart(l.id);
-                  return t > 0 ? Math.min(100, Math.round(((ilerleme?.get(l.id) ?? 0) / t) * 100)) : 0;
-                };
-                return (
-                  <>
-                    <KanunCarki
-                      key={`${blok}|${q}`}
-                      kanunlar={sirali.map((l) => ({ id: l.id, ad: l.ad, yuzde: yuzdeOf(l), no: kaliciNo.get(l.id) }))}
-                      secili={secili}
-                      onSecim={(i) => setCarkSecId(sirali[i]?.id ?? null)}
-                      onDokunma={setCarkTutuyor}
-                    />
-                    {law ? (
-                      <YeniKanunKart
-                        key={law.id}
-                        law={law}
-                        sira={(kaliciNo.get(law.id) ?? secili + 1) - 1}
-                        numara={kaliciNo.get(law.id) ?? secili + 1}
-                        calisilan={ilerleme?.get(law.id) ?? 0}
-                        toplam={toplamKart(law.id)}
-                        sonGun={sonGun(law.id)}
-                        onPress={kanunaGit}
-                        testSonuclari={testSonuc.get(law.id)}
-                        testYarim={testYarim}
-                      />
-                    ) : null}
-                  </>
-                );
-              })()
+                <SuzgecSeridi
+                  secili={suzgec}
+                  sayilar={{ tumu: musterek.length, devam: say('devam'), tekrar: say('tekrar'), baslamadi: say('baslamadi'), tamam: say('tamam') }}
+                  onSec={setSuzgec}
+                />
+              </>
             )}
+            {konular.map(({ law, no }) => (
+              <YeniKanunSatiri
+                key={law.id}
+                law={law}
+                no={no}
+                acik={acikId === law.id}
+                onAc={() => satirAc(law.id)}
+                calisilan={ilerleme.get(law.id) ?? 0}
+                toplam={toplamKart(law.id)}
+                sonGun={sonGun(law.id)}
+                zayif={zorMap.get(law.id) ?? 0}
+                onPress={kanunaGit}
+                testSonuclari={testSonuc.get(law.id)}
+                testYarim={testYarim}
+              />
+            ))}
+            {konular.length === 0 ? (
+              <Yazi renk={R.soluk}>{q ? 'Bu adla kanun bulunamadı.' : 'Bu bölümde konu yok.'}</Yazi>
+            ) : null}
           </>
         )}
       </YeniEkran>
@@ -1377,205 +1379,102 @@ function KanunSatir({
   );
 }
 
-/** Gün sayısını okunur metne çevirir ("bugün", "dün", "74 gün önce"). */
-function gunMetni(g: number | null): string {
-  if (g === null) return 'Henüz yok';
-  if (g <= 0) return 'Bugün';
-  if (g === 1) return 'Dün';
-  return `${g} gün önce`;
-}
-
-/** Rengi beyazla karıştırır (oran 0 = aynı renk, 1 = beyaz): kart üstündeki etiketler için. */
-function acikTon(hex: string, oran: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  const k = (c: number) => Math.round(c + (255 - c) * oran);
-  return `#${((1 << 24) | (k((n >> 16) & 255) << 16) | (k((n >> 8) & 255) << 8) | k(n & 255)).toString(16).slice(1)}`;
-}
-
-/** Kanun kartı renkleri (sırayla): lacivert, zümrüt, camgöbeği, mor, kehribar, kırmızı. */
-// Kehribar burada koyu tonda (#B8781A): açık #E2A63A üstünde beyaz yazı okunmuyordu (13 Ara web ölçümü).
-const KANUN_RENKLERI = [YR.lacivert, YR.zumrut, YR.petrol, YR.indigo, '#B8781A', YR.kirmizi] as const;
-
-/**
- * YENİ AÇIK TEMA — kanun kartı (13 Ara 2026, ikinci düzen). Renkli degrade, durumu yazıyla
- * anlatır. Mantık useKanunMantik'ten (eski satırla aynı: kilit, indirme, ücretsiz, testler).
- */
-function YeniKanunKart({
+/** YENİ AÇIK TEMA — kanun satırı. Kurallar useKanunMantik'ten (eski satırla aynı), görünüm KonuSatiri'nda. */
+function YeniKanunSatiri({
   law,
-  sira,
-  numara,
+  no,
+  acik,
+  onAc,
   calisilan,
   toplam,
   sonGun,
+  zayif,
   onPress,
   testSonuclari,
   testYarim,
 }: {
   law: LawWithCount;
-  sira: number;
-  /** Bölüm içindeki sıra numarası (1'den). */
-  numara: number;
+  no: number;
+  acik: boolean;
+  onAc: () => void;
   calisilan: number;
   toplam: number;
   sonGun: number | null;
+  zayif: number;
   onPress: (law: LawWithCount) => void;
   testSonuclari?: Map<number, SinavSonuc>;
-  testYarim?: Set<string>;
+  testYarim: Set<string>;
 }) {
   const m = useKanunMantik({ law, calisilan, toplam, onPress, talimAc: true, testSonuclari, testYarim });
-  // 13 Ara: iPhone'un kendiliğinden küçültmesi uzun adı çok küçültüyor, satır aralığı ise büyük kalıyordu.
-  // Artık ad, görünmez bir kopyayla 20 puntoda ölçülür: 3 satıra sığıyorsa büyük, sığmıyorsa 16 punto 4 satır.
-  // Ölçüm gelene kadar (ve web'de) uzunluğa göre tahmin edilir.
-  const [adOlcum, setAdOlcum] = useState<{ id: number; uzun: boolean } | null>(null);
-  const uzunAd = adOlcum?.id === law.id ? adOlcum.uzun : law.ad.length > 112;
-  const yuzde = toplam > 0 ? Math.min(100, Math.round((calisilan / toplam) * 100)) : 0;
-  const renk = KANUN_RENKLERI[sira % KANUN_RENKLERI.length];
-  const testVar = sinavVarMi(law.id, m.brans);
-  const testToplam = testVar ? testSayisi(law.id, m.brans) : 0;
-
-  const tekrarZamani = sonGun !== null && sonGun >= TEKRAR_GUN;
-  const durum = tekrarZamani ? 'Tekrar zamanı' : m.bos ? 'Başlamadın' : m.tam ? 'Tamamlandı' : 'Devam ediyor';
-  // Renkler (başkan, 13 Ara: "tek renk olmasın"): etiketler kartın açık tonu, değerler beyaz,
-  // vurgu altın; durum etiketi her durumda ayrı renk.
-  const etiketRengi = acikTon(renk, 0.6);
-  const durumRenk = tekrarZamani
-    ? { zemin: '#F6D98A', yazi: '#3A2A05' }
-    : m.bos
-      ? { zemin: '#E6E9F0', yazi: '#3B4660' }
-      : m.tam
-        ? { zemin: '#C8F2DF', yazi: '#0B5A3F' }
-        : { zemin: '#D6E4FF', yazi: '#1D3566' };
-  const anaMetin =
-    m.indirme.durum === 'iniyor'
-      ? `İniyor %${m.indirme.yuzde}`
-      : m.bos
-        ? 'Çalışmaya başla'
-        : m.tam
-          ? 'Kartları tekrar et'
-          : 'Çalışmaya devam et';
-
-  const satirlar: [string, string, boolean?][] = [
-    ['Kartlar', `${calisilan} / ${toplam} çalışıldı`],
-    ['Son çalışma', gunMetni(sonGun), tekrarZamani],
-    [
-      'Testler',
-      !testVar
-        ? 'Henüz yok'
-        : m.kilitli
-          ? `${testToplam} test`
-          : `${cozulenTestSayisi(testSonuclari, m.testAdedi)} / ${m.testAdedi} çözüldü`,
-    ],
-  ];
-  if (m.ucretsiz) satirlar.push(['Erişim', 'Ücretsiz', true]);
-  else if (m.kilitli) satirlar.push(['Erişim', "Tam Erişim'de"]);
-
+  const { premium } = useUyelik();
   return (
-    <View style={yst.kanunKart}>
-      <LinearGradient colors={[renk, koyulas(renk, 0.32)]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-      <View style={yst.kanunUst}>
-        <View style={yst.numara}>
-          <Yazi boyut={17} agirlik="cokKalin" renk="#F6D98A">
-            {numara}
-          </Yazi>
-        </View>
-        <View style={[yst.beyazEtiket, { backgroundColor: durumRenk.zemin }]}>
-          <Yazi boyut={11} agirlik="cokKalin" renk={durumRenk.yazi}>
-            {durum}
-          </Yazi>
-        </View>
-      </View>
-      {/* Sabit yükseklik: ad 1-4 satır da olsa kart boyu değişmesin; daha uzun ad küçülerek sığar. */}
-      <View style={yst.kanunAdKutu}>
-        <View style={yst.kanunAdOlcu} pointerEvents="none" importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
-          <Yazi
-            boyut={20}
-            agirlik="cokKalin"
-            style={yst.kanunAd}
-            onTextLayout={(e) => {
-              const uzun = e.nativeEvent.lines.length > 3;
-              if (adOlcum?.id !== law.id || adOlcum.uzun !== uzun) setAdOlcum({ id: law.id, uzun });
-            }}>
-            {law.ad}
-          </Yazi>
-        </View>
-        <Yazi
-          boyut={uzunAd ? 16 : 20}
-          agirlik="cokKalin"
-          renk={YR.beyaz}
-          numberOfLines={uzunAd ? 4 : 3}
-          style={uzunAd ? yst.kanunAdKucuk : yst.kanunAd}>
-          {law.ad}
-        </Yazi>
-      </View>
-      {/* Bilgiler yan yana küçük kutularda: kart kısa kalsın, düğmeler ekrana sığsın. */}
-      <View style={yst.bilgiBlok}>
-        {satirlar.map(([etiket, deger, vurgu]) => (
-          <View key={etiket} style={yst.bilgiKutu}>
-            <Yazi
-              boyut={14}
-              agirlik="cokKalin"
-              renk={vurgu ? '#F6D98A' : YR.beyaz}
-              numberOfLines={1}
-              adjustsFontSizeToFit
-              minimumFontScale={0.7}>
-              {etiket === 'Kartlar' ? `%${yuzde}` : deger}
-            </Yazi>
-            <Yazi boyut={11} agirlik="kalin" renk={etiketRengi} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
-              {etiket === 'Kartlar' ? `${calisilan}/${toplam} kart` : etiket}
-            </Yazi>
-          </View>
-        ))}
-      </View>
-      <View style={yst.kanunDugmeler}>
-        <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel={`${law.ad}, ${anaMetin}`} style={[yst.kanunDugme, yst.kanunDugmeAltin]}>
-          <Yazi boyut={14} agirlik="cokKalin" renk="#2A1E05" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
-            {anaMetin}
-          </Yazi>
-        </Bas>
-        {m.kilitli ? (
-          <Bas onPress={m.satiraBas} accessibilityRole="button" accessibilityLabel="Tam Erişim" style={[yst.kanunDugme, yst.kanunDugmeBeyaz]}>
-            <Yazi boyut={14} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={1}>
-              Tam Erişim&apos;de
-            </Yazi>
-          </Bas>
-        ) : testVar ? (
-          <Bas
-            onPress={() => m.setTestlerAcik((a) => !a)}
-            accessibilityRole="button"
-            accessibilityLabel={`${law.ad} testleri`}
-            style={[yst.kanunDugme, yst.kanunDugmeBeyaz]}>
-            <Yazi boyut={14} agirlik="cokKalin" renk={YR.beyaz} numberOfLines={1}>
-              {m.testlerAcik ? 'Testleri gizle' : 'Testleri çöz'}
-            </Yazi>
-          </Bas>
-        ) : null}
-      </View>
-      {!m.kilitli && testVar && m.testlerAcik ? (
-        <View style={yst.testListe}>
-          {Array.from({ length: m.testAdedi }, (_, indeks) => indeks).map((indeks) => {
-            const d = testDurumEtiketi(law.id, indeks, testSonuclari, testYarim, false);
-            return (
-              <Bas
-                key={indeks}
-                onPress={() => m.router.push({ pathname: '/sinav', params: { lawId: String(law.id), test: String(indeks) } })}
-                accessibilityRole="button"
-                accessibilityLabel={`Test ${indeks + 1}`}
-                style={yst.testSatir}>
-                <Yazi boyut={14} agirlik="kalin" renk={YR.beyaz} style={yst.esnek}>
-                  Test {indeks + 1}
-                </Yazi>
-                <Yazi boyut={12} agirlik="kalin" renk={YR.beyaz}>
-                  {testSoruSayisi(law.id, indeks, m.brans)} soru
-                </Yazi>
-                <Yazi boyut={12} agirlik="cokKalin" renk={YR.beyaz}>
-                  {d.metin}
-                </Yazi>
-              </Bas>
-            );
-          })}
-        </View>
-      ) : null}
-    </View>
+    <KonuSatiri
+      no={no}
+      ad={law.ad}
+      acik={acik}
+      onAc={onAc}
+      kart={{ lawId: law.id, calisilan, toplam, sonGun, zayif }}
+      test={{
+        adet: testSayisi(law.id, m.brans),
+        soru: sinavSoruSayisi(law.id, m.brans),
+        soruSayisi: (i) => testSoruSayisi(law.id, i, m.brans),
+        yarimMi: (i) => testYarim.has(`${law.id}.${i}`),
+        sonuclar: testSonuclari,
+      }}
+      kilitli={m.kilitli}
+      ucretsiz={m.ucretsiz && KILIT_AKTIF && !premium}
+      iniyor={m.indirme.durum === 'iniyor' ? m.indirme.yuzde : null}
+      indirBoyut={m.indirGerek && m.klasorAdi ? boyutMetni(kanunTahminiBoyut(m.klasorAdi)) : null}
+      onCalis={m.satiraBas}
+      onTest={(i) => m.router.push({ pathname: '/sinav', params: { lawId: String(law.id), test: String(i) } })}
+      onZayif={() => m.router.push('/zayif-mevziler')}
+    />
+  );
+}
+
+/** YENİ AÇIK TEMA — branş özet kitabı satırı (kart yok: kitap + testler). Kilit kuralı BransKitapListe ile aynı. */
+function YeniKitapSatiri({
+  kitap,
+  no,
+  acik,
+  onAc,
+  testSonuclari,
+  testYarim,
+}: {
+  kitap: BransKitap;
+  no: number;
+  acik: boolean;
+  onAc: () => void;
+  testSonuclari?: Map<number, SinavSonuc>;
+  testYarim: Set<string>;
+}) {
+  const router = useRouter();
+  const { brans } = useBrans();
+  const { premium } = useUyelik();
+  const kilitli = KILIT_AKTIF && !premium;
+  const lawId = kitap.lawId;
+  return (
+    <KonuSatiri
+      no={no}
+      ad={kitap.baslik}
+      acik={acik}
+      onAc={onAc}
+      kart={null}
+      test={{
+        adet: lawId != null ? testSayisi(lawId, brans) : 0,
+        soru: lawId != null ? sinavSoruSayisi(lawId, brans) : 0,
+        soruSayisi: (i) => (lawId != null ? testSoruSayisi(lawId, i, brans) : 0),
+        yarimMi: (i) => testYarim.has(`${lawId}.${i}`),
+        sonuclar: testSonuclari,
+      }}
+      kilitli={kilitli}
+      onCalis={() =>
+        kilitli
+          ? router.push('/paywall')
+          : router.push({ pathname: '/kitap', params: { yol: kitap.dosyaYolu, baslik: kitap.baslik } })
+      }
+      onTest={(i) => router.push({ pathname: '/sinav', params: { lawId: String(lawId), test: String(i) } })}
+    />
   );
 }
 
@@ -2301,84 +2200,30 @@ const st = StyleSheet.create({
   },
 });
 
-/** Yeni açık tema stilleri (13 Ara 2026). */
+/** Yeni açık tema stilleri (arama kutusu; kalanı yeni-ui/konu-test.tsx). */
 const yst = StyleSheet.create({
   esnek: { flex: 1 },
-  segment: {
-    flexDirection: 'row',
-    padding: 4,
-    borderRadius: 16,
-    backgroundColor: 'rgba(255,255,255,0.62)',
-    borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.9)',
-  },
-  segmentDugme: { flex: 1, height: 40, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
-  segmentAktif: { backgroundColor: '#1D3566' },
-  aramaSatir: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  aramaKutu: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 0, height: 48, borderRadius: 16 },
-  aramaInput: { flex: 1, fontSize: 15, color: '#0E1B33', fontFamily: 'Inter_500Medium', paddingVertical: 0 },
-  filtreBtn: {
-    width: 48,
-    height: 48,
-    borderRadius: 16,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: 'rgba(255,255,255,0.62)',
-    borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.9)',
-  },
-  bosKutu: { alignItems: 'center', gap: 10 },
-  ozet: { gap: 12, padding: 18 },
-  ozetUst: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  bolum: { gap: 16, marginTop: 10 },
-  bolumBaslik: { letterSpacing: 0.4, marginTop: 18 },
-  kanunKart: { borderRadius: 22, overflow: 'hidden', padding: 16, gap: 10 },
-  kanunAd: { lineHeight: o(25) },
-  kanunAdKucuk: { lineHeight: o(18.5) },
-  kanunAdOlcu: { position: 'absolute', left: 0, right: 0, top: 0, opacity: 0 },
-  // Sabit 3 satır: ad kısa da uzun da olsa kart boyu aynı.
-  kanunAdKutu: { height: o(75), justifyContent: 'center' },
-  bilgiBlok: { flexDirection: 'row', gap: 6 },
-  bilgiKutu: {
-    flex: 1,
-    height: 50,
-    borderRadius: 12,
-    paddingHorizontal: 6,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 1,
-    backgroundColor: 'rgba(0,0,0,0.16)',
-  },
-  kanunUst: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
-  beyazEtiket: {
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 999,
-    backgroundColor: 'rgba(255,255,255,0.18)',
-  },
-  numara: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: 'rgba(0,0,0,0.22)',
-    borderWidth: 1.5,
-    borderColor: 'rgba(246,217,138,0.7)',
-  },
-  bilgiSatir: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12 },
-  bilgiDeger: { flexShrink: 1, textAlign: 'right' },
-  kanunDugmeler: { flexDirection: 'row', gap: 10, marginTop: 2 },
-  kanunDugme: { flex: 1, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
-  kanunDugmeAltin: { backgroundColor: '#F6D98A' },
-  kanunDugmeBeyaz: { backgroundColor: 'rgba(255,255,255,0.2)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.35)' },
-  testListe: { marginTop: 2 },
-  testSatir: {
+  aramaKutu: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    paddingVertical: 10,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    borderTopColor: 'rgba(255,255,255,0.35)',
+    height: 48,
+    paddingHorizontal: 14,
+    borderRadius: 16,
+    backgroundColor: R.kart,
+    borderWidth: 1,
+    borderColor: R.kenar,
+  },
+  aramaInput: { flex: 1, fontSize: 15, color: R.metin, fontFamily: 'Inter_500Medium', paddingVertical: 0 },
+  icindeAra: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    minHeight: 46,
+    paddingHorizontal: 14,
+    borderRadius: 14,
+    backgroundColor: R.sari,
+    borderWidth: 1,
+    borderColor: R.sariKenar,
   },
 });

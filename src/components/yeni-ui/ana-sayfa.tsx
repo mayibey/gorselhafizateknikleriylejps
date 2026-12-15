@@ -21,8 +21,7 @@ import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
-import { DUELLO_KANUNLAR } from '@/lib/er-meydani-mantik';
-import { getAllCards, getBolumKartIds, getBolumler, getCardsByBolum, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
+import { getAllCards, getBolumKartIds, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
 import { profilGetir } from '@/lib/auth';
 import { useBrans } from '@/lib/brans-context';
 import { type DenemeSonuc, sonuclariOku } from '@/lib/deneme-servis';
@@ -30,14 +29,16 @@ import { sonCalisilanKanun } from '@/lib/devamet';
 import { duyurulariGetir, okunmamisVarMi } from '@/lib/duyuru';
 import { hafifDokun } from '@/lib/dokunus';
 import { o } from '@/lib/ekran-olcek';
+import { darAd, kisaAd } from '@/lib/kanun-adi';
 import { useRutbe } from '@/lib/rutbe-context';
 import { rutbeGorur } from '@/lib/rutbe-kapsam';
 import { RUTBELER } from '@/lib/rutbe-store';
 import { soruLawId, testSayisi } from '@/lib/sinav';
+import { siradakiMadde } from '@/lib/siradaki-madde';
 import { bugunISO } from '@/lib/srs';
 import { useUyelik } from '@/lib/uyelik-context';
 
-import { Bas, Yazi, YeniEkran } from './ortak';
+import { Bas, R, Yazi, YeniEkran, golge } from './ortak';
 
 const GORSEL = {
   kapak: require('../../../assets/ui/anasayfa/hero.jpg'),
@@ -49,29 +50,6 @@ const GORSEL = {
 const KAPAK_ORAN = 1200 / 594;
 const TCK_ID = 1;
 const SON_DENEME_KANUN = 'anasayfa_son_deneme_kanun_kisa';
-
-/** Tasarımın renkleri (yalnız bu ekran). */
-const R = {
-  krem: '#F8F2E4',
-  kart: '#FFFBF2',
-  kenar: '#EADFC6',
-  yesil: '#1F6B43',
-  yesilKoyu: '#173F2A',
-  altin: '#C9A227',
-  altinKoyu: '#8A5A12',
-  altinZemin: '#F6E3A6',
-  metin: '#1F2A22',
-  soluk: '#5E5A4E',
-  iz: '#E6DDCB',
-  pembe: '#FBEAE4',
-  pembeKenar: '#F1CFC5',
-  kirmizi: '#D24B3E',
-  sari: '#FCF1D2',
-  sariKenar: '#EBCB78',
-  yesilAcik: '#EFF3E4',
-  yesilAcikKenar: '#D7E0C3',
-  beyaz: '#FFFFFF',
-} as const;
 
 export type YeniAnaSayfaProps = {
   /** Zayıf havuz boş mu. */
@@ -101,17 +79,6 @@ type KaldiginYer = {
   sonGun: number | null;
   siradaki: string | null;
 };
-
-/** "5237 sayılı Türk Ceza Kanunu" → "Türk Ceza Kanunu". */
-function kisaAd(ad: string): string {
-  return ad.replace(/^\d+\s+sayılı\s+/i, '');
-}
-
-/** Dar satırlar için kısa ad: müşterekte "Disiplin (7068)", branşta parantezsiz tam ad. */
-const KISA_AD = new Map(DUELLO_KANUNLAR.filter((k) => k.blok === 'müşterek').map((k) => [k.id, k.ad]));
-function darAd(lawId: number, ad: string): string {
-  return kisaAd(KISA_AD.get(lawId) ?? ad.replace(/\s*\(.*$/, ''));
-}
 
 function gunMetni(gun: number | null): string {
   if (gun === null) return 'Henüz yok';
@@ -176,16 +143,7 @@ function useKaldiginYer(): { hazir: boolean; veri: KaldiginYer | null; hepsiBitt
                 (Date.parse(`${bugunISO()}T00:00:00Z`) - Date.parse(`${sonTarih.slice(0, 10)}T00:00:00Z`)) / 86400000,
               )
             : null;
-          // Sıradaki madde: çalışılmamış kartı olan ilk bölüm.
-          let siradaki: string | null = null;
-          const bolumler = await getBolumler(law.id);
-          for (const b of bolumler.slice(0, 250)) {
-            const kartlar = await getCardsByBolum(b.id);
-            if (kartlar.some((k) => k.kutu < 1)) {
-              siradaki = b.ad;
-              break;
-            }
-          }
+          const siradaki = await siradakiMadde(law.id);
           if (!iptal) {
             const il = ilerleme.get(law.id) ?? { calisilan: 0, toplam: 0 };
             setDurum({
@@ -362,7 +320,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   }
 
   return (
-    <YeniEkran zemin="krem" sigdir>
+    <YeniEkran sigdir>
       <View style={s.ustBlok}>
         <UstSatir />
         <Kapak />
@@ -757,15 +715,6 @@ function Zil() {
     </Bas>
   );
 }
-
-
-const golge = {
-  shadowColor: '#5A4A20',
-  shadowOpacity: 0.1,
-  shadowRadius: 10,
-  shadowOffset: { width: 0, height: 4 },
-  elevation: 3,
-} as const;
 
 const s = StyleSheet.create({
   esnek: { flex: 1 },
