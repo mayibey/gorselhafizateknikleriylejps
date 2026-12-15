@@ -363,39 +363,41 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
 
   return (
     <YeniEkran zemin="krem" sigdir>
-      <UstSatir />
-      <Kapak />
+      <View style={s.ustBlok}>
+        <UstSatir />
+        <Kapak />
+      </View>
 
       {konuYok ? (
-        <View style={[s.kart, s.anaKart]}>
-          <Image source={GORSEL.kitaplar} style={s.kitapGorsel} resizeMode="contain" />
-          <View style={s.anaMetin}>
-            <Yazi boyut={22} agirlik="cokKalin" renk={R.yesilKoyu}>
+        <View style={[s.kart, s.baslangic]}>
+          <View style={s.satir}>
+            <Image source={GORSEL.kitaplar} style={s.kitapMini} resizeMode="contain" />
+            <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.esnek} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
               JSPS yolculuğun başlasın!
             </Yazi>
-            <Yazi boyut={14} renk={R.soluk} style={s.ara6}>
-              Branşına ve rütbene özel konularla hemen çalışmaya başla.
-            </Yazi>
           </View>
-          <YesilButon metin="İlk Konunu Seç" onPress={() => router.push('/mevzuat')} style={s.ara14} />
+          <Yazi boyut={14} renk={R.soluk}>
+            Branşına ve rütbene özel konularla hemen çalışmaya başla.
+          </Yazi>
+          <YesilButon metin="İlk Konunu Seç" onPress={() => router.push('/mevzuat')} />
         </View>
       ) : kaldigin.veri ? (
         <KaldiginYerKarti v={kaldigin.veri} onDevam={() => p.onKanunAc(kaldigin.veri!.lawId, kaldigin.veri!.ad)} />
       ) : kaldigin.hepsiBitti ? (
-        <View style={[s.kart, s.anaKart]}>
-          <Image source={GORSEL.kitaplar} style={s.kitapGorsel} resizeMode="contain" />
-          <View style={s.anaMetin}>
-            <Yazi boyut={22} agirlik="cokKalin" renk={R.yesilKoyu}>
+        <View style={[s.kart, s.kaldigin]}>
+          <Image source={GORSEL.kitaplar} style={s.kitapMini} resizeMode="contain" />
+          <View style={s.esnek}>
+            <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
               Bütün konular bitti
             </Yazi>
-            <Yazi boyut={14} renk={R.soluk} style={s.ara6}>
-              Unutmamak için kartları tekrar et, test çöz.
+            <Yazi boyut={12} renk={R.soluk}>
+              Unutmamak için tekrar et, test çöz.
             </Yazi>
           </View>
-          <YesilButon metin="Konulara Git" onPress={() => router.push('/mevzuat')} style={s.ara14} />
+          <YesilButon metin="Konular" onPress={() => router.push('/mevzuat')} dar />
         </View>
       ) : (
-        <View style={[s.kart, s.anaKart, s.yukleniyor]} />
+        <View style={[s.kart, s.yukleniyor]} />
       )}
 
       {yeniKullanici ? (
@@ -456,34 +458,26 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
 function KaldiginYerKarti({ v, onDevam }: { v: KaldiginYer; onDevam: () => void }) {
   const yuzde = v.toplam > 0 ? Math.min(100, Math.round((v.calisilan / v.toplam) * 100)) : 0;
   return (
-    <View style={[s.kart, s.anaKart, s.kaldigin]}>
+    <View style={[s.kart, s.kaldigin]}>
       <View style={s.esnek}>
-        <View style={s.cip}>
-          <MaterialCommunityIcons name="bookmark" size={o(14)} color={R.yesilKoyu} />
-          <Yazi boyut={12} agirlik="cokKalin" renk={R.yesilKoyu}>
-            Kaldığın Yer
+        <View style={s.kaldiginUst}>
+          <Image source={GORSEL.kitaplar} style={s.kitapMini} resizeMode="contain" />
+          <Yazi boyut={11.5} renk={R.soluk} numberOfLines={1} style={s.esnek}>
+            Kaldığın yer, {gunMetni(v.sonGun).toLocaleLowerCase('tr')}
           </Yazi>
         </View>
-        <Yazi boyut={19} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={2} style={s.ara6}>
+        <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
           {darAd(v.lawId, v.ad)}
         </Yazi>
-        <Yazi boyut={12.5} renk={R.metin} numberOfLines={1}>
-          {v.siradaki ? `Sıradaki: ${v.siradaki}` : 'Bütün maddeler çalışıldı'}
-        </Yazi>
-        <Yazi boyut={12} renk={R.soluk} numberOfLines={1}>
-          Son çalışma: {gunMetni(v.sonGun)}
+        <Yazi boyut={12} renk={R.metin} numberOfLines={1}>
+          {v.siradaki ? `Sıradaki: ${v.siradaki}, ` : ''}
+          {v.calisilan}/{v.toplam} kart
         </Yazi>
         <View style={s.iz}>
           <View style={[s.dolu, { width: `${yuzde}%` }]} />
         </View>
-        <Yazi boyut={12} agirlik="kalin" renk={R.metin} numberOfLines={1}>
-          {v.calisilan} / {v.toplam} kart, %{yuzde}
-        </Yazi>
       </View>
-      <View style={s.kaldiginSag}>
-        <Image source={GORSEL.kitaplar} style={s.kitapKucuk} resizeMode="contain" />
-        <YesilButon metin={yuzde >= 100 ? 'Tekrar Et' : 'Devam Et'} onPress={onDevam} dar />
-      </View>
+      <YesilButon metin={yuzde >= 100 ? 'Tekrar Et' : 'Devam Et'} onPress={onDevam} dar />
     </View>
   );
 }
@@ -660,18 +654,14 @@ function Kutu(k: {
   );
 }
 
-/** Kapak: ekranda kalan boşluğu doldurur; kısa kalınca askerin beresi kesilmeyecek şekilde kayar. */
+/**
+ * Kapak HER ZAMAN TAM görünür (15 Ara, başkan: "resmin üstünü kapatmışsın"): yüksekliği görselin kendi
+ * oranından gelir, hiçbir kart üstüne binmez. Yer yetmezse kapak değil sayfanın tamamı küçülür.
+ */
 function Kapak() {
-  const [{ gen, boy }, setOlcu] = useState({ gen: 0, boy: 0 });
-  const tam = Math.max(gen / KAPAK_ORAN, boy);
   return (
-    <View style={s.kapakKap} onLayout={(e) => setOlcu({ gen: e.nativeEvent.layout.width, boy: e.nativeEvent.layout.height })}>
-      <Image
-        source={GORSEL.kapak}
-        style={[s.kapak, { width: gen, height: tam, top: -Math.min(tam - boy, tam * 0.13) }]}
-        resizeMode="cover"
-        accessibilityIgnoresInvertColors
-      />
+    <View style={s.kapakKap}>
+      <Image source={GORSEL.kapak} style={s.kapak} resizeMode="cover" accessibilityIgnoresInvertColors />
       <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
       <View style={s.slogan} pointerEvents="none">
         <Yazi boyut={19} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
@@ -780,8 +770,6 @@ const golge = {
 const s = StyleSheet.create({
   esnek: { flex: 1 },
   satir: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  ara6: { marginTop: 6 },
-  ara14: { marginTop: 14 },
 
   ust: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
   marka: { flexShrink: 1 },
@@ -813,9 +801,9 @@ const s = StyleSheet.create({
   harfHalka: { width: o(48), height: o(48), borderRadius: o(24), padding: 2, backgroundColor: R.altin },
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
-  kapakKap: { marginHorizontal: -16, overflow: 'hidden', flexGrow: 1, flexShrink: 1, flexBasis: o(96), minHeight: o(96) },
-  kapak: { position: 'absolute', left: 0 },
-  kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '28%' },
+  kapakKap: { marginHorizontal: -16, aspectRatio: KAPAK_ORAN, overflow: 'hidden' },
+  kapak: { width: '100%', height: '100%' },
+  kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '12%' },
   slogan: { position: 'absolute', right: 18, top: 8, alignItems: 'flex-end' },
   sloganYazi: { textShadowColor: 'rgba(255,248,230,0.85)', textShadowRadius: 8, lineHeight: o(23) },
   sloganCizgi: { marginTop: 4, width: o(110), height: 3, borderRadius: 2, backgroundColor: R.altin },
@@ -828,24 +816,13 @@ const s = StyleSheet.create({
     padding: 16,
     ...golge,
   },
-  anaKart: { marginTop: -o(32), overflow: 'hidden' },
-  kaldigin: { flexDirection: 'row', gap: 12, paddingVertical: 12 },
-  kaldiginSag: { width: '38%', justifyContent: 'space-between', gap: 8 },
-  kitapKucuk: { width: '100%', height: o(78) },
-  yukleniyor: { height: o(170) },
-  anaMetin: { maxWidth: '64%' },
-  kitapGorsel: { position: 'absolute', right: 6, top: o(14), width: '36%', height: o(132) },
-  cip: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    alignSelf: 'flex-start',
-    paddingHorizontal: 12,
-    paddingVertical: 5,
-    borderRadius: 12,
-    backgroundColor: R.altinZemin,
-  },
-  iz: { height: o(8), borderRadius: o(4), backgroundColor: R.iz, marginVertical: 5, overflow: 'hidden' },
+  yukleniyor: { height: o(92) },
+  kaldigin: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10, paddingHorizontal: 14 },
+  baslangic: { gap: 10 },
+  ustBlok: { gap: 8 },
+  kaldiginUst: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  kitapMini: { width: o(24), height: o(18) },
+  iz: { height: o(8), borderRadius: o(4), backgroundColor: R.iz, marginTop: 5, overflow: 'hidden' },
   dolu: { height: '100%', borderRadius: o(5), backgroundColor: R.yesil },
   yesilBtn: { borderRadius: 999, overflow: 'hidden', ...golge },
   yesilBtnIc: {

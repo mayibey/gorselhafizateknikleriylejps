@@ -546,7 +546,7 @@ export const st = StyleSheet.create({
   ekran: { flex: 1, backgroundColor: YR.zeminUst, overflow: 'hidden' },
   ekranIcerik: { flexGrow: 1, alignItems: 'center', paddingBottom: 112 },
   sigdirKap: { flex: 1, overflow: 'hidden' },
-  sigdirGovde: { position: 'absolute', paddingHorizontal: 16, paddingTop: 4, paddingBottom: 10, gap: 10 },
+  sigdirGovde: { position: 'absolute', paddingHorizontal: 16, paddingTop: 4, paddingBottom: 8, gap: 8, justifyContent: 'space-between' },
   ekranGovde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 8, gap: 14 },
   cam: {
     backgroundColor: YR.cam,
