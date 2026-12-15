@@ -17,6 +17,8 @@ import { imzaliUrller } from '@/lib/imzali-url';
 import { supabase } from '@/lib/supabase';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { MASA_TEMA_JS } from '@/components/yeni-ui/masa-tema';
+import { R } from '@/components/yeni-ui/ortak';
 import { WebCerceve, WebDurum } from '@/components/yeni-ui/web-cerceve';
 import { useNewUI } from '@/lib/yeni-ui';
 
@@ -214,17 +216,19 @@ export default function MasaEkrani() {
           <>
             <WebView
               ref={web}
-              style={styles.web}
+              style={[styles.web, { backgroundColor: R.krem }]}
               source={{ html: html!, baseUrl: 'https://mevzujsps.com/masa' }}
               originWhitelist={['*']}
               domStorageEnabled
               javaScriptEnabled
               setSupportMultipleWindows={false}
               allowsBackForwardNavigationGestures={false}
-              injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; true;`}
+              injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; ${MASA_TEMA_JS}`}
+              // Android'de ilk ekleme kaçarsa: sayfa yüklenince bir kez daha (ikinci kez çalışmaz).
+              injectedJavaScript={MASA_TEMA_JS}
               onMessage={mesaj}
             />
-            <View style={{ height: alt, backgroundColor: ZEMIN }} />
+            <View style={{ height: alt, backgroundColor: R.krem }} />
           </>
         ) : (
           <WebDurum
