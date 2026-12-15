@@ -15,7 +15,8 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - Ortak parçalar: `src/components/yeni-ui/parcalar.tsx`. Giriş öncesi: `useNewUIGiris()`.
 
 - Sunucu 8098'de (`gece.sh ac`); curl ile yoklama/bekleme döngüsü YASAK (sayfayı baştan çizdirip çökertti: EMFILE + bellek). gece_cek.py kilitli, tek tek çeker.
-- **YEŞİL ÖLÇÜLÜ (başkan, 16 Ara gece): "her yer yemyeşil olmasın, orantılı kullan".** Dolu yeşil ekran başına tek yer (ana düğme), büyük yeşil üst bölüm yok. Bittikten sonra HER ekranda (önceden bitenler dahil) buna bak.
+- **YEŞİL ÖLÇÜLÜ (başkan, 16 Ara gece): "her yer yemyeşil olmasın, orantılı kullan".** Dolu yeşil ekran başına tek yer (ana düğme), büyük yeşil üst bölüm yok. Bittikten sonra HER ekranda (önceden bitenler dahil) buna bak. **Düzeltme (başkan, aynı gece: "yeşil hiç olmasın demiyorum, abartmayalım sadece"):** ana düğme + seçili sekme/seçenek gibi KÜÇÜK yerler dolu koyu yeşil olabilir; yasak olan büyük yeşil üst bölüm, boydan bant ve arka arkaya yeşil kutular.
+- **PARA HARCAYAN İŞ YOK (başkan, 16 Ara gece):** ücretli ses/görsel/API, bulut derleme, kredi alımı önce başkana sorulur. Claude kullanımı ek ücrete geçiyorsa dur, sor.
 - SEÇİMLER: 02 lobi B (açık odalar kaydırmadan görünür) · 03a maç A (oyuncular ayrı, okunur) · 03b sonuç B · 04 oda A (kod+paylaş tek satır) · 05 sıralama B (uzun takma ad sığar) · 06 giriş A (anka krem zeminde) · 07 şifre A (adımlar net) · 08 kurulum A (rütbe 2x2, branşa yer). Yardımcılar (Sonnet) 02-08 ve 14/19/20 çerçevelerini yazıyor; hepsi `src/components/yeni-ui/`. Bitince gözle bak → gece_kayit.sh.
 
 ### Ekran listesi ([ ] bekliyor, [x] bitti)

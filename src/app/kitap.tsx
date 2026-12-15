@@ -17,6 +17,9 @@ import { imzaliUrller } from '@/lib/imzali-url';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { bytesToB64 } from '@/lib/sifreleme';
 import { useUyelik } from '@/lib/uyelik-context';
+import { WebCerceve, TamCikis, WebDurum } from '@/components/yeni-ui/web-cerceve';
+import { YuvarlakDugme } from '@/components/yeni-ui/parcalar';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /**
  * BRANŞ PDF KİTAP GÖRÜNTÜLEYİCİ — imzalı-URL ile PDF indir → base64 → gömülü PDF.js WebView'de
@@ -38,6 +41,7 @@ export default function KitapScreen() {
   const baslangicSayfa = useRef(1);
   const web = useRef<WebView>(null);
   const router = useRouter();
+  const yeniUI = useNewUI();
   // NET + TAM EKRAN (25 Eyl 2026, kullanıcı: "tam ekran olmuyor, yakınlaştırınca netlik bozuluyor"):
   // başkan onayıyla 25 Eyl'de herkese. Kitap kenardan kenara (800 px sınırı ve kenar boşluğu yok), sayfa
   // cihaz yoğunluğunda + yakınlaştırınca yeniden çizilir; tam ekran düğmesi başlığı/durum/araç çubuğunu gizler.
@@ -156,6 +160,42 @@ export default function KitapScreen() {
         ) : null}
       </View>
   );
+
+  if (yeniUI)
+    return (
+      <WebCerceve
+        baslik={baslik ?? 'Kitap'}
+        onGeri={() => router.back()}
+        tam={tam}
+        tamZemin="#e9e4d8"
+        sag={<YuvarlakDugme ikon="fullscreen" ad="Tam ekran" onPress={() => tamDegistir(true)} />}>
+        <View style={styles.govde}>
+          {html ? (
+            <WebView
+              ref={web}
+              originWhitelist={['*']}
+              source={{ html }}
+              javaScriptEnabled
+              domStorageEnabled
+              onLoadEnd={yuklenince}
+              onMessage={mesaj}
+              style={styles.web}
+            />
+          ) : null}
+          {durum !== 'hazir' ? (
+            <WebDurum
+              baslik="Kitap hazırlanıyor"
+              satir="Birkaç saniye sürebilir."
+              hata={durum === 'hata'}
+              hataBaslik="Kitap açılamadı"
+              hataMetin="Bağlantını kontrol edip tekrar dene."
+              dugme={{ metin: 'Geri dön', onPress: () => router.back() }}
+            />
+          ) : null}
+          {tam ? <TamCikis onPress={() => tamDegistir(false)} /> : null}
+        </View>
+      </WebCerceve>
+    );
 
   if (!yeni)
     return (

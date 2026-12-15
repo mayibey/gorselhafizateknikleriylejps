@@ -5,7 +5,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useRef, useState } from 'react';
 import { LinearGradient } from 'expo-linear-gradient';
 import { ActivityIndicator, Animated, AppState, BackHandler, Easing, ImageBackground, Platform, Pressable, StyleSheet, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 
 import { AppText } from '@/components/ui/app-text';
@@ -17,6 +17,8 @@ import { imzaliUrller } from '@/lib/imzali-url';
 import { supabase } from '@/lib/supabase';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { WebCerceve, WebDurum } from '@/components/yeni-ui/web-cerceve';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /**
  * HAREKÂT MERKEZİ (eski adı Harekât Masası; başkan, 29 Eyl 2026: "bunu uygulamaya ekle, sadece ben göreyim").
@@ -62,6 +64,8 @@ async function kullaniciId(): Promise<string | null> {
 
 export default function MasaEkrani() {
   const yeniAd = useKisiselOzellik('sade-adlar');
+  const yeniUI = useNewUI();
+  const alt = useSafeAreaInsets().bottom;
   const router = useRouter();
   const { brans, yukleniyor: bransYukleniyor } = useBrans();
   // PREMİUM KAPISI (başkan, 30 Eyl): "kilit soru çözümünden hemen önce; içeride gezebilsin ama Altın Özet'i göremesin."
@@ -203,6 +207,37 @@ export default function MasaEkrani() {
     if (hazir && !actiYazildi.current) { actiYazildi.current = true; olayYaz('acti'); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hazir]);
+  if (yeniUI)
+    return (
+      <WebCerceve baslik={yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'} onGeri={geri}>
+        {hazir ? (
+          <>
+            <WebView
+              ref={web}
+              style={styles.web}
+              source={{ html: html!, baseUrl: 'https://mevzujsps.com/masa' }}
+              originWhitelist={['*']}
+              domStorageEnabled
+              javaScriptEnabled
+              setSupportMultipleWindows={false}
+              allowsBackForwardNavigationGestures={false}
+              injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; true;`}
+              onMessage={mesaj}
+            />
+            <View style={{ height: alt, backgroundColor: ZEMIN }} />
+          </>
+        ) : (
+          <WebDurum
+            baslik={yeniAd ? 'Eksik Taraması hazırlanıyor' : 'Harekât Merkezi hazırlanıyor'}
+            satir={HAZIRLIK_SATIRLARI[satir]}
+            hata={hata}
+            hataBaslik="Merkez yüklenemedi"
+            hataMetin="İnternet bağlantını kontrol edip tekrar dene."
+            dugme={{ metin: 'Geri dön', onPress: () => router.back() }}
+          />
+        )}
+      </WebCerceve>
+    );
   return (
     <SafeAreaView style={styles.kap} edges={hazir ? ['top', 'bottom'] : ['top']}>
       <StatusBar style="light" />
