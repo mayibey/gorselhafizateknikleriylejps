@@ -6,7 +6,9 @@ import { Linking, Pressable, StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
-import { type Duyuru, duyurulariGetir, duyurulariGoruldu } from '@/lib/duyuru';
+import { YeniDuyurular } from '@/components/yeni-ui/duyurular';
+import { type Duyuru, duyurulariGetir, duyurulariGoruldu, sonGorulmeMs } from '@/lib/duyuru';
+import { useNewUI } from '@/lib/yeni-ui';
 import { useUyelik } from '@/lib/uyelik-context';
 
 /** Geçmiş dâhil tüm aktif duyurular. Boşsa "Henüz duyuru yok". Açılışta okundu işaretlenir. */
@@ -14,13 +16,20 @@ export default function DuyurularScreen() {
   const router = useRouter();
   const { premium } = useUyelik();
   const [duyurular, setDuyurular] = useState<Duyuru[] | null>(null);
+  const yeniUI = useNewUI();
+  // Yeni tema: "Yeni" rozeti için ekran açılmadan önceki son görülme anı.
+  const [sonGorulme, setSonGorulme] = useState(0);
 
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
       void (async () => {
         const liste = await duyurulariGetir(premium);
-        if (!iptal) setDuyurular(liste);
+        const onceki = await sonGorulmeMs();
+        if (!iptal) {
+          setSonGorulme(onceki);
+          setDuyurular(liste);
+        }
         await duyurulariGoruldu(); // rozeti temizle
       })();
       return () => {
@@ -28,6 +37,16 @@ export default function DuyurularScreen() {
       };
     }, [premium]),
   );
+
+  if (yeniUI)
+    return (
+      <YeniDuyurular
+        onGeri={() => router.back()}
+        duyurular={duyurular}
+        sonGorulme={sonGorulme}
+        onPaywall={() => router.push('/paywall')}
+      />
+    );
 
   return (
     <Screen title="Duyurular" onGeri={() => router.back()}>

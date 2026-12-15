@@ -3,6 +3,8 @@ import { Linking, Modal, Platform, Pressable, StyleSheet, View } from 'react-nat
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/app-text';
+import { ZorunluGuncellemeYeni } from '@/components/yeni-ui/pencereler';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 
 // PLATFORMA GÖRE MAĞAZA (24 Ağu 2026 — CANLI HATA): burada YALNIZ Play adresi vardı;
@@ -18,6 +20,17 @@ const MAGAZA_AD = Platform.OS === 'ios' ? 'App Store' : 'Google Play';
  * bunu gösterir → kullanıcı güncellemeden (Play'e gidip) devam EDEMEZ. Geri tuşu da kapatmaz.
  */
 export function ZorunluGuncelleme() {
+  // YENİ AÇIK TEMA: giriş öncesi bayrak (cihaz işareti). Okunmadıysa (null) eski görünüm kalır.
+  const yeni = useNewUIGiris() === true;
+  if (yeni) {
+    return (
+      <ZorunluGuncellemeYeni
+        magazaAd={MAGAZA_AD}
+        magazaIkon={Platform.OS === 'ios' ? 'apple' : 'google-play'}
+        onGuncelle={() => void Linking.openURL(MAGAZA_URL)}
+      />
+    );
+  }
   return (
     <Modal visible animationType="fade" onRequestClose={() => {}} statusBarTranslucent>
       <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>

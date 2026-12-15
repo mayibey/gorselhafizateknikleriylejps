@@ -63,7 +63,9 @@ import { getBranches } from '@/db/database';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useNewUI } from '@/lib/yeni-ui';
 import { R } from '@/components/yeni-ui/ortak';
+import { AdDuzenlePenceresi } from '@/components/yeni-ui/pencereler';
 import { YeniProfil } from '@/components/yeni-ui/profil';
+import { YeniOyunZayif } from '@/components/yeni-ui/zayif';
 import { SinavSonucSatiri } from '@/components/profil/sinav-sonuc-satiri';
 
 // liste = ÇALIŞILABİLİR (indirilmiş) zayıflar; kilitli = üyelik gerektiren kanunlarda (indirilemez);
@@ -741,6 +743,7 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number, 
   const [kartlar, setKartlar] = useState<CardWithLaw[]>([]);
   const [acikKanun, setAcikKanun] = useState<number | null>(null);
   const [acikMaddeler, setAcikMaddeler] = useState<ZayifMaddeSatir[] | null>(null);
+  const yeniUI = useNewUI();
   const yukle = useCallback(() => {
     void erMeydaniZayifKanunlar()
       .then(setListe)
@@ -764,6 +767,41 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number, 
       .catch(() => setMerkez([]));
   }, []);
   useFocusEffect(yukle);
+
+  if (yeniUI)
+    return (
+      <YeniOyunZayif
+        yukleniyor={liste === null}
+        merkez={merkez.map((z) => ({
+          anahtar: z.ref,
+          ad: z.kart ? maddeEtiket(z.kart.madde_no, z.kart.baslik).replace(' — ', ', ') : z.ref,
+          yanlis: z.yanlis,
+          onPress: z.kart ? () => karttanCalis(z.kart!.law_id, z.kart!.id) : undefined,
+        }))}
+        kanunlar={(liste ?? []).map((z) => ({
+          id: z.kanun,
+          anahtar: String(z.kanun),
+          ad: OYUN_KANUN_AD.get(z.kanun) ?? `Kanun ${z.kanun}`,
+          yanlis: z.yanlis,
+        }))}
+        hepsi={hepsi}
+        onHepsi={() => setHepsi((v) => !v)}
+        acikKanun={acikKanun}
+        acikMaddeler={
+          acikMaddeler === null
+            ? null
+            : acikMaddeler.map((m) => ({
+                anahtar: m.madde,
+                ad: m.kart ? maddeEtiket(m.kart.madde_no, m.kart.baslik).replace(' — ', ', ') : `Madde ${m.madde}`,
+                yanlis: m.yanlis,
+                onPress: m.kart ? () => karttanCalis(m.kart!.law_id, m.kart!.id) : undefined,
+              }))
+        }
+        satirIciAcilir={maddeKartAcik}
+        onKanun={kanunaDokun}
+        sinir={6}
+      />
+    );
 
   if (liste === null) {
     return (
@@ -1165,6 +1203,44 @@ export function KisiselBilgiler({
       </>
       )}
 
+      {yeni ? (
+        <>
+          {/* YENİ AÇIK TEMA: ortak pencere; doğum tarihi seçici açılınca bu pencere gizlenir (iki Modal üst üste çıkmasın). */}
+          <AdDuzenlePenceresi
+            acik={duzenle && !dogumAcik}
+            onKapat={() => setDuzenle(false)}
+            onizlemeAlanlari={onIzleme}
+            ad={adG}
+            onAd={setAdG}
+            soyad={soyadG}
+            onSoyad={setSoyadG}
+            tel={telG}
+            onTel={setTelG}
+            dogumMetni={dogumG ? (tarihTR(isoTarih(dogumG)) ?? 'Doğum tarihi') : 'Doğum tarihi (isteğe bağlı)'}
+            onDogum={() => setDogumAcik(true)}
+            cinsiyetler={(Object.keys(CINSIYET_AD) as Cinsiyet[]).map((c) => ({ k: c, ad: CINSIYET_AD[c] }))}
+            cinsiyet={cinsG}
+            onCinsiyet={(k) => setCinsG((k || null) as Cinsiyet | null)}
+            kaydediliyor={kaydediliyor}
+            onKaydet={() => void adKaydet()}
+            baslik={onIzleme ? 'Bilgilerini düzenle' : 'Ad ve soyad'}
+            aciklama={
+              onIzleme
+                ? 'Ad ve soyad belgende ve sicilinde görünür. Telefon isteğe bağlıdır. İstediğin zaman değiştirebilirsin.'
+                : 'Belgende ve sicilinde görünecek. İstediğin zaman değiştirebilirsin.'
+            }
+          />
+          <DogumTarihiSecici
+            acik={dogumAcik}
+            deger={dogumG}
+            onSec={(d) => {
+              setDogumG(d);
+              setDogumAcik(false);
+            }}
+            onKapat={() => setDogumAcik(false)}
+          />
+        </>
+      ) : (
       <Modal visible={duzenle} transparent animationType="fade" onRequestClose={() => setDuzenle(false)}>
         <View style={styles.adPerde}>
           <View style={[styles.adKutu, gece && styles.adKutuGece]}>
@@ -1290,6 +1366,7 @@ export function KisiselBilgiler({
           onKapat={() => setDogumAcik(false)}
         />
       </Modal>
+      )}
     </View>
   );
 }

@@ -7,6 +7,8 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Modal, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { YeniIpucu } from '@/components/yeni-ui/tur';
+import { useNewUI } from '@/lib/yeni-ui';
 import { CardFlowMaxWidth, Palette, Radius, Spacing } from '@/constants/theme';
 
 export type IpucuMadde = {
@@ -25,6 +27,8 @@ export function IpucuOverlay({
   maddeler: IpucuMadde[];
   onKapat: () => void;
 }) {
+  const yeniUI = useNewUI();
+  if (yeniUI) return <YeniIpucu baslik={baslik} altyazi={altyazi} maddeler={maddeler} onKapat={onKapat} />;
   return (
     <Modal transparent animationType="fade" onRequestClose={onKapat} statusBarTranslucent>
       <View style={styles.zemin}>

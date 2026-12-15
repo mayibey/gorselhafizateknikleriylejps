@@ -13,6 +13,7 @@ import { ActivityIndicator, Modal, Pressable, ScrollView, StyleSheet, TextInput,
 
 import { AppText } from '@/components/ui/app-text';
 import { R, Yazi } from '@/components/yeni-ui/ortak';
+import { HataBildirPenceresi } from '@/components/yeni-ui/pencereler';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { HATA_KATEGORI, hataBildir, type HataBildirim } from '@/lib/deneme-servis';
 
@@ -70,6 +71,22 @@ export function HataBildirDugmesi({
         )}
       </Pressable>
 
+      {yeni ? (
+        <HataBildirPenceresi
+          acik={durum !== 'kapali'}
+          tamam={durum === 'tamam'}
+          kategoriler={HATA_KATEGORI}
+          kategori={kategori}
+          onKategori={setKategori}
+          soruMetni={soru.soruMetni}
+          mesaj={mesaj}
+          onMesaj={setMesaj}
+          hata={durum === 'hata'}
+          gonderiliyor={durum === 'gonderiliyor'}
+          onGonder={gonder}
+          onKapat={kapat}
+        />
+      ) : (
       <Modal visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
         <View style={st.perde}>
           <View style={st.kutu}>
@@ -163,6 +180,7 @@ export function HataBildirDugmesi({
           </View>
         </View>
       </Modal>
+      )}
     </>
   );
 }

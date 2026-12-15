@@ -14,10 +14,13 @@ import { Pressable, StyleSheet } from 'react-native';
 import { AppText } from '@/components/ui/app-text';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { type Duyuru, duyurulariGetir, okunmamisVarMi } from '@/lib/duyuru';
+import { YeniDuyuruSeridi } from '@/components/yeni-ui/duyurular';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 
 export function DuyuruPanosu() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const { premium } = useUyelik();
   const [yeni, setYeni] = useState<Duyuru | null>(null);
 
@@ -42,6 +45,8 @@ export function DuyuruPanosu() {
       };
     }, [premium]),
   );
+
+  if (yeniUI) return <YeniDuyuruSeridi yeni={yeni} onPress={() => router.push('/duyurular')} />;
 
   return (
     <Pressable

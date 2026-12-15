@@ -13,7 +13,9 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { AppText } from '@/components/ui/app-text';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { RESMI_BAGLANTI_YOK } from '@/constants/yasal-metin';
+import { YeniTur, type TurAdim } from '@/components/yeni-ui/tur';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 type Ikon = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -79,6 +81,41 @@ const TUR_ESKI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
   },
 ];
 
+// Yeni tema turu: yalnız gerçekten var olan özellikler; menü adları sekme çubuğundakiyle aynı.
+const YENI_TUR: TurAdim[] = [
+  {
+    baslik: 'Kanunları gözünde canlandır',
+    metin: 'Her maddeyi akılda kalan bir sahneyle, denemelerle ve ödül-sicil düzeniyle çalışırsın.',
+    not: RESMI_BAGLANTI_YOK,
+    gorsel: require('../../../assets/ui/tur/kart.webp'),
+    gorselAd: 'Kart ekranı örneği',
+  },
+  {
+    baslik: 'Ana Sayfa: her şeyin başladığı yer',
+    metin: 'Günlük görevin, tekrar zamanın ve eksik konuların hep burada. Güne buradan başlarsın.',
+    gorsel: require('../../../assets/ui/tur/ana.webp'),
+    gorselAd: 'Ana Sayfa ekranı',
+  },
+  {
+    baslik: 'Kartlar: her madde bir sahne',
+    metin: 'Konu & Test sekmesinden kanunu seç, kartı aç. Görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
+    gorsel: require('../../../assets/ui/tur/kanunlar.webp'),
+    gorselAd: 'Konu & Test ekranı',
+  },
+  {
+    baslik: 'Konu & Test: kendini dene',
+    metin: 'Denemelerle ne kadar hazır olduğunu gör. Bir kanunun bütün testlerini eksiksiz çözersen Takdir Belgesi kazanırsın.',
+    gorsel: require('../../../assets/ui/tur/test.webp'),
+    gorselAd: 'Test ekranı',
+  },
+  {
+    baslik: 'Zorlandığın kartlar: açığını kapat',
+    metin: 'Yanlış yaptığın maddeler burada toplanır. Üzerine çalış, sonra o maddenin sorusunu doğru çöz; kart listeden çıkar.',
+    gorsel: require('../../../assets/ui/tur/zayif.webp'),
+    gorselAd: 'Zorlandığın kartlar ekranı',
+  },
+];
+
 /** Merkezde parlayan ışık halkası içinde bir simge (karart-ve-parlat spotlight çekirdeği). */
 function Spot({ ikon, gece }: { ikon: Ikon; gece?: boolean }) {
   return (
@@ -98,9 +135,12 @@ export function UygulamaTuru({ onTamam }: { onTamam: () => void }) {
   const yeniAd = useKisiselOzellik('sade-adlar');
   const TUR = yeniAd ? TUR_YENI : TUR_ESKI;
   const insets = useSafeAreaInsets();
+  const yeniUI = useNewUI();
   const [adim, setAdim] = useState(0);
   const toplam = 1 + TUR.length; // 0 = kapak, 1..TUR.length = tur slaytları
   const sonMu = adim >= TUR.length;
+
+  if (yeniUI) return <YeniTur adimlar={YENI_TUR} onTamam={onTamam} />;
 
   return (
     <SafeAreaView style={[styles.safe, gece && styles.safeGece]} edges={['top', 'left', 'right', 'bottom']}>

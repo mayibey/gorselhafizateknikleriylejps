@@ -54,6 +54,7 @@ import { bugunISO } from '@/lib/srs';
 import { useNewUI } from '@/lib/yeni-ui';
 import { DurumKart } from '@/components/yeni-ui/ortak';
 import { YeniKanunYolu } from '@/components/yeni-ui/kanun-yolu';
+import { IndirIniyorPenceresi } from '@/components/yeni-ui/pencereler';
 import { hesaplaStreak } from '@/lib/stats';
 
 // Patika manzara arka planı. Görsel patika alanını kaplar; düğüm/bot izi/etiketler
@@ -581,7 +582,19 @@ export default function PatikaScreen() {
   );
 
   // İçerik indir + aç modalı — inmemiş kanunun düğümüne basınca; biter bitmez kart açılır.
-  const indirmePenceresi = (
+  // YENİ AÇIK TEMA: ortak pencere (indirme akışı ve yüzde aynı kaynaktan; yalnız görünüm).
+  const indirmePenceresi = yeniUI ? (
+    <IndirIniyorPenceresi
+      acik={indirModal !== null}
+      hata={indirDurum === 'hata'}
+      ad={kanunAd ?? 'Kanun'}
+      yuzde={indirYuzde}
+      arka={false}
+      onArka={indirModalKapat}
+      onKapat={indirModalKapat}
+      onTekrar={() => indirModal && akisAc(indirModal)}
+    />
+  ) : (
     <Modal
       visible={indirModal !== null}
       transparent

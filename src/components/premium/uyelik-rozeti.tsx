@@ -20,6 +20,7 @@ import { useNewUI } from '@/lib/yeni-ui';
 export function UyelikTaci({ boyut = 16 }: { boyut?: number }) {
   const { premium } = useUyelik();
   const router = useRouter();
+  const yeniTema = useNewUI();
   if (!premium) return null;
   return (
     <Pressable
@@ -28,7 +29,8 @@ export function UyelikTaci({ boyut = 16 }: { boyut?: number }) {
       accessibilityRole="button"
       accessibilityLabel="Premium üyeliğin — detay için dokun"
       style={({ pressed }) => [styles.taci, pressed && styles.pressed]}>
-      <MaterialCommunityIcons name="crown" size={boyut} color={Palette.altinKoyu} />
+      {/* Yeni temada taç yok: kalkan-yıldız. */}
+      <MaterialCommunityIcons name={yeniTema ? 'shield-star-outline' : 'crown'} size={boyut} color={Palette.altinKoyu} />
     </Pressable>
   );
 }
@@ -48,8 +50,8 @@ export function UyelikKarti({ gomulu }: { gomulu?: boolean } = {}) {
   const router = useRouter();
   // GECE KARARI S2 + başkan 10 Ağu ("amatör"): taç yasak → kalkan-yıldız; yeşil tik gibi
   // ikinci ikon dili yok; "hep senin" tekrarı yok. Bayraksızda eski hâl aynen.
-  const sade = useKisiselOzellik('talim-mevzuata');
   const yeni = useNewUI();
+  const sade = useKisiselOzellik('talim-mevzuata') || yeni;
   // Başkan 10 Ağu: kategoriler tıklayınca aşağı açılsın — bayraklıda başlık satırı
   // kapalı başlar (özet altyazıyla), dokununca detay iner.
   const [acik, setAcik] = useState(false);

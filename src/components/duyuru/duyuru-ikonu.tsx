@@ -6,7 +6,9 @@ import { AccessibilityInfo, Animated, Easing, Pressable, StyleSheet, View } from
 import { AppText } from '@/components/ui/app-text';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { duyurulariGetir, okunmamisVarMi } from '@/lib/duyuru';
+import { YeniDuyuruDugmesi } from '@/components/yeni-ui/duyurular';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /**
  * Karargah başlığındaki duyuru ikonu (eski çan yerine). Okunmamış duyuru varsa
@@ -16,6 +18,7 @@ import { useUyelik } from '@/lib/uyelik-context';
  */
 export function DuyuruIkonu({ boyut = 22, etiketli }: { boyut?: number; etiketli?: boolean }) {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const { premium } = useUyelik();
   const [okunmamis, setOkunmamis] = useState(false);
 
@@ -61,6 +64,8 @@ export function DuyuruIkonu({ boyut = 22, etiketli }: { boyut?: number; etiketli
     };
   }, [okunmamis, nabiz]);
   const olcek = nabiz.interpolate({ inputRange: [0.25, 1], outputRange: [1.35, 1] });
+
+  if (yeniUI) return <YeniDuyuruDugmesi okunmamis={okunmamis} onPress={() => router.push('/duyurular')} nabiz={nabiz} olcek={olcek} />;
 
   // etiketli (11 Ağu — "%100 aynısı" ekran görüntüsü): zil ikonu + "DUYURULAR" yazısı;
   // okunmamış varsa zilin üstünde altın nokta (mühür rengi, kırmızı değil).

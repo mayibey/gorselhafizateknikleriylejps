@@ -65,8 +65,9 @@ async function kullaniciId(): Promise<string | null> {
 }
 
 export default function MasaEkrani() {
-  const yeniAd = useKisiselOzellik('sade-adlar');
+  const sadeAdlar = useKisiselOzellik('sade-adlar');
   const yeniUI = useNewUI();
+  const yeniAd = sadeAdlar || yeniUI;
   const alt = useSafeAreaInsets().bottom;
   const router = useRouter();
   const { brans, yukleniyor: bransYukleniyor } = useBrans();
@@ -235,7 +236,7 @@ export default function MasaEkrani() {
             baslik={yeniAd ? 'Eksik Taraması hazırlanıyor' : 'Harekât Merkezi hazırlanıyor'}
             satir={HAZIRLIK_SATIRLARI[satir]}
             hata={hata}
-            hataBaslik="Merkez yüklenemedi"
+            hataBaslik="Sayfa yüklenemedi"
             hataMetin="İnternet bağlantını kontrol edip tekrar dene."
             dugme={{ metin: 'Geri dön', onPress: () => router.back() }}
           />

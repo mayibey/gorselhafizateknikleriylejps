@@ -9,10 +9,14 @@ import { StyleSheet, View } from 'react-native';
 
 import { AnaButon } from '@/components/auth/ana-buton';
 import { AppText } from '@/components/ui/app-text';
+import { KilitKartiYeni } from '@/components/yeni-ui/pencereler';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { useNewUI } from '@/lib/yeni-ui';
 
 export function KilitKarti({ kanunAd }: { kanunAd?: string | null }) {
   const router = useRouter();
+  const yeni = useNewUI();
+  if (yeni) return <KilitKartiYeni kanunAd={kanunAd} onAc={() => router.push('/paywall')} />;
   return (
     <View style={styles.kart}>
       <View style={styles.daire}>

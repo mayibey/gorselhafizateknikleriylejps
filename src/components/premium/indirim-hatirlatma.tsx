@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Modal, Platform, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { IndirimPenceresi } from '@/components/yeni-ui/pencereler';
 import { CardFlowMaxWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { kalanParcala } from '@/lib/geri-sayim';
 import { type IndirimDurumu, indirimDurumuOku } from '@/lib/indirim';
@@ -16,6 +17,7 @@ import {
 } from '@/lib/indirim-hatirlatma';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 import { ayarOku } from '@/lib/uzak-ayar';
 
 // Oturum bayrağı (modül-yerel): uygulama açık kaldığı sürece hatırlatma bir kez çıkar.
@@ -44,6 +46,7 @@ export function IndirimHatirlatma() {
   // V2 (11 Kas 2026): 'bir daha gösterme' + ara ara hatırlatma (3 saatte bir, en çok 5) + çalışmadan
   // da tetik (ilk açılıştan 10 dk sonra). Kurallar lib/indirim-hatirlatma.ts V2 bölümünde.
   const v2 = useKisiselOzellik('indirim-hatirlat-v2');
+  const yeni = useNewUI();
   const [indirimDesteklenir, setDesteklenir] = useState(Platform.OS === 'android');
   useEffect(() => {
     if (Platform.OS !== 'ios') return;
@@ -88,6 +91,29 @@ export function IndirimHatirlatma() {
   if (!p) {
     // Süre modal açıkken bitti → sessizce kapat.
     return null;
+  }
+
+  // YENİ AÇIK TEMA: sayaç, fiyat ve gösterim kuralları yukarıda aynen; burada yalnız görünüm (taç yok).
+  if (yeni) {
+    return (
+      <IndirimPenceresi
+        yuzde={durum.yuzde}
+        gun={p.gun}
+        sa={p.sa}
+        dk={p.dk}
+        sn={p.sn}
+        v2={!!v2}
+        onSonra={kapat}
+        onAl={() => {
+          kapat();
+          router.push('/paywall');
+        }}
+        onBirDahaGosterme={() => {
+          void hatirlatBirDahaGosterme();
+          kapat();
+        }}
+      />
+    );
   }
 
   return (

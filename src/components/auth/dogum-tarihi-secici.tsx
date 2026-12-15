@@ -6,7 +6,9 @@ import { useMemo, useState } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { DogumTarihiYeni } from '@/components/yeni-ui/pencereler';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 
 const AYLAR = [
   'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
@@ -24,6 +26,7 @@ export function DogumTarihiSecici({
   onSec: (d: Date) => void;
   onKapat: () => void;
 }) {
+  const yeni = useNewUIGiris() === true;
   const buYil = new Date().getFullYear();
   const enSonYil = buYil - 18; // 18 yaş şartı: en geç bu yıl doğanlar üye olabilir
   const [gun, setGun] = useState(deger?.getDate() ?? 1);
@@ -39,6 +42,21 @@ export function DogumTarihiSecici({
   function onayla() {
     const sonGun = new Date(yil, ay + 1, 0).getDate(); // o ayın gün sayısı
     onSec(new Date(yil, ay, Math.min(gun, sonGun)));
+  }
+
+  if (yeni) {
+    return (
+      <DogumTarihiYeni
+        acik={acik}
+        onKapat={onKapat}
+        onTamam={onayla}
+        sutunlar={[
+          { ad: 'Gün', veri: gunler, secili: gun, onSec: setGun, yaz: (n) => String(n), genis: 1 },
+          { ad: 'Ay', veri: AYLAR.map((_, i) => i), secili: ay, onSec: setAy, yaz: (i) => AYLAR[i], genis: 1.6 },
+          { ad: 'Yıl', veri: yillar, secili: yil, onSec: setYil, yaz: (n) => String(n), genis: 1.2 },
+        ]}
+      />
+    );
   }
 
   return (

@@ -14,7 +14,9 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { YeniZayif } from '@/components/yeni-ui/zayif';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 import { useUyelik } from '@/lib/uyelik-context';
 import { type ZayifVeri, zayifVeriYukle } from '@/lib/zayif-veri';
 
@@ -25,6 +27,7 @@ export default function ZayifMevzilerScreen() {
   const { kanunErisilebilir } = useUyelik();
   const gece = useKisiselOzellik('talim-mevzuata');
   const yeniAd = useKisiselOzellik('sade-adlar');
+  const yeniUI = useNewUI();
   const [veri, setVeri] = useState<ZayifVeri | null>(null);
   const [sekme, setSekme] = useState<'denemeler' | 'oyunlar'>('denemeler');
 
@@ -35,6 +38,23 @@ export default function ZayifMevzilerScreen() {
         .catch(() => setVeri(null));
     }, [kanunErisilebilir]),
   );
+
+  const kartAc = (lawId: number, cardId: number) =>
+    router.push({ pathname: '/akis', params: { lawId: String(lawId), kart: String(cardId) } });
+
+  if (yeniUI)
+    return (
+      <YeniZayif
+        onGeri={() => router.back()}
+        sekme={sekme}
+        onSekme={setSekme}
+        veri={veri}
+        onCalis={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
+        karttanCalis={kartAc}
+        onDenemelere={() => router.push('/tatbikat')}
+        oyunlar={<OyunZayiflari karttanCalis={kartAc} />}
+      />
+    );
 
   return (
     <Screen title={yeniAd ? 'Zorlandığın Kartlar' : 'Zayıf Mevziler'} onGeri={() => router.back()} kompaktBaslik koyu={gece}>

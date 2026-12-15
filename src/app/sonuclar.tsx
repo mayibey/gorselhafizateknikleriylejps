@@ -38,6 +38,8 @@ import { useRutbe } from '@/lib/rutbe-context';
 import { genelDenemeler, karmaAnahtar, karmaSunucuNo, premiumDenemeler } from '@/lib/sinav';
 import { AciklamaMetni } from '@/components/sinav/aciklama-metni';
 import { SoruMetni } from '@/components/sinav/soru-metni';
+import { YeniSiralama, YeniSonuclar } from '@/components/yeni-ui/sonuclar';
+import { useNewUI } from '@/lib/yeni-ui';
 
 const TAKIM_AD: Record<DenemeTakim, string> = {
   musterek: 'Müşterek Konular',
@@ -59,6 +61,7 @@ const sureYaz = (sn: number | null) => {
 export default function SonuclarScreen() {
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniUI = useNewUI();
   const { ac, sekme: ilkSekme } = useLocalSearchParams<{ ac?: string; sekme?: string }>();
   const [sekme, setSekme] = useState<'sonuclarim' | 'siralama'>(ilkSekme === 'siralama' ? 'siralama' : 'sonuclarim');
   const [liste, setListe] = useState<DenemeSonuc[] | null>(null);
@@ -69,6 +72,23 @@ export default function SonuclarScreen() {
       void sonuclariOku().then(setListe);
     }, []),
   );
+
+  if (yeniUI)
+    return (
+      <YeniSonuclar
+        onGeri={router.canGoBack() ? () => router.back() : undefined}
+        sekme={sekme}
+        onSekme={setSekme}
+        liste={liste}
+        baslikOf={(x) => x.baslik || `${TAKIM_AD[x.takim]} Deneme ${x.denemeNo}`}
+        tarihOf={tarihYaz}
+        sureOf={sureYaz}
+        acik={acik}
+        onAc={(id) => setAcik(acik === id ? null : id)}
+        onDenemelere={() => router.replace({ pathname: '/tatbikat', params: { mod: 'tatbikat' } })}
+        siralama={<Siralama gece={false} sonuclar={liste ?? []} />}
+      />
+    );
 
   return (
     <Screen title="Sonuçlar" koyu={gece} kompaktBaslik={gece}>
@@ -242,6 +262,7 @@ function Siralama({ gece, sonuclar }: { gece: boolean; sonuclar: DenemeSonuc[] }
   const [satirlar, setSatirlar] = useState<SiraSatiri[] | null>(null);
   const [benim, setBenim] = useState<{ sira: number; toplam_kisi: number; puan: number } | null>(null);
   const hedef = secenekler[Math.min(secili, secenekler.length - 1)];
+  const yeniUI = useNewUI();
 
   useFocusEffect(
     useCallback(() => {
@@ -254,6 +275,9 @@ function Siralama({ gece, sonuclar }: { gece: boolean; sonuclar: DenemeSonuc[] }
       };
     }, [hedef.takim, hedef.denemeNo]),
   );
+
+  if (yeniUI)
+    return <YeniSiralama secenekler={secenekler} secili={secili} onSec={setSecili} benim={benim} satirlar={satirlar} />;
 
   return (
     <>

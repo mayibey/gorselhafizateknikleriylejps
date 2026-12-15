@@ -12,14 +12,18 @@ import { Alert, Modal, Pressable, Share, StyleSheet, TextInput, View } from 'rea
 
 import { TakdirBelgesi } from '@/components/sicil/takdir-belgesi';
 import { AppText } from '@/components/ui/app-text';
+import { BelgeIsimPenceresi } from '@/components/yeni-ui/pencereler';
+import { Dugme } from '@/components/yeni-ui/parcalar';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { profilGetir, profilKaydet } from '@/lib/auth';
 import { useAuth } from '@/lib/auth-context';
 import { belgeIsimOnayla, belgeIsimOnayliMi } from '@/lib/belge-isim';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 export function TakdirBelgeAlani({ kanunAd, tarih }: { kanunAd: string; tarih: string }) {
   const { kullanici } = useAuth();
+  const yeni = useNewUI();
   const [ad, setAd] = useState('');
   const [soyad, setSoyad] = useState('');
   const [onayGoster, setOnayGoster] = useState(false);
@@ -90,7 +94,11 @@ export function TakdirBelgeAlani({ kanunAd, tarih }: { kanunAd: string; tarih: s
   return (
     <>
       <TakdirBelgesi kanunAd={kanunAd} tarih={tarih} isim={tamAd || null} />
-      {paylasVar ? (
+      {paylasVar && yeni ? (
+        <View style={styles.paylasYeni}>
+          <Dugme metin="Paylaş" ikon="share-variant" tur="ikinci" kucuk onPress={paylas} />
+        </View>
+      ) : paylasVar ? (
         <Pressable
           style={({ pressed }) => [styles.paylasBtn, pressed && styles.pressed]}
           onPress={paylas}
@@ -103,6 +111,19 @@ export function TakdirBelgeAlani({ kanunAd, tarih }: { kanunAd: string; tarih: s
         </Pressable>
       ) : null}
 
+      {yeni ? (
+        <BelgeIsimPenceresi
+          acik={hazir && onayGoster}
+          onKapat={() => setOnayGoster(false)}
+          ad={ad}
+          soyad={soyad}
+          onAd={setAd}
+          onSoyad={setSoyad}
+          tamAd={tamAd}
+          kaydediliyor={kaydediliyor}
+          onOnayla={() => void onayla()}
+        />
+      ) : (
       <Modal
         visible={hazir && onayGoster}
         transparent
@@ -150,11 +171,13 @@ export function TakdirBelgeAlani({ kanunAd, tarih }: { kanunAd: string; tarih: s
           </View>
         </View>
       </Modal>
+      )}
     </>
   );
 }
 
 const styles = StyleSheet.create({
+  paylasYeni: { alignSelf: 'center', marginTop: 8, minWidth: 160 },
   perde: {
     flex: 1,
     backgroundColor: 'rgba(11,31,58,0.45)',

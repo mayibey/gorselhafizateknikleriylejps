@@ -13,7 +13,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/app-text';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { SinavSonucuYeni } from '@/components/yeni-ui/pencereler';
 import { SEED_BRANCHES } from '@/db/seed';
+import { useNewUI } from '@/lib/yeni-ui';
 import { RUTBELER, type Rutbe } from '@/lib/rutbe-store';
 import { puanCoz, puanYaz, RUTBE_BRANSLARI, sinavSonucuKaydet } from '@/lib/sinav-sonuc';
 
@@ -42,6 +44,7 @@ export function SinavSonucSor({
   onTamam: () => void;
   onVazgec?: () => void;
 }) {
+  const yeni = useNewUI();
   const [rutbe, setRutbe] = useState<Rutbe | null>(ilkRutbe);
   const [brans, setBrans] = useState<string | null>(() =>
     ilkRutbe && ilkBrans && RUTBE_BRANSLARI[ilkRutbe].includes(ilkBrans) ? ilkBrans : null,
@@ -76,6 +79,39 @@ export function SinavSonucSor({
     } finally {
       setKaydediliyor(false);
     }
+  }
+
+  // YENİ AÇIK TEMA: bütün hook'lardan sonra; kurallar ve kayıt yukarıda aynen çalışır, burada yalnız görünüm.
+  if (yeni) {
+    return (
+      <SinavSonucuYeni
+        duzenleme={duzenleme}
+        rutbeler={RUTBELER.map((r) => ({ k: r.slug, ad: r.ad }))}
+        rutbe={rutbe}
+        onRutbe={(k) => rutbeSec(k as Rutbe)}
+        bransAdlari={rutbe ? RUTBE_BRANSLARI[rutbe].map((b) => ({ k: b, ad: BRANS_AD[b] ?? b })) : null}
+        brans={brans}
+        onBrans={(b) => {
+          setBrans(b);
+          setHata(null);
+        }}
+        secim={secim}
+        onSecim={(k) => {
+          setSecim(k);
+          setHata(null);
+        }}
+        puanMetin={puanMetin}
+        onPuan={(x) => {
+          setPuanMetin(x.replace(/[^0-9.,]/g, ''));
+          setHata(null);
+        }}
+        hata={hata}
+        kaydediliyor={kaydediliyor}
+        onGonder={() => void gonder()}
+        onGonderKlavye={() => void gonder()}
+        onVazgec={onVazgec}
+      />
+    );
   }
 
   return (

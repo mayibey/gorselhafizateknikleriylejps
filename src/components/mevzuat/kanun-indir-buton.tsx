@@ -10,7 +10,10 @@ import { AppText } from '@/components/ui/app-text';
 import { ICERIK_TABANI } from '@/constants/config';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import type { IndirmeDurum } from '@/hooks/use-kanun-indirme';
+import { R, Yazi } from '@/components/yeni-ui/ortak';
+import { o } from '@/lib/ekran-olcek';
 import { indirmeDestekli } from '@/lib/indirme';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Bayt → okunabilir MB metni (ör. "12.3 MB"). 0 → boş (henüz ölçülmedi). */
 function mbMetin(bayt: number): string {
@@ -35,12 +38,41 @@ export function KanunIndirButon({
   onIndir: () => void;
   onSil: () => void;
 }) {
+  // YENİ AÇIK TEMA: beyaz zemin, altın kenar; indirildi = açık yeşil + onay ikonu. Eski temada aynen.
+  const yeni = useNewUI();
   if (!indirmeDestekli || !ICERIK_TABANI) return null;
 
   const dur = (fn: () => void) => (e?: GestureResponderEvent) => {
     e?.stopPropagation();
     fn();
   };
+
+  if (yeni) {
+    const mb = mbMetin(inenBayt);
+    if (durum === 'iniyor') {
+      return (
+        <View style={[styles.kutuYeni, styles.iniyorYeni]} accessible accessibilityLabel={`Kanun iniyor, yüzde ${yuzde}`}>
+          <ActivityIndicator size="small" color={R.altinKoyu} />
+          <Yazi boyut={12.5} agirlik="kalin" renk={R.yesilKoyu}>{`%${yuzde}${mb ? ` · ${mb}` : ''}`}</Yazi>
+        </View>
+      );
+    }
+    if (durum === 'indirildi') {
+      return (
+        <Pressable style={[styles.kutuYeni, styles.indirildiYeni]} onPress={dur(onSil)} hitSlop={6} accessibilityRole="button" accessibilityLabel="İndirileni sil">
+          <MaterialCommunityIcons name="check-circle" size={o(16)} color={R.yesil} />
+          <Yazi boyut={12.5} agirlik="kalin" renk={R.yesilKoyu}>İndirildi</Yazi>
+          <MaterialCommunityIcons name="trash-can-outline" size={o(15)} color={R.soluk} />
+        </Pressable>
+      );
+    }
+    return (
+      <Pressable style={[styles.kutuYeni, styles.indirYeni]} onPress={dur(onIndir)} hitSlop={6} accessibilityRole="button" accessibilityLabel="Kanunu indir">
+        <MaterialCommunityIcons name="download" size={o(16)} color={R.altinKoyu} />
+        <Yazi boyut={12.5} agirlik="kalin" renk={R.metin}>{`İndir${mbMetin(tahminiBayt) ? ` · ${mbMetin(tahminiBayt)}` : ''}`}</Yazi>
+      </Pressable>
+    );
+  }
 
   if (durum === 'iniyor') {
     const mb = mbMetin(inenBayt);
@@ -88,6 +120,10 @@ export function KanunIndirButon({
 }
 
 const styles = StyleSheet.create({
+  kutuYeni: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 44, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1.5 },
+  indirYeni: { backgroundColor: R.beyaz, borderColor: R.altin },
+  iniyorYeni: { backgroundColor: R.beyaz, borderColor: R.kenar },
+  indirildiYeni: { backgroundColor: R.yesilAcik, borderColor: R.yesilAcikKenar },
   kutu: {
     flexDirection: 'row',
     alignItems: 'center',

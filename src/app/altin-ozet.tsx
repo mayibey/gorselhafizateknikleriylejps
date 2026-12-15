@@ -10,7 +10,9 @@ import { KILIT_AKTIF } from '@/constants/urunler';
 import { type BransKitap, bransKitaplari } from '@/lib/brans-kitap';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
+import { YeniAltinOzet } from '@/components/yeni-ui/altin-ozet';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /**
  * ALTIN ÖZET KİTAPLARI (başkan, 23 Eyl 2026): Karargâh şeridi buraya gelir; kitap doğrudan
@@ -24,6 +26,7 @@ import { useUyelik } from '@/lib/uyelik-context';
  */
 export default function AltinOzetScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const { brans } = useBrans();
   const { premium, yukleniyor: uyelikYukleniyor } = useUyelik();
   const kilitli = KILIT_AKTIF && !uyelikYukleniyor && !premium;
@@ -49,6 +52,18 @@ export default function AltinOzetScreen() {
 
   const yukleniyor = musterek === null || bransKitap === null;
   const liste = [...(musterek ?? []), ...(bransKitap ?? [])];
+
+  if (yeniUI)
+    return (
+      <YeniAltinOzet
+        onGeri={router.canGoBack() ? () => router.back() : undefined}
+        yukleniyor={yukleniyor}
+        liste={liste}
+        kilitli={kilitli}
+        bransHazirlaniyor={(bransKitap ?? []).length === 0}
+        onAc={ac}
+      />
+    );
 
   return (
     <Screen title="Altın Özet" headerAltinCizgi>

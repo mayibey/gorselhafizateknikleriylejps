@@ -12,15 +12,18 @@ import { StyleSheet, View } from 'react-native';
 import { AnaButon } from '@/components/auth/ana-buton';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { DogrulamaYeni } from '@/components/yeni-ui/pencereler';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { dogrulamaMailiGonder, epostaDogrulanmisMi } from '@/lib/auth';
 import { useAuth } from '@/lib/auth-context';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 
 // Kullanıcı bir kez doğrulandıysa oturum boyunca tekrar sunucuya sorma (ekran odağı başına sorgu olmasın).
 const dogrulanmislar = new Set<string>();
 
 export function DogrulamaKapisi({ children }: { children: ReactNode }) {
   const { kullanici } = useAuth();
+  const yeni = useNewUIGiris() === true;
   const [kapali, setKapali] = useState(false); // true = doğrulanmamış → kapı ekranı
   const [mesaj, setMesaj] = useState<string | null>(null);
   const [mesgul, setMesgul] = useState(false);
@@ -78,6 +81,18 @@ export function DogrulamaKapisi({ children }: { children: ReactNode }) {
     } finally {
       setMesgul(false);
     }
+  }
+
+  if (yeni) {
+    return (
+      <DogrulamaYeni
+        eposta={kullanici.email ?? 'E-posta adresine'}
+        mesaj={mesaj}
+        mesgul={mesgul}
+        onDogruladim={() => void dogruladim()}
+        onTekrar={() => void tekrarGonder()}
+      />
+    );
   }
 
   return (

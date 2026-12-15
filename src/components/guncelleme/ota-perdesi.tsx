@@ -5,6 +5,8 @@ import { ActivityIndicator, Image, Pressable, StyleSheet, View } from 'react-nat
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/app-text';
+import { OtaPerdesiYeni } from '@/components/yeni-ui/pencereler';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
 
@@ -29,6 +31,7 @@ const YENIDEN_BASLAMA_EMNIYET_MS = 8000;
 
 export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => void }) {
   const ins = useSafeAreaInsets();
+  const yeni = useNewUIGiris() === true; // açılışta çalışır: okunmadıysa eski görünüm
   const { downloadProgress } = Updates.useUpdates();
   const [baslatiliyor, setBaslatiliyor] = useState(false);
   const emniyet = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -54,6 +57,8 @@ export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => 
       onKapat();
     }
   };
+
+  if (yeni) return <OtaPerdesiYeni hazir={hazir} yuzde={yuzde} baslatiliyor={baslatiliyor} altBosluk={ins.bottom} onOnayla={onayla} />;
 
   return (
     <View style={[StyleSheet.absoluteFill, s.kok]}>

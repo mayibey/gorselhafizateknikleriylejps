@@ -9,8 +9,10 @@ import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { R } from '@/components/yeni-ui/ortak';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import type { KartSoru } from '@/lib/sinav';
+import { useNewUI } from '@/lib/yeni-ui';
 
 export function HatirlaQuiz({
   sorular,
@@ -26,6 +28,7 @@ export function HatirlaQuiz({
   baslik?: string;
   altyazi?: string;
 }) {
+  const yeni = useNewUI();
   const [index, setIndex] = useState(0);
   const [secilen, setSecilen] = useState<number | null>(null);
   const soru = sorular[index];
@@ -54,7 +57,7 @@ export function HatirlaQuiz({
         </AppText>
       </View>
       <AppText variant="kucuk" color="solukMetin">
-        {altyazi}
+        {yeni ? altyazi.replace(' — ', ': ') : altyazi}
       </AppText>
 
       {soru.kaynak ? (
@@ -81,7 +84,16 @@ export function HatirlaQuiz({
                   : 'soluk';
           const arka =
             durum === 'dogru' ? Palette.yesil : durum === 'yanlis' ? Palette.kirmizi : Palette.kartKremi;
-          const renk = durum === 'dogru' || durum === 'yanlis' ? 'beyaz' : 'anaMetin';
+          const renk = !yeni && (durum === 'dogru' || durum === 'yanlis') ? 'beyaz' : 'anaMetin';
+          // YENİ AÇIK TEMA: dolu yeşil/kırmızı yerine açık zemin + kenar + ikon (renk tek başına anlam taşımasın).
+          const yeniStil =
+            yeni && durum === 'dogru'
+              ? { backgroundColor: R.yesilAcik, borderColor: R.yesil, borderWidth: 1.5 }
+              : yeni && durum === 'yanlis'
+                ? { backgroundColor: R.pembe, borderColor: R.kirmizi, borderWidth: 1.5 }
+                : yeni
+                  ? { backgroundColor: R.kart, borderColor: R.kenar }
+                  : null;
           return (
             <Pressable
               key={`${index}-${i}`}
@@ -89,6 +101,7 @@ export function HatirlaQuiz({
               style={({ pressed }) => [
                 styles.sik,
                 { backgroundColor: arka },
+                yeniStil,
                 durum === 'soluk' && styles.sikSoluk,
                 pressed && secilen === null && styles.pressed,
               ]}
@@ -101,6 +114,8 @@ export function HatirlaQuiz({
                   {m}
                 </AppText>
               </View>
+              {yeni && durum === 'dogru' ? <MaterialCommunityIcons name="check-circle" size={20} color={R.yesil} /> : null}
+              {yeni && durum === 'yanlis' ? <MaterialCommunityIcons name="close-circle" size={20} color={R.kirmizi} /> : null}
             </Pressable>
           );
         })}
@@ -122,7 +137,7 @@ export function HatirlaQuiz({
       ) : null}
 
       {secilen !== null ? (
-        <Pressable style={({ pressed }) => [styles.ilerle, pressed && styles.pressed]} onPress={ilerle}>
+        <Pressable style={({ pressed }) => [styles.ilerle, yeni && { backgroundColor: R.yesilKoyu }, pressed && styles.pressed]} onPress={ilerle}>
           <AppText variant="govde" bold color="beyaz">
             {sonMu ? 'Tamamla' : 'Sonraki'}
           </AppText>

@@ -4,6 +4,8 @@ import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/app-text';
+import { OtaYukleniyorYeni } from '@/components/yeni-ui/pencereler';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
 
@@ -20,6 +22,7 @@ import { otaYenidenBaslat } from '@/lib/ota';
  */
 export function OtaYukleniyor({ hazir = false }: { hazir?: boolean }) {
   const [basildi, setBasildi] = useState(false);
+  const yeni = useNewUIGiris() === true; // açılışta çalışır: okunmadıysa eski görünüm
 
   async function yenidenBaslat() {
     setBasildi(true);
@@ -28,6 +31,8 @@ export function OtaYukleniyor({ hazir = false }: { hazir?: boolean }) {
     // kullanıcı elle kapatma yönergesini görsün ve tekrar deneyebilsin.
     if (!oldu) setBasildi(false);
   }
+
+  if (yeni) return <OtaYukleniyorYeni hazir={hazir} basildi={basildi} onYenidenBaslat={() => void yenidenBaslat()} />;
 
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>

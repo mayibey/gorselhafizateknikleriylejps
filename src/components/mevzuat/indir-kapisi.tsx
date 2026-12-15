@@ -22,7 +22,9 @@ import { ActivityIndicator, Alert, Modal, Pressable, StyleSheet, View } from 're
 
 import { AppText } from '@/components/ui/app-text';
 import { LAW_KLASOR } from '@/db/seed';
+import { IndirIniyorPenceresi, IndirSorPenceresi } from '@/components/yeni-ui/pencereler';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { ICERIK_TABANI } from '@/constants/config';
 import {
@@ -35,7 +37,7 @@ import {
   kanunTahminiBoyut,
 } from '@/lib/indirme';
 
-type Durum = 'kapali' | 'iniyor' | 'hata';
+type Durum = 'kapali' | 'sor' | 'iniyor' | 'hata';
 
 export function useIndirKapisi() {
   const [durum, setDurum] = useState<Durum>('kapali');
@@ -45,6 +47,9 @@ export function useIndirKapisi() {
   const niyetRef = useRef<(() => void) | null>(null);
   const klasorRef = useRef<string>('');
   const arka = useKisiselOzellik('indirme-arka');
+  // YENİ AÇIK TEMA: soru da uygulamanın kendi penceresiyle sorulur (eski temada sistem uyarısı aynen).
+  const yeni = useNewUI();
+  const sorRef = useRef<{ klasor: string; lawAdi: string; boyut: string; ac: () => void } | null>(null);
 
   const indirVeAc = useCallback((klasor: string, lawAdi: string, ac: () => void) => {
     niyetRef.current = ac;
@@ -77,6 +82,12 @@ export function useIndirKapisi() {
         return;
       }
       const boyut = boyutMetni(kanunTahminiBoyut(klasor));
+      if (yeni) {
+        sorRef.current = { klasor, lawAdi, boyut, ac };
+        setAd(lawAdi);
+        setDurum('sor');
+        return;
+      }
       // Başkan (23 Ağu): "'indirmeden devam' ne alaka, indirsin." Akıtarak çalışmak
       // donmaya ve seslerin kesilmesine yol açıyordu (Bünyamin vakası) — o seçenek
       // kaldırıldı: ya indirilir ya vazgeçilir.
@@ -90,7 +101,7 @@ export function useIndirKapisi() {
         ],
       );
     },
-    [indirVeAc],
+    [indirVeAc, yeni],
   );
 
   const kapat = useCallback(() => {
@@ -99,7 +110,35 @@ export function useIndirKapisi() {
   }, []);
 
   const IndirModal = useCallback(
-    () => (
+    () =>
+      yeni ? (
+        durum === 'sor' && sorRef.current ? (
+          <IndirSorPenceresi
+            ad={sorRef.current.lawAdi}
+            boyut={sorRef.current.boyut}
+            onVazgec={() => {
+              sorRef.current = null;
+              setDurum('kapali');
+            }}
+            onIndir={() => {
+              const b = sorRef.current;
+              sorRef.current = null;
+              if (b) indirVeAc(b.klasor, b.lawAdi, b.ac);
+            }}
+          />
+        ) : (
+          <IndirIniyorPenceresi
+            acik={durum === 'iniyor' || durum === 'hata'}
+            hata={durum === 'hata'}
+            ad={ad}
+            yuzde={yuzde}
+            arka={!!arka}
+            onArka={kapat}
+            onKapat={kapat}
+            onTekrar={() => indirVeAc(klasorRef.current, ad, niyetRef.current ?? (() => {}))}
+          />
+        )
+      ) : (
       <Modal visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
         <View style={st.perde}>
           <View style={st.kutu}>
@@ -145,8 +184,8 @@ export function useIndirKapisi() {
           </View>
         </View>
       </Modal>
-    ),
-    [durum, yuzde, ad, kapat, indirVeAc, arka],
+      ),
+    [durum, yuzde, ad, kapat, indirVeAc, arka, yeni],
   );
 
   return { kapidanGec, IndirModal };

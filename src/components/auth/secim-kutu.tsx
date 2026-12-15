@@ -7,7 +7,9 @@ import { useState } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { SecimKutuYeni, SecimYeni } from '@/components/yeni-ui/pencereler';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 
 type Secenek<T extends string> = { slug: T; ad: string };
 
@@ -27,7 +29,26 @@ export function SecimKutu<T extends string>({
   onSec: (slug: T) => void;
 }) {
   const [acik, setAcik] = useState(false);
+  const yeni = useNewUIGiris() === true;
   const secili = secenekler.find((s) => s.slug === deger);
+  if (yeni) {
+    return (
+      <>
+        <SecimKutuYeni ikon={ikon} metin={secili?.ad ?? placeholder} bos={!secili} onPress={() => setAcik(true)} />
+        <SecimYeni
+          acik={acik}
+          baslik={baslik}
+          secenekler={secenekler.map((s) => ({ k: s.slug, ad: s.ad }))}
+          deger={deger}
+          onSec={(k) => {
+            onSec(k as T);
+            setAcik(false);
+          }}
+          onKapat={() => setAcik(false)}
+        />
+      </>
+    );
+  }
   return (
     <>
       <Pressable style={styles.kutu} onPress={() => setAcik(true)}>

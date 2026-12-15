@@ -16,7 +16,9 @@ import {
   setAyar,
   uzakPushTokenAl,
 } from '@/lib/bildirim';
+import { YeniHatirlatma } from '@/components/yeni-ui/hatirlatma';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 const pad = (n: number) => n.toString().padStart(2, '0');
 const ssMM = (saat: number, dakika: number) => `${pad(saat)}:${pad(dakika)}`;
@@ -24,6 +26,7 @@ const ssMM = (saat: number, dakika: number) => `${pad(saat)}:${pad(dakika)}`;
 export default function EgitimPlaniScreen() {
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniUI = useNewUI();
   const [ayar, setAyarState] = useState<BildirimAyar | null>(null);
   const [durum, setDurum] = useState<string | null>(null);
   const [izinYok, setIzinYok] = useState(false);
@@ -64,6 +67,20 @@ export default function EgitimPlaniScreen() {
     );
   }
 
+  if (yeniUI)
+    return (
+      <YeniHatirlatma
+        onGeri={() => router.back()}
+        ayar={ayar}
+        onDegis={guncelle}
+        onKaydet={() => void kaydet()}
+        kaydediyor={kaydediyor}
+        durum={durum}
+        tani={tani}
+        izinYok={izinYok}
+        onAyarlariAc={() => void Linking.openSettings()}
+      />
+    );
 
   if (!ayar) {
     return (
