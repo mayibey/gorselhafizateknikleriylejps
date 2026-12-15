@@ -9,6 +9,7 @@
 > - Çekmece şıkların üstüne binmez, en çok ekranın yarısı; işaretlenen ve doğru şık görünecek kadar kendiliğinden kayar. Uzun açıklama çekmece içinde kayar.
 > - Sonuç ekranının düzeni aynı, yalnız düğmeleri yeşil. Cevap, kayıt, puan sinav.tsx'te; eski ekran aynen.
 > - Tarayıcıda 402, 360, 320, 820 eninde ve 50 soruluk denemede bakıldı; 20 soru sonuna kadar çözüldü. 80-100 soruluk deneme ve gerçek telefon GÖRÜLMEDİ.
+> - Test ekranı OTA kimlikleri: 1.0.47 67a35e26, 1.0.46 604430db.
 > - Logo: sade anka çizimleri REDDEDİLDİ ("çok çirkin"). Anka aynen kalır; krem, beyaz, lacivert, koyu yeşil zeminde gösterildi (logo-15ara/zeminler.png), başkan seçimi bekleniyor. Öneri krem. Mağaza simgesi şu an beyin + kitap.
 
 > ### 15 Ara (16) — Kart ekranı: A seçildi, uygulandı (başkan: "A daha iyi")
