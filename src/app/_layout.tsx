@@ -49,6 +49,19 @@ import { BransProvider, useBrans } from '@/lib/brans-context';
 import { RutbeProvider, useRutbe } from '@/lib/rutbe-context';
 import { UyelikProvider, useUyelik } from '@/lib/uyelik-context';
 
+/** Sızdırılırsa izi sürülecek içerik ekranları; menü, liste, profil ve ayar ekranlarında filigran yok. */
+const FILIGRANLI_EKRANLAR = new Set([
+  'akis', // kart + konu anlatımı
+  'zor-detay',
+  'sinav', // test ve denemeler
+  'sonuclar', // yanlış soruların metni
+  'kitap', // Altın Özet + PDF
+  'masa', // Eksik Taraması
+  'er-meydani', // oyunlar
+  'er-meydani-mac',
+  'oyun',
+]);
+
 // Fontlar yüklenene kadar splash açık kalsın (yanıp sönme/FOUT önlenir).
 void SplashScreen.preventAutoHideAsync();
 
@@ -268,6 +281,9 @@ function RootNavigator() {
     };
   }, [kullanici?.id]);
   const segments = useSegments();
+  // Oyunlar sekmenin içinde oynandığı için o sekme de listede (başkan, 15 Ara: ana sayfada filigran gereksiz).
+  const yolParca = segments as string[];
+  const filigranEkrani = FILIGRANLI_EKRANLAR.has((yolParca[0] === '(tabs)' ? yolParca[1] : yolParca[0]) ?? '');
   const router = useRouter();
   // TUR SONU ÖDEME EKRANI (17 Kas 2026, başkan; bayrak 'odeme-tur-sonu'): yeni hesap uygulama turunu
   // bitirince ödeme ekranı BİR KEZ kendiliğinden açılır (ilk gün indirimi o an geçerli; kapatmak serbest).
@@ -427,8 +443,8 @@ function RootNavigator() {
         <Stack.Screen name="telegram-baglan" />
         <Stack.Screen name="giris" />
       </Stack>
-      {/* Kişisel filigran: tüm ekranların (WebView/PDF dahil) üstünde, dokunmayı engellemez. */}
-      {kullanici && filigranAcik ? (
+      {/* Kişisel filigran: yalnız İÇERİK ekranlarında (WebView/PDF dahil), dokunmayı engellemez. */}
+      {kullanici && filigranAcik && filigranEkrani ? (
         <KisiselFiligran
           metin={kullanici.id.slice(0, 8) + (filigranAdi(isim?.ad, isim?.soyad) ? ' · ' + filigranAdi(isim?.ad, isim?.soyad) : '')}
         />
