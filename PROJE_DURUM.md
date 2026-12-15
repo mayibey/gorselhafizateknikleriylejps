@@ -15,6 +15,9 @@
 > - REDDEDİLDİ: ana sayfaya "994 / 1504 kart öğrendin" sayacı ("1500 küsur kart insanın gözünü korkutur"). Toplam kart sayısını öne çıkaran yazı önerme. Profil'de "1504 kart seni bekliyor" hâlâ duruyor, başkana soruldu.
 > - Tarayıcıda 428/402/360/320/820 eninde yeni ve çalışmış kullanıcı görünümü (örnek veriyle) denendi. Telefon GÖRÜLMEDİ.
 
+> - Ana sayfa üstü OTA kimlikleri: 1.0.47 06a32515, 1.0.46 88845e58.
+> - Gemiye SAHİL GÜVENLİK yazıldı (başkan istedi); kapak-gok.jpg 1600x1200 oldu, ayrı OTA ile gidiyor.
+
 > ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
 > - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.
 > - Çekmece şıkların üstüne binmez, en çok ekranın yarısı; işaretlenen ve doğru şık görünecek kadar kendiliğinden kayar. Uzun açıklama çekmece içinde kayar.
