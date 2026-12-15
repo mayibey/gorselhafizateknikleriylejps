@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (12) — Oyunlar: B seçildi, uygulandı (başkan: "B daha iyi")
+> - Yeni `yeni-ui/oyunlar.tsx`: Er Meydanı afişi, Günün Maddesi, Hafıza / Hız / Mantık grupları (4'er oyun). Simgeler ve afiş ChatGPT'den (`assets/ui/oyunlar/`). Altında gerçek ilerleme: biten/toplam bölüm ya da rekor.
+> - Ortak oyun sayfasına DOKUNULMADI. Yeni menü yalnız `yeni-acik-tema` bayrağında sayfanın önünde durur; oyun seçilince sayfadaki `oyunAc` çağrılır, sayfa "menüdeyim" deyince geri gelir. Bayraksız kullanıcıda eski ekran aynen.
+> - Menü tarayıcıda 402, 360, 320, 820 eninde sığdı; oyun açma, ad sorma, menüye dönüş gömülü oyun sayfasında tarayıcıda denendi. İkisinin birleşik hâli (uygulama içindeki web görünümü) telefonda GÖRÜLMEDİ.
+> - Sıradaki seçim: Denemeler (4-denemeler.png), sonra Profil, Kanunun içi.
+
 > ### 15 Ara (11) — Konu & Test: A seçildi, uygulandı; TABANCA TOPU KALDIRILDI (c9fbf46)
 > - Başkan: "A'yı ayrıntılı panelle yap, topu sil, gereksiz kod kalmasın." kanun-carki.tsx, cark-tik.wav ve eski mavi tema parçaları silindi.
 > - Yeni: `yeni-ui/konu-test.tsx` (özet kart, kaldığın yer, süzgeçler, numaralı satır, panel: kart/test/soru/doğru oranı, zor kart, sıradaki madde, test kareleri). Kitaplı branşlar aynı düzende. Arama kutusu `/arama?q=` ile madde aramasına geçer. Kurallar useKanunMantik'te, eski ekran değişmedi.

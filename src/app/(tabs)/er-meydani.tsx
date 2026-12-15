@@ -15,6 +15,8 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { oyunKapsami } from '@/lib/oyun-kapsam';
+import { useNewUI } from '@/lib/yeni-ui';
+import { YeniOyunlar } from '@/components/yeni-ui/oyunlar';
 
 /**
  * OYUN MERKEZİ — sekmenin kendisi.
@@ -62,6 +64,38 @@ export default function OyunMerkeziScreen() {
   // edilir; bekleme bitmeden basılırsa ödeyen kullanıcı bir an kilitli görürdü.
   const { premium, yukleniyor: uyelikYukleniyor } = useUyelik();
 
+  // YENİ TASARIM (15 Ara 2026): menü uygulamanın kendi ekranı, oyun sayfasının ÖNÜNDE durur. Sayfa
+  // arkada aynen çalışır; oyun seçilince önden çekilir, sayfa "menüdeyim" deyince geri gelir.
+  const yeniUI = useNewUI();
+  const [menuOnde, setMenuOnde] = useState(true);
+  const [bolumSayilari, setBolumSayilari] = useState<Record<string, number>>({});
+  const acilacak = useRef<string | null>(null);
+  const sayfadaAc = useCallback((id: string) => {
+    // Sıralama adı baştan değil, ilk oyunda sorulur (rumuz ekranı kapanınca sayfa menüye döner).
+    web.current?.injectJavaScript(
+      `(function(){try{if(rumuzGerekli()){window.mevzuKopru&&window.mevzuKopru({tip:'nerede',ad:'rumuz'});rumuzCiz();}else oyunAc(${JSON.stringify(id)});}catch(e){}})(); true;`,
+    );
+  }, []);
+  const oyunSec = useCallback(
+    (id: string) => {
+      // Sayfa hazırsa menü, oyun gerçekten açılınca çekilir (alttaki eski menü bir an bile görünmesin).
+      if (hazir) sayfadaAc(id);
+      else {
+        acilacak.current = id;
+        setMenuOnde(false);
+      }
+    },
+    [hazir, sayfadaAc],
+  );
+  useEffect(() => {
+    if (!hazir || !yeniUI) return;
+    web.current?.injectJavaScript(BOLUM_SAY);
+    if (acilacak.current) {
+      sayfadaAc(acilacak.current);
+      acilacak.current = null;
+    }
+  }, [hazir, yeniUI, sayfadaAc]);
+
   // Derin bağlantı: /oda/KOD → burada karşılanır, oda koduyla LOBİYE aktarılır.
   useEffect(() => {
     let iptal = false;
@@ -85,6 +119,7 @@ export default function OyunMerkeziScreen() {
   // RN köprüsüyle enjekte ediyoruz. Savunmacı: meydanKabul yoksa sessiz no-op.
   useEffect(() => {
     if (hazir && params.oyunKod) {
+      setMenuOnde(false);
       web.current?.injectJavaScript(
         `(function(){try{if(typeof meydanKabul==='function')meydanKabul(${JSON.stringify(params.oyunKod)});}catch(e){}})(); true;`,
       );
@@ -165,9 +200,15 @@ export default function OyunMerkeziScreen() {
           ekran?: string;
           kunye?: string;
           soru?: string;
+          sayilar?: Record<string, number>;
         };
         if (m.tip === 'hazir') setHazir(true);
-        else if (m.tip === 'nerede') menudeMi.current = !m.ad;
+        else if (m.tip === 'bolumler' && m.sayilar) setBolumSayilari(m.sayilar);
+        else if (m.tip === 'nerede') {
+          menudeMi.current = !m.ad;
+          // Sayfa açılırken de bir kez "menüdeyim" der; kullanıcı o sırada oyun seçtiyse menü geri gelmesin.
+          if (m.ad || !acilacak.current) setMenuOnde(!m.ad);
+        }
         else if (m.tip === 'ekran' && m.ad === 'ermeydani') router.push('/er-meydani-lobi');
         else if (m.tip === 'ekran' && m.ad === 'paywall') router.push('/paywall');
         else if (m.tip === 'geribildirim') {
@@ -196,90 +237,113 @@ export default function OyunMerkeziScreen() {
     [router],
   );
 
-  // BAŞLIK YOK — sayfanın KENDİ üst şeridi (lacivert + altın çizgi, uygulamanın kimliğiyle
-  // birebir) başlık görevini görüyor; ayrıca oyun içindeyken geri oku ve "nasıl oynanır"
-  // düğmesi orada. Üstüne bir de uygulamanın başlığını koyunca "Oyun Merkezi" iki kez
-  // yazıyordu. Ortak `Screen` sarmalayıcısı da kullanılmıyor: onun gövdesinde kenar boşluğu
-  // ve genişlik sınırı var, oyun onların içinde panel gibi duruyordu (başkan gösterdi).
-  if (!kayit || !oyunHtml || uyelikYukleniyor || (kapsamAcik && bransYukleniyor)) {
-    if (geceYukleme) {
-      return (
-        <SafeAreaView style={styles.safeKoyu} edges={['top', 'left', 'right']}>
-          <ImageBackground source={OYUN_YUKLEME_ARKA} style={styles.ortala} resizeMode="cover">
-            <ActivityIndicator color={Palette.kirmiziParlak} />
-            <AppText variant="baslik" color="kirmiziParlak" bold>Oyunlar hazırlanıyor…</AppText>
-          </ImageBackground>
-        </SafeAreaView>
-      );
-    }
-    return (
-      <SafeAreaView style={[styles.safe, geceTema && styles.safeGece]} edges={['top', 'left', 'right']}>
-        <View style={styles.ortala}>
-          <ActivityIndicator color={Palette.lacivert} />
-        </View>
-      </SafeAreaView>
-    );
-  }
-
-  return (
-    <SafeAreaView style={[styles.safe, geceTema && styles.safeGece]} edges={['top', 'left', 'right']}>
-      <View style={styles.kap}>
-        <WebView
-          ref={web}
-          originWhitelist={['*']}
-          source={{ html: oyunHtml.html, baseUrl: 'https://mevzujsps.com/oyun' }}
-          // Kayıt, sayfanın kendi betiği çalışmadan ÖNCE yerine konur — oyun açılışta okuyor.
-          injectedJavaScriptBeforeContentLoaded={`window.__MEVZU_KAYIT = ${JSON.stringify({
-            ...kayit,
-            mevzu_premium: premium ? '1' : '0',
-          })};${kapsam ? ` window.__MEVZU_KAPSAM = ${JSON.stringify(kapsam)};` : ''} true;`}
-          onMessage={mesaj}
-          // BOŞ EKRAN FIX (18 Ağu — başkan: "Patika'dayken arka plana aldım, dönünce
-          // Oyunlar boş kaldı"). iOS uygulamayı arka planda tutarken bellek baskısıyla
-          // WebView'in içerik sürecini öldürür; Android'de de render süreci gidebilir.
-          // Süreç ölünce sayfa yeniden yüklenmezse gövde bomboş (krem) kalır. Her iki
-          // platformda süreç ölümünü yakala → hazır bayrağını sıfırla + reload.
-          onContentProcessDidTerminate={
-            onIzleme
-              ? () => {
-                  setHazir(false);
-                  web.current?.reload();
-                }
-              : undefined
-          }
-          onRenderProcessGone={
-            onIzleme
-              ? () => {
-                  setHazir(false);
-                  web.current?.reload();
-                }
-              : undefined
-          }
-          javaScriptEnabled
-          domStorageEnabled
-          allowFileAccess={false}
-          setSupportMultipleWindows={false}
-          // Oyunda kaydırma sayfanın kendi gövdesinde; dışarıda ikinci bir kaydırma olmasın.
-          scrollEnabled={false}
-          style={styles.web}
-        />
-        {!hazir ? (
-          geceYukleme ? (
-            <ImageBackground source={OYUN_YUKLEME_ARKA} style={styles.yuklemeGece} resizeMode="cover">
+  const sayfa = () => {
+    // BAŞLIK YOK — sayfanın KENDİ üst şeridi (lacivert + altın çizgi, uygulamanın kimliğiyle
+    // birebir) başlık görevini görüyor; ayrıca oyun içindeyken geri oku ve "nasıl oynanır"
+    // düğmesi orada. Üstüne bir de uygulamanın başlığını koyunca "Oyun Merkezi" iki kez
+    // yazıyordu. Ortak `Screen` sarmalayıcısı da kullanılmıyor: onun gövdesinde kenar boşluğu
+    // ve genişlik sınırı var, oyun onların içinde panel gibi duruyordu (başkan gösterdi).
+    if (!kayit || !oyunHtml || uyelikYukleniyor || (kapsamAcik && bransYukleniyor)) {
+      if (geceYukleme) {
+        return (
+          <SafeAreaView style={styles.safeKoyu} edges={['top', 'left', 'right']}>
+            <ImageBackground source={OYUN_YUKLEME_ARKA} style={styles.ortala} resizeMode="cover">
               <ActivityIndicator color={Palette.kirmiziParlak} />
               <AppText variant="baslik" color="kirmiziParlak" bold>Oyunlar hazırlanıyor…</AppText>
             </ImageBackground>
-          ) : (
-            <View style={styles.yukleniyor}>
-              <ActivityIndicator color={Palette.lacivert} />
-              <AppText variant="kucuk" color="solukMetin">Oyunlar hazırlanıyor…</AppText>
-            </View>
-          )
-        ) : null}
-      </View>
-    </SafeAreaView>
+          </SafeAreaView>
+        );
+      }
+      return (
+        <SafeAreaView style={[styles.safe, geceTema && styles.safeGece]} edges={['top', 'left', 'right']}>
+          <View style={styles.ortala}>
+            <ActivityIndicator color={Palette.lacivert} />
+          </View>
+        </SafeAreaView>
+      );
+    }
+
+    return (
+      <SafeAreaView style={[styles.safe, geceTema && styles.safeGece]} edges={['top', 'left', 'right']}>
+        <View style={styles.kap}>
+          <WebView
+            ref={web}
+            originWhitelist={['*']}
+            source={{ html: oyunHtml.html, baseUrl: 'https://mevzujsps.com/oyun' }}
+            // Kayıt, sayfanın kendi betiği çalışmadan ÖNCE yerine konur — oyun açılışta okuyor.
+            injectedJavaScriptBeforeContentLoaded={`window.__MEVZU_KAYIT = ${JSON.stringify({
+              ...kayit,
+              mevzu_premium: premium ? '1' : '0',
+            })};${kapsam ? ` window.__MEVZU_KAPSAM = ${JSON.stringify(kapsam)};` : ''} true;`}
+            onMessage={mesaj}
+            // BOŞ EKRAN FIX (18 Ağu — başkan: "Patika'dayken arka plana aldım, dönünce
+            // Oyunlar boş kaldı"). iOS uygulamayı arka planda tutarken bellek baskısıyla
+            // WebView'in içerik sürecini öldürür; Android'de de render süreci gidebilir.
+            // Süreç ölünce sayfa yeniden yüklenmezse gövde bomboş (krem) kalır. Her iki
+            // platformda süreç ölümünü yakala → hazır bayrağını sıfırla + reload.
+            onContentProcessDidTerminate={
+              onIzleme
+                ? () => {
+                    setHazir(false);
+                    web.current?.reload();
+                  }
+                : undefined
+            }
+            onRenderProcessGone={
+              onIzleme
+                ? () => {
+                    setHazir(false);
+                    web.current?.reload();
+                  }
+                : undefined
+            }
+            javaScriptEnabled
+            domStorageEnabled
+            allowFileAccess={false}
+            setSupportMultipleWindows={false}
+            // Oyunda kaydırma sayfanın kendi gövdesinde; dışarıda ikinci bir kaydırma olmasın.
+            scrollEnabled={false}
+            style={styles.web}
+          />
+          {!hazir ? (
+            geceYukleme ? (
+              <ImageBackground source={OYUN_YUKLEME_ARKA} style={styles.yuklemeGece} resizeMode="cover">
+                <ActivityIndicator color={Palette.kirmiziParlak} />
+                <AppText variant="baslik" color="kirmiziParlak" bold>Oyunlar hazırlanıyor…</AppText>
+              </ImageBackground>
+            ) : (
+              <View style={styles.yukleniyor}>
+                <ActivityIndicator color={Palette.lacivert} />
+                <AppText variant="kucuk" color="solukMetin">Oyunlar hazırlanıyor…</AppText>
+              </View>
+            )
+          ) : null}
+        </View>
+      </SafeAreaView>
+    );
+  };
+
+  if (!yeniUI) return sayfa();
+  return (
+    <View style={styles.kap}>
+      {sayfa()}
+      {menuOnde ? (
+        <View style={StyleSheet.absoluteFill}>
+          <YeniOyunlar
+            kayit={kayit}
+            bolumSayilari={bolumSayilari}
+            onOyun={oyunSec}
+            onErMeydani={() => router.push('/er-meydani-lobi')}
+          />
+        </View>
+      ) : null}
+    </View>
   );
 }
+
+/** Her oyunda kaç bölüm olduğunu sayfanın kendi hesabıyla sayar (harita ekranındaki sayının aynısı). */
+const BOLUM_SAY = `setTimeout(function(){try{var e=HRT,s={};for(var k in HARITALAR){try{HRT=HARITALAR[k];s[k]=bolumler().length;}catch(x){}}HRT=e;
+window.mevzuKopru&&window.mevzuKopru({tip:'bolumler',sayilar:s});}catch(x){}},300); true;`;
 
 // Oyun sayfasındaki zeminin aynısı — yükleme anı ile sayfa arasında sıçrama olmasın.
 const OYUN_YUKLEME_ARKA = require('../../../assets/images/oyun-yukleme.webp');
