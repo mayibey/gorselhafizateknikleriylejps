@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (9) — Kişisel filigran HERKESE AÇIK (başkan: "filigran herkeste olsun")
+> - 9 Ekim'de yalnız başkana açılmış, herkese açılması unutulmuştu. `kisisel-filigran` → ozellik_herkes.
+> - 3e0ecf7: filigran yalnız içerik ekranlarında (_layout `FILIGRANLI_EKRANLAR`: kart, test/deneme, sonuçlar, kitap, masa, oyunlar). Ana sayfa, listeler, profil, ayarlar, duyurularda yok. Tarayıcıda 8 ekranda ölçüldü.
+> - OTA 1.0.47 4a779d78, 1.0.46 cff678e9. Güncellemeyi almamış telefonda filigran her ekranda görünür. Telefonda görülmedi.
+> - `isim-zorunlu` bayrağı hâlâ yalnız başkanda (ayrı karar).
+
 > ### 15 Ara (8) — Kapak resmi tam görünür, kitaplar minik (başkan sert uyarı)
 > - Kapak kendi oranında, üstüne kart binmez; yer yetmezse sayfanın tamamı küçülür. Kitap yığını küçük simge, Kaldığın Yer kartı dar.
 > - DERS: bir parçayı sığdırırken komşusunu ezme; göndermeden önce eski ekran görüntüsüyle yan yana bak (resmin üstü kapanmıştı, ben "sığdı" demiştim).
