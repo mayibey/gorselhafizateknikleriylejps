@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (16) — Kart ekranı: A seçildi, uygulandı (başkan: "A daha iyi")
+> - Yeni `yeni-ui/kart.tsx`: krem üst satır (Madde N, Kart x/y, Hata bildir), yeşil ilerleme çizgisi, koyu yeşil ses şeridi (çal, sar, süre, hız, Madde metni), Öğrendim / Tekrar göster. Kart görselleri aynı, üstünü bir şey örtmez.
+> - Okuma hızı çizimde yoktu, eski ses panelinden şeride taşındı. 10 saniye ileri/geri düğmeleri yeni temada yok, yerine çubuktan sarılır. Madde metni açılınca düğme "Kartı göster" olur.
+> - Yeni temada "Anlatım bitti" penceresi çıkmaz, çizgi yalnız cevaplanan karttan dolar (`talim-mevzuata` davranışı). Ses, kilit ve kayıt kuralları akis.tsx'te; eski ekran aynen.
+> - Tarayıcıda gerçek TCK kartıyla 402, 360, 320, 820 eninde bakıldı: çalma, sarma, hız, madde metni, Öğrendim ile geçiş, bitiş soruları ve son ekran çalıştı. Dosyası olmayan kartta cihaz sesi, zayıf kart teyidi ve gerçek telefon GÖRÜLMEDİ.
+
 > ### 15 Ara (15) — Kanunun içi: A seçildi, uygulandı (başkan: "A daha iyi")
 > - Yeni `yeni-ui/kanun-yolu.tsx`: maddeler kıvrılan yolda, 1. madde en altta; çalışılan yeşil + tik, sıradaki altın, diğerleri krem. Açılınca sıradaki maddede durur. Altta "Madde N ile devam et". Zemin eski krem dağ haritası.
 > - "Maddeye git": bütün maddelerin listesi, numara ya da kelimeyle arama, dokununca kart açılır.

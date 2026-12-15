@@ -50,6 +50,13 @@ import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import { IpucuOverlay } from '@/components/tanitim/ipucu-overlay';
 import { ipucuGoruldu, ipucuIsaretle } from '@/lib/ipuclari';
 import type { QueueCard } from '@/lib/queue';
+import { useNewUI } from '@/lib/yeni-ui';
+import { kisaMaddeEtiket } from '@/lib/kanun-adi';
+import { SES_HIZLARI, sesHizDurum } from '@/lib/ses-hiz';
+import { sesMetni } from '@/lib/ses-metni';
+import { KararDugmeleri, KartUst, SesSeridi } from '@/components/yeni-ui/kart';
+import { R } from '@/components/yeni-ui/ortak';
+import { StatusBar } from 'expo-status-bar';
 import { indirimEylemIsaretle } from '@/lib/indirim-hatirlatma';
 import type { SrsCevap } from '@/lib/srs';
 
@@ -103,7 +110,9 @@ export default function AkisScreen() {
   const zayifModu = mod === 'zayif'; // geri-bes oturumu (zayıf mevzi kuyruğu)
   const { premium } = useUyelik();
   // GECE KARARLARI A2/A3/A4/A5 (bayraklı — yalnız başkan + Ahmet Samet).
-  const geceKarari = useKisiselOzellik('talim-mevzuata');
+  // YENİ AÇIK TEMA (15 Ara 2026, başkan A'yı seçti): görünüm yeni-ui/kart.tsx'te.
+  const yeniUI = useNewUI();
+  const geceKarari = useKisiselOzellik('talim-mevzuata') || yeniUI;
   // ÖNİZLEME (18 Ağu): hata-bildir sağ üste + sesli anlatım ilerleme çizgisi + kalan saniye
   // geri sayımı YALNIZ başkan+Kemalettin'de; herkeste eski düzen. Onaylanınca genele açılır.
   const onIzleme = useKisiselOzellik('on-izleme');
@@ -159,6 +168,11 @@ export default function AkisScreen() {
     sesCalDurRef.current = f;
     setSesCalDurVar(f != null);
     if (f == null) setSesOynuyor(false);
+  }, []);
+  const hizDegisRef = useRef<(() => void) | null>(null);
+  const [hiz, setHiz] = useState(SES_HIZLARI[sesHizDurum.idx]);
+  const hizHazir = useCallback((f: (() => void) | null) => {
+    hizDegisRef.current = f;
   }, []);
   const sesIlerlemeAl = useCallback((o: number, k: number | null, sure?: number | null) => {
     setSesOran(o);
@@ -467,6 +481,13 @@ export default function AkisScreen() {
     setGorunenKartId(c.id);
     if (gorselGorundu) setGorselGorundu(false);
   }
+  function hataBildir() {
+    if (!c) return;
+    router.push({
+      pathname: '/geri-bildirim',
+      params: { card_id: String(c.id), madde_no: c.madde_no, baslik: c.baslik, kanun: c.law_ad },
+    });
+  }
   const yuzde = aktif ? Math.round(((index + 1) / queue!.length) * 100) : 0;
   // GECE KARARI A4 (bayraklı): çubuk yalnız CEVAPLANMIŞ karttan dolar (gezinmek doldurmaz).
   const cevaplananYuzde =
@@ -504,14 +525,16 @@ export default function AkisScreen() {
   // oturur, genişlik orana göre azalır (yine tam + boşluksuz). oran yokken → fallback.
   const gorselBoyut = useMemo(() => {
     if (!oran || oran <= 0 || alan.w <= 0 || alan.h <= 0) return null;
-    let bw = alan.w;
+    // Yeni temada kart kenara, ilerleme çizgisine ve ses şeridine değmesin.
+    const enCok = { w: alan.w - (yeniUI ? 12 : 0), h: alan.h - (yeniUI ? 14 : 0) };
+    let bw = enCok.w;
     let bh = bw / oran;
-    if (bh > alan.h) {
-      bh = alan.h;
+    if (bh > enCok.h) {
+      bh = enCok.h;
       bw = bh * oran;
     }
     return { w: Math.round(bw), h: Math.round(bh) };
-  }, [oran, alan.w, alan.h]);
+  }, [oran, alan.w, alan.h, yeniUI]);
 
   // Kilitli kanun → içerik gösterme (yukarıdaki effect paywall'a yönlendiriyor). Yanıp sönmeyi önler.
   if (kanunKilitli) {
@@ -523,7 +546,20 @@ export default function AkisScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>
+    <SafeAreaView style={[styles.safe, yeniUI && styles.safeYeni]} edges={['top', 'left', 'right', 'bottom']}>
+      {yeniUI ? (
+        <>
+          <StatusBar style="dark" />
+          <KartUst
+            baslik={c ? kisaMaddeEtiket(c.madde_no) : 'Kartlar'}
+            alt={aktif ? `Kart ${index + 1}/${queue!.length}` : null}
+            yuzde={aktif ? cevaplananYuzde : null}
+            onKapat={() => router.back()}
+            onBildir={c ? hataBildir : null}
+          />
+        </>
+      ) : (
+      <>
       {/* SADE header: ✕ (sol) + ortada "X/Y · %Z" + ince ilerleme barı.
           Başlık + Müşterek rozeti KALDIRILDI (görsel içinde künye zaten yazıyor) →
           kazanılan dikey alan görsele gider. İlerleme verisi korunur. */}
@@ -549,17 +585,7 @@ export default function AkisScreen() {
                 <Pressable
                   style={({ pressed }) => [styles.headerBildir, pressed && styles.pressed]}
                   hitSlop={8}
-                  onPress={() =>
-                    router.push({
-                      pathname: '/geri-bildirim',
-                      params: {
-                        card_id: String(queue![index].id),
-                        madde_no: queue![index].madde_no,
-                        baslik: queue![index].baslik,
-                        kanun: queue![index].law_ad,
-                      },
-                    })
-                  }
+                  onPress={hataBildir}
                   accessibilityRole="button"
                   accessibilityLabel="Hata/öneri bildir">
                   <MaterialCommunityIcons name="alert-circle-outline" size={15} color={Palette.kartMetinIkincil} />
@@ -592,9 +618,11 @@ export default function AkisScreen() {
           </View>
         ) : null}
       </View>
+      </>
+      )}
 
       {hata ? (
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <EmptyState
             ikon="alert-circle-outline"
             ikonRenk="kirmizi"
@@ -604,12 +632,12 @@ export default function AkisScreen() {
           />
         </View>
       ) : queue === null ? (
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <Loading />
         </View>
       ) : queue.length === 0 ? (
         // Boş başlangıç: bu kanunda hiç kart yok ("yakında").
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <EmptyState
             ikon={zayifModu ? 'shield-check-outline' : 'clock-outline'}
             ikonRenk={zayifModu ? 'yesil' : undefined}
@@ -629,7 +657,7 @@ export default function AkisScreen() {
       ) : bitti && teyitGoster ? (
         // Zayıf Etüt bitti → OBJEKTİF TEYİT: çalıştığın kartların sorularını çöz. Doğru → kart
         // havuzdan çıkar, yanlış → kalır ("biliyorum" tek başına yetmez).
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <HatirlaQuiz
             sorular={teyitListe!.map((t) => t.soru)}
             baslik="TEYİT"
@@ -640,12 +668,12 @@ export default function AkisScreen() {
         </View>
       ) : bitti && hatirlaGoster ? (
         // Akış bitti → önce AKTİF HATIRLAMA (2-3 mini soru), sonra tamamlandı ekranı.
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <HatirlaQuiz sorular={hatirlaSorular!} onTamamla={() => setHatirlaBitti(true)} />
         </View>
       ) : bitti ? (
         // Çalışıp tükenince: tamamlandı.
-        <View style={styles.durumKolon}>
+        <View style={[styles.durumKolon, yeniUI && styles.safeYeni]}>
           <EmptyState
             ikon="check-decagram"
             ikonRenk="yesil"
@@ -742,6 +770,7 @@ export default function AkisScreen() {
               style={[
                 styles.panel,
                 acikPanel === 'madde' && styles.panelMadde,
+                yeniUI && styles.panelYeni,
                 acikPanel === 'yok' && styles.gizli,
               ]}>
               <Pressable
@@ -750,7 +779,7 @@ export default function AkisScreen() {
                 hitSlop={10}
                 accessibilityRole="button"
                 accessibilityLabel="Paneli kapat">
-                <MaterialCommunityIcons name="close" size={22} color={Palette.kartMetinAcik} />
+                <MaterialCommunityIcons name="close" size={22} color={yeniUI ? R.yesilKoyu : Palette.kartMetinAcik} />
               </Pressable>
 
               {/* SES kontrolleri — GÖRSEL EKRANDA GÖRÜNENE KADAR mount EDİLMEZ (ogrenebilir
@@ -769,6 +798,7 @@ export default function AkisScreen() {
                       otomatikSor={geceKarari}
                       onIlerleme={sesIlerlemeAl}
                       onSarHazir={sarHazir}
+                      onHizHazir={hizHazir}
                       onCalDurHazir={calDurHazir}
                       onOynuyor={setSesOynuyor}
                     />
@@ -779,6 +809,9 @@ export default function AkisScreen() {
                       onBitti={() => setAnlatimBitti(true)}
                       otomatikSor={geceKarari}
                       onIlerleme={sesIlerlemeAl}
+                      // Eski ekranda alttaki çubuk bu seste yalnız göstergeydi; öyle kalır.
+                      onSarHazir={yeniUI ? sarHazir : undefined}
+                      onHizHazir={hizHazir}
                       onCalDurHazir={calDurHazir}
                       onOynuyor={setSesOynuyor}
                     />
@@ -793,7 +826,7 @@ export default function AkisScreen() {
               <View style={acikPanel === 'madde' ? styles.panelIcerikMadde : styles.gizli}>
                 {maddeTxt !== null ? (
                   <>
-                    <AppText variant="kucuk" bold color="kartMetinAcik" style={styles.panelBaslik}>
+                    <AppText variant="kucuk" bold color={yeniUI ? 'altinMetin' : 'kartMetinAcik'} style={styles.panelBaslik}>
                       Madde Metni
                     </AppText>
                     <ScrollView
@@ -816,7 +849,7 @@ export default function AkisScreen() {
                           contentOffset.y + layoutMeasurement.height >= contentSize.height - 4,
                         );
                       }}>
-                      <AppText variant="kucuk" color="kartMetinAcik">
+                      <AppText variant="kucuk" color={yeniUI ? 'anaMetin' : 'kartMetinAcik'} style={yeniUI && styles.maddeYazi}>
                         {maddeTxt}
                       </AppText>
                     </ScrollView>
@@ -829,7 +862,7 @@ export default function AkisScreen() {
                           })
                         }
                         style={({ pressed }) => [styles.maddeAc, pressed && styles.pressed]}>
-                        <AppText variant="kucuk" bold color="altinAcik2">
+                        <AppText variant="kucuk" bold color={yeniUI ? 'altinMetin' : 'altinAcik2'}>
                           Devamını gör →
                         </AppText>
                       </Pressable>
@@ -837,8 +870,8 @@ export default function AkisScreen() {
                   </>
                 ) : (
                   <View style={styles.maddeYakinda}>
-                    <MaterialCommunityIcons name="file-document-outline" size={26} color={Palette.kartMetinIkincil} />
-                    <AppText variant="kucuk" color="kartMetinIkincil">
+                    <MaterialCommunityIcons name="file-document-outline" size={26} color={yeniUI ? Palette.solukMetin : Palette.kartMetinIkincil} />
+                    <AppText variant="kucuk" color={yeniUI ? 'solukMetin' : 'kartMetinIkincil'}>
                       Madde metni yakında
                     </AppText>
                   </View>
@@ -847,6 +880,33 @@ export default function AkisScreen() {
             </View>
           </View>
 
+          {yeniUI ? (
+            <>
+              <SesSeridi
+                acik={ogrenebilir}
+                sesVar={sesVar || !!sesMetni(queue[index].gorsel_yolu)}
+                oynuyor={sesOynuyor}
+                oran={sesOran}
+                sureSn={sesSure}
+                hiz={hiz}
+                maddeAcik={acikPanel === 'madde'}
+                onCalDur={() => sesCalDurRef.current?.()}
+                onSar={(x) => sesSarRef.current?.(x)}
+                onHiz={() => {
+                  hizDegisRef.current?.();
+                  setHiz(SES_HIZLARI[sesHizDurum.idx]);
+                }}
+                onMadde={() => setAcikPanel((p) => (p === 'madde' ? 'yok' : 'madde'))}
+              />
+              <KararDugmeleri
+                acik={ogrenebilir}
+                hata={cevapHatasi}
+                onOgrendim={() => void cevapla('biliyorum')}
+                onTekrar={() => void cevapla('zor')}
+              />
+            </>
+          ) : (
+          <>
           {/* 🎧/📄 — GÖRSELİN ALTINDA yan yana 2 buton (görsel üstü TAMAMEN temiz →
               çakışma kökten biter). Aktif altın dolu, pasif altın çerçeve. Biri açılınca
               diğeri kapanır (TEK panel alanı). */}
@@ -1038,6 +1098,8 @@ export default function AkisScreen() {
               </Pressable>
             </View>
           </View>
+          </>
+          )}
 
           {/* SES BİTİNCE "geçelim mi?" MODALI — RN Modal DEĞİL, ekran-içi absoluteFill
               overlay (GorselZoom deseni) → AkisScreen unmount olmaz, TtsBar mount kalır
@@ -1106,7 +1168,7 @@ export default function AkisScreen() {
           altyazi="Bu ekranda maddeyi çalışırsın. Kısaca:"
           maddeler={[
             { ikon: 'volume-high', metin: 'Sesli anlatım otomatik başlar; alttaki çubuktan durdurup dinleyebilirsin.' },
-            { ikon: 'text-box-outline', metin: 'Maddenin resmî metnini okumak için "Madde" düğmesine bas.' },
+            { ikon: 'text-box-outline', metin: yeniUI ? 'Maddenin resmî metnini okumak için "Madde metni" düğmesine bas.' : 'Maddenin resmî metnini okumak için "Madde" düğmesine bas.' },
             { ikon: 'gesture-swipe-horizontal', metin: 'Sonraki veya önceki karta parmağınla kaydırarak geç.' },
             { ikon: 'check-circle-outline', metin: geceKarari ? '"Öğrendim" ya da "Tekrar göster" ile kartı işaretle.' : '"Öğrendim" ya da "Tekrar Hatırlat" ile kartı işaretle.' },
           ]}
@@ -1127,6 +1189,11 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: Palette.kartZeminKoyu,
   },
+  // Yeni açık tema
+  safeYeni: { backgroundColor: R.krem },
+  // Madde metni kartın TAMAMINI kaplar (yalnız istenince); şeritteki "Kartı göster" geri getirir.
+  panelYeni: { top: Spacing.two, height: 'auto', backgroundColor: R.kart, borderColor: R.altin, paddingTop: Spacing.three },
+  maddeYazi: { fontSize: 16, lineHeight: 25 },
   header: {
     backgroundColor: Palette.kartYuzeyKoyu,
     paddingHorizontal: Spacing.three,

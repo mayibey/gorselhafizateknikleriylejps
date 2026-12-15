@@ -49,6 +49,7 @@ import {
 import type { Bolum } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { bolumIlerleme } from '@/lib/patika';
+import { kisaMaddeEtiket } from '@/lib/kanun-adi';
 import { bugunISO } from '@/lib/srs';
 import { useNewUI } from '@/lib/yeni-ui';
 import { DurumKart } from '@/components/yeni-ui/ortak';
@@ -268,20 +269,6 @@ function segmentPostallari(p0: Pt, p1: Pt, anahtar: string): ReactNode[] {
     );
   }
   return izler;
-}
-
-/**
- * Düğüm etiketi: madde_no zaten kanun etiketini taşır ("TCK m.38", "4733 m.8") →
- * başına bir de "Madde" eklenince "Madde TCK m.38" gibi ÇİFT yazı çıkıyordu.
- * Buradan kısa ve tek biçim döner: "Madde 38" · "Madde Ek 1" · "Özet".
- */
-function kisaMaddeEtiket(maddeNo: string): string {
-  const m = maddeNo.match(/m\.\s*((?:Ek|Geçici)\s+)?(\d+(?:\/[A-Za-zÇĞİÖŞÜçğıöşü])?)/i);
-  if (m) return `Madde ${(m[1] ?? '').trim()} ${m[2]}`.replace(/\s+/g, ' ').trim();
-  // Madde numarası olmayanlar ("TCK özet") — kanun etiketini at, kalanı büyük harfle başlat.
-  const kalan = maddeNo.split(' ').slice(1).join(' ').trim();
-  if (!kalan) return maddeNo;
-  return kalan.charAt(0).toLocaleUpperCase('tr') + kalan.slice(1);
 }
 
 /** Düğümün İÇİNDE yazacak kısa numara ("38", "Ek 1"); numarasızda null (ikon çizilir). */

@@ -40,6 +40,7 @@ export function SesOynatici({
   onSarHazir,
   onCalDurHazir,
   onOynuyor,
+  onHizHazir,
 }: {
   /** Ses anahtarı = kartın gorsel_yolu (KART_SESLERI ile aynı namespace). */
   sesYolu: string | null;
@@ -57,6 +58,8 @@ export function SesOynatici({
   onCalDurHazir?: (calDur: (() => void) | null) => void;
   /** Çalıyor mu — dışarıdaki düğmenin simgesi (durdur/başlat) buna göre. */
   onOynuyor?: (oynuyor: boolean) => void;
+  /** Yeni tema (15 Ara): dışarıdaki hız düğmesi için "sonraki hıza geç" işlevi. */
+  onHizHazir?: (degis: (() => void) | null) => void;
 }) {
   useImzaliTazele(); // web imzalı modda mp3 URL'i gelince yeniden çiz (native no-op)
   const kaynak = sesKaynak(sesYolu);
@@ -165,6 +168,12 @@ export function SesOynatici({
     onCalDurHazir(() => calDurRef.current());
     return () => onCalDurHazir(null);
   }, [onCalDurHazir]);
+  const hizDegisRef = useRef<() => void>(() => {});
+  useEffect(() => {
+    if (!onHizHazir) return;
+    onHizHazir(() => hizDegisRef.current());
+    return () => onHizHazir(null);
+  }, [onHizHazir]);
   useEffect(() => {
     onOynuyor?.(oynuyor);
   }, [oynuyor, onOynuyor]);
@@ -202,6 +211,7 @@ export function SesOynatici({
     }
   }
   calDurRef.current = calistirDurdur;
+  hizDegisRef.current = hizDegis;
 
   function sar(delta: number) {
     let hedef = an + delta;

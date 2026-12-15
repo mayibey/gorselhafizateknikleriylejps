@@ -53,6 +53,8 @@ export function TtsBar({
   onIlerleme,
   onCalDurHazir,
   onOynuyor,
+  onHizHazir,
+  onSarHazir,
 }: {
   gorselYolu: string | null;
   /** Son cümle de okunup anlatım bitince çağrılır (kullanıcı durdurursa ÇAĞRILMAZ). */
@@ -66,6 +68,10 @@ export function TtsBar({
   onCalDurHazir?: (calDur: (() => void) | null) => void;
   /** Okuyor mu — dışarıdaki düğmenin simgesi buna göre. */
   onOynuyor?: (oynuyor: boolean) => void;
+  /** Yeni tema (15 Ara): dışarıdaki hız düğmesi için "sonraki hıza geç" işlevi. */
+  onHizHazir?: (degis: (() => void) | null) => void;
+  /** Yeni tema: dışarıdaki çubuktan sarma; orana en yakın CÜMLEDEN okur. */
+  onSarHazir?: (sar: ((oran: number) => void) | null) => void;
 }) {
   const metin = sesMetni(gorselYolu) ?? undefined;
   const cumleler = useMemo(() => (metin ? cumlelereBol(metin) : []), [metin]);
@@ -105,6 +111,18 @@ export function TtsBar({
     onCalDurHazir(() => calDurRef.current());
     return () => onCalDurHazir(null);
   }, [onCalDurHazir]);
+  const sarRef = useRef<(oran: number) => void>(() => {});
+  useEffect(() => {
+    if (!onSarHazir) return;
+    onSarHazir((x) => sarRef.current(x));
+    return () => onSarHazir(null);
+  }, [onSarHazir]);
+  const hizDegisRef = useRef<() => void>(() => {});
+  useEffect(() => {
+    if (!onHizHazir) return;
+    onHizHazir(() => hizDegisRef.current());
+    return () => onHizHazir(null);
+  }, [onHizHazir]);
   useEffect(() => {
     onOynuyor?.(oynuyor);
   }, [oynuyor, onOynuyor]);
@@ -204,6 +222,11 @@ export function TtsBar({
     else oynat(aktifRef.current); // durduğu cümleden devam
   }
   calDurRef.current = calistirDurdur;
+  hizDegisRef.current = hizDegis;
+  sarRef.current = (x) => {
+    const i = Math.max(0, Math.min(cumleler.length - 1, Math.floor(x * cumleler.length)));
+    if (i !== aktifRef.current || !oynuyorRef.current) oynat(i);
+  };
 
   // Seek: her zaman yeni CÜMLEDEN sesli oynat (kaçırılan yeri duy).
   function sar(delta: number) {
