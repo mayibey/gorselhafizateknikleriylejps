@@ -2,6 +2,29 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🌙 15-16 ARALIK GECE GÖREVİ: BÜTÜN EKRANLAR YENİ TEMAYA (başkan uyuyor, ONAY BEKLEME)
+Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekran kalmasın, giriş ekranından ayarlardaki oyunlardaki tüm ekranlara kadar hepsini sabaha kadar yap, seçimleri sen yap önerilenler arasından ama sabaha hangi ekranda hangi iki seçenek vardı hangisini seçtin rapor hazırla... benden onay ya da işlem bekleme."
+- Yalnız `yeni-acik-tema` (başkan + Kemalettin). HERKESE YAYIN YOK, mağaza gönderimi YOK, kullanıcı mesajı YOK, soru OTA'sı YOK. Bayraksızda eski ekran birebir kalır.
+- Her ekran: ChatGPT'de A/B çizimi (sohbet: chatgpt.com/c/6b213b64-c870-83eb-a047-b76fe3783d8a) → `tasarim-yenileme/gece-16ara/NN-ad.png` → seçimi ben yaparım → uygula (`src/components/yeni-ui/`) → tsc → tarayıcıda 402/360/320/820 → gerçek ekran görüntüsü `NN-ad-sonuc.png` → commit+push → aşağıdaki listeyi işaretle ve seçim nedenini yaz. OTA birkaç ekranda bir (betik kalıbı scratchpad/ota-15ara-konutest.sh; OTA sürerken src/assets'e DOKUNMA).
+- Giriş öncesi ekranlarda bayrak okunamaz (hesap yok) → cihazda saklanan işaretle açılacak (bayrak bir kez açılmış cihaz).
+- Kurallar: toplam kart sayısı yazma; taç/terazi/BİLDİM yok; uydurma sayı yok; uzun tire yok; süs yazı yok.
+- SABAH RAPORU: tek sayfa (artifact + kısa mesaj): ekran, A/B görseli, seçilen, neden, sonuç görüntüsü, görülmeyenler.
+
+### Ekran listesi ([ ] bekliyor, [x] bitti)
+- [ ] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
+- [ ] 01 Arama (ara.tsx)
+- [ ] 02 Er Meydanı ana + lobi  - [ ] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
+- [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
+- [ ] 09 Tanıtım turu
+- [ ] 10 Ayarlar  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [ ] 14 Yasal, kanun seç
+- [ ] 15 Ödeme (paywall)
+- [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
+- [ ] 19 Altın Özet + kitap okuyucu  - [ ] 20 Eksik Taraması (masa)
+- [ ] 21 Açılır pencereler: indirme kapısı, hata bildir, sınav sonucu, duyuru/indirim, zorunlu güncelleme, OTA perdesi, açıklama ipuçları, takdir belgesi
+- [ ] 22 Oyunların içi (oyun-merkezi.html, 14 oyun) + er meydanı daveti
+- [ ] 23 Son tarama: bayrak açıkken eski görünümde kalan ekran var mı (admin hariç)
+- [ ] 24 OTA, rapor
+
 ## ⚡ 13 Ara: BRANŞ SORU ÇOĞALTMA — DEVAM EDİYOR (başkan: "ilk 5 branşa hazırla, profesyonelce, hata yapmadan")
 - Üye sayısı (13 Ara ölçüm, premium): jandarma 163, mebs 8, havacılık 5, personel 4, bakım 2.
 - BULGU: Jandarma (law 26-67) 6 Ara'da zaten çoğaltıldı (parti 3-17), 2400 soru. Çoğaltılmayan: MEBS (9 mevzuat/267), Havacılık (3/152), Personel (17/797), Bakım (25/1499).
