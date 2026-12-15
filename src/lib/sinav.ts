@@ -127,6 +127,21 @@ function premiumKaynak(): PremiumDeneme[] {
 }
 
 /**
+ * Sorunun kanunu, KESİN olarak: denemedeki soru lawId taşıyorsa o, yoksa kanun bankasında durduğu
+ * kanun. Addan tahmin YOK (tahmin CMK sorusunu TCK sanıyordu, 15 Ara 2026); bilinmiyorsa null.
+ */
+let _soruKanun: Map<string, number> | null = null;
+export function soruLawId(id: string): number | null {
+  const lawId = (soruBul(id) as { lawId?: number } | null)?.lawId;
+  if (typeof lawId === 'number') return lawId;
+  if (!_soruKanun) {
+    _soruKanun = new Map();
+    for (const [k, liste] of Object.entries(bank())) for (const q of liste as KartSoru[]) if (q?.id) _soruKanun.set(String(q.id), Number(k));
+  }
+  return _soruKanun.get(id) ?? null;
+}
+
+/**
  * Soru kimliğinden soruyu bulur (banka + müşterek/branş/karma/premium denemeler). Sonuçlar ekranı
  * yanlış listesini cihazda kimlikle tutar, metni buradan çözer (7 Eki 2026). Bulunamazsa null.
  */

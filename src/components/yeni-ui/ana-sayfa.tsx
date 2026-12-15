@@ -6,18 +6,23 @@
  *
  * Görseller ChatGPT'de üretildi (15 Ara; saydam, yazısız, terazisiz, lacivert bereli): assets/ui/anasayfa.
  * Kapaktaki slogan görselde değil, yazıyla basılır.
+ * İçerik düzeni (15 Ara, başkan "senin önerin nasıl, o hâle getir"): Etüt kartı Bugünün Hedefi
+ * listesine girdi (kart + madde + test, yapılan işaretlenir), unutulan kanunlar, Eksik Taraması ve
+ * son deneme geldi; eski kullanıcıda kapak kısa, duyuru yalnız yeniyse görünür.
  * Veri: zayıf havuz sayıları index.tsx'ten prop; kaldığın yer, kimlik ve duyurular burada okunur.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Image, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { MaxContentWidth } from '@/constants/theme';
-import { getAllCards, getBolumKartIds, getBolumler, getCardsByBolum, getLaws, getPerformans, getStudyCards } from '@/db/database';
+import { getAllCards, getBolumKartIds, getBolumler, getCardsByBolum, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
 import { profilGetir } from '@/lib/auth';
 import { useBrans } from '@/lib/brans-context';
+import { type DenemeSonuc, sonuclariOku } from '@/lib/deneme-servis';
 import { sonCalisilanKanun } from '@/lib/devamet';
 import { type Duyuru, duyurulariGetir, okunmamisVarMi, sonGorulmeMs } from '@/lib/duyuru';
 import { hafifDokun } from '@/lib/dokunus';
@@ -25,6 +30,7 @@ import { o } from '@/lib/ekran-olcek';
 import { useRutbe } from '@/lib/rutbe-context';
 import { rutbeGorur } from '@/lib/rutbe-kapsam';
 import { RUTBELER } from '@/lib/rutbe-store';
+import { soruLawId, testSayisi } from '@/lib/sinav';
 import { bugunISO } from '@/lib/srs';
 import { useUyelik } from '@/lib/uyelik-context';
 
@@ -37,9 +43,12 @@ const GORSEL = {
   takvim: require('../../../assets/ui/anasayfa/takvim.png'),
   pusula: require('../../../assets/ui/anasayfa/pusula.png'),
   dagBayrak: require('../../../assets/ui/anasayfa/dag-bayrak.png'),
-  yolBayrak: require('../../../assets/ui/anasayfa/yol-bayrak.png'),
 };
 const KAPAK_ORAN = 1200 / 594;
+/** Eski kullanıcıda kapak kısa: günün işi yukarı çıksın. */
+const KISA_KAPAK_ORAN = 2.75;
+const TCK_ID = 1;
+const SON_DENEME_KANUN = 'anasayfa_son_deneme_kanun';
 
 /** Tasarımın renkleri (yalnız bu ekran). */
 const R = {
@@ -71,6 +80,12 @@ export type YeniAnaSayfaProps = {
   kalan: number;
   /** Zayıf havuzdaki toplam kart. */
   bekleyen: number;
+  /** Bugünkü zayıf kart dilimi ve bugün bitirilen. */
+  hedef: number;
+  bugunZayif: number;
+  /** 7 gündür açılmayan kanunlar (en eski önce). */
+  unutulan: { lawId: number; ad: string; gun: number }[];
+  masaAcik: boolean;
   /** Zayıf kart çalışmasını başlatır (index.tsx hedefCalis). */
   onCalis: () => void;
   /** Kanunu açar (indirme kapısından geçerek). */
@@ -184,6 +199,96 @@ function useKaldiginYer(): { hazir: boolean; veri: KaldiginYer | null; hepsiBitt
   return durum;
 }
 
+type Gunluk = { yeniKart: number; test: number; siradakiTest: { lawId: number; ad: string; test: number } | null };
+
+/** Bugün ilk kez çalışılan kart ve biten test sayısı + sıradaki çözülmemiş test. */
+function useGunluk(kanun: KaldiginYer | null): Gunluk | null {
+  const { brans } = useBrans();
+  const [durum, setDurum] = useState<Gunluk | null>(null);
+  const lawId = kanun?.lawId ?? TCK_ID;
+  const ad = kanun?.ad ?? 'Türk Ceza Kanunu';
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void Promise.all([getPerformans(), getSinavSonuclari()])
+        .then(([perf, sonuclar]) => {
+          if (iptal) return;
+          const bugun = bugunISO();
+          const once = new Set<number>();
+          const bugunku = new Set<number>();
+          for (const x of perf) {
+            if (x.kaynak !== 'calisma') continue;
+            if (x.tarih === bugun) bugunku.add(x.card_id);
+            else once.add(x.card_id);
+          }
+          const cozulen = new Set(sonuclar.filter((x) => x.law_id === lawId).map((x) => x.test));
+          const adet = testSayisi(lawId, brans);
+          let no = 0;
+          while (no < adet && cozulen.has(no)) no++;
+          setDurum({
+            yeniKart: [...bugunku].filter((id) => !once.has(id)).length,
+            test: sonuclar.filter((x) => x.tarih === bugun).length,
+            siradakiTest: no < adet ? { lawId, ad, test: no } : null,
+          });
+        })
+        .catch(() => {
+          if (!iptal) setDurum(null);
+        });
+      return () => {
+        iptal = true;
+      };
+    }, [lawId, ad, brans]),
+  );
+  return durum;
+}
+
+/** Son genel deneme + en çok puan kaybedilen kanun (soru kimliğinden bulunur). */
+function useSonDeneme(): { sonuc: DenemeSonuc; kanun: string | null } | null {
+  const [durum, setDurum] = useState<{ sonuc: DenemeSonuc; kanun: string | null } | null>(null);
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void (async () => {
+        try {
+          const sonuc = (await sonuclariOku(false))[0];
+          if (!sonuc) {
+            if (!iptal) setDurum(null);
+            return;
+          }
+          // Kanun bulmak bütün soru bankasını açar (ağır): deneme başına BİR KEZ hesaplanıp saklanır.
+          const ham = await AsyncStorage.getItem(SON_DENEME_KANUN);
+          const kayit = ham ? (JSON.parse(ham) as { id: string; kanun: string | null }) : null;
+          if (kayit?.id === sonuc.yerelId) {
+            if (!iptal) setDurum({ sonuc, kanun: kayit.kanun });
+            return;
+          }
+          if (!iptal) setDurum({ sonuc, kanun: null });
+          await new Promise((c) => setTimeout(c, 1500));
+          if (iptal) return;
+          const kartlar = await getAllCards();
+          const adlar = new Map(kartlar.map((k) => [k.law_id, k.law_ad]));
+          const sayi = new Map<number, number>();
+          for (const y of sonuc.yanlislar) {
+            const id = soruLawId(y.id);
+            if (id != null && adlar.has(id)) sayi.set(id, (sayi.get(id) ?? 0) + 1);
+          }
+          const enCok = [...sayi.entries()].sort((a, b) => b[1] - a[1])[0];
+          // Tek yanlışla "en çok" denmez.
+          const kanun = enCok && enCok[1] >= 2 ? (adlar.get(enCok[0]) ?? null) : null;
+          await AsyncStorage.setItem(SON_DENEME_KANUN, JSON.stringify({ id: sonuc.yerelId, kanun }));
+          if (!iptal) setDurum({ sonuc, kanun });
+        } catch {
+          if (!iptal) setDurum(null);
+        }
+      })();
+      return () => {
+        iptal = true;
+      };
+    }, []),
+  );
+  return durum;
+}
+
 /** Üst satırdaki ad ("Emre K.") ve rütbe etiketi. */
 function useKimlik(): { ad: string | null; harf: string; rutbeAd: string | null } {
   const { rutbe } = useRutbe();
@@ -212,18 +317,55 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   const konuYok = kaldigin.hazir && !kaldigin.veri && !kaldigin.hepsiBitti;
   const yeniKullanici = konuYok && p.hicCalisilan;
 
-  const etutAc = () => {
-    hafifDokun();
-    if (!p.bos) p.onCalis();
-    else router.push('/zayif-mevziler');
-  };
+  const gunluk = useGunluk(kaldigin.veri);
+  const sonDeneme = useSonDeneme();
+  const kisaKapak = !p.hicCalisilan;
+
+  const isler: Is[] = [];
+  if (p.hedef > 0) {
+    isler.push({
+      ad: `Zorlandığın ${p.hedef} kartı tekrar et`,
+      alt: p.kalan > 0 ? `${p.bugunZayif} / ${p.hedef} tamam` : 'Bugünkü tekrar tamam',
+      tamam: p.kalan === 0,
+      git: p.onCalis,
+    });
+  }
+  if (gunluk && kaldigin.hazir && !kaldigin.hepsiBitti) {
+    const v = kaldigin.veri;
+    isler.push({
+      ad: 'Yeni bir madde çalış',
+      alt:
+        gunluk.yeniKart > 0
+          ? `Bugün ${gunluk.yeniKart} yeni kart çalıştın`
+          : v
+            ? `${kisaAd(v.ad)}${v.siradaki ? `, ${v.siradaki}` : ''}`
+            : 'Bir kanun seç ve başla',
+      tamam: gunluk.yeniKart > 0,
+      git: () => (v ? p.onKanunAc(v.lawId, v.ad) : router.push('/mevzuat')),
+    });
+  }
+  if (gunluk) {
+    const t = gunluk.siradakiTest;
+    isler.push({
+      ad: 'Bir test çöz',
+      alt: gunluk.test > 0 ? `Bugün ${gunluk.test} test bitirdin` : t ? `${kisaAd(t.ad)}, Test ${t.test + 1}` : 'Konu seçip test çöz',
+      tamam: gunluk.test > 0,
+      git: () =>
+        t ? router.push({ pathname: '/sinav', params: { lawId: String(t.lawId), test: String(t.test) } }) : router.push('/mevzuat'),
+    });
+  }
 
   return (
     <YeniEkran zemin="krem">
       <UstSatir />
 
-      <View style={[s.kapakKap, { width: ekranGen, height: ekranGen / KAPAK_ORAN }]}>
-        <Image source={GORSEL.kapak} style={s.kapak} resizeMode="cover" accessibilityIgnoresInvertColors />
+      <View style={[s.kapakKap, { width: ekranGen, height: ekranGen / (kisaKapak ? KISA_KAPAK_ORAN : KAPAK_ORAN) }]}>
+        <Image
+          source={GORSEL.kapak}
+          style={[s.kapak, { width: ekranGen, height: ekranGen / KAPAK_ORAN, top: kisaKapak ? -(ekranGen / KAPAK_ORAN) * 0.13 : 0 }]}
+          resizeMode="cover"
+          accessibilityIgnoresInvertColors
+        />
         <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
         <View style={s.slogan} pointerEvents="none">
           <Yazi boyut={21} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
@@ -268,57 +410,6 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
         <View style={[s.kart, s.anaKart, s.yukleniyor]} />
       )}
 
-      <View style={s.ikili}>
-        <Bas
-          onPress={etutAc}
-          accessibilityRole="button"
-          accessibilityLabel={p.bekleyen > 0 ? `Etüt, ${p.bekleyen} kart` : 'Etüt'}
-          style={[s.yarim, { backgroundColor: R.pembe, borderColor: R.pembeKenar }]}>
-          <View style={s.etutIkon}>
-            <MaterialCommunityIcons name="sync" size={o(24)} color={R.kirmizi} />
-          </View>
-          <View style={s.esnek}>
-            <Yazi boyut={18} agirlik="cokKalin" renk={R.metin}>
-              Etüt
-            </Yazi>
-            <Yazi boyut={12} renk={R.soluk} numberOfLines={4}>
-              {p.bekleyen > 0
-                ? `Tekrar edilmesi gereken ${p.bekleyen} kart var.`
-                : yeniKullanici
-                  ? 'İlerledikçe yanlış yaptığın kartlar burada toplanır.'
-                  : 'Şu an tekrar edilecek kart yok.'}
-            </Yazi>
-          </View>
-          <MaterialCommunityIcons name="chevron-right" size={o(18)} color={R.metin} style={s.ok} />
-          {p.bekleyen > 0 ? (
-            <View style={s.rozet}>
-              <Yazi boyut={12} agirlik="cokKalin" renk={R.beyaz}>
-                {p.bekleyen > 99 ? '99+' : p.bekleyen}
-              </Yazi>
-            </View>
-          ) : null}
-        </Bas>
-        <Bas
-          onPress={() => {
-            hafifDokun();
-            router.push('/altin-ozet');
-          }}
-          accessibilityRole="button"
-          accessibilityLabel="Altın Özet Kitapları"
-          style={[s.yarim, { backgroundColor: R.sari, borderColor: R.sariKenar }]}>
-          <Image source={GORSEL.altinKitap} style={s.altinGorsel} resizeMode="contain" />
-          <View style={s.esnek}>
-            <Yazi boyut={15} agirlik="cokKalin" renk={R.metin}>
-              Altın Özet Kitapları
-            </Yazi>
-            <Yazi boyut={12} renk={R.soluk} numberOfLines={3}>
-              Müşterek ve branşlara özel özet kitaplar.
-            </Yazi>
-          </View>
-          <MaterialCommunityIcons name="chevron-right" size={o(18)} color={R.metin} style={s.ok} />
-        </Bas>
-      </View>
-
       {yeniKullanici ? (
         <GenisKart
           gorsel={GORSEL.pusula}
@@ -326,26 +417,63 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
           metin="Uygulamanın bölümlerini ve sana sağladığı avantajları kısa turla tanı."
           onPress={() => router.push('/tanitim')}
         />
-      ) : (
-        <GenisKart
-          gorsel={GORSEL.takvim}
-          baslik="Bugünün Hedefi"
-          metin={
-            !p.bos && p.kalan > 0
-              ? `Zorlandığın ${p.kalan} kartı tekrar et.${kaldigin.veri ? ` Sonra ${kisaAd(kaldigin.veri.ad)} çalışmasına devam et.` : ''}`
-              : kaldigin.veri
-                ? `${kisaAd(kaldigin.veri.ad)}${kaldigin.veri.siradaki ? `, ${kaldigin.veri.siradaki}` : ''} ile devam et.`
-                : 'Bugünkü tekrarlar tamam. Yeni bir konuya başla.'
-          }
-          onPress={() => {
-            if (!p.bos && p.kalan > 0) p.onCalis();
-            else if (kaldigin.veri) p.onKanunAc(kaldigin.veri.lawId, kaldigin.veri.ad);
-            else router.push('/mevzuat');
-          }}
-        />
-      )}
+      ) : isler.length > 0 ? (
+        <GununHedefi isler={isler} bekleyen={p.bekleyen} onHepsi={() => router.push('/zayif-mevziler')} />
+      ) : null}
 
-      <Duyurular />
+      {p.unutulan.length > 0 ? <Unutulanlar liste={p.unutulan} onAc={p.onKanunAc} /> : null}
+
+      <View style={s.ikili}>
+        {p.masaAcik ? (
+          <YarimKart
+            ikon="radar"
+            baslik="Eksik Taraması"
+            metin="Zayıf olduğun maddeleri bul."
+            zemin={R.pembe}
+            kenar={R.pembeKenar}
+            onPress={() => router.push('/masa')}
+          />
+        ) : null}
+        <YarimKart
+          gorsel={GORSEL.altinKitap}
+          baslik="Altın Özet"
+          metin="Müşterek ve branş özet kitapları."
+          zemin={R.sari}
+          kenar={R.sariKenar}
+          onPress={() => router.push('/altin-ozet')}
+        />
+      </View>
+
+      {sonDeneme ? (
+        <Bas
+          onPress={() => {
+            hafifDokun();
+            router.push('/sonuclar');
+          }}
+          accessibilityRole="button"
+          accessibilityLabel="Son deneme sonucun"
+          style={[s.kart, s.sonDeneme]}>
+          <View style={s.denemePuan}>
+            <Yazi boyut={18} agirlik="cokKalin" renk={R.beyaz}>
+              {sonDeneme.sonuc.dogru}
+            </Yazi>
+            <Yazi boyut={10} renk={R.beyaz}>
+              / {sonDeneme.sonuc.toplam}
+            </Yazi>
+          </View>
+          <View style={s.esnek}>
+            <Yazi boyut={15} agirlik="cokKalin" renk={R.metin} numberOfLines={2}>
+              Son denemen{sonDeneme.sonuc.baslik ? `: ${sonDeneme.sonuc.baslik}` : ''}
+            </Yazi>
+            <Yazi boyut={12.5} renk={R.soluk} numberOfLines={2}>
+              {sonDeneme.kanun ? `En çok ${kisaAd(sonDeneme.kanun)} sorularında puan kaybettin.` : `${sonDeneme.sonuc.toplam} soruda ${sonDeneme.sonuc.dogru} doğru yaptın.`}
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={o(22)} color={R.metin} />
+        </Bas>
+      ) : null}
+
+      <Duyurular yalnizYeni={!p.hicCalisilan} />
     </YeniEkran>
   );
 }
@@ -428,7 +556,6 @@ function GenisKart({ gorsel, baslik, metin, onPress }: { gorsel: number; baslik:
       accessibilityRole="button"
       accessibilityLabel={baslik}
       style={[s.genis, { backgroundColor: R.yesilAcik, borderColor: R.yesilAcikKenar }]}>
-      <Image source={GORSEL.yolBayrak} style={s.yolBayrak} resizeMode="contain" />
       <Image source={gorsel} style={s.genisGorsel} resizeMode="contain" />
       <View style={s.esnek}>
         <Yazi boyut={18} agirlik="cokKalin" renk={R.metin}>
@@ -439,6 +566,142 @@ function GenisKart({ gorsel, baslik, metin, onPress }: { gorsel: number; baslik:
         </Yazi>
       </View>
       <MaterialCommunityIcons name="chevron-right" size={o(22)} color={R.metin} />
+    </Bas>
+  );
+}
+
+type Is = { ad: string; alt: string; tamam: boolean; git: () => void };
+
+/** Günün iş listesi: her satır gerçek kayda bakar, yapılan yeşil işaretlenir. */
+export function GununHedefi({ isler, bekleyen, onHepsi }: { isler: Is[]; bekleyen: number; onHepsi: () => void }) {
+  const biten = isler.filter((x) => x.tamam).length;
+  return (
+    <View style={[s.kart, s.hedef]}>
+      <View style={s.satir}>
+        <Image source={GORSEL.takvim} style={s.hedefGorsel} resizeMode="contain" />
+        <View style={s.esnek}>
+          <Yazi boyut={18} agirlik="cokKalin" renk={R.metin}>
+            Bugünün Hedefi
+          </Yazi>
+          <Yazi boyut={12.5} renk={R.soluk}>
+            {biten === isler.length ? 'Bugünlük hepsi tamam' : `${isler.length} işten ${biten} tanesi tamam`}
+          </Yazi>
+        </View>
+      </View>
+      {isler.map((x) => (
+        <Bas
+          key={x.ad}
+          onPress={() => {
+            hafifDokun();
+            x.git();
+          }}
+          accessibilityRole="button"
+          accessibilityLabel={`${x.ad}, ${x.tamam ? 'tamam' : x.alt}`}
+          style={s.is}>
+          <MaterialCommunityIcons
+            name={x.tamam ? 'check-circle' : 'circle-outline'}
+            size={o(26)}
+            color={x.tamam ? R.yesil : R.altin}
+          />
+          <View style={s.esnek}>
+            <Yazi boyut={15} agirlik="kalin" renk={x.tamam ? R.soluk : R.metin} numberOfLines={2}>
+              {x.ad}
+            </Yazi>
+            <Yazi boyut={12.5} renk={R.soluk} numberOfLines={1}>
+              {x.alt}
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={o(20)} color={R.metin} />
+        </Bas>
+      ))}
+      {bekleyen > 0 ? (
+        <Bas onPress={onHepsi} accessibilityRole="button" accessibilityLabel="Zorlandığın bütün kartlar" style={s.hepsi}>
+          <Yazi boyut={13} agirlik="kalin" renk={R.yesil}>
+            Zorlandığın bütün kartlar ({bekleyen})
+          </Yazi>
+        </Bas>
+      ) : null}
+    </View>
+  );
+}
+
+/** En uzun süredir açılmayan 2 kanun. */
+export function Unutulanlar({ liste, onAc }: { liste: YeniAnaSayfaProps['unutulan']; onAc: YeniAnaSayfaProps['onKanunAc'] }) {
+  const [hepsi, setHepsi] = useState(false);
+  return (
+    <View style={[s.kart, s.hedef]}>
+      <View style={s.satir}>
+        <MaterialCommunityIcons name="clock-alert-outline" size={o(22)} color={R.kirmizi} />
+        <Yazi boyut={17} agirlik="cokKalin" renk={R.metin} style={s.esnek}>
+          Unutmadan tekrar et
+        </Yazi>
+        {liste.length > 2 ? (
+          <Bas onPress={() => setHepsi((a) => !a)} accessibilityRole="button" accessibilityLabel={hepsi ? 'Daha az göster' : 'Hepsini göster'} style={s.hepsiSag}>
+            <Yazi boyut={13} agirlik="kalin" renk={R.yesil}>
+              {hepsi ? 'Daha az' : `Hepsi (${liste.length})`}
+            </Yazi>
+          </Bas>
+        ) : null}
+      </View>
+      {liste.slice(0, hepsi ? liste.length : 2).map((u) => (
+        <Bas
+          key={u.lawId}
+          onPress={() => {
+            hafifDokun();
+            onAc(u.lawId, u.ad);
+          }}
+          accessibilityRole="button"
+          accessibilityLabel={`${u.ad}, ${u.gun} gündür açmadın`}
+          style={s.is}>
+          <View style={s.esnek}>
+            <Yazi boyut={15} agirlik="kalin" renk={R.metin} numberOfLines={2}>
+              {kisaAd(u.ad)}
+            </Yazi>
+            <Yazi boyut={12.5} renk={R.soluk}>
+              {u.gun} gündür açmadın
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={o(20)} color={R.metin} />
+        </Bas>
+      ))}
+    </View>
+  );
+}
+
+function YarimKart(k: {
+  gorsel?: number;
+  ikon?: 'radar';
+  baslik: string;
+  metin: string;
+  zemin: string;
+  kenar: string;
+  onPress: () => void;
+}) {
+  return (
+    <Bas
+      onPress={() => {
+        hafifDokun();
+        k.onPress();
+      }}
+      accessibilityRole="button"
+      accessibilityLabel={k.baslik}
+      style={[s.yarim, { backgroundColor: k.zemin, borderColor: k.kenar }]}>
+      {k.gorsel ? (
+        <Image source={k.gorsel} style={s.altinGorsel} resizeMode="contain" />
+      ) : k.ikon ? (
+        <View style={s.etutIkon}>
+          <MaterialCommunityIcons name={k.ikon} size={o(24)} color={R.kirmizi} />
+        </View>
+      ) : null}
+      <View style={s.esnek}>
+        <Yazi boyut={15} agirlik="cokKalin" renk={R.metin}>
+          {k.baslik}
+        </Yazi>
+        <Yazi boyut={12} renk={R.soluk} numberOfLines={3}>
+          {k.metin}
+        </Yazi>
+      </View>
+      <MaterialCommunityIcons name="chevron-right" size={o(18)} color={R.metin} style={s.ok} />
     </Bas>
   );
 }
@@ -526,7 +789,7 @@ function Zil() {
 }
 
 /** Duyurular: son 3 duyuru yana kaydırılır; altta nokta göstergesi. */
-function Duyurular() {
+function Duyurular({ yalnizYeni }: { yalnizYeni: boolean }) {
   const router = useRouter();
   const { premium } = useUyelik();
   const [liste, setListe] = useState<Duyuru[]>([]);
@@ -538,13 +801,16 @@ function Duyurular() {
       let iptal = false;
       void Promise.all([duyurulariGetir(premium), sonGorulmeMs()]).then(([l, son]) => {
         if (iptal) return;
-        setListe(l.slice(0, 3));
+        // Eski kullanıcıda yalnız görülmemiş duyuru çıkar; hepsi zilde durur.
+        const uygun = yalnizYeni ? l.filter((d) => new Date(d.created_at).getTime() > son) : l;
+        setListe(uygun.slice(0, 3));
+        setAktif(0);
         setSonGorulme(son);
       });
       return () => {
         iptal = true;
       };
-    }, [premium]),
+    }, [premium, yalnizYeni]),
   );
   if (liste.length === 0) return null;
   return (
@@ -655,8 +921,8 @@ const s = StyleSheet.create({
   harfHalka: { width: o(48), height: o(48), borderRadius: o(24), padding: 2, backgroundColor: R.altin },
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
-  kapakKap: { marginHorizontal: -16, marginTop: -4 },
-  kapak: { width: '100%', height: '100%' },
+  kapakKap: { marginHorizontal: -16, marginTop: -4, overflow: 'hidden' },
+  kapak: { position: 'absolute', left: 0 },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '28%' },
   slogan: { position: 'absolute', right: 18, top: '7%', alignItems: 'flex-end' },
   sloganYazi: { textShadowColor: 'rgba(255,248,230,0.85)', textShadowRadius: 8, lineHeight: o(25) },
@@ -719,15 +985,26 @@ const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  rozet: {
-    position: 'absolute',
-    top: 8,
-    right: 8,
-    minWidth: o(26),
-    height: o(26),
-    paddingHorizontal: 6,
-    borderRadius: o(13),
-    backgroundColor: R.kirmizi,
+  hedef: { paddingVertical: 14, gap: 2 },
+  hedefGorsel: { width: o(42), height: o(38) },
+  is: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    minHeight: o(54),
+    paddingVertical: 8,
+    borderTopWidth: 1,
+    borderTopColor: R.kenar,
+    marginTop: 6,
+  },
+  hepsi: { alignItems: 'center', justifyContent: 'center', minHeight: 44, borderTopWidth: 1, borderTopColor: R.kenar, marginBottom: -8 },
+  hepsiSag: { minHeight: 44, justifyContent: 'center', paddingLeft: 10, marginVertical: -10 },
+  sonDeneme: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 14 },
+  denemePuan: {
+    width: o(52),
+    height: o(52),
+    borderRadius: o(26),
+    backgroundColor: R.yesil,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -746,7 +1023,6 @@ const s = StyleSheet.create({
     ...golge,
   },
   genisGorsel: { width: o(62), height: o(62) },
-  yolBayrak: { position: 'absolute', right: o(30), bottom: o(4), width: o(150), height: o(40), opacity: 0.7 },
 
   duyuruBaslik: { marginTop: 4, marginBottom: 10 },
   duyuru: {

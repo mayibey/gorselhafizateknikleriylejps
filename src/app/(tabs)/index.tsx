@@ -572,6 +572,10 @@ export default function KarargahScreen() {
           hicCalisilan={hicCalisilan}
           kalan={kalan}
           bekleyen={bekleyen}
+          hedef={hedef}
+          bugunZayif={bugunZayif}
+          unutulan={unutulan}
+          masaAcik={masaAcik}
           onCalis={hedefCalis}
           onKanunAc={(lawId, ad) =>
             kapidanGec(lawId, ad, () => router.push({ pathname: '/patika', params: { lawId: String(lawId) } }))
