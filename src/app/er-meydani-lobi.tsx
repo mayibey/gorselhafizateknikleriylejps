@@ -5,10 +5,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Alert, Modal, Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
 
 import { KanunSecici } from '@/components/er-meydani/kanun-secici';
+import { YeniErMeydaniLobi } from '@/components/yeni-ui/er-meydani-lobi';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { useBrans } from '@/lib/brans-context';
+import { useNewUI } from '@/lib/yeni-ui';
 import { useRutbe } from '@/lib/rutbe-context';
 import { DUELLO_KANUNLAR, kullaniciKanunlari, seedUret } from '@/lib/er-meydani-mantik';
 import {
@@ -45,6 +47,7 @@ function kanunlarMetni(ids: number[]): string {
  * Ekranın kendisi aynen korundu (maç/oda/lig yolları, derin bağlantı akışı değişmedi);
  * yalnız yeri değişti. Sekmedeki `katilKod` bu ekrana aktarılıyor. */
 export default function ErMeydaniLobiScreen() {
+  const yeniUI = useNewUI();
   const yeniAd = useKisiselOzellik('sade-adlar');
   // Lig (dereceli maç + lig tablosu) sade-adlar bayrağında gizli — başkan, 11 Ara 2026.
   const ligGorunur = !yeniAd;
@@ -196,6 +199,54 @@ export default function ErMeydaniLobiScreen() {
     if (k) beklemeOdasinaGit(hedef);
     else Alert.alert('Katılınamadı', 'Oda dolmuş ya da kapanmış olabilir.');
   }
+
+  if (yeniUI)
+    return (
+      <YeniErMeydaniLobi
+        onGeri={() => router.back()}
+        yuklendi={yuklendi}
+        rumuz={rumuz}
+        duzenle={duzenle}
+        setDuzenle={setDuzenle}
+        onRumuzKaydedildi={(y) => {
+          setRumuz(y);
+          setDuzenle(false);
+        }}
+        playAktif={playAktif}
+        ligGorunur={ligGorunur}
+        ligBilgi={ligBilgi}
+        eslesiyor={eslesiyor}
+        onDereceli={() => router.push('/dereceli-kuyruk')}
+        onLig={() => router.push('/er-meydani-lig')}
+        onHizli={hizliEslesme}
+        hizliAcik={hizliAcik}
+        setHizliAcik={setHizliAcik}
+        hizliKanunlar={hizliKanunlar}
+        setHizliKanunlar={setHizliKanunlar}
+        hizliScope={hizliScope}
+        onHizliBasla={hizliBasla}
+        odaKurAcik={odaKurAcik}
+        setOdaKurAcik={setOdaKurAcik}
+        onOdaKuruldu={(oda) => {
+          setOdaKurAcik(false);
+          odalariYukle();
+          void Share.share({ message: odaDavetMetni(oda.kod) });
+          router.push({ pathname: '/er-meydani-oda', params: { oda: oda.id, kod: oda.kod } });
+        }}
+        onKod={(kod) => void katilOnayIste(null, kod)}
+        benimOdalar={benimOdalar}
+        onBeklemeOdasi={beklemeOdasinaGit}
+        odalar={odalar}
+        onYenile={odalariYukle}
+        onKatilIste={(id) => void katilOnayIste(id, null)}
+        onSiralama={() => router.push('/er-meydani-siralama')}
+        onGecmis={() => router.push('/er-meydani-gecmis')}
+        onayOda={onayOda}
+        onOnayKapat={() => setOnayOda(null)}
+        katiliyor={katiliyor}
+        onKatilOnayla={() => void katilOnayla()}
+      />
+    );
 
   return (
     <Screen koyu={gece} title="Er Meydanı" headerAltinCizgi onGeri={() => router.back()}>

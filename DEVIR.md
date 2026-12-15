@@ -17,18 +17,18 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - Sunucu 8098'de (`gece.sh ac`); curl ile yoklama/bekleme döngüsü YASAK (sayfayı baştan çizdirip çökertti: EMFILE + bellek). gece_cek.py kilitli, tek tek çeker.
 - **YEŞİL ÖLÇÜLÜ (başkan, 16 Ara gece): "her yer yemyeşil olmasın, orantılı kullan".** Dolu yeşil ekran başına tek yer (ana düğme), büyük yeşil üst bölüm yok. Bittikten sonra HER ekranda (önceden bitenler dahil) buna bak. **Düzeltme (başkan, aynı gece: "yeşil hiç olmasın demiyorum, abartmayalım sadece"):** ana düğme + seçili sekme/seçenek gibi KÜÇÜK yerler dolu koyu yeşil olabilir; yasak olan büyük yeşil üst bölüm, boydan bant ve arka arkaya yeşil kutular.
 - **PARA HARCAYAN İŞ YOK (başkan, 16 Ara gece):** ücretli ses/görsel/API, bulut derleme, kredi alımı önce başkana sorulur. Claude kullanımı ek ücrete geçiyorsa dur, sor.
-- SEÇİMLER: 02 lobi B (açık odalar kaydırmadan görünür) · 03a maç A (oyuncular ayrı, okunur) · 03b sonuç B · 04 oda A (kod+paylaş tek satır) · 05 sıralama B (uzun takma ad sığar) · 06 giriş A (anka krem zeminde) · 07 şifre A (adımlar net) · 08 kurulum A (rütbe 2x2, branşa yer). Yardımcılar (Sonnet) 02-08 ve 14/19/20 çerçevelerini yazıyor; hepsi `src/components/yeni-ui/`. Bitince gözle bak → gece_kayit.sh.
+- SEÇİMLER: 02 lobi B (açık odalar kaydırmadan görünür) · 03a maç A (oyuncular ayrı, okunur) · 03b sonuç B · 04 oda A (kod+paylaş tek satır) · 05 sıralama B (uzun takma ad sığar) · 06 giriş A (anka krem zeminde) · 07 şifre A (adımlar net) · 08 kurulum A (rütbe 2x2, branşa yer). 09 tur A · 10 ayarlar A · 11 destek B · 13 duyurular B · 15 ödeme A · 16 sonuçlar B · 17 zorlandıkların B · 18 hatırlatma A · 19 Altın Özet A · 21a indirme A · 21b sınav sonucu B · 21c güncelleme A · 22a harita A · 22b oyun içi B · 22c doğru/yanlış A. Yardımcılar (Sonnet) 02-08 ve 14/19/20 çerçevelerini yazıyor; hepsi `src/components/yeni-ui/`. Bitince gözle bak → gece_kayit.sh.
 
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
-- [ ] 02 Er Meydanı ana + lobi  - [ ] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
+- [ ] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
 - [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu
-- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [ ] 14 Yasal, kanun seç
-- [ ] 15 Ödeme (paywall)
+- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
+- [x] 15 Ödeme: A
 - [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
-- [ ] 19 Altın Özet + kitap okuyucu  - [ ] 20 Eksik Taraması (masa)
+- [ ] 19 Altın Özet + kitap okuyucu  - [x] 20 Eksik Taraması (çerçeve + iç sayfa renk katmanı `masa-tema.ts`)
 - [ ] 21 Açılır pencereler: indirme kapısı, hata bildir, sınav sonucu, duyuru/indirim, zorunlu güncelleme, OTA perdesi, açıklama ipuçları, takdir belgesi
 - [ ] 22 Oyunların içi (oyun-merkezi.html, 14 oyun) + er meydanı daveti
 - [ ] 23 Son tarama: bayrak açıkken eski görünümde kalan ekran var mı (admin hariç)
