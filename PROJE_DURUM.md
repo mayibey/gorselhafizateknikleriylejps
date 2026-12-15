@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (5) — Ana Sayfa içerik düzeni, Claude önerisi (a5d1453)
+> - Başkan: "hele bi senin önerin nasıl o hale getir görelim". Sıra: kısa kapak, Kaldığın Yer, Bugünün Hedefi (iş listesi: zorlanılan kart, yeni madde, test; gerçek kayda göre işaretlenir), Unutmadan tekrar et (2 kanun + Hepsi), Eksik Taraması + Altın Özet, son deneme, yalnız yeni duyuru. Ayrı Etüt kartı kalktı (listeye girdi). Yeni kullanıcı: büyük kapak + başlangıç kartı + Mevzu'yu Keşfet.
+> - Sınav sayacı KONMADI: SINAV_TARIHI 10 Ekim 2026 (geçmiş); yeni tarih gelince eklenecek.
+> - `soruLawId()` (sinav.ts): kanun addan tahmin edilmez (tahmin CMK'yı TCK sanıyordu).
+> - OTA GİTTİ: 1.0.47 37e12adc + 1.0.46 39c00319 (yalnız başkan + Kemalettin görür; MEBS soruları HARİÇ). Telefonda görülmedi. Önceki hâle dönüş: 19c3228.
+
 > ### 15 Ara (4) — Ana Sayfa görselleri ChatGPT'den (19c3228)
 > - 7 görsel ChatGPT'de üretildi (sohbet "Kapak görseli üretimi"; asılları scratchpad/anasayfa-gpt). Amblem yok, terazi yok, slogan yazıyla basılıyor.
 > - KURAL (başkan): jandarma YEŞİL bere takmaz, bere LACİVERT olur. Kapak buna göre yeniden çizdirildi.
