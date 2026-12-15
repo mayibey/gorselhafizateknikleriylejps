@@ -9,6 +9,8 @@
 > - Okuma hızı çizimde yoktu, eski ses panelinden şeride taşındı. 10 saniye ileri/geri düğmeleri yeni temada yok, yerine çubuktan sarılır. Madde metni açılınca düğme "Kartı göster" olur.
 > - Yeni temada "Anlatım bitti" penceresi çıkmaz, çizgi yalnız cevaplanan karttan dolar (`talim-mevzuata` davranışı). Ses, kilit ve kayıt kuralları akis.tsx'te; eski ekran aynen.
 > - Tarayıcıda gerçek TCK kartıyla 402, 360, 320, 820 eninde bakıldı: çalma, sarma, hız, madde metni, Öğrendim ile geçiş, bitiş soruları ve son ekran çalıştı. Dosyası olmayan kartta cihaz sesi, zayıf kart teyidi ve gerçek telefon GÖRÜLMEDİ.
+> - Kart ekranı OTA kimlikleri: 1.0.47 c00b7e5c, 1.0.46 5d10e335. Başkan A'yı teyit etti.
+> - Logo eleştirisi istendi (6/10): önerilen sade anka (yalnız baş + kanat, yazısız simge, 2-3 renk). Başkan kararı bekleniyor, logoya dokunulmadı.
 
 > ### 15 Ara (15) — Kanunun içi: A seçildi, uygulandı (başkan: "A daha iyi")
 > - Yeni `yeni-ui/kanun-yolu.tsx`: maddeler kıvrılan yolda, 1. madde en altta; çalışılan yeşil + tik, sıradaki altın, diğerleri krem. Açılınca sıradaki maddede durur. Altta "Madde N ile devam et". Zemin eski krem dağ haritası.
