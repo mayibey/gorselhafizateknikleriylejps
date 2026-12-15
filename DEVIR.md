@@ -3,7 +3,7 @@
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
 ## ✅ 16 ARA SABAH: GECE GÖREVİ BİTTİ
-Bütün ekranlar yeni temada, OTA gitti (1.0.47 5f218e18, 1.0.46 1ccb57f9), masaüstü klasörü ve rapor hazır. Sıradaki: başkanın bakıp vereceği düzeltmeler. Bekleyen onaylar: Ceza Terazisi otomatik geçiş ("yay"), bulut efekti ("yay"), 206 MEBS sorusu ("gönder"). Aşağısı gece görevinin kaydıdır.
+Bütün ekranlar yeni temada, OTA gitti (1.0.47 5f218e18, 1.0.46 1ccb57f9), masaüstü klasörü ve rapor hazır (claude.ai/artifact/V1M3mQwgxAM6m3XUcg9sWC). Sıradaki: başkanın bakıp vereceği düzeltmeler. Bekleyen onaylar: Ceza Terazisi otomatik geçiş ("yay"), bulut efekti ("yay"), 206 MEBS sorusu ("gönder"). Aşağısı gece görevinin kaydıdır.
 
 ## 🌙 15-16 ARALIK GECE GÖREVİ: BÜTÜN EKRANLAR YENİ TEMAYA (başkan uyuyor, ONAY BEKLEME)
 Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekran kalmasın, giriş ekranından ayarlardaki oyunlardaki tüm ekranlara kadar hepsini sabaha kadar yap, seçimleri sen yap önerilenler arasından ama sabaha hangi ekranda hangi iki seçenek vardı hangisini seçtin rapor hazırla... benden onay ya da işlem bekleme."
