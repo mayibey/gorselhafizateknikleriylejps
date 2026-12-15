@@ -4,7 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### 15 Ara (1) — Çark sesi aç/kapa düğmesi
+> ### 15 Ara (2) — Yatay kullanım destek cevabı (Kürşat Şeker, talep 869c5320)
+- Kullanıcı 3 Ara sözüne rağmen yatay gelmediğini sordu. Başkan onaylı cevap destek talebine yazıldı (mesaj 4c429f06, talep "cevaplandi") + iPhone bildirimi (Expo ok).
+- SÖZ: yatay kullanım BİR SONRAKİ MAĞAZA GÜNCELLEMESİYLE gelecek ve yayınlanınca bu talepten haber verilecek (docs/ILERI_PLAN.md madde 8). Mağaza sürümüne çıkmadan önce bunu unutma.
+
+## 15 Ara (1) — Çark sesi aç/kapa düğmesi
 - "Konular" başlığının sağında hoparlör simgesi; kapalıyken çıt sesi çalmaz (titreşim sürer). Seçim kalıcı (AsyncStorage cark_ses_kapali). Commit 202995b.
 - OTA (yeni sorular HARİÇ): 1.0.47 05c7acc3, 1.0.46 d9d83186. Cihazda GÖRÜLMEDİ.
 - Supabase faturası (15 Ara ölçüm): 25 $ Pro + ~9,35 $ Mutfak projesinin Micro sunucusu + %20 vergi = 41,22 $. Mutfak aktif kullanılıyor (Aralık'ta 3 kişi 563 mesaj) → başkan "şimdilik dursun".

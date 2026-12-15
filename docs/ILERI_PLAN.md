@@ -51,6 +51,7 @@
 - Kaynak: 3 Ara 2026 kullanıcı önerisi (yatay kullanılamıyor, okuma zor; yakınlaştırınca ekrana sığsın).
 - Bugün uygulama yalnız dik çalışıyor (bilerek konmuş ayar). Her ekranın yatayda düzeni ayrıca gözden geçirilecek; yeni mağaza sürümü gerekir.
 - Yakınlaştırma şikâyeti ayrıca ölçülecek (hangi ekranda sığmıyor).
+- 15 Ara 2026: kullanıcıya (destek talebi 869c5320) "bir sonraki mağaza güncellemesiyle gelecek" SÖZÜ verildi; yayınlanınca o talepten haber verilecek.
 
 ## 9. Kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü)
 - Başkan fikri (3 Ara 2026): kart çalışması bittikten sonra ayrı bir bölüm. En çok karıştırılan, zor öğrenilen, kritik bilgiler görsel hafıza teknikleriyle kodlanacak.
