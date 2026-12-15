@@ -3,10 +3,12 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState, useMemo } from 'react';
 import { ActivityIndicator, Alert, Pressable, Share, StyleSheet, View } from 'react-native';
 
+import { YeniOda } from '@/components/yeni-ui/oda';
 import { AppText } from '@/components/ui/app-text';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { useNewUI } from '@/lib/yeni-ui';
 import { type OdaDurum, odaAt, odaAyril, odaBaslat, odaDavetMetni, odaDurum, odaIptal } from '@/lib/er-meydani';
 
 /** ER MEYDANI — BEKLEME ODASI (çok-oyunculu). Oyuncular toplanır; kuran "Başlat"a basınca herkes oynar. */
@@ -15,6 +17,7 @@ export default function ErMeydaniOdaScreen() {
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
   const gece = useKisiselOzellik('gece-er-meydani');
   const styles = useMemo(() => stilOlustur(gece), [gece]);
+  const yeniUI = useNewUI();
   const router = useRouter();
   const params = useLocalSearchParams<{ oda?: string; kod?: string }>();
   const odaId = params.oda ?? '';
@@ -104,6 +107,23 @@ export default function ErMeydaniOdaScreen() {
     void odaAyril(odaId);
     router.replace('/er-meydani');
   }
+
+  if (yeniUI)
+    return (
+      <YeniOda
+        hazir={durum !== null}
+        kod={kod}
+        oyuncular={oyuncular}
+        maxO={maxO}
+        benKuran={benKuran}
+        baslatiliyor={baslatiliyor}
+        onGeri={geriCik}
+        onPaylas={() => void paylas()}
+        onAt={(id, ad) => void atOyuncu(id, ad)}
+        onBaslat={() => void baslat()}
+        onIptal={() => void iptalEt()}
+      />
+    );
 
   return (
     <Screen koyu={gece} title="Bekleme Odası" onGeri={geriCik} headerAltinCizgi>

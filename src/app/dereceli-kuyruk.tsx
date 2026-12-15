@@ -3,9 +3,11 @@ import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
 
+import { YeniKuyruk } from '@/components/yeni-ui/oda';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { useNewUI } from '@/lib/yeni-ui';
 import { type DereceliDurum, dereceliDurumSorgu, dereceliGir, dereceliIptal } from '@/lib/er-meydani';
 
 const ARAMA_SN = 60; // canlı arama (1 dk) — sonra HAVUZDA kalır (kayıt), rakip gelince bildirim.
@@ -18,6 +20,7 @@ const ARAMA_SN = 60; // canlı arama (1 dk) — sonra HAVUZDA kalır (kayıt), r
  * Akış: aranıyor (120sn canlı) → eşleşti (oyna) / havuzda (kayıt oluştu) / sonuç bekleniyor / sonuç.
  */
 export default function DereceliKuyrukScreen() {
+  const yeniUI = useNewUI();
   const router = useRouter();
   const [durum, setDurum] = useState<DereceliDurum | null>(null);
   const [kalanArama, setKalanArama] = useState(ARAMA_SN);
@@ -84,6 +87,32 @@ export default function DereceliKuyrukScreen() {
     void dereceliIptal();
     donErMeydani();
   };
+
+  if (yeniUI) {
+    const faz =
+      havuzda && durum?.durum === 'araniyor'
+        ? 'havuzda'
+        : durum?.durum === 'eslesti' && durum.benim_skor != null
+          ? 'bekleniyor'
+          : durum?.durum === 'bitti'
+            ? 'bitti'
+            : 'araniyor';
+    return (
+      <YeniKuyruk
+        faz={faz}
+        kalanSn={kalanArama}
+        toplamSn={ARAMA_SN}
+        rakip={durum?.rakip_rumuz}
+        delta={durum?.delta}
+        yeniRating={durum?.yeni_rating}
+        kademe={durum?.kademe}
+        onGeri={donErMeydani}
+        onBildir={() => setHavuzda(true)}
+        onDon={donErMeydani}
+        onCekil={faz === 'araniyor' || faz === 'havuzda' || faz === 'bekleniyor' ? cekil : donErMeydani}
+      />
+    );
+  }
 
   // ── HAVUZDA: kayıt oluştu, rakip bekleniyor ──
   if (havuzda && durum?.durum === 'araniyor') {
