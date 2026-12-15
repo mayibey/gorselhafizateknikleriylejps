@@ -3,6 +3,8 @@ import { ImageZoom } from '@likashefqet/react-native-image-zoom';
 import { type ImageSourcePropType, Pressable, StyleSheet, View } from 'react-native';
 
 import { Watermark } from '@/components/card-flow/watermark';
+import { R } from '@/components/yeni-ui/ortak';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Spacing } from '@/constants/theme';
 
 /**
@@ -24,9 +26,10 @@ export function GorselZoom({
   onKapat: () => void;
   filigranMetin?: string | null;
 }) {
+  const yeniUI = useNewUI();
   if (!gorunur) return null;
   return (
-    <View style={styles.overlay}>
+    <View style={[styles.overlay, yeniUI && { backgroundColor: R.krem }]}>
       <ImageZoom
         source={gorsel}
         style={styles.gorsel}
@@ -40,12 +43,12 @@ export function GorselZoom({
       />
       {filigranMetin ? <Watermark metin={filigranMetin} /> : null}
       <Pressable
-        style={({ pressed }) => [styles.kapat, pressed && styles.pressed]}
+        style={({ pressed }) => [styles.kapat, yeniUI && styles.kapatYeni, pressed && styles.pressed]}
         onPress={onKapat}
         hitSlop={12}
         accessibilityRole="button"
         accessibilityLabel="Kapat">
-        <MaterialCommunityIcons name="close" size={28} color={Palette.beyaz} />
+        <MaterialCommunityIcons name="close" size={28} color={yeniUI ? R.yesilKoyu : Palette.beyaz} />
       </Pressable>
     </View>
   );
@@ -75,6 +78,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  kapatYeni: { backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
   pressed: {
     opacity: 0.8,
   },

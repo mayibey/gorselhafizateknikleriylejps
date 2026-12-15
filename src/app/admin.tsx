@@ -5,6 +5,8 @@ import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from 'react
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { Palette, Radius, Spacing, type PaletteColor } from '@/constants/theme';
 import {
   type AdminDuyuru,
@@ -18,6 +20,7 @@ import {
   kullaniciBul,
   talepDurumGuncelle,
 } from '@/lib/admin';
+import { useNewUI } from '@/lib/yeni-ui';
 import { type DestekDurum, type DestekMesaj, talepMesajlariGetir } from '@/lib/destek';
 
 type Sekme = 'talepler' | 'duyurular';
@@ -34,8 +37,26 @@ const DURUM_ETIKET: Record<DestekDurum, string> = {
   kapandi: 'Kapandı',
 };
 
+/** Yeni açık temada koyu zemin renklerinin karşılığı (bayrak kapalıyken renk aynen döner). */
+const YENI_RENK: Partial<Record<PaletteColor, PaletteColor>> = {
+  beyaz: 'anaMetin',
+  kartMetinIkincil: 'solukMetin',
+  altinParlak: 'altinMetin',
+  kirmiziParlak: 'kirmizi',
+};
+
+function useGorunum() {
+  const yeniUI = useNewUI();
+  return {
+    yeniUI,
+    styles: yeniUI ? yeniStyles : eskiStyles,
+    renk: (r: PaletteColor): PaletteColor => (yeniUI ? (YENI_RENK[r] ?? r) : r),
+  };
+}
+
 /** Yönetim Paneli — yalnız admin görür (Ayarlar'dan açılır). İki sekme: Talepler · Duyurular. */
 export default function AdminScreen() {
+  const { yeniUI, styles } = useGorunum();
   const router = useRouter();
   const [sekme, setSekme] = useState<Sekme>('talepler');
   const [seciliTalep, setSeciliTalep] = useState<AdminTalep | null>(null);
@@ -43,8 +64,8 @@ export default function AdminScreen() {
   const baslik = seciliTalep ? (seciliTalep.konu || 'Talep') : 'Yönetim Paneli';
   const geriBas = seciliTalep ? () => setSeciliTalep(null) : () => router.back();
 
-  return (
-    <Screen title={baslik} onGeri={geriBas} koyu kompaktBaslik>
+  const icerik = (
+    <>
       {seciliTalep ? (
         <TalepThread talep={seciliTalep} />
       ) : (
@@ -60,14 +81,28 @@ export default function AdminScreen() {
           )}
         </>
       )}
+    </>
+  );
+
+  if (yeniUI)
+    return (
+      <YeniSayfa baslik={baslik} onGeri={geriBas}>
+        {icerik}
+      </YeniSayfa>
+    );
+
+  return (
+    <Screen title={baslik} onGeri={geriBas} koyu kompaktBaslik>
+      {icerik}
     </Screen>
   );
 }
 
 function SekmeBtn({ etiket, aktif, onPress }: { etiket: string; aktif: boolean; onPress: () => void }) {
+  const { styles, renk } = useGorunum();
   return (
     <Pressable style={[styles.sekmeBtn, aktif && styles.sekmeBtnAktif]} onPress={onPress}>
-      <AppText variant="kucuk" color={aktif ? 'altinParlak' : 'beyaz'} bold>
+      <AppText variant="kucuk" color={renk(aktif ? 'altinParlak' : 'beyaz')} bold>
         {etiket}
       </AppText>
     </Pressable>
@@ -77,6 +112,7 @@ function SekmeBtn({ etiket, aktif, onPress }: { etiket: string; aktif: boolean; 
 // ── (A) TALEPLER ────────────────────────────────────────────────────────────
 
 function TaleplerSekmesi({ onSec }: { onSec: (t: AdminTalep) => void }) {
+  const { styles, renk } = useGorunum();
   const [talepler, setTalepler] = useState<AdminTalep[] | null>(null);
 
   useFocusEffect(
@@ -91,12 +127,12 @@ function TaleplerSekmesi({ onSec }: { onSec: (t: AdminTalep) => void }) {
     }, []),
   );
 
-  if (talepler === null) return <ActivityIndicator color={Palette.altinParlak} style={styles.yukleniyor} />;
+  if (talepler === null) return <ActivityIndicator color={Palette[renk('altinParlak')]} style={styles.yukleniyor} />;
   if (talepler.length === 0) {
     return (
       <View style={styles.bos}>
-        <MaterialCommunityIcons name="lifebuoy" size={44} color={Palette.kartMetinIkincil} />
-        <AppText variant="govde" color="kartMetinIkincil" style={styles.ortala}>
+        <MaterialCommunityIcons name="lifebuoy" size={44} color={Palette[renk('kartMetinIkincil')]} />
+        <AppText variant="govde" color={renk('kartMetinIkincil')} style={styles.ortala}>
           Henüz destek talebi yok.
         </AppText>
       </View>
@@ -110,12 +146,12 @@ function TaleplerSekmesi({ onSec }: { onSec: (t: AdminTalep) => void }) {
           style={({ pressed }) => [styles.kart, pressed && styles.pressed]}
           onPress={() => onSec(t)}>
           <View style={styles.kartUst}>
-            <AppText variant="govde" bold color="beyaz" style={styles.esnek} numberOfLines={2}>
+            <AppText variant="govde" bold color={renk('beyaz')} style={styles.esnek} numberOfLines={2}>
               {t.konu}
             </AppText>
             <DurumRozet durum={t.durum} />
           </View>
-          <AppText variant="kucuk" color="kartMetinIkincil">
+          <AppText variant="kucuk" color={renk('kartMetinIkincil')}>
             {tarihBicimUzun(t.guncelleme_at)}
           </AppText>
         </Pressable>
@@ -125,6 +161,7 @@ function TaleplerSekmesi({ onSec }: { onSec: (t: AdminTalep) => void }) {
 }
 
 function TalepThread({ talep }: { talep: AdminTalep }) {
+  const { yeniUI, styles, renk } = useGorunum();
   const [durum, setDurum] = useState<DestekDurum>(talep.durum);
   const [mesajlar, setMesajlar] = useState<DestekMesaj[] | null>(null);
   const [metin, setMetin] = useState('');
@@ -175,13 +212,13 @@ function TalepThread({ talep }: { talep: AdminTalep }) {
     <>
       <View style={styles.threadUst}>
         <DurumRozet durum={durum} />
-        <AppText variant="kucuk" color="kartMetinIkincil">
+        <AppText variant="kucuk" color={renk('kartMetinIkincil')}>
           {tarihBicimUzun(talep.created_at)}
         </AppText>
       </View>
 
       {mesajlar === null ? (
-        <ActivityIndicator color={Palette.altinParlak} style={styles.yukleniyor} />
+        <ActivityIndicator color={Palette[renk('altinParlak')]} style={styles.yukleniyor} />
       ) : (
         mesajlar.map((m) => <Baloncuk key={m.id} mesaj={m} />)
       )}
@@ -191,13 +228,13 @@ function TalepThread({ talep }: { talep: AdminTalep }) {
         value={metin}
         onChangeText={setMetin}
         placeholder="Cevap yaz…"
-        placeholderTextColor={'rgba(226,236,240,0.5)'}
+        placeholderTextColor={yeniUI ? R.soluk : 'rgba(226,236,240,0.5)'}
         multiline
         textAlignVertical="top"
         editable={!gonderiliyor}
       />
       {hata ? (
-        <AppText variant="kucuk" color="kirmiziParlak" bold>
+        <AppText variant="kucuk" color={renk('kirmiziParlak')} bold>
           Gönderilemedi, tekrar dene.
         </AppText>
       ) : null}
@@ -218,14 +255,14 @@ function TalepThread({ talep }: { talep: AdminTalep }) {
         <Pressable
           style={[styles.durumBtn, durum === 'cevaplandi' && styles.durumBtnAktif]}
           onPress={() => void durumaCevir('cevaplandi')}>
-          <AppText variant="kucuk" color={durum === 'cevaplandi' ? 'altinParlak' : 'beyaz'} bold>
+          <AppText variant="kucuk" color={renk(durum === 'cevaplandi' ? 'altinParlak' : 'beyaz')} bold>
             Çözüldü
           </AppText>
         </Pressable>
         <Pressable
           style={[styles.durumBtn, durum === 'kapandi' && styles.durumBtnAktif]}
           onPress={() => void durumaCevir('kapandi')}>
-          <AppText variant="kucuk" color={durum === 'kapandi' ? 'altinParlak' : 'beyaz'} bold>
+          <AppText variant="kucuk" color={renk(durum === 'kapandi' ? 'altinParlak' : 'beyaz')} bold>
             Kapat
           </AppText>
         </Pressable>
@@ -239,6 +276,7 @@ function TalepThread({ talep }: { talep: AdminTalep }) {
 type Hedef = 'herkes' | 'premium' | 'kisi';
 
 function DuyurularSekmesi() {
+  const { styles, renk } = useGorunum();
   const [duyurular, setDuyurular] = useState<AdminDuyuru[] | null>(null);
 
   const yukle = useCallback(async () => {
@@ -256,13 +294,13 @@ function DuyurularSekmesi() {
     <>
       <DuyuruForm onEklendi={yukle} />
 
-      <AppText variant="etiket" color="kartMetinIkincil" bold style={styles.bolumBaslik}>
+      <AppText variant="etiket" color={renk('kartMetinIkincil')} bold style={styles.bolumBaslik}>
         MEVCUT DUYURULAR
       </AppText>
       {duyurular === null ? (
-        <ActivityIndicator color={Palette.altinParlak} style={styles.yukleniyor} />
+        <ActivityIndicator color={Palette[renk('altinParlak')]} style={styles.yukleniyor} />
       ) : duyurular.length === 0 ? (
-        <AppText variant="kucuk" color="kartMetinIkincil">
+        <AppText variant="kucuk" color={renk('kartMetinIkincil')}>
           Henüz duyuru yok.
         </AppText>
       ) : (
@@ -273,6 +311,7 @@ function DuyurularSekmesi() {
 }
 
 function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
+  const { yeniUI, styles, renk } = useGorunum();
   const [baslik, setBaslik] = useState('');
   const [metin, setMetin] = useState('');
   const [hedef, setHedef] = useState<Hedef>('herkes');
@@ -326,7 +365,7 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
 
   return (
     <View style={styles.form}>
-      <AppText variant="etiket" color="kartMetinIkincil" bold>
+      <AppText variant="etiket" color={renk('kartMetinIkincil')} bold>
         YENİ DUYURU
       </AppText>
       <TextInput
@@ -334,7 +373,7 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
         value={baslik}
         onChangeText={setBaslik}
         placeholder="Başlık"
-        placeholderTextColor={'rgba(226,236,240,0.5)'}
+        placeholderTextColor={yeniUI ? R.soluk : 'rgba(226,236,240,0.5)'}
         editable={!gonderiliyor}
         maxLength={120}
       />
@@ -343,7 +382,7 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
         value={metin}
         onChangeText={setMetin}
         placeholder="Duyuru metni…"
-        placeholderTextColor={'rgba(226,236,240,0.5)'}
+        placeholderTextColor={yeniUI ? R.soluk : 'rgba(226,236,240,0.5)'}
         multiline
         textAlignVertical="top"
         editable={!gonderiliyor}
@@ -361,7 +400,7 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
           value={email}
           onChangeText={setEmail}
           placeholder="Kullanıcı e-postası"
-          placeholderTextColor={'rgba(226,236,240,0.5)'}
+          placeholderTextColor={yeniUI ? R.soluk : 'rgba(226,236,240,0.5)'}
           autoCapitalize="none"
           keyboardType="email-address"
           editable={!gonderiliyor}
@@ -377,15 +416,15 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
         <MaterialCommunityIcons
           name={paywall ? 'checkbox-marked' : 'checkbox-blank-outline'}
           size={22}
-          color={paywall ? Palette.altinParlak : Palette.kartMetinIkincil}
+          color={paywall ? Palette[renk('altinParlak')] : Palette[renk('kartMetinIkincil')]}
         />
-        <AppText variant="kucuk" color="beyaz" style={styles.esnek}>
+        <AppText variant="kucuk" color={renk('beyaz')} style={styles.esnek}>
           Dokununca satın alma ekranını aç (indirim duyurusu)
         </AppText>
       </Pressable>
 
       {hata ? (
-        <AppText variant="kucuk" color="kirmiziParlak" bold>
+        <AppText variant="kucuk" color={renk('kirmiziParlak')} bold>
           {hata}
         </AppText>
       ) : null}
@@ -407,9 +446,10 @@ function DuyuruForm({ onEklendi }: { onEklendi: () => Promise<void> }) {
 }
 
 function HedefBtn({ etiket, aktif, onPress }: { etiket: string; aktif: boolean; onPress: () => void }) {
+  const { styles, renk } = useGorunum();
   return (
     <Pressable style={[styles.hedefBtn, aktif && styles.hedefBtnAktif]} onPress={onPress}>
-      <AppText variant="etiket" color={aktif ? 'altinParlak' : 'beyaz'} bold>
+      <AppText variant="etiket" color={renk(aktif ? 'altinParlak' : 'beyaz')} bold>
         {etiket}
       </AppText>
     </Pressable>
@@ -417,6 +457,7 @@ function HedefBtn({ etiket, aktif, onPress }: { etiket: string; aktif: boolean; 
 }
 
 function DuyuruKarti({ duyuru, onDegisti }: { duyuru: AdminDuyuru; onDegisti: () => Promise<void> }) {
+  const { styles, renk } = useGorunum();
   const [islemde, setIslemde] = useState(false);
 
   async function aktifligiCevir() {
@@ -446,26 +487,26 @@ function DuyuruKarti({ duyuru, onDegisti }: { duyuru: AdminDuyuru; onDegisti: ()
   return (
     <View style={styles.kart}>
       <View style={styles.kartUst}>
-        <AppText variant="govde" bold color="beyaz" style={styles.esnek} numberOfLines={2}>
+        <AppText variant="govde" bold color={renk('beyaz')} style={styles.esnek} numberOfLines={2}>
           {duyuru.baslik}
         </AppText>
-        <View style={[styles.durumNokta, { backgroundColor: duyuru.aktif ? Palette.yesil : Palette.kartMetinIkincil }]} />
+        <View style={[styles.durumNokta, { backgroundColor: duyuru.aktif ? Palette.yesil : Palette[renk('kartMetinIkincil')] }]} />
       </View>
-      <AppText variant="kucuk" color="kartMetinIkincil" numberOfLines={3}>
+      <AppText variant="kucuk" color={renk('kartMetinIkincil')} numberOfLines={3}>
         {duyuru.metin}
       </AppText>
       <View style={styles.kartAlt}>
-        <AppText variant="etiket" color="kartMetinIkincil" bold>
+        <AppText variant="etiket" color={renk('kartMetinIkincil')} bold>
           {duyuru.hedef === 'premium' ? 'PREMİUM' : 'HERKES'} · {duyuru.aktif ? 'Aktif' : 'Pasif'}
         </AppText>
         <View style={styles.kartAksiyon}>
           <Pressable style={styles.kucukBtn} disabled={islemde} onPress={() => void aktifligiCevir()}>
-            <AppText variant="etiket" color="altinParlak" bold>
+            <AppText variant="etiket" color={renk('altinParlak')} bold>
               {duyuru.aktif ? 'Pasifleştir' : 'Aktifleştir'}
             </AppText>
           </Pressable>
           <Pressable style={styles.kucukBtn} disabled={islemde} onPress={() => void sil()}>
-            <AppText variant="etiket" color="kirmiziParlak" bold>
+            <AppText variant="etiket" color={renk('kirmiziParlak')} bold>
               Sil
             </AppText>
           </Pressable>
@@ -478,15 +519,16 @@ function DuyuruKarti({ duyuru, onDegisti }: { duyuru: AdminDuyuru; onDegisti: ()
 // ── Ortak ───────────────────────────────────────────────────────────────────
 
 function Baloncuk({ mesaj }: { mesaj: DestekMesaj }) {
+  const { styles, renk } = useGorunum();
   const kullanici = mesaj.gonderen === 'kullanici';
   return (
     <View style={[styles.baloncukSarma, kullanici ? styles.sol : styles.sag]}>
       <View style={[styles.baloncuk, kullanici ? styles.baloncukKullanici : styles.baloncukAdmin]}>
-        <AppText variant="kucuk" color="beyaz">
+        <AppText variant="kucuk" color={renk('beyaz')}>
           {mesaj.metin}
         </AppText>
       </View>
-      <AppText variant="etiket" color="kartMetinIkincil" style={kullanici ? undefined : styles.ortala}>
+      <AppText variant="etiket" color={renk('kartMetinIkincil')} style={kullanici ? undefined : styles.ortala}>
         {kullanici ? 'Kullanıcı' : 'Sen (Admin)'} · {tarihBicimUzun(mesaj.created_at)}
       </AppText>
     </View>
@@ -494,10 +536,11 @@ function Baloncuk({ mesaj }: { mesaj: DestekMesaj }) {
 }
 
 function DurumRozet({ durum }: { durum: DestekDurum }) {
+  const { styles, renk } = useGorunum();
   return (
     <View style={styles.rozet}>
-      <View style={[styles.rozetNokta, { backgroundColor: Palette[DURUM_RENK[durum]] }]} />
-      <AppText variant="etiket" color={DURUM_RENK[durum]} bold>
+      <View style={[styles.rozetNokta, { backgroundColor: Palette[renk(DURUM_RENK[durum])] }]} />
+      <AppText variant="etiket" color={renk(DURUM_RENK[durum])} bold>
         {DURUM_ETIKET[durum]}
       </AppText>
     </View>
@@ -519,7 +562,7 @@ function tarihBicimUzun(iso: string): string {
   }
 }
 
-const styles = StyleSheet.create({
+const eskiStyles = StyleSheet.create({
   sekmeler: {
     flexDirection: 'row',
     gap: Spacing.two,
@@ -720,4 +763,22 @@ const styles = StyleSheet.create({
     height: 8,
     borderRadius: 4,
   },
+});
+
+const yeniStyles = StyleSheet.create({
+  ...eskiStyles,
+  sekmeBtn: { ...StyleSheet.flatten(eskiStyles.sekmeBtn), backgroundColor: R.kart, borderColor: R.kenar, minHeight: 44, justifyContent: 'center' },
+  sekmeBtnAktif: { backgroundColor: R.sari, borderColor: R.altin },
+  kart: { ...StyleSheet.flatten(eskiStyles.kart), backgroundColor: R.kart, borderColor: R.kenar },
+  baloncukKullanici: { backgroundColor: R.beyaz, borderWidth: 1, borderColor: R.kenar },
+  baloncukAdmin: { backgroundColor: R.sari, borderWidth: 1, borderColor: R.sariKenar },
+  girdi: { ...StyleSheet.flatten(eskiStyles.girdi), backgroundColor: R.kart, borderColor: R.kenar, color: R.metin },
+  tekSatir: { ...StyleSheet.flatten(eskiStyles.tekSatir), backgroundColor: R.kart, borderColor: R.kenar, color: R.metin },
+  anaBtn: { ...StyleSheet.flatten(eskiStyles.anaBtn), backgroundColor: R.yesilKoyu, borderWidth: 0 },
+  durumBtn: { ...StyleSheet.flatten(eskiStyles.durumBtn), backgroundColor: R.kart, borderColor: R.kenar, minHeight: 44, justifyContent: 'center' },
+  durumBtnAktif: { backgroundColor: R.sari, borderColor: R.altin },
+  form: { ...StyleSheet.flatten(eskiStyles.form), backgroundColor: R.krem, borderColor: R.kenar },
+  hedefBtn: { ...StyleSheet.flatten(eskiStyles.hedefBtn), backgroundColor: R.kart, borderColor: R.kenar, minHeight: 44, justifyContent: 'center' },
+  hedefBtnAktif: { backgroundColor: R.sari, borderColor: R.altin },
+  rozet: { ...StyleSheet.flatten(eskiStyles.rozet), backgroundColor: R.krem, borderColor: R.kenar },
 });

@@ -15,6 +15,8 @@ import { Linking, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { TELEGRAM_GRUP } from '@/components/ui/telegram-katil';
+import { R } from '@/components/yeni-ui/ortak';
+import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 
 const ANAHTAR = 'telegram-davet';        // { son: epoch, katildi: true }
@@ -40,15 +42,16 @@ export function TelegramDaveti() {
     };
   }, []);
 
+  const yeniUI = useNewUI();
   if (!goster) return null;
 
   return (
-    <View style={st.kart}>
+    <View style={[st.kart, yeniUI && { backgroundColor: R.kart, borderColor: R.kenar }]}>
       <View style={st.satir}>
         <FontAwesome name="telegram" size={22} color={Palette.altin} />
         <View style={st.metin}>
-          <AppText variant="kucuk" bold color="lacivert">
-            Yalnız çalışma — kışlaya katıl
+          <AppText variant="kucuk" bold color={yeniUI ? 'anaMetin' : 'lacivert'}>
+            {yeniUI ? 'Telegram grubumuza katıl' : 'Yalnız çalışma — kışlaya katıl'}
           </AppText>
           <AppText variant="etiket" color="solukMetin">
             Telegram grubumuzda günün sorusu, takıldığın maddeyi sorabileceğin arkadaşlar ve
@@ -62,12 +65,12 @@ export function TelegramDaveti() {
           setGoster(false);
           Linking.openURL(TELEGRAM_GRUP).catch(() => {});
         }}
-        style={({ pressed }) => [st.btn, pressed && st.basili]}
+        style={({ pressed }) => [st.btn, yeniUI && { backgroundColor: R.yesilKoyu, minHeight: 44 }, pressed && st.basili]}
         accessibilityRole="link"
         accessibilityLabel="Telegram grubuna katıl">
         <FontAwesome name="telegram" size={15} color={Palette.beyaz} />
         <AppText variant="kucuk" bold color="beyaz">
-          KATIL
+          {yeniUI ? 'Gruba katıl' : 'KATIL'}
         </AppText>
       </Pressable>
     </View>
