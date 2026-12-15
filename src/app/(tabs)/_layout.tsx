@@ -17,6 +17,7 @@ import Animated, {
 import { FontFamily, Palette } from '@/constants/theme';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useNewUI } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
 
 /** Kompakt sekme çubuğu yüksekliği; tablette büyüyen simge+yazı sığsın diye biraz daha yüksek. */
 const KOMPAKT_H = EKRAN_OLCEK > 1 ? o(52) : 44;
@@ -99,12 +100,12 @@ const sisSt = StyleSheet.create({
 
 type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 
-function icon(name: IconName) {
+function icon(name: IconName, cizgisiz = false) {
   // Aktif sekmenin ÜSTÜnde ince altın çizgi (pasifte saydam → ikon konumu kaymaz).
   return ({ focused, color, size }: { focused: boolean; color: ColorValue; size: number }) => (
     <View style={ikonStil.sar}>
-      <View style={[ikonStil.cizgi, focused && ikonStil.cizgiAktif]} />
-      <MaterialCommunityIcons name={name} color={color} size={size} />
+      {cizgisiz ? null : <View style={[ikonStil.cizgi, focused && ikonStil.cizgiAktif]} />}
+      <MaterialCommunityIcons name={name} color={color} size={cizgisiz ? 23 : size} />
     </View>
   );
 }
@@ -145,10 +146,11 @@ export default function TabsLayout() {
   // GECE KARARI K4 (kişiye özel deneme): dört sekme — Talim bardan kalkar, Mevzuat'ın
   // içinden ulaşılır. Bayrak yalnız başkanda açık; kapalıyken bugünkü beş sekme aynen.
   const talimMevzuata = useKisiselOzellik('talim-mevzuata');
-  const yeniAd = useKisiselOzellik('sade-adlar');
-  const kutular = useKisiselOzellik('giris-kutular');
   // Yeni Ana Sayfa tasarımında (15 Ara) Denemeler alt çubukta: ana sayfadaki kısa yol kareleri kalktı.
   const yeniTema = useNewUI();
+  const dar = useWindowDimensions().width < 350; // en dar telefonda "Konu & Test" kesilmesin
+  const yeniAd = useKisiselOzellik('sade-adlar') || yeniTema;
+  const kutular = useKisiselOzellik('giris-kutular') || yeniTema;
   // KOMPAKT SEKME ÇUBUĞU (bayraklı, 17 Ağu — başkan: "alt taraftan tasarruf").
   // iPhone'da ev çizgisi güvenli alanı çubuğu şişiriyordu; ikon-yazı arası da genişti.
   const kompakt = useKisiselOzellik('gece-er-meydani');
@@ -184,9 +186,21 @@ export default function TabsLayout() {
         headerShown: false,
         // 11 Ağu "%100 aynısı" (bayraklı): sekme çubuğu da gece — koyu petrol zemin,
         // aktif ALTIN, pasif kırık beyaz. Bayraksızda krem krom aynen.
-        tabBarActiveTintColor: talimMevzuata ? Palette.altinParlak : Palette.lacivert,
-        tabBarInactiveTintColor: talimMevzuata ? 'rgba(226,236,240,0.75)' : Palette.solukMetin,
-        tabBarStyle: talimMevzuata
+        // Yeni tema (15 Ara): krem çubuk, seçili sekme koyu yeşil kutu (başkanın seçtiği çizimlerdeki gibi).
+        tabBarActiveBackgroundColor: yeniTema ? R.yesilKoyu : undefined,
+        tabBarItemStyle: yeniTema ? { borderRadius: 14, marginHorizontal: dar ? 0 : 3, overflow: 'hidden' } : undefined,
+        tabBarActiveTintColor: yeniTema ? R.beyaz : talimMevzuata ? Palette.altinParlak : Palette.lacivert,
+        tabBarInactiveTintColor: yeniTema ? R.metin : talimMevzuata ? 'rgba(226,236,240,0.75)' : Palette.solukMetin,
+        tabBarStyle: yeniTema
+          ? {
+              backgroundColor: R.kart,
+              borderTopColor: R.kenar,
+              height: o(62) + Math.max(kenar.bottom, 6),
+              paddingBottom: Math.max(kenar.bottom, 6),
+              paddingTop: 4,
+              paddingHorizontal: dar ? 1 : 6,
+            }
+          : talimMevzuata
           ? {
               backgroundColor: '#04283A', // handoff: koyu petrol sekme çubuğu
               borderTopColor: 'rgba(126,205,218,0.2)',
@@ -212,7 +226,9 @@ export default function TabsLayout() {
               backgroundColor: Palette.kartKremi,
               borderTopColor: Palette.kenarlik,
             },
-        tabBarLabelStyle: kompakt
+        tabBarLabelStyle: yeniTema
+          ? { fontFamily: 'Inter_700Bold', fontSize: dar ? 9.5 : o(10.5), lineHeight: o(14) }
+          : kompakt
           ? { fontFamily: FontFamily, fontWeight: '700', fontSize: o(11), marginTop: -3 }
           : { fontFamily: FontFamily, fontWeight: '700', fontSize: o(10) },
         // Tablette yazı simgenin YANINA kaçmasın (iPad'de çubuk dağınık görünüyordu).
@@ -220,11 +236,11 @@ export default function TabsLayout() {
       }}>
       <Tabs.Screen
         name="index"
-        options={{ title: yeniAd ? 'Ana Sayfa' : talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home') }}
+        options={{ title: yeniAd ? 'Ana Sayfa' : talimMevzuata ? 'Karargâh' : 'Karargah', tabBarIcon: icon('home', yeniTema) }}
       />
       <Tabs.Screen
         name="mevzuat"
-        options={{ title: kutular ? 'Konu & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant') }}
+        options={{ title: kutular ? 'Konu & Test' : 'Mevzuat', tabBarIcon: icon('book-open-variant', yeniTema) }}
       />
       {/* ORTA — Oyunlar (altın vurgulu). Er Meydanı bu bölümün ilk oyunu. */}
       <Tabs.Screen
@@ -232,7 +248,7 @@ export default function TabsLayout() {
         options={{
           title: 'Oyunlar',
           // Ref v5 (bayraklı): altın daire yok — diğer sekmelerle aynı sade ikon.
-          tabBarIcon: talimMevzuata ? icon('gamepad-variant') : oyunlarIcon(),
+          tabBarIcon: talimMevzuata || yeniTema ? icon('gamepad-variant', yeniTema) : oyunlarIcon(),
         }}
       />
       {/* Talim (kanun bazlı deneme/alıştırma) — 25 müşterek kanunun küratörlü soruları.
@@ -243,11 +259,11 @@ export default function TabsLayout() {
           talimMevzuata && !yeniTema
             ? { href: null, title: yeniAd ? 'Denemeler' : 'Talim' }
             : yeniTema
-              ? { title: 'Denemeler', tabBarIcon: icon('clipboard-text-outline') }
+              ? { title: 'Denemeler', tabBarIcon: icon('clipboard-text-outline', true) }
             : { title: yeniAd ? 'Denemeler' : 'Talim', tabBarIcon: icon('target') }
         }
       />
-      <Tabs.Screen name="sicil" options={{ title: yeniAd ? 'Profil' : 'Evsaf', tabBarIcon: icon('account') }} />
+      <Tabs.Screen name="sicil" options={{ title: yeniAd ? 'Profil' : 'Evsaf', tabBarIcon: icon('account', yeniTema) }} />
       {/* Ara — bar'dan gizli (href:null); üstteki büyüteç ikonundan açılır. */}
       <Tabs.Screen name="ara" options={{ href: null, title: 'Ara' }} />
     </Tabs>

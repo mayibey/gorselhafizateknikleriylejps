@@ -59,8 +59,8 @@ const sureYaz = (sn: number | null) => {
 export default function SonuclarScreen() {
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
-  const { ac } = useLocalSearchParams<{ ac?: string }>();
-  const [sekme, setSekme] = useState<'sonuclarim' | 'siralama'>('sonuclarim');
+  const { ac, sekme: ilkSekme } = useLocalSearchParams<{ ac?: string; sekme?: string }>();
+  const [sekme, setSekme] = useState<'sonuclarim' | 'siralama'>(ilkSekme === 'siralama' ? 'siralama' : 'sonuclarim');
   const [liste, setListe] = useState<DenemeSonuc[] | null>(null);
   const [acik, setAcik] = useState<string | null>(ac ?? null);
 

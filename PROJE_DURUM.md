@@ -4,6 +4,14 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (13) — Denemeler: B seçildi, uygulandı (başkan: "B daha iyi gibi") + alt çubuk krem
+> - Yeni `yeni-ui/denemeler.tsx`: Karma / Müşterek / Branş sekmesi, numara kareleri (çözülen yeşil + son puan, yarım kalan "Yarım", kilitli premium ayrı sıra), seçilen denemenin kartı (son puan, rekor, Başla / Devam et / Yeniden çöz / Premium ile aç), Sonuçlarım ve Sıralama. Liste, kilit ve adresler tatbikat.tsx'te, eski ekran aynen.
+> - Yeni temada alt sekme çubuğu krem, seçili sekme koyu yeşil kutu; adlar Ana Sayfa, Konu & Test, Oyunlar, Denemeler, Profil. Eski temada değişmedi.
+> - `/sonuclar?sekme=siralama` doğrudan sıralamayı açar.
+> - Tarayıcıda 402, 360, 320, 820 eninde; premium, ücretsiz, jandarma, MEBS bakıldı; yarım deneme, kilitli deneme, sıralama düğmeleri doğru adrese gitti. Telefonda GÖRÜLMEDİ.
+> - Oyunlar OTA kimlikleri: 1.0.47 ddce8f11, 1.0.46 8a5e55f7.
+> - Sıradaki seçim: Profil (5-profil.png), sonra Kanunun içi.
+
 > ### 15 Ara (12) — Oyunlar: B seçildi, uygulandı (başkan: "B daha iyi")
 > - Yeni `yeni-ui/oyunlar.tsx`: Er Meydanı afişi, Günün Maddesi, Hafıza / Hız / Mantık grupları (4'er oyun). Simgeler ve afiş ChatGPT'den (`assets/ui/oyunlar/`). Altında gerçek ilerleme: biten/toplam bölüm ya da rekor.
 > - Ortak oyun sayfasına DOKUNULMADI. Yeni menü yalnız `yeni-acik-tema` bayrağında sayfanın önünde durur; oyun seçilince sayfadaki `oyunAc` çağrılır, sayfa "menüdeyim" deyince geri gelir. Bayraksız kullanıcıda eski ekran aynen.

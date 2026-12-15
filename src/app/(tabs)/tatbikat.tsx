@@ -16,6 +16,9 @@ import { useRutbe } from '@/lib/rutbe-context';
 import { rekorGetir, sonuclariOku, type DenemeSonuc, type DenemeTakim, type SiraSatiri } from '@/lib/deneme-servis';
 import { genelDenemeler, genelSanalLawId, karmaAnahtar, karmaSunucuNo, premiumDenemeler, puanKatsayisi } from '@/lib/sinav';
 import { useUyelik } from '@/lib/uyelik-context';
+import { sinavIlerlemeAnahtarlari } from '@/lib/sinav-ilerleme';
+import { useNewUI } from '@/lib/yeni-ui';
+import { YeniDenemeler, type DenemeKalemi } from '@/components/yeni-ui/denemeler';
 
 /**
  * DENEMELER — üç takım deneme sınavı: Müşterek Konular (3×50) · Branş (5×50, Jandarma) ·
@@ -85,7 +88,11 @@ function TatbikatIcerik() {
   useEffect(() => {
     if (yeniDuzen && karmaAcik && !secildiRef.current) setBlok('karma');
   }, [yeniDuzen, karmaAcik]);
+  const yeniUI = useNewUI();
+  // Yarım kalan denemeler ("<sanal law_id>.0"), yalnız yeni tasarımda gösterilir.
+  const [yarimlar, setYarimlar] = useState<Set<string>>(new Set());
   const yukle = useCallback(() => {
+    void sinavIlerlemeAnahtarlari().then(setYarimlar);
     // Son deneme skorları (law_id → en güncel; getSinavSonuclari id artan → son yazan kalır).
     void getSinavSonuclari()
       .then((sonuclar) => {
@@ -159,6 +166,82 @@ function TatbikatIcerik() {
 
   // Tatbikat sınavları (genel denemeler) HERKESE ücretsiz (başkan kararı) — müşterek + branş.
   const genelKilitli = !genelDenemeErisilebilir();
+
+  // YENİ TASARIM (15 Ara 2026, başkan B'yi seçti): aynı listeler, kilitler ve adresler; yalnız görünüm ayrı.
+  if (yeniUI) {
+    const kalem = (
+      anahtar: string,
+      d: { no: number; baslik: string; soruSayisi: number },
+      sira: number,
+      katsayi: number,
+      lawId: number,
+      kilitli: boolean,
+      git: () => void,
+      premiumMu = false,
+    ): DenemeKalemi => {
+      const son = sonucMap.get(lawId)?.get(0);
+      return {
+        anahtar,
+        no: sira,
+        baslik: d.baslik,
+        soruSayisi: d.soruSayisi,
+        toplamPuan: d.soruSayisi * katsayi,
+        premium: premiumMu,
+        kilitli,
+        puan: son ? son.dogru * katsayi : undefined,
+        puanToplam: son ? son.toplam * katsayi : undefined,
+        yarim: yarimlar.has(`${lawId}.0`),
+        rekor: rekor[anahtar],
+        onGit: () => (kilitli ? router.push('/paywall') : git()),
+      };
+    };
+    const liste: DenemeKalemi[] =
+      blok === 'karma'
+        ? [
+            ...karmaBDenemeler.map((d) =>
+              kalem(`k${d.no}`, d, d.no, puanKatsayisi('karmab'), genelSanalLawId('karmab', d.no, karmaKey), genelKilitli, () =>
+                router.push({ pathname: '/sinav', params: { genel: String(d.no), gblok: 'karmab', kb: karmaKey ?? '' } }),
+              ),
+            ),
+            // Premium numarası bütün branşlarda ortak sayılır (ör. 37); ekranda kendi sırası yazar.
+            ...premiumListe.map((d, i) =>
+              kalem(`p${d.no}`, d, i + 1, puanKatsayisi('premium'), genelSanalLawId('premium', d.no), !premium, () =>
+                router.push({ pathname: '/sinav', params: { genel: String(d.no), gblok: 'premium' } }), true),
+            ),
+          ]
+        : genelDenemeler(blok === 'müşterek' ? undefined : blok, brans).map((d) =>
+            kalem(
+              blok === 'müşterek' ? `m${d.no}` : `b${d.no}`,
+              { ...d, baslik: blok === 'müşterek' ? `Müşterek Deneme ${d.no}` : d.baslik },
+              d.no,
+              puanKatsayisi(blok === 'müşterek' ? undefined : blok),
+              genelSanalLawId(blok === 'müşterek' ? undefined : blok, d.no, brans),
+              genelKilitli,
+              () => genelDenemeGit(d.no, blok),
+            ),
+          );
+    return (
+      <YeniDenemeler
+        bloklar={karmaAcik ? ['karma', 'müşterek', 'brans'] : ['müşterek', 'brans']}
+        blok={blok}
+        onBlok={(b) => {
+          secildiRef.current = true;
+          setBlok(b);
+        }}
+        liste={liste}
+        aciklama={
+          blok === 'karma'
+            ? 'Gerçek sınav gibi: önce müşterek, sonra branş soruları gelir.'
+            : blok === 'brans'
+              ? 'Sorular kendi branşının kanunlarından gelir.'
+              : 'Sorular müşterek kanunların hepsinden karışık gelir.'
+        }
+        bosMetin="Branşının denemeleri hazırlanıyor. Müşterek denemeleri üstteki sekmeden çözebilirsin."
+        onSonuclar={() => router.push('/sonuclar')}
+        onSiralama={() => router.push({ pathname: '/sonuclar', params: { sekme: 'siralama' } })}
+      />
+    );
+  }
 
   return (
     <Screen title="Denemeler" koyu={geceTema} kompaktBaslik={geceTema}>
