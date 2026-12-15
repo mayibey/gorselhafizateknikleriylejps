@@ -15,6 +15,7 @@
  * Derinlik çizimle verilir: arka disk (kalınlık), sabit ışık, iç gölgeli yuvalar.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -47,6 +48,30 @@ const DIS_R = 140;
 const HALKA_R = 84; // yuva merkezlerinin yarıçapı
 const YUVA_R = 35;
 
+/** Çark sesi kapalı mı (kullanıcı seçimi, kalıcı). */
+const SES_ANAHTAR = 'cark_ses_kapali';
+let sesKapaliBellek: boolean | null = null;
+
+function useCarkSesKapali(): [boolean, () => void] {
+  const [kapali, setKapali] = useState(sesKapaliBellek ?? false);
+  useEffect(() => {
+    if (sesKapaliBellek !== null) return;
+    AsyncStorage.getItem(SES_ANAHTAR)
+      .then((v) => {
+        sesKapaliBellek = v === '1';
+        setKapali(sesKapaliBellek);
+      })
+      .catch(() => {});
+  }, []);
+  const degistir = () => {
+    const yeni = !kapali;
+    sesKapaliBellek = yeni;
+    setKapali(yeni);
+    AsyncStorage.setItem(SES_ANAHTAR, yeni ? '1' : '0').catch(() => {});
+  };
+  return [kapali, degistir];
+}
+
 /** "Çıt" sesi: küçük oynatıcı havuzu. */
 function useTikSesi() {
   const havuz = useRef<AudioPlayer[]>([]);
@@ -72,6 +97,7 @@ function useTikSesi() {
     };
   }, []);
   return () => {
+    if (sesKapaliBellek) return;
     const liste = havuz.current;
     if (liste.length === 0) return;
     const p = liste[sira.current++ % liste.length];
@@ -217,7 +243,11 @@ function IsimSutunu({
   onSec,
   onDokunma,
   oturt,
+  sesKapali,
+  onSes,
 }: {
+  sesKapali: boolean;
+  onSes: () => void;
   kanunlar: CarkKanun[];
   aci: SharedValue<number>;
   yuk: number;
@@ -260,6 +290,14 @@ function IsimSutunu({
         <Yazi boyut={15} agirlik="cokKalin" renk="#6E6047" style={st.sutunBaslikYazi}>
           Konular
         </Yazi>
+        <Pressable
+          onPress={onSes}
+          hitSlop={10}
+          accessibilityRole="button"
+          accessibilityLabel={sesKapali ? 'Çark sesini aç' : 'Çark sesini kapat'}
+          style={st.sesDugme}>
+          <MaterialCommunityIcons name={sesKapali ? 'volume-off' : 'volume-high'} size={20} color="#6E6047" />
+        </Pressable>
       </View>
       <GestureDetector gesture={surukle}>
         <View style={[st.sutun, { height: sutunYuk }]}>
@@ -300,6 +338,7 @@ export function KanunCarki({
   const aci = useSharedValue(-secili * ADIM + 22);
   const oncekiAci = useSharedValue(0);
   const tik = useTikSesi();
+  const [sesKapali, sesDegistir] = useCarkSesKapali();
   const [taban, setTaban] = useState(secili);
   const sonSecim = useRef(secili);
   // Dönerken bildirdiğimiz seçimler: ekran bir adım geriden gelirse bunlar 'dış seçim' sayılmaz.
@@ -576,6 +615,8 @@ export function KanunCarki({
           onSec={kanunaCevir}
           onDokunma={dokunma}
           oturt={yuvayaOtur}
+          sesKapali={sesKapali}
+          onSes={sesDegistir}
         />
       </View>
       <View style={st.kontrol}>
@@ -690,7 +731,8 @@ const st = StyleSheet.create({
   },
   fisekNo: { textAlign: 'center' },
   sutunKap: { flex: 1 },
-  sutunBaslik: { justifyContent: 'center', paddingHorizontal: 10 },
+  sutunBaslik: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 10 },
+  sesDugme: { padding: 2 },
   sutunBaslikYazi: { letterSpacing: 0.3 },
   sutun: { overflow: 'hidden' },
   sutunBant: {
