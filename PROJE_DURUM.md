@@ -4,6 +4,16 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (15) — Kanunun içi: A seçildi, uygulandı (başkan: "A daha iyi")
+> - Yeni `yeni-ui/kanun-yolu.tsx`: maddeler kıvrılan yolda, 1. madde en altta; çalışılan yeşil + tik, sıradaki altın, diğerleri krem. Açılınca sıradaki maddede durur. Altta "Madde N ile devam et". Zemin eski krem dağ haritası.
+> - "Maddeye git": bütün maddelerin listesi, numara ya da kelimeyle arama, dokununca kart açılır.
+> - Çizimdeki kilitler KONMADI: uygulamada maddeler sırayla açılmıyor, hepsine basılabiliyor.
+> - Yol satır satır çizilir (Android 100 MB sınırı). Veri, premium kilidi ve indirme penceresi patika.tsx'te; eski ekran aynen.
+> - Adı girilmemiş kartlarda ("Madde 9 (0)") yalnız "Madde 9" yazar; başlıkların girilmesi ayrı iş.
+> - Tarayıcıda 402, 360, 320, 820 eninde; yeni, yarım, bitmiş ve kilitli hâlde bakıldı. İndirme penceresi ve telefon GÖRÜLMEDİ.
+> - Profil OTA kimlikleri: 1.0.47 2769fd56, 1.0.46 e63dc340.
+> - Beş ekranın seçimi bitti. Sırada kart, test, arama ve Er Meydanı için aynı tarzda çizim.
+
 > ### 15 Ara (14) — Profil: B seçildi, uygulandı (başkan: "B")
 > - Yeni `yeni-ui/profil.tsx`: kimlik kartı, yeşil İlerlemem kartı ve yüzde halkası, Zorlandıkların, Son deneme, Ödüllerim, altta Üyeliğim / JSPS sonucum / Ayarlar / Destek / Hata bildir ve yasal bilgilendirme. Tek ekrana sığar. Taç simgesi yok.
 > - Yeni sayfa `/profil-detay?b=ilerleme|hesap|odul`: İlerlemem (Müşterek / Branş / Testlerim + çalışma hızı), Hesabım (kişisel bilgiler, üyelik), Ödüllerim. Kişisel bilgi ve sicil parçaları sicil.tsx'teki aynı bileşenler, yeni temada krem renkli.

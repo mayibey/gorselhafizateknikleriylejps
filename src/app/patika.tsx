@@ -50,6 +50,9 @@ import type { Bolum } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { bolumIlerleme } from '@/lib/patika';
 import { bugunISO } from '@/lib/srs';
+import { useNewUI } from '@/lib/yeni-ui';
+import { DurumKart } from '@/components/yeni-ui/ortak';
+import { YeniKanunYolu } from '@/components/yeni-ui/kanun-yolu';
 import { hesaplaStreak } from '@/lib/stats';
 
 // Patika manzara arka planı. Görsel patika alanını kaplar; düğüm/bot izi/etiketler
@@ -291,7 +294,9 @@ export default function PatikaScreen() {
   const { height: pencereY } = useWindowDimensions();
   const router = useRouter();
   // GECE KARARI M5 (bayraklı): düğüm kapsam seçimi yalnız başkan+Ahmet'te.
-  const kapsamSecimi = useKisiselOzellik('talim-mevzuata');
+  // YENİ AÇIK TEMA (15 Ara 2026, başkan A'yı seçti): kıvrılan yol; düğüm = madde.
+  const yeniUI = useNewUI();
+  const kapsamSecimi = useKisiselOzellik('talim-mevzuata') || yeniUI;
   // OYUNVARİ PATİKA (bayraklı, 18 Ağu — başkan): jandarma aracı YOK, arka plan uygulamanın
   // turkuaz dağı, maddeler AŞAĞIDAN YUKARIYA (oyun haritaları gibi). Bayrak kapalıysa eski hâl.
   const oyunVari = useKisiselOzellik('patika-oyunvari');
@@ -588,6 +593,103 @@ export default function PatikaScreen() {
     </View>
   );
 
+  // İçerik indir + aç modalı — inmemiş kanunun düğümüne basınca; biter bitmez kart açılır.
+  const indirmePenceresi = (
+    <Modal
+      visible={indirModal !== null}
+      transparent
+      animationType="fade"
+      onRequestClose={indirModalKapat}>
+      <View style={st.modalKatman}>
+        <View style={st.modalKart}>
+          {indirDurum === 'hata' ? (
+            <>
+              <MaterialCommunityIcons name="wifi-off" size={40} color={Palette.kirmizi} />
+              <AppText variant="govde" bold color="lacivert" style={st.modalOrtali}>
+                İndirilemedi
+              </AppText>
+              <AppText variant="kucuk" color="solukMetin" style={st.modalOrtali}>
+                Bağlantını kontrol et, tekrar dene.
+              </AppText>
+              <View style={st.modalBtnlar}>
+                <Pressable
+                  style={({ pressed }) => [st.modalBtnIkincil, pressed && st.pressed]}
+                  onPress={indirModalKapat}>
+                  <AppText variant="kucuk" bold color="lacivert">
+                    Kapat
+                  </AppText>
+                </Pressable>
+                <Pressable
+                  style={({ pressed }) => [st.modalBtn, yeniUI && st.modalBtnYeni, pressed && st.pressed]}
+                  onPress={() => indirModal && akisAc(indirModal)}>
+                  <AppText variant="kucuk" bold color="beyaz">
+                    Tekrar dene
+                  </AppText>
+                </Pressable>
+              </View>
+            </>
+          ) : (
+            <>
+              <ActivityIndicator size="large" color={yeniUI ? '#173F2A' : Palette.lacivert} />
+              <AppText variant="govde" bold color="lacivert" style={st.modalOrtali}>
+                İndiriliyor… %{indirYuzde}
+              </AppText>
+              <AppText variant="kucuk" color="solukMetin" style={st.modalOrtali}>
+                Kanun içeriği indiriliyor. Bitince kart otomatik açılacak.
+              </AppText>
+              <View style={st.modalBar}>
+                <View style={[st.modalBarDolu, { width: `${indirYuzde}%` }]} />
+              </View>
+              <Pressable
+                style={({ pressed }) => [st.modalBtnIkincil, pressed && st.pressed]}
+                onPress={indirModalKapat}>
+                <AppText variant="kucuk" bold color="lacivert">
+                  Arka planda indir
+                </AppText>
+              </Pressable>
+            </>
+          )}
+        </View>
+      </View>
+    </Modal>
+  );
+
+  if (yeniUI) {
+    const hazir = !kilitli && !hata && dugumler !== null && dugumler.length > 0;
+    return (
+      <>
+        <YeniKanunYolu
+          key={String(lawId)}
+          kanunAd={kanunAd}
+          maddeler={
+            hazir
+              ? dugumler.map((d) => ({
+                  id: d.bolum.id,
+                  etiket: d.bolum.ad,
+                  no: dugumNumara(d.bolum.ad),
+                  // "Madde 9 (0)" gibi adı girilmemiş başlıklar gösterilmez.
+                  baslik: /^madde\s+\d+\s*(\(\d*\))?$/i.test(maddeBasliklari[d.bolum.id] ?? '') ? null : (maddeBasliklari[d.bolum.id] ?? null),
+                  calisilan: d.calisilan,
+                  toplam: d.toplam,
+                }))
+              : null
+          }
+          aktifIndex={aktifIndex}
+          onGeri={() => (router.canGoBack() ? router.back() : router.replace('/mevzuat'))}
+          onMadde={(id) => akisAc({ lawId: String(lawId), maddeKart: String(id) })}>
+          {kilitli ? (
+            <KilitKarti kanunAd={kanunAd} />
+          ) : dugumler?.length === 0 ? (
+            <DurumKutu ikon="text-box-outline" baslik="Kart yok" aciklama="Bu kanunun kartları henüz eklenmedi." buton={{ etiket: 'Geri dön', onPress: () => router.back() }} />
+          ) : (
+            <DurumKart hata={hata} onTekrar={yukle} />
+          )}
+        </YeniKanunYolu>
+        {indirmePenceresi}
+      </>
+    );
+  }
+
   return (
     <Screen
       title="Patika"
@@ -682,64 +784,7 @@ export default function PatikaScreen() {
         </View>
       )}
 
-      {/* İçerik indir + aç modalı — inmemiş kanunun düğümüne basınca; biter bitmez kart açılır. */}
-      <Modal
-        visible={indirModal !== null}
-        transparent
-        animationType="fade"
-        onRequestClose={indirModalKapat}>
-        <View style={st.modalKatman}>
-          <View style={st.modalKart}>
-            {indirDurum === 'hata' ? (
-              <>
-                <MaterialCommunityIcons name="wifi-off" size={40} color={Palette.kirmizi} />
-                <AppText variant="govde" bold color="lacivert" style={st.modalOrtali}>
-                  İndirilemedi
-                </AppText>
-                <AppText variant="kucuk" color="solukMetin" style={st.modalOrtali}>
-                  Bağlantını kontrol et, tekrar dene.
-                </AppText>
-                <View style={st.modalBtnlar}>
-                  <Pressable
-                    style={({ pressed }) => [st.modalBtnIkincil, pressed && st.pressed]}
-                    onPress={indirModalKapat}>
-                    <AppText variant="kucuk" bold color="lacivert">
-                      Kapat
-                    </AppText>
-                  </Pressable>
-                  <Pressable
-                    style={({ pressed }) => [st.modalBtn, pressed && st.pressed]}
-                    onPress={() => indirModal && akisAc(indirModal)}>
-                    <AppText variant="kucuk" bold color="beyaz">
-                      Tekrar dene
-                    </AppText>
-                  </Pressable>
-                </View>
-              </>
-            ) : (
-              <>
-                <ActivityIndicator size="large" color={Palette.lacivert} />
-                <AppText variant="govde" bold color="lacivert" style={st.modalOrtali}>
-                  İndiriliyor… %{indirYuzde}
-                </AppText>
-                <AppText variant="kucuk" color="solukMetin" style={st.modalOrtali}>
-                  Kanun içeriği indiriliyor. Bitince kart otomatik açılacak.
-                </AppText>
-                <View style={st.modalBar}>
-                  <View style={[st.modalBarDolu, { width: `${indirYuzde}%` }]} />
-                </View>
-                <Pressable
-                  style={({ pressed }) => [st.modalBtnIkincil, pressed && st.pressed]}
-                  onPress={indirModalKapat}>
-                  <AppText variant="kucuk" bold color="lacivert">
-                    Arka planda indir
-                  </AppText>
-                </Pressable>
-              </>
-            )}
-          </View>
-        </View>
-      </Modal>
+      {indirmePenceresi}
     </Screen>
   );
 }
@@ -2081,6 +2126,7 @@ const st = StyleSheet.create({
     paddingHorizontal: Spacing.four,
     paddingVertical: Spacing.two,
   },
+  modalBtnYeni: { backgroundColor: '#173F2A' },
   modalBtnIkincil: {
     borderColor: Palette.kenarlik,
     borderWidth: 1,
