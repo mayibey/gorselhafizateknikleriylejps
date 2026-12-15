@@ -38,6 +38,8 @@ import {
   zayifMaddeEkle,
 } from '@/lib/er-meydani';
 import { gonderGeriBildirim } from '@/lib/geri-bildirim';
+import { useNewUI } from '@/lib/yeni-ui';
+import { YeniMacDereceli, YeniMacHata, YeniMacIncele, YeniMacOda, YeniMacOyun, YeniMacSonuc } from '@/components/yeni-ui/mac';
 
 type Faz = 'oyun' | 'geribildirim' | 'bitti' | 'inceleme';
 
@@ -47,8 +49,20 @@ function maddeAyikla(kaynak: string): string {
   return m ? m[1] : '';
 }
 
+/** Yeni tema sonuç ekranındaki paylaşım (eski ekrandaki paylaş ile aynı metin). */
+async function macPaylas(benSkor: number, kazandim: boolean) {
+  try {
+    await Share.share({
+      message: `Er Meydanı'nda ${benSkor} puan yaptım! ${kazandim ? 'Rakibimi yendim 💪' : 'Sen de dene 👉'} Mevzu — JSPS Hazırlık uygulamasında beni geçebilir misin?`,
+    });
+  } catch {
+    /* kullanıcı iptal etti */
+  }
+}
+
 /** ER MEYDANI — MAÇ. 10 soru, süreli, gölge rakibe karşı hız yarışı. Sonuç aynı ekranda. */
 export default function ErMeydaniMacScreen() {
+  const yeniUI = useNewUI();
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
   // ekran BİREBİR eskisi gibi kalır — orijinal renklere dokunulmadı.
   const gece = useKisiselOzellik('gece-er-meydani');
@@ -353,6 +367,116 @@ export default function ErMeydaniMacScreen() {
       router.replace('/er-meydani');
     }
   }, [router]);
+
+  // YENİ AÇIK TEMA: bütün hook'lardan sonra; oyun kuralı yukarıda aynen çalışır, burada yalnız görünüm.
+  if (yeniUI) {
+    if (sorular.length === 0) return <YeniMacHata onGeri={() => router.back()} />;
+    const rakipSonuc = ligMod ? { ad: ligRakip.rumuz, skor: ligRakip.skor } : { ad: golge.rumuz, skor: golge.toplam };
+    const durumOf = (b: number, r: number) => (b === r ? 'berabere' : b > r ? 'kazandi' : 'kaybetti') as 'kazandi' | 'berabere' | 'kaybetti';
+    if (faz === 'inceleme') {
+      return <InceleGorunum sorular={sorular} adimlar={benAdimlar} onGeri={() => setFaz('bitti')} />;
+    }
+    if (faz === 'bitti' && odaMod) {
+      return (
+        <YeniMacOda
+          oyuncular={odaSonuc}
+          benSkor={benSkor}
+          sorular={sorular}
+          adimlar={benAdimlar}
+          onIncele={() => setFaz('inceleme')}
+          onCik={() => router.replace('/er-meydani')}
+        />
+      );
+    }
+    if (faz === 'bitti' && dereceliMod) {
+      const bitti = dereceliSonuc?.durum === 'bitti';
+      const dd = dereceliSonuc?.delta ?? 0;
+      const rs = dereceliSonuc?.rakip_skor ?? 0;
+      return (
+        <YeniMacDereceli
+          bitti={bitti}
+          durum={dd === 0 ? 'berabere' : dd > 0 ? 'kazandi' : 'kaybetti'}
+          ben={{ ad: 'Sen', skor: benSkor }}
+          rakip={{ ad: dereceliSonuc?.rakip_rumuz ?? 'Rakip', skor: rs }}
+          delta={dd}
+          rating={dereceliSonuc?.yeni_rating}
+          kademe={dereceliSonuc?.kademe}
+          sorular={sorular}
+          adimlar={benAdimlar}
+          onIncele={() => setFaz('inceleme')}
+          onYeni={() => router.replace('/dereceli-kuyruk')}
+          onLig={() => router.replace('/er-meydani-lig')}
+          onCik={() => router.replace('/er-meydani')}
+        />
+      );
+    }
+    if (faz === 'bitti') {
+      return (
+        <YeniMacSonuc
+          durum={durumOf(benSkor, rakipSonuc.skor)}
+          ben={{ ad: 'Sen', skor: benSkor }}
+          rakip={rakipSonuc}
+          sorular={sorular}
+          adimlar={benAdimlar}
+          mesgul={kaydediliyor}
+          mesgulYazi={ligMod ? 'Derece hesaplanıyor…' : 'Puan kaydediliyor…'}
+          elo={ligMod && ligSonucState ? { delta: ligSonucState.delta, rating: ligSonucState.rating, kademe: ligSonucState.kademe } : null}
+          puanYazi={
+            !ligMod && sunucu
+              ? sunucu.verilen > 0
+                ? `Bu haftaki puanına +${sunucu.verilen} eklendi (toplam ${sunucu.haftalik_toplam}).`
+                : 'Bugünkü sınıra ulaştın; bu maç sıralamaya sayılmadı ama pratik oldu.'
+              : null
+          }
+          anaMetin={ligMod ? 'Yeni Dereceli Maç' : 'Yeni Rakip'}
+          siralamaMetin={ligMod ? 'Lig Tablosu' : 'Sıralamayı Gör'}
+          paylasGoster={!ligMod}
+          onAna={() =>
+            ligMod
+              ? void yeniLigMac()
+              : router.replace({
+                  pathname: '/er-meydani-mac',
+                  params: {
+                    seed: String(seedUret()),
+                    mod: 'hizli',
+                    ...(tekrarAyarli ? { sure: '45', ...(params.kanun ? { kanun: params.kanun } : {}) } : {}),
+                  },
+                })
+          }
+          onIncele={() => setFaz('inceleme')}
+          onPaylas={() => void macPaylas(benSkor, benSkor > rakipSonuc.skor)}
+          onSiralama={() => router.replace(ligMod ? '/er-meydani-lig' : '/er-meydani-siralama')}
+          onCik={() => router.replace('/er-meydani')}
+        />
+      );
+    }
+    const yeniSoru = sorular[index];
+    const yeniSaniye = Math.ceil(kalanMs / 1000);
+    const odaRakipYazi = odaRakipler.length ? odaRakipler.join(', ') : 'bekleniyor';
+    return (
+      <YeniMacOyun
+        ben={{ ad: 'Sen', deger: `${benSkor} puan` }}
+        rakip={
+          ligMod
+            ? { ad: ligRakip.rumuz, deger: `hedef ${ligRakip.skor}` }
+            : odaMod
+              ? { ad: odaRakipler.length > 1 ? 'Rakipler' : 'Rakip', deger: odaRakipYazi }
+              : dereceliMod
+                ? { ad: 'Rakip', deger: params.rakip_rumuz || 'Rakip' }
+                : { ad: golge.rumuz, deger: `${golgeSkorSuana} puan` }
+        }
+        index={index}
+        adet={adet}
+        saniye={yeniSaniye}
+        sureOran={Math.max(0, kalanMs / sureMs)}
+        soru={yeniSoru}
+        secili={secili}
+        cevapGoster={faz === 'geribildirim'}
+        onSec={(i) => soruyuBitir(i)}
+        onGeri={() => router.back()}
+      />
+    );
+  }
 
   if (sorular.length === 0) {
     return (
@@ -805,6 +929,7 @@ function InceleGorunum({
   onGeri: () => void;
 }) {
   const gece = useKisiselOzellik('gece-er-meydani');
+  const yeniUI = useNewUI();
   const styles = useMemo(() => stilOlustur(gece), [gece]);
   const [hataSoru, setHataSoru] = useState<DuelloSoru | null>(null);
   const [hataMetin, setHataMetin] = useState('');
@@ -833,6 +958,27 @@ function InceleGorunum({
     setHataSoru(null);
     setHataMetin('');
     setDurum('yaz');
+  }
+
+  if (yeniUI) {
+    return (
+      <YeniMacIncele
+        sorular={sorular}
+        adimlar={adimlar}
+        hataSoru={hataSoru}
+        hataMetin={hataMetin}
+        durum={durum}
+        onHataAc={(q) => {
+          setHataSoru(q);
+          setHataMetin('');
+          setDurum('yaz');
+        }}
+        onHataMetin={setHataMetin}
+        onBildir={() => void bildir()}
+        onKapat={kapatModal}
+        onGeri={onGeri}
+      />
+    );
   }
 
   return (
