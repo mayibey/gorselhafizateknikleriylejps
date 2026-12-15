@@ -3,6 +3,7 @@ import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
+import { YeniDestek } from '@/components/yeni-ui/destek';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing, type PaletteColor } from '@/constants/theme';
@@ -17,6 +18,7 @@ import {
 } from '@/lib/destek';
 import { destekGoruldu } from '@/lib/destek-okundu';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 type Goruntu = 'liste' | 'thread' | 'yeni';
 
@@ -35,6 +37,7 @@ const DURUM_ETIKET: Record<DestekDurum, string> = {
 /** Destek / Taleplerim — tek ekranda üç görünüm: talep listesi · thread · yeni talep formu. */
 export default function DestekScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('talim-mevzuata');
   const [goruntu, setGoruntu] = useState<Goruntu>('liste');
   const [talepler, setTalepler] = useState<DestekTalebi[] | null>(null);
@@ -75,6 +78,30 @@ export default function DestekScreen() {
       : goruntu === 'yeni'
         ? 'Yeni Talep'
         : 'Destek / Taleplerim';
+
+  if (yeniUI) {
+    return (
+      <YeniDestek
+        goruntu={goruntu}
+        talepler={talepler}
+        seciliTalep={seciliTalep}
+        mesajlar={mesajlar}
+        onGeri={geriBas}
+        onYeni={() => setGoruntu('yeni')}
+        onSec={(t) => void talepAc(t)}
+        onCevap={async (metin) => {
+          if (!seciliTalep) return;
+          await talebeMesajEkle(seciliTalep.id, metin);
+          void talepAc(seciliTalep);
+        }}
+        onTalep={async (konu, mesaj) => {
+          await yeniTalep(konu, mesaj);
+          await listeYukle();
+          setGoruntu('liste');
+        }}
+      />
+    );
+  }
 
   return (
     <Screen title={baslik} onGeri={geriBas} koyu={gece} kompaktBaslik={gece}>

@@ -3,12 +3,14 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
+import { YeniGeriBildirim } from '@/components/yeni-ui/kucuk-formlar';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { useCihazKimlik } from '@/hooks/use-cihaz-kimlik';
 import { type GeriBildirimTip, gonderGeriBildirim } from '@/lib/geri-bildirim';
 import { bugunISO } from '@/lib/srs';
+import { useNewUI } from '@/lib/yeni-ui';
 
 const TIPLER: { key: GeriBildirimTip; ad: string }[] = [
   { key: 'hata', ad: 'Hata' },
@@ -18,6 +20,7 @@ const TIPLER: { key: GeriBildirimTip; ad: string }[] = [
 
 export default function GeriBildirimScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const params = useLocalSearchParams<{
     card_id?: string;
     madde_no?: string;
@@ -60,6 +63,23 @@ export default function GeriBildirimScreen() {
     } finally {
       setGonderiliyor(false);
     }
+  }
+
+  if (yeniUI) {
+    return (
+      <YeniGeriBildirim
+        kartBilgi={params.madde_no ? `${params.madde_no}${params.baslik ? ` - ${params.baslik}` : ''}` : undefined}
+        tur={tip}
+        onTur={setTip}
+        mesaj={mesaj}
+        onMesaj={setMesaj}
+        gonderiliyor={gonderiliyor}
+        hata={hata}
+        basarili={basarili}
+        onGonder={() => void gonder()}
+        onGeri={() => router.back()}
+      />
+    );
   }
 
   if (basarili) {

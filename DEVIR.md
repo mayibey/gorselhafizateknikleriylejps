@@ -25,7 +25,7 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - [x] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [x] 05 Sıralama, lig, geçmiş
 - [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu
-- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [ ] 11 Destek  - [ ] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
+- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [x] 11 Destek  - [x] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
 - [x] 15 Ödeme: A
 - [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
 - [ ] 19 Altın Özet + kitap okuyucu  - [x] 20 Eksik Taraması (çerçeve + iç sayfa renk katmanı `masa-tema.ts`)

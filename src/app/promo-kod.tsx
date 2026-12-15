@@ -3,6 +3,7 @@ import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { ActivityIndicator, Platform, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
+import { YeniPromoKod } from '@/components/yeni-ui/kucuk-formlar';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
@@ -11,10 +12,12 @@ import { indirimKoduKullan } from '@/lib/indirim';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { promoKodKullan } from '@/lib/promo';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Promosyon kodu ekranı — kod gir → premium aç. Sunucu doğrular, başarılıysa üyelik yenilenir. */
 export default function PromoKodScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('talim-mevzuata');
   const { kullanici } = useAuth();
   const { yenile } = useUyelik();
@@ -53,6 +56,27 @@ export default function PromoKodScreen() {
     }
     setHata(bedava.mesaj); // ikisi de olmadı → geçersiz kod mesajı
     setGonderiliyor(false);
+  }
+
+  if (yeniUI) {
+    return (
+      <YeniPromoKod
+        girisli={!!kullanici}
+        kod={kod}
+        onKod={(t) => {
+          setKod(t.toUpperCase());
+          if (hata) setHata(null);
+        }}
+        hata={hata}
+        gonderiliyor={gonderiliyor}
+        basari={basari}
+        onKullan={() => void kullan()}
+        onGiris={() => router.push('/giris')}
+        onTamam={() => router.back()}
+        onPaywall={() => router.replace('/paywall')}
+        onGeri={() => router.back()}
+      />
+    );
   }
 
   // Giriş yoksa: kod kullanmak için hesap gerekir.

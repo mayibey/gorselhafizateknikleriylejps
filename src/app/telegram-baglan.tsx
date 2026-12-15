@@ -2,16 +2,19 @@ import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Linking, Pressable, StyleSheet, View } from 'react-native';
 
+import { YeniTelegramBaglan } from '@/components/yeni-ui/kucuk-formlar';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { useAuth } from '@/lib/auth-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { TELEGRAM_BOT, telegramKodUret } from '@/lib/telegram-kod';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Telegram'a Bağlan — kendi hesabın için 6 haneli kod üretir; kullanıcı bunu bota verip premium/rütbe erişimini bağlar. */
 export default function TelegramBaglanScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('talim-mevzuata');
   const { kullanici, hazir } = useAuth();
   const [kod, setKod] = useState<string | null>(null);
@@ -35,6 +38,22 @@ export default function TelegramBaglanScreen() {
     const url = kod ? `https://t.me/${TELEGRAM_BOT}?start=${kod}` : `https://t.me/${TELEGRAM_BOT}`;
     void Linking.openURL(url);
   };
+
+  if (yeniUI) {
+    return (
+      <YeniTelegramBaglan
+        hazir={hazir}
+        girisli={!!kullanici}
+        kod={kod}
+        yukleniyor={yukleniyor}
+        hata={hata}
+        onUret={() => void uret()}
+        onAc={telegramAc}
+        onGiris={() => router.push('/giris')}
+        onGeri={() => router.back()}
+      />
+    );
+  }
 
   return (
     <Screen title="Telegram'a Bağlan" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
