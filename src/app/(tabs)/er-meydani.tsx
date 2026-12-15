@@ -17,6 +17,8 @@ import { useRutbe } from '@/lib/rutbe-context';
 import { oyunKapsami } from '@/lib/oyun-kapsam';
 import { useNewUI } from '@/lib/yeni-ui';
 import { YeniOyunlar } from '@/components/yeni-ui/oyunlar';
+import { WebCerceve, WebDurum } from '@/components/yeni-ui/web-cerceve';
+import { OYUN_TEMA_JS } from '@/components/yeni-ui/oyun-tema';
 
 /**
  * OYUN MERKEZİ — sekmenin kendisi.
@@ -90,6 +92,7 @@ export default function OyunMerkeziScreen() {
   useEffect(() => {
     if (!hazir || !yeniUI) return;
     web.current?.injectJavaScript(BOLUM_SAY);
+    web.current?.injectJavaScript(OYUN_TEMA_JS);
     if (acilacak.current) {
       sayfadaAc(acilacak.current);
       acilacak.current = null;
@@ -244,6 +247,12 @@ export default function OyunMerkeziScreen() {
     // yazıyordu. Ortak `Screen` sarmalayıcısı da kullanılmıyor: onun gövdesinde kenar boşluğu
     // ve genişlik sınırı var, oyun onların içinde panel gibi duruyordu (başkan gösterdi).
     if (!kayit || !oyunHtml || uyelikYukleniyor || (kapsamAcik && bransYukleniyor)) {
+      if (yeniUI)
+        return (
+          <WebCerceve>
+            <WebDurum baslik="Oyunlar hazırlanıyor" />
+          </WebCerceve>
+        );
       if (geceYukleme) {
         return (
           <SafeAreaView style={styles.safeKoyu} edges={['top', 'left', 'right']}>
@@ -274,7 +283,7 @@ export default function OyunMerkeziScreen() {
             injectedJavaScriptBeforeContentLoaded={`window.__MEVZU_KAYIT = ${JSON.stringify({
               ...kayit,
               mevzu_premium: premium ? '1' : '0',
-            })};${kapsam ? ` window.__MEVZU_KAPSAM = ${JSON.stringify(kapsam)};` : ''} true;`}
+            })};${kapsam ? ` window.__MEVZU_KAPSAM = ${JSON.stringify(kapsam)};` : ''}${yeniUI ? ` ${OYUN_TEMA_JS}` : ''} true;`}
             onMessage={mesaj}
             // BOŞ EKRAN FIX (18 Ağu — başkan: "Patika'dayken arka plana aldım, dönünce
             // Oyunlar boş kaldı"). iOS uygulamayı arka planda tutarken bellek baskısıyla
@@ -303,10 +312,12 @@ export default function OyunMerkeziScreen() {
             setSupportMultipleWindows={false}
             // Oyunda kaydırma sayfanın kendi gövdesinde; dışarıda ikinci bir kaydırma olmasın.
             scrollEnabled={false}
-            style={styles.web}
+            style={yeniUI ? styles.webYeni : styles.web}
           />
           {!hazir ? (
-            geceYukleme ? (
+            yeniUI ? (
+              <WebDurum baslik="Oyunlar hazırlanıyor" />
+            ) : geceYukleme ? (
               <ImageBackground source={OYUN_YUKLEME_ARKA} style={styles.yuklemeGece} resizeMode="cover">
                 <ActivityIndicator color={Palette.kirmiziParlak} />
                 <AppText variant="baslik" color="kirmiziParlak" bold>Oyunlar hazırlanıyor…</AppText>
@@ -362,6 +373,7 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: Palette.kremZemin },
   kap: { flex: 1 },
   web: { flex: 1, backgroundColor: Palette.kremZemin },
+  webYeni: { flex: 1, backgroundColor: '#F8F2E4' },
   ortala: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   yukleniyor: {
     ...StyleSheet.absoluteFillObject,

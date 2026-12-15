@@ -32,7 +32,7 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
 - [ ] 19 Altın Özet + kitap okuyucu  - [x] 20 Eksik Taraması (çerçeve + iç sayfa renk katmanı `masa-tema.ts`)
 - [ ] 21 Açılır pencereler: indirme kapısı, hata bildir, sınav sonucu, duyuru/indirim, zorunlu güncelleme, OTA perdesi, açıklama ipuçları, takdir belgesi
-- [ ] 22 Oyunların içi (oyun-merkezi.html, 14 oyun) + er meydanı daveti
+- [x] 22 Oyunların içi (oyun-merkezi.html, 14 oyun) + er meydanı daveti
 - [ ] 23 Son tarama: bayrak açıkken eski görünümde kalan ekran var mı (admin hariç)
 - [ ] 24 OTA, rapor
 
