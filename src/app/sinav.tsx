@@ -56,6 +56,7 @@ import { kisaAd } from '@/lib/kanun-adi';
 import { KartUst } from '@/components/yeni-ui/kart';
 import { R } from '@/components/yeni-ui/ortak';
 import { YeniSoru } from '@/components/yeni-ui/test';
+import { YeniTestSonuc } from '@/components/yeni-ui/test-sonuc';
 import { StatusBar } from 'expo-status-bar';
 
 /** Doğru/yanlış geri bildirim renkleri (tema: yeşil onay, kırmızı uyarı). */
@@ -924,6 +925,47 @@ function Sonuc({
   const yanlislar = sorular
     .map((s, i) => ({ soru: s, secilen: cevaplar[i]?.secilenIndex ?? -1, no: i + 1 }))
     .filter((x) => x.secilen !== x.soru.dogru);
+
+  if (yeniUI) {
+    return (
+      <YeniTestSonuc
+        dogru={dogru}
+        toplam={toplam}
+        yuzde={yuzde}
+        puan={puan}
+        toplamPuan={toplamPuan}
+        bos={yanlislar.filter((y) => y.secilen < 0).length}
+        yanlislar={yanlislar.map((y) => {
+          const h = kartHedefi(y.soru);
+          return {
+            no: y.no,
+            kaynak: y.soru.kaynak,
+            soru: y.soru.soru,
+            benim: y.secilen,
+            dogru: y.soru.dogru,
+            siklar: y.soru.siklar,
+            aciklama: y.soru.aciklama,
+            eylem: h ? (h.kartId ? 'İlgili kartı çalış' : h.kitap ? 'İlgili kitabı aç' : 'Bu kanunu çalış') : null,
+            onEylem: () => onKartGit(y.soru),
+          };
+        })}
+        tamNot={
+          yuzde === 100
+            ? tamBelge || genelModu
+              ? 'Bütün soruları doğru çözdün.'
+              : 'Bütün soruları doğru çözdün. Kanunun bütün testlerini böyle çözünce Takdir Belgesi kazanırsın.'
+            : null
+        }
+        belge={yuzde === 100 && tamBelge ? <TakdirBelgeAlani kanunAd={lawAd ?? 'Bu kanun'} tarih={bugunISO()} /> : null}
+        sonraki={sonraki?.etiket ?? null}
+        onSonraki={onSonraki}
+        onZayif={onZayif}
+        onSonuclar={onSonuclar}
+        onTekrar={onTekrar}
+        onBitir={onBitir}
+      />
+    );
+  }
 
   // %100 — tam isabet.
   if (yuzde === 100) {
