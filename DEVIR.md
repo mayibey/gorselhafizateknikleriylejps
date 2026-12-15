@@ -11,7 +11,7 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - SABAH RAPORU: tek sayfa (artifact + kısa mesaj): ekran, A/B görseli, seçilen, neden, sonuç görüntüsü, görülmeyenler.
 
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
-- [ ] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
+- [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [ ] 01 Arama (ara.tsx)
 - [ ] 02 Er Meydanı ana + lobi  - [ ] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
 - [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı

@@ -86,8 +86,10 @@ function hizMetni(o: IlerlemeOzet): string {
   if (kalan <= 0) return 'Bütün kartları çalıştın. Unutmamak için tekrar et.';
   const sinavGun = Math.ceil((SINAV_TARIHI.getTime() - Date.now()) / 86400000);
   const sinav = sinavGun > 0 ? ` Sınava ${sinavGun} gün var, yetiştirmek için günde ${Math.ceil(kalan / sinavGun)} kart çalışmalısın.` : '';
-  if (o.yeniKart14 === 0) return `${kalan} kart kaldı. Günde 5 yeni kart çalışırsan ${Math.ceil(kalan / 5)} günde biter.${sinav}`;
-  return `Son 14 günde ${o.yeniKart14} yeni kart çalıştın. Bu hızla kalan ${kalan} kart yaklaşık ${Math.ceil((kalan * 14) / o.yeniKart14)} günde biter.${sinav}`;
+  // Kalan kart sayısı ve aylar süren tahmin yazılmaz (başkan, 15 Ara: "göz korkutur").
+  if (o.yeniKart14 === 0) return `${o.calisilan > 0 ? 'Son 14 günde yeni kart çalışmadın. ' : ''}Bugün 5 yeni kartla başla.${sinav}`;
+  const gun = Math.ceil((kalan * 14) / o.yeniKart14);
+  return `Son 14 günde ${o.yeniKart14} yeni kart çalıştın.${gun <= 90 ? ` Bu hızla yaklaşık ${gun} günde bütün konuları bitirirsin.` : ''}${sinav}`;
 }
 
 function Ilerleme() {
@@ -119,7 +121,7 @@ function Ilerleme() {
         </Yazi>
         <View style={s.esnek}>
           <Yazi boyut={14.5} agirlik="kalin">
-            {ozet.calisilan}/{ozet.toplam} kart, {baslanan}/{ozet.liste.length} konu başladı
+            {ozet.calisilan} kart çalıştın, {baslanan}/{ozet.liste.length} konu başladı
           </Yazi>
           <Yazi boyut={13} renk={R.soluk}>
             {hizMetni(ozet)}

@@ -219,7 +219,7 @@ export function YeniProfil() {
               İlerlemem
             </Yazi>
             <Yazi boyut={13.5} renk={R.beyaz}>
-              {!ilerleme ? 'Hesaplanıyor' : ilerleme.calisilan > 0 ? `${ilerleme.toplam} kartın ${ilerleme.calisilan} tanesini çalıştın` : `${ilerleme.toplam} kart seni bekliyor`}
+              {!ilerleme ? 'Hesaplanıyor' : ilerleme.calisilan > 0 ? `${ilerleme.calisilan} kart çalıştın` : 'İlk kartınla başla'}
             </Yazi>
             <Yazi boyut={13.5} renk={R.altinZemin} agirlik="yari">
               {streak ? `${streak} gündür aralıksız çalışıyorsun` : 'Bugün çalışarak seriye başla'}

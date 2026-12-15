@@ -16,7 +16,8 @@
 > - Tarayıcıda 428/402/360/320/820 eninde yeni ve çalışmış kullanıcı görünümü (örnek veriyle) denendi. Telefon GÖRÜLMEDİ.
 
 > - Ana sayfa üstü OTA kimlikleri: 1.0.47 06a32515, 1.0.46 88845e58.
-> - Gemiye SAHİL GÜVENLİK yazıldı (başkan istedi); kapak-gok.jpg 1600x1200 oldu, ayrı OTA ile gidiyor.
+> - Gemiye SAHİL GÜVENLİK yazıldı (başkan istedi); OTA 1.0.47 e076d67f, 1.0.46 3521b939.
+> - Toplam kart sayısı kaldırıldı (başkan: "toplam kart sayısını yazmayalım"): Profil, İlerleme ayrıntısı, Konu & Test özeti.
 
 > ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
 > - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.

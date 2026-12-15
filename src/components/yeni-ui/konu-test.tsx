@@ -68,7 +68,7 @@ export function BlokSecimi({ blok, onSec }: { blok: 'müşterek' | 'brans'; onSe
   );
 }
 
-/** Üst özet: seçili bölümün toplam ilerlemesi + kaldığın yer. */
+/** Üst özet: seçili bölümün ilerlemesi + kaldığın yer. Toplam kart/test YAZILMAZ (başkan, 15 Ara: "göz korkutur"). */
 export function OzetKart({
   baslik,
   kanun,
@@ -95,9 +95,9 @@ export function OzetKart({
       </View>
       <Cubuk yuzde={y} kalin />
       <View style={s.ucluk}>
-        <Olcu deger={`${kart.biten}/${kart.toplam}`} ad="kart" />
+        <Olcu deger={String(kart.biten)} ad="kart çalıştın" />
         <View style={s.dikey} />
-        <Olcu deger={`${test.biten}/${test.toplam}`} ad="test" />
+        <Olcu deger={String(test.biten)} ad="test çözdün" />
         <View style={s.dikey} />
         <Olcu deger={`${kanun.biten}/${kanun.toplam}`} ad="konu bitti" />
       </View>
