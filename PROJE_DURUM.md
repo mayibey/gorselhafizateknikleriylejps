@@ -4,6 +4,13 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (3) — Yeni Ana Sayfa tasarımı (başkanın masaüstü görselleri)
+> - Kod dc35ae5: `src/components/yeni-ui/ana-sayfa.tsx` baştan yazıldı. Marka satırı + rütbe/ad + harf rozeti, kapak görseli, Kaldığın Yer kartı (sıradaki madde, X/Y kart, %, son çalışma), yeni kullanıcıda "JSPS yolculuğun başlasın", Etüt + Altın Özet, Bugünün Hedefi / Mevzu'yu Keşfet, kaydırmalı Duyurular. Telegram düğmesi, paslanan kanunlar ve kısa yol kareleri kalktı; yeni temada Denemeler alt çubuğa geldi.
+> - Görseller GEÇİCİ: tasarım görselinden kesildi (`assets/ui/anasayfa`). ChatGPT'den temizleri istenecek.
+> - Yalnız `yeni-acik-tema` bayrağında. Kemalettin'e (90501c0f) yeni-acik-tema + sade-adlar + giris-kutular açıldı; başka hesap değişmedi (ölçüldü).
+> - OTA GİTTİ: 1.0.47 1e78d429 + 1.0.46 f6df370d (scratchpad/ota-15ara-anasayfa.sh, yeni MEBS soruları HARİÇ). Telefonda görülmedi; tarayıcı önizlemesinde ölçüldü.
+> - Açık sorular: kapak görselindeki resmî amblemler ve kitaplardaki terazi (marka kuralı), ayrıntılı rütbe yok (yalnız 4 sınıf), profil fotoğrafı yok.
+
 > ### 15 Ara (2) — Yatay kullanım destek cevabı (Kürşat Şeker, talep 869c5320)
 - Kullanıcı 3 Ara sözüne rağmen yatay gelmediğini sordu. Başkan onaylı cevap destek talebine yazıldı (mesaj 4c429f06, talep "cevaplandi") + iPhone bildirimi (Expo ok).
 - SÖZ: yatay kullanım BİR SONRAKİ MAĞAZA GÜNCELLEMESİYLE gelecek ve yayınlanınca bu talepten haber verilecek (docs/ILERI_PLAN.md madde 8). Mağaza sürümüne çıkmadan önce bunu unutma.
