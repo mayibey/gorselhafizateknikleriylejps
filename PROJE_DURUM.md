@@ -11,7 +11,9 @@
 > - Tarayıcıda beş sekme ve art arda hızlı basma denendi. Telefon GÖRÜLMEDİ.
 
 > - Menü geçişi OTA kimlikleri: 1.0.47 e99d4757, 1.0.46 544a72e0.
-> - Ana sayfa üstü: başkanın fikri, fotoğraf en üstten başlasın, anka logosu ve profil gökyüzünün üstünde dursun. Taslak secim-15ara/10-ust-foto.png (A yazısız, B ilerlemeli); öneri A, başkan onayı bekleniyor.
+> - Ana sayfa üstü UYGULANDI (başkan: "fotoğrafı üste sıfır yap, logo ve profil üstüne"): fotoğraf saat satırının arkasından başlar (`kapak-gok.jpg`, gökyüzü yukarı uzatıldı), solda anka logosu (`anka.png`), sağda zil ve profil. Slogan ve "JANDARMA & SAHİL GÜVENLİK / SINAV HAZIRLIK PLATFORMU" kalktı; `hero.jpg` silindi.
+> - REDDEDİLDİ: ana sayfaya "994 / 1504 kart öğrendin" sayacı ("1500 küsur kart insanın gözünü korkutur"). Toplam kart sayısını öne çıkaran yazı önerme. Profil'de "1504 kart seni bekliyor" hâlâ duruyor, başkana soruldu.
+> - Tarayıcıda 428/402/360/320/820 eninde yeni ve çalışmış kullanıcı görünümü (örnek veriyle) denendi. Telefon GÖRÜLMEDİ.
 
 > ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
 > - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.

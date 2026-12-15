@@ -5,7 +5,8 @@
  * (yeni kullanıcıda "Mevzu'yu Keşfet"), Duyurular (kaydırmalı).
  *
  * Görseller ChatGPT'de üretildi (15 Ara; saydam, yazısız, terazisiz, lacivert bereli): assets/ui/anasayfa.
- * Kapaktaki slogan görselde değil, yazıyla basılır.
+ * ÜST (15 Ara, başkan): fotoğraf ekranın en üstünden başlar, anka logosu ve profil gökyüzünün
+ * üstünde durur. Slogan, marka yazısı ve "kart öğrendin" sayacı istenmedi.
  * İçerik düzeni (15 Ara, başkan "senin önerin nasıl, o hâle getir"): Etüt kartı Bugünün Hedefi
  * listesine girdi (kart + madde + test, yapılan işaretlenir), unutulan kanunlar, Eksik Taraması ve
  * son deneme geldi; eski kullanıcıda kapak kısa, duyuru yalnız yeniyse görünür.
@@ -41,13 +42,16 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { Bas, R, Yazi, YeniEkran, golge } from './ortak';
 
 const GORSEL = {
-  kapak: require('../../../assets/ui/anasayfa/hero.jpg'),
+  kapak: require('../../../assets/ui/anasayfa/kapak-gok.jpg'),
+  anka: require('../../../assets/ui/anasayfa/anka.png'),
   kitaplar: require('../../../assets/ui/anasayfa/kitaplar.png'),
   altinKitap: require('../../../assets/ui/anasayfa/altin-kitap.png'),
   takvim: require('../../../assets/ui/anasayfa/takvim.png'),
   pusula: require('../../../assets/ui/anasayfa/pusula.png'),
 };
-const KAPAK_ORAN = 1200 / 594;
+// Görünen kapak; gerisi (üstteki gökyüzü) durum çubuğunun altına taşar.
+const KAPAK_ORAN = 1200 / 650;
+const KAPAK_GORSEL_ORAN = 1200 / 900;
 const TCK_ID = 1;
 const SON_DENEME_KANUN = 'anasayfa_son_deneme_kanun_kisa';
 
@@ -321,10 +325,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
 
   return (
     <YeniEkran sigdir>
-      <View style={s.ustBlok}>
-        <UstSatir />
-        <Kapak />
-      </View>
+      <Kapak />
 
       {konuYok ? (
         <View style={[s.kart, s.baslangic]}>
@@ -613,61 +614,34 @@ function Kutu(k: {
 }
 
 /**
- * Kapak HER ZAMAN TAM görünür (15 Ara, başkan: "resmin üstünü kapatmışsın"): yüksekliği görselin kendi
- * oranından gelir, hiçbir kart üstüne binmez. Yer yetmezse kapak değil sayfanın tamamı küçülür.
+ * Kapak: fotoğraf alta yaslı, kabından uzun; fazla gökyüzü yukarı, saat/pil satırının altına taşar
+ * (Sigdir kırpmaz, ekran kenarı kırpar). Logo ve profil üstünde.
  */
 function Kapak() {
   return (
     <View style={s.kapakKap}>
-      <Image source={GORSEL.kapak} style={s.kapak} resizeMode="cover" accessibilityIgnoresInvertColors />
-      <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
-      <View style={s.slogan} pointerEvents="none">
-        <Yazi boyut={19} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
-          Bilgiyi öğren.
-        </Yazi>
-        <Yazi boyut={19} agirlik="cokKalin" renk={R.yesilKoyu} style={s.sloganYazi}>
-          Hafızana kazı.
-        </Yazi>
-        <View style={s.sloganCizgi} />
+      <View style={s.kapak} pointerEvents="none">
+        <Image source={GORSEL.kapak} style={s.kapakGorsel} resizeMode="cover" accessibilityIgnoresInvertColors />
       </View>
+      <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
+      <UstSatir />
     </View>
   );
 }
 
-/** Üst satır: marka solda; zil, rütbe + ad ve harf rozeti sağda. */
+/** Üst satır: anka logosu solda; zil, rütbe + ad ve harf rozeti sağda. */
 function UstSatir() {
   const router = useRouter();
   const kimlik = useKimlik();
   return (
     <View style={s.ust}>
-      <View style={s.marka}>
-        <View style={s.markaSatir}>
-          <Yazi boyut={34} agirlik="serif" renk={R.yesilKoyu} style={{ lineHeight: o(40) }}>
-            mevzu
-          </Yazi>
-          <Yazi boyut={34} agirlik="serif" renk={R.altin} style={{ lineHeight: o(40) }}>
-            .
-          </Yazi>
-          <View style={s.jsps}>
-            <Yazi boyut={12} agirlik="cokKalin" renk={R.yesilKoyu}>
-              JSPS
-            </Yazi>
-          </View>
-        </View>
-        <Yazi boyut={8.5} agirlik="kalin" renk={R.metin} style={s.markaAlt} numberOfLines={1}>
-          JANDARMA & SAHİL GÜVENLİK
-        </Yazi>
-        <Yazi boyut={7.5} agirlik="kalin" renk={R.metin} style={s.markaAlt2} numberOfLines={1}>
-          SINAV HAZIRLIK PLATFORMU
-        </Yazi>
-      </View>
+      <Image source={GORSEL.anka} style={s.anka} resizeMode="contain" accessibilityLabel="Mevzu JSPS" />
       <View style={s.ustSag}>
         <Zil />
-        <View style={s.dikAyrac} />
         <Bas onPress={() => router.push('/sicil')} accessibilityRole="button" accessibilityLabel="Profil" style={s.kimlik}>
           <View style={s.kimlikYazi}>
             {kimlik.rutbeAd ? (
-              <Yazi boyut={11} renk={R.soluk} numberOfLines={1}>
+              <Yazi boyut={11} agirlik="yari" renk={R.metin} numberOfLines={1}>
                 {kimlik.rutbeAd}
               </Yazi>
             ) : null}
@@ -720,19 +694,8 @@ const s = StyleSheet.create({
   esnek: { flex: 1 },
   satir: { flexDirection: 'row', alignItems: 'center', gap: 8 },
 
-  ust: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
-  marka: { flexShrink: 1 },
-  markaSatir: { flexDirection: 'row', alignItems: 'center' },
-  jsps: {
-    marginLeft: 6,
-    paddingHorizontal: 8,
-    paddingVertical: 2,
-    borderRadius: 6,
-    backgroundColor: R.altinZemin,
-    transform: [{ rotate: '-3deg' }],
-  },
-  markaAlt: { letterSpacing: 1.6, marginTop: -2 },
-  markaAlt2: { letterSpacing: 1.6, marginTop: 2, paddingLeft: 14 },
+  ust: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, paddingHorizontal: 16, paddingTop: 2 },
+  anka: { width: o(82), height: o(62) },
   ustSag: { flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 1 },
   zil: { width: o(38), height: o(38), alignItems: 'center', justifyContent: 'center' },
   zilNokta: {
@@ -744,18 +707,15 @@ const s = StyleSheet.create({
     borderRadius: o(5),
     backgroundColor: R.kirmizi,
   },
-  dikAyrac: { width: 1, height: o(30), backgroundColor: R.kenar },
   kimlik: { flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 1 },
   kimlikYazi: { alignItems: 'flex-end', flexShrink: 1, maxWidth: o(96) },
   harfHalka: { width: o(48), height: o(48), borderRadius: o(24), padding: 2, backgroundColor: R.altin },
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
-  kapakKap: { marginHorizontal: -16, aspectRatio: KAPAK_ORAN, overflow: 'hidden' },
-  kapak: { width: '100%', height: '100%' },
+  kapakKap: { marginHorizontal: -16, marginTop: -4, aspectRatio: KAPAK_ORAN },
+  kapak: { position: 'absolute', left: 0, right: 0, bottom: 0, aspectRatio: KAPAK_GORSEL_ORAN },
+  kapakGorsel: { width: '100%', height: '100%' },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '12%' },
-  slogan: { position: 'absolute', right: 18, top: 8, alignItems: 'flex-end' },
-  sloganYazi: { textShadowColor: 'rgba(255,248,230,0.85)', textShadowRadius: 8, lineHeight: o(23) },
-  sloganCizgi: { marginTop: 4, width: o(110), height: 3, borderRadius: 2, backgroundColor: R.altin },
 
   kart: {
     backgroundColor: R.kart,
@@ -768,7 +728,6 @@ const s = StyleSheet.create({
   yukleniyor: { height: o(92) },
   kaldigin: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10, paddingHorizontal: 14 },
   baslangic: { gap: 10 },
-  ustBlok: { gap: 8 },
   kaldiginUst: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   kitapMini: { width: o(24), height: o(18) },
   iz: { height: o(8), borderRadius: o(4), backgroundColor: R.iz, marginTop: 5, overflow: 'hidden' },

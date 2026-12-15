@@ -218,7 +218,8 @@ const st = StyleSheet.create({
   ekran: { flex: 1, backgroundColor: R.krem, overflow: 'hidden' },
   ekranIcerik: { flexGrow: 1, alignItems: 'center', paddingBottom: 24 },
   ekranGovde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 8, gap: 12 },
-  sigdirKap: { flex: 1, overflow: 'hidden' },
+  // Kırpmaz: ana sayfanın fotoğrafı yukarı, durum çubuğunun altına taşar (ekran kabı kırpar).
+  sigdirKap: { flex: 1 },
   sigdirGovde: { position: 'absolute', paddingHorizontal: 16, paddingTop: 4, paddingBottom: 8, gap: 8, justifyContent: 'space-between' },
   durum: {
     alignItems: 'center',
