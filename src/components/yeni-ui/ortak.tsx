@@ -438,11 +438,14 @@ export function YeniEkran({
   kaydirma,
   kaydirmaKapali,
   zemin,
+  sigdir,
 }: {
   children?: ReactNode;
   ust?: ReactNode;
   /** 'krem': Ana Sayfa tasarımının krem zemini (15 Ara). Verilmezse açık mavi degrade. */
   zemin?: 'krem';
+  /** true: gövde ekran boyunu doldurur (esnek parça içerir); yalnız taşarsa kayar. */
+  sigdir?: boolean;
   /** Verilirse dikey kaydırma konumu bu değere akar (kaydırmaya bağlı efektler için). */
   kaydirma?: Animated.Value;
   /** true iken sayfa kaydırması durur (ör. parmak kanun çarkının üstündeyken). */
@@ -454,7 +457,8 @@ export function YeniEkran({
       <StatusBar style="dark" />
       {ust}
       <Animated.ScrollView
-        contentContainerStyle={st.ekranIcerik}
+        contentContainerStyle={[st.ekranIcerik, sigdir && st.ekranIcerikSigdir]}
+        alwaysBounceVertical={!sigdir}
         keyboardShouldPersistTaps="handled"
         scrollEnabled={!kaydirmaKapali}
         scrollEventThrottle={16}
@@ -463,7 +467,7 @@ export function YeniEkran({
             ? Animated.event([{ nativeEvent: { contentOffset: { y: kaydirma } } }], { useNativeDriver: true })
             : undefined
         }>
-        <View style={st.ekranGovde}>{children}</View>
+        <View style={[st.ekranGovde, sigdir && st.ekranGovdeSigdir]}>{children}</View>
       </Animated.ScrollView>
     </SafeAreaView>
   );
@@ -503,6 +507,8 @@ export const st = StyleSheet.create({
   esnek: { flex: 1 },
   ekran: { flex: 1, backgroundColor: YR.zeminUst, overflow: 'hidden' },
   ekranIcerik: { flexGrow: 1, alignItems: 'center', paddingBottom: 112 },
+  ekranIcerikSigdir: { paddingBottom: 10 },
+  ekranGovdeSigdir: { flexGrow: 1, paddingTop: 4, gap: 10 },
   ekranGovde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 8, gap: 14 },
   cam: {
     backgroundColor: YR.cam,

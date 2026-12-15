@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (6) — Ana Sayfa TEK EKRAN (başkan: "aşağı kaydırmak istemiyorum")
+> - Kapak kalan boşluğa göre esner; Kaldığın Yer yan düzen; unutulanlar + son deneme küçük kutu (unutulanlar pencerede açılır); Duyurular bölümü kalktı, zil yeter. Müşterek kanunda kısa ad ("Disiplin (7068)").
+> - 402x870, 360x740, 375x667 ölçülerinde tarayıcıda kaydırmasız sığdı. OTA gönderildi (yalnız başkan + Kemalettin), telefonda görülmedi.
+> - Ders: yerel web sunucusu eş zamanlı birkaç sayfada "EMFILE" ile düşüyor; sayfaları TEK TEK aç.
+
 > ### 15 Ara (5) — Ana Sayfa içerik düzeni, Claude önerisi (a5d1453)
 > - Başkan: "hele bi senin önerin nasıl o hale getir görelim". Sıra: kısa kapak, Kaldığın Yer, Bugünün Hedefi (iş listesi: zorlanılan kart, yeni madde, test; gerçek kayda göre işaretlenir), Unutmadan tekrar et (2 kanun + Hepsi), Eksik Taraması + Altın Özet, son deneme, yalnız yeni duyuru. Ayrı Etüt kartı kalktı (listeye girdi). Yeni kullanıcı: büyük kapak + başlangıç kartı + Mevzu'yu Keşfet.
 > - Sınav sayacı KONMADI: SINAV_TARIHI 10 Ekim 2026 (geçmiş); yeni tarih gelince eklenecek.
