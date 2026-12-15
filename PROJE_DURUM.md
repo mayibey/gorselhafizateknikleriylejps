@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (11) — Konu & Test: A seçildi, uygulandı; TABANCA TOPU KALDIRILDI (c9fbf46)
+> - Başkan: "A'yı ayrıntılı panelle yap, topu sil, gereksiz kod kalmasın." kanun-carki.tsx, cark-tik.wav ve eski mavi tema parçaları silindi.
+> - Yeni: `yeni-ui/konu-test.tsx` (özet kart, kaldığın yer, süzgeçler, numaralı satır, panel: kart/test/soru/doğru oranı, zor kart, sıradaki madde, test kareleri). Kitaplı branşlar aynı düzende. Arama kutusu `/arama?q=` ile madde aramasına geçer. Kurallar useKanunMantik'te, eski ekran değişmedi.
+> - Tarayıcıda 402, 360, 320, 820 eninde; premium, ücretsiz, branş ve kitaplı branş hâli bakıldı. OTA 1.0.47 f5607f87, 1.0.46 9455cb5f (yalnız başkan + Kemalettin görür). Telefonda görülmedi.
+> - Sıradaki seçim: Oyunlar, Denemeler, Profil, Kanunun içi (başkana TEK TEK soruluyor).
+
 > ### 15 Ara (10) — Diğer ekranların yeni tasarımı: ChatGPT seçenekleri, BAŞKAN SEÇİMİ BEKLENİYOR
 > - ChatGPT sohbeti "Ekran tasarımı planı" (ana sayfanın tasarlandığı sohbet). 10 ekranımız atıldı, fikir + 5 ekran için A/B görseli alındı: `tasarim-yenileme/secim-15ara/`. Koda dokunulmadı.
 > - ChatGPT önerisi: Konu&Test A (fihrist), Oyunlar A (salon), Denemeler B (numaratör), Profil A (dosya), Kanunun içi B (rota). Kart, test, arama, Er Meydanı için tek öneri yazıldı, görseli çizilmedi.
