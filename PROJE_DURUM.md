@@ -9,7 +9,7 @@
 > - Çekmece şıkların üstüne binmez, en çok ekranın yarısı; işaretlenen ve doğru şık görünecek kadar kendiliğinden kayar. Uzun açıklama çekmece içinde kayar.
 > - Sonuç ekranının düzeni aynı, yalnız düğmeleri yeşil. Cevap, kayıt, puan sinav.tsx'te; eski ekran aynen.
 > - Tarayıcıda 402, 360, 320, 820 eninde ve 50 soruluk denemede bakıldı; 20 soru sonuna kadar çözüldü. 80-100 soruluk deneme ve gerçek telefon GÖRÜLMEDİ.
-> - Logo: sade anka A (yeşil-altın) / B (lacivert-turuncu-mavi) çizdirildi (tasarim-yenileme/logo-15ara), başkana soruldu. Öneri B simge. Uygulamadaki logoya dokunulmadı.
+> - Logo: sade anka çizimleri REDDEDİLDİ ("çok çirkin"). Anka aynen kalır; krem, beyaz, lacivert, koyu yeşil zeminde gösterildi (logo-15ara/zeminler.png), başkan seçimi bekleniyor. Öneri krem. Mağaza simgesi şu an beyin + kitap.
 
 > ### 15 Ara (16) — Kart ekranı: A seçildi, uygulandı (başkan: "A daha iyi")
 > - Yeni `yeni-ui/kart.tsx`: krem üst satır (Madde N, Kart x/y, Hata bildir), yeşil ilerleme çizgisi, koyu yeşil ses şeridi (çal, sar, süre, hız, Madde metni), Öğrendim / Tekrar göster. Kart görselleri aynı, üstünü bir şey örtmez.
