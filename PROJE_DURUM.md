@@ -4,7 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### 14 Ara (2) — Konu Anlatımı & Test: sabit kanun sırası
+> ### 15 Ara (1) — Çark sesi aç/kapa düğmesi
+- "Konular" başlığının sağında hoparlör simgesi; kapalıyken çıt sesi çalmaz (titreşim sürer). Seçim kalıcı (AsyncStorage cark_ses_kapali). Commit 202995b.
+- OTA (yeni sorular HARİÇ): 1.0.47 05c7acc3, 1.0.46 d9d83186. Cihazda GÖRÜLMEDİ.
+- Supabase faturası (15 Ara ölçüm): 25 $ Pro + ~9,35 $ Mutfak projesinin Micro sunucusu + %20 vergi = 41,22 $. Mutfak aktif kullanılıyor (Aralık'ta 3 kişi 563 mesaj) → başkan "şimdilik dursun".
+
+## 14 Ara (2) — Konu Anlatımı & Test: sabit kanun sırası
 - Başkan: "Sabit olsun, en son nerede kaldığımı hatırlasın". Eski düzen (yarım → biten → başlanmamış) kalktı; sıra ve numara tam listedeki yer (law id sırası, TCK hep 1). Ekrana her dönüşte çark en son çalışılan kanuna döner (devamLaw).
 - Commit c477827. OTA (yeni sorular HARİÇ): 1.0.47 4917e6e2, 1.0.46 a4b23a34. Cihazda GÖRÜLMEDİ.
 
