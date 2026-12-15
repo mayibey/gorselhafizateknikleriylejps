@@ -39,6 +39,16 @@ export async function duyurulariGetir(premium: boolean): Promise<Duyuru[]> {
   }
 }
 
+/** Duyuruların en son görüldüğü an (ms); hiç görülmediyse 0. */
+export async function sonGorulmeMs(): Promise<number> {
+  try {
+    const son = await AsyncStorage.getItem(SON_GORULME_KEY);
+    return son ? new Date(son).getTime() : 0;
+  } catch {
+    return 0;
+  }
+}
+
 /** Verilen listede son görülmeden sonra eklenmiş (okunmamış) duyuru var mı? */
 export async function okunmamisVarMi(duyurular: Duyuru[]): Promise<boolean> {
   if (duyurular.length === 0) return false;

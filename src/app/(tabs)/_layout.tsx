@@ -16,6 +16,7 @@ import Animated, {
 
 import { FontFamily, Palette } from '@/constants/theme';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 /** Kompakt sekme çubuğu yüksekliği; tablette büyüyen simge+yazı sığsın diye biraz daha yüksek. */
 const KOMPAKT_H = EKRAN_OLCEK > 1 ? o(52) : 44;
@@ -146,6 +147,8 @@ export default function TabsLayout() {
   const talimMevzuata = useKisiselOzellik('talim-mevzuata');
   const yeniAd = useKisiselOzellik('sade-adlar');
   const kutular = useKisiselOzellik('giris-kutular');
+  // Yeni Ana Sayfa tasarımında (15 Ara) Denemeler alt çubukta: ana sayfadaki kısa yol kareleri kalktı.
+  const yeniTema = useNewUI();
   // KOMPAKT SEKME ÇUBUĞU (bayraklı, 17 Ağu — başkan: "alt taraftan tasarruf").
   // iPhone'da ev çizgisi güvenli alanı çubuğu şişiriyordu; ikon-yazı arası da genişti.
   const kompakt = useKisiselOzellik('gece-er-meydani');
@@ -237,8 +240,10 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="tatbikat"
         options={
-          talimMevzuata
+          talimMevzuata && !yeniTema
             ? { href: null, title: yeniAd ? 'Denemeler' : 'Talim' }
+            : yeniTema
+              ? { title: 'Denemeler', tabBarIcon: icon('clipboard-text-outline') }
             : { title: yeniAd ? 'Denemeler' : 'Talim', tabBarIcon: icon('target') }
         }
       />

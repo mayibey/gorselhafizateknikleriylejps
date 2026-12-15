@@ -437,17 +437,20 @@ export function YeniEkran({
   ust,
   kaydirma,
   kaydirmaKapali,
+  zemin,
 }: {
   children?: ReactNode;
   ust?: ReactNode;
+  /** 'krem': Ana Sayfa tasarımının krem zemini (15 Ara). Verilmezse açık mavi degrade. */
+  zemin?: 'krem';
   /** Verilirse dikey kaydırma konumu bu değere akar (kaydırmaya bağlı efektler için). */
   kaydirma?: Animated.Value;
   /** true iken sayfa kaydırması durur (ör. parmak kanun çarkının üstündeyken). */
   kaydirmaKapali?: boolean;
 }) {
   return (
-    <SafeAreaView style={st.ekran} edges={['top', 'left', 'right']}>
-      <YeniZemin />
+    <SafeAreaView style={[st.ekran, zemin === 'krem' && { backgroundColor: '#F8F2E4' }]} edges={['top', 'left', 'right']}>
+      {zemin === 'krem' ? null : <YeniZemin />}
       <StatusBar style="dark" />
       {ust}
       <Animated.ScrollView

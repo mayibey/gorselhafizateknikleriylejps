@@ -568,19 +568,14 @@ export default function KarargahScreen() {
       <>
         <IndirimHatirlatma />
         <YeniAnaSayfa
-          baslik="Ana Sayfa"
-          duyuru={duyuruAcik ? yeniDuyuru : null}
           bos={bos}
           hicCalisilan={hicCalisilan}
-          bugunZayif={bugunZayif}
-          hedef={hedef}
           kalan={kalan}
           bekleyen={bekleyen}
-          sonKonu={sonKonu}
-          ctaMetin={bos ? (hicCalisilan ? 'Çalışmaya başla' : 'Yeni konu seç') : 'Kartları çalış'}
           onCalis={hedefCalis}
-          unutulan={unutulan}
-          masaAcik={masaAcik}
+          onKanunAc={(lawId, ad) =>
+            kapidanGec(lawId, ad, () => router.push({ pathname: '/patika', params: { lawId: String(lawId) } }))
+          }
         />
         <IndirModal />
       </>
