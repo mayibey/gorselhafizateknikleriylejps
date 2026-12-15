@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (4) — Ana Sayfa görselleri ChatGPT'den (19c3228)
+> - 7 görsel ChatGPT'de üretildi (sohbet "Kapak görseli üretimi"; asılları scratchpad/anasayfa-gpt). Amblem yok, terazi yok, slogan yazıyla basılıyor.
+> - KURAL (başkan): jandarma YEŞİL bere takmaz, bere LACİVERT olur. Kapak buna göre yeniden çizdirildi.
+> - Düzeltme: konusu olmayan ama test çözmüş kullanıcıda ana kart boş kalıyordu.
+> - OTA GİTTİ: 1.0.47 a0ab4aba + 1.0.46 1e14be7e (yalnız başkan + Kemalettin görür; yeni MEBS soruları HARİÇ). Telefonda görülmedi.
+
 > ### 15 Ara (3) — Yeni Ana Sayfa tasarımı (başkanın masaüstü görselleri)
 > - Kod dc35ae5: `src/components/yeni-ui/ana-sayfa.tsx` baştan yazıldı. Marka satırı + rütbe/ad + harf rozeti, kapak görseli, Kaldığın Yer kartı (sıradaki madde, X/Y kart, %, son çalışma), yeni kullanıcıda "JSPS yolculuğun başlasın", Etüt + Altın Özet, Bugünün Hedefi / Mevzu'yu Keşfet, kaydırmalı Duyurular. Telegram düğmesi, paslanan kanunlar ve kısa yol kareleri kalktı; yeni temada Denemeler alt çubuğa geldi.
 > - Görseller GEÇİCİ: tasarım görselinden kesildi (`assets/ui/anasayfa`). ChatGPT'den temizleri istenecek.
