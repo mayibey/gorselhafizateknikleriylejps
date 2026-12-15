@@ -12,6 +12,8 @@
 > - Adı girilmemiş kartlarda ("Madde 9 (0)") yalnız "Madde 9" yazar; başlıkların girilmesi ayrı iş.
 > - Tarayıcıda 402, 360, 320, 820 eninde; yeni, yarım, bitmiş ve kilitli hâlde bakıldı. İndirme penceresi ve telefon GÖRÜLMEDİ.
 > - Profil OTA kimlikleri: 1.0.47 2769fd56, 1.0.46 e63dc340.
+> - Kanunun içi OTA kimlikleri: 1.0.47 88295da2, 1.0.46 4b1e2735.
+> - Kart ekranı A/B çizimi soruldu (secim-15ara/7-kart.png), başkan seçimi bekleniyor.
 > - Beş ekranın seçimi bitti. Sırada kart, test, arama ve Er Meydanı için aynı tarzda çizim.
 
 > ### 15 Ara (14) — Profil: B seçildi, uygulandı (başkan: "B")
