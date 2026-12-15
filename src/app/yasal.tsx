@@ -6,10 +6,13 @@ import { Screen } from '@/components/ui/screen';
 import { GIZLILIK_URL, SARTLAR_URL } from '@/constants/config';
 import { Palette, Spacing } from '@/constants/theme';
 import { GIZLILIK_METNI, SARTLAR_METNI } from '@/constants/yasal-metin';
+import { YeniYasal } from '@/components/yeni-ui/yasal';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
 
 export default function YasalScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const gece = useKisiselOzellik('talim-mevzuata');
   const { tip } = useLocalSearchParams<{ tip?: string }>();
   const sartlar = tip === 'sartlar';
@@ -22,6 +25,18 @@ export default function YasalScreen() {
   const metin = Platform.OS === 'ios' ? hamMetin.split('Google Play').join('App Store') : hamMetin;
   const url = sartlar ? SARTLAR_URL : GIZLILIK_URL;
   const baslik = sartlar ? 'Kullanım Şartları' : 'Gizlilik Politikası';
+
+  if (yeniUI)
+    return (
+      <YeniYasal
+        baslik={baslik}
+        metin={metin}
+        url={url}
+        digerAd={sartlar ? 'Gizlilik Politikası' : 'Kullanım Şartları'}
+        onDiger={() => router.replace({ pathname: '/yasal', params: { tip: sartlar ? 'gizlilik' : 'sartlar' } })}
+        onGeri={() => router.back()}
+      />
+    );
 
   return (
     <Screen title={baslik} onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>

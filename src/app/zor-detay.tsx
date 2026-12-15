@@ -24,7 +24,10 @@ import { CardFlowMaxWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { KART_ZOR_ANAHTARLARI } from '../assets/kart-gorselleri';
 import { LAW_KLASOR } from '@/db/seed';
 import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
+import { YeniZorDetay } from '@/components/yeni-ui/zor-detay';
 import { useKanunKilidi } from '@/lib/icerik-kilidi';
+import { useNewUI } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
 import { cozHazir, gorselCoz } from '@/lib/gorsel-coz';
 import { gorselBekliyorMu, gorselKaynak, indirilmisGorsel } from '@/lib/gorsel-kaynak';
 
@@ -42,6 +45,7 @@ function zorAnahtarlari(lawId: number): string[] {
 
 export default function ZorDetayScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const { lawId, ad } = useLocalSearchParams<{ lawId?: string; ad?: string }>();
   const { width } = useWindowDimensions();
   const [aktif, setAktif] = useState(0);
@@ -52,6 +56,16 @@ export default function ZorDetayScreen() {
   const sayfaGenislik = Math.min(width, CardFlowMaxWidth + Spacing.four * 2);
 
   if (kilitli) return null;
+
+  if (yeniUI)
+    return (
+      <YeniZorDetay
+        ad={ad || 'Zor Detaylar'}
+        anahtarlar={anahtarlar}
+        onGeri={() => router.back()}
+        gorsel={(k) => <ZorGorsel anahtar={k} yeni />}
+      />
+    );
 
   if (anahtarlar.length === 0) {
     return (
@@ -109,7 +123,7 @@ export default function ZorDetayScreen() {
 }
 
 /** Tek bir zor-detay görseli — şifreli indirilmişse çözer, dokununca zoom açar. */
-function ZorGorsel({ anahtar }: { anahtar: string }) {
+function ZorGorsel({ anahtar, yeni }: { anahtar: string; yeni?: boolean }) {
   useImzaliTazele();
   const sifreliYol = indirilmisGorsel(anahtar);
   const [cozulmus, setCozulmus] = useState<string | null>(() =>
@@ -137,10 +151,10 @@ function ZorGorsel({ anahtar }: { anahtar: string }) {
 
   if ((sifreliYol && !cozulmus) || gorselBekliyorMu(anahtar)) {
     return (
-      <View style={[styles.kart, styles.bekle]}>
-        <ActivityIndicator size="large" color={Palette.altinKoyu} />
+      <View style={[styles.kart, styles.bekle, yeni && styles.kartYeni]}>
+        <ActivityIndicator size="large" color={yeni ? R.yesil : Palette.altinKoyu} />
         <AppText variant="kucuk" color="solukMetin" style={styles.ortali}>
-          Görsel hazırlanıyor… 🔒
+          {yeni ? 'Görsel hazırlanıyor' : 'Görsel hazırlanıyor… 🔒'}
         </AppText>
       </View>
     );
@@ -148,7 +162,7 @@ function ZorGorsel({ anahtar }: { anahtar: string }) {
 
   if (gorsel === undefined) {
     return (
-      <View style={[styles.kart, styles.bekle]}>
+      <View style={[styles.kart, styles.bekle, yeni && styles.kartYeni]}>
         <MaterialCommunityIcons name="image-off-outline" size={36} color={Palette.solukMetin} />
         <AppText variant="kucuk" color="solukMetin">
           Görsel yüklenemedi
@@ -159,7 +173,7 @@ function ZorGorsel({ anahtar }: { anahtar: string }) {
 
   return (
     <>
-      <Pressable style={styles.kart} onPress={() => setZoomAcik(true)}>
+      <Pressable style={[styles.kart, yeni && styles.kartYeni]} onPress={() => setZoomAcik(true)} accessibilityRole="imagebutton" accessibilityLabel="Kartı büyüt">
         <Image source={gorsel} style={styles.gorsel} contentFit="contain" cachePolicy="memory-disk" transition={150} />
       </Pressable>
       <GorselZoom gorsel={gorsel} gorunur={zoomAcik} onKapat={() => setZoomAcik(false)} />
@@ -186,6 +200,7 @@ const styles = StyleSheet.create({
     borderRadius: Radius.m,
     overflow: 'hidden',
   },
+  kartYeni: { backgroundColor: R.kart, borderColor: R.kenar, borderRadius: 20 },
   gorsel: {
     width: '100%',
     height: '100%',

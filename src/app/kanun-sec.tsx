@@ -11,17 +11,29 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
+import { YeniKanunSec } from '@/components/yeni-ui/kanun-sec';
 import { useKanunKilidi } from '@/lib/icerik-kilidi';
+import { useNewUI } from '@/lib/yeni-ui';
 
 type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 
 export default function KanunSecScreen() {
   const router = useRouter();
+  const yeniUI = useNewUI();
   const { lawId, ad } = useLocalSearchParams<{ lawId?: string; ad?: string }>();
   // PREMIUM KAPISI (savunma-derinliği): ara-ekran da kilitli kanunda paywall'a atsın (çocuk ekranlar
   // /patika + /zor-detay zaten kapalı; bu deep-link ara-ekranını da kapatır).
   const kilitli = useKanunKilidi(lawId != null && lawId !== '' ? Number(lawId) : null);
   if (kilitli) return null;
+  if (yeniUI)
+    return (
+      <YeniKanunSec
+        ad={ad || 'Kanun'}
+        onGeri={() => router.back()}
+        onKonu={() => router.push({ pathname: '/patika', params: lawId ? { lawId } : {} })}
+        onZorDetay={() => router.push({ pathname: '/zor-detay', params: { lawId: lawId ?? '', ad: ad ?? '' } })}
+      />
+    );
 
   return (
     <Screen title={ad || 'Kanun'} onGeri={() => router.back()}>
