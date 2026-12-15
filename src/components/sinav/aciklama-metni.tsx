@@ -10,9 +10,12 @@ import { aciklamaAyir } from '@/lib/aciklama-bicim';
  *  istisna/yasak ("yapılamaz", "hariç") kırmızı. Veriye dokunulmaz.
  * Başkan onayıyla 24 Eyl 2026'da herkese açıldı.
  */
-export function AciklamaMetni({ metin, gece, ...rest }: AppTextProps & { metin: string; gece?: boolean }) {
+export function AciklamaMetni({ metin, gece, koyuZemin, ...rest }: AppTextProps & { metin: string; gece?: boolean; /** Yeni tema: yeşil/kırmızı çekmece; renk yerine beyaz kalın vurgu. */ koyuZemin?: boolean }) {
   const kalin: TextStyle = { fontFamily: 'Inter_700Bold' };
-  const stil: Record<string, TextStyle> = {
+  const beyaz: TextStyle = { ...kalin, color: Palette.beyaz };
+  const stil: Record<string, TextStyle> = koyuZemin
+    ? { kunye: beyaz, sayi: beyaz, makam: beyaz, olumsuz: { ...beyaz, textDecorationLine: 'underline' } }
+    : {
     kunye: { ...kalin, color: gece ? Palette.altinParlak : Palette.altinMetin },
     sayi: { ...kalin, color: gece ? Palette.beyaz : Palette.lacivert2 },
     makam: { ...kalin, color: gece ? Palette.beyaz : Palette.lacivert2 },

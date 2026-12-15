@@ -4,7 +4,7 @@
  * örtmez. Ses, kayıt ve kilit kuralları app/akis.tsx'te; burada yalnız görünüm var.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { hafifDokun } from '@/lib/dokunus';
@@ -15,7 +15,7 @@ import { Bas, R, Yazi } from './ortak';
 /** Saniye → "d:ss". */
 const sure = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
-export function KartUst({ baslik, alt, yuzde, onKapat, onBildir }: { baslik: string; alt: string | null; yuzde: number | null; onKapat: () => void; onBildir: (() => void) | null }) {
+export function KartUst({ baslik, alt, yuzde, onKapat, onBildir, sag }: { baslik: string; alt: string | null; yuzde: number | null; onKapat: () => void; onBildir: (() => void) | null; /** Sağ köşe başka bir düğmeyse (test ekranı). */ sag?: ReactNode }) {
   return (
     <View style={s.ust}>
       <View style={s.ustSatir}>
@@ -32,7 +32,9 @@ export function KartUst({ baslik, alt, yuzde, onKapat, onBildir }: { baslik: str
             </Yazi>
           ) : null}
         </View>
-        {onBildir ? (
+        {sag ? (
+          sag
+        ) : onBildir ? (
           <Bas onPress={onBildir} accessibilityRole="button" accessibilityLabel="Hata ya da öneri bildir" style={s.bildir}>
             <MaterialCommunityIcons name="message-alert-outline" size={19} color={R.yesilKoyu} />
             <Yazi boyut={11.5} agirlik="yari" renk={R.yesilKoyu}>

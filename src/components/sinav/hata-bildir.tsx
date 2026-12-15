@@ -12,6 +12,7 @@ import { useState } from 'react';
 import { ActivityIndicator, Modal, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
+import { R, Yazi } from '@/components/yeni-ui/ortak';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { HATA_KATEGORI, hataBildir, type HataBildirim } from '@/lib/deneme-servis';
 
@@ -20,10 +21,13 @@ type Durum = 'kapali' | 'form' | 'gonderiliyor' | 'tamam' | 'hata';
 export function HataBildirDugmesi({
   soru,
   onAcildi,
+  yeni,
 }: {
   /** Bildirilecek soru + nerede karşılaşıldığı. Soru yoksa düğme çizilmez. */
   soru: Omit<HataBildirim, 'kategori' | 'mesaj'> | null;
   onAcildi?: () => void;
+  /** Yeni açık tema: krem üst satıra uygun düğme. */
+  yeni?: boolean;
 }) {
   const [durum, setDurum] = useState<Durum>('kapali');
   const [kategori, setKategori] = useState<string>(HATA_KATEGORI[0].anahtar);
@@ -53,11 +57,17 @@ export function HataBildirDugmesi({
         hitSlop={10}
         accessibilityRole="button"
         accessibilityLabel="Bu soruda hata bildir"
-        style={({ pressed }) => [st.dugme, pressed && st.basili]}>
-        <MaterialCommunityIcons name="flag-outline" size={18} color={Palette.altinParlak} />
-        <AppText variant="etiket" bold color="altinParlak">
-          HATA
-        </AppText>
+        style={({ pressed }) => [yeni ? st.dugmeYeni : st.dugme, pressed && st.basili]}>
+        <MaterialCommunityIcons name={yeni ? 'message-alert-outline' : 'flag-outline'} size={yeni ? 19 : 18} color={yeni ? R.yesilKoyu : Palette.altinParlak} />
+        {yeni ? (
+          <Yazi boyut={11.5} agirlik="yari" renk={R.yesilKoyu}>
+            Hata bildir
+          </Yazi>
+        ) : (
+          <AppText variant="etiket" bold color="altinParlak">
+            HATA
+          </AppText>
+        )}
       </Pressable>
 
       <Modal visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
@@ -196,6 +206,7 @@ const st = StyleSheet.create({
     paddingHorizontal: Spacing.two,
     borderRadius: Radius.m,
   },
+  dugmeYeni: { width: 84, height: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end', gap: 4 },
   secenekAktif: { backgroundColor: Palette.altinSolukYuzey },
   metin: {
     borderWidth: 1,

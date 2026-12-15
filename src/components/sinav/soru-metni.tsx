@@ -12,13 +12,13 @@ import { soruAyir, soruBicimle } from '@/lib/soru-bicim';
  *  - Olay/bilgi gövdesi                   → sakin kahve (solukMetin); öncüller normal renk
  * Veriye dokunulmaz. Başkan onayıyla 24 Eyl 2026'da herkese açıldı.
  */
-export function SoruMetni({ metin, gece, ...rest }: AppTextProps & { metin: string; gece?: boolean }) {
+export function SoruMetni({ metin, gece, yeni, ...rest }: AppTextProps & { metin: string; gece?: boolean; yeni?: boolean }) {
   const { govdeKaynak, govde, soruKaynak, soru, sonra } = soruAyir(metin);
   if (!soru.length) return <AppText {...rest}>{soruBicimle(metin)}</AppText>;
 
   const renk = {
     kaynak: gece ? Palette.altinParlak : Palette.altinMetin,
-    soru: gece ? Palette.beyaz : Palette.lacivert2,
+    soru: gece ? Palette.beyaz : yeni ? '#173F2A' : Palette.lacivert2,
     olumsuz: gece ? Palette.kirmiziParlak : Palette.kirmizi,
     govde: gece ? Palette.kartMetinIkincil : Palette.solukMetin,
   };

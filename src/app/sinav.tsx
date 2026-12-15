@@ -51,6 +51,12 @@ import { IpucuOverlay } from '@/components/tanitim/ipucu-overlay';
 import { ipucuGoruldu, ipucuIsaretle } from '@/lib/ipuclari';
 import { useMesgul } from '@/lib/mesgul';
 import { sesMetni } from '@/lib/ses-metni';
+import { useNewUI } from '@/lib/yeni-ui';
+import { kisaAd } from '@/lib/kanun-adi';
+import { KartUst } from '@/components/yeni-ui/kart';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniSoru } from '@/components/yeni-ui/test';
+import { StatusBar } from 'expo-status-bar';
 
 /** Doğru/yanlış geri bildirim renkleri (tema: yeşil onay, kırmızı uyarı). */
 const DOGRU_YESIL = Palette.yesil;
@@ -66,6 +72,8 @@ const YANLIS_KIRMIZI = Palette.kirmizi;
  */
 export default function SinavScreen() {
   const router = useRouter();
+  // YENİ AÇIK TEMA (15 Ara 2026, başkan B'yi seçti): soru görünümü yeni-ui/test.tsx'te.
+  const yeniUI = useNewUI();
   // Branş denemesinde sorular kullanıcının branşına göre çözülür (1 Eyl 2026).
   const { brans } = useBrans();
   const { lawId, test, genel, gblok, kb } = useLocalSearchParams<{
@@ -524,12 +532,42 @@ export default function SinavScreen() {
     void sinavIlerlemeKaydet(lawIdNum, testNum, { sorular, secimler, index });
   }, [secimler, index, bitti, sorular, lawIdNum, testNum]);
 
+  const testToplam = !genelModu && lawIdNum != null ? testSayisi(lawIdNum, brans) : 1;
+  const hedef = soru && secilen !== null ? kartHedefi(soru) : null;
+
   // Premium kilidi: erişim yoksa içerik gösterme (yukarıdaki effect paywall'a yönlendiriyor).
   if (kilitli) return null;
 
   return (
-    <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>
-      {/* Üst krom: kapat + ilerleme */}
+    <SafeAreaView style={[styles.safe, yeniUI && styles.safeYeni]} edges={['top', 'left', 'right', 'bottom']}>
+      {yeniUI ? (
+        <>
+          <StatusBar style="dark" />
+          <KartUst
+            baslik={genelModu ? denemeBasligi.replace('Konular ', '') : lawAd ? kisaAd(lawAd) : 'Test'}
+            alt={`${testToplam > 1 ? `Test ${testNum + 1}, ` : ''}${aktif ? `Soru ${index + 1}/${sorular!.length}` : bitti ? 'Sonuç' : ''}` || null}
+            yuzde={null}
+            onKapat={() => router.back()}
+            onBildir={null}
+            sag={
+              soru ? (
+                <HataBildirDugmesi
+                  yeni
+                  soru={{
+                    soruId: soru.id,
+                    soruMetni: soru.soru,
+                    siklar: soru.siklar,
+                    dogru: soru.dogru,
+                    kaynak: soru.kaynak ?? '',
+                    nerede: nereden,
+                  }}
+                />
+              ) : null
+            }
+          />
+        </>
+      ) : (
+      // Üst krom: kapat + ilerleme
       <View style={styles.header}>
         <Pressable onPress={() => router.back()} hitSlop={12} accessibilityLabel="Kapat">
           <MaterialCommunityIcons name="close" size={26} color={Palette.beyaz} />
@@ -561,6 +599,7 @@ export default function SinavScreen() {
           <View style={styles.headerSpacer} />
         )}
       </View>
+      )}
 
       {hata ? (
         <View style={styles.kolon}>
@@ -603,6 +642,17 @@ export default function SinavScreen() {
             sonraki && router.replace({ pathname: '/sinav', params: sonraki.params })
           }
           onKartGit={(s) => kartaGit(s)}
+        />
+      ) : yeniUI ? (
+        <YeniSoru
+          sorular={sorular}
+          secimler={secimler}
+          index={index}
+          kartEtiketi={hedef ? (hedef.kartId ? 'İlgili kartı çalış' : hedef.kitap ? 'İlgili kitabı aç' : 'Bu kanunu çalış') : null}
+          onSec={sec}
+          onKart={() => kartaGit(soru!)}
+          onGeri={geri}
+          onIleri={ileri}
         />
       ) : (
         <View style={styles.kolon}>
@@ -864,6 +914,7 @@ function Sonuc({
   sonraki: { etiket: string } | null;
   onSonraki: () => void;
 }) {
+  const yeniUI = useNewUI();
   const yeniAd = useKisiselOzellik('sade-adlar');
   const [ozetAcik, setOzetAcik] = useState(false);
   const { dogru, toplam, yuzde, puan, toplamPuan } = puanlaSinav(cevaplar, sorular, katsayi);
@@ -899,13 +950,13 @@ function Sonuc({
         )}
         {sonraki ? <SonrakiBtn etiket={sonraki.etiket} onPress={onSonraki} /> : null}
         <View style={styles.sonucButonlar}>
-          <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, pressed && styles.pressed]} onPress={onTekrar}>
+          <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, yeniUI && styles.yesilKenar, pressed && styles.pressed]} onPress={onTekrar}>
             <AppText variant="govde" bold color="lacivert">
               Tekrar çöz
             </AppText>
           </Pressable>
           <Pressable
-            style={({ pressed }) => [sonraki ? styles.sonucBtnIkincil : styles.sonucBtn, pressed && styles.pressed]}
+            style={({ pressed }) => [sonraki ? styles.sonucBtnIkincil : styles.sonucBtn, yeniUI && (sonraki ? styles.yesilKenar : styles.yesilDolu), pressed && styles.pressed]}
             onPress={onBitir}>
             <AppText variant="govde" bold color={sonraki ? 'lacivert' : 'beyaz'}>
               Bitir
@@ -939,10 +990,10 @@ function Sonuc({
 
       {/* Sınav→eylem köprüsü: yanlışlar zayıf havuza düştü → hemen çalışmaya yönlendir. */}
       {yanlislar.length > 0 ? (
-        <Pressable style={({ pressed }) => [styles.zayifBtn, pressed && styles.pressed]} onPress={onZayif}>
+        <Pressable style={({ pressed }) => [styles.zayifBtn, yeniUI && styles.yesilDolu, pressed && styles.pressed]} onPress={onZayif}>
           <MaterialCommunityIcons name="target" size={18} color={Palette.beyaz} />
           <AppText variant="govde" bold color="beyaz">
-            {yeniAd ? 'Yanlış kartları çalış' : 'Yanlış mevzileri çalış'}
+            {yeniAd || yeniUI ? 'Yanlış kartları çalış' : 'Yanlış mevzileri çalış'}
           </AppText>
         </Pressable>
       ) : null}
@@ -980,7 +1031,7 @@ function Sonuc({
       {/* Başkan (23 Ağu): sınav bitince sıradakine geçiş yoktu; ana eylem olarak eklendi. */}
       {sonraki ? <SonrakiBtn etiket={sonraki.etiket} onPress={onSonraki} /> : null}
       {onSonuclar ? (
-        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, pressed && styles.pressed]} onPress={onSonuclar}>
+        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, yeniUI && styles.yesilKenar, pressed && styles.pressed]} onPress={onSonuclar}>
           <AppText variant="govde" bold color="lacivert">
             Sonuçlarım ve sıralama
           </AppText>
@@ -988,12 +1039,12 @@ function Sonuc({
       ) : null}
 
       <View style={styles.sonucButonlar}>
-        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, pressed && styles.pressed]} onPress={onTekrar}>
+        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, yeniUI && styles.yesilKenar, pressed && styles.pressed]} onPress={onTekrar}>
           <AppText variant="govde" bold color="lacivert">
             Tekrar çöz
           </AppText>
         </Pressable>
-        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, pressed && styles.pressed]} onPress={onBitir}>
+        <Pressable style={({ pressed }) => [styles.sonucBtnIkincil, yeniUI && styles.yesilKenar, pressed && styles.pressed]} onPress={onBitir}>
           <AppText variant="govde" bold color="lacivert">
             Bitir
           </AppText>
@@ -1005,8 +1056,9 @@ function Sonuc({
 
 /** Sonuç ekranının ana eylemi: bir sonraki test/denemeye geç. */
 function SonrakiBtn({ etiket, onPress }: { etiket: string; onPress: () => void }) {
+  const yeniUI = useNewUI();
   return (
-    <Pressable style={({ pressed }) => [styles.sonrakiBtn, pressed && styles.pressed]} onPress={onPress}>
+    <Pressable style={({ pressed }) => [styles.sonrakiBtn, yeniUI && styles.yesilDolu, pressed && styles.pressed]} onPress={onPress}>
       <AppText variant="govde" bold color="beyaz">
         {etiket}
       </AppText>
@@ -1030,6 +1082,10 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: Palette.kremZemin,
   },
+  // Yeni açık tema
+  safeYeni: { backgroundColor: R.krem },
+  yesilDolu: { backgroundColor: R.yesilKoyu },
+  yesilKenar: { borderColor: R.yesilKoyu },
   header: {
     flexDirection: 'row',
     alignItems: 'center',

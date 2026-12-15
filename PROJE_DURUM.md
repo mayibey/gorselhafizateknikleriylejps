@@ -4,6 +4,13 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
+> - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.
+> - Çekmece şıkların üstüne binmez, en çok ekranın yarısı; işaretlenen ve doğru şık görünecek kadar kendiliğinden kayar. Uzun açıklama çekmece içinde kayar.
+> - Sonuç ekranının düzeni aynı, yalnız düğmeleri yeşil. Cevap, kayıt, puan sinav.tsx'te; eski ekran aynen.
+> - Tarayıcıda 402, 360, 320, 820 eninde ve 50 soruluk denemede bakıldı; 20 soru sonuna kadar çözüldü. 80-100 soruluk deneme ve gerçek telefon GÖRÜLMEDİ.
+> - Logo: sade anka A (yeşil-altın) / B (lacivert-turuncu-mavi) çizdirildi (tasarim-yenileme/logo-15ara), başkana soruldu. Öneri B simge. Uygulamadaki logoya dokunulmadı.
+
 > ### 15 Ara (16) — Kart ekranı: A seçildi, uygulandı (başkan: "A daha iyi")
 > - Yeni `yeni-ui/kart.tsx`: krem üst satır (Madde N, Kart x/y, Hata bildir), yeşil ilerleme çizgisi, koyu yeşil ses şeridi (çal, sar, süre, hız, Madde metni), Öğrendim / Tekrar göster. Kart görselleri aynı, üstünü bir şey örtmez.
 > - Okuma hızı çizimde yoktu, eski ses panelinden şeride taşındı. 10 saniye ileri/geri düğmeleri yeni temada yok, yerine çubuktan sarılır. Madde metni açılınca düğme "Kartı göster" olur.
