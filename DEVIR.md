@@ -10,9 +10,13 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - Kurallar: toplam kart sayısı yazma; taç/terazi/BİLDİM yok; uydurma sayı yok; uzun tire yok; süs yazı yok.
 - SABAH RAPORU: tek sayfa (artifact + kısa mesaj): ekran, A/B görseli, seçilen, neden, sonuç görüntüsü, görülmeyenler.
 
+- ARAÇLAR: `scratchpad/gece.sh ac|kapat sunucu` (tarayıcı önizleme, bayrağı zorla açar; AÇIKKEN src/lib/yeni-ui.ts YAMALIDIR, asıl hâli Temp scratchpad `yama/`), `scratchpad/gece_cek.py` (ekran görüntüsü), `scratchpad/gece_kayit.sh "mesaj" dosyalar` (yamasız commit+push), `scratchpad/YARDIMCI_TEMA.md` (yardımcı talimatı, Sonnet). OTA'dan ÖNCE `gece.sh kapat sunucu`.
+- ChatGPT sekmesi: sayfada `window.kuyruk` (çizim sırası), `window.gunluk`, `window.goster('NN-ad.png')` → ekran görüntüsü save_to_disk → `tasarim-yenileme/gece-16ara/NN-ad.jpg`. Dosya indirme Chrome iznine takılıyor, ZORLAMA.
+- Ortak parçalar: `src/components/yeni-ui/parcalar.tsx`. Giriş öncesi: `useNewUIGiris()`.
+
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
-- [ ] 01 Arama (ara.tsx)
+- [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
 - [ ] 02 Er Meydanı ana + lobi  - [ ] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [ ] 05 Sıralama, lig, geçmiş
 - [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu

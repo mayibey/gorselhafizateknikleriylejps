@@ -11,6 +11,7 @@ import {
   View,
 } from 'react-native';
 
+import { YeniArama } from '@/components/yeni-ui/arama';
 import { useIndirKapisi } from '@/components/mevzuat/indir-kapisi';
 import { AppText } from '@/components/ui/app-text';
 import { EmptyState } from '@/components/ui/empty-state';
@@ -29,6 +30,7 @@ import { useBrans } from '@/lib/brans-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { getSonAramalar, sonAramaEkle, sonAramalariTemizle } from '@/lib/son-aramalar';
 import { useUyelik } from '@/lib/uyelik-context';
+import { useNewUI } from '@/lib/yeni-ui';
 
 // Sekme değişiminde / sonuca gidip dönünce SON ARAMA hatırlansın. Modül seviyesinde.
 let sonSorgu = '';
@@ -54,6 +56,7 @@ const SIK_ACILAN: { id: number; kisa: string; fb: string }[] = [
 ];
 
 export default function AraScreen() {
+  const yeniUI = useNewUI();
   const router = useRouter();
   // Kök yığından (/arama) açıldıysa başlıkta geri oku göster; sekme halinde gösterme.
   const kokYiginda = usePathname() === '/arama';
@@ -162,6 +165,32 @@ export default function AraScreen() {
 
   const lawAd = (id: number) => laws.find((l) => l.id === id)?.ad ?? null;
   const az = sorgu.trim().length < 2;
+
+  if (yeniUI)
+    return (
+      <>
+        <YeniArama
+          onGeri={kokYiginda && router.canGoBack() ? () => router.back() : undefined}
+          sorgu={sorgu}
+          onSorgu={degis}
+          suzgecler={[{ k: null, ad: 'Hepsi' }, ...CIPLER.map((c) => ({ k: c.k, ad: c.ad }))]}
+          suzgec={aktifCip}
+          onSuzgec={(k) => setAktifCip(k as CipKey | null)}
+          durum={hata ? 'hata' : cards === null ? 'yukleniyor' : az ? 'oneri' : 'sonuc'}
+          onTekrar={yukle}
+          sonAramalar={sonAramalar}
+          onTemizle={temizle}
+          ornekler={[...POPULER, ORNEKLER[1]]}
+          kanunlar={SIK_ACILAN.map((x) => ({ id: x.id, kisa: x.kisa, ad: lawAd(x.id) ?? x.fb }))}
+          kanunEs={kanunEs}
+          onKanun={(id) => router.push({ pathname: '/patika', params: { lawId: String(id) } })}
+          sonuclar={sonuclar}
+          kilitliMi={(x) => !kanunErisilebilir(LAW_KLASOR[x.lawId])}
+          onAc={ac}
+        />
+        <IndirModal />
+      </>
+    );
 
   return (
     <Screen

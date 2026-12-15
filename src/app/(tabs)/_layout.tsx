@@ -16,7 +16,7 @@ import Animated, {
 
 import { FontFamily, Palette } from '@/constants/theme';
 import { useKisiselOzellik } from '@/lib/ozellik';
-import { useNewUI } from '@/lib/yeni-ui';
+import { cihaziIsaretle, useNewUI } from '@/lib/yeni-ui';
 import { R } from '@/components/yeni-ui/ortak';
 
 /** Kompakt sekme çubuğu yüksekliği; tablette büyüyen simge+yazı sığsın diye biraz daha yüksek. */
@@ -164,6 +164,9 @@ export default function TabsLayout() {
   const talimMevzuata = useKisiselOzellik('talim-mevzuata');
   // Yeni Ana Sayfa tasarımında (15 Ara) Denemeler alt çubukta: ana sayfadaki kısa yol kareleri kalktı.
   const yeniTema = useNewUI();
+  useEffect(() => {
+    if (yeniTema) cihaziIsaretle();
+  }, [yeniTema]);
   const dar = useWindowDimensions().width < 350; // en dar telefonda "Konu & Test" kesilmesin
   const yeniAd = useKisiselOzellik('sade-adlar') || yeniTema;
   const kutular = useKisiselOzellik('giris-kutular') || yeniTema;
