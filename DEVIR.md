@@ -2,6 +2,9 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## ✅ 16 ARA SABAH: GECE GÖREVİ BİTTİ
+Bütün ekranlar yeni temada, OTA gitti (1.0.47 5f218e18, 1.0.46 1ccb57f9), masaüstü klasörü ve rapor hazır. Sıradaki: başkanın bakıp vereceği düzeltmeler. Bekleyen onaylar: Ceza Terazisi otomatik geçiş ("yay"), bulut efekti ("yay"), 206 MEBS sorusu ("gönder"). Aşağısı gece görevinin kaydıdır.
+
 ## 🌙 15-16 ARALIK GECE GÖREVİ: BÜTÜN EKRANLAR YENİ TEMAYA (başkan uyuyor, ONAY BEKLEME)
 Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekran kalmasın, giriş ekranından ayarlardaki oyunlardaki tüm ekranlara kadar hepsini sabaha kadar yap, seçimleri sen yap önerilenler arasından ama sabaha hangi ekranda hangi iki seçenek vardı hangisini seçtin rapor hazırla... benden onay ya da işlem bekleme."
 - Yalnız `yeni-acik-tema` (başkan + Kemalettin). HERKESE YAYIN YOK, mağaza gönderimi YOK, kullanıcı mesajı YOK, soru OTA'sı YOK. Bayraksızda eski ekran birebir kalır.
@@ -24,17 +27,17 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
-- [x] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [x] 05 Sıralama, lig, geçmiş
+- [x] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [x] 04 Oda + dereceli kuyruk  - [x] 05 Sıralama, lig, geçmiş
 - [x] 06 Giriş + kayıt (giris.tsx)  - [x] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [x] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
-- [ ] 09 Tanıtım turu
-- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [x] 11 Destek  - [x] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
+- [x] 09 Tanıtım turu
+- [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [x] 11 Destek  - [x] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [x] 13 Duyurular  - [x] 14 Yasal, kanun seç
 - [x] 15 Ödeme: A
-- [ ] 16 Sonuçlar  - [ ] 17 Zorlandıkların + zor detay  - [ ] 18 Eğitim planı
-- [ ] 19 Altın Özet + kitap okuyucu  - [x] 20 Eksik Taraması (çerçeve + iç sayfa renk katmanı `masa-tema.ts`)
-- [ ] 21 Açılır pencereler: indirme kapısı, hata bildir, sınav sonucu, duyuru/indirim, zorunlu güncelleme, OTA perdesi, açıklama ipuçları, takdir belgesi
+- [x] 16 Sonuçlar  - [x] 17 Zorlandıkların + zor detay  - [x] 18 Eğitim planı
+- [x] 19 Altın Özet + kitap okuyucu  - [x] 20 Eksik Taraması (çerçeve + iç sayfa renk katmanı `masa-tema.ts`)
+- [x] 21 Açılır pencereler: indirme kapısı, hata bildir, sınav sonucu, duyuru/indirim, zorunlu güncelleme, OTA perdesi, açıklama ipuçları, takdir belgesi
 - [x] 22 Oyunların içi (oyun-merkezi.html, 14 oyun) + er meydanı daveti
-- [ ] 23 Son tarama: bayrak açıkken eski görünümde kalan ekran var mı (admin hariç)
-- [ ] 24 OTA, rapor
+- [x] 23 Son tarama: bayrak açıkken eski görünümde kalan ekran var mı (admin hariç)
+- [x] 24 OTA, rapor
 
 ## ⚡ 13 Ara: BRANŞ SORU ÇOĞALTMA — DEVAM EDİYOR (başkan: "ilk 5 branşa hazırla, profesyonelce, hata yapmadan")
 - Üye sayısı (13 Ara ölçüm, premium): jandarma 163, mebs 8, havacılık 5, personel 4, bakım 2.

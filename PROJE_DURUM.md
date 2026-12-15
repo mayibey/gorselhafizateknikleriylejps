@@ -4,6 +4,15 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 16 Ara (gece) — BÜTÜN EKRANLAR YENİ TEMADA (yalnız `yeni-acik-tema`: başkan + Kemalettin)
+> - Başkan uykudayken yapıldı, seçimler Claude'a bırakıldı. 33 bölüm: giriş, kayıt, şifre, ilk kurulum, tur, arama, Er Meydanı (lobi, oda, kuyruk, maç, sonuç, sıralama, lig, geçmiş), 13 oyunun içi, ayarlar, destek, geri bildirim, promosyon, Telegram, duyurular, yasal, ödeme, sonuçlar, zorlandıkların, hatırlatma, Altın Özet, Eksik Taraması, bütün pencereler, güncelleme perdeleri, yönetim, sayfa bulunamadı (`+not-found.tsx`).
+> - Görünüm `src/components/yeni-ui/`, mantık eski dosyalarda. Seçimler DEVIR.md başında, görüntüler `tasarim-yenileme/gece-16ara/`, masaüstünde "Mevzu Yeni Tema Ekranlar".
+> - OTA: 1.0.47 5f218e18, 1.0.46 1ccb57f9 (yeni sorular HARİÇ). Pakette sunucu bağlantısı doğrulandı.
+> - Kontrol: tsc 0 hata; bayrak AÇIKKEN 41 sayfa 402/320/820 eninde, KAPALIYKEN aynı sayfalar 402 eninde tarayıcıda açıldı. Telefonda GÖRÜLMEDİ: mağaza fiyatlı ödeme, iOS Apple düğmesi, klavye, yükleme anları, promosyon başarı hâli.
+> - OTA'dan SONRA düzeltilen (bir sonraki OTA ile gider): sınav sonucu penceresinde "Uzman Jandarma" iki satıra sarıyor.
+> - BEKLEYEN: Ceza Terazisi oyununda otomatik geçiş çalışmıyor (`tOnay` sonunda `otoGec('tI', ok)`, `ok` tanımsız; herkeste var) → düzeltmek için "yay"; bulut efekti "yay"; 206 MEBS sorusu "gönder".
+> - Araç: `scratchpad/_exp.sh` + `_tarama.py` + `_pano.py` (durağan web çıktısından bütün ekranları çeker; geliştirme sunucusundan çok hızlı).
+>
 > ### 15 Ara (18) — Uygulama simgesi anka oldu; menü geçişinde bulut efekti kalktı (başkan: "evet çevirelim", "göz yoruyor")
 > - Simge: `mevzu-icon-1024.png` ve Android için `mevzu-icon-adaptive.png` krem zeminde anka; app.json zemin rengi #F8F2E4. İLK MAĞAZA BUILD'İYLE görünür, OTA değiştirmez.
 > - BUILD'DE YAPILACAK: yerel `android/` klasörü eski simgeyi taşır → `prebuild --clean` şart. Aynı sürümde giriş ekranı, OTA perdesi ve bildirim logosu (`mevzu-icon-512.png`, hâlâ beyin) anka yapılacak; Play sayfasındaki 512 simge Play Console'dan ayrıca değişir.

@@ -473,7 +473,7 @@ export function SecimKutuYeni({ ikon, metin, bos, onPress, ikonsuz }: { ikon: Ik
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={metin} style={s.secimKutu}>
       {ikonsuz ? null : <MaterialCommunityIcons name={ikon} size={o(20)} color={R.soluk} />}
-      <Yazi boyut={15} agirlik="yari" renk={bos ? R.soluk : R.metin} numberOfLines={1} style={s.esnek}>
+      <Yazi boyut={15} agirlik="yari" renk={bos ? R.soluk : R.metin} numberOfLines={2} style={s.esnek}>
         {metin}
       </Yazi>
       <MaterialCommunityIcons name="chevron-down" size={o(20)} color={R.soluk} />
