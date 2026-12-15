@@ -14,6 +14,9 @@ import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { kurtarmaKoduDegistir, yeniSifreBelirle } from '@/lib/auth';
 import { sifreHatasi } from '@/lib/dogrulama';
 import { sifreSizmisMi } from '@/lib/sifre-guvenlik';
+import { useNewUIGiris } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniSifreYenile } from '@/components/yeni-ui/sifre';
 
 type Durum = 'isleniyor' | 'form' | 'gecersiz';
 
@@ -25,6 +28,7 @@ export default function SifreYenileScreen() {
   const [tekrar, setTekrar] = useState('');
   const [mesgul, setMesgul] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
+  const yeniUI = useNewUIGiris();
 
   useEffect(() => {
     if (!code) {
@@ -61,6 +65,22 @@ export default function SifreYenileScreen() {
       setMesgul(false);
     }
   }
+
+  if (yeniUI === null) return <View style={{ flex: 1, backgroundColor: R.krem }} />;
+  if (yeniUI)
+    return (
+      <YeniSifreYenile
+        durum={durum}
+        sifre={sifre}
+        onSifre={setSifre}
+        tekrar={tekrar}
+        onTekrar={setTekrar}
+        mesgul={mesgul}
+        hata={hata}
+        onKaydet={() => void kaydet()}
+        onDon={() => router.replace('/')}
+      />
+    );
 
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>

@@ -21,6 +21,9 @@ import { useAuth } from '@/lib/auth-context';
 import { epostaHatasi, sifreHatasi } from '@/lib/dogrulama';
 import { sifreSizmisMi } from '@/lib/sifre-guvenlik';
 import { telefonGirisAcikMi } from '@/lib/uzak-ayar';
+import { useNewUIGiris } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniAuth } from '@/components/yeni-ui/auth';
 
 import { AdimGostergesi } from './adim-gostergesi';
 import { AnaButon } from './ana-buton';
@@ -53,6 +56,7 @@ export function AuthEkrani() {
   const [mesgul, setMesgul] = useState(false);
   const [mesaj, setMesaj] = useState<Mesaj | null>(null);
   const [telefonAcik, setTelefonAcik] = useState(false);
+  const yeniUI = useNewUIGiris();
 
   const kayitMi = mod === 'kayit';
 
@@ -145,6 +149,36 @@ export function AuthEkrani() {
     setMesaj(null);
     setSifreTekrar('');
   }
+
+  // YENİ AÇIK TEMA: null = bayrak henüz okunmadı → düz krem zemin (eski ekran bir an görünüp değişmesin).
+  if (yeniUI === null) return <View style={{ flex: 1, backgroundColor: R.krem }} />;
+  if (yeniUI)
+    return (
+      <YeniAuth
+        kayitMi={kayitMi}
+        onMod={(k) => modDegis(k ? 'kayit' : 'giris')}
+        eposta={eposta}
+        onEposta={setEposta}
+        sifre={sifre}
+        onSifre={setSifre}
+        sifreTekrar={sifreTekrar}
+        onSifreTekrar={setSifreTekrar}
+        sartlar={sartlar}
+        onSartlar={() => setSartlar((x) => !x)}
+        onSartlarAc={() => router.push({ pathname: '/yasal', params: { tip: 'sartlar' } })}
+        mesgul={mesgul}
+        mesaj={mesaj}
+        oturumDustu={!!oturumDustu}
+        telefonAcik={telefonAcik}
+        onGoogle={() => void google()}
+        onApple={() => void apple()}
+        onGonder={() => void gonder()}
+        onUnuttum={() => router.push('/sifremi-unuttum')}
+        onTelefon={() => router.push('/telefon-giris')}
+        resmiNot={RESMI_BAGLANTI_YOK}
+        teshisAdres={__DEV__ ? girisDonusAdresi() : undefined}
+      />
+    );
 
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>

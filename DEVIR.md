@@ -25,7 +25,7 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
 - [x] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [x] 05 Sıralama, lig, geçmiş
-- [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [x] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
+- [x] 06 Giriş + kayıt (giris.tsx)  - [x] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [x] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu
 - [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [x] 11 Destek  - [x] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
 - [x] 15 Ödeme: A

@@ -9,10 +9,13 @@ import { Palette, Radius, Spacing } from '@/constants/theme';
 import { girisDonusAdresi, type Profil, profilGetir } from '@/lib/auth';
 import { useAuth } from '@/lib/auth-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
+import { YeniHesap } from '@/components/yeni-ui/auth';
 
 export default function GirisScreen() {
   const router = useRouter();
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniUI = useNewUI();
   const { kullanici, hazir, girisYap, cikis, hesabiSil, reaktiveEdildi, reaktivasyonGizle } =
     useAuth();
   const [mesgul, setMesgul] = useState(false);
@@ -82,6 +85,28 @@ export default function GirisScreen() {
       ],
     );
   }
+
+  if (yeniUI)
+    return (
+      <YeniHesap
+        hazir={hazir}
+        girisli={!!kullanici}
+        reaktiveEdildi={!!reaktiveEdildi}
+        onReaktiveKapat={reaktivasyonGizle}
+        ad={`${profil?.ad ?? ''} ${profil?.soyad ?? ''}`.trim()}
+        eposta={kullanici?.email ?? 'Gmail hesabı'}
+        telefon={profil?.telefon}
+        hesapIslemi={hesapIslemi}
+        mesgul={mesgul}
+        hata={hata ? (__DEV__ ? `Hata: ${hata}` : 'Giriş yapılamadı, tekrar dene.') : null}
+        onGiris={() => void giris()}
+        onCikis={() => void cikisYapGuvenli()}
+        onSil={hesabiSilOnay}
+        onGeri={() => router.back()}
+        onYasal={() => router.push({ pathname: '/yasal', params: { tip: 'gizlilik' } })}
+        teshisAdres={__DEV__ && hazir ? girisDonusAdresi() : undefined}
+      />
+    );
 
   return (
     <Screen title="Giriş" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>

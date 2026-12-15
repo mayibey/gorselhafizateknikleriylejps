@@ -17,6 +17,9 @@ import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { sifreKoduDogrula, sifreSifirla, yeniSifreBelirle } from '@/lib/auth';
 import { epostaHatasi, sifreHatasi } from '@/lib/dogrulama';
+import { useNewUIGiris } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniSifremiUnuttum } from '@/components/yeni-ui/sifre';
 
 type Adim = 'eposta' | 'kod' | 'sifre' | 'bitti';
 
@@ -30,6 +33,7 @@ export default function SifremiUnuttumScreen() {
   const [mesgul, setMesgul] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
   const [sayac, setSayac] = useState(0); // kodu tekrar gönder bekleme (sn)
+  const yeniUI = useNewUIGiris();
 
   useEffect(() => {
     if (sayac <= 0) return;
@@ -88,6 +92,33 @@ export default function SifremiUnuttumScreen() {
       setMesgul(false);
     }
   }
+
+  if (yeniUI === null) return <View style={{ flex: 1, backgroundColor: R.krem }} />;
+  if (yeniUI)
+    return (
+      <YeniSifremiUnuttum
+        adim={adim}
+        eposta={eposta}
+        onEposta={setEposta}
+        kod={kod}
+        onKod={setKod}
+        sifre={sifre}
+        onSifre={setSifre}
+        sifreTekrar={sifreTekrar}
+        onSifreTekrar={setSifreTekrar}
+        mesgul={mesgul}
+        hata={hata}
+        sayac={sayac}
+        onGeri={() => router.back()}
+        onKodGonder={() => void kodGonder()}
+        onKodDogrula={() => void kodDogrula()}
+        onSifreKaydet={() => void sifreKaydet()}
+        onTekrarGonder={() => {
+          if (sayac <= 0 && !mesgul) void kodGonder();
+        }}
+        onDon={() => router.replace('/')}
+      />
+    );
 
   return (
     <Screen title="Şifremi Unuttum" onGeri={() => router.back()}>

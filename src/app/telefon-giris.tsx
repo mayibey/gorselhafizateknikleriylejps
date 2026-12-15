@@ -15,6 +15,9 @@ import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Spacing } from '@/constants/theme';
 import { telefonE164, telefonKodDogrula, telefonKodGonder } from '@/lib/auth';
+import { useNewUIGiris } from '@/lib/yeni-ui';
+import { R } from '@/components/yeni-ui/ortak';
+import { YeniTelefonGiris } from '@/components/yeni-ui/sifre';
 
 export default function TelefonGirisScreen() {
   const router = useRouter();
@@ -24,6 +27,7 @@ export default function TelefonGirisScreen() {
   const [mesgul, setMesgul] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
   const [sayac, setSayac] = useState(0); // tekrar gönder bekleme (sn)
+  const yeniUI = useNewUIGiris();
 
   useEffect(() => {
     if (sayac <= 0) return;
@@ -61,6 +65,28 @@ export default function TelefonGirisScreen() {
       setMesgul(false);
     }
   }
+
+  if (yeniUI === null) return <View style={{ flex: 1, backgroundColor: R.krem }} />;
+  if (yeniUI)
+    return (
+      <YeniTelefonGiris
+        adim={adim}
+        telefon={telefon}
+        onTelefon={setTelefon}
+        numaraGoster={e164?.replace('+90', '0') ?? ''}
+        kod={kod}
+        onKod={setKod}
+        mesgul={mesgul}
+        hata={hata}
+        sayac={sayac}
+        onGeri={() => router.back()}
+        onKodGonder={() => void kodGonder()}
+        onDogrula={() => void dogrula()}
+        onTekrarGonder={() => {
+          if (sayac <= 0 && !mesgul) void kodGonder();
+        }}
+      />
+    );
 
   return (
     <Screen title="Telefon ile Giriş" onGeri={() => router.back()}>
