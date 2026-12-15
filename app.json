@@ -65,7 +65,7 @@
         }
       ],
       "adaptiveIcon": {
-        "backgroundColor": "#00030F",
+        "backgroundColor": "#F8F2E4",
         "foregroundImage": "./assets/images/mevzu-icon-adaptive.png"
       },
       "predictiveBackGestureEnabled": false

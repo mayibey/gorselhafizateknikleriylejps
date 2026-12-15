@@ -4,13 +4,19 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (18) — Uygulama simgesi anka oldu; menü geçişinde bulut efekti kalktı (başkan: "evet çevirelim", "göz yoruyor")
+> - Simge: `mevzu-icon-1024.png` ve Android için `mevzu-icon-adaptive.png` krem zeminde anka; app.json zemin rengi #F8F2E4. İLK MAĞAZA BUILD'İYLE görünür, OTA değiştirmez.
+> - BUILD'DE YAPILACAK: yerel `android/` klasörü eski simgeyi taşır → `prebuild --clean` şart. Aynı sürümde giriş ekranı, OTA perdesi ve bildirim logosu (`mevzu-icon-512.png`, hâlâ beyin) anka yapılacak; Play sayfasındaki 512 simge Play Console'dan ayrıca değişir.
+> - Geçiş: yeni temada menü beklemeden değişir, ekran 170 ms'de krem zeminden belirir (`YumusakBelirme`, sekme _layout). Eskisi 1,3 sn sürüyor, menü 0,43 sn bekliyordu. DİĞER KULLANICILARDA bulut efekti duruyor; herkesten kaldırmak için başkana soruldu, "yay" bekliyor.
+> - Tarayıcıda beş sekme ve art arda hızlı basma denendi. Telefon GÖRÜLMEDİ.
+
 > ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
 > - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.
 > - Çekmece şıkların üstüne binmez, en çok ekranın yarısı; işaretlenen ve doğru şık görünecek kadar kendiliğinden kayar. Uzun açıklama çekmece içinde kayar.
 > - Sonuç ekranının düzeni aynı, yalnız düğmeleri yeşil. Cevap, kayıt, puan sinav.tsx'te; eski ekran aynen.
 > - Tarayıcıda 402, 360, 320, 820 eninde ve 50 soruluk denemede bakıldı; 20 soru sonuna kadar çözüldü. 80-100 soruluk deneme ve gerçek telefon GÖRÜLMEDİ.
 > - Test ekranı OTA kimlikleri: 1.0.47 67a35e26, 1.0.46 604430db.
-> - Logo: sade anka çizimleri REDDEDİLDİ ("çok çirkin"). Anka aynen kalır; krem, beyaz, lacivert, koyu yeşil zeminde gösterildi (logo-15ara/zeminler.png), başkan seçimi bekleniyor. Öneri krem. Mağaza simgesi şu an beyin + kitap.
+> - Logo: sade anka çizimleri REDDEDİLDİ ("çok çirkin"). Anka aynen, krem zeminde (anka-krem.png) seçildi.
 
 > ### 15 Ara (16) — Kart ekranı: A seçildi, uygulandı (başkan: "A daha iyi")
 > - Yeni `yeni-ui/kart.tsx`: krem üst satır (Madde N, Kart x/y, Hata bildir), yeşil ilerleme çizgisi, koyu yeşil ses şeridi (çal, sar, süre, hız, Madde metni), Öğrendim / Tekrar göster. Kart görselleri aynı, üstünü bir şey örtmez.

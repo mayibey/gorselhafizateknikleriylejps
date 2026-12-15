@@ -80,6 +80,22 @@ function SisPerdesi({ sinyal, ortada }: { sinyal: number; ortada: () => void }) 
   );
 }
 
+/**
+ * YENİ TEMA GEÇİŞİ (15 Ara 2026, başkan: bulut efekti "göz yoruyor"). Menü beklemeden hemen değişir;
+ * yeni ekran krem zeminden kısa sürede belirir. Alt çubuğun üstüne gelmez, dokunmayı engellemez.
+ */
+const BELIRME_MS = 170;
+function YumusakBelirme({ sinyal, alt }: { sinyal: number; alt: number }) {
+  const ortu = useSharedValue(0);
+  useEffect(() => {
+    if (!sinyal) return;
+    ortu.value = 0.9;
+    ortu.value = withTiming(0, { duration: BELIRME_MS, easing: Easing.out(Easing.quad) });
+  }, [sinyal, ortu]);
+  const stil = useAnimatedStyle(() => ({ opacity: ortu.value }));
+  return <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { bottom: alt, backgroundColor: R.krem }, stil]} />;
+}
+
 const sisSt = StyleSheet.create({
   bulut: {
     position: 'absolute',
@@ -161,11 +177,19 @@ export default function TabsLayout() {
     bekleyenGecis.current?.();
     bekleyenGecis.current = null;
   }, []);
+  const yeniCubuk = o(62) + Math.max(kenar.bottom, 6);
   return (
     <View style={sisSt2.kap}>
     <Tabs
       screenListeners={({ navigation }) =>
-        talimMevzuata
+        yeniTema
+          ? {
+              tabPress: (e: { target?: string }) => {
+                const d = navigation.getState();
+                if (e.target && d.routes[d.index]?.key !== e.target) setSisSinyal((n) => n + 1);
+              },
+            }
+          : talimMevzuata
           ? {
               tabPress: (e: { target?: string; preventDefault: () => void }) => {
                 const hedefKey = e.target;
@@ -195,7 +219,7 @@ export default function TabsLayout() {
           ? {
               backgroundColor: R.kart,
               borderTopColor: R.kenar,
-              height: o(62) + Math.max(kenar.bottom, 6),
+              height: yeniCubuk,
               paddingBottom: Math.max(kenar.bottom, 6),
               paddingTop: 4,
               paddingHorizontal: dar ? 1 : 6,
@@ -267,7 +291,11 @@ export default function TabsLayout() {
       {/* Ara — bar'dan gizli (href:null); üstteki büyüteç ikonundan açılır. */}
       <Tabs.Screen name="ara" options={{ href: null, title: 'Ara' }} />
     </Tabs>
-    {talimMevzuata ? <SisPerdesi sinyal={sisSinyal} ortada={sisOrtada} /> : null}
+    {yeniTema ? (
+      <YumusakBelirme sinyal={sisSinyal} alt={yeniCubuk} />
+    ) : talimMevzuata ? (
+      <SisPerdesi sinyal={sisSinyal} ortada={sisOrtada} />
+    ) : null}
     </View>
   );
 }
