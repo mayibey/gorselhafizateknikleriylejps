@@ -5,6 +5,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText } from '@/components/ui/app-text';
 import { CardFlowMaxWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { type Rutbe, RUTBELER } from '@/lib/rutbe-store';
+import { useNewUI } from '@/lib/yeni-ui';
+import { SecimSayfasi } from '@/components/yeni-ui/secim';
+import { useRouter } from 'expo-router';
 
 type Props = {
   baslik: string;
@@ -16,6 +19,21 @@ type Props = {
 /** Rütbe seçim ekranı — hem onboarding hem rütbe değiştirme kullanır (BransSecici analoğu;
  *  liste DB'den değil sabit RUTBELER'den gelir). */
 export function RutbeSecici({ baslik, altyazi, seciliSlug, onSelect }: Props) {
+  const yeniUI = useNewUI();
+  const router = useRouter();
+  if (yeniUI) {
+    return (
+      <SecimSayfasi
+        baslik={baslik}
+        alt={altyazi}
+        onGeri={() => (router.canGoBack() ? router.back() : undefined)}
+        secenekler={RUTBELER.map((r) => ({ k: r.slug, ad: r.ad }))}
+        secili={seciliSlug}
+        onSec={(k) => onSelect(k as Rutbe)}
+        izgara
+      />
+    );
+  }
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>
       <View style={styles.kolon}>

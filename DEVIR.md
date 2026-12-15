@@ -19,11 +19,13 @@ Başkanın sözü: "aynı mantıkla tüm ekranları sırayla yap, unuttuğun ekr
 - **PARA HARCAYAN İŞ YOK (başkan, 16 Ara gece):** ücretli ses/görsel/API, bulut derleme, kredi alımı önce başkana sorulur. Claude kullanımı ek ücrete geçiyorsa dur, sor.
 - SEÇİMLER: 02 lobi B (açık odalar kaydırmadan görünür) · 03a maç A (oyuncular ayrı, okunur) · 03b sonuç B · 04 oda A (kod+paylaş tek satır) · 05 sıralama B (uzun takma ad sığar) · 06 giriş A (anka krem zeminde) · 07 şifre A (adımlar net) · 08 kurulum A (rütbe 2x2, branşa yer). 09 tur A · 10 ayarlar A · 11 destek B · 13 duyurular B · 15 ödeme A · 16 sonuçlar B · 17 zorlandıkların B · 18 hatırlatma A · 19 Altın Özet A · 21a indirme A · 21b sınav sonucu B · 21c güncelleme A · 22a harita A · 22b oyun içi B · 22c doğru/yanlış A. Yardımcılar (Sonnet) 02-08 ve 14/19/20 çerçevelerini yazıyor; hepsi `src/components/yeni-ui/`. Bitince gözle bak → gece_kayit.sh.
 
+- **EK İSTEK (16 Ara 00:35):** "hiçbir ekranı atlama, hepsini düzeltelim; sabaha masaüstüne hepsini güzelce klasörle, tüm ekranlara bakacağım" → Masaüstünde `Mevzu Yeni Tema Ekranlar/NN Ekran adı/` (1-secenekler, 2-son hali) + en üstte OKU dosyası. Rapordan ÖNCE hazır olacak.
+
 ### Ekran listesi ([ ] bekliyor, [x] bitti)
 - [x] 00 Toplam kart sayısı kaldırma (Scratchpad/toplam.py hazır; profil, konu-test özeti, profil-detay)
 - [x] 01 Arama (ara.tsx): B (süzgeçler tek satır, sonuçlar tek liste)
 - [x] 02 Er Meydanı ana + lobi  - [x] 03 Er Meydanı maç + sonuç  - [ ] 04 Oda + dereceli kuyruk  - [x] 05 Sıralama, lig, geçmiş
-- [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [ ] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
+- [ ] 06 Giriş + kayıt (giris.tsx)  - [ ] 07 Telefonla giriş, şifremi unuttum, şifre yenile  - [x] 08 İlk kurulum: onboarding, branş seç, rütbe seç, isim kapısı
 - [ ] 09 Tanıtım turu
 - [x] 10 Ayarlar: A (yeşil bant yok, düz grup başlığı)  - [x] 11 Destek  - [x] 12 Geri bildirim, promosyon kodu, Telegram bağla  - [ ] 13 Duyurular  - [x] 14 Yasal, kanun seç
 - [x] 15 Ödeme: A

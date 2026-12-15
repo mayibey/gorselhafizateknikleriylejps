@@ -15,6 +15,9 @@ import { AppText } from '@/components/ui/app-text';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { profilKaydet } from '@/lib/auth';
 import { isimBicimle, isimSorunu } from '@/lib/isim-dogrula';
+import { useNewUI } from '@/lib/yeni-ui';
+import { Dugme, Girdi, YeniSayfa } from '@/components/yeni-ui/parcalar';
+import { R, Yazi } from '@/components/yeni-ui/ortak';
 
 /**
  * AD SOYAD TAMAMLAMA KAPISI (9 Eki 2026, başkan). Profilinde ad/soyad boş ya da uydurma olan
@@ -38,6 +41,7 @@ export function IsimTamamla({
   const [soyad, setSoyad] = useState(() => (ilkSoyad && !/\d/.test(ilkSoyad) ? ilkSoyad : ''));
   const [hata, setHata] = useState<string | null>(null);
   const [kaydediliyor, setKaydediliyor] = useState(false);
+  const yeniUI = useNewUI();
 
   async function kaydet() {
     const sorun = isimSorunu(ad, soyad);
@@ -57,6 +61,55 @@ export function IsimTamamla({
     } finally {
       setKaydediliyor(false);
     }
+  }
+
+  if (yeniUI) {
+    return (
+      <YeniSayfa
+        baslik="Ad soyadını tamamla"
+        altSabit={
+          <>
+            <Dugme metin="Kaydet ve devam et" onPress={() => void kaydet()} yukleniyor={kaydediliyor} />
+            <Dugme metin="Hesaptan çık" tur="sade" kucuk onPress={onCikis} />
+          </>
+        }>
+        <Yazi boyut={14.5} renk={R.soluk}>
+          Adın ve soyadın başarı belgene yazılır, ödül ve ceza sisteminde ve sana özel içerik güvenliğinde kullanılır. Lütfen gerçek adını ve soyadını yaz.
+        </Yazi>
+        <Girdi
+          etiket="Ad"
+          ikon="account-outline"
+          value={ad}
+          onChangeText={(t) => {
+            setAd(t);
+            setHata(null);
+          }}
+          placeholder="Adın"
+          autoCapitalize="words"
+          autoComplete="given-name"
+          textContentType="givenName"
+          maxLength={40}
+          returnKeyType="next"
+        />
+        <Girdi
+          etiket="Soyad"
+          ikon="account-outline"
+          value={soyad}
+          onChangeText={(t) => {
+            setSoyad(t);
+            setHata(null);
+          }}
+          placeholder="Soyadın"
+          autoCapitalize="words"
+          autoComplete="family-name"
+          textContentType="familyName"
+          maxLength={40}
+          returnKeyType="done"
+          onSubmitEditing={() => void kaydet()}
+          hata={hata}
+        />
+      </YeniSayfa>
+    );
   }
 
   return (

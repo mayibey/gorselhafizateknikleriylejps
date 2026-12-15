@@ -8,6 +8,7 @@ import { AuthEkrani } from '@/components/auth/auth-ekrani';
 import { DekoratifArkaplan } from '@/components/auth/dekoratif-arkaplan';
 import { KarakterFigur } from '@/components/auth/karakter-figur';
 import { SecimKutu } from '@/components/auth/secim-kutu';
+import { KurulumEkrani } from '@/components/yeni-ui/secim';
 import { AppText } from '@/components/ui/app-text';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { getBranches } from '@/db/database';
@@ -17,6 +18,7 @@ import { useBrans } from '@/lib/brans-context';
 import { type Rutbe, RUTBELER } from '@/lib/rutbe-store';
 import { useRutbe } from '@/lib/rutbe-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUIGiris } from '@/lib/yeni-ui';
 
 /**
  * İlk açılış akışı: ZORUNLU giriş/kayıt (AuthEkrani) → GÖREV (branş/rütbe) → (sonra _layout Tanıtım
@@ -47,6 +49,7 @@ export default function OnboardingScreen() {
 // --- Görev adımı: yalnız branş/rütbe (işlevsel; hangi mevzuatın gösterileceğini belirler) ---
 function GorevAdim({ onTamam }: { onTamam: () => void }) {
   const yeniAd = useKisiselOzellik('sade-adlar');
+  const yeniUI = useNewUIGiris();
   const { setBrans } = useBrans();
   const { setRutbe } = useRutbe();
   const [brans, setBransSec] = useState<string | null>(null);
@@ -85,6 +88,26 @@ function GorevAdim({ onTamam }: { onTamam: () => void }) {
     } finally {
       setMesgul(false);
     }
+  }
+
+  // Bayrak henüz okunmadıysa düz krem zemin (eski ekran bir an görünmesin).
+  if (yeniUI === null) return <View style={styles.safe} />;
+  if (yeniUI) {
+    return (
+      <KurulumEkrani
+        baslik="Rütbe ve branşını seç"
+        alt="Sana doğru mevzuatı göstermemiz için."
+        rutbeler={RUTBELER.map((r) => ({ k: r.slug, ad: r.ad }))}
+        rutbe={rutbe}
+        onRutbe={(k) => setRutbeSec(k as Rutbe)}
+        branslar={branslar.map((b) => ({ k: b.slug, ad: b.ad }))}
+        brans={brans}
+        onBrans={setBransSec}
+        hata={hata}
+        mesgul={mesgul}
+        onDevam={() => void kaydet()}
+      />
+    );
   }
 
   return (

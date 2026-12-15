@@ -9,6 +9,9 @@ import { getBranches } from '@/db/database';
 import { SEED_BRANCHES } from '@/db/seed';
 import type { Branch } from '@/db/schema';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useNewUI } from '@/lib/yeni-ui';
+import { SecimSayfasi } from '@/components/yeni-ui/secim';
+import { useRouter } from 'expo-router';
 
 type Props = {
   baslik: string;
@@ -22,6 +25,8 @@ export function BransSecici({ baslik, altyazi, seciliSlug, onSelect }: Props) {
   const [branches, setBranches] = useState<Branch[] | null>(null);
   // Gece dili (bayraklı) — hem onboarding hem Ayarlar'dan gelen değişim aynı kabuğu kullanır.
   const gece = useKisiselOzellik('talim-mevzuata');
+  const yeniUI = useNewUI();
+  const router = useRouter();
 
   useEffect(() => {
     // Sabit liste yedeği (30 Eyl): veritabanı boş/hatalı dönerse liste boş kalmasın.
@@ -29,6 +34,19 @@ export function BransSecici({ baslik, altyazi, seciliSlug, onSelect }: Props) {
       .then((bs) => setBranches(bs.length > 0 ? bs : SEED_BRANCHES))
       .catch(() => setBranches(SEED_BRANCHES));
   }, []);
+
+  if (yeniUI) {
+    return (
+      <SecimSayfasi
+        baslik={baslik}
+        alt={altyazi}
+        onGeri={() => (router.canGoBack() ? router.back() : undefined)}
+        secenekler={(branches ?? []).map((b) => ({ k: b.slug, ad: b.ad }))}
+        secili={seciliSlug}
+        onSec={onSelect}
+      />
+    );
+  }
 
   return (
     <SafeAreaView
