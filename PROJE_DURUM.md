@@ -11,7 +11,7 @@
 > - Tarayıcıda beş sekme ve art arda hızlı basma denendi. Telefon GÖRÜLMEDİ.
 
 > - Menü geçişi OTA kimlikleri: 1.0.47 e99d4757, 1.0.46 544a72e0.
-> - Ana sayfa üstü A/B soruldu (secim-15ara/9-anasayfa-ust.png): solda anka logosu; A slogansız, B slogan yerine gerçek ilerleme. Öneri B, başkan seçimi bekleniyor.
+> - Ana sayfa üstü: başkanın fikri, fotoğraf en üstten başlasın, anka logosu ve profil gökyüzünün üstünde dursun. Taslak secim-15ara/10-ust-foto.png (A yazısız, B ilerlemeli); öneri A, başkan onayı bekleniyor.
 
 > ### 15 Ara (17) — Test çözme ekranı: B seçildi, uygulandı (başkan: "b olsun ama yanlışta kırmızı zemin, doğruda yeşil")
 > - Yeni `yeni-ui/test.tsx`: üstte soru başına renk (25 soruya kadar yuvarlak, fazlasında ince dilim), büyük soru yazısı, tek kartta şıklar, altta çekmece (doğruda yeşil, yanlışta kırmızı): açıklama, dayanak, ilgili kart, Önceki / Sonraki.
