@@ -4,6 +4,10 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 15 Ara (7) — Her cihazda tek ekran ölçeği (başkan isteği)
+> - `ortak.tsx` `Sigdir` (YeniEkran `sigdir`): ekranı ölçer, içerik taşarsa sayfanın tamamını aynı oranda küçültür; kaydırma yok. Büyük yazı ayarını da kapsar (cihazda ölçülmedi). Başka ekranda da kullanılabilir.
+> - Tarayıcıda 320x568, 360x640, 402x870, 412x915, 820x1180 ve uçuk 280x420, 400x420, 300x330 ölçülerinde sığdı. OTA gönderildi (yalnız başkan + Kemalettin), telefonda görülmedi.
+
 > ### 15 Ara (6) — Ana Sayfa TEK EKRAN (başkan: "aşağı kaydırmak istemiyorum")
 > - Kapak kalan boşluğa göre esner; Kaldığın Yer yan düzen; unutulanlar + son deneme küçük kutu (unutulanlar pencerede açılır); Duyurular bölümü kalktı, zil yeter. Müşterek kanunda kısa ad ("Disiplin (7068)").
 > - 402x870, 360x740, 375x667 ölçülerinde tarayıcıda kaydırmasız sığdı. OTA gönderildi (yalnız başkan + Kemalettin), telefonda görülmedi.

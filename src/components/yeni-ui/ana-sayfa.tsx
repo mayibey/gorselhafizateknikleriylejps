@@ -10,7 +10,7 @@
  * listesine girdi (kart + madde + test, yapılan işaretlenir), unutulan kanunlar, Eksik Taraması ve
  * son deneme geldi; eski kullanıcıda kapak kısa, duyuru yalnız yeniyse görünür.
  * TEK EKRAN (15 Ara, başkan: "aşağı kaydırmak istemiyorum"): kapak kalan boşluğa göre esner,
- * alttakiler küçük kutu. Yalnız çok küçük ekranda / büyük yazı ayarında taşarsa kayar.
+ * alttakiler küçük kutu. Taşarsa bütün sayfa küçülür (ortak.tsx Sigdir).
  * Duyurular bölümü kalktı, zildeki kırmızı nokta haber verir.
  * Veri: zayıf havuz sayıları index.tsx'ten prop; kaldığın yer, kimlik ve duyurular burada okunur.
  */
@@ -19,10 +19,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Image, Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { DUELLO_KANUNLAR } from '@/lib/er-meydani-mantik';
-import { MaxContentWidth } from '@/constants/theme';
 import { getAllCards, getBolumKartIds, getBolumler, getCardsByBolum, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
 import { profilGetir } from '@/lib/auth';
 import { useBrans } from '@/lib/brans-context';
@@ -319,8 +318,6 @@ function useKimlik(): { ad: string | null; harf: string; rutbeAd: string | null 
 export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   const router = useRouter();
   const kaldigin = useKaldiginYer();
-  const { width } = useWindowDimensions();
-  const ekranGen = Math.min(width, MaxContentWidth);
   // Kaldığı konu yoksa (yalnız test çözmüş olsa da) başlangıç kartı görünür; boş kart kalmaz.
   const konuYok = kaldigin.hazir && !kaldigin.veri && !kaldigin.hepsiBitti;
   const yeniKullanici = konuYok && p.hicCalisilan;
@@ -367,7 +364,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   return (
     <YeniEkran zemin="krem" sigdir>
       <UstSatir />
-      <Kapak gen={ekranGen} />
+      <Kapak />
 
       {konuYok ? (
         <View style={[s.kart, s.anaKart]}>
@@ -664,11 +661,11 @@ function Kutu(k: {
 }
 
 /** Kapak: ekranda kalan boşluğu doldurur; kısa kalınca askerin beresi kesilmeyecek şekilde kayar. */
-function Kapak({ gen }: { gen: number }) {
-  const [boy, setBoy] = useState(0);
+function Kapak() {
+  const [{ gen, boy }, setOlcu] = useState({ gen: 0, boy: 0 });
   const tam = Math.max(gen / KAPAK_ORAN, boy);
   return (
-    <View style={s.kapakKap} onLayout={(e) => setBoy(e.nativeEvent.layout.height)}>
+    <View style={s.kapakKap} onLayout={(e) => setOlcu({ gen: e.nativeEvent.layout.width, boy: e.nativeEvent.layout.height })}>
       <Image
         source={GORSEL.kapak}
         style={[s.kapak, { width: gen, height: tam, top: -Math.min(tam - boy, tam * 0.13) }]}
@@ -816,7 +813,7 @@ const s = StyleSheet.create({
   harfHalka: { width: o(48), height: o(48), borderRadius: o(24), padding: 2, backgroundColor: R.altin },
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
-  kapakKap: { marginHorizontal: -16, overflow: 'hidden', flexGrow: 1, flexShrink: 1, flexBasis: o(96), minHeight: o(96), maxHeight: o(300) },
+  kapakKap: { marginHorizontal: -16, overflow: 'hidden', flexGrow: 1, flexShrink: 1, flexBasis: o(96), minHeight: o(96) },
   kapak: { position: 'absolute', left: 0 },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '28%' },
   slogan: { position: 'absolute', right: 18, top: 8, alignItems: 'flex-end' },

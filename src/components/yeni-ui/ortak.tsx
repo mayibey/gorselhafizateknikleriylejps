@@ -7,7 +7,7 @@
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useRef, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import {
   Animated,
   Pressable,
@@ -432,6 +432,45 @@ export function EkranBaslik({ baslik, sag }: { baslik: string; sag?: ReactNode }
 }
 
 /** Yeni tema ekran kabı: açık zemin + kaydırılan içerik (alt bar payı dahil). */
+/**
+ * HER CİHAZDA TEK EKRAN (15 Ara 2026, başkan: "cihazın boyutu ne olursa olsun tek ekrana sığsın").
+ * Gövde ekranın boyunu doldurur; içindeki esnek parça (kapak) boşluğu alır. İçerik yine de taşarsa
+ * (küçük telefon, büyük yazı ayarı) sayfanın TAMAMI aynı oranda küçülür: gövde H/k boyunda, W/k
+ * eninde yerleşir, k ile ölçeklenir. k yalnız küçülür (aç-kapa titremesi olmasın); ekran ölçüsü
+ * değişince baştan ölçülür.
+ */
+function Sigdir({ children }: { children?: ReactNode }) {
+  const [kap, setKap] = useState({ w: 0, h: 0 });
+  const [k, setK] = useState(1);
+  // Çok geniş ekranda (tablet) içerik ortalanır.
+  const w = Math.min(kap.w / k, MaxContentWidth / k);
+  const h = kap.h / k;
+  return (
+    <View
+      style={st.sigdirKap}
+      onLayout={(e) => {
+        const { width, height } = e.nativeEvent.layout;
+        if (Math.abs(width - kap.w) < 1 && Math.abs(height - kap.h) < 1) return;
+        setKap({ w: width, h: height });
+        setK(1);
+      }}>
+      {kap.h > 0 ? (
+        <View
+          onLayout={(e) => {
+            const boy = e.nativeEvent.layout.height;
+            if (boy > h + 1) setK((eski) => Math.min(eski, kap.h / boy));
+          }}
+          style={[
+            st.sigdirGovde,
+            { width: w, minHeight: h, left: (kap.w - w) / 2, top: (kap.h - h) / 2, transform: [{ scale: k }] },
+          ]}>
+          {children}
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
 export function YeniEkran({
   children,
   ust,
@@ -444,7 +483,7 @@ export function YeniEkran({
   ust?: ReactNode;
   /** 'krem': Ana Sayfa tasarımının krem zemini (15 Ara). Verilmezse açık mavi degrade. */
   zemin?: 'krem';
-  /** true: gövde ekran boyunu doldurur (esnek parça içerir); yalnız taşarsa kayar. */
+  /** true: sayfa HER cihazda tek ekrana sığar, kaymaz (bkz. Sigdir). */
   sigdir?: boolean;
   /** Verilirse dikey kaydırma konumu bu değere akar (kaydırmaya bağlı efektler için). */
   kaydirma?: Animated.Value;
@@ -456,9 +495,8 @@ export function YeniEkran({
       {zemin === 'krem' ? null : <YeniZemin />}
       <StatusBar style="dark" />
       {ust}
-      <Animated.ScrollView
-        contentContainerStyle={[st.ekranIcerik, sigdir && st.ekranIcerikSigdir]}
-        alwaysBounceVertical={!sigdir}
+      {sigdir ? <Sigdir>{children}</Sigdir> : <Animated.ScrollView
+        contentContainerStyle={st.ekranIcerik}
         keyboardShouldPersistTaps="handled"
         scrollEnabled={!kaydirmaKapali}
         scrollEventThrottle={16}
@@ -467,8 +505,8 @@ export function YeniEkran({
             ? Animated.event([{ nativeEvent: { contentOffset: { y: kaydirma } } }], { useNativeDriver: true })
             : undefined
         }>
-        <View style={[st.ekranGovde, sigdir && st.ekranGovdeSigdir]}>{children}</View>
-      </Animated.ScrollView>
+        <View style={st.ekranGovde}>{children}</View>
+      </Animated.ScrollView>}
     </SafeAreaView>
   );
 }
@@ -507,8 +545,8 @@ export const st = StyleSheet.create({
   esnek: { flex: 1 },
   ekran: { flex: 1, backgroundColor: YR.zeminUst, overflow: 'hidden' },
   ekranIcerik: { flexGrow: 1, alignItems: 'center', paddingBottom: 112 },
-  ekranIcerikSigdir: { paddingBottom: 10 },
-  ekranGovdeSigdir: { flexGrow: 1, paddingTop: 4, gap: 10 },
+  sigdirKap: { flex: 1, overflow: 'hidden' },
+  sigdirGovde: { position: 'absolute', paddingHorizontal: 16, paddingTop: 4, paddingBottom: 10, gap: 10 },
   ekranGovde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 8, gap: 14 },
   cam: {
     backgroundColor: YR.cam,
