@@ -4,9 +4,10 @@
  * Konu türleri açık kaynaktan (docs/MULAKAT_ARASTIRMA.md 7. bölüm), soru ve cevaplar bizim yazımımız;
  * çıkmış soru DEĞİLDİR, öyle yazılmaz.
  */
-import type { Kart, Tur } from './mulakat';
+import type { Nokta } from '../lib/mulakat-puan';
+import { kartlar, type Gecis, type Kart, type Tur } from './mulakat';
 
-export type Konu = 'kisi' | 'atasozu' | 'inkilap' | 'kitap' | 'guncel' | 'dusun' | 'kultur';
+export type Konu = 'kisi' | 'brans' | 'liderlik' | 'ozet' | 'atasozu' | 'inkilap' | 'kitap' | 'guncel' | 'dusun' | 'kultur';
 
 type Soru = [soru: string, cevap: string, takip?: string];
 
@@ -14,7 +15,7 @@ export const KONULAR: {
   k: Konu;
   ad: string;
   alt: string;
-  ikon: 'account-heart-outline' | 'comment-quote-outline' | 'flag-outline' | 'bookshelf' | 'newspaper-variant-outline' | 'head-question-outline' | 'earth';
+  ikon: 'account-heart-outline' | 'comment-quote-outline' | 'flag-outline' | 'bookshelf' | 'newspaper-variant-outline' | 'head-question-outline' | 'earth' | 'badge-account-outline' | 'compass-outline' | 'book-open-page-variant-outline';
   tur: Tur;
   adimlar: string[];
   sorular: Soru[];
@@ -23,19 +24,32 @@ export const KONULAR: {
     k: 'kisi', ad: 'Seni tanımak için', alt: 'Neden istiyorsun, nasıl birisin', ikon: 'account-heart-outline', tur: 'tanitim',
     adimlar: ['Soruya ilk cümlede cevap ver.', 'Kendi hayatından bir örnek söyle.', 'Kısa kes, gerisini onlar sorar.'],
     sorular: [
-      ['Bu mesleği neden seçtin?', 'Düzenli bir hayatı ve insanlara yardım etmeyi sevdiğim için seçtim. Göreve başlayınca vatandaşın en zor anında yanında olmanın nasıl bir duygu olduğunu gördüm. Bugün yeniden seçecek olsam yine aynı mesleği seçerim.', 'Mesleğin en zor yanı sence nedir?'],
-      ['Seni diğer adaylardan ayıran nedir?', 'Diğer adayları tanımadığım için onlarla kıyaslama yapamam. Kendim için şunu söyleyebilirim: Başladığım işi yarım bırakmam ve hata yaptığımda saklamam. Birlikte çalıştığım arkadaşlarım da zor işlerde bana güvenir.'],
-      ['Beş yıl sonra kendini nerede görüyorsun?', 'Bu geçişi kazanmış, yeni görevini iyi öğrenmiş ve yanındaki personeli yetiştiren biri olarak görüyorum. Bu arada bir yabancı dilde kendimi ilerletmek istiyorum.', 'Bunun için şimdiden ne yapıyorsun?'],
-      ['Kazanamazsan ne yaparsın?', 'Üzülürüm ama görevimi aynı özenle sürdürürüm. Önce nerede eksik kaldığımı anlamaya çalışırım. Sonra o eksiği kapatıp hakkım varsa yeniden denerim.'],
+      ['Asker olmayı, bu mesleği neden seçtin?', 'Düzenli bir hayatı ve insanlara yardım etmeyi sevdiğim için seçtim. Göreve başlayınca vatandaşın en zor anında yanında olmanın nasıl bir duygu olduğunu gördüm. Bugün yeniden seçecek olsam yine aynı mesleği seçerim.', 'Mesleğin en zor yanı sence nedir?'],
+      ['Bu mülakata giren diğer adaylardan seni ayıran nedir?', 'Diğer adayları tanımadığım için onlarla kıyaslama yapamam. Kendim için şunu söyleyebilirim: Başladığım işi yarım bırakmam ve hata yaptığımda saklamam. Birlikte çalıştığım arkadaşlarım da zor işlerde bana güvenir.'],
+      ['{Hedef} olursan beş yıl sonra kendini nerede görüyorsun?', 'Bu geçişi kazanmış, yeni görevini iyi öğrenmiş ve yanındaki personeli yetiştiren biri olarak görüyorum. Bu arada bir yabancı dilde kendimi ilerletmek istiyorum.', 'Bunun için şimdiden ne yapıyorsun?'],
+      ['Bu mülakatı kazanamazsan ne yaparsın?', 'Üzülürüm ama görevimi aynı özenle sürdürürüm. Önce nerede eksik kaldığımı anlamaya çalışırım. Sonra o eksiği kapatıp hakkım varsa yeniden denerim.'],
       ['Hayatında seni en çok etkileyen kişi kim?', 'Babam. Sabırlı bir insandı ve söz verdiği işi mutlaka yapardı. Ondan, insanın itibarını sözünü tutarak kazandığını öğrendim. (Buraya seni gerçekten etkileyen kişiyi koy.)'],
-      ['Seni en çok ne sinirlendirir?', 'Haksızlık yapıldığını görmek beni rahatsız eder. Eskiden hemen tepki verirdim, şimdi önce olayı tam öğrenmeye çalışıyorum. Öfkeyle verilen karar çoğu zaman yeni bir haksızlık doğuruyor.', 'Seni şimdi haksız yere eleştirsem ne yaparsın?'],
-      ['Boş zamanında ne yaparsın?', 'Haftada birkaç gün koşuyorum, çünkü hem bedenimi hem kafamı dinlendiriyor. Akşamları da kitap okumaya çalışıyorum. Ailemle vakit geçirmeyi ayrıca önemsiyorum.', 'En son hangi kitabı okudun?'],
-      ['Bugüne kadar verdiğin en zor karar neydi?', 'Ailemden uzak bir yerde göreve başlamak benim için zor bir karardı. Önce ailemle konuştum, sonra iyi ve kötü yanlarını yazdım. Kararı verdikten sonra da arkasında durdum. (Kendi kararını anlat.)'],
-      ['Arkadaşların seni üç kelimeyle anlatsa ne derler?', 'Sakin, güvenilir ve biraz da titiz derler. Titizliğim bazen işi uzatıyor, bunun farkındayım ve dengelemeye çalışıyorum.', 'Seni sevmeyen biri ne derdi?'],
-      ['Ailen bu kararına ne diyor?', 'Ailemle en baştan açık konuştum. Tayinin, nöbetin ve uzak kalmanın bu mesleğin parçası olduğunu biliyorlar. Kaygıları var ama arkamda duruyorlar.'],
-      ['Başarısız olduğun bir işi anlatır mısın?', 'Bir sınava plansız çalıştığım için kazanamadım. O zaman çalışmak ile planlı çalışmak arasındaki farkı anladım. Sonraki sınavda haftalık plan yaptım ve sonucum yükseldi. (Kendi yaşadığını anlat.)'],
-      ['Heyecanlı mısın?', 'Evet, biraz heyecanlıyım, çünkü bu mülakat benim için önemli. Ama heyecanım düşünmeme engel olmuyor. Konuştukça azalıyor.'],
+      ['Görevde ve günlük hayatta seni en çok ne sinirlendirir?', 'Haksızlık yapıldığını görmek beni rahatsız eder. Eskiden hemen tepki verirdim, şimdi önce olayı tam öğrenmeye çalışıyorum. Öfkeyle verilen karar çoğu zaman yeni bir haksızlık doğuruyor.', 'Seni şimdi haksız yere eleştirsem ne yaparsın?'],
+      ['Görev dışındaki boş zamanında ne yaparsın?', 'Haftada birkaç gün koşuyorum, çünkü hem bedenimi hem kafamı dinlendiriyor. Akşamları da kitap okumaya çalışıyorum. Ailemle vakit geçirmeyi ayrıca önemsiyorum.', 'En son hangi kitabı okudun?'],
+      ['Hayatında verdiğin en zor karar neydi? Nasıl verdin?', 'Ailemden uzak bir yerde göreve başlamak benim için zor bir karardı. Önce ailemle konuştum, sonra iyi ve kötü yanlarını yazdım. Kararı verdikten sonra da arkasında durdum. (Kendi kararını anlat.)'],
+      ['Birlikte görev yaptığın arkadaşların seni üç kelimeyle anlatsa ne derler?', 'Sakin, güvenilir ve biraz da titiz derler. Titizliğim bazen işi uzatıyor, bunun farkındayım ve dengelemeye çalışıyorum.', 'Seni sevmeyen biri ne derdi?'],
+      ['{Hedef} olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?', '{Hedef} olmak istediğimi ailemle en baştan açıkça konuştum. Tayinin, nöbetin ve uzak kalmanın bu mesleğin parçası olduğunu biliyorlar. Kaygıları var, çünkü bazen uzun süre görüşemiyoruz. Yine de bu kararı birlikte verdik ve arkamda duruyorlar.', 'Eşin ya da ailen tayin yerine gelmek istemezse ne yaparsın?'],
+      ['Başaramadığın bir işi ve bundan ne öğrendiğini anlatır mısın?', 'Bir sınava plansız çalıştığım için kazanamadım. O zaman çalışmak ile planlı çalışmak arasındaki farkı anladım. Sonraki sınavda haftalık plan yaptım ve sonucum yükseldi. (Kendi yaşadığını anlat.)'],
+      ['Şu anda komisyonun karşısında heyecanlı mısın?', 'Evet, biraz heyecanlıyım, çünkü bu mülakat benim için önemli. Ama heyecanım düşünmeme engel olmuyor. Konuştukça azalıyor.'],
     ],
+  },
+  // Bu üç konunun soruları mulakat.ts'ten gelir (branşa ve geçişe göre değişir).
+  {
+    k: 'brans', ad: 'Branşın', alt: 'Ne iş yaparsın, ne değişiyor', ikon: 'badge-account-outline', tur: 'gelisim',
+    adimlar: ['İşini, bilmeyen birine anlatır gibi söyle.', 'Kendi yaptığın bir işi örnek ver.', 'Görevine katkısını söyle.'], sorular: [],
+  },
+  {
+    k: 'liderlik', ad: 'Liderlik ve ani durum', alt: 'Böyle bir olayda ne yaparsın', ikon: 'compass-outline', tur: 'liderlik',
+    adimlar: ['Önce can güvenliğini sağla.', 'Durumu anla ve üstüne bildir.', 'Görev dağıt, kimin ne yapacağını söyle.', 'Sonucu takip et.'], sorular: [],
+  },
+  {
+    k: 'ozet', ad: 'Okuduğunu özetleme', alt: 'Kısa bir parçayı oku, anlat', ikon: 'book-open-page-variant-outline', tur: 'metin',
+    adimlar: ['Parçayı bir kez baştan sona oku.', 'Önce ana fikri, sonra iki destekleyici bilgiyi söyle.', 'Günlük hayattan ya da görevden bir örnekle bitir.'], sorular: [],
   },
   {
     k: 'atasozu', ad: 'Atasözü ve deyim', alt: 'Ne anlatıyor, açıkla', ikon: 'comment-quote-outline', tur: 'metin',
@@ -126,15 +140,15 @@ export const KONULAR: {
       ['Batan bir gemide altı kişi var, filikada dört kişilik yer var. Nasıl karar verirsin?', 'Önce herkesi kurtaracak bir yol ararım. Can yeleği, tahta ya da sırayla tutunma olabilir. Yol yoksa çocuklara ve yardıma muhtaç olanlara öncelik veririm ve kendimi son sıraya koyarım. Böyle bir kararı makama ya da paraya göre vermem.', 'Kendini geride bırakman doğru mu, seni bekleyen bir ailen var?'],
       ['En yakın arkadaşının görevde hırsızlık yaptığını gördün. Ne yaparsın?', 'Arkadaşım olması durumu değiştirmez, amirime bildiririm. Göz yumarsam suça ortak olurum ve birliğin malını koruyamam. Üzülürüm ama arkadaşlık, suçu gizlemek değildir.', 'Sana yalvarsa ne dersin?'],
       ['Adalet ile merhamet çatışırsa hangisini seçersin?', 'Görevde önce adalet gelir, çünkü kural kişiye göre değişirse güven kalmaz. Ama adaleti uygularken insanı kırmadan davranabilirim. Merhamet, kuralı bozmakla değil, davranış biçimiyle gösterilir.'],
-      ['Adalet ile eşitlik aynı şey midir?', 'Aynı şey değildir. Eşitlik herkese aynısını vermektir. Adalet ise herkese hakkını ve ihtiyacını vermektir. Sağlam bir kişiyle yaralı bir kişiye aynı yükü taşıtmak eşit olabilir ama adil olmaz.'],
-      ['Çok para mı, itibar mı?', 'İtibarı seçerim. Para kaybedilirse yeniden kazanılır, güven kaybedilirse kolay geri gelmez. Geçinmek için para elbette gerekir ama beni bu meslekte tutan şey, işimi onurumla yapmaktır.'],
-      ['Disiplin sence nedir?', 'Kimse görmese de yapılması gerekeni yapmaktır. Yalnız cezadan korkarak uyulan kural, denetim kalkınca biter. Gerçek disiplin, insanın işin nedenini anlayıp kendiliğinden uymasıdır.', 'Disiplin ile korku arasında ne fark var?'],
-      ['Cesaret korkusuzluk mudur?', 'Hayır. Korku insanı tehlikeye karşı uyarır. Cesaret, korktuğun hâlde düşünerek doğru olanı yapmaktır. Tehlikeyi görmeden atılmak cesaret değil, tedbirsizliktir.'],
-      ['Sana rüşvet teklif edilirse ne yaparsın?', 'Kesin bir dille reddederim ve bunun suç olduğunu söylerim. Amirime bildirir, gerekli işlemi yaparım. Miktarın küçük ya da büyük olması sonucu değiştirmez.', 'Çok zor durumda olsan ve kimse bilmeyecek olsa?'],
-      ['Önündeki kalemi bana satar mısın?', 'Önce size sorardım: Ne sıklıkla yazıyorsunuz, en çok neye kızıyorsunuz? Cevabınıza göre anlatırdım. Örneğin imza atarken mürekkebin bitmesi sizi rahatsız ediyorsa size uzun süre yazan bir kalem öneririm. İhtiyacı bilmeden ikna etmek zordur.'],
+      ['Adalet ile eşitlik aynı şey midir? Bir örnekle açıkla.', 'Aynı şey değildir. Eşitlik herkese aynısını vermektir. Adalet ise herkese hakkını ve ihtiyacını vermektir. Sağlam bir kişiyle yaralı bir kişiye aynı yükü taşıtmak eşit olabilir ama adil olmaz.'],
+      ['Çok para kazanmak mı, saygın biri olmak mı senin için daha önemli? Neden?', 'İtibarı seçerim. Para kaybedilirse yeniden kazanılır, güven kaybedilirse kolay geri gelmez. Geçinmek için para elbette gerekir ama beni bu meslekte tutan şey, işimi onurumla yapmaktır.'],
+      ['Sence disiplin nedir?', 'Kimse görmese de yapılması gerekeni yapmaktır. Yalnız cezadan korkarak uyulan kural, denetim kalkınca biter. Gerçek disiplin, insanın işin nedenini anlayıp kendiliğinden uymasıdır.', 'Disiplin ile korku arasında ne fark var?'],
+      ['Cesur olmak, hiç korkmamak mıdır?', 'Hayır. Korku insanı tehlikeye karşı uyarır. Cesaret, korktuğun hâlde düşünerek doğru olanı yapmaktır. Tehlikeyi görmeden atılmak cesaret değil, tedbirsizliktir.'],
+      ['Görev sırasında sana rüşvet teklif edilirse ne yaparsın?', 'Kesin bir dille reddederim ve bunun suç olduğunu söylerim. Amirime bildirir, gerekli işlemi yaparım. Miktarın küçük ya da büyük olması sonucu değiştirmez.', 'Çok zor durumda olsan ve kimse bilmeyecek olsa?'],
+      ['Önündeki kalemi bize satmaya çalış. Bizi nasıl ikna edersin?', 'Önce size sorardım: Ne sıklıkla yazıyorsunuz, en çok neye kızıyorsunuz? Cevabınıza göre anlatırdım. Örneğin imza atarken mürekkebin bitmesi sizi rahatsız ediyorsa size uzun süre yazan bir kalem öneririm. İhtiyacı bilmeden ikna etmek zordur.'],
       ['Bir günlüğüne görünmez olsan ne yapardın?', 'Merak ettiğim yerleri gezerdim. Ama başkasının evine ya da özeline girmezdim. Bence bu sorunun asıl konusu, insanın kimse görmezken nasıl davrandığı. Ben görünürken yapmayacağım şeyi görünmezken de yapmam.'],
-      ['Hayatını değiştirecek tek bir şeyi geri alabilsen neyi alırdın?', 'Gençken kaybettiğim zamanı geri almak isterdim. Daha çok okur, bir dil öğrenirdim. Yine de hatalarımın beni bugüne getirdiğini düşünüyorum. Bugün o eksiği kapatmaya çalışıyorum.'],
-      ['Bu odada bize sormak istediğin bir şey var mı?', 'Teşekkür ederim, beni dinlediğiniz için memnun oldum. Yeni görevimde ilk aylarda en çok hangi konuda kendimi geliştirmemi önerirsiniz? Bunu bilmek hazırlığıma yardımcı olur.'],
+      ['Hayatında tek bir şeyi geri alabilsen neyi geri alırdın? Neden?', 'Gençken kaybettiğim zamanı geri almak isterdim. Daha çok okur, bir dil öğrenirdim. Yine de hatalarımın beni bugüne getirdiğini düşünüyorum. Bugün o eksiği kapatmaya çalışıyorum.'],
+      ['Mülakatın sonunda komisyona sormak istediğin bir şey var mı?', 'Teşekkür ederim, beni dinlediğiniz için memnun oldum. Yeni görevimde ilk aylarda en çok hangi konuda kendimi geliştirmemi önerirsiniz? Bunu bilmek hazırlığıma yardımcı olur.'],
     ],
   },
   {
@@ -159,7 +173,102 @@ export const KONULAR: {
   },
 ];
 
-/** Konunun soruları, prova ve zarf akışında kullanılan kart biçiminde. */
-export const ZARFLAR: (Kart & { konu: Konu })[] = KONULAR.flatMap((b) =>
-  b.sorular.map(([soru, ornek, takip], i) => ({ id: `z-${b.k}-${i + 1}`, konu: b.k, tur: b.tur, soru, ornek, adimlar: b.adimlar, takip: takip ? [takip] : [] })),
-);
+/** Bilgi sorularında cevapta geçmesi beklenen noktalar: 'görünen ad:kök|kök;...'. Kök kelime başında aranır. */
+const NOKTALAR: Record<string, string> = {
+  'z-atasozu-1': 'birlikte çalışmak:birlik|beraber|ekip|yardımlaş|dayanış;tek başına yetmemek:tek baş|tek kişi|yalnız;güçlenmek, iyi sonuç:güç|sonuç|başar|büyü|kolay',
+  'z-atasozu-2': 'küçük yaş:küçük|çocuk|erken|genç|yaşken;eğitim:eğit|öğren|öğret|terbiye;alışkanlık kalıcı olur:alışkanlık|kalıcı|yıllar|huy|ileride|değiş',
+  'z-atasozu-3': 'ileride lazım olmak:ileri|lazım|gerek|gün gel|işe yara;saklamak, tutumlu olmak:sakla|tutum|atma|biriktir;hazırlıklı olmak:hazır|tedbir|önlem',
+  'z-atasozu-4': 'zorluk görmüş olmak:zor|sıkıntı|çile|tecrübe;dayanıklılık:dayan|güçlü|alışkın|alışmış;etkilenmemek:etkilen|yılma|sarsıl|kolay',
+  'z-atasozu-5': 'karşılık görmek:karşılı|sonuc|sonuç;yapılan davranış:yap|davran|emek|iyilik|kötülük',
+  'z-atasozu-6': 'söz söyleyen çok olmak:çok|herkes|fazla|kalabalık;karar:karar;gecikmek:gecik|geç |uza;tek sorumlu:tek|bir kişi|komutan|lider|sorumlu',
+  'z-atasozu-7': 'küçük birikim:küçük|azar|az |birik;zaman ve sabır:zaman|sabır|her gün|düzenli|yıl;büyük sonuç:büyük|çok|sonuç',
+  'z-atasozu-8': 'gerçek dost:dost|arkadaş;doğruyu söylemek:doğru|gerçeğ|hata|eleştir;hoşa gitmese de:hoş|kır|acı|üz',
+  'z-atasozu-9': 'çevreden etkilenmek:etkile|benze|örnek al|uyar;birlikte olunan kişiler:arkadaş|çevre|birlikte|kişi|ekip',
+  'z-atasozu-10': 'danışmak:danış|sor|fikir;bilgili olsak bile:bilgi|bilse|tecrübe;başkasının bilgisi:başka|bilen|tanıyan|uzman',
+  'z-atasozu-11': 'öfke:öfke|sinir|kızgın;kendine zarar vermek:kendi|zarar|haksız;sakin kalmak:sakin|kontrol|sabır|sabret|güven',
+  'z-atasozu-12': 'işin tehlikesi:tehlike|risk;uğraşılan iş:iş|uğraş|meslek;tedbir almak:tedbir|önlem|dikkat',
+  'z-atasozu-13': 'kötü iş, suç:kötü|suç|hırsız|yanlış;bahane hazırlamak:bahane|gizle|önceden|kılıf;araştırmak:delil|araştır|incele|sorgula|inan',
+  'z-atasozu-14': 'düzen ve temizlik:düzen|temiz|tertip;kişiyi yaşadığı yerden tanımak:yaşadı|yer|oda|çalıştı|karakol;kişilik göstergesi:göster|anlaş|belli|kişilik|karakter',
+  'z-atasozu-15': 'para yönetmek:para|gelir|harca;zorluk:zor;hesap bilmek:hesap|plan|birik|tutum|doğru kullan',
+  'z-atasozu-16': 'başkasına bağımlılık:başka|dışarı|yardım|bağımlı;kalıcı olmamak:uzun süre|kalıcı|sürek|yürüme;kendi gücünü kurmak:kendi|yerli|üret',
+  'z-atasozu-17': 'yalan:yalan;ortaya çıkmak:ortaya|anlaş|er geç|kısa sür;güven kaybı:güven|itibar|doğru',
+  'z-atasozu-18': 'iyilik:iyilik|yardım|emek;nankörlük:nankör|karşılık|ihanet|zarar;dikkatli güvenmek:dikkat|güven|seç',
+  'z-atasozu-19': 'atasözü öğüt verir:öğüt|ders|nasihat;atasözü tam cümledir:cümle;deyim durumu anlatır:durum|kalıp|mecaz;örnek vermek:örne|mesela|damlaya|kulak',
+  'z-atasozu-20': 'çok zor durum:zor|ağır;acı, sıkıntı:acı|sıkıntı|çile|katlan',
+  'z-atasozu-21': 'küçük olay:küçük|önemsiz|basit;büyütmek:büyüt|abart',
+  'z-inkilap-1': 'egemenlik millette:egemenlik|millet|halk;seçim:seç|oy ;Cumhuriyet ya da saltanatın kaldırılması:1923|saltanat|cumhuriyet',
+  'z-inkilap-2': 'ortak vatan ve gelecek:ortak|birlik|vatan|birleş;ırk ayrımı yapmamak:ayrım|ayırım|ırk|soy|mezhep;başka milletlere saygı:başka|diğer|düşman|saygı',
+  'z-inkilap-3': 'ayrıcalık tanımamak:ayrıcalı|imtiyaz|üstün;eşitlik:eşit|aynı;bir örnek (aşar, kadın hakları):aşar|kadın|köylü|soyadı|kıyafet',
+  'z-inkilap-4': 'devletin yatırım yapması:yatırım|fabrika|devlet;özel girişimin yetmediği alan:özel|girişim|sermaye;bir örnek (Sümerbank, sanayi planı):sümerbank|sanayi|plan|etibank|demiryol',
+  'z-inkilap-5': 'devlet din kurallarına dayanmaz:din;inanç özgürlüğü:inan|özgür|vicdan;dinsizlik değildir ya da eşit uzaklık:dinsiz|eşit|tarafsız|uzaklık;bir adım (halifelik, 1937):halife|1937|1928|tevhid|medeni',
+  'z-inkilap-6': 'eskiyeni değiştirmek:eski|yerine|değiş;çağa uymak:çağ|yeni|ihtiyaç|modern;korumak ve sürdürmek:koru|sürek|durma|açık',
+  'z-inkilap-7': 'inkılap köklü değişiklik:kök|yeni|değiş;ıslahat düzeltme:düzelt|iyileştir|ıslahat;bir örnek:tanzimat|saltanat|harf|cumhuriyet|halife',
+  'z-inkilap-8': 'okuma yazmayı kolaylaştırmak:okuma|kolay;1928:1928|yirmi sekiz;eğitimi yaymak:eğitim|yay|millet mektep|öğret',
+  'z-inkilap-9': 'eğitimin birleştirilmesi:birleş|tek çatı|bağlan|bağlı;3 Mart 1924:1924|mart;Millî Eğitim Bakanlığı:bakanlı|maarif|milli eğitim|millî eğitim',
+  'z-inkilap-10': 'kadın erkek eşitliği:kadın|eşit;resmî nikâh, tek eş:nikah|nikâh|evlil|tek eş;miras, boşanma hakkı:miras|boşan|tanık;1926:1926',
+  'z-inkilap-11': 'karışıklığı önlemek:karış|aynı ad|aynı isim;resmî işler:resm|işlem|düzen|kayıt;eşitlik, unvanların kalkması:unvan|ünvan|ayrıcalı|eşit;1934:1934',
+  'z-inkilap-12': 'içeride huzur:iç|ülke|yurt|huzur;dışarıda barış:dış|barış|dünya;savaş son çare:savaş|hak|güç',
+  'z-inkilap-13': 'bilim yol gösterir:bilim|ilim|yol;söylentiye değil bilgiye dayanmak:bilgi|söylenti|akıl|delil|batıl',
+  'z-inkilap-14': 'yönetme gücü millette:millet|halk;kişi ya da aileye ait olmamak:kişi|aile|padişah|zümre|sınıf;seçim ya da Anayasa:seç|anayasa|meclis|1921',
+  'z-inkilap-15': 'vatan sınırları:sınır|bölün|yurd|yurt;bağımsızlık:bağımsız;Mebusan Meclisi, 1920:1920|mebusan|meclis',
+  'z-inkilap-16': 'bağımsızlığın tanınması:bağımsız|tanın;24 Temmuz 1923:1923|temmuz;kapitülasyonların kalkması:kapitülasyon|sevr|sınır',
+  'z-kitap-2': 'Atatürk yazdı ve okudu:atatürk|mustafa kemal;1919-1927 olayları:1919|kurtuluş|milli mücadele|millî mücadele|1927;Samsun ile başlar:samsun;Gençliğe Hitabe ile biter:gençli|hitabe',
+  'z-kitap-4': 'Mehmet Akif Ersoy:akif|mehmet;Millî Mücadele günleri:mücadele|savaş|kurtuluş;yarışma ya da 12 Mart 1921:yarışma|1921|12 mart;ödülü almaması:ödül|bağış|para',
+  'z-kitap-5': 'Mehmet Akif Ersoy:akif|mehmet;şiir kitabı, yedi bölüm:şiir|yedi;toplumsal sorunlar:toplum|dönem|sorun;İstiklal Marşı kitapta yok:istiklal|marş',
+  'z-guncel-8': 'iyi yetişmiş insanların gitmesi:yetiş|eğitimli|nitelik|meslek;başka ülke:ülke|yurt dış;nedeni, daha iyi imkân:imkan|imkân|iş|maaş|çalışma;çözüm:azalt|önle|araştırma|destek|vermek',
+  'z-guncel-10': 'ittifak ve üye ülkeler:üye|ittifak|müttefik;5. madde, ortak savunma:5 madde|beşinci|savunma|saldırı;Türkiye’nin ağırlığı:ağırlı|önem|ev sahib|türkiye',
+  'z-guncel-11': 'iklim değişikliği:iklim;Birleşmiş Milletler konferansı:birleşmiş|konferans|dünya|ülke;sonuç, anlaşma durumu:anlaş|karar|sonuç;kendi yorumun:bence|düşün|göster',
+  'z-kultur-1': 'Yunanistan:yunan;Bulgaristan:bulgar;Gürcistan:gürc;Ermenistan:ermen;Azerbaycan (Nahçıvan):azer|nahçıvan;İran:iran;Irak:ırak;Suriye:suriye',
+  'z-kultur-2': 'Asya ile Avrupa arasında köprü:asya|avrupa|köprü;boğazlar:boğaz;enerji ve ticaret yolları:enerji|ticaret|petrol|gaz;güvenlik sorumluluğu:güvenli|sorumlu|risk|fırsat',
+  'z-kultur-3': 'Ağrı Dağı:ağrı;yüksekliği 5.137 metre:5137|5 137|beş bin;yeri:ığdır|iğdır|doğu',
+  'z-kultur-4': 'Şanlıurfa:urfa|şanlıurfa;yaklaşık 12 bin yıllık:12 bin|on iki bin|12000|12 000;en eski anıtsal yapı:eski|anıt|tapınak|yapı;UNESCO:unesco|miras',
+  'z-kultur-5': 'ortada, güvenli konum:orta|güven|uzak|merkez;Millî Mücadele merkezi:mücadele|yönetil|kurtuluş;Meclis’in açılması:meclis|1920;13 Ekim 1923:1923|13 ekim',
+  'z-kultur-6': 'boğazın geçilmesini önlemek:boğaz|istanbul|geç;1915:1915|18 mart;Mustafa Kemal’in tanınması:mustafa kemal|atatürk',
+  'z-kultur-7': 'Büyük Taarruz:taarruz|dumlupınar|başkomutan|meydan;1922:1922;kurtuluş, zafer:kurtul|zafer|bağımsız',
+  'z-kultur-8': 'darbe girişimi:darbe;terör örgütü:terör|fetö|fetullah;millet engelledi:vatandaş|millet|halk|engelle;Demokrasi ve Millî Birlik Günü:demokrasi|birlik',
+  'z-kultur-9': 'yasama:yasama|meclis;yürütme:yürütme|cumhurbaşkan;yargı:yargı|mahkeme;gücün tek elde toplanmaması:tek el|güç|gücün|denge|önle',
+  'z-kultur-10': 'devlet Cumhuriyettir:cumhuriyet;nitelikleri:nitelik|laik|demokratik|sosyal;bölünmez bütünlük, dil, bayrak, başkent:bölün|dil|bayrak|başkent;değiştirilemez:değiş',
+  'z-kultur-11': 'halkın yönetmesi:halk|millet;seçim:seç|oy ;düşünceye saygı, hukuk:saygı|özgür|hukuk|hak',
+  'z-kultur-12': 'İçişleri Bakanlığı:içişleri|iç işleri;görev alanı:görev|polis|kırsal;2016 düzenlemesi:2016',
+  'z-kultur-13': 'savunma örgütü:savunma|ittifak|örgüt|antlaşma;1949:1949;Türkiye 1952:1952;5. madde:5 madde|beşinci|saldırı',
+  'z-kultur-14': 'darbe:darbe;Kıbrıs Türklerinin güvenliği:güvenli|türkler|can;garantör devlet:garant;20 Temmuz 1974:1974|temmuz',
+  'm-ay2': 'demokratik:demokra|seçim;laik:laik|din;sosyal devlet:sosyal|ihtiyaç;hukuk devleti:hukuk|kanun|kural;değiştirilemez:değiş',
+  'm-ay5': 'ülkeyi ve Cumhuriyeti korumak:koru|bağımsız|cumhuriyet;insanın huzuru ve gelişmesi:huzur|refah|geliş|mutlu;engelleri kaldırmak:engel|hak|özgür;jandarmanın yeri:jandarma|güvenli|görev',
+  'm-ay10': 'herkes kanun önünde eşit:eşit|aynı|değişme;ayrım yapmamak:ayrım|ayırım|dil|inanc|cinsiyet;devlet görevlisini bağlar:devlet|görevli|biz|idare;görevden örnek:kontrol|örne|vatandaş|karakol',
+  'm-ay137': 'önce yerine getirmemek ve bildirmek:bildir|yerine getirme|yapma;yazılı yenilenirse yapmak:yazı;konusu suçsa hiç yapmamak:suç;sorumluluk:sorumlu',
+  'm-kongre': 'Erzurum Kongresi:erzurum;Sivas Kongresi:sivas;cemiyetlerin birleşmesi:birleş|cemiyet|tek;vatanın bütünlüğü:vatan|bölün|bütün',
+  'm-halk': 'ayrıcalık tanımamak:ayrıcalı|imtiyaz;eşit hizmet:eşit|aynı|hizmet;görevinle bağı:görev|karakol|vatandaş|köy',
+  'l-kaza': 'ikinci kazayı önlemek:ikinci|uyarı|güvenli|önle;112’ye haber vermek:112|ambulans|sağlık;üste bildirmek:üst|amir|bildir;görev dağıtmak:bir arkadaş|birini|görev|yönlendir;delilleri korumak:delil|iz',
+  'l-anlasmazlik': 'ikisini de dinlemek:dinle|konuş;taraf tutmamak:taraf|eşit|adil|ayrı ayrı;göreve etkisini anlatmak:görev|güvenli|etkile;takip etmek ya da bildirmek:takip|bildir|izle',
+  'l-afet': 'kendi ekibinin güvenliği:ekib|sağlam|güven;bilgi toplamak:muhtar|köylü|halk|bilgi|öğren;öncelikli kişiler:yaşlı|hasta|çocuk;ekibi bölmek:ikişer|ayır|görev|böl;haberleşme:telsiz|haber|bildir',
+  'l-hata': 'hatayı kabul etmek:hata|yanlış|kabul;hemen düzeltmek:düzelt|değiştir|durdur|yeni;üste bildirmek:bildir|üst|amir;ders çıkarmak:ders|öğren|bir daha|tekrar|gözden kaçır',
+};
+const noktalar = (id: string): Nokta[] =>
+  (NOKTALAR[id]?.split(';') ?? []).map((x) => {
+    const i = x.lastIndexOf(':');
+    return { ad: x.slice(0, i), kok: x.slice(i + 1) };
+  });
+
+const HEDEF: Record<Gecis, string> = { 'uzman-asb': 'astsubay', 'asb-sb': 'subay', 'muv-asb': 'muvazzaf astsubay', 'muv-sb': 'muvazzaf subay' };
+
+export type MulakatSorusu = Kart & { konu: Konu; noktalar: Nokta[] };
+
+/** Geçiş ve branş kartının konusu. */
+function kartKonusu(k: Kart): Konu {
+  if (k.id.startsWith('b-')) return 'brans';
+  if (k.id === 'k-kendin') return 'kisi';
+  return ({ tanitim: 'kisi', metin: 'ozet', liderlik: 'liderlik', gundem: 'guncel', gelisim: 'guncel' } as const)[k.tur];
+}
+
+/** Seçilen geçiş ve branşın bütün soruları, konu sırasıyla. Metindeki {hedef} adayın olmak istediği şeydir. */
+export function butunSorular(gecis: Gecis, brans: string, bransAd: string): MulakatSorusu[] {
+  const h = HEDEF[gecis];
+  const yerlestir = (m: string) => m.replaceAll('{hedef}', h).replaceAll('{Hedef}', h[0].toLocaleUpperCase('tr') + h.slice(1));
+  const ozel = kartlar(gecis, brans, bransAd).map((k) => ({ ...k, konu: kartKonusu(k) }));
+  return KONULAR.flatMap((b) => [
+    ...ozel.filter((k) => k.konu === b.k),
+    ...b.sorular.map(([soru, ornek, takip], i) => ({
+      id: `z-${b.k}-${i + 1}`, konu: b.k, tur: b.tur, soru: yerlestir(soru), ornek: yerlestir(ornek), adimlar: b.adimlar, takip: takip ? [takip] : [],
+    })),
+  ]).map((k) => ({ ...k, noktalar: noktalar(k.id) }));
+}

@@ -112,7 +112,7 @@ export const ORTAK_KARTLAR: Kart[] = [
     adimlar: ['Tek bir özellik seç.', 'Bu özelliği gösteren gerçek bir olay anlat.', 'Olayın sonucunu söyle.'],
     ornek: 'En güçlü yönüm planlı çalışmam. Birliğimde nöbet çizelgeleri sık sık değişiyordu ve bu yüzden karışıklık çıkıyordu. Haftalık bir çizelge hazırladım ve değişiklikleri tek bir yerden duyurmaya başladım. Karışıklık bitti, arkadaşlarım da izin günlerini önceden görebildi.',
     takip: ['Bu işi sana kim verdi, yoksa kendin mi başlattın?', 'Planın bozulduğunda ne yaptın?'] },
-  { id: 't-zayif', tur: 'tanitim', soru: 'Geliştirmen gereken bir yönün var mı?',
+  { id: 't-zayif', tur: 'tanitim', soru: 'Geliştirmen gereken bir yönün var mı? Bunun için ne yapıyorsun?',
     adimlar: ['Gerçek ama göreve engel olmayan bir yön söyle.', 'Bunu nasıl fark ettiğini anlat.', 'Düzeltmek için ne yaptığını söyle.'],
     ornek: 'Eskiden bir işi başkasına vermek yerine kendim yapmaya çalışıyordum. Bunun hem beni yorduğunu hem de arkadaşlarımın öğrenmesini engellediğini gördüm. Artık işi bölüp görev veriyorum ve belli aralıklarla kontrol ediyorum. Hâlâ dikkat ettiğim bir konu ama eskisine göre çok daha iyiyim.',
     takip: ['Görev verdiğin kişi hata yaparsa ne yaparsın?'] },
