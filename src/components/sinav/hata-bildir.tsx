@@ -87,7 +87,7 @@ export function HataBildirDugmesi({
           onKapat={kapat}
         />
       ) : (
-      <Modal visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
         <View style={st.perde}>
           <View style={st.kutu}>
             {durum === 'tamam' ? (

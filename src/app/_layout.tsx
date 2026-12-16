@@ -32,6 +32,7 @@ import { InternetKapisi } from '@/components/guncelleme/internet-kapisi';
 import { AcilisLogosu } from '@/components/guncelleme/acilis-logosu';
 import { OtaPerdesi } from '@/components/guncelleme/ota-perdesi';
 import { OtaYukleniyor } from '@/components/guncelleme/ota-yukleniyor';
+import { useYatayKullanim } from '@/lib/yatay';
 import { useAcilistaYeniLogo, useYeniLogo } from '@/lib/yeni-logo';
 import { ZorunluGuncelleme } from '@/components/guncelleme/zorunlu-guncelleme';
 import { zorunluGuncellemeGerekli } from '@/lib/guncelleme';
@@ -252,6 +253,7 @@ export default function RootLayout() {
 }
 
 function RootNavigator() {
+  useYatayKullanim();
   const { brans, yukleniyor: bransYukleniyor } = useBrans();
   const { rutbe, yukleniyor: rutbeYukleniyor } = useRutbe();
   const { kullanici, hazir, yukleniyor: authYukleniyor, cikis } = useAuth();

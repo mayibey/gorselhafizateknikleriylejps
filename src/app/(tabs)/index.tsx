@@ -1501,7 +1501,7 @@ export default function KarargahScreen() {
       ) : null}
 
       {/* GÜÇ KAZANDIRMA — TEK modal (liste↔detay). Dışarı tıklayınca kapanır. */}
-      <Modal visible={modalAcik} transparent animationType="slide" onRequestClose={kapatModal}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={modalAcik} transparent animationType="slide" onRequestClose={kapatModal}>
         <Pressable style={styles.gbModalArka} onPress={kapatModal}>
           <Pressable style={styles.gbModalKart} onPress={() => {}}>
             {modalMod === 'liste' ? (

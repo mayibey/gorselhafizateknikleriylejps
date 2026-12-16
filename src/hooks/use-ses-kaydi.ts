@@ -1,14 +1,21 @@
 /**
  * ANLIK SES KAYDI (16 Ara 2026, mülakat): kaydet, dinle, ekrandan çıkınca sil. Sunucuya gitmez, saklanmaz.
- * iPhone paketinde mikrofon izni var. Android paketinde RECORD_AUDIO çıkarılmış durumda
- * (plugins/withRemovedPermissions.js), o yüzden orada kapalı; açmak yeni mağaza sürümü ister.
+ * iPhone paketinde mikrofon izni eskiden beri var. Android'de izin 1.0.48 ile geldi; daha eski
+ * Android sürümlerinde kayıt kartı gizlenir.
  */
 import { RecordingPresets, requestRecordingPermissionsAsync, setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus, useAudioRecorder } from 'expo-audio';
 import * as FileSystem from 'expo-file-system/legacy';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
 
-export const KAYIT_VAR = Platform.OS !== 'android';
+import { ozellikBellekte, useKisiselOzellik } from '@/lib/ozellik';
+import { surumEnAz } from '@/lib/surum-en-az';
+
+export const KAYIT_VAR = Platform.OS !== 'android' || surumEnAz('1.0.48');
+
+const bekle = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+/** Mikrofon ilk denemede açılmazsa son denemede en sade ayar (tek kanal) kullanılır. */
+const SADE = { ...RecordingPresets.HIGH_QUALITY, numberOfChannels: 1, bitRate: 64000 };
 
 const sil = (uri: string | null) => {
   if (uri && Platform.OS !== 'web') void FileSystem.deleteAsync(uri, { idempotent: true }).catch(() => {});
@@ -30,6 +37,7 @@ export function useSesKaydi(): SesKaydi {
   const kaydedici = useAudioRecorder(RecordingPresets.HIGH_QUALITY);
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
+  useKisiselOzellik('teshis');
   const [durum, setDurum] = useState<SesKaydi['durum']>('bos');
   const [saniye, setSaniye] = useState(0);
   const [hata, setHata] = useState<string | null>(null);
@@ -66,25 +74,42 @@ export function useSesKaydi(): SesKaydi {
         return;
       }
       if (kapandi.current) return;
-      calar.pause();
+      // expo-audio iPhone'da duraklatmadan 0,1 sn sonra ses oturumunu kapatıyor; kayıt o ana denk
+      // gelirse açılamıyor. Çalan yoksa duraklatma, varsa oturumun kapanmasını bekle.
+      if (calar.playing) {
+        calar.pause();
+        await bekle(350);
+      }
       sil(dosya.current);
       dosya.current = null;
-      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true, shouldPlayInBackground: false });
-      await kaydedici.prepareToRecordAsync();
+      for (let deneme = 1; ; deneme++) {
+        try {
+          await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true, shouldPlayInBackground: false, interruptionMode: 'doNotMix', interruptionModeAndroid: 'doNotMix' });
+          // Ayar burada yeniden verilir: kaydedici, mikrofon açıldıktan sonra temiz dosyayla kurulur.
+          await kaydedici.prepareToRecordAsync(deneme < 3 ? RecordingPresets.HIGH_QUALITY : SADE);
+          if (kapandi.current) break;
+          kaydedici.record();
+          break;
+        } catch (e) {
+          if (deneme >= 3 || kapandi.current) throw e;
+          await bekle(400);
+        }
+      }
       dosya.current = kaydedici.uri;
       if (kapandi.current) {
         void normalMod();
         sil(dosya.current);
         return;
       }
-      kaydedici.record();
       suruyor.current = true;
       setSaniye(0);
       setDurum('kayit');
-    } catch {
+    } catch (e) {
       void normalMod();
       setDurum('bos');
-      setHata('Mikrofon açılamadı. Bir daha dene.');
+      // `teshis` bayrağı (yalnız başkan): telefonun verdiği gerçek neden de yazılır.
+      const neden = ozellikBellekte('teshis') ? ` (${String((e as Error)?.message ?? e).slice(0, 160)})` : '';
+      setHata(`Mikrofon açılamadı. Görüşmedeysen ya da başka bir uygulama mikrofonu kullanıyorsa kapat, bir daha dene.${neden}`);
     } finally {
       mesgul.current = false;
     }

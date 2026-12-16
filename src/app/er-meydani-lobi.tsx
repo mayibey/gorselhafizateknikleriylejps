@@ -455,7 +455,7 @@ export default function ErMeydaniLobiScreen() {
       </Pressable>
 
       {/* Katılım onayı — konu/süre/oyuncu gör, onayla, katıl */}
-      <Modal visible={onayOda != null} transparent animationType="fade" onRequestClose={() => setOnayOda(null)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={onayOda != null} transparent animationType="fade" onRequestClose={() => setOnayOda(null)}>
         <View style={styles.modalKatman}>
           <View style={styles.modalKart}>
             <MaterialCommunityIcons name="sword-cross" size={34} color={(gece ? Palette.altinParlak : Palette.altinKoyu)} />
@@ -487,7 +487,7 @@ export default function ErMeydaniLobiScreen() {
       </Modal>
 
       {/* Hızlı eşleş — önce konu (kanun) seçimi (müşterek/branş), sonra sisteme karşı başla */}
-      <Modal visible={hizliAcik} transparent animationType="slide" onRequestClose={() => setHizliAcik(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={hizliAcik} transparent animationType="slide" onRequestClose={() => setHizliAcik(false)}>
         <View style={styles.modalKatman}>
           <View style={styles.modalKartGenis}>
             <AppText variant="baslik" color={gece ? 'kartMetinAcik' : 'anaMetin'} bold style={styles.mOrtali}>Hangi konulardan?</AppText>

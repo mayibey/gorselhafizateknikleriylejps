@@ -595,7 +595,7 @@ export default function PatikaScreen() {
       onTekrar={() => indirModal && akisAc(indirModal)}
     />
   ) : (
-    <Modal
+    <Modal supportedOrientations={['portrait', 'landscape']}
       visible={indirModal !== null}
       transparent
       animationType="fade"

@@ -357,7 +357,7 @@ export function Pencere({
   children?: ReactNode;
 }) {
   return (
-    <Modal visible={acik} transparent animationType="fade" onRequestClose={kapanmaz ? () => {} : onKapat} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} transparent animationType="fade" onRequestClose={kapanmaz ? () => {} : onKapat} statusBarTranslucent>
       <KlavyeKap style={p.esnek}>
         <View style={[p.perde, orta && p.perdeOrta]}>
           <Pressable style={StyleSheet.absoluteFill} onPress={kapanmaz ? undefined : onKapat} accessibilityLabel="Kapat" />

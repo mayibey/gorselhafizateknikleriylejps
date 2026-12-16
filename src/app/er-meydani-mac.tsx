@@ -1044,7 +1044,7 @@ function InceleGorunum({
         );
       })}
 
-      <Modal visible={hataSoru != null} transparent animationType="fade" onRequestClose={kapatModal}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={hataSoru != null} transparent animationType="fade" onRequestClose={kapatModal}>
         <View style={styles.modalArka}>
           <View style={styles.modalKart}>
             {durum === 'ok' ? (

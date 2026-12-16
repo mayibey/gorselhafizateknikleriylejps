@@ -14,7 +14,9 @@ export const RESMI_BAGLANTI_YOK =
 
 export const GIZLILIK_METNI = `Mevzu · JSPS — GİZLİLİK POLİTİKASI
 
-Veri sorumlusu: Mevzu · JSPS · İletişim: iletisim@mevzujsps.com
+Son güncelleme: 16 Aralık 2026
+
+Veri sorumlusu: Adem Yılmaz (bireysel geliştirici) — Mevzu markası · İletişim: iletisim@mevzujsps.com
 
 1) İŞLENEN VERİLER
 • Hesap verisi: Uygulamayı kullanmak için hesap açman gerekir. E-posta ve şifre ile VEYA
@@ -34,27 +36,36 @@ Veri sorumlusu: Mevzu · JSPS · İletişim: iletisim@mevzujsps.com
   ile eriştiği güvenlik amacıyla kaydedilir (erişim logu).
 • Cihaz kimliği: her kurulumda üretilen benzersiz bir cihaz kimliği tutulur — hesap
   paylaşımını/kötüye kullanımı önleme (aynı hesabın çok fazla cihazda kullanılmasını sınırlama) amacıyla.
-• Satın alma: üyelik satın alırsan, satın alma Google Play üzerinden alınır ve hesabına
-  bağlanır (kart/banka bilgin Google'da işlenir, bize ulaşmaz).
+• Satın alma: üyelik satın alırsan, satın alma Google Play / App Store üzerinden alınır ve
+  hesabına bağlanır (kart/banka bilgin ilgili mağazada (Google/Apple) işlenir, bize ulaşmaz).
 • Geri bildirim: GÖNDERİRSEN mesajın + ilgili kart bilgisi veri tabanımıza (Supabase) kaydedilir.
 • Ağ: içerik ve giriş sunucularımıza bağlanırken IP adresin ilgili sunucuya ulaşır (standart
   ağ isteği; güvenlik ve kötüye kullanımı önleme amacıyla).
-Reklam kimliği, konum, rehber, kamera/mikrofon verisi TOPLAMIYORUZ. Reklam göstermiyor,
-seni izlemiyoruz.
+• Reklam ölçümü (Meta ve TikTok): reklamlarımızın işe yarayıp yaramadığını ölçmek için uygulamada
+  Meta (Facebook/Instagram) ve TikTok'un ölçüm araçları bulunur. Bu araçlar uygulamanın kurulması,
+  açılması ve satın alma gibi olayları, temel cihaz bilgisini ve reklam kimliğini Meta ve TikTok'a
+  iletir. iPhone'da reklam kimliği (IDFA) YALNIZ açılışta sorulan izni verirsen paylaşılır; izin
+  vermezsen paylaşılmaz. Android'de Google reklam kimliği kullanılır; telefonunun Ayarlar → Google →
+  Reklamlar bölümünden reklam kimliğini silebilir veya sıfırlayabilirsin.
+• Mikrofon: yalnız mülakat provasında, sen "Sesini kaydet" düğmesine basınca kullanılır. Kaydın telefonunda durur, sunucumuza gönderilmez ve sorudan çıkınca silinir.
+Konum, rehber ve kamera verisi TOPLAMIYORUZ. Uygulamada reklam GÖSTERMİYORUZ ve verini satmıyoruz.
 
 2) AMAÇ ve HUKUKİ SEBEP (KVKK m.5)
 • Üyelik/giriş, hesabın güvenliği ve ileride satın alımların hesabına bağlanması: sözleşmenin
   kurulması/ifası ve açık rızan.
 • Geri bildirimini değerlendirmek ve içerik güvenliği (filigran): meşru menfaat.
+• Reklam ölçümü (Meta ve TikTok): meşru menfaat; iPhone'da reklam kimliğinin paylaşılması açık
+  rızana (takip izni) bağlıdır.
+• Mikrofon: telefonunda verdiğin izin (açık rıza); izni telefonunun ayarlarından kapatabilirsin.
 
 3) AKTARIM ve YURT DIŞI
 Hesap/giriş verisi, kimlik doğrulama altyapımız Supabase'de (AB/Frankfurt sunucuları) ve giriş
 sağlayıcısı Google'da işlenir. Kart içeriği (görseller) içerik sunucularımızdan (Cloudflare R2 /
 Supabase Storage) internet üzerinden indirilir; bu sırada IP adresin ilgili sunucuya ulaşır (standart
-ağ isteği). Geri bildirim gönderirsen mesajın (ilgili kart bilgisiyle) veri tabanımıza (Supabase) kaydedilir. Bu servislerin sunucuları YURT
+ağ isteği). Geri bildirim gönderirsen mesajın (ilgili kart bilgisiyle) veri tabanımıza (Supabase) kaydedilir. Reklam ölçümü için yukarıda yazan olay ve cihaz bilgileri Meta Platforms ve TikTok'a iletilir. Bu servislerin sunucuları YURT
 DIŞINDA olduğundan, kayıt/giriş sırasında Kullanım Şartları ve Gizlilik Politikası'nı ONAYLAYARAK
-verinin yurt dışına aktarılmasına AÇIK RIZA vermiş olursun. Verini satmıyor, pazarlama amacıyla
-paylaşmıyoruz.
+verinin yurt dışına aktarılmasına AÇIK RIZA vermiş olursun. Verini satmıyoruz; yalnız yukarıda yazan
+reklam ölçümü için Meta ve TikTok ile paylaşılır.
 
 4) SAKLAMA
 Hesap verin ve buluta yedeklenen çalışma verin, hesabın aktif olduğu sürece saklanır. Cihazdaki çalışma verisi uygulama yüklü olduğu sürece tutulur; indirilen içerik şifreli olarak cihazında kalır (Mevzuat'tan silebilirsin). İçerik erişim kayıtları (güvenlik/kötüye kullanımı önleme amacıyla tutulan hesap, zaman ve IP bilgisi) en fazla 12 ay saklanır, sonra silinir veya anonimleştirilir.

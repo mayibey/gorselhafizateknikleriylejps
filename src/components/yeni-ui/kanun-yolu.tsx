@@ -141,7 +141,7 @@ function MaddeListesi({ acik, maddeler, onSec, onKapat }: { acik: boolean; madde
     onKapat();
   };
   return (
-    <Modal visible={acik} animationType="slide" onRequestClose={kapat}>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} animationType="slide" onRequestClose={kapat}>
       <SafeAreaProvider>
         <SafeAreaView style={s.ekran}>
           <View style={s.govde}>

@@ -21,6 +21,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { MaxContentWidth } from '@/constants/theme';
+import { useYatayEkran } from '@/lib/yatay';
 import { o } from '@/lib/ekran-olcek';
 
 /** Yeni tasarımın renkleri (krem zemin, koyu yeşil, altın). */
@@ -160,10 +161,12 @@ function Sigdir({ children }: { children?: ReactNode }) {
 
 /** Yeni tema ekran kabı: krem zemin. `sigdir`: sayfa her cihazda tek ekrana sığar, kaymaz (bkz. Sigdir). */
 export function YeniEkran({ children, sigdir }: { children?: ReactNode; sigdir?: boolean }) {
+  // Yan çevrilince tek ekrana sığdırmak yazıyı okunmaz küçültür; o durumda sayfa kayar.
+  const yatay = useYatayEkran();
   return (
     <SafeAreaView style={st.ekran} edges={['top', 'left', 'right']}>
       <StatusBar style="dark" />
-      {sigdir ? (
+      {sigdir && !yatay ? (
         <Sigdir>{children}</Sigdir>
       ) : (
         <ScrollView contentContainerStyle={st.ekranIcerik} keyboardShouldPersistTaps="handled">

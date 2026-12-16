@@ -32,7 +32,7 @@ export function ZorunluGuncelleme() {
     );
   }
   return (
-    <Modal visible animationType="fade" onRequestClose={() => {}} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible animationType="fade" onRequestClose={() => {}} statusBarTranslucent>
       <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
         <View style={styles.icerik}>
           <View style={styles.rozet}>

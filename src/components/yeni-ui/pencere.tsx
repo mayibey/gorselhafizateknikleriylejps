@@ -83,7 +83,7 @@ export function YeniPencere({
   );
   if (onizleme) return govde;
   return (
-    <Modal visible={acik} transparent animationType={animasyonsuz ? 'none' : orta ? 'fade' : 'slide'} onRequestClose={kapat ?? (() => {})} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} transparent animationType={animasyonsuz ? 'none' : orta ? 'fade' : 'slide'} onRequestClose={kapat ?? (() => {})} statusBarTranslucent>
       <KlavyeKap style={s.esnek}>
         <View style={[s.perde, orta || tamEkran ? s.perdeOrta : s.perdeAlt, tamEkran && s.perdeTam]}>
           {tamEkran ? null : <Pressable style={StyleSheet.absoluteFill} onPress={kapat} accessibilityElementsHidden importantForAccessibility="no" />}

@@ -28,6 +28,7 @@ import { useBrans } from '@/lib/brans-context';
 import { type DenemeSonuc, sonuclariOku } from '@/lib/deneme-servis';
 import { sonCalisilanKanun } from '@/lib/devamet';
 import { duyurulariGetir, okunmamisVarMi } from '@/lib/duyuru';
+import { useYatayEkran } from '@/lib/yatay';
 import { hafifDokun } from '@/lib/dokunus';
 import { o } from '@/lib/ekran-olcek';
 import { darAd, kisaAd } from '@/lib/kanun-adi';
@@ -420,7 +421,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
         </View>
       )}
 
-      <Modal visible={unutAcik} transparent animationType="fade" onRequestClose={() => setUnutAcik(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={unutAcik} transparent animationType="fade" onRequestClose={() => setUnutAcik(false)}>
         <Pressable style={s.perde} onPress={() => setUnutAcik(false)} accessibilityRole="button" accessibilityLabel="Kapat">
           <Pressable style={s.pencere}>
             <Unutulanlar
@@ -642,12 +643,17 @@ function Kutu(k: {
  * (Sigdir kırpmaz, ekran kenarı kırpar). Logo ve profil üstünde.
  */
 function Kapak() {
+  const yatay = useYatayEkran();
   return (
-    <View style={s.kapakKap}>
-      <View style={s.kapak} pointerEvents="none">
-        <Image source={GORSEL.kapak} style={s.kapakGorsel} resizeMode="cover" accessibilityIgnoresInvertColors />
-      </View>
-      <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
+    <View style={[s.kapakKap, yatay && s.kapakYatay]}>
+      {yatay ? null : (
+        <>
+          <View style={s.kapak} pointerEvents="none">
+            <Image source={GORSEL.kapak} style={s.kapakGorsel} resizeMode="cover" accessibilityIgnoresInvertColors />
+          </View>
+          <LinearGradient colors={['rgba(248,242,228,0)', R.krem]} style={s.kapakSolma} pointerEvents="none" />
+        </>
+      )}
       <UstSatir />
     </View>
   );
@@ -737,6 +743,8 @@ const s = StyleSheet.create({
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
   kapakKap: { marginHorizontal: -16, marginTop: -4, aspectRatio: KAPAK_ORAN },
+  // Yan ekranda kapak resmi yok (kısa boyda baş kesiliyor), yalnız logo ve profil satırı kalır.
+  kapakYatay: { aspectRatio: 'auto', marginHorizontal: -16 },
   kapak: { position: 'absolute', left: 0, right: 0, bottom: 0, aspectRatio: KAPAK_GORSEL_ORAN },
   kapakGorsel: { width: '100%', height: '100%' },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '12%' },

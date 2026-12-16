@@ -2,8 +2,8 @@
   "expo": {
     "name": "Mevzu — JSPS Hazırlık",
     "slug": "gorsel-hafiza-jsps",
-    "version": "1.0.47",
-    "orientation": "portrait",
+    "version": "1.0.48",
+    "orientation": "default",
     "icon": "./assets/images/mevzu-icon-1024.png",
     "scheme": "mevzu",
     "userInterfaceStyle": "automatic",
@@ -35,7 +35,7 @@
     },
     "android": {
       "package": "app.mevzujsps.android",
-      "versionCode": 62,
+      "versionCode": 74,
       "googleServicesFile": "./google-services.json",
       "allowBackup": false,
       "permissions": [
@@ -89,7 +89,19 @@
         }
       ],
       "expo-sqlite",
-      "expo-audio",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Mülakat provasında cevabını kaydedip dinleyebilmen için mikrofon kullanılır. Ses kaydın yalnız telefonunda kalır.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-screen-orientation",
+        {
+          "initialOrientation": "PORTRAIT_UP"
+        }
+      ],
       "expo-web-browser",
       [
         "expo-notifications",
@@ -99,6 +111,7 @@
         }
       ],
       "./plugins/withRemovedPermissions",
+      "./plugins/withDikAcilis",
       "./plugins/withYerelBuild",
       "./plugins/withModularHeaders",
       "expo-secure-store",

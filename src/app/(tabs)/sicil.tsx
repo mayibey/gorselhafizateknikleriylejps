@@ -1241,7 +1241,7 @@ export function KisiselBilgiler({
           />
         </>
       ) : (
-      <Modal visible={duzenle} transparent animationType="fade" onRequestClose={() => setDuzenle(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={duzenle} transparent animationType="fade" onRequestClose={() => setDuzenle(false)}>
         <View style={styles.adPerde}>
           <View style={[styles.adKutu, gece && styles.adKutuGece]}>
             <MaterialCommunityIcons name="account-circle-outline" size={38} color={Palette[rk('altinParlak')]} />
@@ -1538,7 +1538,7 @@ export function SicilBolum({
       )}
 
       {/* Görsel belge modalı — kayda basınca tam sertifika/ceza yazısı. */}
-      <Modal
+      <Modal supportedOrientations={['portrait', 'landscape']}
         visible={secili !== null}
         transparent
         animationType="fade"

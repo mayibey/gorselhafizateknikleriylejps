@@ -139,7 +139,7 @@ export function useIndirKapisi() {
           />
         )
       ) : (
-      <Modal visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={durum !== 'kapali'} transparent animationType="fade" onRequestClose={kapat}>
         <View style={st.perde}>
           <View style={st.kutu}>
             {durum === 'hata' ? (

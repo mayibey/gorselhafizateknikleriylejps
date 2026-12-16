@@ -59,7 +59,7 @@ export function SecimKutu<T extends string>({
         <MaterialCommunityIcons name="chevron-down" size={20} color={Palette.solukMetin} />
       </Pressable>
 
-      <Modal visible={acik} transparent animationType="slide" onRequestClose={() => setAcik(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} transparent animationType="slide" onRequestClose={() => setAcik(false)}>
         <Pressable style={styles.katman} onPress={() => setAcik(false)}>
           <Pressable style={styles.panel} onPress={() => {}}>
             <AppText variant="govde" bold color="lacivert" style={styles.panelBaslik}>

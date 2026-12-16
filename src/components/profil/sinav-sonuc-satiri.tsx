@@ -82,7 +82,7 @@ export function SinavSonucSatiri({ koyu = false, yeni = false }: { koyu?: boolea
         />
       </Pressable>
       )}
-      <Modal visible={duzenle} animationType="slide" onRequestClose={() => setDuzenle(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={duzenle} animationType="slide" onRequestClose={() => setDuzenle(false)}>
         <SafeAreaProvider>
           <SinavSonucSor
             duzenleme

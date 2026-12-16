@@ -60,7 +60,7 @@ export function DogumTarihiSecici({
   }
 
   return (
-    <Modal visible={acik} transparent animationType="slide" onRequestClose={onKapat}>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} transparent animationType="slide" onRequestClose={onKapat}>
       <Pressable style={styles.katman} onPress={onKapat}>
         <Pressable style={styles.panel} onPress={() => {}}>
           <AppText variant="govde" bold color="lacivert" style={styles.baslik}>

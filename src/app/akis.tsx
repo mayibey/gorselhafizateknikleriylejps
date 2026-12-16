@@ -18,6 +18,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 // Komşu kart önyükleme (prefetch) registry — bundle görselleri (require asset id).
 import { gorselOnCoz } from '@/lib/gorsel-coz';
 import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
+import { useYatayEkran } from '@/lib/yatay';
 import { calisilabilirZayif, gorselKaynak, gorselVarMi, indirilmisGorsel } from '@/lib/gorsel-kaynak';
 import { sesVarMi } from '@/lib/ses-kaynak';
 import { useIndirKapisi } from '@/components/mevzuat/indir-kapisi';
@@ -113,6 +114,7 @@ export default function AkisScreen() {
   // GECE KARARLARI A2/A3/A4/A5 (bayraklı — yalnız başkan + Ahmet Samet).
   // YENİ AÇIK TEMA (15 Ara 2026, başkan A'yı seçti): görünüm yeni-ui/kart.tsx'te.
   const yeniUI = useNewUI();
+  const yatay = useYatayEkran();
   const geceKarari = useKisiselOzellik('talim-mevzuata') || yeniUI;
   // ÖNİZLEME (18 Ağu): hata-bildir sağ üste + sesli anlatım ilerleme çizgisi + kalan saniye
   // geri sayımı YALNIZ başkan+Kemalettin'de; herkeste eski düzen. Onaylanınca genele açılır.
@@ -711,7 +713,7 @@ export default function AkisScreen() {
           <TelegramDaveti />
         </View>
       ) : (
-        <View style={styles.kolon}>
+        <View style={[styles.kolon, yatay && styles.kolonYatay]}>
           {/* GÖRSEL ALANI — tek ekran sabit (dış scroll YOK). Görsel doğal oranında,
               kalan alana sığacak şekilde ortalı (boşluk/kırpma yok). onLayout ile alan
               ölçülür → gorselBoyut. Panel açıkken alt kısmı overlay ile örtülür. */}
@@ -781,6 +783,7 @@ export default function AkisScreen() {
               style={[
                 styles.panel,
                 acikPanel === 'madde' && styles.panelMadde,
+                acikPanel === 'madde' && yatay && styles.panelMaddeYatay,
                 yeniUI && styles.panelYeni,
                 acikPanel === 'yok' && styles.gizli,
               ]}>
@@ -891,6 +894,8 @@ export default function AkisScreen() {
             </View>
           </View>
 
+          {/* Yan ekranda ses ve karar düğmeleri kartın SAĞINA geçer; kart bütün boyu kullanır. */}
+          <View style={yatay ? styles.yanKolon : null}>
           {yeniUI ? (
             <>
               <SesSeridi
@@ -1111,6 +1116,7 @@ export default function AkisScreen() {
           </View>
           </>
           )}
+          </View>
 
           {/* SES BİTİNCE "geçelim mi?" MODALI — RN Modal DEĞİL, ekran-içi absoluteFill
               overlay (GorselZoom deseni) → AkisScreen unmount olmaz, TtsBar mount kalır
@@ -1321,6 +1327,9 @@ const styles = StyleSheet.create({
     maxWidth: CardFlowMaxWidth,
     alignSelf: 'center',
   },
+  kolonYatay: { maxWidth: 1100, flexDirection: 'row' },
+  yanKolon: { width: '46%', maxWidth: 440, justifyContent: 'center' },
+  panelMaddeYatay: { height: 'auto', top: Spacing.two },
   // Yükleme/hata/boş/bitti — krem zeminli (EmptyState/Loading açık temalı, okunur kalsın).
   durumKolon: {
     flex: 1,

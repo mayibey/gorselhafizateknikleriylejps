@@ -30,7 +30,7 @@ export function IpucuOverlay({
   const yeniUI = useNewUI();
   if (yeniUI) return <YeniIpucu baslik={baslik} altyazi={altyazi} maddeler={maddeler} onKapat={onKapat} />;
   return (
-    <Modal transparent animationType="fade" onRequestClose={onKapat} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} transparent animationType="fade" onRequestClose={onKapat} statusBarTranslucent>
       <View style={styles.zemin}>
         <View style={styles.kart}>
           <View style={styles.baslikSar}>

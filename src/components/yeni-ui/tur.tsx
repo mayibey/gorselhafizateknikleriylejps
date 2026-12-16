@@ -138,7 +138,7 @@ export function YeniIpucu({
   onKapat: () => void;
 }) {
   return (
-    <Modal transparent animationType="fade" onRequestClose={onKapat} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} transparent animationType="fade" onRequestClose={onKapat} statusBarTranslucent>
       <View style={s.perde}>
         <View style={s.ipucuKart}>
           <Yazi boyut={22} agirlik="serif" renk={R.yesilKoyu} accessibilityRole="header">

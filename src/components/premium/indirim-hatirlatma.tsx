@@ -117,7 +117,7 @@ export function IndirimHatirlatma() {
   }
 
   return (
-    <Modal transparent animationType="fade" onRequestClose={kapat} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} transparent animationType="fade" onRequestClose={kapat} statusBarTranslucent>
       <View style={styles.zemin}>
         <View style={styles.kart}>
           <Pressable style={styles.kapatX} onPress={kapat} hitSlop={10} accessibilityLabel="Kapat">

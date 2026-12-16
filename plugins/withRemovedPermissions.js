@@ -1,16 +1,16 @@
 // Gereksiz/hassas Android izinlerini kaldıran Expo config plugin'i.
 // Kütüphaneler (expo-audio, expo-dev-client, görsel yükleyiciler) manifest'lerine
-// galeri/kayıt/overlay izinleri ekliyor; uygulama bunları KULLANMIYOR. Play Store
+// galeri/overlay izinleri ekliyor; uygulama bunları KULLANMIYOR. Play Store
 // foto/video iznini gördüğünde beyan ister → izni kaldırmak en temizi.
 // prebuild her çalıştığında otomatik uygulanır (manuel manifest düzenlemesine gerek yok).
 const { withAndroidManifest } = require('@expo/config-plugins');
 
+// RECORD_AUDIO 16 Ara 2026'da listeden ÇIKTI: mülakat provasında ses kaydı için gerekli (1.0.48).
 const KALDIRILACAK = [
   'android.permission.READ_MEDIA_IMAGES',
   'android.permission.READ_MEDIA_VIDEO',
   'android.permission.READ_EXTERNAL_STORAGE',
   'android.permission.WRITE_EXTERNAL_STORAGE',
-  'android.permission.RECORD_AUDIO',
   'android.permission.SYSTEM_ALERT_WINDOW',
   // Arka plan sesi KODDA KAPATILDI (_layout.tsx: setAudioModeAsync shouldPlayInBackground:false)
   // → ses yalnız uygulama önplandayken çalar → foreground-service iznine GEREK YOK → kaldır.

@@ -124,7 +124,7 @@ export function TakdirBelgeAlani({ kanunAd, tarih }: { kanunAd: string; tarih: s
           onOnayla={() => void onayla()}
         />
       ) : (
-      <Modal
+      <Modal supportedOrientations={['portrait', 'landscape']}
         visible={hazir && onayGoster}
         transparent
         animationType="fade"
