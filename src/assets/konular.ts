@@ -1653,7 +1653,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1911 - 1913",
     "metin": "İtalya 1911'de Osmanlı'nın Kuzey Afrika'daki son toprağı olan Trablusgarp'a saldırdı. Mustafa Kemal oraya gizlice gitti ve Tobruk ile Derne'de yerli halkı örgütledi. Bu savaş sürerken Balkan devletleri de Osmanlı'ya saldırdı.\nOsmanlı iki cephede birden savaşamadığı için İtalya ile Uşi Antlaşması'nı imzaladı. Trablusgarp İtalya'ya bırakıldı. On İki Ada ise Yunanistan almasın diye geçici olarak İtalya'ya verildi ve bir daha geri alınamadı. Birinci Balkan Savaşı ağır bir yenilgiyle bitti, Edirne bile elden çıktı.\nSonra Balkan devletleri toprak paylaşımında anlaşamadı ve Bulgaristan'la savaşa tutuştu. Osmanlı bu fırsatı kullandı ve İkinci Balkan Savaşı'nda Edirne'yi geri aldı. Sınavda bu fark sorulur. Edirne birinci savaşta kaybedildi, ikinci savaşta geri alındı.",
     "civi": "Balkanlarda birinci savaş Edirne'yi götürdü, ikinci savaş Edirne'yi geri getirdi. Selimiye Camii'ni gördüğünüzde bu gidiş ve dönüşü hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_1.webp"
    },
    {
     "no": 2,
@@ -1661,7 +1661,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1914",
     "metin": "Avrupa 1914'te iki kampa ayrılmıştı. Almanya ve Avusturya-Macaristan İttifak Devletleri'ni, İngiltere, Fransa ve Rusya ise İtilaf Devletleri'ni oluşturuyordu. Osmanlı yalnız kalmak istemedi ve 2 Ağustos 1914'te Almanya ile gizli bir ittifak imzaladı.\nKısa süre sonra İngiliz donanmasından kaçan iki Alman gemisi Çanakkale Boğazı'na sığındı. Osmanlı bu gemileri satın aldığını açıkladı ve adlarını Yavuz ile Midilli koydu. Gemiler 29 Ekim 1914'te Karadeniz'e çıktı ve Rus limanlarını topa tuttu.\nRusya bunun üzerine Osmanlı'ya savaş ilan etti. Almanya'nın amacı, yeni cepheler açtırarak kendi yükünü hafifletmekti. İtalya'yı da dikkatle hatırlamak gerekir. İtalya savaştan önce İttifak tarafındaydı, ancak 1915'te İtilaf tarafına geçti.",
     "civi": "Osmanlı savaşa iki gemiyle girdi, biri Yavuz, öbürü Midilli'ydi. Karadeniz'den gelen top sesini savaşın başlangıcı olarak hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_2.webp"
    },
    {
     "no": 3,
@@ -1669,7 +1669,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1914 - 1918",
     "metin": "Cepheler üç gruba ayrılır. Birinci grupta Osmanlı'nın saldırdığı cepheler vardır. Bunlar Kafkas ve Kanal cepheleridir. Kafkas Cephesi'nde binlerce askerimiz Sarıkamış'ta soğuktan şehit oldu.\nİkinci grupta toprağımızı savunduğumuz cepheler vardır. Çanakkale, Irak, Hicaz ve Yemen ile Suriye ve Filistin bu gruptadır. Irak Cephesi'nde Kutülamare'de bir İngiliz ordusu 29 Nisan 1916'da teslim alındı. Üçüncü grupta müttefiklerimize yardım için gittiğimiz cepheler vardır.\nGaliçya, Romanya ve Makedonya kendi sınırlarımızın dışındadır. Sınavda genellikle bu gruplama sorulur. Mustafa Kemal bu savaşta Çanakkale, Kafkas ve Suriye cephelerinde görev yaptı. Kafkas Cephesi'nde 1916'da Muş ve Bitlis'i Ruslardan geri aldı.",
     "civi": "Kafkas'a ve Kanal'a biz saldırdık, Galiçya'ya ise dostumuza yardıma gittik. Geri kalan cephelerde kendi toprağımızı savunduk.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_3.webp"
    },
    {
     "no": 4,
@@ -1677,7 +1677,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1915",
     "metin": "İtilaf Devletleri Boğaz'ı geçip İstanbul'u almak ve Rusya'ya yardım ulaştırmak istiyordu. Donanmaları 18 Mart 1915'te Boğaz'a girdi. Nusret mayın gemisinin gizlice döşediği mayınlar büyük zırhlıları batırdı.\nDenizden geçemeyen düşman, 25 Nisan 1915'te karaya asker çıkardı. Mustafa Kemal bu sırada 19. Tümen Komutanı'ydı. Askerine taarruzu değil ölmeyi emrettiğini söyledi ve Conkbayırı'nda düşmanı durdurdu.\nDaha sonra Anafartalar Grubu Komutanı oldu. Düşman sonunda yarımadayı boşalttı. Bu zaferin üç büyük sonucu vardır.\nRusya yardım alamadı ve bu durum orada ihtilalin çıkmasını kolaylaştırdı. Savaş uzadı. Bulgaristan da İttifak Devletleri'nin yanında savaşa katıldı. Mustafa Kemal'in adı ülkede duyuldu ve bu ün ona Millî Mücadele'de destek sağladı.",
     "civi": "Çanakkale önce denizde, sonra karada geçilmedi. Denizi Nusret'in mayınları, karayı ise Mustafa Kemal'in askerleri kapattı.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_4.webp"
    },
    {
     "no": 5,
@@ -1685,7 +1685,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "30 Ekim 1918",
     "metin": "Osmanlı Devleti savaştan bu belgeyle çekildi. Antlaşmayı Bahriye Nazırı Rauf Bey, Limni Adası'nda bir İngiliz zırhlısının içinde imzaladı. Antlaşmanın iki maddesi sınavda sık sorulur. Yedinci madde, İtilaf Devletleri'ne güvenliklerini tehdit eden bir durum çıkarsa istedikleri yeri işgal etme hakkı verdi.\nBu madde bütün yurdu işgale açık bıraktı. Yirmi dördüncü madde ise yalnız altı doğu ilini ilgilendiriyordu. Bu illerde karışıklık çıkarsa buralar işgal edilebilecekti. Asıl amaç, doğuda bir Ermenistan kurmaya zemin hazırlamaktı.\nAyrıca ordu terhis edildi, silahlar teslim edildi ve Boğazlar açıldı. Telgraf, telsiz ve demir yolları da İtilaf Devletleri'nin denetimine girdi. Böylece halkın haberleşmesi ve savunması güçleşti. Osmanlı Devleti bu antlaşmayla fiilen sona erdi.",
     "civi": "Yedinci madde bütün yurdun kapısını, yirmi dördüncü madde ise yalnız altı doğu ilinin kapısını açtı. Sayı büyüyünce alan küçülür diye aklınızda tutun.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_5.webp"
    },
    {
     "no": 6,
@@ -1693,7 +1693,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1918 - 1919",
     "metin": "Mondros'tan sonra işgal edilen ilk yer Musul oldu ve burayı İngilizler aldı. Yunanlar ise 15 Mayıs 1919'da İzmir'e çıktı. İzmir'in işgali halkı derinden sarstı ve millî bilinci uyandırdı. Ülkede üç tür cemiyet ortaya çıktı.\nYararlı cemiyetler kendi bölgesini savunmak için kuruldu. Trakya Paşaeli, İzmir Redd-i İlhak, Kilikyalılar ve Trabzon Muhafaza-i Hukuk bunlardandır. Bu cemiyetler önce bölgesel çalıştı, sonra Sivas Kongresi'nde tek çatı altında birleşti. Azınlıkların kurduğu cemiyetler toprak koparmak istiyordu.\nMavri Mira ve Pontus Rum, Yunan yanlısıydı. Hınçak ve Taşnak ise Ermenistan kurmayı amaçlıyordu. Millî varlığa düşman cemiyetler ise kurtuluşu başka devletlerde aradı. İngiliz Muhipleri ve Wilson Prensipleri cemiyetleri bunlara örnektir.",
     "civi": "İlk işgal edilen yer Musul'dur, halkı en çok ayağa kaldıran ise İzmir'in işgalidir. Saat Kulesi'ni gördüğünüzde millî bilincin uyanışını hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata1_6.webp"
    }
   ],
   "karisan": [
@@ -1987,7 +1987,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "23 Nisan 1920",
     "metin": "Osmanlı Mebusan Meclisi, Ocak 1920'de Misak-ı Millî'yi kabul etmişti. İtilaf Devletleri buna tepki gösterdi ve 16 Mart 1920'de İstanbul'u resmen işgal etti. Mebusan Meclisi dağıldı. Artık milleti temsil eden bir meclis kalmamıştı.\nMustafa Kemal Paşa bunun üzerine Ankara'da yeni bir meclis toplanmasını istedi. Meclis 23 Nisan 1920'de açıldı ve egemenlik millete geçti. Bu Meclis üç yönüyle tanınır. Olağanüstü yetkilere sahipti, çünkü savaş koşullarında çalışıyordu.\nYasama ve yürütme gücünü kendinde topladı, buna güçler birliği denir. Meclis başkanı aynı zamanda hükûmetin de başıydı. Meclis, başkanlığa Mustafa Kemal Paşa'yı seçti. Padişahın durumunun kurtuluştan sonra kararlaştırılacağını bildirdi ve böylece birliği korudu.",
     "civi": "İstanbul'da kapanan meclis Ankara'da açıldı. Ulus'taki taş binayı gördüğünüzde egemenliğin saraydan millete geçtiğini hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_1.webp"
    },
    {
     "no": 2,
@@ -2011,7 +2011,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1920",
     "metin": "Bu cephede Ermenilerle savaştık ve ordunun başında Kâzım Karabekir Paşa vardı. Onun komutasındaki 15. Kolordu, Mondros'tan sonra dağıtılmamıştı. Bu yüzden burada düzenli ordu savaştı. Ordumuz Sarıkamış'ı ve Kars'ı geri aldı.\nErmenistan barış istedi ve 3 Aralık 1920'de Gümrü Antlaşması imzalandı. Gümrü'nün önemi büyüktür. Büyük Millet Meclisinin uluslararası alanda imzaladığı ilk antlaşmadır ve ilk siyasi başarısıdır. Ermenistan bu antlaşmayla Sevr'den doğan isteklerinden vazgeçti.\nDoğu sınırı daha sonra iki antlaşmayla kesinleşti. Sovyet Rusya ile Moskova Antlaşması, ardından Kafkas cumhuriyetleriyle Kars Antlaşması yapıldı. Bugünkü doğu sınırımızın temelini bu antlaşmalar oluşturdu. Doğu Cephesi kapanınca buradaki birliklerin bir bölümü Batı Cephesi'ne gönderildi.",
     "civi": "Meclisin ilk savaş kazandığı cephe doğudur, ilk antlaşması da Gümrü'dür. Kars Kalesi'ni gördüğünüzde Kâzım Karabekir'i hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_4.webp"
    },
    {
     "no": 5,
@@ -2019,7 +2019,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1919 - 1921",
     "metin": "Bu cephede Fransızlarla ve onların silahlandırdığı Ermenilerle savaştık. Buranın en belirgin özelliği, düzenli ordunun bulunmamasıdır. Şehirleri halkın kurduğu Kuvayımilliye birlikleri savundu.\nMaraş'ta direnişi Sütçü İmam'ın attığı ilk kurşun başlattı. Urfa'da halk Fransızları şehirden çıkardı. Antep ise aylarca kuşatmaya dayandı ve Şahin Bey burada şehit düştü. Bu üç şehir, bugün adlarında taşıdıkları unvanları bu direnişle kazandı.\nFransa, Sakarya Zaferi'nden sonra savaşı bıraktı. 20 Ekim 1921'de Ankara Antlaşması'nı imzaladı ve güneyden çekildi. Böylece Hatay dışında bugünkü Suriye sınırı büyük ölçüde çizildi. Fransa, bu antlaşmayla Büyük Millet Meclisini resmen tanıyan ilk İtilaf devleti oldu.",
     "civi": "Doğuyu ordu, güneyi halk kurtardı. Antep'in bakırcı dükkânlarını gördüğünüzde kendi şehrini savunan halkı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_5.webp"
    },
    {
     "no": 6,
@@ -2027,7 +2027,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ocak - Nisan 1921",
     "metin": "Bu savaşlar Batı Cephesi'nde Yunanlara karşı yapıldı. Cephenin komutanı İsmet Bey'di. Birinci İnönü, düzenli ordunun Batı Cephesi'ndeki ilk zaferidir ve Ocak 1921'de kazanıldı. Bu zaferin ardından birçok önemli gelişme yaşandı.\nYeni devletin ilk anayasası olan Teşkilat-ı Esasiye 20 Ocak 1921'de kabul edildi. İstiklal Marşı 12 Mart 1921'de kabul edildi. İtilaf Devletleri Londra'da bir konferans topladı ve Büyük Millet Meclisini de çağırdı. Sovyet Rusya ile 16 Mart 1921'de Moskova Antlaşması imzalandı.\nKonferanstan sonuç çıkmayınca Yunanlar yeniden saldırdı. İkinci İnönü bu saldırıya karşı kazanıldı ve 1 Nisan 1921'de bitti. Mustafa Kemal Paşa bu zaferden sonra İsmet Bey'i milletin makûs talihini yenmekle övdü. Makûs talih, ters giden kader anlamına gelir.",
     "civi": "Birinci İnönü'nün ardından anayasa, marş, Londra ve Moskova geldi. İkinci İnönü ise makûs talihi yendi.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_6.webp"
    },
    {
     "no": 7,
@@ -4677,7 +4677,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 175",
     "metin": "Görseldeki dağa üç kampla çıkılır ve her kampta bir sayı yazar. İlk kampta iki yüz yazar. Değişikliği, Meclis üye tamsayısının en az üçte biri yazıyla teklif eder.\nİkinci kampta üç yüz altmış yazar. Teklifin kabulü için en az beşte üç çoğunluk gerekir. Oylama gizlidir ve teklif Genel Kurulda iki defa görüşülür. Üç yüz altmış ile dört yüz arasında oy alan değişiklik, Meclise geri gönderilmezse halkoyuna sunulur.\nÜçüncü kampta dört yüz yazar. Üçte iki çoğunlukla kabul edilen değişiklikte halkoyu zorunlu değildir, Cumhurbaşkanı dilerse sunar. Dağın tepesindeki sandık halkoylamasını simgeler. Değişikliğin yürürlüğe girmesi için geçerli oyların yarısından çoğunun kabul olması gerekir.",
     "civi": "Anayasa dağına iki yüz, üç yüz altmış ve dört yüz kamplarından çıkılır. Dört yüze ulaşamayan değişiklik halkın önüne gider.",
-    "gorsel": null
+    "gorsel": "tck/gk/any3_8.webp"
    }
   ],
   "karisan": [
@@ -5160,7 +5160,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 106",
     "metin": "Cumhurbaşkanı bir veya daha fazla yardımcı atayabilir. Yardımcıları ve bakanları, milletvekili seçilme yeterliliği olanlar arasından atar ve görevden alır. Bu kişiler Cumhurbaşkanına karşı sorumludur. Görseldeki iki anahtar vekâleti simgeler.\nKüçük anahtar geçici ayrılma içindir. Cumhurbaşkanı hastalanırsa ya da yurt dışına çıkarsa yardımcısı vekâlet eder. Büyük anahtar makamın boşalması içindir. Bu durumda da yardımcı vekâlet eder ve kırk beş gün içinde seçim yapılır.\nMeclis Başkanı ise vekâlet etmez, çünkü bu kural 2017 değişikliğiyle kalktı. Meclis kapısında bırakılan rozet, bakan olan vekili anlatır. Milletvekili, bakan ya da yardımcı olarak atanırsa vekilliği sona erer. Yardımcılar ve bakanlar Meclis önünde andiçer.",
     "civi": "Anahtar her zaman Cumhurbaşkanı yardımcısındadır. Makam boşalırsa kapı kırk beş gün içinde sandıkla yeniden açılır.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_4.webp"
    },
    {
     "no": 5,
@@ -5192,7 +5192,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 123, 125, 126, 127 ve 129",
     "metin": "İdare, kuruluş ve görevleriyle bir bütündür. Merkezden yönetim ve yerinden yönetim esaslarına dayanır. Görseldeki iki kol bu iki esası anlatır.\nBirinci kol merkezi idaredir. Türkiye illere, iller de diğer kademeli bölümlere ayrılır. Bu ayrımda coğrafya durumu, ekonomik şartlar ve kamu hizmetinin gerekleri dikkate alınır. Nüfus ise sayılmaz.\nİllerin idaresi yetki genişliğine dayanır. İkinci kol mahallî idarelerdir. İl, belediye ve köy halkının ortak ihtiyaçlarını karşılarlar ve seçimleri beş yılda bir yapılır.\nİki kolu bağlayan ip idari vesayettir. Merkez, mahallî idareleri bu yetkiyle denetler. İdarenin her türlü eylem ve işlemine karşı yargı yolu açıktır. Savunması alınmadan memura disiplin cezası verilemez.",
     "civi": "İllerde yetki genişliği, belediyede idari vesayet vardır. Vali merkezin uzanan elidir, belediye ise ipin öbür ucudur.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_8.webp"
    }
   ],
   "karisan": [
@@ -5579,7 +5579,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 139 ve 140",
     "metin": "Fırtınada yerinden oynamayan çapalı kürsü, bu teminatı simgeler. Hâkim verdiği karar yüzünden işini kaybetmekten korkarsa bağımsız kalamaz. Bu yüzden hâkimler ve savcılar azledilemez. Kendileri istemedikçe, Anayasada gösterilen yaştan önce emekli de edilemezler.\nBu yaş altmış beştir. Görev yaptıkları mahkeme kaldırılsa bile aylıklarını ve öbür özlük haklarını almaya devam ederler. Teminatın üç istisnası vardır. Meslekten çıkarılmayı gerektiren bir suçtan hüküm giyenler bunların ilkidir.\nSağlık bakımından görev yapamayacağı kesin olarak anlaşılanlar ve meslekte kalması uygun görülmeyenler de teminattan yararlanamaz. Son olarak bir ayrımı bilmek gerekir. Hâkimler ve savcılar, yalnız idari görevleri yönünden Adalet Bakanlığına bağlıdır. Hüküm verirken hiçbir yere bağlı değildirler.",
     "civi": "Hâkimin kürsüsü çapayla yere bağlıdır, mahkemesi kaldırılsa bile aylığı kesilmez. Kendisi istemedikçe altmış beş yaşından önce emekli edilemez.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_2.webp"
    },
    {
     "no": 3,
@@ -5587,7 +5587,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 146, 147 ve 149",
     "metin": "Mahkeme on beş üyeden oluşur. Salondaki on beş koltuktan üçü Meclisin, on ikisi Cumhurbaşkanının seçtiği üyeleri simgeler. Meclis iki üyeyi Sayıştaydan, bir üyeyi ise baro başkanlarının gösterdiği avukatlar arasından seçer.\nÜye olmak için kırk beş yaşını doldurmak gerekir. Kum saati, üyelerin görev süresini anlatır. Bir üye on iki yıl görev yapar ve ikinci kez seçilemez. Altmış beş yaşını dolduran üye ise süresi bitmese de emekli olur.\nMahkemenin başkanını ve iki başkanvekilini üyeler kendi aralarından gizli oyla seçer. Bu kişiler dört yıl görev yapar ve yeniden seçilebilir. Sınavda bu iki süre birbirine karıştırılır. Üyelik on iki yıldır ve tekrarı yoktur, başkanlık ise dört yıldır ve tekrarı vardır.",
     "civi": "On beş koltuğun üçünü Meclis, on ikisini Cumhurbaşkanı doldurur. Üye koltukta on iki yıl oturur ve bir daha o koltuğa dönemez.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_3.webp"
    },
    {
     "no": 4,
@@ -5595,7 +5595,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 150, 151, 152 ve 153",
     "metin": "Görseldeki iki kapı, bu iki yolu simgeler. Birinci kapı iptal davasıdır. Bu kapının anahtarı üç yerde bulunur. Dava açma hakkı Cumhurbaşkanına, Mecliste en çok üyesi olan iki siyasi parti grubuna ve üye tamsayısının en az beşte birine aittir.\nBeşte bir, yüz yirmi milletvekili eder. Bu hak, kanunun Resmî Gazete'de yayımlanmasından başlayarak altmış gün sonra düşer. İkinci kapı itiraz yoludur. Bir davaya bakan mahkeme, uygulayacağı kanunu Anayasaya aykırı görürse dosyayı Anayasa Mahkemesine gönderir ve davayı geri bırakır.\nAnayasa Mahkemesi beş ay içinde karar verir. İptal edilen kanun, kararın Resmî Gazete'de yayımlandığı gün yürürlükten kalkar. Mahkeme isterse bu tarihi en çok bir yıl erteleyebilir. İptal kararları geriye yürümez.",
     "civi": "Birinci kapı altmış gün açık kalır ve anahtarı üç yerde durur. İkinci kapıyı ise davaya bakan mahkeme açar.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_4.webp"
    },
    {
     "no": 5,
@@ -5603,7 +5603,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 148",
     "metin": "Merdivenin tepesindeki vatandaş, bireysel başvuruyu simgeler. Temel hakkı kamu gücü tarafından çiğnenen herkes bu yola gidebilir. Hak hem Anayasada hem de Avrupa İnsan Hakları Sözleşmesi'nde yer almalıdır.\nMerdivenin basamakları ise olağan kanun yollarını temsil eder. Başvurucu önce bütün basamakları çıkar, yani olağan yolları tüketir. Yüksek kürsü, Mahkemenin Yüce Divan görevini anlatır. Cumhurbaşkanı, Meclis Başkanı, bakanlar ve yüksek yargı üyeleri görev suçlarından dolayı burada yargılanır.\nGenelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları da Yüce Divana çıkar. Jandarma Genel Komutanı ve Sahil Güvenlik Komutanı ise bu maddede sayılmaz. Sınavda bu ayrım sorulabilir. Yüce Divanda savcılık görevini Cumhuriyet Başsavcısı veya Cumhuriyet Başsavcıvekili yapar.",
     "civi": "Vatandaş Anayasa Mahkemesine merdivenle çıkar, hiçbir basamağı atlayamaz. Yüce Divanda Genelkurmay Başkanı ve üç kuvvet komutanı yargılanır, Jandarma Genel Komutanı sayılmaz.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_5.webp"
    },
    {
     "no": 6,
@@ -5611,7 +5611,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 154, 155 ve 158",
     "metin": "Görseldeki iki demir yolu, yargının iki kolunu simgeler. Birinci yol adli yargıdır. Hırsızlık, boşanma, alacak gibi davalar bu yoldan gider ve son istasyonu Yargıtaydır.\nİkinci yol idari yargıdır. Vatandaşın idareye karşı açtığı davalar bu yoldan gider ve son istasyonu Danıştaydır. Bazen bir dosyanın hangi yola gireceği belli olmaz. Makasın başındaki görevli, bu durumda kararı veren Uyuşmazlık Mahkemesini anlatır.\nBu mahkeme, adli ve idari yargı arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözer. Başkanlığını ise Anayasa Mahkemesinin kendi üyeleri arasından görevlendirdiği üye yapar. Yargıtay üyelerinin tamamını Hâkimler ve Savcılar Kurulu seçer. Danıştay üyelerinin dörtte üçünü bu Kurul, dörtte birini Cumhurbaşkanı seçer.",
     "civi": "Adli dosyanın son istasyonu Yargıtay, idari dosyanın son istasyonu Danıştaydır. Yol karışırsa makası Uyuşmazlık Mahkemesi çevirir.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_6.webp"
    },
    {
     "no": 7,
@@ -5619,7 +5619,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 142, 159 ve 160",
     "metin": "Yuvarlak masanın çevresindeki on üç sandalye, Kurulun on üç üyesini simgeler. Kurul iki daire hâlinde çalışır ve başkanı Adalet Bakanıdır. Hâkim ve savcıları mesleğe kabul eden, atayan ve disiplin cezası veren yer burasıdır. Dört üyeyi Cumhurbaşkanı, yedi üyeyi Meclis dört yıl için seçer.\nKurulun kararlarına karşı yargı yolu kapalıdır. Bunun tek istisnası meslekten çıkarma cezasıdır. Masanın yanındaki büyük hesap defteri ise Sayıştayı anlatır. Sayıştay, kamu idarelerinin gelir ve giderini Meclis adına denetler.\nAnayasa Sayıştayı yüksek mahkemeler arasında saymaz. Son olarak askerî yargıyı hatırlamak gerekir. Bugün disiplin mahkemeleri dışında askerî mahkeme kurulamaz. Bunun istisnası savaş hâlidir.",
     "civi": "Masada on üç sandalye vardır ve başında Adalet Bakanı oturur. Sayıştay ise defteri Meclis adına açar.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_7.webp"
    }
   ],
   "karisan": [
