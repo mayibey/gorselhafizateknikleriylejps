@@ -46,7 +46,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 5,
     "baslik": "Ünsüz Benzeşmesi",
     "tarih": "Sertleşme",
-    "metin": "Buna ünsüz sertleşmesi de denir. Sözcüğün sonunda sert bir ünsüz varsa c, d, g ile başlayan ek de sertleşir. Harf c ise ç olur, d ise t olur, g ise k olur.\nKitap sözcüğüne da eki gelince kitapta olur. Ağaç sözcüğüne dan gelince ağaçtan olur. Süt sözcüğüne cü gelince sütçü olur. Seç eylemine gin gelince seçkin olur.\nSert ünsüzler yine Fıstıkçı Şahap sözündedir. Rakamların ve kısaltmaların ekinde de aynı kural işler. Saat beşte deriz, çünkü beş sözcüğü ş ile biter. Yılın 1940'ta biçiminde yazılması da bundandır, çünkü kırk sözcüğü k ile biter.\nYumuşama ile karıştırmayın. Yumuşamada sözcüğün son harfi değişir. Benzeşmede ise ekin ilk harfi değişir. Dershane gibi bazı sözcüklerde bu olay görülmez.",
+    "metin": "Buna ünsüz sertleşmesi de denir. Sözcüğün sonunda sert bir ünsüz varsa c, d, g ile başlayan ek de sertleşir. Harf c ise ç olur, d ise t olur, g ise k olur.\nKitap sözcüğüne da eki gelince kitapta olur. Ağaç sözcüğüne dan gelince ağaçtan olur. Süt sözcüğüne cü gelince sütçü olur. Seç eylemine gin gelince seçkin olur.\nSert ünsüzler yine Fıstıkçı Şahap sözündedir. Rakamların ve kısaltmaların ekinde de aynı kural işler. Saat beşte deriz, çünkü beş sözcüğü ş ile biter. Yılın 1940'ta biçiminde yazılması da bundandır, çünkü kırk sözcüğü k ile biter.\nYumuşama ile karıştırmayın. Yumuşamada sözcüğün son harfi değişir. Benzeşmede ise ekin ilk harfi değişir. Bu olay bitişik yazılan eklerde görülür, ayrı yazılan de sözcüğünde görülmez.",
     "civi": "Yumuşamada sözcüğün sonu, benzeşmede ekin başı değişir. Sütçü güğümünü gördüğünüzde süt ile cü ekinin sütçü olduğunu hatırlayın.",
     "gorsel": null
    },
@@ -343,7 +343,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 1,
     "baslik": "De, Ki ve Mi'nin Yazımı",
     "tarih": "Ayrı mı, bitişik mi",
-    "metin": "Önce de ile başlayalım. Bağlaç olan de ayrı yazılır ve cümleden çıkarılınca anlam bozulmaz. \"Ben de geldim\" cümlesinden de çıkarılırsa \"Ben geldim\" kalır ve cümle yaşar.\nEk olan de bitişik yazılır ve yer bildirir. \"Evde kaldım\" cümlesinden de çıkarılırsa cümle bozulur. Bağlaç olan de hiçbir zaman te biçimine girmez. Ki için de benzer bir yol vardır.\nKi yerine ler eki getirin. Cümle anlamlı kalıyorsa ki bitişiktir. \"Seninki güzel\" cümlesi \"seninler güzel\" olur ve kulağa yakın gelir. \"Bekledim ki gelsin\" cümlesinde bu olmaz, bu yüzden ki ayrıdır.\nKalıplaşan bazı sözcüklerde bağlaç bitişir. Oysaki, mademki, hâlbuki, belki, çünkü ve sanki bunlardandır. Soru eki mi ise her zaman ayrı yazılır. Kendinden sonra gelen ek mi ile birleşir ve \"geliyor musun\" biçiminde yazılır.",
+    "metin": "Önce de ile başlayalım. Bağlaç olan de ayrı yazılır ve cümleden çıkarılınca anlam bozulmaz. \"Ben de geldim\" cümlesinden de çıkarılırsa \"Ben geldim\" kalır ve cümle yaşar.\nEk olan de bitişik yazılır ve yer bildirir. \"Evde kaldım\" cümlesinden de çıkarılırsa cümle bozulur. Bağlaç olan de hiçbir zaman te biçimine girmez. Ki için de benzer bir yol vardır.\nSözcüğe ler eki getirmeyi deneyin. Sözcük anlamlı kalıyorsa ki bitişiktir. \"Seninki güzel\" sözü \"seninkiler güzel\" olabilir, öyleyse ki ektir. \"Bekledim ki gelsin\" cümlesinde bekledim kiler denemez, bu yüzden ki ayrıdır.\nKalıplaşan bazı sözcüklerde bağlaç bitişir. Oysaki, mademki, hâlbuki, belki, çünkü ve sanki bunlardandır. Soru eki mi ise her zaman ayrı yazılır. Kendinden sonra gelen ek mi ile birleşir ve \"geliyor musun\" biçiminde yazılır.",
     "civi": "De cümleden çıkınca anlam yaşıyorsa ayrı, bozuluyorsa bitişik yazılır. Soru eki mi her zaman ayrı durur.",
     "gorsel": null
    },
@@ -753,16 +753,16 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
    {
     "id": "GK-TUR3-001",
     "kart": 1,
-    "soru": "\"Hava bugün çok soğuktu.\" cümlesinin yüklemi aşağıdakilerden hangisidir?",
+    "soru": "\"Hava bugün soğuktu.\" cümlesinin yüklemi aşağıdakilerden hangisidir?",
     "siklar": [
      "hava",
      "bugün",
-     "çok soğuktu",
+     "soğuktu",
      "hava bugün",
-     "çok"
+     "bugün soğuktu"
     ],
     "dogru": 2,
-    "aciklama": "Yargıyı bildiren bölüm çok soğuktu sözüdür. Cümle, yüklemi ad olan bir ad cümlesidir.",
+    "aciklama": "Yargıyı bildiren sözcük soğuktu sözcüğüdür. Cümle, yüklemi ad olan bir ad cümlesidir.",
     "kaynak": "Yüklem",
     "zorluk": "orta"
    },
@@ -6004,7 +6004,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 2,
     "baslik": "Zincirleme Önceki Sonraki Bilgisi",
     "tarih": "Sıra kurma",
-    "metin": "Bazı sorularda gün yazmaz, yalnız kim kimden önce diye söylenir. Bu durumda düz bir çizgi çekin ve adları soldan sağa dizin. Bir örnek yapalım. Beş kişi sırayla nöbet tutuyor.\nAli, Veli'den hemen öncedir. Can en son kişidir. Deniz, Ali ile Ece'nin arasındadır. Can beşinci yere yazılır.\nAli ile Veli yapışıktır. Deniz'in bir yanında Ece, öbür yanında Ali olmalıdır. Ali'nin sağında Veli durduğuna göre Deniz Ali'nin solunda kalır. Sıra Ece, Deniz, Ali, Veli, Can olur.\nİlk nöbetçi Ece'dir. Arasında sözü iki tarafın da dolu olduğunu söyler, ama hangisinin solda durduğunu söylemez. Bu yüzden iki olasılığı da deneyin ve öbür bilgiyle çelişeni eleyin. Boy, yaş ve puan sıralamaları da aynı çizgiyle çözülür.",
+    "metin": "Bazı sorularda gün yazmaz, yalnız kim kimden önce diye söylenir. Bu durumda düz bir çizgi çekin ve adları soldan sağa dizin. Bir örnek yapalım.\nBeş kişi sırayla nöbet tutuyor. Ali, Veli'den hemen öncedir. Can en son kişidir.\nDeniz'in bir yanında Ali, öbür yanında Ece vardır. Can beşinci yere yazılır. Ali ile Veli yapışıktır. Deniz de Ali'ye yapışık olmalıdır.\nAli'nin sağında Veli durduğuna göre Deniz Ali'nin solunda kalır. Sıra Ece, Deniz, Ali, Veli, Can olur. İlk nöbetçi Ece'dir.\nYanında sözü bitişik demektir. Arasında sözü ise bitişik olmayı şart koşmaz ve hangisinin solda durduğunu söylemez. Öyle bir soruda iki olasılığı da deneyin. Boy, yaş ve puan sıralamaları da aynı çizgiyle çözülür.",
     "civi": "Bir çizgi çekin ve adları soldan sağa dizin. Arasında sözünü görünce iki yönü de deneyin.",
     "gorsel": null
    },
@@ -6028,7 +6028,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 5,
     "baslik": "Bütün, Bazı ve Hiçbir",
     "tarih": "Küme ilişkileri",
-    "metin": "Bu soruları iç içe dairelerle çözeriz. \"Bütün komandolar askerdir\" cümlesinde komando dairesi asker dairesinin içindedir. Buradan bütün askerlerin komando olduğu çıkmaz.\n\"Bazı askerler dalgıçtır\" cümlesinde iki daire biraz kesişir. Bazı sözü en az bir tane demektir. \"Hiçbir er subay değildir\" cümlesinde iki daire birbirinden ayrıdır ve hiç değmez. Bunun tersi de doğrudur ve hiçbir subay er değildir.\nİki cümle birleşince dairelerin ortak yerine bakın. Bütün komandolar askerdir, Ali komandodur. Öyleyse Ali askerdir.\nBütün komandolar askerdir, Veli askerdir. Buradan Veli'nin komando olduğu çıkmaz. Bütün sözünün tersi hiçbir değildir. \"Bütün askerler geldi\" cümlesini yalanlamak için gelmeyen bir asker yeterlidir.",
+    "metin": "Bu soruları iç içe dairelerle çözeriz. \"Bütün komandolar askerdir\" cümlesinde komando dairesi asker dairesinin içindedir. Buradan bütün askerlerin komando olduğu çıkmaz.\n\"Bazı askerler dalgıçtır\" cümlesinde iki daire biraz kesişir. Bazı sözü en az bir tane demektir. \"Hiçbir er subay değildir\" cümlesinde iki daire birbirinden ayrıdır ve hiç değmez. Bunun tersi de doğrudur ve hiçbir subay er değildir.\nİki cümle birleşince dairelerin ortak yerine bakın. Bütün komandolar askerdir, Ali komandodur. Öyleyse Ali askerdir.\nBütün komandolar askerdir, Veli askerdir. Buradan Veli'nin komando olduğu çıkmaz. Bütün sözünü çürütmek için hiçbir demek gerekmez. \"Bütün askerler geldi\" cümlesini yalanlamak için gelmeyen bir asker yeterlidir.",
     "civi": "Bütün iç içe daire, bazı kesişen daire, hiçbir ayrı daire demektir. Bütün komandolar askerdir, ama her asker komando değildir.",
     "gorsel": null
    }
@@ -6112,7 +6112,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
    {
     "id": "GK-MUH1-004",
     "kart": 2,
-    "soru": "Beş kişi sırayla nöbet tutmaktadır. Ali, Veli'den hemen önce nöbet tutar. Can en son nöbetçidir. Deniz, Ali ile Ece'nin arasındadır. İlk nöbeti kim tutar?",
+    "soru": "Beş kişi sırayla nöbet tutmaktadır. Ali, Veli'den hemen önce nöbet tutar. Can en son nöbetçidir. Deniz'in bir önceki ve bir sonraki nöbetçileri Ali ile Ece'dir. İlk nöbeti kim tutar?",
     "siklar": [
      "Ali",
      "Ece",
@@ -6274,8 +6274,8 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "kart": 5,
     "soru": "\"Bütün izinliler birliğe döndü.\" cümlesinin yanlış olduğunu göstermek için aşağıdakilerden hangisi yeterlidir?",
     "siklar": [
-     "Hiçbir izinlinin dönmediğini göstermek",
-     "İzinlilerin yarısının dönmediğini göstermek",
+     "En az bir izinlinin döndüğünü göstermek",
+     "İzinlilerin çoğunun döndüğünü göstermek",
      "İzinli olmayan birinin de geldiğini göstermek",
      "En az bir izinlinin dönmediğini göstermek",
      "İzinlilerin geç döndüğünü göstermek"
@@ -6660,7 +6660,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 5,
     "baslik": "Malazgirt Savaşı",
     "tarih": "26 Ağustos 1071",
-    "metin": "Savaş 26 Ağustos 1071'de Muş'un Malazgirt Ovası'nda yapıldı. Türk ordusunun başında Sultan Alparslan, Bizans ordusunun başında Romen Diyojen vardı. Bizans ordusu sayıca çok üstündü.\nAlparslan savaşa beyaz elbiseyle çıktı ve bunun kefeni olduğunu söyledi. Türkler hilal taktiğini uyguladı. Bu taktiğe Turan taktiği ya da kurt kapanı da denir. Merkezdeki birlik kaçıyor gibi geri çekildi.\nDüşman kovalarken iki yandaki kuvvetler kapandı ve onu çembere aldı. Bizans ordusundaki Uzlar ve Peçenekler karşılarındakilerin soydaşları olduğunu anladı. Saf değiştirip Selçuklulara katıldılar.\nSınavda bu bilgi doğrudan soruldu. İmparator esir düştü. Bu zaferle Anadolu'nun kapıları Türklere açıldı. Savaşın ardından Anadolu'da Danişmentliler, Saltuklular, Mengücekliler ve Artuklular gibi ilk beylikler kuruldu.",
+    "metin": "Savaş 26 Ağustos 1071'de Muş'un Malazgirt Ovası'nda yapıldı. Türk ordusunun başında Sultan Alparslan, Bizans ordusunun başında Romen Diyojen vardı. Bizans ordusu sayıca çok üstündü.\nAlparslan savaşa beyaz elbiseyle çıktı ve bunun kefeni olduğunu söyledi. Türkler hilal taktiğini uyguladı. Bu taktiğe Turan taktiği de denir. Merkezdeki birlik kaçıyor gibi geri çekildi.\nDüşman kovalarken iki yandaki kuvvetler kapandı ve onu çembere aldı. Bizans ordusundaki Uzlar ve Peçenekler karşılarındakilerin soydaşları olduğunu anladı. Saf değiştirip Selçuklulara katıldılar.\nSınavda bu bilgi doğrudan soruldu. İmparator esir düştü. Bu zaferle Anadolu'nun kapıları Türklere açıldı. Savaşın ardından Anadolu'da Danişmentliler, Saltuklular, Mengücekliler ve Artuklular gibi ilk beylikler kuruldu.",
     "civi": "Hilal iki ucundan kapandı, Uzlar ve Peçenekler soydaşlarının yanına geçti. Anadolu'nun kapısı 1071'de açıldı.",
     "gorsel": null
    },
@@ -6965,7 +6965,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 2,
     "baslik": "Birinci Murat ve Kosova",
     "tarih": "1362 - 1389",
-    "metin": "Ona Hüdavendigâr da denir. Edirne bu dönemde alındı ve başkent oldu. 1364'te Sırpsındığı Savaşı yapıldı.\nBu, Osmanlı ile Haçlılar arasındaki ilk savaştır. Birinci Murat devletin temel kurumlarını geliştirdi. Pençik sistemiyle savaş esirlerinin beşte biri asker yapıldı. Yeniçeri Ocağı bu dönemde kuruldu.\nTımar sistemi düzenlendi ve Rumeli Beylerbeyliği oluşturuldu. 1389'da Birinci Kosova Savaşı'nda Haçlılar yenildi. Osmanlı bu savaşta ilk kez top kullandı. Zaferden sonra savaş alanını gezen padişahı, Miloş Obiliç adlı bir Sırp şehit etti.\nSavaş alanında şehit düşen tek Osmanlı padişahı odur. Kosova ile Balkanlardaki Türk varlığı güçlendi. Sınavda şehit düşen padişah sorulursa cevabınız Birinci Murat olmalıdır. Yıldırım Bayezid ile karıştırmayın, çünkü o Ankara Savaşı'nda esir düştü.",
+    "metin": "Ona Hüdavendigâr da denir. Edirne bu dönemde alındı ve başkent oldu. 1364'te Sırpsındığı Savaşı yapıldı.\nBu, Osmanlı ile Haçlılar arasındaki ilk savaştır. Birinci Murat devletin temel kurumlarını geliştirdi. Pençik sistemiyle savaş esirlerinin beşte biri asker yapıldı. Yeniçeri Ocağı bu dönemde kuruldu.\nTımar sistemi düzenlendi ve Rumeli Beylerbeyliği oluşturuldu. 1389'da Birinci Kosova Savaşı'nda Haçlılar yenildi. Osmanlı'nın topu ilk kez bu savaşta kullandığı kabul edilir. Zaferden sonra savaş alanını gezen padişahı, Miloş Obiliç adlı bir Sırp şehit etti.\nSavaş alanında şehit düşen tek Osmanlı padişahı odur. Kosova ile Balkanlardaki Türk varlığı güçlendi. Sınavda şehit düşen padişah sorulursa cevabınız Birinci Murat olmalıdır. Yıldırım Bayezid ile karıştırmayın, çünkü o Ankara Savaşı'nda esir düştü.",
     "civi": "Birinci Murat Kosova'da şehit düştü, Yıldırım Bayezid Ankara'da esir düştü. Edirne'yi alan ve Yeniçeri Ocağını kuran da Birinci Murat'tır.",
     "gorsel": null
    },
@@ -7309,7 +7309,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
    {
     "no": 5,
     "baslik": "Sokullu Dönemi ve Duraklamaya Doğru",
-    "tarih": "1564 - 1579",
+    "tarih": "1565 - 1579",
     "metin": "Sokullu üç padişaha sadrazamlık yaptı. Bunlar Kanuni, İkinci Selim ve Üçüncü Murat'tır. 1571'de Kıbrıs Venediklilerden alındı.\nHaçlı donanması buna İnebahtı'da karşılık verdi ve Osmanlı donanmasını yaktı. Sokullu bu olaya ünlü bir sözle cevap verdi. Kıbrıs'ı almakla Venedik'in kolunu kestiklerini, onların ise yalnız sakalı tıraş ettiğini söyledi. Kesilen kol yerine gelmez, tıraş edilen sakal daha gür çıkar.\nDonanma bir kışta yeniden kuruldu. 1574'te Tunus kesin olarak alındı. 1578'de Vadi üs-Seyl Savaşı'yla Fas Osmanlı korumasına girdi.\nSokullu iki büyük kanal düşündü. Don ile Volga'yı birleştirmek ve Süveyş'i açmak istiyordu, ama ikisi de gerçekleşmedi. Sokullu 1579'da öldürüldü. Onun ölümü Yükselme Dönemi'nin sonu, Duraklama Dönemi'nin başı sayılır.",
     "civi": "Kıbrıs kesilen kol, İnebahtı tıraş edilen sakaldır. Sokullu'nun ölümüyle Duraklama Dönemi başladı.",
     "gorsel": null
@@ -8265,8 +8265,8 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 1,
     "baslik": "İklim Tipleri",
     "tarih": "Akdeniz, Karadeniz, karasal",
-    "metin": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Akdeniz ve Ege kıyılarında görülür. Yağış en çok kışın düşer.\nKaradeniz ikliminde her mevsim yağış vardır, kuraklık yaşanmaz. En çok yağış sonbahardadır. Rize ülkemizin en yağışlı ilidir. Karasal iklimde yazlar sıcak, kışlar soğuktur.\nGece ile gündüz, yaz ile kış arasındaki sıcaklık farkı büyüktür. İç Anadolu'da yağış en çok ilkbaharda düşer. Bu yağışlara kırkikindi yağmurları denir. Erzurum ve Kars çevresinde ise en çok yağış yazın görülür.\nMarmara'da iklim geçiş özelliği taşır. İklimi belirleyen başlıca etkenler enlem, yükselti, denize yakınlık ve dağların uzanışıdır. Dağlar kıyıya paralel olduğu için Karadeniz ile Akdeniz'in ılık havası içeriye giremez. İç Anadolu bu yüzden az yağış alır.",
-    "civi": "Akdeniz kışın, Karadeniz her mevsim, İç Anadolu ilkbaharda yağış alır. Erzurum Kars çevresinde en çok yağış yazın düşer.",
+    "metin": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Akdeniz ve Ege kıyılarında görülür. Yağış en çok kışın düşer.\nKaradeniz ikliminde her mevsim yağış vardır, kuraklık yaşanmaz. En çok yağış sonbahardadır. Rize ülkemizin en yağışlı ilidir. Karasal iklimde yazlar sıcak, kışlar soğuktur.\nGece ile gündüz, yaz ile kış arasındaki sıcaklık farkı büyüktür. İç Anadolu'da yağış en çok ilkbaharda düşer. Bu yağışlara kırkikindi yağmurları denir. Kars ve Ardahan çevresinde ise en çok yağış yazın görülür.\nMarmara'da iklim geçiş özelliği taşır. İklimi belirleyen başlıca etkenler enlem, yükselti, denize yakınlık ve dağların uzanışıdır. Dağlar kıyıya paralel olduğu için Karadeniz ile Akdeniz'in ılık havası içeriye giremez. İç Anadolu bu yüzden az yağış alır.",
+    "civi": "Akdeniz kışın, Karadeniz her mevsim, İç Anadolu ilkbaharda yağış alır. Kars ve Ardahan çevresinde en çok yağış yazın düşer.",
     "gorsel": null
    },
    {
@@ -8309,7 +8309,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "Kış"
    ],
    [
-    "Erzurum Kars çevresinde en çok yağış",
+    "Kars çevresinde en çok yağış",
     "Yaz",
     "İlkbahar"
    ],
@@ -8354,7 +8354,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
    {
     "id": "GK-COG2-002",
     "kart": 1,
-    "soru": "Erzurum ve Kars çevresinde en fazla yağış hangi mevsimde düşer?",
+    "soru": "Kars ve Ardahan çevresinde en fazla yağış hangi mevsimde düşer?",
     "siklar": [
      "Kış",
      "İlkbahar",

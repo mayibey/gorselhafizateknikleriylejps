@@ -34,7 +34,7 @@ KARISAN=[
 ("Cümlenin en temel ögesi","Yüklem","Özne"),
 ]
 SORU=[
-(1,"“Hava bugün çok soğuktu.” cümlesinin yüklemi aşağıdakilerden hangisidir?","çok soğuktu",["hava","bugün","hava bugün","çok"],'C',"Yargıyı bildiren bölüm çok soğuktu sözüdür. Cümle, yüklemi ad olan bir ad cümlesidir."),
+(1,"“Hava bugün soğuktu.” cümlesinin yüklemi aşağıdakilerden hangisidir?","soğuktu",["hava","bugün","hava bugün","bugün soğuktu"],'C',"Yargıyı bildiren sözcük soğuktu sözcüğüdür. Cümle, yüklemi ad olan bir ad cümlesidir."),
 (1,"Aşağıdaki cümlelerden hangisi devrik bir cümledir?","Geçti buradan bir yolcu.",["Çocuklar bahçede oynuyor.","Yarın köye gideceğiz.","Bu kitabı çok sevdim.","Nöbetçi kapıyı kapattı."],'A',"Yüklem olan geçti sözcüğü cümlenin başındadır."),
 (2,"“Camlar dün akşam silindi.” cümlesinin öznesiyle ilgili aşağıdakilerden hangisi doğrudur?","Camlar sözcüğü sözde öznedir.",["Camlar sözcüğü gerçek öznedir.","Cümlenin gizli öznesi vardır.","Akşam sözcüğü öznedir.","Camlar sözcüğü belirtisiz nesnedir."],'E',"Silen kişi belli değildir. İşten etkilenen camlar, özne yerine geçmiştir."),
 (2,"Aşağıdaki cümlelerin hangisinde özne cümlede yazılmamış, yüklemin ekinden anlaşılmaktadır?","Akşam eve geç döndük.",["Çiçekler erken açtı.","Yağmur hızla yağıyor.","Kardeşim yarın gelecek.","Asker mektubu okudu."],'B',"Döndük yüklemindeki ek, öznenin biz olduğunu gösterir."),

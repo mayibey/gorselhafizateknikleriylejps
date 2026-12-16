@@ -1,9 +1,9 @@
 KOD='cog2'; AD="İklim, Bitki Örtüsü ve Nüfus"; GRUP="Türkiye Coğrafyası"
 KART=[
 ("İklim Tipleri","Akdeniz, Karadeniz, karasal",
-"Komutanım, bu kartın konusu Türkiye'nin iklim tipleri. Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Akdeniz ve Ege kıyılarında görülür. Yağış en çok kışın düşer. Karadeniz ikliminde her mevsim yağış vardır, kuraklık yaşanmaz. En çok yağış sonbahardadır. Rize ülkemizin en yağışlı ilidir. Karasal iklimde yazlar sıcak, kışlar soğuktur. Gece ile gündüz, yaz ile kış arasındaki sıcaklık farkı büyüktür. İç Anadolu'da yağış en çok ilkbaharda düşer. Bu yağışlara kırkikindi yağmurları denir. Erzurum ve Kars çevresinde ise en çok yağış yazın görülür. Marmara'da iklim geçiş özelliği taşır. İklimi belirleyen başlıca etkenler enlem, yükselti, denize yakınlık ve dağların uzanışıdır. Dağlar kıyıya paralel olduğu için Karadeniz ile Akdeniz'in ılık havası içeriye giremez. İç Anadolu bu yüzden az yağış alır.",
-"Akdeniz kışın, Karadeniz her mevsim, İç Anadolu ilkbaharda yağış alır. Erzurum Kars çevresinde en çok yağış yazın düşer.",
-"Dört bölmeli ahşap pencere, her bölmede bir manzara. Birinci: portakal ağacı - AKDENİZ, KIŞ YAĞIŞI. İkinci: çay bahçesi ve yağmur - KARADENİZ, HER MEVSİM. Üçüncü: buğday ve ilkbahar yağmuru - İÇ ANADOLU, KIRKİKİNDİ. Dördüncü: yeşil çayır - ERZURUM KARS, YAZ YAĞIŞI. Pencere önünde çay bardağı ve kedi."),
+"Komutanım, bu kartın konusu Türkiye'nin iklim tipleri. Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Akdeniz ve Ege kıyılarında görülür. Yağış en çok kışın düşer. Karadeniz ikliminde her mevsim yağış vardır, kuraklık yaşanmaz. En çok yağış sonbahardadır. Rize ülkemizin en yağışlı ilidir. Karasal iklimde yazlar sıcak, kışlar soğuktur. Gece ile gündüz, yaz ile kış arasındaki sıcaklık farkı büyüktür. İç Anadolu'da yağış en çok ilkbaharda düşer. Bu yağışlara kırkikindi yağmurları denir. Kars ve Ardahan çevresinde ise en çok yağış yazın görülür. Marmara'da iklim geçiş özelliği taşır. İklimi belirleyen başlıca etkenler enlem, yükselti, denize yakınlık ve dağların uzanışıdır. Dağlar kıyıya paralel olduğu için Karadeniz ile Akdeniz'in ılık havası içeriye giremez. İç Anadolu bu yüzden az yağış alır.",
+"Akdeniz kışın, Karadeniz her mevsim, İç Anadolu ilkbaharda yağış alır. Kars ve Ardahan çevresinde en çok yağış yazın düşer.",
+"Dört bölmeli ahşap pencere, her bölmede bir manzara. Birinci: portakal ağacı - AKDENİZ, KIŞ YAĞIŞI. İkinci: çay bahçesi ve yağmur - KARADENİZ, HER MEVSİM. Üçüncü: buğday ve ilkbahar yağmuru - İÇ ANADOLU, KIRKİKİNDİ. Dördüncü: yeşil çayır - KARS, YAZ YAĞIŞI. Pencere önünde çay bardağı ve kedi."),
 ("Bitki Örtüsü","Maki, bozkır, orman, çayır",
 "Komutanım, bu kartın konusu Türkiye'nin bitki örtüsü. Bitki örtüsünü belirleyen en önemli etken iklimdir. Akdeniz ikliminin bitkisi makidir. Maki, yaz kuraklığına dayanan, kısa boylu ve her zaman yeşil kalan çalıdır. Zeytin, defne, mersin ve kocayemiş bunlardandır. Karadeniz ikliminde bol yağış olduğu için gür ormanlar yetişir. Ormanın en çok olduğu bölge Karadeniz'dir. İç Anadolu'nun bitkisi bozkırdır ve buna step de denir. İlkbahar yağmuruyla yeşerir, yazın sıcakta kurur. Sınavda bu tanım verilip ad soruldu. Ormanların yok edilmesiyle oluşan bozkıra antropojen bozkır denir. Maki yok edilirse yerine garig gelir. Garig, makiden daha kısa ve seyrek çalılardır. Erzurum Kars çevresinde yaz yağışıyla gür çayırlar yetişir. Dağların yüksek kesiminde ağaç yetişmez ve orada alpin çayırlar bulunur.",
 "Maki Akdeniz'in, orman Karadeniz'in, bozkır İç Anadolu'nun örtüsüdür. Bozkır ilkbaharda yeşerir, yazın sararır.",
@@ -23,7 +23,7 @@ KART=[
 ]
 KARISAN=[
 ("İç Anadolu'da en çok yağış","İlkbahar","Kış"),
-("Erzurum Kars çevresinde en çok yağış","Yaz","İlkbahar"),
+("Kars çevresinde en çok yağış","Yaz","İlkbahar"),
 ("Yazın kuruyan otlar","Bozkır","Maki"),
 ("Makinin yok edilmesiyle oluşan örtü","Garig","Antropojen bozkır"),
 ("Evlerin dağınık olduğu yer","Karadeniz","İç Anadolu"),
@@ -31,7 +31,7 @@ KARISAN=[
 ]
 SORU=[
 (1,"Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim aşağıdakilerden hangisidir?","Akdeniz iklimi",["Karadeniz iklimi","Karasal iklim","Muson iklimi","Kutup iklimi"],'B',"Akdeniz ve Ege kıyılarında görülür. Bitki örtüsü makidir."),
-(1,"Erzurum ve Kars çevresinde en fazla yağış hangi mevsimde düşer?","Yaz",["Kış","İlkbahar","Sonbahar","Her mevsim eşit"],'D',"Yaz yağışları çayırları gürleştirir ve büyükbaş hayvancılığı geliştirir."),
+(1,"Kars ve Ardahan çevresinde en fazla yağış hangi mevsimde düşer?","Yaz",["Kış","İlkbahar","Sonbahar","Her mevsim eşit"],'D',"Yaz yağışları çayırları gürleştirir ve büyükbaş hayvancılığı geliştirir."),
 (1,"İç Anadolu'da ilkbaharda görülen yağışlara ne ad verilir?","Kırkikindi yağmurları",["Muson yağmurları","Cephe yağmurları","Yamaç yağmurları","Kar yağışı"],'A',"Isınan havanın yükselip soğumasıyla genellikle öğleden sonra yağar."),
 (2,"İlkbahar yağışlarıyla yeşeren, yazın sıcaktan kuruyan ot topluluğuna ne ad verilir?","Bozkır",["Maki","Garig","Orman","Alpin çayır"],'E',"Bozkıra step de denir ve en yaygın olduğu bölge İç Anadolu'dur."),
 (2,"Aşağıdakilerden hangisi maki topluluğuna ait bir bitkidir?","Defne",["Gelincik","Ladin","Kayın","Yavşan otu"],'C',"Maki, her zaman yeşil ve kuraklığa dayanıklı çalılardır. Zeytin ve mersin de bunlardandır."),
