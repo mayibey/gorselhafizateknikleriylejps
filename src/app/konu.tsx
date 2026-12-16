@@ -10,23 +10,26 @@ import { Image } from 'expo-image';
 import { Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, BackHandler, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { KONGRE_KARISAN, KONGRE_KARTLARI, KONGRE_SORULARI, type KonuKart } from '../assets/konu-kongreler';
 import { GorselZoom } from '@/components/card-flow/gorsel-zoom';
 import { SesOynatici } from '@/components/card-flow/ses-oynatici';
 import { HataBildirDugmesi } from '@/components/sinav/hata-bildir';
-import { KartUst, SesSeridi } from '@/components/yeni-ui/kart';
+import { KararDugmeleri, KartUst, SesSeridi } from '@/components/yeni-ui/kart';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { YeniSoru } from '@/components/yeni-ui/test';
 import { YeniTestSonuc } from '@/components/yeni-ui/test-sonuc';
 import { ICERIK_TABANI } from '@/constants/config';
+import { CardFlowMaxWidth } from '@/constants/theme';
 import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
 import { hafifDokun } from '@/lib/dokunus';
 import { imzaliAktif, imzaliUriSync, imzaliYenidenDene } from '@/lib/imzali-cache';
 import { SES_HIZLARI, sesHizDurum } from '@/lib/ses-hiz';
+import { useYatayEkran } from '@/lib/yatay';
 import { useNewUI } from '@/lib/yeni-ui';
 
 const BASLIK = 'Kongreler ve Misak-ı Millî';
@@ -58,7 +61,7 @@ export default function KonuEkrani() {
   // `yalniz=3,4`: testten gelindi, yalnız yanlış yapılan kartlar gezilir.
   const secili = yalniz ? KONGRE_KARTLARI.filter((k) => yalniz.split(',').includes(String(k.no))) : KONGRE_KARTLARI;
   const sira = secili.findIndex((k) => String(k.no) === kart);
-  return sira >= 0 ? <KonuKarti key={kart} liste={secili} sira={sira} testten={!!yalniz} /> : <KonuListe />;
+  return sira >= 0 ? <KonuKarti key={`${kart}-${yalniz ?? ''}`} liste={secili} ilk={sira} testten={!!yalniz} /> : <KonuListe />;
 }
 
 function KonuListe() {
@@ -90,7 +93,7 @@ function KonuListe() {
               router.push({ pathname: '/konu', params: { kart: String(k.no) } });
             }}
             accessibilityRole="button"
-            accessibilityLabel={`${k.baslik}, ${k.tarih}${bitti ? ', okundu' : ''}`}
+            accessibilityLabel={`${k.baslik}, ${k.tarih}${bitti ? ', öğrenildi' : ''}`}
             style={s.satir}>
             <View style={s.no}>
               <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
@@ -133,13 +136,23 @@ function KonuListe() {
   );
 }
 
-function KonuKarti({ liste, sira, testten }: { liste: KonuKart[]; sira: number; testten: boolean }) {
+const SWIPE_ESIK = 45;
+
+/**
+ * KART (16 Ara, başkan: "normal kart ekranının birebir aynısı olsun, madde metni yerine özet metin").
+ * Ölçüler app/akis.tsx ile aynı. Kanun tekrarına (SRS) girmez: "Öğrendim" yalnız bu konuda işaretler,
+ * "Tekrar göster" kartı bu turun sonuna ekler.
+ */
+function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; testten: boolean }) {
   useImzaliTazele(); // imzalı bağlantı gelince görsel yerine oturur
-  const k = liste[sira];
-  const uri = gorselUri(k.gorsel);
+  const yatay = useYatayEkran();
+  const [kuyruk, setKuyruk] = useState(liste);
+  const [sira, setSira] = useState(ilk);
   const [hata, setHata] = useState(false);
+  const [gorundu, setGorundu] = useState(false);
   const [buyuk, setBuyuk] = useState(false);
-  const son = sira + 1 >= liste.length;
+  const [ozet, setOzet] = useState(false);
+  const [alan, setAlan] = useState({ w: 0, h: 0 });
   const [ses, setSes] = useState<{ oran: number; sure: number | null }>({ oran: 0, sure: null });
   const [oynuyor, setOynuyor] = useState(false);
   const [hiz, setHiz] = useState<number>(SES_HIZLARI[sesHizDurum.idx]);
@@ -150,100 +163,189 @@ function KonuKarti({ liste, sira, testten }: { liste: KonuKart[]; sira: number; 
   const sarAl = useCallback((f: ((oran: number) => void) | null) => void (sar.current = f), []);
   const calDurAl = useCallback((f: (() => void) | null) => void (calDur.current = f), []);
   const hizAl = useCallback((f: (() => void) | null) => void (hizDegis.current = f), []);
-  useEffect(() => {
-    void okunduYaz(k.no);
-  }, [k.no]);
-  // Sıradaki görsel önceden istensin: "Sonraki"ye basınca beklenmesin.
-  const sonrakiYol = liste[sira + 1]?.gorsel;
+  const bitti = sira >= kuyruk.length;
+  const k = kuyruk[Math.min(sira, kuyruk.length - 1)];
+  const uri = gorselUri(k.gorsel);
+  // Sıradaki görsel önceden istensin, beklenmesin.
+  const sonrakiYol = kuyruk[sira + 1]?.gorsel;
   const sonrakiUri = sonrakiYol ? gorselUri(sonrakiYol) : null;
   useEffect(() => {
     if (sonrakiUri) void Image.prefetch(sonrakiUri).catch(() => {});
   }, [sonrakiUri]);
-  const git = (i: number) => router.setParams({ kart: String(liste[i].no) });
+  useEffect(() => {
+    if (!ozet) return;
+    const abone = BackHandler.addEventListener('hardwareBackPress', () => {
+      setOzet(false);
+      return true;
+    });
+    return () => abone.remove();
+  }, [ozet]);
+
+  const git = (i: number) => {
+    setSira(i);
+    setOzet(false);
+    setHata(false);
+    setGorundu(false);
+    setSes({ oran: 0, sure: null });
+  };
+  const kaydir = Gesture.Pan()
+    .runOnJS(true)
+    .activeOffsetX([-20, 20])
+    .failOffsetY([-15, 15])
+    .onEnd((e) => {
+      if (!gorundu) return; // görsel görünene kadar kaydırma kilitli
+      if (e.translationX <= -SWIPE_ESIK && sira + 1 < kuyruk.length) git(sira + 1);
+      else if (e.translationX >= SWIPE_ESIK && sira > 0) git(sira - 1);
+    });
+  const bildir = () =>
+    router.push({ pathname: '/geri-bildirim', params: { baslik: k.baslik, kanun: `Genel Kültür, ${BASLIK}`, madde_no: k.tarih } });
+
+  if (bitti)
+    return (
+      <YeniSayfa
+        baslik={BASLIK}
+        onGeri={geriDon}
+        geriIkon="close"
+        altSabit={
+          <View style={s.ikiDugme}>
+            <Dugme tur="ikinci" metin={testten ? 'Kartlara dön' : 'Konuya dön'} onPress={() => (testten ? router.replace('/konu') : geriDon())} style={s.esnek} />
+            <Dugme metin={testten ? 'Teste dön' : 'Testi çöz'} onPress={() => (testten ? geriDon() : router.replace('/konu?test=1'))} style={s.esnek} />
+          </View>
+        }>
+        <Kart style={s.bitti}>
+          <MaterialCommunityIcons name="check-decagram" size={54} color={R.yesil} />
+          <Yazi boyut={20} agirlik="serif" renk={R.yesilKoyu}>
+            Bu turu tamamladın
+          </Yazi>
+          <Yazi boyut={15} renk={R.soluk} style={s.orta}>
+            Şimdi testi çöz, kartlardan aklında ne kaldığını gör.
+          </Yazi>
+        </Kart>
+      </YeniSayfa>
+    );
+
+  // Kutu görselin oranında (2:3) ve kalan alana sığar; kenara, çizgiye ve ses şeridine değmez.
+  const en = Math.max(0, Math.min(alan.w - 12, ((alan.h - 14) * 2) / 3));
   return (
     <SafeAreaView style={s.ekran} edges={['top', 'left', 'right', 'bottom']}>
       <StatusBar style="dark" />
-      <KartUst baslik={k.baslik} alt={k.tarih} yuzde={((sira + 1) / liste.length) * 100} onKapat={geriDon} onBildir={null} />
-      <ScrollView style={s.esnek} contentContainerStyle={s.kartIc} showsVerticalScrollIndicator={false}>
-        <Bas
-          disabled={!uri}
-          onPress={() => {
-            if (hata) {
-              setHata(false);
-              imzaliYenidenDene(k.gorsel);
-            } else setBuyuk(true);
-          }}
-          accessibilityRole="imagebutton"
-          accessibilityLabel={hata ? 'Görseli yeniden yükle' : `${k.baslik} görseli, büyütmek için dokun`}
-          style={s.gorselKap}>
-          {uri && !hata ? (
-            <Image source={{ uri }} style={s.gorsel} contentFit="contain" transition={150} onError={() => setHata(true)} />
-          ) : (
-            <View style={[s.gorsel, s.bekle]}>
-              {hata ? <MaterialCommunityIcons name="refresh" size={30} color={R.yesilKoyu} /> : <ActivityIndicator color={R.yesil} />}
-              <Yazi boyut={14} renk={R.soluk}>
-                {hata ? 'Görsel yüklenemedi, yeniden denemek için dokun' : 'Görsel yükleniyor'}
-              </Yazi>
+      <KartUst baslik={k.baslik} alt={`${k.tarih}, kart ${sira + 1}/${kuyruk.length}`} yuzde={(sira / kuyruk.length) * 100} onKapat={geriDon} onBildir={bildir} />
+      <View style={[s.kolon, yatay && s.kolonYatay]}>
+        <View style={s.gorselAlan} onLayout={(e) => setAlan({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
+          <GestureDetector gesture={kaydir}>
+            <View style={[s.gorselSar, { width: en, height: en * 1.5 }]} collapsable={false}>
+              <Pressable
+                disabled={!uri}
+                onPress={() => {
+                  if (hata) {
+                    setHata(false);
+                    imzaliYenidenDene(k.gorsel);
+                  } else setBuyuk(true);
+                }}
+                accessibilityRole="imagebutton"
+                accessibilityLabel={hata ? 'Görseli yeniden yükle' : `${k.baslik} görseli, büyütmek için dokun`}
+                style={s.esnek}>
+                {uri && !hata ? (
+                  <Image key={k.no} source={{ uri }} style={s.esnek} contentFit="contain" transition={150} onLoad={() => setGorundu(true)} onError={() => setHata(true)} />
+                ) : (
+                  <View style={[s.esnek, s.bekle]}>
+                    {hata ? <MaterialCommunityIcons name="refresh" size={30} color={R.yesilKoyu} /> : <ActivityIndicator color={R.yesil} />}
+                    <Yazi boyut={14} renk={R.soluk}>
+                      {hata ? 'Görsel yüklenemedi, yeniden denemek için dokun' : 'Görsel yükleniyor'}
+                    </Yazi>
+                  </View>
+                )}
+              </Pressable>
             </View>
-          )}
-        </Bas>
-        <Kart style={s.civi}>
-          <View style={s.ikili}>
-            <MaterialCommunityIcons name="pin" size={18} color={R.altinKoyu} />
-            <Yazi boyut={14} agirlik="cokKalin" renk={R.altinKoyu}>
-              Aklına çivile
-            </Yazi>
-          </View>
-          <Yazi boyut={16} agirlik="yari" style={s.metin}>
-            {k.civi}
-          </Yazi>
-        </Kart>
-        <Kart>
-          <Yazi boyut={16} style={s.metin}>
-            {k.metin}
-          </Yazi>
-        </Kart>
-      </ScrollView>
-      <View style={s.gizli}>
-        <SesOynatici
-          sesYolu={null}
-          kovaYolu={k.ses}
-          otomatikSor
-          onIlerleme={ilerleme}
-          onSarHazir={sarAl}
-          onCalDurHazir={calDurAl}
-          onHizHazir={hizAl}
-          onOynuyor={setOynuyor}
-        />
-      </View>
-      <View style={s.serit}>
-        <SesSeridi
-          acik
-          sesVar
-          oynuyor={oynuyor}
-          oran={ses.oran}
-          sureSn={ses.sure}
-          hiz={hiz}
-          maddeAcik={false}
-          onCalDur={() => calDur.current?.()}
-          onSar={(x) => sar.current?.(x)}
-          onHiz={() => {
-            hizDegis.current?.();
-            setHiz(SES_HIZLARI[sesHizDurum.idx]);
-          }}
-        />
-      </View>
-      <View style={s.alt}>
-        <Dugme tur="ikinci" metin="Önceki" ikon="chevron-left" pasif={sira === 0} onPress={() => git(sira - 1)} style={s.onceki} />
-        <Dugme
-          metin={!son ? 'Sonraki' : testten ? 'Teste dön' : 'Testi çöz'}
-          sagIkon="chevron-right"
-          onPress={() => (!son ? git(sira + 1) : testten ? geriDon() : router.replace('/konu?test=1'))}
-          style={s.sonraki}
-        />
+          </GestureDetector>
+          {ozet ? (
+            <>
+              <Pressable style={s.panelArka} onPress={() => setOzet(false)} accessibilityLabel="Özet metni kapat" />
+              <View style={[s.panel, yatay && s.panelYatay]}>
+                <View style={s.panelUst}>
+                  <Yazi boyut={14} agirlik="kalin" renk={R.altinKoyu} style={s.esnek}>
+                    Özet metin
+                  </Yazi>
+                  <Bas onPress={() => setOzet(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Özet metni kapat" style={s.panelKapat}>
+                    <MaterialCommunityIcons name="close" size={22} color={R.yesilKoyu} />
+                  </Bas>
+                </View>
+                <ScrollView key={k.no} style={s.esnek} contentContainerStyle={s.panelIc} showsVerticalScrollIndicator>
+                  <OzetBolum ad="Bilmen gereken ayrıntılar" liste={k.ayrinti} />
+                  <OzetBolum ad="Sınavda nasıl sorulur?" liste={k.sinav} />
+                  <OzetBolum ad="Aklına çivile" liste={[k.civi]} />
+                </ScrollView>
+              </View>
+            </>
+          ) : null}
+        </View>
+        <View style={yatay ? s.yan : null}>
+          {gorundu ? (
+            <View style={s.gizli}>
+              <SesOynatici
+                key={`${sira}-${k.no}`}
+                sesYolu={null}
+                kovaYolu={k.ses}
+                otomatikSor
+                onIlerleme={ilerleme}
+                onSarHazir={sarAl}
+                onCalDurHazir={calDurAl}
+                onHizHazir={hizAl}
+                onOynuyor={setOynuyor}
+              />
+            </View>
+          ) : null}
+          <SesSeridi
+            acik={gorundu}
+            sesVar
+            oynuyor={oynuyor}
+            oran={ses.oran}
+            sureSn={ses.sure}
+            hiz={hiz}
+            maddeAcik={ozet}
+            metinAdi="Özet metin"
+            onMadde={() => setOzet((x) => !x)}
+            onCalDur={() => calDur.current?.()}
+            onSar={(x) => sar.current?.(x)}
+            onHiz={() => {
+              hizDegis.current?.();
+              setHiz(SES_HIZLARI[sesHizDurum.idx]);
+            }}
+          />
+          <KararDugmeleri
+            acik={gorundu}
+            hata={false}
+            onOgrendim={() => {
+              void okunduYaz(k.no);
+              git(sira + 1);
+            }}
+            onTekrar={() => {
+              setKuyruk((l) => [...l, k]);
+              git(sira + 1);
+            }}
+          />
+        </View>
       </View>
       {uri ? <GorselZoom gorsel={{ uri }} gorunur={buyuk} onKapat={() => setBuyuk(false)} /> : null}
     </SafeAreaView>
+  );
+}
+
+function OzetBolum({ ad, liste }: { ad: string; liste: string[] }) {
+  return (
+    <View style={s.ozetBolum}>
+      <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
+        {ad}
+      </Yazi>
+      {liste.map((x) => (
+        <View key={x} style={s.ozetSatir}>
+          <View style={s.ozetNokta} />
+          <Yazi boyut={16} style={[s.esnek, s.metin]}>
+            {x}
+          </Yazi>
+        </View>
+      ))}
+    </View>
   );
 }
 
@@ -339,15 +441,25 @@ const s = StyleSheet.create({
   karisanSatir: { paddingVertical: 11, gap: 4 },
   ustCizgi: { borderTopWidth: 1, borderTopColor: R.kenar },
   ikili: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  kartIc: { width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: 12, paddingTop: 10, paddingBottom: 18, gap: 12 },
-  gorselKap: { borderRadius: 18, overflow: 'hidden', backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
-  gorsel: { width: '100%', aspectRatio: 2 / 3 },
+  // Ölçüler app/akis.tsx ile aynı
+  kolon: { flex: 1, width: '100%', maxWidth: CardFlowMaxWidth, alignSelf: 'center' },
+  kolonYatay: { maxWidth: 1100, flexDirection: 'row' },
+  yan: { width: '46%', maxWidth: 440, justifyContent: 'center' },
+  gorselAlan: { flex: 1, justifyContent: 'center', alignItems: 'center', overflow: 'hidden', paddingVertical: 8 },
+  gorselSar: { borderRadius: 22, borderWidth: 1.5, borderColor: R.altin, backgroundColor: R.kart, overflow: 'hidden' },
   bekle: { alignItems: 'center', justifyContent: 'center', gap: 10, padding: 20 },
-  civi: { backgroundColor: R.sari, borderColor: R.sariKenar, gap: 6 },
+  panelArka: { ...StyleSheet.absoluteFillObject, zIndex: 4 },
+  panel: { position: 'absolute', left: 8, right: 8, bottom: 8, height: '46%', zIndex: 5, borderRadius: 18, borderWidth: 1, borderColor: R.altin, backgroundColor: R.kart, paddingHorizontal: 16, paddingTop: 10, ...golge, elevation: 8 },
+  panelYatay: { top: 8, height: 'auto' },
+  panelUst: { flexDirection: 'row', alignItems: 'center', minHeight: 32 },
+  panelKapat: { width: 32, height: 32, alignItems: 'center', justifyContent: 'center' },
+  panelIc: { gap: 18, paddingTop: 4, paddingBottom: 18 },
+  ozetBolum: { gap: 8 },
+  ozetSatir: { flexDirection: 'row', gap: 9 },
+  ozetNokta: { width: 6, height: 6, borderRadius: 3, marginTop: 10, backgroundColor: R.altin },
   metin: { lineHeight: 25 },
-  alt: { width: '100%', maxWidth: 560, alignSelf: 'center', flexDirection: 'row', gap: 10, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 10 },
   gizli: { display: 'none' },
-  serit: { width: '100%', maxWidth: 560, alignSelf: 'center', paddingTop: 6 },
-  onceki: { flex: 2 },
-  sonraki: { flex: 3 },
+  ikiDugme: { flexDirection: 'row', gap: 10 },
+  bitti: { alignItems: 'center', gap: 10, paddingVertical: 28 },
+  orta: { textAlign: 'center' },
 });

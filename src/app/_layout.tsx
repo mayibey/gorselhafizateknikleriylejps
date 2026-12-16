@@ -56,6 +56,7 @@ import { UyelikProvider, useUyelik } from '@/lib/uyelik-context';
 /** Sızdırılırsa izi sürülecek içerik ekranları; menü, liste, profil ve ayar ekranlarında filigran yok. */
 const FILIGRANLI_EKRANLAR = new Set([
   'akis', // kart + konu anlatımı
+  'konu', // Genel Kültür kartları
   'zor-detay',
   'sinav', // test ve denemeler
   'sonuclar', // yanlış soruların metni

@@ -1,7 +1,7 @@
 // ÜRETİLİR: scratchpad/ataturk-kongre/uret_ts.py (elle düzenleme). Genel Kültür > Atatürk İlkeleri örnek konusu.
 import type { KartSoru } from './kart-sorulari';
 
-export type KonuKart = { no: number; baslik: string; tarih: string; metin: string; civi: string; /** Kovadaki yollar. */ gorsel: string; ses: string };
+export type KonuKart = { no: number; baslik: string; tarih: string; /** Seste ve görselde anlatılmayan ayrıntılar. */ ayrinti: string[]; /** Sınavda nasıl sorulur. */ sinav: string[]; civi: string; /** Kovadaki yollar. */ gorsel: string; ses: string };
 export type KonuSoru = KartSoru & { /** İlgili kartın numarası. */ kart: number };
 
 export const KONGRE_KARTLARI: KonuKart[] = [
@@ -9,55 +9,121 @@ export const KONGRE_KARTLARI: KonuKart[] = [
     "no": 1,
     "baslik": "Havza Genelgesi",
     "tarih": "28 Mayıs 1919",
-    "metin": "Komutanım, bu kartın konusu Havza Genelgesi. Mustafa Kemal Paşa, 19 Mayıs 1919'da Samsun'a çıktı. Ardından kaplıcalarıyla bilinen Havza'ya geçti ve halka ilk kez buradan seslendi. O günlerde İzmir işgal edilmişti, ancak tepkiler dağınıktı. Her şehir kendi başına üzülüyor, kimse birlikte hareket etmiyordu. Genelge bu yüzden bütün yurtta mitingler yapılmasını istedi. Görseldeki telgraf, bu çağrının Havza'dan bütün yurda ulaştırıldığını anlatır. Amaç, dağınık tepkileri tek bir millî sese dönüştürmekti. Silahlıkta duran tüfekler ise komutanlardan Mondros'a uymamalarının ve orduyu dağıtmamalarının istendiğini simgeler. İstanbul Hükûmeti bu çalışmalardan rahatsız oldu ve Mustafa Kemal Paşa'yı geri çağırdı. Yani Havza'da millet uyandırıldı, kurtuluşun yolu ise bir sonraki adımda, Amasya'da çizildi.",
+    "ayrinti": [
+      "Mustafa Kemal Paşa bu genelgeyi 9. Ordu Müfettişi olarak, yani resmî göreviyle yayımladı.",
+      "Samsun'da İngiliz askerleri vardı ve çevrede Rum çeteleri dolaşıyordu. Bu yüzden karargâhını 25 Mayıs 1919'da daha güvenli olan Havza'ya taşıdı.",
+      "Genelge, mitingler yapılırken Hristiyan halka saldırılmamasını ve düşmanlık gösterilmemesini de istedi. Böylece İtilaf Devletleri'ne yeni bir işgal bahanesi verilmeyecekti.",
+      "Hükûmet, Mustafa Kemal Paşa'yı 8 Haziran 1919'da İstanbul'a geri çağırdı. Paşa bu çağrıya uymadı ve Amasya'ya geçti."
+    ],
+    "sinav": [
+      "Soruda \"halka ilk sesleniş\", \"miting\" ya da \"İzmir'in işgaline tepki\" geçiyorsa cevap Havza Genelgesi'dir.",
+      "Havza Genelgesi'nde kongre toplama kararı yoktur. Sivas'ta kongre toplanmasını isteyen belge Amasya Genelgesi'dir.",
+      "Havza Genelgesi millî bilinci uyandırır, ancak Millî Mücadele'nin yöntemini açıklamaz. Yöntemi Amasya Genelgesi açıklar."
+    ],
     "civi": "Havza'da halk meydanlara çağrıldı. Havza deyince aklınıza miting gelsin.",
     "gorsel": "tck/gk/kongre_1.webp",
-    "ses": "tck/gk/kongre_1.mp3"
+    "ses": "tck/gk/kongre_1_v2.mp3"
   },
   {
     "no": 2,
     "baslik": "Amasya Genelgesi",
     "tarih": "22 Haziran 1919",
-    "metin": "Komutanım, bu kartın konusu Amasya Genelgesi. Mustafa Kemal Paşa bu genelgeyi Amasya'da Ali Fuat Paşa, Rauf Bey ve Refet Bey ile buluşarak hazırladı. Genelge, Millî Mücadele'nin gerekçesini, amacını ve yöntemini ilk kez açıkladı. Su alan tekne gerekçeyi simgeler, çünkü vatanın bütünlüğü ve milletin bağımsızlığı tehlikedeydi. Dümenin boş olması, İstanbul Hükûmeti'nin görevini yerine getiremediğini gösterir. Peki vatanı kim kurtaracaktı? Tekneyi halkın çekmesi, milletin bağımsızlığını yine milletin azim ve kararının kurtaracağını anlatır. Millî irade ve millî egemenlik düşüncesi ilk kez bu sözle ortaya kondu. Genelge ayrıca Sivas'ta millî bir kongre toplanmasını ve her ilden üç temsilci gönderilmesini istedi. Mustafa Kemal Paşa, artık İstanbul'un Anadolu'ya hâkim değil, bağlı olmak zorunda olduğunu da bu genelgenin ardından söyledi. Bu genelgede manda ve himaye geçmez. Manda, ilk kez Erzurum Kongresi'nde reddedilecektir.",
+    "ayrinti": [
+      "Genelgeyi Erzurum'daki Kâzım Karabekir Paşa ile Konya'daki Cemal Paşa da telgrafla onayladı. Böylece karar tek bir kişinin değil, komutanların ortak kararı oldu.",
+      "Sivas'a gidecek temsilcileri belediyeler, Müdafaa-i Hukuk ve Redd-i İlhak cemiyetleri seçecekti. Temsilcilerin yolculuğu gizli tutulacaktı.",
+      "Her türlü baskıdan uzak, millî bir heyet kurulması da istendi. Bu istek, Erzurum'da kurulan Temsil Heyeti'nin ilk adımıdır.",
+      "Doğu illeri için 10 Temmuz'da Erzurum'da bir kongre toplanacağı da bu genelgede duyuruldu."
+    ],
+    "sinav": [
+      "\"Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir\" sözü Millî Mücadele'nin gerekçesidir.",
+      "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" sözü hem amacı hem yöntemi verir. Bağımsızlık amaçtır, milletin azim ve kararı yöntemdir.",
+      "Şıklarda manda ve himayenin reddi geçiyorsa o şık Amasya Genelgesi'ne ait değildir.",
+      "Amasya Genelgesi bir kongre kararı değildir. Soruda \"aşağıdaki kongrelerden hangisi\" deniyorsa bu farka dikkat edin."
+    ],
     "civi": "Amasya Genelgesi, milletin kendi kendini kurtaracağını söyler. Millet kelimesini gördüğünüzde Amasya'yı hatırlayın.",
     "gorsel": "tck/gk/kongre_2.webp",
-    "ses": "tck/gk/kongre_2.mp3"
+    "ses": "tck/gk/kongre_2_v2.mp3"
   },
   {
     "no": 3,
     "baslik": "Erzurum Kongresi",
     "tarih": "23 Temmuz - 7 Ağustos 1919",
-    "metin": "Komutanım, bu kartın konusu Erzurum Kongresi. Bu kongreyi doğu illeri, Ermeni tehlikesine karşı bölgelerini korumak için topladı. Mustafa Kemal Paşa askerlikten istifa etmişti ve kongreye sivil olarak başkanlık etti. Çifte Minareli Medrese'nin önündeki sur, millî sınırlardan ilk kez burada söz edildiğini ve vatanın parçalanamayacağını anlatır. Kırık şemsiye ise manda ve himayeyi simgeler. Manda, bir ülkenin yönetimini başka bir devlete bırakmasıdır. Himaye, bir ülkenin güçlü bir devletin koruması altına girmesidir. İkisi de bağımsızlığı bitirdiği için Erzurum bu kapıyı kapattı ve tam bağımsızlık amacıyla ikisini ilk kez reddetti. Dokuz sandalye, burada seçilen dokuz kişilik Temsil Heyeti'ni simgeler. İstanbul Hükûmeti vatanı koruyamazsa geçici bir hükûmet kurulacağı da ilk kez burada kararlaştırıldı. Kongre, azınlıklara egemenliğimizi bozacak ayrıcalıklar verilmesini de kabul etmedi. Yani Erzurum, toplanışı bakımından bölgesel, kararları bakımından millîdir.",
+    "ayrinti": [
+      "Mondros Ateşkes Antlaşması'nın 24. maddesi, altı doğu ilinde karışıklık çıkarsa İtilaf Devletleri'ne buraları işgal hakkı veriyordu. Doğu illerini harekete geçiren tehlike buydu.",
+      "Kongre 10 Temmuz'da toplanacaktı. Bazı temsilciler yetişemediği için 23 Temmuz'a ertelendi.",
+      "Mustafa Kemal Paşa 8 Temmuz 1919'da askerlikten ayrıldı. Kâzım Karabekir Paşa buna rağmen onun emrinde kalacağını bildirdi.",
+      "Doğudaki cemiyetler Şarki Anadolu Müdafaa-i Hukuk Cemiyeti adıyla birleştirildi.",
+      "Kongre, Mebusan Meclisi'nin hemen toplanmasını ve hükûmetin meclis tarafından denetlenmesini de istedi."
+    ],
+    "sinav": [
+      "Erzurum soruları çoğunlukla \"ilk kez\" sözüyle gelir. Millî sınırlar, manda ve himayenin reddi ve geçici hükûmet düşüncesi ilk kez burada ortaya kondu.",
+      "\"Toplanışı bölgesel, kararları millî\" ifadesi Erzurum Kongresi'ni anlatır. İkisi de millî olan kongre Sivas'tır.",
+      "Bütün cemiyetlerin birleşmesi Erzurum'da değil Sivas'ta oldu. Erzurum'da yalnız doğudaki cemiyetler birleşti."
+    ],
     "civi": "Manda ve himayeye ilk hayır Erzurum'dan çıktı. Kırık şemsiye bu yüzden kapının dışında kaldı.",
     "gorsel": "tck/gk/kongre_3.webp",
-    "ses": "tck/gk/kongre_3.mp3"
+    "ses": "tck/gk/kongre_3_v2.mp3"
   },
   {
     "no": 4,
     "baslik": "Sivas Kongresi",
     "tarih": "4 - 11 Eylül 1919",
-    "metin": "Komutanım, bu kartın konusu Sivas Kongresi. Bu kongre, hem toplanışı hem de kararları bakımından millîdir. O güne kadar her bölgenin kendi cemiyeti vardı ve bunlar birbirinden habersiz çalışıyordu. Ayrı akan dereler bu dağınık cemiyetleri simgeler. Sivas'ta hepsi, tek bir nehir gibi Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirildi. Temsil Heyeti de artık bütün vatanı temsil etmeye başladı. Ali Fuat Paşa'nın Batı Anadolu'daki Kuvayımilliye'nin başına getirilmesiyle, bir hükûmet gibi yürütme yetkisi de kullanıldı. Peki Erzurum'da reddedilen manda neden burada yeniden konuşuldu? Çünkü bazı delegeler, ülkenin zayıf olduğunu söyleyerek Amerikan mandasını önerdi. Kongre bu öneriyi tartıştı ve manda ile himayeyi bu kez bütün yurt adına, kesin olarak reddetti. Sürüsünü kurda vermeyen Sivas Kangalı, vatanı başka devlete bırakmayan bu kararı simgeler. Kongreyi engellemeye çalışan Damat Ferit Paşa Hükûmeti ise kısa süre sonra istifa etmek zorunda kaldı.",
+    "ayrinti": [
+      "Hükûmet, kongreyi dağıtma görevini Elazığ Valisi Ali Galip'e verdi. Ali Galip bunu başaramadı.",
+      "Kongrenin ilk günleri, delegelerin İttihatçı olup olmadığı tartışmalarıyla geçti.",
+      "Erzurum'daki \"doğu illeri\" ifadesi Sivas'ta \"vatanın bütünü\" olarak değiştirildi. Böylece Erzurum kararları bütün yurda yayıldı.",
+      "Millî Mücadele'nin sesini duyurmak için Sivas'ta İrade-i Milliye gazetesi çıkarıldı.",
+      "Kongreden sonra Anadolu, İstanbul Hükûmeti ile haberleşmeyi kesti. Damat Ferit Paşa Hükûmeti'nin istifasında bu kararın payı büyüktür."
+    ],
+    "sinav": [
+      "\"Bütün cemiyetlerin tek çatı altında birleşmesi\" ve \"Temsil Heyeti'nin bütün vatanı temsil etmesi\" Sivas Kongresi'ni gösterir.",
+      "Soruda mandanın \"ilk kez\" reddi geçiyorsa cevap Erzurum'dur. \"Kesin olarak\" reddi geçiyorsa cevap Sivas'tır.",
+      "Ali Fuat Paşa'nın Batı Anadolu'ya atanması, Temsil Heyeti'nin yürütme yetkisini kullandığını gösterir. Soruda bu yetkinin adı sorulabilir."
+    ],
     "civi": "Erzurum ilk kez reddetti, Sivas kesin olarak reddetti. Kangal kapıdaysa manda içeri giremez.",
     "gorsel": "tck/gk/kongre_4.webp",
-    "ses": "tck/gk/kongre_4.mp3"
+    "ses": "tck/gk/kongre_4_v2.mp3"
   },
   {
     "no": 5,
     "baslik": "Amasya Görüşmeleri",
     "tarih": "20 - 22 Ekim 1919",
-    "metin": "Komutanım, bu kartın konusu Amasya Görüşmeleri. Damat Ferit Paşa istifa edince yerine Ali Rıza Paşa geldi. Yeni hükûmet, Anadolu ile anlaşmak için Bahriye Nazırı Salih Paşa'yı elmasıyla ünlü Amasya'ya gönderdi. Karşısında Temsil Heyeti adına Mustafa Kemal Paşa vardı. Görseldeki mühürlü belge, bu görüşmenin en önemli sonucunu simgeler. İstanbul'un masaya oturması, Temsil Heyeti'ni resmen tanıdığı anlamına gelir. Taraflar, Mebusan Meclisi'nin yeniden toplanması konusunda anlaştı. Mustafa Kemal Paşa, meclisin Anadolu'da güvenli bir yerde toplanmasını istiyordu. Ancak İstanbul bunu kabul etmedi ve meclis İstanbul'da açıldı. Temsil Heyeti ise aralık ayında Ankara'ya geldi ve görevi, Türkiye Büyük Millet Meclisi açılınca sona erdi. Bu görüşmeyi Amasya Genelgesi ile karıştırmayın. Genelge milletin bağımsızlık çağrısıdır, görüşme ise İstanbul ile kurulan masadır.",
+    "ayrinti": [
+      "Görüşmeler 20-22 Ekim 1919 arasında yapıldı. Beş protokol düzenlendi ve bunların ikisi gizli tutuldu.",
+      "Taraflar, Sivas Kongresi kararlarını meclisin de onaylaması şartıyla benimsedi.",
+      "Azınlıklara siyasi üstünlük ve toplumsal dengeyi bozacak ayrıcalık verilmemesi konusunda da anlaşıldı.",
+      "İstanbul Hükûmeti bu kararlardan yalnız seçimlerin yapılmasını ve meclisin toplanmasını yerine getirdi.",
+      "Temsil Heyeti 27 Aralık 1919'da Ankara'ya geldi. Ankara güvenliydi, demir yolu ve haberleşme bakımından uygundu ve Batı Cephesi'ne yakındı."
+    ],
+    "sinav": [
+      "Soruda \"Temsil Heyeti'nin resmen tanınması\" geçiyorsa cevap Amasya Görüşmeleri'dir.",
+      "Şıklarda Amasya Genelgesi ile Amasya Görüşmeleri yan yana verilir. Genelge Haziran 1919'da millete yapılan çağrıdır. Görüşme Ekim 1919'da İstanbul ile yapılan anlaşmadır.",
+      "İstanbul adına gelen kişi Bahriye Nazırı Salih Paşa'dır. Şıklara Sadrazam Ali Rıza Paşa da yazılır, ancak o Amasya'ya gelmedi."
+    ],
     "civi": "Amasya'nın adı iki kez geçer. Haziranda millete çağrı yapıldı, ekimde İstanbul ile masaya oturuldu.",
     "gorsel": "tck/gk/kongre_5.webp",
-    "ses": "tck/gk/kongre_5.mp3"
+    "ses": "tck/gk/kongre_5_v2.mp3"
   },
   {
     "no": 6,
     "baslik": "Misak-ı Millî",
     "tarih": "28 Ocak 1920",
-    "metin": "Komutanım, bu kartın konusu Misak-ı Millî, yani Millî Ant. Mustafa Kemal Paşa, Son Osmanlı Mebusan Meclisi'ne Erzurum mebusu seçildi, ancak İstanbul'daki açılışa katılmadı. Millî Mücadele yanlısı mebuslar mecliste Felah-ı Vatan grubunu kurdu. Meclis, Misak-ı Millî'yi 28 Ocak 1920'de kabul etti. Bu belge, Erzurum ve Sivas kongrelerinin devamıdır ve Türk vatanının sınırlarını çizer. Görseldeki iki sütun, altı maddenin dayandığı iki fikri simgeler. Bunlar toprak bütünlüğü ve tam bağımsızlıktır. Oy sandığı, Kars, Ardahan ve Batum ile Batı Trakya için halk oylaması öngörüldüğünü anlatır. Kopan zincirler, gelişmemizi engelleyen siyasi, adli ve mali sınırlamaların reddedildiğini gösterir. İstanbul'un güvenliği sağlanırsa Boğazlar dünya ticaretine açılacaktı. Azınlıklara ise komşu ülkelerdeki Müslümanlara tanınan haklar kadar hak verilecekti. Ortadaki boş kaide, egemenliğin millete ait olduğunun bu belgede yazmadığını hatırlatır. Çünkü bu kararları alan meclis, hâlâ padişahın meclisiydi. İtilaf Devletleri buna, 16 Mart 1920'de İstanbul'u resmen işgal ederek karşılık verdi. Meclis dağıldı ve millet, 23 Nisan'da Ankara'da kendi meclisini açtı. Misak-ı Millî'yi tanıyan ilk büyük devlet ise Moskova Antlaşması ile Sovyet Rusya oldu.",
+    "ayrinti": [
+      "Son Osmanlı Mebusan Meclisi 12 Ocak 1920'de açıldı. Misak-ı Millî 28 Ocak'ta kabul edildi ve 17 Şubat'ta kamuoyuna duyuruldu.",
+      "Mustafa Kemal Paşa, mecliste Müdafaa-i Hukuk adıyla bir grup kurulmasını istemişti. Mebuslar bunun yerine Felah-ı Vatan grubunu kurdu.",
+      "Arapların çoğunlukta olduğu toprakların geleceğine de halk oyuyla karar verilecekti.",
+      "Reddedilen siyasi, adli ve mali sınırlamaların tarihteki adı kapitülasyondur.",
+      "Padişah Vahdettin, Mebusan Meclisi'ni 11 Nisan 1920'de resmen kapattı."
+    ],
+    "sinav": [
+      "Soruda \"Misak-ı Millî'de yer almaz\" deniyorsa önce millî egemenlik şıkkına bakın. Bu fikir Misak-ı Millî'de yazmaz.",
+      "Halk oylaması üç yer için geçer. Bunlar Kars, Ardahan ve Batum, Batı Trakya ve Arap topraklarıdır.",
+      "Misak-ı Millî'yi Türkiye Büyük Millet Meclisi değil, Son Osmanlı Mebusan Meclisi kabul etti.",
+      "Kapitülasyonlara karşı çıkılması, tam bağımsızlık ilkesini gösterir."
+    ],
     "civi": "Misak-ı Millî sınırları ve bağımsızlığı anlatır. Egemenliğin millete ait olduğunu ise söylemez.",
     "gorsel": "tck/gk/kongre_6.webp",
-    "ses": "tck/gk/kongre_6.mp3"
+    "ses": "tck/gk/kongre_6_v2.mp3"
   }
 ];
 

@@ -66,6 +66,7 @@ export function SesSeridi({
   onSar,
   onHiz,
   onMadde,
+  metinAdi = 'Madde metni',
 }: {
   /** Kart görseli gelmeden ses ve metin kapalıdır. */
   acik: boolean;
@@ -81,6 +82,8 @@ export function SesSeridi({
   onHiz: () => void;
   /** Yoksa "Madde metni" düğmesi çizilmez (metni altında duran konu kartları). */
   onMadde?: () => void;
+  /** Genel Kültür kartında "Özet metin". */
+  metinAdi?: string;
 }) {
   const [en, setEn] = useState(0);
   const sesli = acik && sesVar;
@@ -140,10 +143,10 @@ export function SesSeridi({
         }}
         accessibilityRole="button"
         accessibilityState={{ disabled: !acik, expanded: maddeAcik }}
-        accessibilityLabel={maddeAcik ? 'Kartı göster' : 'Madde metni'}
+        accessibilityLabel={maddeAcik ? 'Kartı göster' : metinAdi}
         style={[s.madde, maddeAcik && s.maddeAcik]}>
         <Yazi boyut={12.5} agirlik="kalin" renk={maddeAcik ? R.yesilKoyu : R.beyaz} numberOfLines={1}>
-          {maddeAcik ? 'Kartı göster' : 'Madde metni'}
+          {maddeAcik ? 'Kartı göster' : metinAdi}
         </Yazi>
       </Bas> : null}
     </View>

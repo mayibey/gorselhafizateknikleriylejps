@@ -1,6 +1,7 @@
 # kartlar.json + asagidaki sorular -> src/assets/konu-kongreler.ts ; gorseller -> webp/
 import json,collections,os,sys
 from PIL import Image
+from ozet import OZET
 K=json.load(open('kartlar.json',encoding='utf8'))
 TARIH={1:'Havza Genelgesi, 28 Mayıs 1919',2:'Amasya Genelgesi, 22 Haziran 1919',3:'Erzurum Kongresi, 23 Temmuz - 7 Ağustos 1919',4:'Sivas Kongresi, 4-11 Eylül 1919',5:'Amasya Görüşmeleri, 20-22 Ekim 1919',6:'Misak-ı Millî, 28 Ocak 1920'}
 # (kart, soru, dogru sik, yanlislar, dogru harf, aciklama)
@@ -41,12 +42,12 @@ os.makedirs('webp',exist_ok=True)
 for k in K:
     im=Image.open(k['gorsel']).convert('RGB'); im.thumbnail((1024,1536),Image.LANCZOS)
     f=f"webp/kongre_{k['no']}.webp"; im.save(f,quality=82,method=6); print(f,im.size,os.path.getsize(f))
-kart=[dict(no=k['no'],baslik=k['baslik'],tarih=k['tarih'].replace('–','-'),metin=k['metin'],civi=k['civi'],gorsel=f"tck/gk/kongre_{k['no']}.webp",ses=f"tck/gk/kongre_{k['no']}.mp3") for k in K]
+kart=[dict(no=k['no'],baslik=k['baslik'],tarih=k['tarih'].replace('–','-'),ayrinti=OZET[k['no']]['ayrinti'],sinav=OZET[k['no']]['sinav'],civi=k['civi'],gorsel=f"tck/gk/kongre_{k['no']}.webp",ses=f"tck/gk/kongre_{k['no']}_v2.mp3") for k in K]
 j=lambda x:json.dumps(x,ensure_ascii=False,indent=2)
 open('../../src/assets/konu-kongreler.ts','w',encoding='utf8',newline='\n').write(
 "// ÜRETİLİR: scratchpad/ataturk-kongre/uret_ts.py (elle düzenleme). Genel Kültür > Atatürk İlkeleri örnek konusu.\n"
 "import type { KartSoru } from './kart-sorulari';\n\n"
-"export type KonuKart = { no: number; baslik: string; tarih: string; metin: string; civi: string; /** Kovadaki yollar. */ gorsel: string; ses: string };\n"
+"export type KonuKart = { no: number; baslik: string; tarih: string; /** Seste ve görselde anlatılmayan ayrıntılar. */ ayrinti: string[]; /** Sınavda nasıl sorulur. */ sinav: string[]; civi: string; /** Kovadaki yollar. */ gorsel: string; ses: string };\n"
 "export type KonuSoru = KartSoru & { /** İlgili kartın numarası. */ kart: number };\n\n"
 f"export const KONGRE_KARTLARI: KonuKart[] = {j(kart)};\n\n"
 "/** Sınavda birbirine karışan olaylar: konu, doğru cevap, karıştırılan. */\n"

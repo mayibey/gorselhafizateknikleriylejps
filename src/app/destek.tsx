@@ -1,9 +1,10 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
-import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { Stack, useFocusEffect, useRouter } from 'expo-router';
+import { useCallback, useEffect, useState } from 'react';
+import { ActivityIndicator, BackHandler, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { YeniDestek } from '@/components/yeni-ui/destek';
+import { KenarGeri } from '@/components/yeni-ui/kenar-geri';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Radius, Spacing, type PaletteColor } from '@/constants/theme';
@@ -70,6 +71,17 @@ export default function DestekScreen() {
     setGoruntu('liste');
   }
 
+  useEffect(() => {
+    if (!yeniUI || goruntu === 'liste') return;
+    const abone = BackHandler.addEventListener('hardwareBackPress', () => {
+      setSeciliTalep(null);
+      setMesajlar(null);
+      setGoruntu('liste');
+      return true;
+    });
+    return () => abone.remove();
+  }, [yeniUI, goruntu]);
+
   const geriBas = goruntu === 'liste' ? () => router.back() : listeyeDon;
 
   const baslik =
@@ -81,6 +93,9 @@ export default function DestekScreen() {
 
   if (yeniUI) {
     return (
+      <KenarGeri acik={goruntu !== 'liste'} onGeri={listeyeDon}>
+      {/* Talep ya da yeni talep açıkken kaydırma sayfayı kapatmaz, listeye döner. */}
+      <Stack.Screen options={{ gestureEnabled: goruntu === 'liste' }} />
       <YeniDestek
         goruntu={goruntu}
         talepler={talepler}
@@ -100,6 +115,7 @@ export default function DestekScreen() {
           setGoruntu('liste');
         }}
       />
+      </KenarGeri>
     );
   }
 

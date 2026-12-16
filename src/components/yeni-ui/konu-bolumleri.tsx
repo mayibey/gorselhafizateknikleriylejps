@@ -103,7 +103,7 @@ export function BolumSecimi({
             router.push('/mulakat');
           }}
           accessibilityRole="button"
-          accessibilityLabel="Mülakat. Yazılı sınavdan sonraki aşama. Soru çek, sesli anlat, kendini puanla"
+          accessibilityLabel="Mülakat. Yazılı sınavdan sonraki aşama. Soru çek, sesli anlat, sistem değerlendirsin"
           style={[s.bolum, s.mulakat]}>
           <View style={[s.resim, s.mulakatIkon]}>
             <MaterialCommunityIcons name="account-tie-voice-outline" size={40} color={R.altinKoyu} />

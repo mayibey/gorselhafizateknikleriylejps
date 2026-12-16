@@ -38,6 +38,7 @@ import {
   TEKRAR_GUN,
 } from '@/components/yeni-ui/konu-test';
 import { BolumBaslik, BolumSecimi, GenelKonular, type KonuBolum } from '@/components/yeni-ui/konu-bolumleri';
+import { KenarGeri } from '@/components/yeni-ui/kenar-geri';
 import { Bas, DurumKart, EkranBaslik, R, Yazi, YeniEkran } from '@/components/yeni-ui/ortak';
 import { zayifKartlar } from '@/lib/performans';
 
@@ -349,14 +350,17 @@ function MevzuatIcerik() {
     }
     if (bolum === 'genel') {
       return (
-        <YeniEkran>
-          <BolumBaslik ad="Genel Kültür" onGeri={() => bolumAc(null)} />
-          <GenelKonular />
-        </YeniEkran>
+        <KenarGeri onGeri={() => bolumAc(null)}>
+          <YeniEkran>
+            <BolumBaslik ad="Genel Kültür" onGeri={() => bolumAc(null)} />
+            <GenelKonular />
+          </YeniEkran>
+        </KenarGeri>
       );
     }
     const satirAc = (id: number) => setAcikSatir(acikId === id ? null : id);
     return (
+      <KenarGeri onGeri={() => bolumAc(null)}>
       <YeniEkran>
         <BolumBaslik ad={bolum === 'brans' ? 'Branş Konuları' : 'Müşterek Konular'} onGeri={() => bolumAc(null)} />
         <View style={yst.aramaKutu}>
@@ -456,6 +460,7 @@ function MevzuatIcerik() {
           </>
         )}
       </YeniEkran>
+      </KenarGeri>
     );
   }
 

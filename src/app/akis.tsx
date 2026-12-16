@@ -783,6 +783,7 @@ export default function AkisScreen() {
               style={[
                 styles.panel,
                 acikPanel === 'madde' && styles.panelMadde,
+                acikPanel === 'madde' && yeniUI && styles.panelMaddeYeni,
                 acikPanel === 'madde' && yatay && styles.panelMaddeYatay,
                 yeniUI && styles.panelYeni,
                 acikPanel === 'yok' && styles.gizli,
@@ -864,7 +865,7 @@ export default function AkisScreen() {
                         );
                       }}>
                       <AppText variant="kucuk" color={yeniUI ? 'anaMetin' : 'kartMetinAcik'} style={yeniUI && styles.maddeYazi}>
-                        {maddeTxt}
+                        {yeniUI ? maddeTxt.replace(/ (?=\(\d+\) )/g, '\n') : maddeTxt}
                       </AppText>
                     </ScrollView>
                     {maddeUzun && !maddeSonda ? (
@@ -1208,8 +1209,9 @@ const styles = StyleSheet.create({
   },
   // Yeni açık tema
   safeYeni: { backgroundColor: R.krem },
-  // Madde metni kartın TAMAMINI kaplar (yalnız istenince); şeritteki "Kartı göster" geri getirir.
-  panelYeni: { top: Spacing.two, height: 'auto', backgroundColor: R.kart, borderColor: R.altin, paddingTop: Spacing.three },
+  // Madde metni kartın yalnız ALT kısmını kaplar ve kendi içinde kayar (başkan, 16 Ara); resmin üstü görünür kalır.
+  panelMaddeYeni: { height: '46%' },
+  panelYeni: { backgroundColor: R.kart, borderColor: R.altin, paddingTop: Spacing.three },
   maddeYazi: { fontSize: 16, lineHeight: 25 },
   header: {
     backgroundColor: Palette.kartYuzeyKoyu,
