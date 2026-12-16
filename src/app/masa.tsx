@@ -36,11 +36,12 @@ import { useNewUI } from '@/lib/yeni-ui';
  */
 // Sayfa BRANŞA GÖRE (30 Eyl, başkan: "tüm branşları o şekilde yapman lazım"): tarama/masa-<brans>.html
 // (müşterek + o branşın mevzuatı). Branş seçilmemişse eski tek dosya (MEBS).
-const yolBul = (brans: string | null, premium: boolean) =>
-  `${premium ? 'tarama' : 'tarama-ucretsiz'}/${brans ? `masa-${brans}.html` : 'masa.html'}`;
+// 17 Ara 2026: yeni temada sayfanın 2. sürümü (`v2/` klasörü) açılır; eski temadakiler kendi sayfasını görmeye devam eder.
+const yolBul = (brans: string | null, premium: boolean, v2: boolean) =>
+  `${premium ? 'tarama' : 'tarama-ucretsiz'}/${v2 ? `v2/masa-${brans ?? 'mebs'}.html` : brans ? `masa-${brans}.html` : 'masa.html'}`;
 const ONBELLEK_KLASOR = FileSystem.documentDirectory ? `${FileSystem.documentDirectory}jsps/` : null;
-const onbellekBul = (brans: string | null, premium: boolean) =>
-  ONBELLEK_KLASOR ? `${ONBELLEK_KLASOR}masa-${brans ?? 'mebs'}${premium ? '' : '-ucretsiz'}.html` : null;
+const onbellekBul = (brans: string | null, premium: boolean, v2: boolean) =>
+  ONBELLEK_KLASOR ? `${ONBELLEK_KLASOR}masa-${brans ?? 'mebs'}${premium ? '' : '-ucretsiz'}${v2 ? '-v2' : ''}.html` : null;
 const ZEMIN = '#043C54';
 // Yükleme ekranı (başkan, 29 Eyl: "hazırlanıyor falan yazsın, böyle çok yavan"): dağ zemini + sırayla değişen satır.
 const HAZIRLIK_SATIRLARI = [
@@ -113,8 +114,8 @@ export default function MasaEkrani() {
     if (bransYukleniyor || uyelikYukleniyor) return; // branş ve üyelik bilinmeden hangi sayfa? bekle
     let yasiyor = true;
     setHtml(null);
-    const YOL = yolBul(brans, premium);
-    const ONBELLEK = onbellekBul(brans, premium);
+    const YOL = yolBul(brans, premium, yeniUI);
+    const ONBELLEK = onbellekBul(brans, premium, yeniUI);
     void (async () => {
       // 1) sunucudaki ilerleme (sayfadan ÖNCE hazır olmalı: açılışta gömülür)
       try {
@@ -162,7 +163,7 @@ export default function MasaEkrani() {
       donanim?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [bransYukleniyor, uyelikYukleniyor, premium, deneme]);
+  }, [bransYukleniyor, uyelikYukleniyor, premium, deneme, yeniUI]);
 
   // "Karta git" (başkan, 30 Eyl): check-up analizindeki eksik maddeden uygulamadaki konu kartına. Karargâh'taki
   // maddeKartinaGit ile aynı seçim: o kanun + o madde numaralı kartlar, özet/ayırt görseli olmayan önce.

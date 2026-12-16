@@ -641,6 +641,15 @@ html,body,button,.kap{touch-action:manipulation}
 .yoKart .ySira{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
 .yGrup{font-family:var(--govde);font-weight:700;font-size:15px;line-height:1.35;color:#F2EEE4;margin:16px 0 8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;text-wrap:balance}
 .yGrup span{font-size:12.5px;font-weight:600;color:#FF8F86;white-space:nowrap}
+/* v2 giriş (17 Ara 2026) */
+.v2Bas{text-align:center;padding:10px 6px 14px}.v2Bas h2{font-family:var(--baslik);font-size:30px;line-height:1.15;margin:0 0 8px;color:var(--altin2)}.v2Bas p{margin:0 auto;max-width:36ch;color:var(--metin);font-size:15px;line-height:1.5}
+.v2Adim{position:relative;display:flex;flex-direction:column;gap:4px;width:100%;text-align:left;padding:18px 58px 18px 18px;margin-bottom:14px;border-radius:18px;background:linear-gradient(180deg,#F8D57A,#F3C24A);color:#1b1406}
+.v2Adim small{font-size:12px;font-weight:800;letter-spacing:1.2px}.v2Adim b{font-size:20px;line-height:1.25}.v2Adim span{font-size:14px;line-height:1.4}.v2Adim i{position:absolute;right:18px;top:50%;width:26px;height:26px;margin-top:-13px}.v2Adim i svg{width:26px;height:26px}
+.v2Onceki{font-size:13.5px;margin-top:6px}
+body.v2{font-variant-numeric:lining-nums}
+body.v2 .anaBtn2{display:block;text-align:center}body.v2 .anaBtn2>svg{display:inline-block;vertical-align:-4px;margin-left:6px}body.v2 .anaBtn2 small{display:block}
+body.v2 .hzKart{margin-top:14px}
+body.v2 .ilerleSatir{display:flex;align-items:center;gap:10px}body.v2 .ilerle{flex:1 1 60px;min-width:60px;height:8px;border-radius:6px;overflow:hidden}body.v2 .ilerle>span{display:block;height:100%}
 
 </style>
 <div id="gece" aria-hidden="true"></div>
@@ -667,7 +676,7 @@ const KISALT={1:'5237 TCK',2:'2803 Jandarma K.',3:'6698 KVKK',4:'7201 Tebligat',
 const kisa=k=>kisaAd(k); // başkan: kanun adları TAM yazılsın
 const SINAV_AN=new Date('2026-10-10T10:00:00+03:00');
 const kalanGun=()=>Math.max(0,Math.floor((SINAV_AN-new Date())/86400000));
-const bugun=()=>new Date().toISOString().slice(0,10);
+const bugun=()=>{const z=new Date();return new Date(z-z.getTimezoneOffset()*60000).toISOString().slice(0,10);}; // telefonun günü (UTC gece yarısından sonra bir gün geri kalıyordu)
 const tarihYaz=iso=>new Date(iso+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long'});
 const AGIRLIK={1:7,2:3,3:2,4:1,5:3,6:3,7:3,8:1,9:1,10:1,11:1,12:3,13:1,14:1,15:4,16:1,17:4,18:1,19:1,20:1,21:1,22:3,23:1,24:1,25:1,68:4,97:4,98:3,99:3,100:3,101:3,102:4,142:3,103:3};
 const w=id=>AGIRLIK[id]||1;
@@ -723,7 +732,7 @@ function birlestir(b){ if(!b||typeof b!=='object')return;
   K.tani=Object.assign({},bt,K.tani);K.cevap=Object.assign({},bc,K.cevap);K.checkup=Object.assign({},b.checkup||{},K.checkup||{});K.kayit=Object.assign({},b.kayit||{},K.kayit||{});
   if(!K.rontgen||(b.rontgen&&b.rontgen.tarih>K.rontgen.tarih))K.rontgen=b.rontgen||K.rontgen;
   const hepsi=[...(b.rontgenler||[]),...(K.rontgenler||[])];const g2={};hepsi.forEach(x=>{if(x&&x.ids)g2[x.saat||x.tarih]=x;});K.rontgenler=Object.values(g2).sort((a,b)=>(a.saat||a.tarih).localeCompare(b.saat||b.tarih)).slice(-8);
-  if(!K.aktif&&b.aktif)K.aktif=b.aktif; if(b.g)K.g=K.g||b.g; if(Array.isArray(b.ozel))K.ozel=b.ozel; }
+  if(!K.aktif&&b.aktif)K.aktif=b.aktif; if(b.g)K.g=K.g||b.g; if(Array.isArray(b.ozel))K.ozel=b.ozel; if(b.yt)K.yt=Object.assign({},b.yt,K.yt||{}); }
 try{ if(window.MERKEZ_KAYIT) birlestir(window.MERKEZ_KAYIT); }catch(e){}
 if(K.g!=='mus'&&K.g!==BRANS.slug)K.g='mus'; // başka branşın kaydı / eski 'mebs' değeri
 const RN=()=>window.ReactNativeWebView;
@@ -731,6 +740,17 @@ const RN=()=>window.ReactNativeWebView;
 const YAYIN=['rontgen-yanlis']; // 4 Eki 2026: başkan "yay" dedi → herkese açık
 const acik=ad=>YAYIN.includes(ad)||(Array.isArray(K.ozel)&&K.ozel.includes(ad));
 const PREMIUM=window.MERKEZ_PREMIUM!==false;
+const V2=YAYIN.includes('tarama-v2'); // yalnız tarama/v2/ kopyasında açık (yukle_v2.py ekler)
+const CU_PARCA=20; // v2: check-up 20'şer soruluk turlar; sonuçlar birleşir
+const gunFark=t=>t?Math.round((new Date(bugun())-new Date(t))/86400000):0;
+// Yanlış takibi: yanlış yapılan soru, ARALIKLI iki doğru cevaptan sonra listeden çıkar (K.yt: {s:doğru sayısı, t:gün}).
+function cevapYaz(q,c){const a=kid(q.i),v=c===q.d?1:0;const ilk=K.tani[a];K.tani[a]=v;K.cevap[a]=c;
+  if(V2){K.yt=K.yt||{};const y=K.yt[a];
+    if(!v)K.yt[a]={s:0,t:bugun()};
+    else if(y){if(y.s===0)K.yt[a]={s:1,t:bugun()};else if(gunFark(y.t)>=2)delete K.yt[a];}
+    else if(ilk===0)K.yt[a]={s:1,t:bugun()};}
+  return v;}
+function yanlisHavuz(){const o=[];for(const k of KANUN)for(const q of k.q){const a=kid(q.i),y=(K.yt||{})[a];if(K.tani[a]===0||(y&&y.s===1&&gunFark(y.t)>=2))o.push(q);}return o;}
 function olay(ad,ayrinti){ try{ if(RN())RN().postMessage(JSON.stringify({tip:'olay',olay:ad,ayrinti:ayrinti||{}})); }catch(e){} }
 function kilit(nerede){ if(PREMIUM){olay(nerede);return false;} olay('kilit',{nerede}); if(RN())RN().postMessage(JSON.stringify({tip:'paywall'})); else toast('Bu bölüm Tam Erişim üyelerine özel.'); return true; }
 let rnZ=null;
@@ -770,26 +790,27 @@ window.merkezGeri=function(){ if(S){aktifKaydet();S=null;} if(YIGIN.length>1){ Y
 const cuOzet=(k,cu)=>{const var_=new Set(k.q.map(q=>kid(q.i)));const ids=(cu.ids||[]).filter(i=>var_.has(kid(i)));
   const d=ids.filter(i=>K.tani[kid(i)]===1).length;const n=ids.length;return {d,n,oran:n?d/n:0,kalan:k.q.length-n};};
 const kalanSorular=(k,cu)=>{if(!cu)return k.q;const c=new Set((cu.ids||[]).map(x=>kid(x)));return k.q.filter(q=>!c.has(kid(q.i)));};
-function kanunDurum(k,sadece){
+function kanunDurum(k,sadece,R){
   if(!(sadece instanceof Set))sadece=null; // .map(kanunDurum) indeks geçirir
   let d=0,n=0;const kacan=[];const yanlisQ=[];
-  for(const q of k.q){if(sadece&&!sadece.has(q.i))continue;const v=K.tani[kid(q.i)];if(v===undefined)continue;n++;if(v===1)d++;else{yanlisQ.push(q);const m=maddeNo(q);if(m&&!kacan.includes(m))kacan.push(m);}}
+  for(const q of k.q){if(sadece&&!sadece.has(q.i))continue;const v=V2&&R&&R.c?(R.c[q.i]===undefined?undefined:R.c[q.i]===q.d?1:0):K.tani[kid(q.i)];if(v===undefined)continue;n++;if(v===1)d++;else{yanlisQ.push(q);const m=maddeNo(q);if(m&&!kacan.includes(m))kacan.push(m);}}
   let durum='yok';
-  if(n){const o=d/n; durum=n>=6?(o>=.75?'hazir':o>=.5?'orta':o>=.3?'zayif':'kritik'):(n-d===0?'hazir':n-d===1?'orta':'kritik');}
+  if(n){const o=d/n; durum=n>=6?(o>=.75?'hazir':o>=.5?'orta':o>=.3?'zayif':'kritik'):(V2&&n<3?(n-d===0?'az':'bak'):n-d===0?'hazir':n-d===1?'orta':'kritik');}
   return {k,d,n,kacan,yanlisQ,durum,oran:n?d/n:0};
 }
-const DURUM={hazir:['Hazır','#3FBF7F'],orta:['Orta','#F3C24A'],zayif:['Zayıf','#F09A3E'],kritik:['Kritik','#E85A4F'],yok:['Ölçülmedi','#7FA3AE']};
-function tipIst(sorular){ // her tip için d/n (verilen sorular)
-  return TIPLER.map(([id,ad,f])=>{const c=sorular.filter(f);const d=c.filter(q=>K.tani[kid(q.i)]===1).length;return {id,ad,n:c.length,d,oran:c.length?d/c.length:null};});
+const DURUM={az:['Az soru','#7FA3AE'],bak:['Tekrar bak','#F09A3E'],hazir:['Hazır','#3FBF7F'],orta:['Orta','#F3C24A'],zayif:['Zayıf','#F09A3E'],kritik:['Kritik','#E85A4F'],yok:['Ölçülmedi','#7FA3AE']};
+function tipIst(sorular,R){ // her tip için d/n (verilen sorular)
+  return TIPLER.map(([id,ad,f])=>{const c=sorular.filter(f);const d=c.filter(q=>V2&&R&&R.c?R.c[q.i]===q.d:K.tani[kid(q.i)]===1).length;return {id,ad,n:c.length,d,oran:c.length?d/c.length:null};});
 }
 const zayifTipler=sorular=>tipIst(sorular).filter(t=>t.n>=2&&t.d/t.n<=.5).sort((a,b)=>a.oran-b.oran);
-function hazirlik(sadece){const ks=KANUN.map(k=>kanunDurum(k,sadece)).filter(x=>x.n);if(!ks.length)return null;let wt=0,ws=0;ks.forEach(x=>{wt+=w(x.k.id);ws+=w(x.k.id)*x.oran;});return Math.round(ws/wt*100);}
+function hazirlik(sadece,R){const ks=KANUN.map(k=>kanunDurum(k,sadece,R)).filter(x=>x.n);if(!ks.length)return null;let wt=0,ws=0;ks.forEach(x=>{wt+=w(x.k.id);ws+=w(x.k.id)*x.oran;});return Math.round(ws/wt*100);}
 function maddeBaslik(k,m,sorular){if(k.bl&&k.bl[m]&&k.bl[m].b)return k.bl[m].b;const n=k.n.find(n=>n.m.includes(m));if(n)return n.b;const q=(sorular||[]).find(q=>maddeNo(q)===m&&K.tani[kid(q.i)]===0)||(sorular||[]).find(q=>maddeNo(q)===m);return 'Madde '+m;} // 3 Eki: soru kökünden başlık üretme ("bir karar ilan etmiştir. A, bu karara…" gibi anlamsız çıkıyordu)
 const bar=(oran,renk)=>`<span class="bar"><i style="width:${Math.max(3,Math.round(oran*100))}%;background:${renk}"></i></span>`;
 const oranRenk=o=>o>=.75?'#3FBF7F':o>=.5?'#F3C24A':o>=.3?'#F09A3E':'#E85A4F';
 
 /* ---------- 1. GİRİŞ ---------- */
 function giris(){
+  if(V2)document.body.classList.add('v2');
   YIGIN.length=0;POP=false;derinlikBildir();
   document.body.classList.remove('sinavda');document.body.classList.add('giriste');window.scrollTo({top:0});S=null;
   const g=kalanGun(); const rSoru=rontgenToplam();
@@ -797,6 +818,7 @@ function giris(){
   const yarimR=K.aktif&&K.aktif.meta&&K.aktif.meta.tur==='rontgen', yarimC=K.aktif&&K.aktif.meta&&K.aktif.meta.tur==='checkup';
   const yarimYazi=a=>`${Object.keys(a.cevap||{}).length}/${a.ids.length}`;
   const gecmis=K.rontgenler||(K.rontgen?[K.rontgen]:[]);
+  if(V2){girisV2(gecmis,rSoru,ozetler,yarimR,yarimC,yarimYazi);return;}
   $('#ekran').innerHTML=`
   <section class="gHero">
     <div class="gBaslik"><span class="gRadar">${IK.radar}</span><span>Harekât <i>Merkezi</i></span></div>
@@ -809,6 +831,43 @@ function giris(){
   <button class="secim" id="bCheckup"><span class="secimIk">${IK.belge}</span><span class="secimMetin"><b>Kanunlara check-up yap</b><small>Seçtiğin kanunun çıkabilecek tüm soruları, madde madde</small><em>${IK.hedef} Müşterek / Branş${ozetler?` · ${ozetler} özet kayıtlı`:''}${yarimC?' · yarım kalan var':''}</em></span><span class="secimOk">${IK.sag}</span></button>`;
   $('#bRontgen').onclick=rontgenSayfa;$('#bCheckup').onclick=checkupListe;
 }
+/* v2 GİRİŞ: tek cümle durum + sıradaki adım + bütün kanunlardaki yanlışlar + iki ölçüm yolu */
+function siradakiAdim(gecmis,yarimR,yarimC,yarimYazi){
+  if(yarimR||yarimC)return {b:'Yarım kalanı tamamla',a:`${yarimR?'Röntgen':esc(kisa(BYID[K.aktif.meta.kanun]))+' check-up'} · ${yarimYazi(K.aktif)} cevaplandı`,f:()=>{if(!aktifDevam())giris();}};
+  const R=gecmis[gecmis.length-1];
+  if(!R&&!Object.keys(K.checkup).length)return {b:'Önce nerede eksik olduğunu gör',a:'Kısa röntgen · 20 soru, yaklaşık 6 dakika',f:()=>rontgenBaslat(true)};
+  const y=yanlisHavuz().filter(q=>{const z=(K.yt||{})[kid(q.i)];return !z||gunFark(z.t)>=1;}); // bugünkü yanlışlar değil: önce konuya bakılsın, ertesi gün sorulsun
+  if(y.length>=5)return {b:'Yanlışlarını tekrar çöz',a:`${y.length} soru bekliyor · bir turda en çok ${CU_PARCA} soru`,f:yanlislarim};
+  if(R){const set=new Set(R.ids);const z=KANUN.map(k=>kanunDurum(k,set,R)).filter(x=>x.n&&x.d<x.n&&!K.checkup[x.k.id]).sort((a,b)=>(w(b.k.id)*(1-b.oran))-(w(a.k.id)*(1-a.oran)))[0];
+    if(z)return {b:`${esc(kisa(z.k))} check-up`,a:`${z.n===1?'Röntgende bu kanundan gelen soruyu yanlış yaptın':`Röntgende bu kanundan ${z.n} soru geldi, ${z.n-z.d} yanlışın var`} · ${Math.min(CU_PARCA,z.k.q.length)} soru`,f:()=>checkupBolum(z.k.id)};}
+  const s=KANUN.filter(k=>K.checkup[k.id]&&kalanSorular(k,K.checkup[k.id]).length).sort((a,b)=>cuOzet(a,K.checkup[a.id]).oran-cuOzet(b,K.checkup[b.id]).oran)[0];
+  if(s)return {b:`${esc(kisa(s))}: sonraki tur`,a:`${kalanSorular(s,K.checkup[s.id]).length} soru kaldı`,f:()=>checkupBolum(s.id,true)};
+  return {b:'Yeni röntgen çek',a:'Ne kadar ilerlediğini gör',f:()=>rontgenSayfa()};
+}
+function girisV2(gecmis,rSoru,ozetler,yarimR,yarimC,yarimYazi){
+  const R=gecmis[gecmis.length-1],h=R?hazirlik(new Set(R.ids),R):null,y=yanlisHavuz().length,s=siradakiAdim(gecmis,yarimR,yarimC,yarimYazi);
+  $('#ekran').innerHTML=`<section class="v2Bas"><h2>Eksiğini bul, kapat</h2>
+    <p>${h==null?'Birkaç soruyla hangi kanunda eksik olduğunu gösteririz. Sonra yalnız eksik maddelere çalışırsın.':`Son röntgenin ${tarihYaz(R.tarih)}: hazırlığın 100 üzerinden <b>${h}</b>.`}</p></section>
+  <button class="v2Adim" id="adim"><small>SIRADAKİ ADIMIN</small><b>${s.b}</b><span>${s.a}</span><i>${IK.ok}</i></button>
+  <button class="secim" id="bRontgen"><span class="secimIk">${IK.buyutec}</span><span class="secimMetin"><b>Röntgen</b><small>Bütün kanunlardan karışık sorular, kanun kanun sonuç</small><em>20 ya da ${rSoru} soru${gecmis.length?` · ${gecmis.length} sonuç`:''}</em></span><span class="secimOk">${IK.sag}</span></button>
+  <button class="secim" id="bCheckup"><span class="secimIk">${IK.belge}</span><span class="secimMetin"><b>Check-up</b><small>Tek kanunu madde madde yokla</small><em>${ozetler?`${ozetler} kanunda sonucun var`:`${CU_PARCA} soruluk turlar`}</em></span><span class="secimOk">${IK.sag}</span></button>
+  <button class="secim" id="bYanlis"><span class="secimIk">${IK.hedef}</span><span class="secimMetin"><b>Yanlışlarım</b><small>Bütün kanunlardaki yanlışların tek yerde</small><em>${y?`${y} soru bekliyor`:'Şu an bekleyen yanlışın yok'}</em></span><span class="secimOk">${IK.sag}</span></button>`;
+  $('#adim').onclick=s.f;$('#bRontgen').onclick=rontgenSayfa;$('#bCheckup').onclick=checkupListe;$('#bYanlis').onclick=yanlislarim;
+}
+function yanlislarim(){
+  iz(yanlislarim);
+  document.body.classList.remove('sinavda','giriste');window.scrollTo({top:0});
+  const ys=yanlisHavuz();const g=KANUN.map(k=>({k,q:ys.filter(q=>q.l===k.id)})).filter(x=>x.q.length).sort((a,b)=>b.q.length-a.q.length||w(b.k.id)-w(a.k.id));
+  $('#ekran').innerHTML=`<div class="ustBar"><button class="geriIk" id="geri">‹</button><h2>Yanlışlarım</h2><span></span></div>
+  ${ys.length?`<p class="kucukNot" style="text-align:center">Bir soru, en az iki gün arayla iki kez doğru yapılınca bu listeden çıkar.</p>
+  <button class="anaBtn2" id="yCoz">Karışık çöz · ${Math.min(CU_PARCA,ys.length)} soru ${IK.ok}${ys.length>CU_PARCA?`<small>toplam ${ys.length} soru bekliyor</small>`:''}</button>
+  <h3 class="bolumBaslik">Kanun kanun</h3>
+  <section class="liste">${g.map(x=>`<button class="satir cu" data-id="${x.k.id}"><span class="satirIk">${IK.belge}</span><span class="satirMetin"><b>${esc(kisa(x.k))}</b><small>${x.q.length} yanlış</small></span><span class="satirOk">${IK.sag}</span></button>`).join('')}</section>`:'<p class="kucukNot" style="text-align:center">Bekleyen yanlışın yok. Röntgen ya da check-up çözdükçe yanlışların burada toplanır.</p>'}`;
+  $('#geri').onclick=()=>{if(!window.merkezGeri())giris();};
+  const coz=(q,ad)=>{if(kilit('rontgen'))return;basla(karistir(q).slice(0,CU_PARCA),ad,{tani:true,tur:'tekrar'});};
+  if($('#yCoz'))$('#yCoz').onclick=()=>coz(ys,'Yanlışlarım');
+  document.querySelectorAll('.satir.cu').forEach(b=>b.onclick=()=>{const x=g.find(x=>x.k.id===+b.dataset.id);coz(x.q,`${kisa(x.k)} · yanlışlar`);});
+}
 /* RÖNTGEN SAYFASI: devam et / çek / sonuçlarım */
 function rontgenSayfa(){
   iz(rontgenSayfa);
@@ -816,7 +875,7 @@ function rontgenSayfa(){
   const rSoru=rontgenToplam(), dk=Math.round(rSoru*0.3);
   const yarim=K.aktif&&K.aktif.meta&&K.aktif.meta.tur==='rontgen'?K.aktif:null;
   const g=(K.rontgenler||(K.rontgen?[K.rontgen]:[])).slice().reverse();
-  const H=R=>hazirlik(new Set(R.ids));
+  const H=R=>hazirlik(new Set(R.ids),R);
   const yc=yarim?Object.keys(yarim.cevap||{}).length:0;
   $('#ekran').innerHTML=`<div class="rxUst"><button class="geriIk" id="geri">‹</button><h1 class="rxBaslik">Röntgen</h1><div class="rxSus"><i></i><span>✦</span><i></i></div></div>
   <section class="rxKart">
@@ -829,10 +888,12 @@ function rontgenSayfa(){
   </section>
   ${yarim?`<button class="rxBtn" id="devamR">${IK.ok}<span>DEVAM ET</span><small>${yc}/${yarim.ids.length} cevaplandı · kaldığın yerden</small></button>`:''}
   <button class="rxBtn ${yarim?'ikincil':''}" id="cek">${IK.grafik}<span>${g.length||yarim?'YENİ RÖNTGEN ÇEK':'RÖNTGEN ÇEK'}</span>${IK.ok}</button>
+  ${V2?`<button class="rxBtn ikincil" id="cekKisa">${IK.buyutec}<span>KISA RÖNTGEN</span><small>20 soru · yaklaşık 6 dakika</small></button>`:''}
   <p class="rxNot">Her seferinde farklı soru seti · yaklaşık ${dk} dakika${yarim?' · yeniden çekersen yarım kalan silinir':''}</p>
   <h3 class="rxBolum">${IK.grafik}<span>Son Röntgenlerin</span></h3>
   ${g.length?`<section class="rxSonuclar">${g.map((R,i)=>{const h=H(R);return `<button class="rxSatir ${i===0?'son':''}" data-i="${i}"><span class="rxSatirIk">${IK.grafik}</span><span class="rxSatirMetin"><b>${tarihYaz(R.tarih)}${i===0?' · son röntgen':''}${i===0?'<em class="rozetHazir">Rapor hazır</em>':''}</b><small><span><b>${R.d}</b>/${R.n} doğru</span><i></i>${h!=null?`<span>Hazırlık <b>${h}</b>/100</span>`:''}</small></span><span class="satirOk">${IK.sag}</span></button>`}).join('')}</section>`:`<p class="kucukNot" style="text-align:center">Henüz röntgen çekmedin. İlk röntgen yaklaşık ${dk} dakika sürer.</p>`}`;
   $('#geri').onclick=()=>{if(!window.merkezGeri())giris();};$('#cek').onclick=()=>{if(yarim){K.aktif=null;kaydet();}rontgenBaslat();};
+  if($('#cekKisa'))$('#cekKisa').onclick=()=>{if(yarim){K.aktif=null;kaydet();}rontgenBaslat(true);};
   if($('#devamR'))$('#devamR').onclick=aktifDevam;
   document.querySelectorAll('.rxSatir').forEach(b=>b.onclick=()=>rontgenSonuc(g[+b.dataset.i],rontgenSayfa));
 }
@@ -854,8 +915,8 @@ function maddeyeGoreSec(k,adet,haric){
   return out;
 }
 /* ---------- 2. RÖNTGEN ---------- */
-const RONTGEN_BLOK=40; // sınav düzeni: 40 müşterek + 40 branş
-function rontgenDagilim(grup){
+// sınav düzeni: 40 müşterek + 40 branş (kısa röntgende 10 + 10)
+function rontgenDagilim(grup,RONTGEN_BLOK=40){
   const ks=KANUN.filter(k=>k.g===grup&&k.q.length);if(!ks.length)return [];
   const top=ks.reduce((a,k)=>a+w(k.id),0);
   const pay=ks.map(k=>{const ham=RONTGEN_BLOK*w(k.id)/top;return {k,n:Math.min(Math.floor(ham),k.q.length),kalan:ham-Math.floor(ham)};});
@@ -865,16 +926,16 @@ function rontgenDagilim(grup){
   return pay.filter(p=>p.n>0).map(p=>[p.k,p.n]);
 }
 const rontgenToplam=()=>rontgenDagilim('mus').reduce((a,[,n])=>a+n,0)+rontgenDagilim(BRANS.slug).reduce((a,[,n])=>a+n,0);
-function rontgenBaslat(){ if(kilit('rontgen'))return;
+function rontgenBaslat(kisaMi){ kisaMi=kisaMi===true; if(kilit('rontgen'))return;
   const haric=new Set(Object.keys(K.tani));
   const sec=(k,n)=>{let s=maddeyeGoreSec(k,n,haric);if(s.length<n)s=s.concat(maddeyeGoreSec({q:k.q.filter(q=>!s.includes(q))},n-s.length));return s;};
-  const blok=g=>karistir(rontgenDagilim(g).flatMap(([k,n])=>sec(k,n)));
+  const blok=g=>karistir(rontgenDagilim(g,kisaMi?10:40).flatMap(([k,n])=>sec(k,n)));
   const mus=blok('mus');
   basla([...mus,...blok(BRANS.slug)],'Röntgen',{tani:true,tur:'rontgen',bolum:mus.length});
 }
 function rontgenBitir(){
   let d=0,n=0;
-  S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined){const v=S.cevap[i]===q.d?1:0;K.tani[kid(q.i)]=v;K.cevap[kid(q.i)]=S.cevap[i];n++;d+=v;}});
+  S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined){const v=cevapYaz(q,S.cevap[i]);n++;d+=v;}});
   const c={};S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined)c[q.i]=S.cevap[i];});
   K.rontgen={tarih:bugun(),d,n,ids:S.sorular.map(q=>q.i),c,saat:new Date().toISOString()};K.rontgenler=(K.rontgenler||[]).concat([K.rontgen]).slice(-8);K.aktif=null;kaydet();S=null;YIGIN.pop();rontgenSonuc();
 }
@@ -884,23 +945,24 @@ function rontgenSonuc(Rsec,geriHedef){
   document.body.classList.remove('sinavda','giriste');window.scrollTo({top:0});
   const R=(Rsec&&Rsec.ids)?Rsec:K.rontgen;if(!R){giris();return;}
   const sorular=R.ids.map(i=>TUM[i]).filter(Boolean);const sadece=new Set(R.ids);
-  const ks=KANUN.map(k=>kanunDurum(k,sadece)).filter(x=>x.n);
-  const sira={kritik:0,zayif:1,orta:2,hazir:3};ks.sort((a,b)=>sira[a.durum]-sira[b.durum]||w(b.k.id)-w(a.k.id));
-  const H=hazirlik(sadece);
-  const cumle=H>=75?'Durumun iyi. Birkaç kanunda küçük eksiklerin var.':H>=50?'Genel durumun iyi, ancak bazı temel alanlarda eksiğin var.':H>=30?'Birçok kanunda eksiğin var. Sınavda en çok soru çıkan kanunlardan başla.':'Temel henüz oturmamış. Kritik kanunları check-up ile tek tek kapat.';
-  const tipler=tipIst(sorular).filter(t=>t.id!=='bosluk'&&t.id!=='onculu'||t.n>=2).slice(0,4);
-  const ilkEksik=ks.find(x=>x.durum==='kritik'||x.durum==='zayif'||x.durum==='orta');
+  const ks=KANUN.map(k=>kanunDurum(k,sadece,R)).filter(x=>x.n);
+  const sira={kritik:0,zayif:1,bak:1.5,orta:2,az:3,hazir:4};ks.sort((a,b)=>sira[a.durum]-sira[b.durum]||w(b.k.id)-w(a.k.id));
+  const H=hazirlik(sadece,R);
+  const onceki=V2?(K.rontgenler||[]).filter(x=>(x.saat||x.tarih)<(R.saat||R.tarih)).slice(-1)[0]:null;const oH=onceki?hazirlik(new Set(onceki.ids),onceki):null;
+  const cumle=H>=75?'Durumun iyi. Birkaç kanunda küçük eksiklerin var.':H>=50?'Genel durumun iyi, ancak bazı temel alanlarda eksiğin var.':H>=30?'Birçok kanunda eksiğin var. Sınavda en çok soru çıkan kanunlardan başla.':V2?'Temelin henüz oturmamış. Sınavda en çok soru çıkan kanunlardan başlayıp her birine check-up yap.':'Temel henüz oturmamış. Kritik kanunları check-up ile tek tek kapat.';
+  const tipler=tipIst(sorular,R).filter(t=>t.id!=='bosluk'&&t.id!=='onculu'||t.n>=2).slice(0,4);
+  const ilkEksik=ks.find(x=>x.durum==='kritik'||x.durum==='zayif'||x.durum==='bak'||x.durum==='orta');
   const yb=acik('rontgen-yanlis')&&PREMIUM?rontgenYanlislar(R,sorular):null;
   $('#ekran').innerHTML=`<div class="ustBar"><button class="geriIk" id="geri">‹</button><h2>Röntgen Sonucu</h2><span></span></div>
   <p class="ozOzet" style="text-align:center">${tarihYaz(R.tarih)} · ${R.d}/${R.n} doğru</p>
   ${yb&&yb.ys.length?`<button class="anaBtn2" id="yanlisGit">Yanlışlarım · ${yb.ys.length} soru ${IK.ok}<small>ne işaretledin, doğrusu ne, neden</small></button>`:''}
-  <section class="hzKart"><div class="hzIk">${IK.grafik}</div><div class="hzMetin"><span class="hzLbl">Hazırlık</span><b class="hzSayi">${H}<small>/100</small></b><p>${cumle}</p></div></section>
-  <h3 class="bolumBaslik">Kanun bazında analiz</h3>
+  <section class="hzKart"><div class="hzIk">${IK.grafik}</div><div class="hzMetin"><span class="hzLbl">Hazırlık</span><b class="hzSayi">${H}<small>/100</small></b><p>${cumle}</p>${oH!=null?`<p class="v2Onceki">Önceki röntgenin (${tarihYaz(onceki.tarih)}): <b>${oH}</b>. ${H>oH?H-oH+' puan yükseldin.':H<oH?oH-H+' puan düştün. Sorular her seferinde değişir, tek sonuca takılma.':'Aynı yerdesin.'}</p>`:''}</div></section>
+  <h3 class="bolumBaslik">Kanun bazında analiz</h3>${V2&&ks.some(x=>x.n<3)?'<p class="kucukNot">"Az soru": bu kanundan bir iki soru geldi, kesin konuşmak için yetmez. "Tekrar bak": az sorunun içinde yanlışın var.</p>':''}
   <section class="liste">${ks.map(x=>`<div class="satir kb"><span class="satirAd">${esc(kisa(x.k))}</span><span></span><span class="kbAlt">${bar(x.oran,DURUM[x.durum][1])}<span class="satirDeger">${x.d}/${x.n}</span><span class="pill" style="--p:${DURUM[x.durum][1]}">${DURUM[x.durum][0]}</span></span>${x.durum!=='hazir'?`<span class="kbBtn">${K.checkup[x.k.id]?`<button class="btn kucuk" data-oz="${x.k.id}">Özeti aç</button>`:''}<button class="btn kucuk ana" data-cu="${x.k.id}">${K.checkup[x.k.id]?'Yeniden check-up':'Check-up yap'} ${IK.ok}</button></span>`:''}</div>`).join('')}</section>
   <h3 class="bolumBaslik">Soru tipi zaafı</h3>
   <section class="tipIzgara">${tipler.map(t=>`<div class="tipHucre"><span class="tipAd">${esc(t.ad)}</span>${t.n?`<div class="tipAltSatir">${bar(t.oran,oranRenk(t.oran))}<span class="tipYuzde">%${Math.round(t.oran*100)}</span></div><small>${t.d}/${t.n} doğru</small>`:'<small>bu tipte soru çıkmadı</small>'}</div>`).join('')}</section>
   ${yb?yb.html:''}
-  ${ilkEksik?`<button class="anaBtn2" id="eksikBasla">Eksiklerime göre başla ${IK.ok}<small>${esc(kisa(ilkEksik.k))} check-up · 8-12 soru</small></button>`:''}
+  ${ilkEksik?`<button class="anaBtn2" id="eksikBasla">Eksiklerime göre başla ${IK.ok}<small>${esc(kisa(ilkEksik.k))} check-up${V2?` · ${Math.min(CU_PARCA,ilkEksik.k.q.length)} soru`:' · 8-12 soru'}</small></button>`:''}
   <div class="altLinkler"><button id="yenile">Röntgeni yenile</button></div>`;
   $('#geri').onclick=()=>{if(!window.merkezGeri())rontgenSayfa();};$('#yenile').onclick=rontgenBaslat;
   document.querySelectorAll('[data-cu]').forEach(b=>b.onclick=()=>checkupBolum(+b.dataset.cu));
@@ -933,12 +995,12 @@ function checkupListe(){
   const yarim=K.aktif&&K.aktif.meta&&K.aktif.meta.tur==='checkup'?K.aktif.meta.kanun:null;
   const satir=x=>{const cu=K.checkup[x.k.id];const durum=cu?'tam':yarim===x.k.id?'devam':'yok';
     const oz=cu?cuOzet(x.k,cu):null;const kalanN=cu?kalanSorular(x.k,cu).length:0;const kismi=kalanN>0;
-    const pill=kismi&&durum==='tam'?[`Yeni soru · ${kalanN}`,'#F3C24A']:{tam:['Tamamlandı','#3FBF7F'],devam:['Devam ediyor','#F3C24A'],yok:['Başlanmadı','#7FA3AE']}[durum];
-    const cevaplanan=durum==='devam'?Object.keys(K.aktif.cevap||{}).length:0;
-    const oran=cu?oz.oran:durum==='devam'?cevaplanan/bolumBoyu(x.k):0;
-    return `<button class="satir cu" data-id="${x.k.id}"><span class="satirIk">${IK.belge}</span><span class="satirMetin"><b>${esc(kisa(x.k))}</b><small>${bolumBoyu(x.k)} soru ${bar(oran,cu?oranRenk(oran):durum==='devam'?'#F3C24A':'#7FA3AE')}<span>${cu?'%'+Math.round(oran*100)+' doğru':durum==='devam'?cevaplanan+'/'+bolumBoyu(x.k)+' cevaplandı':'%0'}</span></small></span><span class="pill" style="--p:${pill[1]}">${pill[0]}</span><span class="satirOk">${IK.sag}</span></button>`;};
+    const pill=kismi&&durum==='tam'?[V2?`${kalanN} soru kaldı`:`Yeni soru · ${kalanN}`,'#F3C24A']:{tam:['Tamamlandı','#3FBF7F'],devam:['Devam ediyor','#F3C24A'],yok:['Başlanmadı','#7FA3AE']}[durum];
+    const bB=V2&&durum==='devam'?K.aktif.ids.length:bolumBoyu(x.k);const cevaplanan=durum==='devam'?Object.keys(K.aktif.cevap||{}).length:0;
+    const oran=cu?oz.oran:durum==='devam'?cevaplanan/bB:0;
+    return `<button class="satir cu" data-id="${x.k.id}"><span class="satirIk">${IK.belge}</span><span class="satirMetin"><b>${esc(kisa(x.k))}</b><small>${bolumBoyu(x.k)} soru ${bar(oran,cu?oranRenk(oran):durum==='devam'?'#F3C24A':'#7FA3AE')}<span>${cu?'%'+Math.round(oran*100)+' doğru':durum==='devam'?cevaplanan+'/'+bB+' cevaplandı':'%0'}</span></small></span><span class="pill" style="--p:${pill[1]}">${pill[0]}</span><span class="satirOk">${IK.sag}</span></button>`;};
   $('#ekran').innerHTML=`<div class="ustBar"><button class="geriIk" id="geri">‹</button><h2>Check-up</h2><span></span></div>
-  <p class="kucukNot" style="text-align:center">Her kanunda o kanundan çıkabilecek bütün sorular sorulur. Yarım bırakırsan kaldığın yerden devam edersin.</p>
+  <p class="kucukNot" style="text-align:center">${V2?`Sorular ${CU_PARCA} soruluk turlarla gelir. Her turun sonunda eksik maddelerini görürsün, sonraki tur yeni sorularla devam eder.`:'Her kanunda o kanundan çıkabilecek bütün sorular sorulur. Yarım bırakırsan kaldığın yerden devam edersin.'}</p>
   ${KANUN.some(k=>K.checkup[k.id])?`<button class="anaBtn2 ikincil" id="ozetlerim" style="margin:0 0 12px">Özetlerim · ${KANUN.filter(k=>K.checkup[k.id]).length} kanun ${IK.ok}</button>`:""}
   <div class="segment" id="kpSec"><button data-g="mus" aria-pressed="${K.g==='mus'}">Müşterek</button><button data-g="${BRANS.slug}" aria-pressed="${K.g===BRANS.slug}">Branş (${esc(BRANS.ad)})</button></div>
   <section class="liste">${ks.map(satir).join('')}</section>`;
@@ -951,13 +1013,13 @@ function checkupBolum(id,sadeceKalan){ if(kilit('checkup'))return;
   // sadeceKalan: eski (8-12 soruluk) check-up'ı tamamlamak için yalnız cevaplanmamış sorular; sonuç öncekiyle birleşir.
   const k=BYID[id];const cu=K.checkup[id];
   const haric=sadeceKalan&&cu?new Set(cu.ids.map(kid)):null;
-  const s=maddeyeGoreSec(k,k.q.length,haric);
+  const s=maddeyeGoreSec(k,V2?Math.min(CU_PARCA,k.q.length):k.q.length,haric);
   if(!s.length){toast('Bu kanunun bütün soruları zaten çözülmüş.');return;}
   basla(s,`${kisa(k)} Check-up`,{tani:true,tur:'checkup',kanun:id,kalan:!!sadeceKalan});
 }
 function checkupBitir(){
   const id=S.meta.kanun;let d=0,n=0;const kacan=[];const ids=S.sorular.map(q=>q.i);
-  S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined){const v=S.cevap[i]===q.d?1:0;K.tani[kid(q.i)]=v;K.cevap[kid(q.i)]=S.cevap[i];n++;d+=v;if(!v){const m=maddeNo(q);if(m&&!kacan.includes(m))kacan.push(m);}}});
+  S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined){const v=cevapYaz(q,S.cevap[i]);n++;d+=v;if(!v){const m=maddeNo(q);if(m&&!kacan.includes(m))kacan.push(m);}}});
   const tipler=zayifTipler(S.sorular).map(t=>t.id);
   const eski=S.meta.kalan?K.checkup[id]:null;
   K.checkup[id]={tarih:bugun(),d:d+(eski?eski.d:0),n:n+(eski?eski.n:0),kacan:eski?[...new Set([...eski.kacan,...kacan])]:kacan,ids:eski?[...new Set([...eski.ids,...ids])]:ids,tipler:[...new Set([...(eski?.tipler||[]),...tipler])]};
@@ -976,7 +1038,7 @@ function checkupAnaliz(id,geriHedef){
   const tipler=tipIst(sorular).filter(t=>t.n>=1&&t.d<t.n).sort((a,b)=>(a.oran??1)-(b.oran??1));
   const yanlislar=sorular.filter(q=>K.tani[kid(q.i)]===0);
   $('#ekran').innerHTML=`<div class="ustBar"><button class="geriIk" id="geri">‹</button><h2>${esc(kisa(k))}</h2><span></span></div>
-  <section class="hzKart anSkor"><div class="hzIk">${IK.belge}</div><div class="hzMetin"><span class="hzLbl">Check-up sonucu</span><b class="hzSayi kucukSayi">${oz.d}<small> / ${oz.n} doğru</small></b><div class="tipAltSatir">${bar(oran,oranRenk(oran))}<span class="tipYuzde">%${Math.round(oran*100)}</span></div>${kalanSorular(k,cu).length?`<button class="hzYeni" id="kalan">${kalanSorular(k,cu).length} yeni soru · çöz ${IK.sag}</button>`:''}</div></section>
+  <section class="hzKart anSkor"><div class="hzIk">${IK.belge}</div><div class="hzMetin"><span class="hzLbl">Check-up sonucu</span><b class="hzSayi kucukSayi">${oz.d}<small> / ${oz.n} doğru</small></b><div class="tipAltSatir">${bar(oran,oranRenk(oran))}<span class="tipYuzde">%${Math.round(oran*100)}</span></div>${kalanSorular(k,cu).length?`<button class="hzYeni" id="kalan">${V2?`Sonraki tur · ${kalanSorular(k,cu).length} soru kaldı`:`${kalanSorular(k,cu).length} yeni soru · çöz`} ${IK.sag}</button>`:''}</div></section>
   <div class="anUst">
     ${yanlislar.length?`<button class="anAna" id="ozetAc"><span class="anIk">${IK.kitap}</span><span class="anMetin"><b>Bana özel konu özeti</b><small>${eksik.length} eksik maddenin anlatımı, ipuçları ve tuzakları</small></span><span class="anOk">${IK.sag}</span></button>`:''}
     <div class="anIzgara">
@@ -1198,12 +1260,12 @@ function serbestBitir(){
   YIGIN.pop();iz(()=>giris());
   document.body.classList.remove('sinavda');window.scrollTo({top:0});
   // 'Yanlışları tekrar çöz' (tani:true): yeni cevaplar ilerlemeye yazılır → doğru yapılanlar yanlış/eksik listesinden düşer.
-  if(S.meta.tani&&acik('rontgen-yanlis'))S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined){K.tani[kid(q.i)]=S.cevap[i]===q.d?1:0;K.cevap[kid(q.i)]=S.cevap[i];}});
+  if(S.meta.tani&&acik('rontgen-yanlis'))S.sorular.forEach((q,i)=>{if(S.cevap[i]!==undefined)cevapYaz(q,S.cevap[i]);});
   const n=S.sorular.length,dg=S.sorular.filter((q,i)=>S.cevap[i]===q.d).length;const yanlislar=S.sorular.map((q,i)=>[q,i]).filter(([q,i])=>S.cevap[i]!==q.d);
   $('#ekran').innerHTML=`<div class="ustBar"><button class="geriIk" id="geri">‹</button><h2>${esc(S.ad)}</h2><span></span></div>
   <section class="hzKart"><div class="hzIk">${IK.belge}</div><div class="hzMetin"><b class="hzSayi kucukSayi">${dg}<small> / ${n} doğru</small></b><div class="tipAltSatir">${bar(dg/n,oranRenk(dg/n))}<span class="tipYuzde">%${Math.round(dg/n*100)}</span></div></div></section>
   ${yanlislar.length?`<h3 class="bolumBaslik">Yanlış yaptıkların</h3><div class="yanlisListe">${yanlislar.map(([q,i])=>`<details><summary>${S.cevap[i]===undefined?'Boş':'✗'} · ${esc(q.y||'')} · ${esc(q.k.slice(0,90))}…</summary><p style="white-space:pre-line">${esc(q.k)}</p>${S.cevap[i]!==undefined?`<p style="color:#FF8F86">Senin cevabın: ${HARF[S.cevap[i]]}) ${esc(q.s[S.cevap[i]])}</p>`:''}<p class="dg">Doğru: ${HARF[q.d]}) ${esc(q.s[q.d])}</p><p>${esc(q.a)}</p></details>`).join('')}</div>`:'<p class="kucukNot">Hepsi doğru.</p>'}`;
-  K.aktif=null;kaydet();S=null;$('#geri').onclick=giris;
+  K.aktif=null;kaydet();S=null;$('#geri').onclick=V2?(()=>window.merkezGeri()):giris;
 }
 document.addEventListener('keydown',e=>{
   if(e.metaKey||e.ctrlKey||e.altKey||!S)return;const j=HARF.indexOf(e.key.toUpperCase());

@@ -295,3 +295,12 @@ html,body,button,.kap{touch-action:manipulation}
 .yoKart .ySira{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
 .yGrup{font-family:var(--govde);font-weight:700;font-size:15px;line-height:1.35;color:#F2EEE4;margin:16px 0 8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;text-wrap:balance}
 .yGrup span{font-size:12.5px;font-weight:600;color:#FF8F86;white-space:nowrap}
+/* v2 giriş (17 Ara 2026) */
+.v2Bas{text-align:center;padding:10px 6px 14px}.v2Bas h2{font-family:var(--baslik);font-size:30px;line-height:1.15;margin:0 0 8px;color:var(--altin2)}.v2Bas p{margin:0 auto;max-width:36ch;color:var(--metin);font-size:15px;line-height:1.5}
+.v2Adim{position:relative;display:flex;flex-direction:column;gap:4px;width:100%;text-align:left;padding:18px 58px 18px 18px;margin-bottom:14px;border-radius:18px;background:linear-gradient(180deg,#F8D57A,#F3C24A);color:#1b1406}
+.v2Adim small{font-size:12px;font-weight:800;letter-spacing:1.2px}.v2Adim b{font-size:20px;line-height:1.25}.v2Adim span{font-size:14px;line-height:1.4}.v2Adim i{position:absolute;right:18px;top:50%;width:26px;height:26px;margin-top:-13px}.v2Adim i svg{width:26px;height:26px}
+.v2Onceki{font-size:13.5px;margin-top:6px}
+body.v2{font-variant-numeric:lining-nums}
+body.v2 .anaBtn2{display:block;text-align:center}body.v2 .anaBtn2>svg{display:inline-block;vertical-align:-4px;margin-left:6px}body.v2 .anaBtn2 small{display:block}
+body.v2 .hzKart{margin-top:14px}
+body.v2 .ilerleSatir{display:flex;align-items:center;gap:10px}body.v2 .ilerle{flex:1 1 60px;min-width:60px;height:8px;border-radius:6px;overflow:hidden}body.v2 .ilerle>span{display:block;height:100%}
