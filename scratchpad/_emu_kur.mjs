@@ -9,7 +9,7 @@ const s=await p('/auth/v1/signup',{email:EP,password:SF}); const H={Authorizatio
 const simdi=new Date().toISOString();
 await p('/rest/v1/profiles?id=eq.'+s.user.id,{ad:'Ahmet',soyad:'Yılmaz',brans:'jandarma',rutbe:'asb',tanitim_gordu:true,sozlesme_onay:simdi,rumuz:'Sahin34'},H,'PATCH');
 const yeni=process.argv[2]==='kapali'?benim.filter(x=>x!=='yeni-acik-tema'):benim; console.log('başkanın bayrakları',benim.length,'yeni tema var mı:',yeni.includes('yeni-acik-tema'));
-await p('/rest/v1/uygulama_ayar',[{anahtar:'ozellik_kisi',deger:JSON.stringify({[s.user.id]:yeni})},{anahtar:'ozellik_herkes',deger:A.ozellik_herkes},{anahtar:'zorunlu_min_surum',deger:'0'}],U);
+await p('/rest/v1/uygulama_ayar',[{anahtar:'ozellik_kisi',deger:JSON.stringify({[s.user.id]:yeni})},{anahtar:'ozellik_herkes',deger:JSON.stringify([...JSON.parse(A.ozellik_herkes||'[]'),'giris-klavye'])},{anahtar:'apple_android',deger:'1'},{anahtar:'zorunlu_min_surum',deger:'0'}],U);
 await p('/rest/v1/uyelik_haklari',{urun:'musterek_omurboyu',tip:'omurboyu',bitis:null},U);
 await p('/rest/v1/sinav_sonuc',{rutbe:'asb',brans:'jandarma',girmedi:true,puan:null},U);
 await p('/rest/v1/duyurular',[{baslik:'Örnek duyuru',metin:'Bu bir örnek duyurudur.',govde:'Bu bir örnek duyurudur.',aktif:true,hedef:'herkes',tarih:simdi}],U);

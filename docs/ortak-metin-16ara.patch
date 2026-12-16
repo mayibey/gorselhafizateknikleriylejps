@@ -1,0 +1,537 @@
+diff --git a/src/app/(tabs)/index.tsx b/src/app/(tabs)/index.tsx
+index db5cd91..dc7f0be 100644
+--- a/src/app/(tabs)/index.tsx
++++ b/src/app/(tabs)/index.tsx
+@@ -190,7 +190,7 @@ function SinavGeriSayim({ kompakt, buyuk }: { kompakt?: boolean; buyuk?: boolean
+           JSPS SINAVI
+         </AppText>
+         <AppText variant="altBaslik" bold color="beyaz">
+-          Sınav günü geldi 🎖️ Başarılar!
++          Yeni sınav tarihi açıklanınca burada göreceksin.
+         </AppText>
+       </View>
+     );
+@@ -252,7 +252,7 @@ function SinavGeriSayim({ kompakt, buyuk }: { kompakt?: boolean; buyuk?: boolean
+   return (
+     <View style={styles.geriSayim}>
+       <AppText variant="etiket" bold color="altinAcik2" style={styles.geriSayimUst}>
+-        JSPS SINAVINA KALAN · 19 EYLÜL 14.00
++        JSPS SINAVINA KALAN · {SINAV_GUN_AY} {SINAV_SAAT}
+       </AppText>
+       <View style={styles.geriSayimSatir}>
+         <GsBlok deger={String(gun)} etiket="GÜN" />
+@@ -1045,7 +1045,7 @@ export default function KarargahScreen() {
+           ]}
+           onPress={() => router.push('/mevzuat')}
+           accessibilityRole="button"
+-          accessibilityLabel="Mevzuat'tan konu çalış">
++          accessibilityLabel="Konu & Test bölümünden konu çalış">
+           <View style={styles.heroMetin}>
+             {/* YENİ ÜYE ile GÜNÜ BİTİREN aynı değil: ikisinde de zayıf havuz boş, ama hiç kart
+                 çalışmamış birine "Tüm görevleri yaptın" demek yanlış — nereden başlayacağını
+@@ -1058,8 +1058,8 @@ export default function KarargahScreen() {
+             </AppText>
+             <AppText variant="kucuk" color={aramaMevzuatta ? 'solukMetin' : 'kenarlik'}>
+               {hicCalisilan
+-                ? "Mevzuat'tan bir kanun aç, kartları çalışmaya başla ›"
+-                : yeniAd ? "Tekrar edilecek kart kalmadı — Mevzuat'tan yeni konu çalış ›" : "Tekrar edilecek mevzi kalmadı — Mevzuat'tan yeni konu çalış ›"}
++                ? "Konu & Test bölümünden bir kanun aç, kartları çalışmaya başla ›"
++                : yeniAd ? "Tekrar edilecek kart kalmadı — Konu & Test bölümünden yeni konu çalış ›" : "Tekrar edilecek mevzi kalmadı — Konu & Test bölümünden yeni konu çalış ›"}
+             </AppText>
+           </View>
+           <MaterialCommunityIcons
+@@ -1309,7 +1309,7 @@ export default function KarargahScreen() {
+                   {yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'}
+                 </AppText>
+                 <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1}>
+-                  Röntgen · Check-up
++                  Eksik konularını bul
+                 </AppText>
+               </View>
+               <View style={styles.tekrarEtKose}>
+@@ -1610,7 +1610,7 @@ function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: nu
+     { ad: 'Oyun Merkezi', alt: 'Oynayarak öğren', ikon: 'gamepad-variant', git: () => router.push('/er-meydani') },
+     { ad: 'Altın Özet', alt: 'Özet kitaplar', ikon: 'book-open-page-variant', git: () => router.push('/altin-ozet') },
+     ...(masaAcik
+-      ? [{ ad: 'Eksik Taraması', alt: 'Röntgen · Check-up', ikon: 'radar' as const, git: () => router.push('/masa') }]
++      ? [{ ad: 'Eksik Taraması', alt: 'Eksik konularını bul', ikon: 'radar' as const, git: () => router.push('/masa') }]
+       : []),
+     {
+       ad: 'Zorlandığın Kartlar',
+diff --git a/src/app/(tabs)/sicil.tsx b/src/app/(tabs)/sicil.tsx
+index 1cbd53a..822e09b 100644
+--- a/src/app/(tabs)/sicil.tsx
++++ b/src/app/(tabs)/sicil.tsx
+@@ -849,7 +849,7 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number,
+                 .slice(0, 6)
+                 .map((m) => `• ${m.madde} — ${m.yanlis} yanlış`)
+                 .join('\n')
+-            : 'Madde detayı yok (eski maçlar madde kaydetmiyordu).';
++            : 'Bu maçın madde bilgisi kayıtlı değil.';
+         Alert.alert(OYUN_KANUN_AD.get(kanun) ?? `Kanun ${kanun}`, govde, [{ text: 'Tamam' }]);
+       })
+       .catch(() => {});
+@@ -925,7 +925,7 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number,
+                     </AppText>
+                   ) : acikMaddeler.length === 0 ? (
+                     <AppText variant="kucuk" color="kartMetinIkincil">
+-                      Madde detayı yok (eski maçlar madde kaydetmiyordu).
++                      Bu maçın madde bilgisi kayıtlı değil.
+                     </AppText>
+                   ) : (
+                     acikMaddeler.map((m) => (
+@@ -1505,7 +1505,7 @@ export function SicilBolum({
+               <MaterialCommunityIcons name="medal-outline" size={18} color={Palette[rk('altinParlak')]} />
+               <AppText variant="etiket" color={rk('beyaz')} style={styles.sicilHedefMetin}>
+                 {yeni ? '' : '🎖 '}İlk <AppText variant="etiket" bold color={rk('altinParlak')}>Takdir Belgen</AppText> için:
+-                bir kanunun deneme sınavını tam puanla geç.
++                bir kanunun bütün testlerini tam puanla geç.
+               </AppText>
+               <MaterialCommunityIcons name="chevron-right" size={16} color={Palette[rk('kartMetinIkincil')]} />
+             </Pressable>
+@@ -1591,7 +1591,7 @@ export function ZayifBolum({
+   if (zayif.ozet.toplamDeneme === 0) {
+     return (
+       <AppText variant="kucuk" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>
+-        Henüz yeterli veri yok — çalış veya quiz çöz, zayıf konuların burada toplanır.
++        Henüz yeterli veri yok — kart çalış ya da deneme çöz, zorlandığın kartlar burada toplanır.
+       </AppText>
+     );
+   }
+@@ -1611,8 +1611,8 @@ export function ZayifBolum({
+           {zayif.inebilir > 0 ? (
+             <AppText variant="kucuk" color={gece ? 'altinParlak' : 'amber'}>
+               {yeniAd
+-                ? `${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`
+-                : `${zayif.inebilir} zayıf mevzin, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`}
++                ? `${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. O kanunları Konu & Test bölümünden indirince burada çalışabilirsin.`
++                : `${zayif.inebilir} zayıf mevzin, henüz indirilmemiş kanunlarda. O kanunları Konu & Test bölümünden indirince burada çalışabilirsin.`}
+             </AppText>
+           ) : null}
+         </>
+@@ -1738,7 +1738,7 @@ export function ZayifBolum({
+                           : gunFarki(z.sonTarih) === 1
+                             ? 'dün denendi'
+                             : `${gunFarki(z.sonTarih)} gündür bekliyor`}
+-                        {z.ardisikIyi === 1 ? ' · bir iyi deneme kaldı' : ''}
++                        {z.ardisikIyi === 1 ? ' · bir doğru daha yaparsan listeden çıkar' : ''}
+                       </AppText>
+                       <MaterialCommunityIcons name="chevron-right" size={16} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
+                     </View>
+@@ -1811,7 +1811,7 @@ export function ZayifBolum({
+         onPress={onCalis}>
+         <MaterialCommunityIcons name="target" size={18} color={Palette.beyaz} />
+         <AppText variant="kucuk" color="beyaz" bold>
+-          Zayıfları çalış (geri-bes)
++          Zorlandıklarını çalış
+         </AppText>
+       </Pressable>
+     </>
+diff --git a/src/app/akis.tsx b/src/app/akis.tsx
+index 2f4651a..1fadb62 100644
+--- a/src/app/akis.tsx
++++ b/src/app/akis.tsx
+@@ -657,7 +657,7 @@ export default function AkisScreen() {
+               zayifModu
+                 ? yeniAd
+                   ? 'Zorlandığın kart kalmadı — tekrar çalışması gerekmiyor.'
+-                  : 'Tüm mevziler sağlam — geri besleme eğitimi gerekmiyor. 🎖️'
++                  : 'Zorlandığın kart kalmadı 🎖️'
+                 : tekKanun
+                   ? 'Bu bölümün kartları yakında eklenecek.'
+                   : 'Bugün için vakti gelmiş kart yok.'
+diff --git a/src/app/dereceli-kuyruk.tsx b/src/app/dereceli-kuyruk.tsx
+index 35285a8..a5c9c0c 100644
+--- a/src/app/dereceli-kuyruk.tsx
++++ b/src/app/dereceli-kuyruk.tsx
+@@ -124,9 +124,9 @@ export default function DereceliKuyrukScreen() {
+             Eşleşme sırasına alındın
+           </AppText>
+           <AppText variant="kucuk" color="solukMetin" style={styles.ortala}>
+-            Şu an uygun bir rakip bulunmuyor; talebin sıraya alındı ve etkin kaldı. Seviyene yakın
+-            bir oyuncu dereceli maç aradığında otomatik olarak eşleşeceksiniz. Maçın hazır olduğunda
+-            sana bildirim gönderilir — uygulamayı kapatabilirsin, sıradaki yerin korunur.
++            Şu an uygun bir rakip yok, seni sıraya aldık. Seviyene yakın biri dereceli maç
++            aradığında otomatik eşleşirsin ve sana bildirim gelir. Uygulamayı kapatabilirsin,
++            sıradaki yerin korunur.
+           </AppText>
+           <Pressable style={({ pressed }) => [styles.anaBtn, pressed && styles.basili]} onPress={donErMeydani}>
+             <AppText variant="govde" color="beyaz" bold>Er Meydanı'na Dön (sırada kal)</AppText>
+diff --git a/src/app/destek.tsx b/src/app/destek.tsx
+index c661fee..98562d3 100644
+--- a/src/app/destek.tsx
++++ b/src/app/destek.tsx
+@@ -159,7 +159,7 @@ function ListeGorunum({
+             color={gece ? Palette.kartMetinIkincil : Palette.solukMetin}
+           />
+           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
+-            Henüz bir talebin yok. Bir sorun veya sorun için "Yeni Talep" ile bize yazabilirsin.
++            Henüz bir talebin yok. Bir sorun yaşarsan ya da önerin olursa "Yeni Talep" ile bize yazabilirsin.
+           </AppText>
+         </View>
+       ) : (
+diff --git a/src/app/egitim-plani.tsx b/src/app/egitim-plani.tsx
+index 3e8c5ed..e6f672e 100644
+--- a/src/app/egitim-plani.tsx
++++ b/src/app/egitim-plani.tsx
+@@ -62,7 +62,7 @@ export default function EgitimPlaniScreen() {
+         : sonuc === 'izin-yok'
+           ? 'Bildirim izni verilmedi. Ayarlardan izni açman gerekiyor.'
+           : sonuc === 'web'
+-            ? 'Ayar kaydedildi. Bildirimler yalnız telefonda (development build) çalışır.'
++            ? 'Ayar kaydedildi. Bildirimler yalnız telefonda çalışır.'
+             : 'Planlama yapılamadı, tekrar dene.',
+     );
+   }
+@@ -188,10 +188,10 @@ export default function EgitimPlaniScreen() {
+       {tani && tani.asama !== 'tamam' && tani.asama !== 'web' ? (
+         <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.durum}>
+           {tani.asama === 'izin-verilmedi'
+-            ? 'Uzak bildirimler kapalı: telefon ayarlarından bu uygulamaya bildirim izni ver.'
++            ? 'Bildirimler kapalı. Telefonunun ayarlarından bu uygulamaya bildirim izni ver.'
+             : tani.asama === 'gercek-cihaz-degil'
+-              ? 'Uzak bildirimler yalnız gerçek telefonda çalışır.'
+-              : `Uzak bildirimler bu cihazda kurulamadı (${tani.asama}${tani.hata ? ': ' + tani.hata : ''}).`}
++              ? 'Bildirimler yalnız gerçek telefonda çalışır.'
++              : 'Bildirimler bu telefonda açılamadı. Biraz sonra tekrar dene.'}
+         </AppText>
+       ) : null}
+ 
+diff --git a/src/app/er-meydani-lig.tsx b/src/app/er-meydani-lig.tsx
+index b6de35a..c84c0b9 100644
+--- a/src/app/er-meydani-lig.tsx
++++ b/src/app/er-meydani-lig.tsx
+@@ -88,7 +88,7 @@ export default function ErMeydaniLigScreen() {
+         <View style={styles.bos}>
+           <MaterialCommunityIcons name="trophy-outline" size={44} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
+           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
+-            Bu sezon henüz dereceli maç oynanmadı. İlk dereceli maçı sen oyna, zirveye kur!
++            Bu sezon henüz dereceli maç oynanmadı. İlk dereceli maçı sen oyna, zirveye çık!
+           </AppText>
+         </View>
+       ) : (
+diff --git a/src/app/er-meydani-lobi.tsx b/src/app/er-meydani-lobi.tsx
+index 925ba14..ed5587c 100644
+--- a/src/app/er-meydani-lobi.tsx
++++ b/src/app/er-meydani-lobi.tsx
+@@ -428,7 +428,7 @@ export default function ErMeydaniLobiScreen() {
+         <MaterialCommunityIcons name="podium-gold" size={22} color={gece ? Palette.kartMetinAcik : Palette.lacivert} />
+         <View style={styles.btnMetin}>
+           <AppText variant="govde" color={gece ? 'kartMetinAcik' : 'lacivert'} bold>Haftalık Sıralama</AppText>
+-          <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>Zirveye kim oynuyor?</AppText>
++          <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>Haftanın en iyileri</AppText>
+         </View>
+       </Pressable>
+ 
+diff --git a/src/app/geri-bildirim.tsx b/src/app/geri-bildirim.tsx
+index 792f950..dd38c02 100644
+--- a/src/app/geri-bildirim.tsx
++++ b/src/app/geri-bildirim.tsx
+@@ -91,7 +91,7 @@ export default function GeriBildirimScreen() {
+             Teşekkürler
+           </AppText>
+           <AppText variant="govde" color="solukMetin" style={styles.ortala}>
+-            Değerlendirmeniz bize ulaştı 🎖️
++            Değerlendirmen bize ulaştı 🎖️
+           </AppText>
+         </View>
+       </Screen>
+@@ -136,7 +136,7 @@ export default function GeriBildirimScreen() {
+         style={styles.metin}
+         value={mesaj}
+         onChangeText={setMesaj}
+-        placeholder="Görüşünüzü yazın…"
++        placeholder="Görüşünü yaz…"
+         placeholderTextColor={Palette.solukMetin}
+         multiline
+         textAlignVertical="top"
+diff --git a/src/app/paywall.tsx b/src/app/paywall.tsx
+index 40a4f4e..671bf83 100644
+--- a/src/app/paywall.tsx
++++ b/src/app/paywall.tsx
+@@ -442,7 +442,7 @@ function PaywallIcerik() {
+     if (!jeton) {
+       setMesaj({
+         tip: 'hata',
+-        metin: 'Mevcut aboneliğin bulunamadı. Önce "Satın alımlarımı geri yükle"yi dene.',
++        metin: 'Mevcut aboneliğin bulunamadı. Önce satın alımlarını geri yüklemeyi dene.',
+       });
+       return;
+     }
+@@ -646,7 +646,7 @@ function PaywallIcerik() {
+           <MaterialCommunityIcons name="store-off-outline" size={22} color={Palette.amber} />
+           <AppText variant="kucuk" color="solukMetin" style={styles.esnek}>
+             Mağaza bağlantısı kurulamadı. Satın alma yalnızca mağazadan ({ios ? 'App Store' : 'Google Play'})
+-            yüklenmiş gerçek uygulamada çalışır (Expo Go'da değil).
++            yüklenmiş uygulamada çalışır.
+           </AppText>
+         </View>
+       ) : null}
+diff --git a/src/app/rutbe-sec.tsx b/src/app/rutbe-sec.tsx
+index 4144820..c2348c6 100644
+--- a/src/app/rutbe-sec.tsx
++++ b/src/app/rutbe-sec.tsx
+@@ -13,7 +13,7 @@ export default function RutbeSecScreen() {
+   async function sec(slug: Rutbe) {
+     // Rütbe zaten belirlenmişse değişime izin verme (immutable).
+     if (rutbe) {
+-      Alert.alert('Rütbe kilitli', 'Rütbe bir kez belirlenir ve sonradan değiştirilemez. Yardım gerekiyorsa destek ile iletişime geç.');
++      Alert.alert('Rütbe kilitli', 'Rütbe bir kez belirlenir ve sonradan değiştirilemez. Yardım gerekiyorsa Destek bölümünden bize yaz.');
+       return;
+     }
+     await setRutbe(slug);
+diff --git a/src/app/sifre-yenile.tsx b/src/app/sifre-yenile.tsx
+index eef1ce4..286137c 100644
+--- a/src/app/sifre-yenile.tsx
++++ b/src/app/sifre-yenile.tsx
+@@ -116,7 +116,7 @@ export default function SifreYenileScreen() {
+         ) : (
+           <>
+             <AppText variant="kucuk" color="solukMetin" style={styles.ortali}>
+-              Yeni şifreni belirle (en az 6 karakter).
++              En az 8 karakter olsun; içinde en az bir harf ve bir rakam bulunsun.
+             </AppText>
+             <TextInput
+               style={styles.girdi}
+diff --git a/src/app/telegram-baglan.tsx b/src/app/telegram-baglan.tsx
+index 2239e54..aa9c760 100644
+--- a/src/app/telegram-baglan.tsx
++++ b/src/app/telegram-baglan.tsx
+@@ -58,8 +58,8 @@ export default function TelegramBaglanScreen() {
+   return (
+     <Screen title="Telegram'a Bağlan" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
+       <AppText variant="govde" color={gece ? 'beyaz' : 'anaMetin'} style={styles.aciklama}>
+-        Telegram topluluğumuzdaki botta hesabını doğrula: premium isen Soru-Cevap'ta sınırsız soru
+-        sorabilir, rütbene özel gruba katılabilirsin.
++        Telegram topluluğumuzdaki botta hesabını doğrula. Premium üyeysen Soru-Cevap'ta sınırsız
++        soru sorarsın ve rütbene özel gruba katılırsın.
+       </AppText>
+ 
+       {!hazir ? null : !kullanici ? (
+diff --git a/src/components/er-meydani/kanun-secici.tsx b/src/components/er-meydani/kanun-secici.tsx
+index 80a68ad..b80be2e 100644
+--- a/src/components/er-meydani/kanun-secici.tsx
++++ b/src/components/er-meydani/kanun-secici.tsx
+@@ -71,7 +71,7 @@ export function KanunSecici({ musterek, brans, kanunlar, setKanunlar, gece }: Pr
+         brans.map((k) => <Satir key={k.id} secili={set.has(k.id)} ad={k.ad} gece={gece} onPress={() => toggle(k.id)} />)
+       ) : (
+         <AppText variant="kucuk" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.bosBrans}>
+-          Branşın seçili değil — Sicil’den branşını seçersen branş kanunların burada çıkar.
++          Branşın seçili değil. Profil bölümünden branşını seçersen branş kanunların burada çıkar.
+         </AppText>
+       )}
+     </View>
+diff --git a/src/components/guncelleme/zorunlu-guncelleme.tsx b/src/components/guncelleme/zorunlu-guncelleme.tsx
+index 4f45d98..9acf986 100644
+--- a/src/components/guncelleme/zorunlu-guncelleme.tsx
++++ b/src/components/guncelleme/zorunlu-guncelleme.tsx
+@@ -42,7 +42,7 @@ export function ZorunluGuncelleme() {
+             Yeni Sürüm Gerekli
+           </AppText>
+           <AppText variant="govde" color="anaMetin" style={styles.ortali}>
+-            Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için {MAGAZA_AD}'dan güncelle.
++            Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için uygulamayı güncelle.
+           </AppText>
+           <Pressable
+             style={({ pressed }) => [styles.btn, pressed && styles.basili]}
+@@ -57,8 +57,8 @@ export function ZorunluGuncelleme() {
+             </AppText>
+           </Pressable>
+           <AppText variant="etiket" color="solukMetin" style={styles.ortali}>
+-            Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa {MAGAZA_AD}'da
+-            "Mevzu JSPS" araması yapabilirsin.
++            Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa {MAGAZA_AD}
++            uygulamasını açıp "Mevzu JSPS" diye arat.
+           </AppText>
+         </View>
+       </SafeAreaView>
+diff --git a/src/components/profil/isim-tamamla.tsx b/src/components/profil/isim-tamamla.tsx
+index ab83fb9..30ff2e6 100644
+--- a/src/components/profil/isim-tamamla.tsx
++++ b/src/components/profil/isim-tamamla.tsx
+@@ -1,8 +1,6 @@
+ import { useState } from 'react';
+ import {
+   ActivityIndicator,
+-  KeyboardAvoidingView,
+-  Platform,
+   Pressable,
+   ScrollView,
+   StyleSheet,
+@@ -11,6 +9,7 @@ import {
+ } from 'react-native';
+ import { SafeAreaView } from 'react-native-safe-area-context';
+ 
++import { KlavyeKap } from '@/components/ui/klavye-kap';
+ import { AppText } from '@/components/ui/app-text';
+ import { Palette, Radius, Spacing } from '@/constants/theme';
+ import { profilKaydet } from '@/lib/auth';
+@@ -114,7 +113,7 @@ export function IsimTamamla({
+ 
+   return (
+     <SafeAreaView style={styles.kok}>
+-      <KeyboardAvoidingView style={styles.kok} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
++      <KlavyeKap style={styles.kok}>
+         <ScrollView contentContainerStyle={styles.icerik} keyboardShouldPersistTaps="handled">
+           <AppText variant="baslik" color="lacivert">
+             Ad soyadınızı tamamlayın
+@@ -190,7 +189,7 @@ export function IsimTamamla({
+             </Pressable>
+           </View>
+         </ScrollView>
+-      </KeyboardAvoidingView>
++      </KlavyeKap>
+     </SafeAreaView>
+   );
+ }
+diff --git a/src/components/profil/sinav-sonuc-sor.tsx b/src/components/profil/sinav-sonuc-sor.tsx
+index 64f9d66..21e0076 100644
+--- a/src/components/profil/sinav-sonuc-sor.tsx
++++ b/src/components/profil/sinav-sonuc-sor.tsx
+@@ -1,8 +1,6 @@
+ import { useState } from 'react';
+ import {
+   ActivityIndicator,
+-  KeyboardAvoidingView,
+-  Platform,
+   Pressable,
+   ScrollView,
+   StyleSheet,
+@@ -11,6 +9,7 @@ import {
+ } from 'react-native';
+ import { SafeAreaView } from 'react-native-safe-area-context';
+ 
++import { KlavyeKap } from '@/components/ui/klavye-kap';
+ import { AppText } from '@/components/ui/app-text';
+ import { Palette, Radius, Spacing } from '@/constants/theme';
+ import { SinavSonucuYeni } from '@/components/yeni-ui/pencereler';
+@@ -116,7 +115,7 @@ export function SinavSonucSor({
+ 
+   return (
+     <SafeAreaView style={styles.kok}>
+-      <KeyboardAvoidingView style={styles.kok} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
++      <KlavyeKap style={styles.kok}>
+         <ScrollView contentContainerStyle={styles.icerik} keyboardShouldPersistTaps="handled">
+           <AppText variant="etiket" color="altinKoyu" style={styles.ust}>
+             JSPS · 10 EKİM 2026
+@@ -236,7 +235,7 @@ export function SinavSonucSor({
+             </Pressable>
+           ) : null}
+         </ScrollView>
+-      </KeyboardAvoidingView>
++      </KlavyeKap>
+     </SafeAreaView>
+   );
+ }
+diff --git a/src/components/sinav/hata-bildir.tsx b/src/components/sinav/hata-bildir.tsx
+index ca30c1e..af735a4 100644
+--- a/src/components/sinav/hata-bildir.tsx
++++ b/src/components/sinav/hata-bildir.tsx
+@@ -110,7 +110,7 @@ export function HataBildirDugmesi({
+                 <View style={st.baslikSatir}>
+                   <MaterialCommunityIcons name="flag-outline" size={20} color={Palette.kirmizi} />
+                   <AppText variant="govde" bold color="lacivert">
+-                    Bu soruda ne var?
++                    Bu soruda ne sorun var?
+                   </AppText>
+                 </View>
+                 <AppText variant="etiket" color="solukMetin" numberOfLines={3}>
+diff --git a/src/components/tanitim/uygulama-turu.tsx b/src/components/tanitim/uygulama-turu.tsx
+index 28b3a28..c371f7f 100644
+--- a/src/components/tanitim/uygulama-turu.tsx
++++ b/src/components/tanitim/uygulama-turu.tsx
+@@ -38,7 +38,7 @@ const TUR_YENI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
+     ikon: 'card-text-outline',
+     ekran: 'KARTLAR',
+     baslik: 'Kartlar — her madde bir sahne',
+-    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
++    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
+   },
+   {
+     ikon: 'clipboard-check-outline',
+@@ -65,7 +65,7 @@ const TUR_ESKI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
+     ikon: 'card-text-outline',
+     ekran: 'KARTLAR',
+     baslik: 'Kartlar — her madde bir sahne',
+-    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
++    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
+   },
+   {
+     ikon: 'clipboard-check-outline',
+@@ -98,7 +98,7 @@ const YENI_TUR: TurAdim[] = [
+   },
+   {
+     baslik: 'Kartlar: her madde bir sahne',
+-    metin: 'Konu & Test sekmesinden kanunu seç, kartı aç. Görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
++    metin: 'Konu & Test sekmesinden kanunu seç, kartı aç. Görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
+     gorsel: require('../../../assets/ui/tur/kanunlar.webp'),
+     gorselAd: 'Konu & Test ekranı',
+   },
+diff --git a/src/lib/auth.ts b/src/lib/auth.ts
+index 25b0ff7..5794197 100644
+--- a/src/lib/auth.ts
++++ b/src/lib/auth.ts
+@@ -152,7 +152,7 @@ export class GoogleGirisHatasi extends Error {
+ function googleHataAciklama(kod: string | number | undefined, ham: string): string {
+   const k = String(kod ?? '');
+   if (k === '10' || k === 'DEVELOPER_ERROR')
+-    return 'Google yapılandırma hatası (kod 10 — imza/istemci uyuşmazlığı). Uygulamanın bu sürümü Google tarafında henüz tanınmıyor olabilir; birkaç saat sonra tekrar dene, sürerse bildir.';
++    return 'Google ile giriş şu an yapılamadı. Birkaç saat sonra tekrar dene; düzelmezse bize yaz (hata 10).';
+   if (k === '7' || k === 'NETWORK_ERROR') return 'Ağ hatası — internet bağlantını kontrol edip tekrar dene.';
+   if (k === '5' || k === 'INVALID_ACCOUNT') return 'Google hesabı geçersiz görünüyor. Başka bir hesapla dene.';
+   if (k === '12502' || k === 'IN_PROGRESS') return 'Zaten bir giriş denemesi sürüyor — bir saniye bekleyip tekrar dene.';
+@@ -191,7 +191,7 @@ async function nativeGoogleGiris(): Promise<void> {
+     (resp as { idToken?: string })?.idToken;
+   if (!idToken) {
+     if ((resp as { type?: string })?.type === 'cancelled') return; // kullanıcı vazgeçti → sessiz
+-    throw new GoogleGirisHatasi('Google kimlik bilgisi (idToken) alınamadı — tekrar dene.');
++    throw new GoogleGirisHatasi('Google ile giriş tamamlanamadı, tekrar dene.');
+   }
+   const { error } = await supabase!.auth.signInWithIdToken({ provider: 'google', token: idToken });
+   if (error) throw new GoogleGirisHatasi(`Sunucu Google girişini kabul etmedi: ${error.message}`);
+diff --git a/src/lib/sicil.ts b/src/lib/sicil.ts
+index 272973c..0053f10 100644
+--- a/src/lib/sicil.ts
++++ b/src/lib/sicil.ts
+@@ -38,26 +38,26 @@ const CEZA_BILGI: Record<CezaDerece, { baslik: string; govde: string }> = {
+   yazili_ikaz: {
+     baslik: 'Yazılı İkaz',
+     govde:
+-      'Geri besleme eğitim emrine süresi içinde icabet etmediniz. İşbu yazı tarafınıza İKAZ ' +
+-      'mahiyetindedir; zayıf mevzilerinizin ivedi takviyesi tembih olunur.',
++      'Zorlandığınız kartları süresi içinde çalışmadınız. İşbu yazı tarafınıza İKAZ ' +
++      'mahiyetindedir; bu kartları en kısa sürede çalışmanız tembih olunur.',
+   },
+   uyari: {
+     baslik: 'Uyarı Cezası',
+     govde:
+-      'Geri besleme eğitimindeki devamsızlığınız tekerrür etmiştir. Tarafınıza UYARI cezası ' +
+-      'tertip edilmiştir. Zayıf mevzilerinizi derhal toparlamanız beklenmektedir.',
++      'Zorlandığınız kartları çalışmamanız tekerrür etmiştir. Tarafınıza UYARI cezası ' +
++      'tertip edilmiştir. Bu kartları derhal çalışmanız beklenmektedir.',
+   },
+   kinama: {
+     baslik: 'Kınama Cezası',
+     govde:
+-      'Müteaddit ikaz ve uyarıya rağmen geri besleme eğitimine icabet etmediniz. Tarafınıza ' +
++      'Müteaddit ikaz ve uyarıya rağmen zorlandığınız kartları çalışmadınız. Tarafınıza ' +
+       'KINAMA cezası tertip edilmiştir. Eğitim disiplinine riayet etmeniz son kez hatırlatılır.',
+   },
+   ayliktan_kesme: {
+     baslik: 'Aylıktan Kesme Cezası',
+     govde:
+       'Israrlı devamsızlığınız nedeniyle tarafınıza (temsili) AYLIKTAN KESME cezası tertip ' +
+-      'edilmiştir. Zayıf mevzileriniz kapatılmadan siciliniz temizlenmeyecektir.',
++      'edilmiştir. Zorlandığınız kartlar bitmeden siciliniz temizlenmeyecektir.',
+   },
+ };
+ 
+@@ -98,7 +98,7 @@ function cezaKaydi(derece: CezaDerece, tarih: string): YeniSicilKaydi {
+     derece,
+     baslik: b.baslik,
+     metin: `${ANTET} — ${trUpper(b.baslik)}\n\n${b.govde}\n\n${IMZA}`,
+-    sebep: 'Geri besleme eğitimine süresinde icabet etmediniz',
++    sebep: 'Zorlandığınız kartları süresinde çalışmadınız',
+     anahtar: null,
+     tarih,
+   };

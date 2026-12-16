@@ -996,21 +996,21 @@ const NASIL={
          'Boşluğa gelecek kelimeyi dört şıktan seç.',
          'Cevaptan sonra maddenin tam metni ve "aklına çivile" satırı açılır.'],
    puan:'Bölüm 6 soru. 4 doğru geçmeye yeter, 6 doğru 3 yıldız.'},
- terazi:{ik:IKON.terazi,amac:'Cezanın alt-üst sınırını tahmin et; bazı sorularda cezanın artıp azaldığını bil.',
+ terazi:{ik:IKON.terazi,amac:'Cezanın alt-üst sınırını tahmin et; bazı sorularda da cezanın nasıl değiştiğini seç.',
    adim:['Suç tarifini oku, iki kaydırıcıyla alt ve üst sınırı ayarla, “Teraziyi bırak” de.',
          'Gerçek aralık senin tahmininin üstüne çizilir — ne kadar yakınsan o kadar puan.',
          'Bazı sorular kaydırıcı yerine şık sorar: “şu durumda ceza ne olur?” (yarı oranında artar, bir kat artar…).'],
-   puan:'Her soru 100 puan üzerinden. 60 ve üstü “bildin” sayılır; bölüm 5 soru, 3 bilme geçer.'},
+   puan:'Her soru 100 puan üzerinden. 60 ve üstü alırsan soruyu bilmiş sayılırsın. Bölümde 5 soru var, 3’ünü bilirsen geçersin.'},
  esles:{ik:IKON.esles,amac:'Hangi işlemi hangi makam yapar — eşleştir.',
    adim:['Soldan bir işleme dokun (üstünde hangi mevzuattan geldiği yazar).',
          'Sağdan o işlemi yapan makamı seç.',
          'Doğru eşleşme yeşile döner ve maddenin kaynağı açılır.'],
-   puan:'Bölüm 5 eşleştirme. Her yanlış deneme bir doğru götürür — hatasız bitiren 3 yıldız.'},
- sure:{ik:IKON.sure,amac:'Süreleri kısadan uzuna diz. Süreler kartta YAZMIYOR.',
+   puan:'Bölümde 5 eşleştirme var. Her yanlış denemede doğru sayın bir azalır. Hatasız bitirirsen 3 yıldız alırsın.'},
+ sure:{ik:IKON.sure,amac:'Süreleri kısadan uzuna diz. Süreler kartta yazmaz.',
    adim:['Her kartta süresi “……” ile gizlenmiş gerçek bir kural var.',
          'En kısa süreli olduğunu düşündüğüne dokun, sonra sıradakine.',
          'Doğru koyduğunda kartın gerçek süresi açılır.'],
-   puan:'Bölüm 6 kart. Her yanlış deneme bir doğru götürür.'},
+   puan:'Bölümde 6 kart var. Her yanlış denemede doğru sayın bir azalır.'},
  sira:{ik:IKON.sira,amac:'Bir usulün adımlarını doğru sıraya koy.',
    adim:['Üstte hangi usulü dizdiğin yazar.',
          'İlk yapılması gerekenden başlayarak sırayla dokun.',
@@ -1018,25 +1018,25 @@ const NASIL={
    puan:'Tamamını doğru dizince maddenin kaynağı ve özet satırı açılır.'},
  asmaca:{ik:IKON.asmaca,amac:'Soruyu oku, cevabı harf harf bul.',
    adim:['Üstte soru ve hangi mevzuattan geldiği yazar.',
-         'Klavyeden harf seç. Kelimede varsa yerine oturur, yoksa bir can gider.',
+         'Klavyeden harf seç. Kelimede varsa yerine oturur, yoksa bir hakkın gider.',
          'Altı yanlış hakkın var; bitmeden kelimeyi tamamla.'],
-   puan:'Bir bölüm 5 kelime. 3 kelimeyi bulmak geçmeye yeter — 5’i de bulursan 3 yıldız.'},
+   puan:'Bir bölüm 5 kelime. 3 kelimeyi bulmak geçmeye yeter, 5’i de bulursan 3 yıldız.'},
  ayrim:{ik:IKON.ayrim,amac:'Verilen kural hangi kanunda geçiyor: TCK, CMK yoksa Kabahatler mi?',
-   adim:['Kuralı oku — künye BİLEREK yazmaz, cevabın kendisi o.',
+   adim:['Kuralı oku. Hangi kanundan alındığı yazmaz, onu sen bulacaksın.',
          'Üç kanundan doğru olanı seç. Şıklar her soruda aynıdır.',
          'Ceza Kanunu suçu ve cezayı, Ceza Muhakemesi soruşturma-kovuşturma usulünü, Kabahatler idarî yaptırımı düzenler.'],
-   puan:'Bölüm 6 kural. 4 doğru geçmeye yeter — 6 doğru 3 yıldız.'},
+   puan:'Bölüm 6 kural. 4 doğru geçmeye yeter, 6 doğru 3 yıldız.'},
  hangi:{ik:IKON.hangi,amac:'Verilen kural hangi mevzuatta geçiyor?',
-   adim:['Kuralı oku — burada künye BİLEREK yazmaz, cevabın kendisi o.',
+   adim:['Kuralı oku. Hangi mevzuattan alındığı yazmaz, onu sen bulacaksın.',
          'Dört mevzuattan doğru olanı seç.',
-         'Çeldiriciler aynı aileden gelir (ceza mevzuatı ceza mevzuatıyla yarışır).'],
+         'Yanlış şıklar da benzer mevzuattan seçilir, dikkatli oku.'],
    puan:'Bölüm 6 kural. 4 doğru geçmeye yeter, 6 doğru 3 yıldız.'},
  dy:{ik:IKON.dy,amac:'60 saniyede olabildiğince çok ifadeyi doğru/yanlış diye ayır.',
    adim:['Kartta bir ifade ve üstünde kaynağı yazar.',
          'İfade kanuna uygunsa ✓ DOĞRU, değiştirilmişse ✕ YANLIŞ.',
          'Sayaç durmaz; hızlı karar ver.'],
-   puan:'Süre bitince doğru ve yanlış sayın görünür. Bölüm yok, her seferinde yeni tur.'},
- milyoner:{ik:IKON.milyoner,amac:'12 soruyla er’den generale çık.',
+   puan:'Süre bitince kaç doğru, kaç yanlış yaptığını görürsün. Bölüm yoktur, her oyunda ifadeler değişir.'},
+ milyoner:{ik:IKON.milyoner,amac:'12 soruyla erden binbaşıya yüksel.',
    adim:['Her doğru cevap seni bir rütbe yukarı taşır.',
          'Üç jokerin var: yarı yarıya, seyirci ve “bota sor”.',
          'Yanlış cevapta oyun biter — jokerini doğru yerde harca.'],
@@ -1051,27 +1051,28 @@ const NASIL={
          'Klavyeden harfleri gir, imleç kendiliğinden ilerler.',
          '“Kontrol et” ile doğru harfler yeşil, yanlışlar kırmızı olur.'],
    puan:'Her bölüm ayrı bir bulmaca. Hatasız çözersen 3 yıldız.'},
- kelime:{ik:IKON.kelime,amac:'Günde tek kelime — mevzuat terimini 6 hakta bul.',
+ kelime:{ik:IKON.kelime,amac:'Her gün yeni bir mevzuat terimi. 6 hakta bul.',
    adim:['Üstte ipucu ve kaç harfli olduğu yazar.',
          'Tahminini yaz. Yeşil: harf doğru yerde. Sarı: harf var, yeri yanlış. Gri: harf yok.',
          'Herkese aynı kelime gelir; arkadaşınla kaç hakta bulduğunuzu yarıştırırsınız.'],
-   puan:'6 hak. Kalan hak sayısı puanın.'},
+   puan:'6 hakkın var. Kalan hak sayısı puanın olur.'},
  kusatma:{ik:IKON.kusatma,amac:'Kaleni kur, arkadaşının kalesine saldır.',
    adim:['Önce İYİ BİLDİĞİN 3 konuyu seç — kalenin savunması bunlar olur.',
          'Arkadaşın bu konulardan sorularla sana saldırır.',
          'Sonra sıra sende: onun seçtiği konulardan soru gelir.'],
-   puan:'Kalenin 3 canı var. Yanlış cevap bir burcu yıkar.'},
- bayrak:{ik:IKON.bayrak,amac:'3’e 3 takım yarışı — bayrağı önce siz taşıyın.',
-   adim:['Sırayla soru gelir; sıra sendeyken sen cevaplarsın.',
-         'Doğru cevap takımını bir adım öne taşır.',
-         'Takım arkadaşların da kendi sıralarında cevaplar.'],
-   puan:'4 adımı önce tamamlayan takım kazanır.'},
+   puan:'Kalenin 3 canı var. Doğru cevap bir burcu yıkar, yanlış cevap bir can götürür.'},
+ bayrak:{ik:IKON.bayrak,amac:'Soruları bilerek bayrağı bitişe taşı.',
+   adim:['Sırayla 8 soru gelir.',
+         'Her doğru cevap bayrağı bir adım ilerletir.',
+         'Yanlış cevapta bayrak yerinde kalır.'],
+   puan:'8 sorudan en az 5’ini bilirsen kazanırsın. Arkadaşınla yarışıyorsan daha çok bilen kazanır.'},
 };
 const TANITIM_ANAHTAR='mevzu_tanitim_gorulen';
 function tanitimGorulen(){ try{ return JSON.parse(localStorage.getItem(TANITIM_ANAHTAR)||'{}'); }catch{ return {}; } }
 function tanitimAc(id, ilk, bitince){
   const n=NASIL[id]; if(!n){ if(bitince) bitince(); return false; }
   const o=OYUNLAR.find(x=>x.id===id)||{ad:''};
+  document.querySelectorAll('#tanitimOrtu').forEach(x=>x.remove());   // açık kalan eskisi üst üste binmesin
   const k=document.createElement('div'); k.id='tanitimOrtu';
   k.innerHTML=`<div class="tanitim" role="dialog" aria-modal="true" aria-label="Nasıl oynanır">
       <div class="tIk">${n.ik}</div>
@@ -1320,7 +1321,7 @@ const OYUNLAR=[
     (Er Meydanı üreteç tarafından en başa eklenir — dis:'ermeydani' köprüsüyle.) */
  {g:'Öne Çıkanlar',id:'cengel',ad:'Çengel Bulmaca',ik:IKON.cengel,rz:['ders','Puan'],ac:'Soruyu oku, cevabı harf harf kutulara yaz.'},
  {g:'Öne Çıkanlar',id:'dy',ad:'Doğru mu Yanlış mı',ik:IKON.dy,rz:['rek','Reklamlık'],ac:'İfade doğru mu yanlış mı? 60 saniyen var.'},
- {g:'Öne Çıkanlar',id:'milyoner',ad:'Rütbe Merdiveni',ik:IKON.milyoner,rz:['rek','Reklamlık'],ac:'12 soruda er’den generale. Üç joker hakkın var.'},
+ {g:'Öne Çıkanlar',id:'milyoner',ad:'Rütbe Merdiveni',ik:IKON.milyoner,rz:['rek','Reklamlık'],ac:'12 soruda erden binbaşıya yüksel. Üç joker hakkın var.'},
  {g:'Öğreten',id:'asmaca',ad:'Adam Asmaca',ik:IKON.asmaca,rz:['ders','Puan'],ac:'Soruyu oku, cevabı harf harf bul.'},
  {g:'Öğreten',id:'ayrim',ad:'TCK-CMK-Kabahat Üçlüsü',ik:IKON.ayrim,rz:['ders','Puan'],ac:'Kural hangisinde: Ceza Kanunu, Ceza Muhakemesi, Kabahatler?'},
  {g:'Öğreten',id:'bosluk',ad:'Boşluk Doldurma',ik:IKON.bosluk,rz:['ders','Puan'],ac:'Madde metninden silinen kelimeyi bul.'},
@@ -1529,7 +1530,7 @@ function meydanKabul(kodMetni){
     return true;
   }
   HRT=HARITALAR[m.oyun]; BOLUM=bolumler();
-  if(m.bolum<0||m.bolum>=BOLUM.length){ alert('Bu bölüm sende yok.'); meydan=null; return false; }
+  if(m.bolum<0||m.bolum>=BOLUM.length){ alert('Bu bölüm artık oyunda yok.'); meydan=null; return false; }
   acikOyun=m.oyun; $('#nasil').style.display='block';
   temaUygula(m.oyun); yeniTur();
   bolumBasla(m.bolum);
@@ -1603,7 +1604,7 @@ function acKelime(){
     const kutu=document.getElementById('wSon');
     if(kutu) kutu.insertAdjacentHTML('afterbegin',
       '<div class="aciklamaS" style="text-align:center;margin-bottom:6px">'
-      +'🔒 Bugünkü hakkını kullandın — <b>yarın yeni kelime</b>.</div>');
+      +'🔒 Bugünkü hakkını kullandın — <b>yarın yeni bir terim gelecek</b>.</div>');
   }
 }
 function wDur(r,c){if(wBlok(c))return 'blok';
@@ -1658,7 +1659,7 @@ function wSon(ok){
   <div class="lig">${lig.map((x,i)=>`<div class="sr${x.ben?' ben':''}"><span class="no">${i+1}</span>
     <span class="ad">${x.ad}</span><span class="sk">${x.s>6?'X':x.s}/6</span></div>`).join('')}</div>
   <div class="kaynak"><div class="rf">${KELIME.ref}</div></div>
-  <div class="civ"><div class="e">${IKON.civi} AKLINA ÇİVİLE</div><div class="c">${KELIME.civile}</div></div><button class="btn hafif" style="margin-top:10px" onclick="sonucPaylas({id:'kelime',ad:'Günün Maddesi',buyuk:'${ok?wS+'/6':'—'}',alt:'${ok?'Günün maddesini bildim!':'Bugün bulamadım, yarın yeni kelime'}',yildiz:null})">📤 Sonucu Paylaş</button>`;
+  <div class="civ"><div class="e">${IKON.civi} AKLINA ÇİVİLE</div><div class="c">${KELIME.civile}</div></div><button class="btn hafif" style="margin-top:10px" onclick="sonucPaylas({id:'kelime',ad:'Günün Maddesi',buyuk:'${ok?wS+'/6':'—'}',alt:'${ok?'Günün maddesini bildim!':'Bugün bulamadım, yarın yeni bir terim gelecek'}',yildiz:null})">📤 Sonucu Paylaş</button>`;
 }
 
 /* ============ 2) BOŞLUK ============ */
@@ -1670,7 +1671,7 @@ let bi,bD,bL;
 const HARITALAR = {
   bosluk:{ad:'Boşluk Doldurma', anahtar:'mevzu_bosluk_ilerleme', n:6, gecme:4, tohum:1907,
     havuz:()=>BOSLUK, bolge:x=>x.blok==='brans'?'BRANŞ':'MÜŞTEREK', sira:['MÜŞTEREK','BRANŞ'],
-    bilgi:'Bir bölüm 6 soru. 4 doğru geçmeye yeter — 6 doğru 3 yıldız.',
+    bilgi:'Bir bölüm 6 soru. 4 doğru geçmeye yeter, 6 doğru 3 yıldız.',
     basla:s=>{bL=s;bi=0;bD=0;bCiz();}},
   terazi:{ad:'Ceza Terazisi', anahtar:'mevzu_terazi_ilerleme', n:5, gecme:3, tohum:2803,
     havuz:()=>CEZA, bilgi:'Bir bölüm 5 suç. 100 üzerinden 60 ve üstü “bildin” sayılır.',
@@ -1686,7 +1687,7 @@ const HARITALAR = {
       return o;},
     basla:s=>{eTur=s;eS=null;eK=s.length;eH=0;eSag=kar(s.map((_,i)=>i));eCiz();}},
   hangi:{ad:'Hangi Kanun?', anahtar:'mevzu_hangi_ilerleme', n:6, gecme:4, tohum:5271,
-    havuz:()=>HK, bilgi:'Bir bölüm 6 kural. 4 doğru geçmeye yeter — 6 doğru 3 yıldız.',
+    havuz:()=>HK, bilgi:'Bir bölüm 6 kural. 4 doğru geçmeye yeter, 6 doğru 3 yıldız.',
     basla:s=>{hL=s;hi=0;hD=0;hCiz();}},
   // Bir bölüm = bir işlem sırası. Adımların hepsi doğru yerleşmeden bölüm bitmiyor,
   // o yüzden geçme eşiği adım sayısının kendisi.
@@ -1974,7 +1975,7 @@ function siralamaCiz(){
 }
 
 function bolumBasla(no){
-  if(!premiumMu() && no>=BEDAVA_BOLUM){ return kilitPerdesi((HRT&&HRT.ad)||'Oyun','İlk '+BEDAVA_BOLUM+' bölüm herkese açık; gerisi Tam Erişim ile açılır.'); }
+  if(!premiumMu() && no>=BEDAVA_BOLUM){ return kilitPerdesi((HRT&&HRT.ad)||'Oyun','İlk '+BEDAVA_BOLUM+' bölüm herkese açık; gerisi Premium ile açılır.'); }
   haritada=false;
   aktifBolum=no;
   bolumBaslangic=Date.now();          // bölüm süresi buradan sayılır
@@ -2029,7 +2030,7 @@ function bolumBitti(dogru, toplam, ekNot){
       <div class="al" style="margin-top:2px">${IKON.sure} Süren: <b style="color:var(--ac)">${sureYaz(sn)}</b>${
         (()=>{const e=kayitOku(aktifBolum);return e&&e.s&&e.s<sn?` · rekorun ${sureYaz(e.s)}`:'';})()}</div>
       ${ekNot?`<div class="al">${ekNot}</div>`:''}
-      <div class="al">${gecti?'Sonraki bölüm açıldı.':(HRT.kalmaNotu||`Bu bölümü geçmek için ${toplam} sorudan en az ${HRT.gecme} doğru gerekli — yani en fazla ${toplam-HRT.gecme} yanlış yapabilirsin. Tekrar dene!`)}</div></div>
+      <div class="al">${gecti?'Sonraki bölüm açıldı.':(HRT.kalmaNotu||`Bu bölümü geçmek için en az ${HRT.gecme} doğru yapmalısın. Tekrar dene!`)}</div></div>
     ${meydan&&meydan.oyun===acikOyun&&meydan.bolum===aktifBolum?`
       <div class="duello ${bD>meydan.skor?'kazandin':bD<meydan.skor?'kaybettin':'berabere'}">
         <div class="dSat"><span>${meydan.ad}</span><b>${meydan.skor}/${meydan.toplam}</b></div>
@@ -2392,7 +2393,7 @@ function dSon(){
             <span class="rozetD">Doğrusu: ${x.dogruCevap?'DOĞRU':'YANLIŞ'}</span></div>
           <div class="dyRef">${x.ref}</div>
         </div>`).join('')}</div>`
-     :'<div class="aciklamaS" style="text-align:center">Hiç yanlışın yok — tam isabet.</div>'}
+     :`<div class="aciklamaS" style="text-align:center">${dGecmis.length?'Hiç yanlışın yok, tam isabet.':'Bu turda hiç cevap vermedin.'}</div>`}
     <button class="btn hafif" style="margin-top:8px" onclick="sonucPaylas({id:'dy',ad:'Doğru mu Yanlış mı',buyuk:'${dD} doğru',alt:'${dD} doğru · ${dY} yanlış (60 saniye)',yildiz:null})">📤 Sonucu Paylaş</button>
     <button class="btn altin" id="a1" style="margin-top:8px">↻ Yeniden</button>
     <button class="btn hafif" id="a2">Menüye dön</button>`;
@@ -2501,7 +2502,7 @@ function mSon(kazandi){
   bar('Rütbe Merdiveni','bitti',true);
   G().innerHTML=`<div class="sonuc"><div class="puanS">${mi}</div>
     <div class="bs">${kazandi?'Binbaşı!':'Rütben: '+(mi?RUTBE[mi-1]:'—')}</div><button class="btn hafif" style="margin-top:8px" onclick="sonucPaylas({id:'milyoner',ad:'Rütbe Merdiveni',buyuk:'${kazandi?'BİNBAŞI!':(mi?RUTBE[mi-1]:'ER')}',alt:'${mi}/12 basamak çıktım',yildiz:null})">📤 Sonucu Paylaş</button>
-    <div class="al">${kazandi?'On iki sorunun tamamını bildin.':'Elendiğin soruda takıldın. Bota sor jokeri gerçekte Telegram botumuza gider.'}</div></div>
+    <div class="al">${kazandi?'On iki sorunun tamamını bildin.':'Bu sefer buraya kadar. Yeniden dene, daha yukarı çık.'}</div></div>
     ${yeniRek?'<div class="al" style="color:var(--altinMetin);font-weight:800">🏆 Yeni rekor!</div>':''}
     <button class="btn altin" id="a1">↻ Yeniden</button>
     <button id="mSira" class="siraBtn">${IKON.kat_rekabet} Sıralama tablosu</button>
@@ -2768,7 +2769,7 @@ function cCiz(){
      <div id="klavye"></div>
      <div class="cAraclar">
        <button class="btn kucuk" id="cTemiz" title="Seçili kelimeyi boşalt">${IKON.sil} Temizle</button>
-       <button class="btn kucuk" id="cYar" title="Bir harf açar, puandan 1 düşer">${IKON.ampul} Yardım${
+       <button class="btn kucuk" id="cYar" title="Bir harf açar; yardım aldıkça yıldızın azalabilir">${IKON.ampul} Yardım${
          cYardim?` (${cYardim})`:''}</button>
        <button class="btn ana" id="cK">KONTROL ET</button>
      </div></div>`;
@@ -2823,7 +2824,7 @@ function cYardimAl(){
   cIm=j<n?j:hedef;
   cHizli();
   $('#cSA').innerHTML='<div class="aciklamaS" style="margin-top:8px">'
-    +'💡 <b>'+(hedef+1)+'. kutu</b> açıldı. Kullandığın her yardım puanından 1 düşüyor '
+    +'💡 <b>'+(hedef+1)+'. kutu</b> açıldı. Yardım aldıkça yıldızın azalabilir '
     +'(şu ana kadar '+cYardim+').</div>';
   // Açılan harf kelimeyi TAMAMLADIYSA yazma yolundaki gibi sonrakine geç.
   cTamamlaKontrol();
@@ -2970,7 +2971,7 @@ function cKon(){
     ? `<div class="aciklamaS" style="margin-top:8px;color:var(--kirmizi)">
          ${yanlis} harf yanlış — kırmızı kutuları düzelt.${bos?` Ayrıca ${bos} kutu boş.`:''}</div>`
     : `<div class="aciklamaS" style="margin-top:8px;color:var(--yesil)">
-         Yazdığın harflerin hepsi doğru ${bos} kutu kaldı, devam et.</div>`;
+         Yazdığın harflerin hepsi doğru.${bos?` ${bos} kutu kaldı, devam et.`:''}</div>`;
 }
 
 /* ============ 12) KUŞATMA ============ */
@@ -3156,7 +3157,7 @@ function kSon(){
   bar('Kuşatma','bitti',true);
   G().innerHTML=`<div class="sonuc"><div class="puanS">${kazandi?'🏆':'🛡️'}</div>
     <div class="bs">${kazandi?'Kale düştü':'Püskürtüldün'}</div>
-    <div class="al">${kazandi?`${toplam-skor} can kaybederek bütün burçları yıktın.`
+    <div class="al">${kazandi?(toplam>skor?`${toplam-skor} can kaybederek bütün burçları yıktın.`:'Hiç can kaybetmeden bütün burçları yıktın.')
       :'Canların bitti, burçlar ayakta kaldı.'}</div></div>
     ${rakipSat}
     <button class="btn hafif" id="a0">📤 Sonucu Paylaş</button>
@@ -3254,7 +3255,7 @@ function byCiz(){
       [...document.querySelectorAll('.sik')].forEach(x=>{x.style.pointerEvents='none';
         if(+x.dataset.j===s.d)x.classList.add('ok');else if(x===b)x.classList.add('hata');});
       $('#byS').innerHTML=`<div class="kaynak" style="margin-top:12px"><div class="rf">${s.ref}</div>
-        <div class="mt">${ok?'Bayrağı ilerlettin.':'Bayrak geri döndü — takım bir adım kaybetti.'}</div></div>`;
+        <div class="mt">${ok?'Bayrağı ilerlettin.':'Bayrak yerinde kaldı.'}</div></div>`;
       if(ok)byDogru++;
       setTimeout(()=>{if(benimTur!==tur)return;byTur++;
         if(byTur>=BY_SORU.length)return bySon();
