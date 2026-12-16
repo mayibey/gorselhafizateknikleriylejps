@@ -2,7 +2,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Modal, Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
+import { ActivityIndicator, BackHandler, Modal, Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
 
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
@@ -931,6 +931,14 @@ function InceleGorunum({
   const gece = useKisiselOzellik('gece-er-meydani');
   const yeniUI = useNewUI();
   const styles = useMemo(() => stilOlustur(gece), [gece]);
+  // Android geri tuşu da geri düğmesi gibi sonuç ekranına döner.
+  useEffect(() => {
+    const d = BackHandler.addEventListener('hardwareBackPress', () => {
+      onGeri();
+      return true;
+    });
+    return () => d.remove();
+  }, [onGeri]);
   const [hataSoru, setHataSoru] = useState<DuelloSoru | null>(null);
   const [hataMetin, setHataMetin] = useState('');
   const [durum, setDurum] = useState<'yaz' | 'gonderiliyor' | 'ok' | 'hata'>('yaz');

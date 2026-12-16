@@ -152,7 +152,7 @@ export class GoogleGirisHatasi extends Error {
 function googleHataAciklama(kod: string | number | undefined, ham: string): string {
   const k = String(kod ?? '');
   if (k === '10' || k === 'DEVELOPER_ERROR')
-    return 'Google yapılandırma hatası (kod 10 — imza/istemci uyuşmazlığı). Uygulamanın bu sürümü Google tarafında henüz tanınmıyor olabilir; birkaç saat sonra tekrar dene, sürerse bildir.';
+    return 'Google ile giriş şu an yapılamadı. Birkaç saat sonra tekrar dene; düzelmezse bize yaz (hata 10).';
   if (k === '7' || k === 'NETWORK_ERROR') return 'Ağ hatası — internet bağlantını kontrol edip tekrar dene.';
   if (k === '5' || k === 'INVALID_ACCOUNT') return 'Google hesabı geçersiz görünüyor. Başka bir hesapla dene.';
   if (k === '12502' || k === 'IN_PROGRESS') return 'Zaten bir giriş denemesi sürüyor — bir saniye bekleyip tekrar dene.';
@@ -191,7 +191,7 @@ async function nativeGoogleGiris(): Promise<void> {
     (resp as { idToken?: string })?.idToken;
   if (!idToken) {
     if ((resp as { type?: string })?.type === 'cancelled') return; // kullanıcı vazgeçti → sessiz
-    throw new GoogleGirisHatasi('Google kimlik bilgisi (idToken) alınamadı — tekrar dene.');
+    throw new GoogleGirisHatasi('Google ile giriş tamamlanamadı, tekrar dene.');
   }
   const { error } = await supabase!.auth.signInWithIdToken({ provider: 'google', token: idToken });
   if (error) throw new GoogleGirisHatasi(`Sunucu Google girişini kabul etmedi: ${error.message}`);

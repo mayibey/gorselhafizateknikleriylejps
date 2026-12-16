@@ -124,9 +124,9 @@ export default function DereceliKuyrukScreen() {
             Eşleşme sırasına alındın
           </AppText>
           <AppText variant="kucuk" color="solukMetin" style={styles.ortala}>
-            Şu an uygun bir rakip bulunmuyor; talebin sıraya alındı ve etkin kaldı. Seviyene yakın
-            bir oyuncu dereceli maç aradığında otomatik olarak eşleşeceksiniz. Maçın hazır olduğunda
-            sana bildirim gönderilir — uygulamayı kapatabilirsin, sıradaki yerin korunur.
+            Şu an uygun bir rakip yok, seni sıraya aldık. Seviyene yakın biri dereceli maç
+            aradığında otomatik eşleşirsin ve sana bildirim gelir. Uygulamayı kapatabilirsin,
+            sıradaki yerin korunur.
           </AppText>
           <Pressable style={({ pressed }) => [styles.anaBtn, pressed && styles.basili]} onPress={donErMeydani}>
             <AppText variant="govde" color="beyaz" bold>Er Meydanı'na Dön (sırada kal)</AppText>

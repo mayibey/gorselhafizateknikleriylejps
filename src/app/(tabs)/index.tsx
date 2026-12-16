@@ -190,7 +190,7 @@ function SinavGeriSayim({ kompakt, buyuk }: { kompakt?: boolean; buyuk?: boolean
           JSPS SINAVI
         </AppText>
         <AppText variant="altBaslik" bold color="beyaz">
-          Sınav günü geldi 🎖️ Başarılar!
+          Yeni sınav tarihi açıklanınca burada göreceksin.
         </AppText>
       </View>
     );
@@ -252,7 +252,7 @@ function SinavGeriSayim({ kompakt, buyuk }: { kompakt?: boolean; buyuk?: boolean
   return (
     <View style={styles.geriSayim}>
       <AppText variant="etiket" bold color="altinAcik2" style={styles.geriSayimUst}>
-        JSPS SINAVINA KALAN · 19 EYLÜL 14.00
+        JSPS SINAVINA KALAN · {SINAV_GUN_AY} {SINAV_SAAT}
       </AppText>
       <View style={styles.geriSayimSatir}>
         <GsBlok deger={String(gun)} etiket="GÜN" />
@@ -1046,7 +1046,7 @@ export default function KarargahScreen() {
           ]}
           onPress={() => router.push('/mevzuat')}
           accessibilityRole="button"
-          accessibilityLabel="Mevzuat'tan konu çalış">
+          accessibilityLabel="Konu & Test bölümünden konu çalış">
           <View style={styles.heroMetin}>
             {/* YENİ ÜYE ile GÜNÜ BİTİREN aynı değil: ikisinde de zayıf havuz boş, ama hiç kart
                 çalışmamış birine "Tüm görevleri yaptın" demek yanlış — nereden başlayacağını
@@ -1059,8 +1059,8 @@ export default function KarargahScreen() {
             </AppText>
             <AppText variant="kucuk" color={aramaMevzuatta ? 'solukMetin' : 'kenarlik'}>
               {hicCalisilan
-                ? "Mevzuat'tan bir kanun aç, kartları çalışmaya başla ›"
-                : yeniAd ? "Tekrar edilecek kart kalmadı — Mevzuat'tan yeni konu çalış ›" : "Tekrar edilecek mevzi kalmadı — Mevzuat'tan yeni konu çalış ›"}
+                ? "Konu & Test bölümünden bir kanun aç, kartları çalışmaya başla ›"
+                : yeniAd ? "Tekrar edilecek kart kalmadı — Konu & Test bölümünden yeni konu çalış ›" : "Tekrar edilecek mevzi kalmadı — Konu & Test bölümünden yeni konu çalış ›"}
             </AppText>
           </View>
           <MaterialCommunityIcons
@@ -1335,7 +1335,7 @@ export default function KarargahScreen() {
                   {yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'}
                 </AppText>
                 <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1}>
-                  Röntgen · Check-up
+                  Eksik konularını bul
                 </AppText>
               </View>
               <View style={styles.tekrarEtKose}>
@@ -1636,7 +1636,7 @@ function GirisKutulari({ masaAcik, bekleyen }: { masaAcik: boolean; bekleyen: nu
     { ad: 'Oyun Merkezi', alt: 'Oynayarak öğren', ikon: 'gamepad-variant', git: () => router.push('/er-meydani') },
     { ad: 'Altın Özet', alt: 'Özet kitaplar', ikon: 'book-open-page-variant', git: () => router.push('/altin-ozet') },
     ...(masaAcik
-      ? [{ ad: 'Eksik Taraması', alt: 'Röntgen · Check-up', ikon: 'radar' as const, git: () => router.push('/masa') }]
+      ? [{ ad: 'Eksik Taraması', alt: 'Eksik konularını bul', ikon: 'radar' as const, git: () => router.push('/masa') }]
       : []),
     {
       ad: 'Zorlandığın Kartlar',

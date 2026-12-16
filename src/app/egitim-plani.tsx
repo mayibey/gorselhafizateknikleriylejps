@@ -62,7 +62,7 @@ export default function EgitimPlaniScreen() {
         : sonuc === 'izin-yok'
           ? 'Bildirim izni verilmedi. Ayarlardan izni açman gerekiyor.'
           : sonuc === 'web'
-            ? 'Ayar kaydedildi. Bildirimler yalnız telefonda (development build) çalışır.'
+            ? 'Ayar kaydedildi. Bildirimler yalnız telefonda çalışır.'
             : 'Planlama yapılamadı, tekrar dene.',
     );
   }
@@ -188,10 +188,10 @@ export default function EgitimPlaniScreen() {
       {tani && tani.asama !== 'tamam' && tani.asama !== 'web' ? (
         <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.durum}>
           {tani.asama === 'izin-verilmedi'
-            ? 'Uzak bildirimler kapalı: telefon ayarlarından bu uygulamaya bildirim izni ver.'
+            ? 'Bildirimler kapalı. Telefonunun ayarlarından bu uygulamaya bildirim izni ver.'
             : tani.asama === 'gercek-cihaz-degil'
-              ? 'Uzak bildirimler yalnız gerçek telefonda çalışır.'
-              : `Uzak bildirimler bu cihazda kurulamadı (${tani.asama}${tani.hata ? ': ' + tani.hata : ''}).`}
+              ? 'Bildirimler yalnız gerçek telefonda çalışır.'
+              : 'Bildirimler bu telefonda açılamadı. Biraz sonra tekrar dene.'}
         </AppText>
       ) : null}
 

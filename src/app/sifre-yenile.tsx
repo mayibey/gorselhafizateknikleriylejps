@@ -116,7 +116,7 @@ export default function SifreYenileScreen() {
         ) : (
           <>
             <AppText variant="kucuk" color="solukMetin" style={styles.ortali}>
-              Yeni şifreni belirle (en az 6 karakter).
+              En az 8 karakter olsun; içinde en az bir harf ve bir rakam bulunsun.
             </AppText>
             <TextInput
               style={styles.girdi}

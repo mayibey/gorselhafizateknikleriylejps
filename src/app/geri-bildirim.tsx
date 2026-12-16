@@ -91,7 +91,7 @@ export default function GeriBildirimScreen() {
             Teşekkürler
           </AppText>
           <AppText variant="govde" color="solukMetin" style={styles.ortala}>
-            Değerlendirmeniz bize ulaştı 🎖️
+            Değerlendirmen bize ulaştı 🎖️
           </AppText>
         </View>
       </Screen>
@@ -136,7 +136,7 @@ export default function GeriBildirimScreen() {
         style={styles.metin}
         value={mesaj}
         onChangeText={setMesaj}
-        placeholder="Görüşünüzü yazın…"
+        placeholder="Görüşünü yaz…"
         placeholderTextColor={Palette.solukMetin}
         multiline
         textAlignVertical="top"

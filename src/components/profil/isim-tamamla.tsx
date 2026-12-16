@@ -1,8 +1,6 @@
 import { useState } from 'react';
 import {
   ActivityIndicator,
-  KeyboardAvoidingView,
-  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -11,6 +9,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { AppText } from '@/components/ui/app-text';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { profilKaydet } from '@/lib/auth';
@@ -114,7 +113,7 @@ export function IsimTamamla({
 
   return (
     <SafeAreaView style={styles.kok}>
-      <KeyboardAvoidingView style={styles.kok} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <KlavyeKap style={styles.kok}>
         <ScrollView contentContainerStyle={styles.icerik} keyboardShouldPersistTaps="handled">
           <AppText variant="baslik" color="lacivert">
             Ad soyadınızı tamamlayın
@@ -190,7 +189,7 @@ export function IsimTamamla({
             </Pressable>
           </View>
         </ScrollView>
-      </KeyboardAvoidingView>
+      </KlavyeKap>
     </SafeAreaView>
   );
 }

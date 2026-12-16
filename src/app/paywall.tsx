@@ -442,7 +442,7 @@ function PaywallIcerik() {
     if (!jeton) {
       setMesaj({
         tip: 'hata',
-        metin: 'Mevcut aboneliğin bulunamadı. Önce "Satın alımlarımı geri yükle"yi dene.',
+        metin: 'Mevcut aboneliğin bulunamadı. Önce satın alımlarını geri yüklemeyi dene.',
       });
       return;
     }
@@ -646,7 +646,7 @@ function PaywallIcerik() {
           <MaterialCommunityIcons name="store-off-outline" size={22} color={Palette.amber} />
           <AppText variant="kucuk" color="solukMetin" style={styles.esnek}>
             Mağaza bağlantısı kurulamadı. Satın alma yalnızca mağazadan ({ios ? 'App Store' : 'Google Play'})
-            yüklenmiş gerçek uygulamada çalışır (Expo Go'da değil).
+            yüklenmiş uygulamada çalışır.
           </AppText>
         </View>
       ) : null}

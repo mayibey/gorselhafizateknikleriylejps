@@ -58,8 +58,8 @@ export default function TelegramBaglanScreen() {
   return (
     <Screen title="Telegram'a Bağlan" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
       <AppText variant="govde" color={gece ? 'beyaz' : 'anaMetin'} style={styles.aciklama}>
-        Telegram topluluğumuzdaki botta hesabını doğrula: premium isen Soru-Cevap'ta sınırsız soru
-        sorabilir, rütbene özel gruba katılabilirsin.
+        Telegram topluluğumuzdaki botta hesabını doğrula. Premium üyeysen Soru-Cevap'ta sınırsız
+        soru sorarsın ve rütbene özel gruba katılırsın.
       </AppText>
 
       {!hazir ? null : !kullanici ? (

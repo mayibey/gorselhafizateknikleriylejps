@@ -38,26 +38,26 @@ const CEZA_BILGI: Record<CezaDerece, { baslik: string; govde: string }> = {
   yazili_ikaz: {
     baslik: 'Yazılı İkaz',
     govde:
-      'Geri besleme eğitim emrine süresi içinde icabet etmediniz. İşbu yazı tarafınıza İKAZ ' +
-      'mahiyetindedir; zayıf mevzilerinizin ivedi takviyesi tembih olunur.',
+      'Zorlandığınız kartları süresi içinde çalışmadınız. İşbu yazı tarafınıza İKAZ ' +
+      'mahiyetindedir; bu kartları en kısa sürede çalışmanız tembih olunur.',
   },
   uyari: {
     baslik: 'Uyarı Cezası',
     govde:
-      'Geri besleme eğitimindeki devamsızlığınız tekerrür etmiştir. Tarafınıza UYARI cezası ' +
-      'tertip edilmiştir. Zayıf mevzilerinizi derhal toparlamanız beklenmektedir.',
+      'Zorlandığınız kartları çalışmamanız tekerrür etmiştir. Tarafınıza UYARI cezası ' +
+      'tertip edilmiştir. Bu kartları derhal çalışmanız beklenmektedir.',
   },
   kinama: {
     baslik: 'Kınama Cezası',
     govde:
-      'Müteaddit ikaz ve uyarıya rağmen geri besleme eğitimine icabet etmediniz. Tarafınıza ' +
+      'Müteaddit ikaz ve uyarıya rağmen zorlandığınız kartları çalışmadınız. Tarafınıza ' +
       'KINAMA cezası tertip edilmiştir. Eğitim disiplinine riayet etmeniz son kez hatırlatılır.',
   },
   ayliktan_kesme: {
     baslik: 'Aylıktan Kesme Cezası',
     govde:
       'Israrlı devamsızlığınız nedeniyle tarafınıza (temsili) AYLIKTAN KESME cezası tertip ' +
-      'edilmiştir. Zayıf mevzileriniz kapatılmadan siciliniz temizlenmeyecektir.',
+      'edilmiştir. Zorlandığınız kartlar bitmeden siciliniz temizlenmeyecektir.',
   },
 };
 
@@ -98,7 +98,7 @@ function cezaKaydi(derece: CezaDerece, tarih: string): YeniSicilKaydi {
     derece,
     baslik: b.baslik,
     metin: `${ANTET} — ${trUpper(b.baslik)}\n\n${b.govde}\n\n${IMZA}`,
-    sebep: 'Geri besleme eğitimine süresinde icabet etmediniz',
+    sebep: 'Zorlandığınız kartları süresinde çalışmadınız',
     anahtar: null,
     tarih,
   };

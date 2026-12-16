@@ -38,7 +38,7 @@ const TUR_YENI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
     ikon: 'card-text-outline',
     ekran: 'KARTLAR',
     baslik: 'Kartlar — her madde bir sahne',
-    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
+    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
   },
   {
     ikon: 'clipboard-check-outline',
@@ -65,7 +65,7 @@ const TUR_ESKI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
     ikon: 'card-text-outline',
     ekran: 'KARTLAR',
     baslik: 'Kartlar — her madde bir sahne',
-    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
+    metin: 'Kartı aç; görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
   },
   {
     ikon: 'clipboard-check-outline',
@@ -98,7 +98,7 @@ const YENI_TUR: TurAdim[] = [
   },
   {
     baslik: 'Kartlar: her madde bir sahne',
-    metin: 'Konu & Test sekmesinden kanunu seç, kartı aç. Görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar" de.',
+    metin: 'Konu & Test sekmesinden kanunu seç, kartı aç. Görseli incele, sesli anlatımı dinle, istersen madde metnini oku. Kaydırıp sıradakine geç, "Öğrendim" ya da "Tekrar göster" de.',
     gorsel: require('../../../assets/ui/tur/kanunlar.webp'),
     gorselAd: 'Konu & Test ekranı',
   },

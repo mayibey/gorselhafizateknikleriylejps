@@ -174,7 +174,7 @@ function ListeGorunum({
             color={gece ? Palette.kartMetinIkincil : Palette.solukMetin}
           />
           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
-            Henüz bir talebin yok. Bir sorun veya sorun için "Yeni Talep" ile bize yazabilirsin.
+            Henüz bir talebin yok. Bir sorun yaşarsan ya da önerin olursa "Yeni Talep" ile bize yazabilirsin.
           </AppText>
         </View>
       ) : (

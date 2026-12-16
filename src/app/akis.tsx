@@ -659,7 +659,7 @@ export default function AkisScreen() {
               zayifModu
                 ? yeniAd
                   ? 'Zorlandığın kart kalmadı — tekrar çalışması gerekmiyor.'
-                  : 'Tüm mevziler sağlam — geri besleme eğitimi gerekmiyor. 🎖️'
+                  : 'Zorlandığın kart kalmadı 🎖️'
                 : tekKanun
                   ? 'Bu bölümün kartları yakında eklenecek.'
                   : 'Bugün için vakti gelmiş kart yok.'

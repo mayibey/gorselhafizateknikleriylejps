@@ -71,7 +71,7 @@ export function KanunSecici({ musterek, brans, kanunlar, setKanunlar, gece }: Pr
         brans.map((k) => <Satir key={k.id} secili={set.has(k.id)} ad={k.ad} gece={gece} onPress={() => toggle(k.id)} />)
       ) : (
         <AppText variant="kucuk" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.bosBrans}>
-          Branşın seçili değil — Sicil’den branşını seçersen branş kanunların burada çıkar.
+          Branşın seçili değil. Profil bölümünden branşını seçersen branş kanunların burada çıkar.
         </AppText>
       )}
     </View>

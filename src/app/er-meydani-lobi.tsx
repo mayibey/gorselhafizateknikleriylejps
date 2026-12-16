@@ -428,7 +428,7 @@ export default function ErMeydaniLobiScreen() {
         <MaterialCommunityIcons name="podium-gold" size={22} color={gece ? Palette.kartMetinAcik : Palette.lacivert} />
         <View style={styles.btnMetin}>
           <AppText variant="govde" color={gece ? 'kartMetinAcik' : 'lacivert'} bold>Haftalık Sıralama</AppText>
-          <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>Zirveye kim oynuyor?</AppText>
+          <AppText variant="etiket" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>Haftanın en iyileri</AppText>
         </View>
       </Pressable>
 

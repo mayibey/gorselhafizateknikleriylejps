@@ -88,7 +88,7 @@ export default function ErMeydaniLigScreen() {
         <View style={styles.bos}>
           <MaterialCommunityIcons name="trophy-outline" size={44} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
-            Bu sezon henüz dereceli maç oynanmadı. İlk dereceli maçı sen oyna, zirveye kur!
+            Bu sezon henüz dereceli maç oynanmadı. İlk dereceli maçı sen oyna, zirveye çık!
           </AppText>
         </View>
       ) : (

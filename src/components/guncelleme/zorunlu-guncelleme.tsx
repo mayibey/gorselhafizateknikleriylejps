@@ -42,7 +42,7 @@ export function ZorunluGuncelleme() {
             Yeni Sürüm Gerekli
           </AppText>
           <AppText variant="govde" color="anaMetin" style={styles.ortali}>
-            Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için {MAGAZA_AD}'dan güncelle.
+            Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için uygulamayı güncelle.
           </AppText>
           <Pressable
             style={({ pressed }) => [styles.btn, pressed && styles.basili]}
@@ -57,8 +57,8 @@ export function ZorunluGuncelleme() {
             </AppText>
           </Pressable>
           <AppText variant="etiket" color="solukMetin" style={styles.ortali}>
-            Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa {MAGAZA_AD}'da
-            "Mevzu JSPS" araması yapabilirsin.
+            Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa {MAGAZA_AD}
+            uygulamasını açıp "Mevzu JSPS" diye arat.
           </AppText>
         </View>
       </SafeAreaView>

@@ -110,7 +110,7 @@ export function HataBildirDugmesi({
                 <View style={st.baslikSatir}>
                   <MaterialCommunityIcons name="flag-outline" size={20} color={Palette.kirmizi} />
                   <AppText variant="govde" bold color="lacivert">
-                    Bu soruda ne var?
+                    Bu soruda ne sorun var?
                   </AppText>
                 </View>
                 <AppText variant="etiket" color="solukMetin" numberOfLines={3}>

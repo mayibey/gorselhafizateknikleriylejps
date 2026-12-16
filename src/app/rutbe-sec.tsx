@@ -13,7 +13,7 @@ export default function RutbeSecScreen() {
   async function sec(slug: Rutbe) {
     // Rütbe zaten belirlenmişse değişime izin verme (immutable).
     if (rutbe) {
-      Alert.alert('Rütbe kilitli', 'Rütbe bir kez belirlenir ve sonradan değiştirilemez. Yardım gerekiyorsa destek ile iletişime geç.');
+      Alert.alert('Rütbe kilitli', 'Rütbe bir kez belirlenir ve sonradan değiştirilemez. Yardım gerekiyorsa Destek bölümünden bize yaz.');
       return;
     }
     await setRutbe(slug);

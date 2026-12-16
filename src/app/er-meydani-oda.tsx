@@ -66,6 +66,18 @@ export default function ErMeydaniOdaScreen() {
     };
   }, [odaId, router]);
 
+  // Telefonun geri tuşu ya da kaydırma sayfayı doğrudan kapatırsa da odadan ayrıl (16 Ara 2026):
+  // geri düğmesi bunu yapıyordu, öbür yollarda odada hayalet oyuncu kalıyordu.
+  useEffect(
+    () => () => {
+      if (odaId && !gittiRef.current) {
+        gittiRef.current = true;
+        void odaAyril(odaId);
+      }
+    },
+    [odaId],
+  );
+
   const kod = durum?.kod ?? params.kod ?? '';
   const oyuncular = durum?.oyuncular ?? [];
   const benKuran = durum?.ben_kuran ?? false;

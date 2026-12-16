@@ -849,7 +849,7 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number, 
                 .slice(0, 6)
                 .map((m) => `• ${m.madde} — ${m.yanlis} yanlış`)
                 .join('\n')
-            : 'Madde detayı yok (eski maçlar madde kaydetmiyordu).';
+            : 'Bu maçın madde bilgisi kayıtlı değil.';
         Alert.alert(OYUN_KANUN_AD.get(kanun) ?? `Kanun ${kanun}`, govde, [{ text: 'Tamam' }]);
       })
       .catch(() => {});
@@ -925,7 +925,7 @@ export function OyunZayiflari({ karttanCalis }: { karttanCalis: (lawId: number, 
                     </AppText>
                   ) : acikMaddeler.length === 0 ? (
                     <AppText variant="kucuk" color="kartMetinIkincil">
-                      Madde detayı yok (eski maçlar madde kaydetmiyordu).
+                      Bu maçın madde bilgisi kayıtlı değil.
                     </AppText>
                   ) : (
                     acikMaddeler.map((m) => (
@@ -1505,7 +1505,7 @@ export function SicilBolum({
               <MaterialCommunityIcons name="medal-outline" size={18} color={Palette[rk('altinParlak')]} />
               <AppText variant="etiket" color={rk('beyaz')} style={styles.sicilHedefMetin}>
                 {yeni ? '' : '🎖 '}İlk <AppText variant="etiket" bold color={rk('altinParlak')}>Takdir Belgen</AppText> için:
-                bir kanunun deneme sınavını tam puanla geç.
+                bir kanunun bütün testlerini tam puanla geç.
               </AppText>
               <MaterialCommunityIcons name="chevron-right" size={16} color={Palette[rk('kartMetinIkincil')]} />
             </Pressable>
@@ -1591,7 +1591,7 @@ export function ZayifBolum({
   if (zayif.ozet.toplamDeneme === 0) {
     return (
       <AppText variant="kucuk" color={gece ? 'kartMetinIkincil' : 'solukMetin'}>
-        Henüz yeterli veri yok — çalış veya quiz çöz, zayıf konuların burada toplanır.
+        Henüz yeterli veri yok — kart çalış ya da deneme çöz, zorlandığın kartlar burada toplanır.
       </AppText>
     );
   }
@@ -1611,8 +1611,8 @@ export function ZayifBolum({
           {zayif.inebilir > 0 ? (
             <AppText variant="kucuk" color={gece ? 'altinParlak' : 'amber'}>
               {yeniAd
-                ? `${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`
-                : `${zayif.inebilir} zayıf mevzin, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`}
+                ? `${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. O kanunları Konu & Test bölümünden indirince burada çalışabilirsin.`
+                : `${zayif.inebilir} zayıf mevzin, henüz indirilmemiş kanunlarda. O kanunları Konu & Test bölümünden indirince burada çalışabilirsin.`}
             </AppText>
           ) : null}
         </>
@@ -1738,7 +1738,7 @@ export function ZayifBolum({
                           : gunFarki(z.sonTarih) === 1
                             ? 'dün denendi'
                             : `${gunFarki(z.sonTarih)} gündür bekliyor`}
-                        {z.ardisikIyi === 1 ? ' · bir iyi deneme kaldı' : ''}
+                        {z.ardisikIyi === 1 ? ' · bir doğru daha yaparsan listeden çıkar' : ''}
                       </AppText>
                       <MaterialCommunityIcons name="chevron-right" size={16} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
                     </View>
@@ -1811,7 +1811,7 @@ export function ZayifBolum({
         onPress={onCalis}>
         <MaterialCommunityIcons name="target" size={18} color={Palette.beyaz} />
         <AppText variant="kucuk" color="beyaz" bold>
-          Zayıfları çalış (geri-bes)
+          Zorlandıklarını çalış
         </AppText>
       </Pressable>
     </>
