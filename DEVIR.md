@@ -7,6 +7,7 @@
 **OTA GİTTİ:** 1.0.47 8ecc7853, 1.0.46 c7bc4f0f. Telefonda henüz doğrulanmadı.
 **KONUŞULUYOR:** Atatürk İlkeleri ve İnkılap Tarihi bölümü (hafıza: ataturk-ilkeleri-konu); yer ve ücret kararı bekliyor, üretim başlamadı.
 **KONU & TEST ÜÇ BÖLÜM (16 Ara, başkan istedi):** giriş ekranında Genel Kültür / Müşterek / Branş, sonra her bölümün kendi ekranı (`yeni-ui/konu-bolumleri.tsx`, `(tabs)/mevzuat.tsx`). Emirde (Ek-1) üç başlık var, Anayasa Genel Kültür içinde (5 konu). Yalnız yeni tema. Web görüntüsü başkana gösterildi, OTA GİTTİ (1.0.47 6a3f370a, 1.0.46 93fbba6c); telefonda/emülatörde denenmedi (geri tuşu, kaldığın yer satırı). Genel Kültür satırları "Hazırlanıyor"; içerik ve ücretsiz/premium kararı bekliyor.
+**YENİ TEMAYI GÖREN 4 KİŞİ:** başkan, Kemalettin, Ahmet Samet Özer, Fıratcan Yıldırım. Oyun haritası yolu düzeldi (OTA ota-16ara-oyunyol); tarama aracı `scratchpad/_tumoyun.py`.
 **"YAY" BEKLEYENLER:**
 1. Eski giriş ekranı klavye düzeltmesi: kod pakette, `ozellik_herkes` listesine `giris-klavye` eklenince açılır.
 2. Ortak/eski ekran yazıları (21 dosya): `docs/ortak-metin-16ara.patch` (git apply). Koda UYGULANMADI. İçinde isim/sınav sonucu pencerelerinin Android klavye düzeltmesi de var.

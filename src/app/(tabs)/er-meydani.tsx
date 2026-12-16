@@ -76,7 +76,7 @@ export default function OyunMerkeziScreen() {
   const sayfadaAc = useCallback((id: string) => {
     // Sıralama adı baştan değil, ilk oyunda sorulur (rumuz ekranı kapanınca sayfa menüye döner).
     web.current?.injectJavaScript(
-      `(function(){try{if(rumuzGerekli()){window.mevzuKopru&&window.mevzuKopru({tip:'nerede',ad:'rumuz'});rumuzCiz();}else oyunAc(${JSON.stringify(id)});}catch(e){}})(); true;`,
+      sayfaBitince(`if(rumuzGerekli()){window.mevzuKopru&&window.mevzuKopru({tip:'nerede',ad:'rumuz'});rumuzCiz();}else oyunAc(${JSON.stringify(id)});`),
     );
   }, []);
   const oyunSec = useCallback(
@@ -355,6 +355,16 @@ export default function OyunMerkeziScreen() {
 }
 
 /** Her oyunda kaç bölüm olduğunu sayfanın kendi hesabıyla sayar (harita ekranındaki sayının aynısı). */
+/**
+ * Oyunu, sayfanın TAMAMI okununca açar (16 Ara). Sayfa "hazır" haberini yarıda veriyor; o anda
+ * açılan oyun son stiller gelmeden ölçülüyor ve bölüm haritasındaki yol dairelerden kopuyordu.
+ * Beklerken alttaki eski menü görünmesin diye gövde gizlenir.
+ */
+const sayfaBitince = (is: string) =>
+  `(function(){var b=document.documentElement;function ac(){try{${is}}catch(e){}b.style.opacity='';}
+if(document.readyState!=='loading')return ac();
+b.style.opacity='0';document.addEventListener('DOMContentLoaded',function(){setTimeout(ac,0);});})(); true;`;
+
 const BOLUM_SAY = `setTimeout(function(){try{var e=HRT,s={};for(var k in HARITALAR){try{HRT=HARITALAR[k];s[k]=bolumler().length;}catch(x){}}HRT=e;
 window.mevzuKopru&&window.mevzuKopru({tip:'bolumler',sayilar:s});}catch(x){}},300); true;`;
 

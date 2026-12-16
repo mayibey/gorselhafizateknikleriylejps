@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 16 Ara — OYUN HARİTASI YOLU (yalnız yeni tema) + iki yeni test kişisi
+> - Sebep: oyun, sayfa yarıdayken açılıyordu; yol, son stiller gelmeden çiziliyordu. Artık sayfa bitince açılır (`sayfaBitince`), yol yerleşim değişince yeniden çizilir, harita sıradaki bölüme kayar, bölüm baştan başlar. Ölçüm (tarayıcı, telefon sırası): sapma 110 px → 0, 14 oyun, 390 ve 330 en.
+> - Boşluk Doldurma şık taşması ve başlığı, iki satırlık kanun etiketi düzeldi.
+> - Yeni temayı görenler: başkan, Kemalettin, Ahmet Samet Özer (c342d164), Fıratcan Yıldırım (1d21202a); dördü de oyun taslağı 20261216-0907 görüyor. Betik `scratchpad/kisi-ekle-16ara.mjs`. Eski temadaki aynı yol hatasına dokunulmadı.
+>
 > ### 16 Ara — KONU & TEST ÜÇ BÖLÜM (yalnız yeni tema, OTA 6a3f370a ve 93fbba6c)
 > - Giriş: Genel Kültür, Müşterek, Branş (emrin üç başlığı). Genel Kültür ekranında 5 konu, içerik yok. Başkan görüntüye bakacak.
 >

@@ -138,6 +138,7 @@ ${T} .siraBtn{background:${R.kart} !important;background-image:none !important;b
   color:${R.koyuYesil} !important;box-shadow:none !important;border-radius:12px !important;font-weight:700 !important;min-height:44px}
 ${T} .siraBtn svg{color:${R.altinKoyu} !important;stroke:${R.altinKoyu} !important}
 ${T} .haritaUst .aciklamaS{color:${R.soluk} !important}
+${T} .haritaUst::before{content:"";position:absolute;left:-14px;right:-14px;top:-30px;height:30px;background:${R.krem}}
 ${T} #harita{background:none !important}
 ${T} .bolgeBas{background:none !important;border:none !important;color:${R.soluk} !important;
   letter-spacing:.12em !important;text-shadow:none !important;opacity:1 !important}
@@ -161,7 +162,7 @@ ${T} .dugum.para .no{color:${R.altinKoyu} !important}
 ${T} .dugum .yildiz{bottom:-14px !important}
 ${T} .dugum .yildiz .d{color:${R.altin} !important;text-shadow:none !important}
 ${T} .dugum .yildiz .b{color:#D9CDB0 !important}
-${T} .dugum .sure{color:${R.soluk} !important;background:none !important;text-shadow:none !important}
+${T} .dugum .sure{color:${R.soluk} !important;background:${R.krem} !important;text-shadow:none !important}
 ${T} .dugum .kilitRozet{background:${R.kart} !important;color:${R.soluk} !important;border:1px solid ${R.kenar} !important}
 ${T} .dugum.para .kilitRozet svg{display:none !important}
 ${T} .dugum.para .kilitRozet{display:none !important}
@@ -511,6 +512,15 @@ body.boDeri:not(#ya):not(#yb) #tel .sik{min-width:0 !important;overflow-wrap:any
 ${T} .ipAcik{flex-wrap:wrap !important;column-gap:10px !important}
 ${T} .ipAcik b{flex:none !important;white-space:nowrap !important}
 ${T} .ipAcik .ipKunye{flex:0 1 auto !important;max-width:100% !important;text-transform:none !important;letter-spacing:0 !important;white-space:normal !important}
+/* iki satıra bölünen kanun etiketinin kenarı kopmasın */
+${T} .hk .et, ${T} .ek .ekRef{display:inline-block !important;max-width:100%;box-sizing:border-box}
+/* Boşluk Doldurma: başlıkta oyunun adı da yazar; şıklar dar telefonda kesilmez */
+${B}.yt-adli.boDeri #tel #barBas{display:flex !important;flex-direction:column;font-size:12px !important;line-height:1.1 !important}
+${B}.yt-adli.boDeri #tel #barBas::before{content:var(--yt-ad);font-size:17px;line-height:1.15;white-space:normal}
+${B}.boDeri #tel #cipler{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important}
+${B}.boDeri #tel #cipler .cip{min-width:0 !important;padding:10px !important;gap:8px !important;overflow-wrap:anywhere}
+${B}.boDeri #tel #cipler .cip::before{width:32px !important;height:32px !important}
+${B}.boDeri #tel #cipler .cip::after{display:none !important}
 /* şık harfinin ya da noktasının yuvarlakta tam ortada durması */
 ${T} .sik .h{display:inline-flex !important;align-items:center !important;justify-content:center !important;line-height:1 !important}
 `;
@@ -541,9 +551,23 @@ export const OYUN_TEMA_JS =
   'b.setAttribute("data-yt-ad",ad);b.style.setProperty("--yt-ad",JSON.stringify(ad));' +
   'b.classList.toggle("yt-adli",!!ad);b.classList.toggle("yt-uzun",ad.length>15);' +
   '}catch(e){}}' +
+  // Bölüme girilince ekran en baştan başlar (haritanın kaydırması taşınıyordu).
+  // Bölüm haritası: yol dairelerin yerine göre yeniden çizilir (yerleşim sonradan değişebilir) ve harita
+  // bir kez, sıradaki bölüm üstteki kartın altında kalmayacak şekilde kaydırılır.
+  'function harita(){try{' +
+  'var h=document.getElementById("harita");if(!h){if(window.__ytHarita){window.__ytHarita=0;var k=document.getElementById("govde");if(k)k.scrollTop=0;}return;}' +
+  'if(h.__yt||typeof yolCiz!=="function")return;h.__yt=1;window.__ytHarita=1;' +
+  'function ciz(){try{if(h.isConnected)yolCiz();}catch(e){}}' +
+  'if(window.ResizeObserver)new ResizeObserver(ciz).observe(h);' +
+  '[60,300,900].forEach(function(t){setTimeout(ciz,t);});' +
+  'setTimeout(function(){try{var g=document.getElementById("govde"),d=h.querySelector(".dugum.simdi"),u=document.querySelector(".haritaUst");' +
+  'if(!g||!d)return;var a=g.getBoundingClientRect().top+(u?u.offsetHeight+20:0);' +
+  'var bos=g.getBoundingClientRect().bottom-a,r=d.getBoundingClientRect();' +
+  'g.scrollTop+=r.top+r.height/2-(a+bos*0.4);}catch(e){}},60);' +
+  '}catch(e){}}' +
   'function gozle(){try{' +
   'if(window.__ytGozcu||!document.body||!window.MutationObserver)return;' +
-  'window.__ytGozcu=new MutationObserver(function(){asIsaret();adYaz();});' +
+  'window.__ytGozcu=new MutationObserver(function(){asIsaret();adYaz();harita();});' +
   'window.__ytGozcu.observe(document.body,{subtree:true,attributes:true,attributeFilter:["class"],childList:true});' +
   '}catch(e){}}' +
   'yerles();' +
