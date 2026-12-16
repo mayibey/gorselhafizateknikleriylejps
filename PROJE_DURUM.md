@@ -4,7 +4,7 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### 16 Ara — KONU & TEST ÜÇ BÖLÜM (yalnız yeni tema, OTA gitmedi)
+> ### 16 Ara — KONU & TEST ÜÇ BÖLÜM (yalnız yeni tema, OTA 6a3f370a ve 93fbba6c)
 > - Giriş: Genel Kültür, Müşterek, Branş (emrin üç başlığı). Genel Kültür ekranında 5 konu, içerik yok. Başkan görüntüye bakacak.
 >
 > ### 16 Ara (gündüz) — EMÜLATÖR BULGULARI DÜZELTİLDİ (586f6ed, 3b2a6cc)

@@ -6,7 +6,7 @@
 13 bulgunun hepsi + yeni tema yazıları düzeltildi, test APK'sıyla emülatörde bakıldı. OTA yalnız bayraklılara görünür (betik scratchpad/ota-16ara-duzeltme.sh; gömülü oyun sayfası ve yeni sorular pakete KONMADI).
 **OTA GİTTİ:** 1.0.47 8ecc7853, 1.0.46 c7bc4f0f. Telefonda henüz doğrulanmadı.
 **KONUŞULUYOR:** Atatürk İlkeleri ve İnkılap Tarihi bölümü (hafıza: ataturk-ilkeleri-konu); yer ve ücret kararı bekliyor, üretim başlamadı.
-**KONU & TEST ÜÇ BÖLÜM (16 Ara, başkan istedi):** giriş ekranında Genel Kültür / Müşterek / Branş, sonra her bölümün kendi ekranı (`yeni-ui/konu-bolumleri.tsx`, `(tabs)/mevzuat.tsx`). Emirde (Ek-1) üç başlık var, Anayasa Genel Kültür içinde (5 konu). Yalnız yeni tema. Web görüntüsü başkana gösterildi, OTA GİTMEDİ; telefonda/emülatörde denenmedi (geri tuşu, kaldığın yer satırı). Genel Kültür satırları "Hazırlanıyor"; içerik ve ücretsiz/premium kararı bekliyor.
+**KONU & TEST ÜÇ BÖLÜM (16 Ara, başkan istedi):** giriş ekranında Genel Kültür / Müşterek / Branş, sonra her bölümün kendi ekranı (`yeni-ui/konu-bolumleri.tsx`, `(tabs)/mevzuat.tsx`). Emirde (Ek-1) üç başlık var, Anayasa Genel Kültür içinde (5 konu). Yalnız yeni tema. Web görüntüsü başkana gösterildi, OTA GİTTİ (1.0.47 6a3f370a, 1.0.46 93fbba6c); telefonda/emülatörde denenmedi (geri tuşu, kaldığın yer satırı). Genel Kültür satırları "Hazırlanıyor"; içerik ve ücretsiz/premium kararı bekliyor.
 **"YAY" BEKLEYENLER:**
 1. Eski giriş ekranı klavye düzeltmesi: kod pakette, `ozellik_herkes` listesine `giris-klavye` eklenince açılır.
 2. Ortak/eski ekran yazıları (21 dosya): `docs/ortak-metin-16ara.patch` (git apply). Koda UYGULANMADI. İçinde isim/sınav sonucu pencerelerinin Android klavye düzeltmesi de var.
