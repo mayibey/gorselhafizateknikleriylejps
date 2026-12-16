@@ -156,6 +156,12 @@
 - Kullanıcı 3 Ara sözüne rağmen yatay gelmediğini sordu. Başkan onaylı cevap destek talebine yazıldı (mesaj 4c429f06, talep "cevaplandi") + iPhone bildirimi (Expo ok).
 - SÖZ: yatay kullanım BİR SONRAKİ MAĞAZA GÜNCELLEMESİYLE gelecek ve yayınlanınca bu talepten haber verilecek (docs/ILERI_PLAN.md madde 8). Mağaza sürümüne çıkmadan önce bunu unutma.
 
+## ✅ 16 ARA GECE 2: MÜLAKATTA ZARF ÇEKME + 96 SORU (29a1195, bayrak `mulakat`, YALNIZ BAŞKAN)
+- Başkanın yönü: komisyon kişiyi ve düşünme biçimini tanıyan soru sorar; silah, çap, menzil gibi teknik soru YAZILMAZ. 7 konu: seni tanımak için, atasözü ve deyim, Atatürk ilkeleri ve inkılaplar, kitap ve kültür, güncel konular, düşündüren sorular, genel kültür (`src/assets/mulakat-sohbet.ts`).
+- Dört kapalı zarftan biri seçilir, 1 dakika sesli cevap, sonra örnek. Önce çalışılmamış sorular gelir. Prova da bu sorulardan çeker.
+- OTA: 1.0.47 b57f8589-9a90-4f83-978e-fbdb073b0b13, 1.0.46 feee34da-ea8c-4771-b1e5-67f19c9eeaed. Tarayıcıda 402 ve 320 genişlikte gezildi, telefonda denenmedi.
+- Bekleyen karar: herkese açılsın mı, ücretsiz mi premium mu. İhtisas (TEM, KOM, trafik...) soruları yapılmadı. Güncel konular her mülakat döneminde yenilenmeli.
+
 ## ✅ 16 ARA GECE: MÜLAKAT HAZIRLIK EKRANI (c578215, bayrak `mulakat`, YALNIZ BAŞKAN)
 - İlk açılışta hangi mülakat (uzman→astsubay, astsubay→subay, muvazzaf astsubay, muvazzaf subay) + branş sorulur. Form, kartlar ve örnekler buna göre gelir. Kişi başına 25 soru: 20 ortak, 2 geçişe özel, 3 branşa özel. Prova: muvazzafta 5 soru + 8 başlık, kart usulünde 1 soru + 5 başlık.
 - Giriş: yeni ana sayfada "Kaldığın yer" altında şerit, Konu & Test'te dördüncü kart. **Eski temada düğme YOK**; herkese açılırken eski temaya da düğme konmalı.
