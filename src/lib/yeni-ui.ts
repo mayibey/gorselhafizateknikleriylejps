@@ -10,7 +10,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState } from 'react';
 
-import { useKisiselOzellik } from '@/lib/ozellik';
+import { useKisiselOzellik, yayindaAcik } from '@/lib/ozellik';
 
 export const YENI_UI_BAYRAK = 'yeni-acik-tema';
 
@@ -22,7 +22,8 @@ export function useNewUI(): boolean {
 // GİRİŞTEN ÖNCEKİ EKRANLAR (16 Ara): hesap yokken bayrak okunamaz. Bayrağı açık hesap bu telefonda
 // bir kez göründüyse cihaza işaret konur; giriş, kayıt ve şifre ekranları o telefonda yeni çizilir.
 const CIHAZ_ISARETI = 'yeni-ui-cihaz';
-let cihazda: boolean | null = null;
+// 1.0.48 paketinde tema herkese açık: ilk kurulumda da giriş ekranı ilk karede yeni gelir.
+let cihazda: boolean | null = yayindaAcik(YENI_UI_BAYRAK) ? true : null;
 
 /** Yeni tema açık hesap görülünce cihazı işaretler (sekme düzeninden çağrılır). */
 export function cihaziIsaretle(): void {

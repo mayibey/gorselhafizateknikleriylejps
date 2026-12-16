@@ -47,7 +47,7 @@ Veri sorumlusu: Adem Yılmaz (bireysel geliştirici) — Mevzu markası · İlet
   iletir. iPhone'da reklam kimliği (IDFA) YALNIZ açılışta sorulan izni verirsen paylaşılır; izin
   vermezsen paylaşılmaz. Android'de Google reklam kimliği kullanılır; telefonunun Ayarlar → Google →
   Reklamlar bölümünden reklam kimliğini silebilir veya sıfırlayabilirsin.
-• Mikrofon: yalnız mülakat provasında, sen kayıt düğmesine basınca kullanılır. Konuşmanı telefonunun konuşma tanıma özelliği (iPhone'da Apple, Android'de çoğunlukla Google) yazıya çevirir; bunun için ses bu şirketlere iletilebilir. Ses kaydın ve yazısı telefonunda kalır, sunucumuza gönderilmez; ses kaydın sorudan çıkınca silinir.
+• Mikrofon (mülakat provası): yalnız sen kayıt düğmesine basınca kullanılır. Konuşmanı telefonunun konuşma tanıma özelliği (iPhone'da Apple, Android'de çoğunlukla Google) yazıya çevirebilir; bunun için ses bu şirketlere iletilebilir. Uygulamada ayrıca sorulan izni verirsen kaydın, sunucumuz üzerinden Google'ın yapay zekâ hizmetine (Gemini) gönderilir; hizmet cevabını yazıya döker ve değerlendirir. Ses kaydını sunucumuzda saklamayız; yalnız kaç cevap değerlendirildiğini kaydederiz. İzni vermezsen ya da sonradan kapatırsan değerlendirmeyi telefonun yapar. Telefonundaki kayıt sorudan çıkınca silinir.
 Konum, rehber ve kamera verisi TOPLAMIYORUZ. Uygulamada reklam GÖSTERMİYORUZ ve verini satmıyoruz.
 
 2) AMAÇ ve HUKUKİ SEBEP (KVKK m.5)
@@ -56,16 +56,16 @@ Konum, rehber ve kamera verisi TOPLAMIYORUZ. Uygulamada reklam GÖSTERMİYORUZ v
 • Geri bildirimini değerlendirmek ve içerik güvenliği (filigran): meşru menfaat.
 • Reklam ölçümü (Meta ve TikTok): meşru menfaat; iPhone'da reklam kimliğinin paylaşılması açık
   rızana (takip izni) bağlıdır.
-• Mikrofon: telefonunda verdiğin izin (açık rıza); izni telefonunun ayarlarından kapatabilirsin.
+• Mikrofon ve mülakat kaydının yapay zekâya gönderilmesi: açık rızan. Mikrofon iznini telefonunun ayarlarından, yapay zekâ iznini mülakat ekranından kapatabilirsin.
 
 3) AKTARIM ve YURT DIŞI
 Hesap/giriş verisi, kimlik doğrulama altyapımız Supabase'de (AB/Frankfurt sunucuları) ve giriş
 sağlayıcısı Google'da işlenir. Kart içeriği (görseller) içerik sunucularımızdan (Cloudflare R2 /
 Supabase Storage) internet üzerinden indirilir; bu sırada IP adresin ilgili sunucuya ulaşır (standart
-ağ isteği). Geri bildirim gönderirsen mesajın (ilgili kart bilgisiyle) veri tabanımıza (Supabase) kaydedilir. Reklam ölçümü için yukarıda yazan olay ve cihaz bilgileri Meta Platforms ve TikTok'a iletilir. Bu servislerin sunucuları YURT
+ağ isteği). Geri bildirim gönderirsen mesajın (ilgili kart bilgisiyle) veri tabanımıza (Supabase) kaydedilir. Reklam ölçümü için yukarıda yazan olay ve cihaz bilgileri Meta Platforms ve TikTok'a iletilir. İzin verirsen mülakat ses kayıtların, sorusu ve örnek cevabıyla birlikte Google'a iletilir. Bu servislerin sunucuları YURT
 DIŞINDA olduğundan, kayıt/giriş sırasında Kullanım Şartları ve Gizlilik Politikası'nı ONAYLAYARAK
-verinin yurt dışına aktarılmasına AÇIK RIZA vermiş olursun. Verini satmıyoruz; yalnız yukarıda yazan
-reklam ölçümü için Meta ve TikTok ile paylaşılır.
+verinin yurt dışına aktarılmasına AÇIK RIZA vermiş olursun. Verini satmıyoruz; yalnız yukarıda
+yazan amaçlarla paylaşıyoruz.
 
 4) SAKLAMA
 Hesap verin ve buluta yedeklenen çalışma verin, hesabın aktif olduğu sürece saklanır. Cihazdaki çalışma verisi uygulama yüklü olduğu sürece tutulur; indirilen içerik şifreli olarak cihazında kalır (Mevzuat'tan silebilirsin). İçerik erişim kayıtları (güvenlik/kötüye kullanımı önleme amacıyla tutulan hesap, zaman ve IP bilgisi) en fazla 12 ay saklanır, sonra silinir veya anonimleştirilir.
@@ -74,7 +74,7 @@ Hesap verin ve buluta yedeklenen çalışma verin, hesabın aktif olduğu sürec
 Erişim, düzeltme, SİLME, itiraz ve zararın giderilmesini talep edebilirsin: iletisim@mevzujsps.com.
 
 6) HESAP ve VERİ SİLME
-• Hesabını UYGULAMA İÇİNDEN, tek tuşla silebilirsin: Evsaf → Ayarlar → Hesap → "Hesabı Sil".
+• Hesabını UYGULAMA İÇİNDEN, tek tuşla silebilirsin: Profil → Ayarlar → Hesap → "Hesabı Sil".
   Hesabın silinmek üzere işaretlenir ve 30 gün içinde tekrar giriş yapmazsan hesabın ve hesabına
   bağlı tüm verin OTOMATİK olarak KALICI silinir. 30 gün içinde girersen hesabın geri gelir.
 • Cihazdaki yerel çalışma verisini, uygulamayı kaldırarak (veya cihaz ayarlarından temizleyerek) silebilirsin.

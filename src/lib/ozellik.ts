@@ -15,10 +15,12 @@
  * değişirse en kötü ihtimalle tek açılışlık yanlış ön-değer olur, sunucu düzeltir.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as Updates from 'expo-updates';
 import { useEffect, useState } from 'react';
 
 import { YAYIN_HERKESE } from '@/constants/config';
 import { supabase } from '@/lib/supabase';
+import { surumKucukMu } from '@/lib/surum';
 import { ayarOku } from '@/lib/uzak-ayar';
 
 // YAYIN: önizleme bayrakları herkese açılır (bkz. config.YAYIN_HERKESE).
@@ -37,6 +39,12 @@ const YAYIN_BAYRAKLARI = new Set([
   'patika-arka',
 ]);
 
+// SÜRÜMLE AÇILANLAR (16 Ara 2026, başkan: "yeni temayı herkese güncellemeyle beraber yayalım").
+// Mağazadan kurulan paket 1.0.48 ya da yenisiyse herkeste açık; eski pakette kapalı kalır. Paketin sürümü
+// runtimeVersion'dan okunur: expoConfig.version mağazasız güncellemeyle (OTA) değiştiği için kullanılmaz.
+const SURUM_1048 = new Set(['yeni-acik-tema', 'sade-adlar', 'giris-kutular', 'giris-klavye', 'yeni-logo', 'yatay', 'mulakat']);
+const PAKET_1048 = !!Updates.runtimeVersion && surumKucukMu('1.0.47', Updates.runtimeVersion);
+
 // SUNUCUDAN AÇILANLAR (21 Ağu): bundan sonra bir özelliği herkese açmak için YENİ BUILD
 // GEREKMESİN diye. `uygulama_ayar.ozellik_herkes` = JSON dizi ["bayrak-adi", ...].
 // Gömülü liste TABANDIR (eşzamanlı, titremesiz); sunucu listesi yalnız ÜSTÜNE EKLER,
@@ -54,7 +62,8 @@ async function sunucudaAcikMi(ad: string): Promise<boolean> {
   }
 }
 
-const yayindaAcik = (ad: string) => YAYIN_HERKESE && YAYIN_BAYRAKLARI.has(ad);
+/** Sunucuya sormadan, ilk karede bilinen açık bayrak (gömülü liste ya da paketin sürümü). */
+export const yayindaAcik = (ad: string) => YAYIN_HERKESE && (YAYIN_BAYRAKLARI.has(ad) || (PAKET_1048 && SURUM_1048.has(ad)));
 
 const ONBELLEK_ONEK = 'ozellik-kisi:';
 
@@ -66,7 +75,7 @@ const bellekHarita = new Map<string, boolean>();
 
 /** Bu oturumda son bilinen değer; sunucuya gitmez (her metinde çağrılabilecek kadar ucuz). */
 export function ozellikBellekte(ad: string): boolean {
-  return bellekHarita.get(ad) ?? false;
+  return yayindaAcik(ad) || (bellekHarita.get(ad) ?? false);
 }
 
 export async function kisiselOzellikAcikMi(ad: string): Promise<boolean> {

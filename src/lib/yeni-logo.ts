@@ -6,7 +6,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState } from 'react';
 
-import { ozellikBellekte, useKisiselOzellik } from '@/lib/ozellik';
+import { ozellikBellekte, useKisiselOzellik, yayindaAcik } from '@/lib/ozellik';
 
 const BAYRAK = 'yeni-logo';
 /** Saydam zeminli, 320 nokta kare tuval. */
@@ -19,8 +19,9 @@ export const yuklemeLogosu = () => (ozellikBellekte(BAYRAK) ? ANKA_LOGO : ESKI_L
 
 /** Açılışta cihazdaki son değer; null = henüz okunmadı. Sunucuyu beklemez. */
 export function useAcilistaYeniLogo(): boolean | null {
-  const [v, setV] = useState<boolean | null>(null);
+  const [v, setV] = useState<boolean | null>(yayindaAcik(BAYRAK) ? true : null);
   useEffect(() => {
+    if (yayindaAcik(BAYRAK)) return;
     let iptal = false;
     const yaz = (x: boolean) => {
       if (!iptal) setV((o) => o ?? x);

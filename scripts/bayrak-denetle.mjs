@@ -16,6 +16,10 @@ const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Bilerek herkese AÇILMAYAN bayraklar — sebebiyle birlikte.
 const KASITLI_KAPALI = {
+  'mulakat-dinle': 'MÜLAKAT CEVABINI YAPAY ZEKÂYA DİNLETME (16 Ara 2026, başkan) — kullandıkça ücretli, sunucudan açılıp kapanır. Ekipte açık; 1.0.48 yayına girince ozellik_herkes (sunucu da aynı bayrağa bakar, premium ister).',
+  'ios-yukseltme': 'HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',
+  'kisisel-filigran': 'HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',
+  'isim-zorunlu': 'AD SOYAD KAPISI — yalnız başkanda; herkese açma kararı verilmedi.',
   'mulakat': 'MÜLAKAT HAZIRLIK (16 Ara 2026, başkan) — geçiş türü + branş seçimi, puan formu, soru kartları, prova. ÖNCE BAŞKAN DENEYECEK; "yay" gelince ozellik_herkes. Giriş düğmeleri yalnız yeni temada, eski temaya da düğme gerekir.',
   'internet-sart': 'İNTERNET KAPISI (16 Ara 2026, başkan) — internetsiz çalışmaz, her açılışta sunucuya bakar. 16 Ara 2026 başkan "herkese açalım" dedi, HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',
   'giris-klavye': 'GİRİŞ KLAVYESİ (16 Ara 2026) — eski giriş ekranında Android klavyesi kutuyu örtmesin; başkanın "yay" onayını bekliyor, ozellik_herkes ile açılır.',
@@ -64,6 +68,9 @@ const ozellik = readFileSync(join(kok, 'src/lib/ozellik.ts'), 'utf8');
 const blok = ozellik.slice(ozellik.indexOf('const YAYIN_BAYRAKLARI'), ozellik.indexOf(']);', ozellik.indexOf('const YAYIN_BAYRAKLARI')));
 const yayinda = new Set([...blok.matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]));
 
+const sb = ozellik.slice(ozellik.indexOf('const SURUM_1048'), ozellik.indexOf(']);', ozellik.indexOf('const SURUM_1048')));
+const surumle = new Set([...sb.matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]));
+
 // Kodda kullanılan bayraklar
 const kullanim = new Map(); // bayrak -> kaç yerde
 for (const f of dosyalar(join(kok, 'src'))) {
@@ -79,6 +86,7 @@ console.log('BAYRAK DENETİMİ\n');
 let unutulan = 0;
 for (const [ad, adet] of [...kullanim].sort((a, b) => b[1] - a[1])) {
   if (yayinda.has(ad)) { console.log(`  ✅ ${ad.padEnd(20)} herkese açık        (${adet} yerde)`); continue; }
+  if (surumle.has(ad)) { console.log(`  🆕 ${ad.padEnd(20)} 1.0.48 ile herkese açık (${adet} yerde)`); continue; }
   if (KASITLI_KAPALI[ad]) { console.log(`  ⏸️  ${ad.padEnd(20)} bilerek kapalı      (${adet} yerde) — ${KASITLI_KAPALI[ad]}`); continue; }
   console.log(`  ⚠️  ${ad.padEnd(20)} YAYIN LİSTESİNDE YOK (${adet} yerde) — kullanıcı bunu GÖRMÜYOR!`);
   unutulan++;

@@ -20,9 +20,10 @@ import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/
 import { butunSorular, KONULAR, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
 import { KonusanUye } from '@/components/mulakat/konusan-uye';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
-import { Bolum, Dugme, Girdi, Kart, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
+import { Bolum, Dugme, Girdi, Kart, Pencere, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
 import { SecimIzgara, SecimKarti } from '@/components/yeni-ui/secim';
 import { SEED_BRANCHES } from '@/db/seed';
+import { useDinletmeIzni } from '@/hooks/use-dinletme-izni';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
 import { KAYIT_VAR, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
 import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
@@ -640,7 +641,19 @@ const BAKILAN = ['İlk cümlede soruya doğrudan cevap ver.', 'Neden öyle düş
 
 const sure = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
 
-function KayitKarti({ kayit, dinletir, onBasla }: { kayit: SesKaydi; dinletir: boolean; onBasla: () => void }) {
+/** `izin`: yapay zekâ dinlesin mi; null = henüz sorulmadı, ilk kayıtta bir kez sorulur. */
+function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKaydi; dinleAcik: boolean; izin: boolean | null; onIzin: (v: boolean) => void; onBasla: () => void }) {
+  const [sor, setSor] = useState(false);
+  const basla = () => {
+    onBasla();
+    void kayit.baslat();
+  };
+  const sec = (v: boolean) => {
+    const ilk = izin === null;
+    setSor(false);
+    onIzin(v);
+    if (ilk) setTimeout(basla, 350); // pencere kapansın, telefonun mikrofon izni onun üstüne gelmesin
+  };
   const suruyor = kayit.durum === 'kayit';
   const ad = suruyor ? 'Kaydı bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden kaydet') : TANIMA_VAR ? 'Konuşmaya başla' : 'Sesini kaydet';
   return (
@@ -649,10 +662,8 @@ function KayitKarti({ kayit, dinletir, onBasla }: { kayit: SesKaydi; dinletir: b
         onPress={() => {
           hafifDokun();
           if (suruyor) void kayit.bitir();
-          else {
-            onBasla();
-            void kayit.baslat();
-          }
+          else if (dinleAcik && izin === null) setSor(true);
+          else basla();
         }}
         accessibilityRole="button"
         accessibilityLabel={ad}
@@ -669,8 +680,25 @@ function KayitKarti({ kayit, dinletir, onBasla }: { kayit: SesKaydi; dinletir: b
       ) : null}
       {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? (dinletir ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.')}
+        {kayit.hata ?? (dinleAcik && izin ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.')}
       </Yazi>
+      {dinleAcik && izin !== null && !suruyor ? (
+        <Bas onPress={() => setSor(true)} accessibilityRole="button" hitSlop={10} style={s.izinBag}>
+          <Yazi boyut={13.5} agirlik="kalin" renk={R.yesil}>
+            {izin ? 'Yapay zekâ dinlemesini kapat' : 'Yapay zekâ dinlesin, daha ayrıntılı değerlendirsin'}
+          </Yazi>
+        </Bas>
+      ) : null}
+      <Pencere acik={sor} onKapat={() => setSor(false)} baslik="Cevabını yapay zekâ dinlesin mi?">
+        <Yazi boyut={15} style={s.karneNeden}>
+          İzin verirsen mülakat kayıtların Google’ın yapay zekâsına gönderilir. Söylediklerini yazıya döker, güçlü ve eksik yanlarını söyler. Kayıtlarını biz saklamayız.
+        </Yazi>
+        <Yazi boyut={14} renk={R.soluk} style={s.karneNeden}>
+          İzin vermezsen değerlendirmeyi telefonun yapar, bu kadar ayrıntılı olmaz. Seçimini kayıt düğmesinin altından istediğin zaman değiştirebilirsin.
+        </Yazi>
+        <Dugme metin="İzin veriyorum" onPress={() => sec(true)} />
+        <Dugme tur="ikinci" metin="Hayır, telefonum değerlendirsin" onPress={() => sec(false)} />
+      </Pencere>
     </Kart>
   );
 }
@@ -783,7 +811,9 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const yazdi = kelimeSay(cevap) >= 3;
   // Kayıt biter bitmez değerlendirme çıkar (başkan), metin yazılır ya da düzeltilirse o da değişir.
   const aninda = kayit.durum === 'hazir';
-  const dinletir = useKisiselOzellik('mulakat-dinle');
+  const dinleAcik = useKisiselOzellik('mulakat-dinle');
+  const [izin, setIzin] = useDinletmeIzni();
+  const dinletir = dinleAcik && izin === true;
   const dinleme = useDinleme(kart, kayit, dinletir);
   const telefonPuani = useMemo(() => (asama === 'kontrol' || aninda ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, cevap, kart.noktalar, kayit.olcum]);
   const dinleniyor = dinleme === 'bekliyor';
@@ -845,7 +875,9 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           ) : null}
           {KAYIT_VAR ? <KayitKarti
               kayit={kayit}
-              dinletir={dinletir}
+              dinleAcik={dinleAcik}
+              izin={izin}
+              onIzin={setIzin}
               onBasla={() => {
                 ses.sus();
                 setElle(null);
@@ -1130,6 +1162,7 @@ const s = StyleSheet.create({
   halka: { alignSelf: 'center', marginTop: 12, width: 200, height: 200 },
   kilitNot: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 4 },
   halkaIc: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
+  izinBag: { minHeight: 32, justifyContent: 'center' },
   mikKart: { alignItems: 'center', gap: 8, paddingVertical: 18 },
   mik: { width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   mikKayit: { backgroundColor: R.kirmizi },
