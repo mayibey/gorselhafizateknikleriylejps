@@ -751,7 +751,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
         />
       }>
       <View style={yatay ? s.yanYana : s.altAlta}>
-        {asama === 'kontrol' ? null : <KonusanUye uye={1} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
+        {asama === 'kontrol' ? null : <KonusanUye uye={ses.uye} zarf={ses.zarf} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
         <Kart style={[s.soruKart, yatay && s.esnek]}>
           <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
             {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}

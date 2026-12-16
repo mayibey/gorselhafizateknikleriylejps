@@ -1,14 +1,27 @@
 /**
- * KOMİSYON SORUYU SESLİ SORAR (16 Ara 2026, başkan). Şimdilik telefonun kendi Türkçe sesi
- * okur (ücretsiz). Ekrandan çıkınca susar.
+ * KOMİSYON SORUYU SESLİ SORAR (16 Ara 2026, başkan). Sorunun hazır sesi (kovada `mulakat/`) çalar;
+ * inmezse telefonun kendi Türkçe sesi okur. Ekrandan çıkınca susar.
  */
+import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
+import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
+import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
+import { kovaSesKaynak } from '@/lib/ses-kaynak';
+
+export type Uye = 0 | 1 | 2;
+/** Hazır sesin adresi bu sürede gelmezse telefonun sesi okur. */
+const BEKLE_MS = 3000;
+/** Telefonun Türkçe sesi çoğunlukla kadın sesi; yedekte soruyu hep kadın üye sorar. */
+const YEDEK_UYE: Uye = 1;
 
 export type SoruSesi = {
   konusuyor: boolean;
+  uye: Uye;
+  /** Hazır ses çalarken ağız zarfı (80 ms'de bir 0-9); telefonun sesinde yok. */
+  zarf?: string;
   /** Soru bir kez soruldu ya da geçildi; süre bundan sonra işler. */
   soruldu: boolean;
   /** Sorular kendiliğinden seslendirilsin mi (telefonda saklanır). */
@@ -19,36 +32,83 @@ export type SoruSesi = {
 };
 
 export function useSoruSesi(soru: string): SoruSesi {
+  // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
+  const [dosya, hazirUye, zarf] = MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')] ?? [null, YEDEK_UYE, ''];
+  const yol = dosya ? `mulakat/${dosya}.mp3` : null;
+  const calar = useAudioPlayer(null);
+  const calma = useAudioPlayerStatus(calar);
   const [acik, setAcik] = useState(true);
-  const [konusuyor, setKonusuyor] = useState(false);
+  const [tur, setTur] = useState<'yok' | 'bekle' | 'hazir' | 'telefon'>('yok');
+  const [yedek, setYedek] = useState(false);
   const [soruldu, setSoruldu] = useState(false);
-  const tur = useRef(0);
-  const zaman = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const no = useRef(0);
+  const temizle = useRef<(() => void) | null>(null);
 
-  const bitti = useCallback((t: number) => {
-    if (t !== tur.current) return;
-    if (zaman.current) clearTimeout(zaman.current);
-    setKonusuyor(false);
-    setSoruldu(true);
-  }, []);
+  const durdur = useCallback(() => {
+    no.current += 1;
+    temizle.current?.();
+    temizle.current = null;
+    void Speech.stop();
+    try {
+      calar.pause();
+    } catch {
+      // ekran kapanırken oynatıcı bırakılmış olabilir
+    }
+  }, [calar]);
   const sus = useCallback(() => {
-    void Speech.stop();
-    bitti(tur.current);
-    tur.current += 1;
-  }, [bitti]);
+    durdur();
+    setTur('yok');
+    setSoruldu(true);
+  }, [durdur]);
+
   const sor = useCallback(() => {
-    void Speech.stop();
-    const t = ++tur.current;
-    setKonusuyor(true);
-    const bit = () => bitti(t);
-    // Telefonda Türkçe ses yoksa bitiş haberi gelmeyebilir; süre sayacı beklemesin.
-    zaman.current = setTimeout(bit, 4000 + soru.length * 110);
-    Speech.speak(soru, { language: 'tr-TR', rate: 0.95, onDone: bit, onError: bit });
-  }, [soru, bitti]);
+    durdur();
+    const t = no.current;
+    const bit = () => {
+      if (t === no.current) sus();
+    };
+    const telefon = () => {
+      if (t !== no.current) return;
+      temizle.current?.();
+      // Telefonda Türkçe ses yoksa bitiş haberi gelmeyebilir; süre sayacı beklemesin.
+      const z = setTimeout(bit, 4000 + soru.length * 110);
+      temizle.current = () => clearTimeout(z);
+      setYedek(true);
+      setTur('telefon');
+      Speech.speak(soru, { language: 'tr-TR', rate: 0.95, onDone: bit, onError: bit });
+    };
+    if (!yol) return telefon();
+    setTur('bekle');
+    const dene = () => {
+      const k = t === no.current ? kovaSesKaynak(yol) : null;
+      if (!k) return false;
+      temizle.current?.();
+      // Ses inmez ya da bitiş haberi gelmezse takılma.
+      const z = setTimeout(bit, 6000 + soru.length * 120);
+      const bitis = calar.addListener('playbackStatusUpdate', (d) => d.didJustFinish && bit());
+      temizle.current = () => {
+        clearTimeout(z);
+        bitis.remove();
+      };
+      setYedek(false);
+      setTur('hazir');
+      calar.replace(k);
+      calar.play();
+      return true;
+    };
+    if (dene()) return;
+    const birak = imzaliDinle(() => void dene());
+    const z = setTimeout(telefon, BEKLE_MS);
+    temizle.current = () => {
+      birak();
+      clearTimeout(z);
+    };
+  }, [durdur, sus, calar, soru, yol]);
 
   useEffect(() => {
     let z: ReturnType<typeof setTimeout>;
     let iptal = false;
+    if (yol) kovaSesKaynak(yol); // adresi şimdiden istet
     void sesAcikOku().then((a) => {
       if (iptal) return;
       setAcik(a);
@@ -58,16 +118,23 @@ export function useSoruSesi(soru: string): SoruSesi {
     return () => {
       iptal = true;
       clearTimeout(z);
-      tur.current += 1;
-      if (zaman.current) clearTimeout(zaman.current);
-      void Speech.stop();
+      durdur();
     };
-  }, [sor]);
+  }, [sor, durdur, yol]);
   const acKapa = () => {
     void sesAcikYaz(!acik);
     setAcik(!acik);
     if (acik) sus();
     else sor();
   };
-  return { konusuyor, soruldu, acik, sor, sus, acKapa };
+  return {
+    konusuyor: tur === 'telefon' || (tur === 'hazir' && calma.playing),
+    uye: yedek ? YEDEK_UYE : hazirUye,
+    zarf: tur === 'hazir' ? zarf : undefined,
+    soruldu,
+    acik,
+    sor,
+    sus,
+    acKapa,
+  };
 }

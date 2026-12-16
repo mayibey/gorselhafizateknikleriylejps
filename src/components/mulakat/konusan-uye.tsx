@@ -1,7 +1,7 @@
 /**
  * KONUŞAN KOMİSYON ÜYESİ (16 Ara 2026, başkan: "karşıda birisi varmış ve konuşuyormuş gibi").
- * Aynı resmin üstünde iki ince katman: açık ağız ve kapalı göz. Konuşurken ağız düzensiz aralıklarla
- * açılıp kapanır; her zaman arada göz kırpar ve hafifçe nefes alır. "Hareketi azalt" açıksa durağan kalır.
+ * Aynı resmin üstünde iki ince katman: açık ağız ve kapalı göz. Hazır seste ağız sesin gerçek yüksekliğini
+ * izler (zarf), telefonun sesinde düzensiz aralıklarla açılıp kapanır; her zaman arada göz kırpar ve hafifçe nefes alır. "Hareketi azalt" açıksa durağan kalır.
  */
 import { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, StyleSheet, View } from 'react-native';
@@ -14,7 +14,7 @@ const UYELER = [
   { yuz: require('../../../assets/images/mulakat-uye3.webp'), agiz: require('../../../assets/images/mulakat-uye3-acik.webp'), goz: require('../../../assets/images/mulakat-uye3-goz.webp') },
 ] as const;
 
-export function KonusanUye({ uye, konusuyor, kucuk }: { uye: 0 | 1 | 2; konusuyor: boolean; kucuk?: boolean }) {
+export function KonusanUye({ uye, konusuyor, zarf, kucuk }: { uye: 0 | 1 | 2; konusuyor: boolean; zarf?: string; kucuk?: boolean }) {
   const [agiz] = useState(() => new Animated.Value(0));
   const [goz] = useState(() => new Animated.Value(0));
   const [nefes] = useState(() => new Animated.Value(0));
@@ -57,6 +57,11 @@ export function KonusanUye({ uye, konusuyor, kucuk }: { uye: 0 | 1 | 2; konusuyo
       Animated.timing(agiz, { toValue: 0, duration: 90, useNativeDriver: true }).start();
       return;
     }
+    if (zarf) {
+      const a = Animated.sequence([...zarf].map((x) => Animated.timing(agiz, { toValue: Math.min(1, Number(x) / 7), duration: 80, easing: Easing.linear, useNativeDriver: true })));
+      a.start();
+      return () => a.stop();
+    }
     let dur = false;
     const oynat = () => {
       if (dur || !konus.current) return;
@@ -74,7 +79,7 @@ export function KonusanUye({ uye, konusuyor, kucuk }: { uye: 0 | 1 | 2; konusuyo
       dur = true;
       agiz.stopAnimation();
     };
-  }, [konusuyor, duragan, agiz]);
+  }, [konusuyor, duragan, agiz, zarf]);
 
   const u = UYELER[uye];
   return (
