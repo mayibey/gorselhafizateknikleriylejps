@@ -2,6 +2,14 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🌙 17 ARA GECE 2: GENEL KÜLTÜR, 56 KART DÜZELTMESİ, MAĞAZALAR (523d764)
+- **Mağazalar (17 Ara gece okundu):** App Store 1.0.48 (78) WAITING_FOR_REVIEW, yayında 1.0.47. Play üretim 1.0.48 (75) %20 aşamalı gönderildi, kalan herkeste 1.0.46 (63). Hiçbir şey herkese açılmadı.
+- **Genel Kültür tamam (yalnız yeni tema):** 28 konu, kart ve soruları `scratchpad/gk/*.py` → `denetle.py` → `uret.py` → `src/assets/konular.ts` → `src/app/konu.tsx`. Ses kaydı olmayan kartı telefonun kendi sesi okur (ücretsiz); düğme tarayıcıda görüldü, sesin çalması TELEFONDA DENENMEDİ.
+- **Resimler:** ChatGPT çiziyor, `gk/alici.py` (8791) teslim alır, `yaprak.py` ile harf harf okunur, `yerlestir.py any3-5 ...` kovaya yükler ve bağlar. Yapay zekâ I/İ ve Ş harfini sık bozuyor; kesilen başlık `gorsel-duzelt/bant_gk.py` ile baştan yazılır. Resmi olmayan kart metniyle çalışır.
+- **56 hatalı kanun kartının düzeltilmişi YALNIZ BAŞKANDA** (`icerik_onizleme`, `gorsel-duzelt/onizleme-ekle.mjs`, geri almak `--geri`). Herkese yayın "yay" bekliyor. Kabahatler m.18 dersi: denetim raporundaki düzeltme önerisi de yanlış olabilir, her kartı kanun metniyle karşılaştır.
+- **Eksik Taraması v2** yeni temada. Eski temadaki tarama herkese "SINAVA 0 gün" gösteriyor, düzeltilmedi (karar başkanın).
+- **OTA:** `bash scratchpad/ota-1048.sh "mesaj"` yalnız 1.0.48 paketlerine gider.
+
 ## 🌙 17 ARA GECE: BAŞKAN UYUYOR, ONAY İÇİN DURMA (aynen uygulanacak)
 - **Emir 1:** 1.0.48 derlemesini al, testler temizse Play ve App Store'a incelemeye gönder. Sınırlar: PARA HARCAMA; yeni tema ve özellikler HERKESE AÇILMAZ (bayraklar yalnız şimdiki hesaplarda); her adımdan sonra değerlendir; herkesi etkileyecek risk varsa o adımı atma.
 - **Emir 2 (mağaza bitince, sabaha kadar):** sırayla (a) Eksik Taraması'ndaki eksikler, nasıl gelişir, uygula; (b) içerik kalitesi ekranları; (c) bütün ekran ve içerikler; (d) anlatımı olmayan konuların anlatımı; (e) sorular. Her işten sonra sonucu eleştir, gerekirse ChatGPT/Gemini'den fikir al, karşılaştır, en iyisini uygula. Test et, kaydet. Sonunda ne bitti, ne kaldı kısa yaz (iki mağazanın durumu dahil).

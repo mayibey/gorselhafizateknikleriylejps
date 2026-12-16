@@ -4,6 +4,14 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🌙 17 ARA GECE 2: GENEL KÜLTÜR, 56 KART DÜZELTMESİ, MAĞAZALAR (523d764)
+- **Mağazalar (17 Ara gece okundu):** App Store 1.0.48 (78) WAITING_FOR_REVIEW, yayında 1.0.47. Play üretim 1.0.48 (75) %20 aşamalı gönderildi, kalan herkeste 1.0.46 (63). Hiçbir şey herkese açılmadı.
+- **Genel Kültür tamam (yalnız yeni tema):** 28 konu, kart ve soruları `scratchpad/gk/*.py` → `denetle.py` → `uret.py` → `src/assets/konular.ts` → `src/app/konu.tsx`. Ses kaydı olmayan kartı telefonun kendi sesi okur (ücretsiz); düğme tarayıcıda görüldü, sesin çalması TELEFONDA DENENMEDİ.
+- **Resimler:** ChatGPT çiziyor, `gk/alici.py` (8791) teslim alır, `yaprak.py` ile harf harf okunur, `yerlestir.py any3-5 ...` kovaya yükler ve bağlar. Yapay zekâ I/İ ve Ş harfini sık bozuyor; kesilen başlık `gorsel-duzelt/bant_gk.py` ile baştan yazılır. Resmi olmayan kart metniyle çalışır.
+- **56 hatalı kanun kartının düzeltilmişi YALNIZ BAŞKANDA** (`icerik_onizleme`, `gorsel-duzelt/onizleme-ekle.mjs`, geri almak `--geri`). Herkese yayın "yay" bekliyor. Kabahatler m.18 dersi: denetim raporundaki düzeltme önerisi de yanlış olabilir, her kartı kanun metniyle karşılaştır.
+- **Eksik Taraması v2** yeni temada. Eski temadaki tarama herkese "SINAVA 0 gün" gösteriyor, düzeltilmedi (karar başkanın).
+- **OTA:** `bash scratchpad/ota-1048.sh "mesaj"` yalnız 1.0.48 paketlerine gider.
+
 ## 🟢 16 ARA GECE 8: 1.0.48 PAKETLERİ HAZIR, İNCELEMEYE GÖNDERİM BAŞKAN ONAYINI BEKLİYOR
 - Başkan (22:16): yeni tema 1.0.48 ile herkese; açılışta eski sürümdekiler mağazaya yönlensin; paketler bugün yüklensin; öncelik mülakat, eksik konular acelesiz.
 - Android 1.0.48 (kod 74) Play DAHİLİ TEST kanalında (üretimde hâlâ 1.0.46). iPhone 1.0.48 (74) EAS derlemesi ba2da5b4; TestFlight'a `scratchpad/ios-1048.sh` + `eas submit`.
