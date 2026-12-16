@@ -4,6 +4,7 @@
  * o listede Genel Kültür'ün içindedir, ayrı bölüm değildir.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { router } from 'expo-router';
 import { Image, StyleSheet, View, type ImageSourcePropType } from 'react-native';
 
 import { hafifDokun } from '@/lib/dokunus';
@@ -15,9 +16,9 @@ export type KonuBolum = 'genel' | 'müşterek' | 'brans';
 type Bolum = { k: KonuBolum; ad: string; aciklama: string; soru: string; resim: ImageSourcePropType; yuzde: number | null };
 
 /** Emrin Ek-1 listesindeki Genel Kültür ve Muhakeme Yeteneği konuları, listedeki sırayla. */
-export const GENEL_KONULAR: { ad: string; alt: string }[] = [
+export const GENEL_KONULAR: { ad: string; alt: string; /** Hazırsa açılacak örnek konu. */ acik?: string }[] = [
   { ad: 'Türkçe ve Dil Bilgisi', alt: 'Anlam, yazım ve dil bilgisi' },
-  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük' },
+  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük', acik: 'Kongreler ve Misak-ı Millî' },
   { ad: 'Türkiye Cumhuriyeti Anayasası', alt: 'Temel haklar, yasama, yürütme, yargı' },
   { ad: 'Güncel Konular', alt: 'Son iki yılda Türkiye ve dünya' },
   { ad: 'Muhakeme Yeteneği', alt: 'Mantık ve problem soruları' },
@@ -111,12 +112,22 @@ export function BolumBaslik({ ad, onGeri }: { ad: string; onGeri: () => void }) 
   );
 }
 
-/** Genel Kültür ekranı: emirdeki beş konu. İçerik gelene kadar satırlar "Hazırlanıyor" der, dokunulmaz. */
+/** Genel Kültür ekranı: emirdeki beş konu. Hazır konusu olan satır açılır; öbürleri "Hazırlanıyor" der, dokunulmaz. */
 export function GenelKonular() {
   return (
     <>
       {GENEL_KONULAR.map((k, i) => (
-        <View key={k.ad} style={s.konu}>
+        <Bas
+          key={k.ad}
+          disabled={!k.acik}
+          onPress={() => {
+            hafifDokun();
+            router.push('/konu');
+          }}
+          accessibilityRole="button"
+          accessibilityState={{ disabled: !k.acik }}
+          accessibilityLabel={`${k.ad}. ${k.acik ? `Hazır konu: ${k.acik}` : 'Hazırlanıyor'}`}
+          style={s.konu}>
           <View style={s.no}>
             <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
               {i + 1}
@@ -129,13 +140,22 @@ export function GenelKonular() {
             <Yazi boyut={12.5} renk={R.soluk}>
               {k.alt}
             </Yazi>
+            {k.acik ? (
+              <Yazi boyut={13} agirlik="kalin" renk={R.yesil}>
+                {k.acik}
+              </Yazi>
+            ) : null}
           </View>
-          <View style={s.etiket}>
-            <Yazi boyut={11.5} agirlik="kalin" renk={R.altinKoyu}>
-              Hazırlanıyor
-            </Yazi>
-          </View>
-        </View>
+          {k.acik ? (
+            <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
+          ) : (
+            <View style={s.etiket}>
+              <Yazi boyut={11.5} agirlik="kalin" renk={R.altinKoyu}>
+                Hazırlanıyor
+              </Yazi>
+            </View>
+          )}
+        </Bas>
       ))}
     </>
   );
