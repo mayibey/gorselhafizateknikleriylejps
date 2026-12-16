@@ -1,0 +1,1306 @@
+{
+ "af4f04920": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.951,
+  "soru": "Neden astsubay olmak istiyorsun?",
+  "duyulan": "Neden azsubay olmak istiyorsun?",
+  "sn": 1.76
+ },
+ "ac838c8b9": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.909,
+  "soru": "En güçlü yönün nedir? Görevinden bir örnekle anlat.",
+  "duyulan": "En güçlüğünün nedir? Görevinden bir örnekle anladım.",
+  "sn": 3.84
+ },
+ "ab6b67067": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.943,
+  "soru": "Geliştirmen gereken bir yönün var mı? Bunun için ne yapıyorsun?",
+  "duyulan": "Giriştirmen gereken bir gönlün var mı? Bunun için ne yapıyorsun?",
+  "sn": 3.76
+ },
+ "a8b5a11fe": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 0.97,
+  "soru": "Ailenden uzak, şartları zor bir yere görevlendirilsen ne düşünürsün?",
+  "duyulan": "Aylenden uzak, şartları zor bir yere görevlendirirsen, ne düşünürsün?",
+  "sn": 6.24
+ },
+ "ae1a6fbd6": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Son bir yılda kendini geliştirmek için ne yaptın?",
+  "duyulan": "Son bir yılda kendini geliştirmek için ne yaptın?",
+  "sn": 2.96
+ },
+ "ace5507ca": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Asker olmayı, bu mesleği neden seçtin?",
+  "duyulan": "Asker olmayı bu mesleği neden seçtin?",
+  "sn": 2.24
+ },
+ "a0f1496f2": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.981,
+  "soru": "Bu mülakata giren diğer adaylardan seni ayıran nedir?",
+  "duyulan": "Bu mülakate giren diğer adaylardan seni ayıran nedir?",
+  "sn": 3.36
+ },
+ "a5ef6fb19": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.927,
+  "soru": "Astsubay olursan beş yıl sonra kendini nerede görüyorsun?",
+  "duyulan": "As sumay olursan 5 yıl sonra kendini nere de görüyorsun.",
+  "sn": 3.04
+ },
+ "a2adfa091": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.972,
+  "soru": "Bu mülakatı kazanamazsan ne yaparsın?",
+  "duyulan": "Bu milakatı kazanamazsan ne yaparsın?",
+  "sn": 2.32
+ },
+ "a21f967d5": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Hayatında seni en çok etkileyen kişi kim?",
+  "duyulan": "Hayatında seni en çok etkileyen kişi kim?",
+  "sn": 2.96
+ },
+ "aaaaff6ae": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.936,
+  "soru": "Görevde ve günlük hayatta seni en çok ne sinirlendirir?",
+  "duyulan": "Görede ve günlük hayatta seni en çok neysini ellendirir.",
+  "sn": 2.96
+ },
+ "a89e3fa8f": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.929,
+  "soru": "Görev dışındaki boş zamanında ne yaparsın?",
+  "duyulan": "Görüyor dışındaki boş zamanında ne yaparsın?",
+  "sn": 2.64
+ },
+ "ab8a6d7b1": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Hayatında verdiğin en zor karar neydi? Nasıl verdin?",
+  "duyulan": "Hayatında verdiğin en zor karar neydi, nasıl verdin?",
+  "sn": 3.36
+ },
+ "aabaa7a59": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Birlikte görev yaptığın arkadaşların seni üç kelimeyle anlatsa ne derler?",
+  "duyulan": "Birlikte görev yaptığın arkadaşların seni üç kelimeyle anlatsa ne derler?",
+  "sn": 5.36
+ },
+ "af0637515": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 0.976,
+  "soru": "Astsubay olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?",
+  "duyulan": "Asubay olmak istemen hakkında ailen, evlisen, eşin ne düşünüyor?",
+  "sn": 4.4
+ },
+ "af7bf2d16": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.983,
+  "soru": "Başaramadığın bir işi ve bundan ne öğrendiğini anlatır mısın?",
+  "duyulan": "Başaramadığım bir işi ve bundan ne öğrendiğini anlatır mısın?",
+  "sn": 3.36
+ },
+ "ad3756f25": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Şu anda komisyonun karşısında heyecanlı mısın?",
+  "duyulan": "Şu anda komisyonun karşısında heyecanlı mısın?",
+  "sn": 2.88
+ },
+ "a00b0db3b": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.971,
+  "soru": "Branşının görevini, bilmeyen birine anlatır gibi anlat.",
+  "duyulan": "Braşının görevini bilmeyen birini anlatır gibi anlat.",
+  "sn": 3.44
+ },
+ "a9355a6e3": {
+  "kredi": 24,
+  "deneme": 1,
+  "oran": 0.955,
+  "soru": "Aile içi şiddet ihbarına gittin. Kapıyı açan kişi \"Yanlış anlaşılma olmuş, bir şey yok\" diyor. Ne yaparsın?",
+  "duyulan": "Aile-i çişi de tihbarına gittin, kapıya açan kişi yanlış anlaşılma olmuş, bir şey yok, diyor, ne yaparsın?",
+  "sn": 8.48
+ },
+ "aa5195abb": {
+  "kredi": 29,
+  "deneme": 1,
+  "oran": 0.969,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: suçla mücadelede sayısal delillerin ve kamera kayıtlarının kullanılması.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, suçtan mücadele de sayısal delilerin ve kamera kayıtlarının kullanıması.",
+  "sn": 9.2
+ },
+ "a9c1a001f": {
+  "kredi": 23,
+  "deneme": 1,
+  "oran": 0.946,
+  "soru": "Astsubay oldun. Eskiden birlikte uzmanlık yaptığın arkadaşın verdiğin görevi ağırdan alıyor. Ne yaparsın?",
+  "duyulan": "Azsubay oldum. Eskiden birlikte uzmanlık yaptığın arkadaşın verdiğin görevi ağırdan oduyor. Ne yaparsın?",
+  "sn": 6.96
+ },
+ "abedbce51": {
+  "kredi": 27,
+  "deneme": 1,
+  "oran": 0.983,
+  "soru": "Devriye sırasında yaralıların olduğu bir trafik kazasıyla karşılaştın. Ekibin küçük ve kalabalık toplanıyor. Ne yaparsın?",
+  "duyulan": "Devrie sırasında yaralların olduğu bir trafik kazasıyla karşılaştım. Ekibin küçük ve kalabalık toplanıyor. Ne yaparsın?",
+  "sn": 8.0
+ },
+ "ab5438fbc": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.987,
+  "soru": "Ekibinden iki arkadaş kavgalı ve bu durum görevi etkilemeye başladı. Ne yaparsın?",
+  "duyulan": "ekibinden iki arkadaş kalgalı ve bu durum görevi etkilemeye başladı. Ne yaparsın?",
+  "sn": 6.16
+ },
+ "ad38e7319": {
+  "kredi": 24,
+  "deneme": 1,
+  "oran": 0.976,
+  "soru": "Görev bölgende sel oldu, yol kapandı ve telsizle zor haberleşiyorsun. Yanında altı kişi var. Nasıl başlarsın?",
+  "duyulan": "Göreğe bölgende sel oldu, yol kapandı ve telsizde zor haberleşiyorsun. Yanında altı kişi var. Nasıl başlarsın?",
+  "sn": 7.68
+ },
+ "a9253ca72": {
+  "kredi": 17,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Verdiğin bir kararın yanlış olduğunu görev sırasında fark ettin. Ne yaparsın?",
+  "duyulan": "Verdiğin bir kararın yanlış olduğunu görev sırasında fark ettin. Ne yaparsın?",
+  "sn": 4.88
+ },
+ "aa2eb738c": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.952,
+  "soru": "Parçayı oku. Cumhuriyetin niteliklerini kendi cümlelerinle anlat.",
+  "duyulan": "Parça yoku. Cumhuriyetin niteliklerini kendi cümlelerini anlat.",
+  "sn": 4.48
+ },
+ "a03db2ea7": {
+  "kredi": 20,
+  "deneme": 2,
+  "oran": 1.0,
+  "soru": "Parçayı oku. Devletin temel görevlerini özetle.",
+  "duyulan": "Parçayı oku. Devletin temel görevlerini özetle.",
+  "sn": 6.08
+ },
+ "ac673bb2b": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.973,
+  "soru": "Parçayı oku. Eşitlik ilkesini görevinden bir örnekle anlat.",
+  "duyulan": "Parça yoku. Eşitlik ilkesini görevinden bir örnekle anlat.",
+  "sn": 4.72
+ },
+ "a36688c96": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.948,
+  "soru": "Parçayı oku. Kanuna aykırı bir emir alan kamu görevlisi ne yapar, anlat.",
+  "duyulan": "Paça yoku. Kanuna aykırı bir emir alan kamu görebisi ne yapar? Anlat.",
+  "sn": 5.92
+ },
+ "a071b0110": {
+  "kredi": 17,
+  "deneme": 1,
+  "oran": 0.952,
+  "soru": "Parçayı oku. Erzurum ve Sivas kongrelerinin Millî Mücadele’deki önemini anlat.",
+  "duyulan": "parçayı oku. Erzurum ve Sivas Kongrederimin milli mücadeledeki önemi anlat.",
+  "sn": 6.0
+ },
+ "a49022f3a": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.975,
+  "soru": "Parçayı oku. Halkçılık ilkesini bugünkü görevinle ilişkilendir.",
+  "duyulan": "Parçayı oku. Hatçılık ilkesini bugünkü görevinle ilişkilendir.",
+  "sn": 4.88
+ },
+ "ab336f710": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Bir elin nesi var, iki elin sesi var\" ne anlatır?",
+  "duyulan": "Bir elin nesi var, iki elin sesi var. Ne anlatır?",
+  "sn": 3.76
+ },
+ "a0a67f52a": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.931,
+  "soru": "\"Ağaç yaşken eğilir\" ne anlatır?",
+  "duyulan": "Ağaç yaşken iyilir, ne anlatır?",
+  "sn": 2.32
+ },
+ "a796e49db": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Sakla samanı, gelir zamanı\" ne anlatır?",
+  "duyulan": "Sakla samanı gelir zamanı ne anlatır?",
+  "sn": 2.64
+ },
+ "ae7224b32": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.974,
+  "soru": "\"Acı patlıcanı kırağı çalmaz\" ne anlatır?",
+  "duyulan": "Acı patlıcanı kırağa çalmaz. Ne anlatır?",
+  "sn": 2.88
+ },
+ "ae6d42ae0": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Ne ekersen onu biçersin\" ne anlatır?",
+  "duyulan": "Ne ekersen onu biçersin, ne anlatır.",
+  "sn": 2.88
+ },
+ "a06c2bbea": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "\"Horozu çok olan köyde sabah geç olur\" ne anlatır?",
+  "duyulan": "Horuzu çok olan köyde sabah geç olur. Ne anlatır?",
+  "sn": 4.8
+ },
+ "a6379d075": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.943,
+  "soru": "\"Damlaya damlaya göl olur\" ne anlatır?",
+  "duyulan": "Danlaya danlaya göl olur. Ne anlatır?",
+  "sn": 2.56
+ },
+ "a0199f38e": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Dost acı söyler\" ne anlatır?",
+  "duyulan": "Dost acı söyler. Ne anlatır?",
+  "sn": 2.64
+ },
+ "a523363eb": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.974,
+  "soru": "\"Üzüm üzüme baka baka kararır\" ne anlatır?",
+  "duyulan": "Üzüm, üzüme baka baka kararır, ne anladır?",
+  "sn": 3.12
+ },
+ "a23693826": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Bin bilsen de bir bilene danış\" ne anlatır?",
+  "duyulan": "Bin bilsen de bir bilene danış ne anlatır.",
+  "sn": 3.6
+ },
+ "abdbe8fd5": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Keskin sirke küpüne zarar\" ne anlatır?",
+  "duyulan": "Keskin sirke küpüne zarar ne anlatır?",
+  "sn": 2.64
+ },
+ "a8a845bb6": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.975,
+  "soru": "\"Su testisi su yolunda kırılır\" ne anlatır?",
+  "duyulan": "Su testesi, su yolunda kırılır. Ne anlatır?",
+  "sn": 2.72
+ },
+ "a55d8740a": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Minareyi çalan kılıfını hazırlar\" ne anlatır?",
+  "duyulan": "Minare'yi çalan kılıfını hazırlar. Ne anlatır?",
+  "sn": 2.88
+ },
+ "a330b0da0": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Aslan yattığı yerden belli olur\" ne anlatır?",
+  "duyulan": "Aslan yattığı yerden belli olur. Ne anlatır?",
+  "sn": 3.04
+ },
+ "a1aa4c821": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Parayı zapt etmek deliyi zapt etmekten zordur\" ne anlatır?",
+  "duyulan": "Parayı zapt etmek, deliyi zapt etmekten zordur. Ne anlatır?",
+  "sn": 3.92
+ },
+ "a6d43fb17": {
+  "kredi": 18,
+  "deneme": 2,
+  "oran": 0.949,
+  "soru": "\"Taşıma suyla değirmen dönmez\" ne anlatır?",
+  "duyulan": "Taşıma suyla değilmen dönmez, ne anlıtır?",
+  "sn": 3.2
+ },
+ "a52d56b95": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Yalancının mumu yatsıya kadar yanar\" ne anlatır?",
+  "duyulan": "Yalancının mumu yatsıya kadar yanar, ne anlatır?",
+  "sn": 2.96
+ },
+ "afb468ebf": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.973,
+  "soru": "\"Besle kargayı, oysun gözünü\" ne anlatır?",
+  "duyulan": "Beste kargayı oysun gözünü, ne anlatır?",
+  "sn": 2.88
+ },
+ "a965d4bc0": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Atasözü ile deyim arasındaki fark nedir?",
+  "duyulan": "Atasözü ile deyim arasındaki fark nedir?",
+  "sn": 2.88
+ },
+ "a8a8b8922": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "\"Ateşten gömlek\" deyimi ne anlama gelir?",
+  "duyulan": "Ateşten gömlek deyimi ne anlama gelir?",
+  "sn": 2.64
+ },
+ "a8f79f9f4": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.941,
+  "soru": "\"Pireyi deve yapmak\" ne anlama gelir?",
+  "duyulan": "Pireyi deve yapmak ne anlama gidir?",
+  "sn": 2.32
+ },
+ "ac083d331": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.982,
+  "soru": "Cumhuriyetçilik ne demektir?",
+  "duyulan": "Cumhuriyet çilik ne demektir?",
+  "sn": 1.44
+ },
+ "a5c3f5715": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.961,
+  "soru": "Milliyetçilik ilkesinden ne anlıyorsun?",
+  "duyulan": "Milliyet çirik ilkesinden ne anlıyorsun?",
+  "sn": 2.88
+ },
+ "ae0aa5479": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 0.976,
+  "soru": "Halkçılık ne demektir?",
+  "duyulan": "Hakçılık ne demektir?",
+  "sn": 1.36
+ },
+ "aa2011fd3": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 0.933,
+  "soru": "Devletçilik ne demektir?",
+  "duyulan": "Deyveçilik ne demektir?",
+  "sn": 1.44
+ },
+ "a966cc554": {
+  "kredi": 4,
+  "deneme": 1,
+  "oran": 0.923,
+  "soru": "Laiklik ne demektir?",
+  "duyulan": "Logiklik ne demektir?",
+  "sn": 1.36
+ },
+ "a8c1b81d9": {
+  "kredi": 15,
+  "deneme": 3,
+  "oran": 0.939,
+  "soru": "İnkılapçılık ne demektir?",
+  "duyulan": "inkılapsızlık ne demektir?",
+  "sn": 1.52
+ },
+ "afb9b06d3": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.938,
+  "soru": "İnkılap ne demektir? Islahattan farkı nedir?",
+  "duyulan": "İnglap ne demektir? Islahtan farkı nedir?",
+  "sn": 3.84
+ },
+ "adc646084": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.943,
+  "soru": "Harf İnkılabı neden yapıldı?",
+  "duyulan": "Hav inkılabı neden yapıldı?",
+  "sn": 2.0
+ },
+ "a70805136": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.982,
+  "soru": "Tevhid-i Tedrisat Kanunu nedir?",
+  "duyulan": "Tevid-i Tedrisat kanunu nedir?",
+  "sn": 2.4
+ },
+ "aac87c4cb": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Türk Medeni Kanunu neyi değiştirdi?",
+  "duyulan": "Türk Medeni Kanunu Neyi Değiştirdi?",
+  "sn": 2.56
+ },
+ "aaf580430": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.966,
+  "soru": "Soyadı Kanunu neden çıkarıldı?",
+  "duyulan": "Foyadı kanunu neden çıkarıldı?",
+  "sn": 2.0
+ },
+ "aef325a57": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "\"Yurtta sulh, cihanda sulh\" sözünden ne anlıyorsun?",
+  "duyulan": "Yurtta sul, cihanda sul sözünden ne anlıyorsun?",
+  "sn": 3.52
+ },
+ "a6472704e": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "\"Hayatta en hakiki mürşit ilimdir\" sözünü açıkla.",
+  "duyulan": "Hayatta en hakiki mürşid, ilimdir sözünü açıkla.",
+  "sn": 3.68
+ },
+ "a59f5ef10": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.98,
+  "soru": "\"Egemenlik kayıtsız şartsız milletindir\" ne demektir?",
+  "duyulan": "Egemenlik, kayıtsız şarjsız milletindir. Ne demektir?",
+  "sn": 4.64
+ },
+ "a52f83a43": {
+  "kredi": 4,
+  "deneme": 1,
+  "oran": 0.971,
+  "soru": "Misak-ı Millî nedir?",
+  "duyulan": "Misakı milli nedir?",
+  "sn": 1.6
+ },
+ "a0b404076": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.969,
+  "soru": "Lozan Antlaşması neden önemlidir?",
+  "duyulan": "Nozan antlaşması neden önemlidir.",
+  "sn": 2.32
+ },
+ "a3f9e08f2": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Atatürk’ün hangi özelliği seni en çok etkiliyor?",
+  "duyulan": "Atatürk'ün hangi özelliği seni en çok etkiliyor?",
+  "sn": 2.88
+ },
+ "a0307f728": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "En son hangi kitabı okudun? Ne anlatıyor?",
+  "duyulan": "En son hangi kitabı okudun? Ne anlatıyor?",
+  "sn": 2.8
+ },
+ "a66ff947f": {
+  "kredi": 8,
+  "deneme": 2,
+  "oran": 0.944,
+  "soru": "Nutuk neyi anlatır?",
+  "duyulan": "Mutuk, neyi anlatır?",
+  "sn": 1.84
+ },
+ "a177c73e5": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.967,
+  "soru": "Beğendiğin bir yazar kim? Neden?",
+  "duyulan": "Beğendiğim bir yazar kim? Neden?",
+  "sn": 2.16
+ },
+ "a50e5154c": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.984,
+  "soru": "İstiklal Marşı’nın yazarını ve hangi ortamda yazıldığını anlat.",
+  "duyulan": "İstiklal maaşının yazarını ve hangi ortamda yazıldığını anlat.",
+  "sn": 4.0
+ },
+ "a1e5e50b4": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 0.955,
+  "soru": "Safahat kimin eseridir?",
+  "duyulan": "Sabahat, kimin eseridir?",
+  "sn": 1.76
+ },
+ "a9d180204": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Seni etkileyen bir filmi anlatır mısın?",
+  "duyulan": "Seni etkileyen bir filmi anlatır mısın?",
+  "sn": 1.92
+ },
+ "a62fd3d7e": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kitap okumak insana ne kazandırır?",
+  "duyulan": "Kitap okumak insana ne kazandırır?",
+  "sn": 2.08
+ },
+ "a9e1bc6ef": {
+  "kredi": 17,
+  "deneme": 1,
+  "oran": 0.965,
+  "soru": "Yunus Emre’nin \"Yaratılanı hoş gör, Yaradan’dan ötürü\" sözü sana ne anlatıyor?",
+  "duyulan": "Yunus Emrin'in yaratıdanı hoşgör, yaradandan ötürü sözü sana ne anlatıyor?",
+  "sn": 6.48
+ },
+ "a42d86844": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.982,
+  "soru": "Son bir ayda takip ettiğin bir haberi özetle ve yorumla.",
+  "duyulan": "Son bir ayda takip ettiğim bir haberi özetle ve yorumla.",
+  "sn": 3.6
+ },
+ "ad761efa6": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Siber güvenlik bir ülke için neden önemlidir?",
+  "duyulan": "Siber güvenlik bir ülke için neden önemlidir.",
+  "sn": 3.12
+ },
+ "a4511f2f2": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.981,
+  "soru": "Türkiye’nin depreme hazırlığı hakkında ne düşünüyorsun?",
+  "duyulan": "Türkiye'nin depremi hazırlığı hakkında ne düşünüyorsun?",
+  "sn": 2.8
+ },
+ "aae5fa333": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "Savunma sanayisinde yerli üretim neden önemlidir?",
+  "duyulan": "Savunma sanayisinde yerlüretim neden önemlidir?",
+  "sn": 3.44
+ },
+ "a11b64c50": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.973,
+  "soru": "İnsansız hava araçları kolluk görevini nasıl değiştirdi?",
+  "duyulan": "İhsansız hava araçları, kolluk görevinin nasıl değiştirdi?",
+  "sn": 3.52
+ },
+ "a128426ed": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.976,
+  "soru": "Yapay zekâ güvenlik alanında nasıl kullanılabilir? Riski var mı?",
+  "duyulan": "Yapay zeka güvenli kalanında nasıl kullanılabilir? Riski var mı?",
+  "sn": 4.24
+ },
+ "ab2dc3ee5": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Türkiye’nin en önemli sorunu sence nedir?",
+  "duyulan": "Türkiye'nin en önemli sorunu sence nedir?",
+  "sn": 2.96
+ },
+ "a5f5ac76d": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sosyal medyanın topluma etkisi nedir?",
+  "duyulan": "sosyal medyanın topluma etkisi nedir?",
+  "sn": 2.24
+ },
+ "a29ab2b40": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.916,
+  "soru": "Yapay zekâ insanların işini elinden alır mı?",
+  "duyulan": "Yapay zeka insanla müşini elinden alır mı?",
+  "sn": 2.72
+ },
+ "a7a587436": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.98,
+  "soru": "Gençlerin uyuşturucudan korunması için ne yapılmalı?",
+  "duyulan": "Gençlerin uyuşturucudan korunması için ne yapılmadı?",
+  "sn": 3.12
+ },
+ "a11f4e401": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kadına yönelik şiddet nasıl önlenir?",
+  "duyulan": "Kadına yönelik şiddet nasıl önlenir?",
+  "sn": 2.4
+ },
+ "a0a1eca72": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.909,
+  "soru": "İklim değişikliği güvenliği etkiler mi?",
+  "duyulan": "gittin değişikliği, güvenliği etkiler mi?",
+  "sn": 2.4
+ },
+ "a390b639e": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Düzensiz göç hakkında ne düşünüyorsun?",
+  "duyulan": "düzensiz göç hakkında ne düşünüyorsun?",
+  "sn": 1.84
+ },
+ "a18deee54": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.963,
+  "soru": "Beyin göçü nedir, neden olur?",
+  "duyulan": "Beyin güçü nedir, neden olur?",
+  "sn": 2.16
+ },
+ "a2c28bade": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Trafik kazaları nasıl azaltılır?",
+  "duyulan": "Trafik kazaları nasıl azaltılır?",
+  "sn": 2.24
+ },
+ "a09c0102e": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "NATO Zirvesi’nin Ankara’da yapılması neden önemliydi?",
+  "duyulan": "NATO Zirvesi'nin Ankara'da yapılması neden önemliydi.",
+  "sn": 3.6
+ },
+ "a8695c2cd": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Antalya’daki iklim konferansı (COP31) hakkında ne biliyorsun?",
+  "duyulan": "Antalya'daki iklim konferansı hakkında ne biliyorsun?",
+  "sn": 3.04
+ },
+ "a689a5c41": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Gündemden bir haber seç ve yorumla.",
+  "duyulan": "Gündemden bir haber seç ve yorumla.",
+  "sn": 2.56
+ },
+ "a78075c5d": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.981,
+  "soru": "Batan bir gemide altı kişi var, filikada dört kişilik yer var. Nasıl karar verirsin?",
+  "duyulan": "Batan bir gemide altı kişi var. Wilka'da dört kişilik yer var. Nasıl karar verirsin?",
+  "sn": 6.48
+ },
+ "a1ec65180": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "En yakın arkadaşının görevde hırsızlık yaptığını gördün. Ne yaparsın?",
+  "duyulan": "En yakın arkadaşının görevde hırsızlık yaptığını gördün. Ne yaparsın?",
+  "sn": 4.4
+ },
+ "a8e3284c1": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Adalet ile merhamet çatışırsa hangisini seçersin?",
+  "duyulan": "Adalet ile merhamet çatışırsa hangisini seçersin?",
+  "sn": 3.36
+ },
+ "a9f49c8bd": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.99,
+  "soru": "Adalet ile eşitlik aynı şey midir? Bir örnekle açıkla.",
+  "duyulan": "Adalet ile eşitlik aynı şey midir? Bir örnekle açıklam-",
+  "sn": 4.0
+ },
+ "a4d392f3c": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Çok para kazanmak mı, saygın biri olmak mı senin için daha önemli? Neden?",
+  "duyulan": "Çok para kazanmak mı, saygın biri olmak mı, senin için daha önemli. Neden?",
+  "sn": 6.56
+ },
+ "af567e22c": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sence disiplin nedir?",
+  "duyulan": "Sence disiplin nedir?",
+  "sn": 1.44
+ },
+ "a5ff53194": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Cesur olmak, hiç korkmamak mıdır?",
+  "duyulan": "Cesur olmak hiç korkmamak mıdır?",
+  "sn": 2.32
+ },
+ "af7662843": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.911,
+  "soru": "Görev sırasında sana rüşvet teklif edilirse ne yaparsın?",
+  "duyulan": "Yorayıp sırasında sana Rüşvet teklif edilirse ne yaparsın?",
+  "sn": 3.04
+ },
+ "a223cd529": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.983,
+  "soru": "Önündeki kalemi bize satmaya çalış. Bizi nasıl ikna edersin?",
+  "duyulan": "Ölündeki kalemi bize satmaya çalış. Bizi nasıl ikna edersin?",
+  "sn": 4.64
+ },
+ "a2137a93f": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.975,
+  "soru": "Bir günlüğüne görünmez olsan ne yapardın?",
+  "duyulan": "Bir günlüğüne görünmez olsan ve yapardın.",
+  "sn": 2.64
+ },
+ "af03cdefd": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Hayatında tek bir şeyi geri alabilsen neyi geri alırdın? Neden?",
+  "duyulan": "Hayatında tek bir şeyi geri alabilsen, neyi geri alırdın? Neden?",
+  "sn": 5.12
+ },
+ "a831db19d": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.966,
+  "soru": "Mülakatın sonunda komisyona sormak istediğin bir şey var mı?",
+  "duyulan": "Milakatın sonunda komisyona sormak istediğim bir şey var mı?",
+  "sn": 3.12
+ },
+ "a5f64e63a": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.944,
+  "soru": "Türkiye’nin kara komşuları hangileridir?",
+  "duyulan": "Türkiye'nin kara komşuları hangidir?",
+  "sn": 2.72
+ },
+ "a861902c2": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.977,
+  "soru": "Türkiye’nin jeopolitik konumu neden önemlidir?",
+  "duyulan": "Türkiye'nin geopolitik konumu neden önemlidir?",
+  "sn": 3.04
+ },
+ "ac26564de": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Türkiye’nin en yüksek dağı hangisidir?",
+  "duyulan": "Türkiye'nin en yüksek dağı hangisidir?",
+  "sn": 2.88
+ },
+ "a4685afb1": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.945,
+  "soru": "Göbeklitepe neden önemlidir?",
+  "duyulan": "Yöbekli tepe neden önemlidir.",
+  "sn": 2.08
+ },
+ "a4cb9f86f": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.945,
+  "soru": "Ankara neden başkent seçildi?",
+  "duyulan": "Ankara neden başkan seçildi?",
+  "sn": 1.84
+ },
+ "aa01271b0": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.984,
+  "soru": "Çanakkale Savaşı’nın önemi nedir?",
+  "duyulan": "Çanakkale Savaşı'nın önemin nedir?",
+  "sn": 2.32
+ },
+ "a7aabab67": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "30 Ağustos’ta neyi kutluyoruz?",
+  "duyulan": "Otuz Ağustos'ta neyi kutluyoruz?",
+  "sn": 2.16
+ },
+ "aedf50782": {
+  "kredi": 27,
+  "deneme": 3,
+  "oran": 0.632,
+  "soru": "15 Temmuz 2016’da ne oldu?",
+  "duyulan": "15 Temmuz 2016'da ne oldu?",
+  "sn": 2.64
+ },
+ "aae9c0524": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kuvvetler ayrılığı ne demektir?",
+  "duyulan": "Kuvvetler ayrılığı ne demektir?",
+  "sn": 2.0
+ },
+ "a1a19324f": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.959,
+  "soru": "Anayasa’nın ilk üç maddesi neyi söyler?",
+  "duyulan": "Anayasa'nın ilk üç matesi neyi söyler?",
+  "sn": 2.8
+ },
+ "a2fa40228": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 0.927,
+  "soru": "Demokrasi ne demektir?",
+  "duyulan": "Demokesi ne demektir?",
+  "sn": 1.68
+ },
+ "aa47d8e47": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Jandarma hangi bakanlığa bağlıdır?",
+  "duyulan": "Jandarma hangi bakanlığa bağlıdır?",
+  "sn": 2.32
+ },
+ "a4c591fe6": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "NATO nedir, Türkiye ne zaman üye oldu?",
+  "duyulan": "NATO nedir? Türkiye ne zaman üye oldu?",
+  "sn": 2.8
+ },
+ "ad4127540": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.957,
+  "soru": "Kıbrıs Barış Harekâtı neden yapıldı?",
+  "duyulan": "Kıbrıs barış hareketi neden yapıldı?",
+  "sn": 2.32
+ },
+ "ab480e1e3": {
+  "kredi": 17,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "Görev sürerken telsiz haberleşmesi kesildi. Sahada ekipler var. Ne yaparsın?",
+  "duyulan": "Görev sürerken telsiz haberleşmesi kesildi. Sağda ekipler var, ne yaparsın?",
+  "sn": 5.04
+ },
+ "a7293d7b6": {
+  "kredi": 22,
+  "deneme": 1,
+  "oran": 0.99,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: kriptolu haberleşme ve siber güvenlik.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, kriptolu haberleşme ve siber güvenlik.",
+  "sn": 7.36
+ },
+ "a8dda7ceb": {
+  "kredi": 20,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "Acil bir görev için helikopter bekleniyor ama kontrolde küçük bir şüphe gördün. Ne yaparsın?",
+  "duyulan": "Acil bir görev için Yerikopter bekleniyor ama kontrolde küçük bir şüphe gördün. Ne yaparsın?",
+  "sn": 6.0
+ },
+ "ae73c0c3b": {
+  "kredi": 28,
+  "deneme": 1,
+  "oran": 0.984,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: insansız hava araçlarının keşif ve arama kurtarmada kullanılması.",
+  "duyulan": "Brash'ınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, insansız hava araçlarının keşif ve arama kurtarmada kullanılması.",
+  "sn": 8.56
+ },
+ "a27fa1cde": {
+  "kredi": 22,
+  "deneme": 1,
+  "oran": 0.953,
+  "soru": "Bir personelin özlük işleminde hata yapıldığını ve hak kaybı olabileceğini fark ettin. Ne yaparsın?",
+  "duyulan": "Bir persöylün özlük işleminde hata yapıldığını ve hak kaybolabileceğini fark ettin. Ne yaparsın?",
+  "sn": 6.88
+ },
+ "a968e13de": {
+  "kredi": 31,
+  "deneme": 1,
+  "oran": 0.971,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: personel işlemlerinin elektronik ortama taşınması ve kişisel verilerin korunması.",
+  "duyulan": "Brash'ınla ilgili bir girişmeyi anlat ve yorumla. Örnek konu, personel işlemlerinin elektronik ortama taşınması ve kişisel verilerin korunması.",
+  "sn": 10.0
+ },
+ "a3198b9c5": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.988,
+  "soru": "Yıl sonuna yakın, belgesi eksik bir ödemenin hemen yapılması isteniyor. Ne yaparsın?",
+  "duyulan": "Yıl sonuna yakın, belgesi eksik bir ödeminin hemen yapılması isteniyor. Ne yaparsın?",
+  "sn": 6.08
+ },
+ "ab558aa07": {
+  "kredi": 24,
+  "deneme": 1,
+  "oran": 0.991,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: elektronik belge ve elektronik ödeme sistemleri.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, elektronik belge ve elektronik ödeme sistemleri",
+  "sn": 7.6
+ },
+ "aedc1d145": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Çalışma alanında iş makinesinin yakınında şüpheli bir cisim görüldü. Ne yaparsın?",
+  "duyulan": "Çalışma alanında, iş makinesinin yakınında şüpheli bir cisim görüldü. Ne yaparsın?",
+  "sn": 5.52
+ },
+ "a7913d96c": {
+  "kredi": 29,
+  "deneme": 1,
+  "oran": 0.992,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: uzaktan kumandalı robotların ve ölçümde insansız araçların kullanılması.",
+  "duyulan": "branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, uzaktan komandalı robotların ve ölçümde insansız araçların kullanılması",
+  "sn": 9.68
+ },
+ "a3ad9661c": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sayımda kayıtta görünen malzemenin bir kısmı depoda yok. Ne yaparsın?",
+  "duyulan": "Sayımda kayıtta görünen malzemenin bir kısmı depoda yok. Ne yaparsın?",
+  "sn": 3.84
+ },
+ "a6cd51f80": {
+  "kredi": 19,
+  "deneme": 1,
+  "oran": 0.958,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: karekod ile stok takibi.",
+  "duyulan": "Brash'ınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, karekot ile stock takibi.",
+  "sn": 6.88
+ },
+ "ac40bfa73": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.961,
+  "soru": "Sabah göreve çıkacak araçta fren sorunu buldun. Yedek parça da yok. Ne yaparsın?",
+  "duyulan": "Sabah gölebe çıkacak araçta fren sorunu buldum. Yedek parça da yok. Ne yaparsın?",
+  "sn": 5.36
+ },
+ "a26f5397b": {
+  "kredi": 26,
+  "deneme": 1,
+  "oran": 0.965,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: arızayı önceden haber veren elektronik teşhis sistemleri.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumda. Önnek konu, arızayı önceden haber veren elektronik teşhiz sistemleri.",
+  "sn": 7.76
+ },
+ "a414d96f4": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Törene bir saat kala önemli bir icracı hastalandı. Ne yaparsın?",
+  "duyulan": "Törene bir saat kala önemli bir icracı hastalandı. Ne yaparsın?",
+  "sn": 5.12
+ },
+ "a4fbd037b": {
+  "kredi": 22,
+  "deneme": 1,
+  "oran": 0.989,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: sayısal nota ve ses kayıt sistemleri.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, sayısal nota ve ses kayıt sistemleri.",
+  "sn": 8.32
+ },
+ "aa4fbbd09": {
+  "kredi": 19,
+  "deneme": 1,
+  "oran": 0.994,
+  "soru": "Aynı birlikten kısa sürede çok sayıda kişi mide bulantısı ve ishalle geldi. Ne yaparsın?",
+  "duyulan": "Aynı birlikten kısa sürede çok sayıda kişi mide bulantısı ve isalle geldi. Ne yaparsın?",
+  "sn": 6.64
+ },
+ "a6b302686": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.981,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: uzaktan sağlık hizmeti.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, Uzaktan Sağlık İzmeti.",
+  "sn": 6.4
+ },
+ "a3b079fa9": {
+  "kredi": 21,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Uzun süreli göreve çıkacak personelde tedavi edilmemiş ciddi bir diş sorunu buldun. Ne yaparsın?",
+  "duyulan": "Uzun süreli göreve çıkacak personelde tedavi edilmemiş, ciddi bir diş sorunu buldun. Ne yaparsın?",
+  "sn": 7.04
+ },
+ "a15d599da": {
+  "kredi": 22,
+  "deneme": 1,
+  "oran": 0.974,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: ağız içi dijital ölçü ve görüntüleme.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, Ağz içi dijital ölçü ve göründüleme.",
+  "sn": 7.68
+ },
+ "addd0b271": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.986,
+  "soru": "Soğukta saklanması gereken ilaçların dolabı gece arızalanmış. Ne yaparsın?",
+  "duyulan": "Soğukta saklanması gereken ilaçların dolabı gece ağrı zalanmış. Ne yaparsın?",
+  "sn": 5.2
+ },
+ "a320bc5c9": {
+  "kredi": 20,
+  "deneme": 1,
+  "oran": 0.949,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: ilaç takip sistemi ve karekod.",
+  "duyulan": "Bıraşınla ilgili bilgilişmeyi anlat ve yorumla. Örnek konu, İlaç Takip Sistemi ve Karekot",
+  "sn": 8.0
+ },
+ "a33994a7b": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "Sahada aynı anda üç yaralı var ve malzemen sınırlı. Nasıl hareket edersin?",
+  "duyulan": "Sağda aynı anda üç yaralı var ve malzemen sınırlı. Nasıl hareket edersin?",
+  "sn": 5.44
+ },
+ "a5a2e50c5": {
+  "kredi": 26,
+  "deneme": 1,
+  "oran": 0.943,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: sahada kanama durdurma malzemeleri ve simülasyonla eğitim.",
+  "duyulan": "Bıraşınla ilgili bilgilişmeyi anlat ve yorumla. Önne konu, Sağda kanama durdurma malzemeleri ve simülasyonla eğitim...",
+  "sn": 8.88
+ },
+ "ab380222d": {
+  "kredi": 18,
+  "deneme": 1,
+  "oran": 0.994,
+  "soru": "Laboratuvara gelen delil paketinin mührünün açılmış olduğunu gördün. Ne yaparsın?",
+  "duyulan": "laboratuara gelen delil paketinin mührünün açılmış olduğunu gördün. Ne yaparsın?",
+  "sn": 5.28
+ },
+ "ac8ecfa77": {
+  "kredi": 20,
+  "deneme": 1,
+  "oran": 0.989,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: taşınabilir analiz cihazları.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, taşınabilir analiz cihazları.",
+  "sn": 7.44
+ },
+ "aef2f09b6": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "Yarın göreve çıkacak arama köpeğinde halsizlik ve ateş var. Ne yaparsın?",
+  "duyulan": "Yarın göreve çıkacak arama köpeğinde hasizlik ve ateş var ve yaparsın.",
+  "sn": 4.72
+ },
+ "af59f6895": {
+  "kredi": 24,
+  "deneme": 1,
+  "oran": 0.991,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: hayvandan insana geçen hastalıkların erken takibi.",
+  "duyulan": "Bıraşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu, hayvandan insana geçen hastalıkların erken takibi.",
+  "sn": 7.76
+ },
+ "a6fb30966": {
+  "kredi": 28,
+  "deneme": 1,
+  "oran": 0.992,
+  "soru": "Kontrol ettiğin bir yapım işinde projeye uymayan malzeme kullanıldığını gördün. Yüklenici \"aynı işi görür\" diyor. Ne yaparsın?",
+  "duyulan": "Kontrol ettiğin bir yapım işinde projeye uymayan malzeme kullanıldığını gördün. Yüktenici, aynı işi görür diyor. Ne yaparsın?",
+  "sn": 9.44
+ },
+ "aa08ec935": {
+  "kredi": 27,
+  "deneme": 1,
+  "oran": 0.95,
+  "soru": "Branşınla ilgili bir gelişmeyi anlat ve yorumla. Örnek konu: yapı projelerinin üç boyutlu ortak model üzerinde hazırlanması.",
+  "duyulan": "Brash'ın ilgili bir gilişmeyi anlat ve yorumda. Örnek konu, yapı projelerinin 3 boyutlu ortak model üzerinde hazırlanması.",
+  "sn": 8.48
+ },
+ "a7f4d7eec": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.973,
+  "soru": "Astsubay olarak görevine devam edebilecekken neden subay olmak istiyorsun?",
+  "duyulan": "az subay olarak görevine devam edebilecekken neden subay olmak istiyorsun?",
+  "sn": 4.08
+ },
+ "a0e9f9d1b": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.923,
+  "soru": "Subay olursan beş yıl sonra kendini nerede görüyorsun?",
+  "duyulan": "Subay olursan, 5 yıl sonra kendinin her de görüyorsun.",
+  "sn": 4.88
+ },
+ "aa53a5868": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.967,
+  "soru": "Subay olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?",
+  "duyulan": "Subay olmak istemen hakkında, ailen, evlisen, eşinle düşünüyor.",
+  "sn": 4.24
+ },
+ "aa5268eef": {
+  "kredi": 24,
+  "deneme": 1,
+  "oran": 0.981,
+  "soru": "Yeni subay olarak atandığın birlikte tecrübeli bir astsubay, planının uygulanamayacağını söylüyor. Ne yaparsın?",
+  "duyulan": "Yeni subay olarak atandığın birlikte tecrübeli bir az subay, planının uygulanamayacağını söylüyor. Ne yaparsın?",
+  "sn": 7.36
+ },
+ "a060410cd": {
+  "kredi": 27,
+  "deneme": 3,
+  "oran": 0.937,
+  "soru": "Neden muvazzaf astsubay olmak istiyorsun?",
+  "duyulan": "Neden muvazaf az subay olmak istiyorsun?",
+  "sn": 2.56
+ },
+ "aa3d9910c": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 0.937,
+  "soru": "Muvazzaf astsubay olursan beş yıl sonra kendini nerede görüyorsun?",
+  "duyulan": "Muazzaf az subay olursan, 5 yıl sonra kendini nerede görüyorsun?",
+  "sn": 4.24
+ },
+ "a2735dac1": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.966,
+  "soru": "Muvazzaf astsubay olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?",
+  "duyulan": "Muvazzaf az subay olmak istemen hakkında ailen, evlisen, eşin ne düşünüyor?",
+  "sn": 5.28
+ },
+ "a4cdd2e2f": {
+  "kredi": 23,
+  "deneme": 1,
+  "oran": 0.985,
+  "soru": "Ekibine yeni katılan personel görevi öğrenmekte zorlanıyor ve arkadaşları ondan şikâyetçi. Ne yaparsın?",
+  "duyulan": "ekibine yeni katılan personel göreve öğrenmekte zorlanıyor ve arkadaşları ondan şikayetçi. Ne yaparsın?",
+  "sn": 6.72
+ },
+ "a2b4cb9e4": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.973,
+  "soru": "Neden muvazzaf subay olmak istiyorsun?",
+  "duyulan": "Neden muvazraf subay olmak istiyorsun?",
+  "sn": 2.0
+ },
+ "acee0a213": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.975,
+  "soru": "Muvazzaf subay olursan beş yıl sonra kendini nerede görüyorsun?",
+  "duyulan": "Muvazzaf subay olursan 5 yıl sonra kendini nerede görüyorsun?",
+  "sn": 4.0
+ },
+ "a723fb3e2": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.993,
+  "soru": "Muvazzaf subay olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?",
+  "duyulan": "Muvazzaf subay olmak istemen hakkında ailen, evlisen, eşin ne düşünüyor?",
+  "sn": 5.28
+ },
+ "a160c7e5e": {
+  "kredi": 19,
+  "deneme": 1,
+  "oran": 0.976,
+  "soru": "Aynı anda iki görev geldi ve personelin ikisine birden yetmiyor. Nasıl karar verirsin?",
+  "duyulan": "Aynı anda iki görev geldi ve Percenel'in ikisine birden yetmiyor. Nasıl karar verirsin?",
+  "sn": 6.0
+ }
+}
