@@ -39,9 +39,10 @@ const YAYIN_BAYRAKLARI = new Set([
   'patika-arka',
 ]);
 
-// SÜRÜMLE AÇILANLAR (16 Ara 2026, başkan: "yeni temayı herkese güncellemeyle beraber yayalım").
-// Mağazadan kurulan paket 1.0.48 ya da yenisiyse herkeste açık; eski pakette kapalı kalır. Paketin sürümü
-// runtimeVersion'dan okunur: expoConfig.version mağazasız güncellemeyle (OTA) değiştiği için kullanılmaz.
+// SÜRÜMLE AÇILACAKLAR (16 Ara 2026). Başkan gece kararı: "yeni temayı ve özellikleri herkese açma, bayraklar
+// şimdiki gibi yalnız belirli hesaplarda kalsın". Bu yüzden paketle KENDİLİĞİNDEN açılmaz; herkese açmak için
+// `uygulama_ayar.surum_1048_herkes` = "1" yazılır (yeni paket gerekmez, 1.0.48'den eski paketleri etkilemez).
+// Paketin sürümü runtimeVersion'dan okunur: expoConfig.version OTA ile değiştiği için kullanılmaz.
 const SURUM_1048 = new Set(['yeni-acik-tema', 'sade-adlar', 'giris-kutular', 'giris-klavye', 'yeni-logo', 'yatay', 'mulakat']);
 const PAKET_1048 = !!Updates.runtimeVersion && surumKucukMu('1.0.47', Updates.runtimeVersion);
 
@@ -63,8 +64,8 @@ async function sunucudaAcikMi(ad: string): Promise<boolean> {
   }
 }
 
-/** Sunucuya sormadan, ilk karede bilinen açık bayrak (gömülü liste ya da paketin sürümü). */
-export const yayindaAcik = (ad: string) => YAYIN_HERKESE && (YAYIN_BAYRAKLARI.has(ad) || (PAKET_1048 && SURUM_1048.has(ad)));
+/** Sunucuya sormadan, ilk karede bilinen açık bayrak (gömülü liste). */
+export const yayindaAcik = (ad: string) => YAYIN_HERKESE && YAYIN_BAYRAKLARI.has(ad);
 
 const ONBELLEK_ONEK = 'ozellik-kisi:';
 
@@ -82,6 +83,7 @@ export function ozellikBellekte(ad: string): boolean {
 export async function kisiselOzellikAcikMi(ad: string): Promise<boolean> {
   if (yayindaAcik(ad)) return true; // YAYIN: herkese açık (gömülü liste)
   if (await sunucudaAcikMi(ad)) return true; // YAYIN: sunucudan açılmış (build gerekmez)
+  if (PAKET_1048 && SURUM_1048.has(ad) && (await ayarOku('surum_1048_herkes'))?.trim() === '1') return true;
   try {
     if (!supabase) return false;
     const ham = (await ayarOku('ozellik_kisi'))?.trim();

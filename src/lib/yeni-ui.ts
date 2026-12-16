@@ -22,7 +22,7 @@ export function useNewUI(): boolean {
 // GİRİŞTEN ÖNCEKİ EKRANLAR (16 Ara): hesap yokken bayrak okunamaz. Bayrağı açık hesap bu telefonda
 // bir kez göründüyse cihaza işaret konur; giriş, kayıt ve şifre ekranları o telefonda yeni çizilir.
 const CIHAZ_ISARETI = 'yeni-ui-cihaz';
-// 1.0.48 paketinde tema herkese açık: ilk kurulumda da giriş ekranı ilk karede yeni gelir.
+// Bayrak gömülü yayın listesine girerse ilk kurulumda da giriş ekranı ilk karede yeni gelir.
 let cihazda: boolean | null = yayindaAcik(YENI_UI_BAYRAK) ? true : null;
 
 /** Yeni tema açık hesap görülünce cihazı işaretler (sekme düzeninden çağrılır). */

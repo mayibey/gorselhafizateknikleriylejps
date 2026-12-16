@@ -2,6 +2,13 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🌙 17 ARA GECE: BAŞKAN UYUYOR, ONAY İÇİN DURMA (aynen uygulanacak)
+- **Emir 1:** 1.0.48 derlemesini al, testler temizse Play ve App Store'a incelemeye gönder. Sınırlar: PARA HARCAMA; yeni tema ve özellikler HERKESE AÇILMAZ (bayraklar yalnız şimdiki hesaplarda); her adımdan sonra değerlendir; herkesi etkileyecek risk varsa o adımı atma.
+- **Emir 2 (mağaza bitince, sabaha kadar):** sırayla (a) Eksik Taraması'ndaki eksikler, nasıl gelişir, uygula; (b) içerik kalitesi ekranları; (c) bütün ekran ve içerikler; (d) anlatımı olmayan konuların anlatımı; (e) sorular. Her işten sonra sonucu eleştir, gerekirse ChatGPT/Gemini'den fikir al, karşılaştır, en iyisini uygula. Test et, kaydet. Sonunda ne bitti, ne kaldı kısa yaz (iki mağazanın durumu dahil).
+- **Karar:** `SURUM_1048` paketle kendiliğinden AÇILMIYOR. Herkese açmak için `uygulama_ayar.surum_1048_herkes`="1" (yalnız başkan açık söyleyince). TestFlight'taki 74 numaralı iPhone paketi herkese açıktı, İNCELEMEYE GÖNDERİLMEZ; 75 gider.
+- Instagram: sıfırlama maili girildi, SMS kodunu (sonu 1211) başkan yazmalı; yeni profil resmi hazır `scratchpad/instagram-profil-anka.png`.
+- Sitede gizlilik metni güncellendi (Gemini cümlesi), canlıda ölçüldü.
+
 ## 🟢 16 ARA GECE 8: 1.0.48 PAKETLERİ HAZIR, İNCELEMEYE GÖNDERİM BAŞKAN ONAYINI BEKLİYOR
 - Başkan (22:16): yeni tema 1.0.48 ile herkese; açılışta eski sürümdekiler mağazaya yönlensin; paketler bugün yüklensin; öncelik mülakat, eksik konular acelesiz.
 - Android 1.0.48 (kod 74) Play DAHİLİ TEST kanalında (üretimde hâlâ 1.0.46). iPhone 1.0.48 (74) EAS derlemesi ba2da5b4; TestFlight'a `scratchpad/ios-1048.sh` + `eas submit`.

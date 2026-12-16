@@ -86,7 +86,7 @@ console.log('BAYRAK DENETİMİ\n');
 let unutulan = 0;
 for (const [ad, adet] of [...kullanim].sort((a, b) => b[1] - a[1])) {
   if (yayinda.has(ad)) { console.log(`  ✅ ${ad.padEnd(20)} herkese açık        (${adet} yerde)`); continue; }
-  if (surumle.has(ad)) { console.log(`  🆕 ${ad.padEnd(20)} 1.0.48 ile herkese açık (${adet} yerde)`); continue; }
+  if (surumle.has(ad)) { console.log(`  🆕 ${ad.padEnd(20)} paketi 1.0.48+ olana surum_1048_herkes=1 ile açılır (${adet} yerde)`); continue; }
   if (KASITLI_KAPALI[ad]) { console.log(`  ⏸️  ${ad.padEnd(20)} bilerek kapalı      (${adet} yerde) — ${KASITLI_KAPALI[ad]}`); continue; }
   console.log(`  ⚠️  ${ad.padEnd(20)} YAYIN LİSTESİNDE YOK (${adet} yerde) — kullanıcı bunu GÖRMÜYOR!`);
   unutulan++;
