@@ -8,7 +8,7 @@
 - Başkan: mülakat "bugün yarın" herkese açılacak. Bekleyen karar: ücretsiz mi premium mu + "yay". Açmak için `ozellik_herkes` listesine `mulakat` ve `yeni-logo`.
 - Mülakat (39e9cb4, OTA 1.0.47 6ca5944d-fdde-49b1-9008-b1922b463c1c, 1.0.46 190189b3-5cdb-4e59-9870-d1abe6a8eca5): komisyon resimli prova, iPhone'da ses kaydı (Android'de yeni mağaza sürümü ister), klavye mikrofonuyla yazıya dökülen cevaba telefonda ücretsiz değerlendirme, "Bütün sorular" alanı. Bilgi sorusuna 100 üzerinden puan; kişisel soruya sayı YOK, yalnız geri bildirim (denendi, sayı yanıltıyordu). Telefonda denenmedi.
 - Eski temanın ana sayfasına "Mülakat Hazırlık" düğmesi eklendi (aynı bayrak).
-- Yeni logo (bayrak `yeni-logo`): açılışta 0,9 sn anka, bütün güncelleme ekranları, yeniden yükleme ekranı, giriş. Simge ve telefonun ilk açılış resmi app.json'da hazır, yeni mağaza sürümüyle çıkar (prebuild --clean).
+- Yeni logo (bd485d8, OTA 1.0.47 520735f7-642b-45b2-8bb5-05ec615efbe8, 1.0.46 aaafe7f9-130f-40fb-896a-ae231baa23cb, bayrak `yeni-logo`): açılışta 0,9 sn anka, bütün güncelleme ekranları, yeniden yükleme ekranı, giriş. Simge ve telefonun ilk açılış resmi app.json'da hazır, yeni mağaza sürümüyle çıkar (prebuild --clean).
 - Instagram profil resmi hazır: `scratchpad/yeni-logo/instagram-profil.png`. Bu bilgisayarda Instagram oturumu kapalı, başkanın girişi bekleniyor.
 
 ## 16 Ara — KONGRELER KONUSU UYGULAMADA (939b4cb, yalnız yeni tema, OTA 1.0.47 2dba4b5f, 1.0.46 c0710e61)
