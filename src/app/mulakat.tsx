@@ -25,7 +25,7 @@ import { SecimIzgara, SecimKarti } from '@/components/yeni-ui/secim';
 import { SEED_BRANCHES } from '@/db/seed';
 import { useDinletmeIzni } from '@/hooks/use-dinletme-izni';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
-import { KAYIT_VAR, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
+import { KAYIT_VAR, mikrofonIzniIste, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
 import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
@@ -33,6 +33,7 @@ import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, provalarOku, provaYaz, secimOku, secimYaz, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
+import { sorulariHazirla } from '@/lib/mulakat-ses';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useRutbe } from '@/lib/rutbe-context';
@@ -187,11 +188,21 @@ function AnaEkran({ secim }: { secim: Secim }) {
       };
     }, [secim.gecis]),
   );
+  // İZİN BÖLÜM AÇILIRKEN BİR KEZ (başkan): önce yapay zekâ izni, hemen ardından telefonun mikrofon izni.
+  const dinleAcik = useKisiselOzellik('mulakat-dinle');
+  const [izin, setIzin] = useDinletmeIzni();
+  const provaAdi = g.form === 'kart' ? 'Süreli prova' : 'Beş soruluk prova';
   return (
-    <YeniSayfa
-      baslik="Mülakat Hazırlık"
-      onGeri={geriDon}
-      altSabit={<Dugme metin={kilitli ? "Premium'a geç" : 'Komisyonun karşısına çık'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => prova('/mulakat?zarf=1')} />}>
+    <YeniSayfa baslik="Mülakat Hazırlık" onGeri={geriDon}>
+      <IzinPenceresi
+        acik={KAYIT_VAR && premium && dinleAcik && izin === null}
+        kapanmaz
+        onKapat={() => {}}
+        onSec={(v) => {
+          setIzin(v);
+          setTimeout(() => void mikrofonIzniIste(), 500); // pencere kapansın, telefonun izni onun üstüne gelmesin
+        }}
+      />
       <Bas
         onPress={() => {
           hafifDokun();
@@ -200,18 +211,27 @@ function AnaEkran({ secim }: { secim: Secim }) {
         accessibilityRole="button"
         accessibilityLabel={`${g.kisa}, ${bransAdi(secim.brans)}. Değiştir`}
         style={s.secimSerit}>
-        <View style={s.esnek}>
-          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu}>
-            {g.kisa}
-          </Yazi>
-          <Yazi boyut={13.5} renk={R.soluk}>
-            {bransAdi(secim.brans)} branşı
-          </Yazi>
-        </View>
+        <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu} style={s.esnek}>
+          {g.kisa}, {bransAdi(secim.brans)}
+        </Yazi>
         <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
           Değiştir
         </Yazi>
       </Bas>
+
+      <View style={s.komisyon}>
+        <Image source={KOMISYON} style={s.komisyonResim} contentFit="cover" contentPosition="top" accessible={false} />
+        <View style={s.komisyonYazi}>
+          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityRole="header">
+            Komisyon sana sorsun
+          </Yazi>
+          <Yazi boyut={13.5} renk={R.soluk}>
+            Soruyu sesli duyarsın, sesli cevaplarsın. Sistem güçlü ve eksik yanlarını söyler.
+          </Yazi>
+          <Dugme metin={kilitli ? "Premium'a geç" : 'Komisyonun karşısına çık'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => prova('/mulakat?zarf=1')} />
+          <Dugme tur="sade" kucuk ikon={kilitli ? 'lock' : 'timer-sand'} metin={provaAdi} onPress={() => prova('/mulakat?prova=1')} />
+        </View>
+      </View>
 
       <Bas
         onPress={() => {
@@ -219,56 +239,33 @@ function AnaEkran({ secim }: { secim: Secim }) {
           router.push('/mulakat?nasil=1');
         }}
         accessibilityRole="button"
-        accessibilityLabel={`Mülakat nasıl geçer? Geçme puanı ${g.gecme}`}
+        accessibilityLabel={`Mülakat nasıl geçer? Geçme notu ${g.gecme}`}
         style={s.nasil}>
-        <View style={s.gecme}>
-          <Yazi boyut={26} agirlik="cokKalin" renk={R.altinKoyu}>
-            {g.gecme}
-          </Yazi>
-          <Yazi boyut={11.5} agirlik="kalin" renk={R.altinKoyu}>
-            geçme notu
-          </Yazi>
-        </View>
-        <View style={s.esnek}>
-          <Yazi boyut={16} agirlik="cokKalin">
-            Mülakat nasıl geçer?
-          </Yazi>
-          <Yazi boyut={13} renk={R.soluk}>
-            Komisyon neye puan veriyor, o gün nelere dikkat edeceksin
-          </Yazi>
-        </View>
-        <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
+        <MaterialCommunityIcons name="information-outline" size={24} color={R.altinKoyu} />
+        <Yazi boyut={15.5} agirlik="kalin" style={s.esnek}>
+          Mülakat nasıl geçer?
+        </Yazi>
+        <Yazi boyut={13.5} agirlik="kalin" renk={R.altinKoyu}>
+          Geçme notu {g.gecme}
+        </Yazi>
+        <MaterialCommunityIcons name="chevron-right" size={22} color={R.altinKoyu} />
       </Bas>
 
-      <Bolum ad="1. Komisyon sana sorsun" />
-      <Bas
-        onPress={() => {
-          hafifDokun();
-          prova('/mulakat?zarf=1');
-        }}
-        accessibilityRole="button"
-        accessibilityLabel={`Komisyonun karşısına çık${kilitli ? ", premium'a özel" : ''}`}
-        style={s.komisyon}>
-        <Image source={KOMISYON} style={s.komisyonResim} contentFit="cover" />
-        <View style={s.komisyonYazi}>
-          <View style={s.esnek}>
-            <Yazi boyut={16.5} agirlik="cokKalin" renk={R.yesilKoyu}>
-              Komisyonun karşısına çık
+      <Bolum
+        ad="Sorular ve cevapları"
+        sag={
+          <Bas onPress={() => router.push('/mulakat?hepsi=1')} accessibilityRole="button" accessibilityLabel="Bütün soruları gör" hitSlop={12}>
+            <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
+              Hepsini gör
             </Yazi>
-            <Yazi boyut={13.5} renk={R.soluk} style={s.karneNeden}>
-              Rastgele bir soru sorulur, sesli cevap verirsin. Sistem güçlü yanlarını, eksiklerini ve ne eklemen gerektiğini söyler.
-            </Yazi>
-          </View>
-          <MaterialCommunityIcons name={kilitli ? 'lock' : 'chevron-right'} size={kilitli ? 20 : 24} color={R.altinKoyu} />
-        </View>
-      </Bas>
-      <Dugme tur="sade" kucuk ikon={kilitli ? 'lock' : 'timer-sand'} metin={g.form === 'kart' ? 'Düşünme süreli prova yap' : 'Beş soruluk tam prova yap'} onPress={() => prova('/mulakat?prova=1')} />
-
-      <Bolum ad="2. Sorular ve cevapları" />
-      <Yazi boyut={14} renk={R.soluk} style={s.metin}>
-        {kilitli ? 'Her sorunun örnek cevabı ve cevabı nasıl kuracağın hazır. Premium üyeler hepsini açık görür.' : 'Her soruda örnek cevap ve cevabı nasıl kuracağın var.'}
-      </Yazi>
-      <Dugme tur="ikinci" ikon="format-list-bulleted" metin="Bütün soruları gör" onPress={() => router.push('/mulakat?hepsi=1')} />
+          </Bas>
+        }
+      />
+      {kilitli ? (
+        <Yazi boyut={14} renk={R.soluk} style={s.metin}>
+          Her sorunun örnek cevabı hazır. Premium üyeler hepsini açık görür.
+        </Yazi>
+      ) : null}
       <Kart style={s.listeKart}>
         {KONULAR.map((x, i) => {
           const bu = liste.filter((k) => k.konu === x.k);
@@ -518,7 +515,9 @@ function ZarfEkrani({ secim, konu }: { secim: Secim; konu: Konu | null }) {
   useEffect(() => {
     let iptal = false;
     void zarfDagit(secim, konu, son).then((x) => {
-      if (!iptal) setZarflar(x);
+      if (iptal) return;
+      setZarflar(x);
+      sorulariHazirla(x.map((k) => k.soru)); // soru gelince ses beklemesin
     });
     return () => {
       iptal = true;
@@ -641,15 +640,27 @@ const BAKILAN = ['İlk cümlede soruya doğrudan cevap ver.', 'Neden öyle düş
 
 const sure = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
 
+function IzinPenceresi({ acik, onKapat, onSec, kapanmaz }: { acik: boolean; onKapat: () => void; onSec: (v: boolean) => void; kapanmaz?: boolean }) {
+  return (
+    <Pencere acik={acik} onKapat={onKapat} kapanmaz={kapanmaz} baslik="Cevabını yapay zekâ dinlesin">
+      <Yazi boyut={15} style={s.karneNeden}>
+        Sesli cevabın Google’ın yapay zekâsına gönderilir. Güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini söyler. Kaydını biz saklamayız.
+      </Yazi>
+      <Dugme metin="İzin veriyorum" onPress={() => onSec(true)} />
+      <Dugme tur="sade" kucuk metin="İzin vermeden devam et" onPress={() => onSec(false)} />
+    </Pencere>
+  );
+}
+
 /** `izin`: yapay zekâ dinlesin mi; null = henüz sorulmadı, ilk kayıtta bir kez sorulur. */
-function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKaydi; dinleAcik: boolean; izin: boolean | null; onIzin: (v: boolean) => void; onBasla: () => void }) {
+function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKaydi; dinleAcik: boolean; izin: boolean | null | undefined; onIzin: (v: boolean) => void; onBasla: () => void }) {
   const [sor, setSor] = useState(false);
   const basla = () => {
     onBasla();
     void kayit.baslat();
   };
   const sec = (v: boolean) => {
-    const ilk = izin === null;
+    const ilk = izin == null;
     setSor(false);
     onIzin(v);
     if (ilk) setTimeout(basla, 350); // pencere kapansın, telefonun mikrofon izni onun üstüne gelmesin
@@ -662,7 +673,7 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
         onPress={() => {
           hafifDokun();
           if (suruyor) void kayit.bitir();
-          else if (dinleAcik && izin === null) setSor(true);
+          else if (dinleAcik && izin == null) setSor(true);
           else basla();
         }}
         accessibilityRole="button"
@@ -682,23 +693,14 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
         {kayit.hata ?? (dinleAcik && izin ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.')}
       </Yazi>
-      {dinleAcik && izin !== null && !suruyor ? (
+      {dinleAcik && izin != null && !suruyor ? (
         <Bas onPress={() => setSor(true)} accessibilityRole="button" hitSlop={10} style={s.izinBag}>
           <Yazi boyut={13.5} agirlik="kalin" renk={R.yesil}>
             {izin ? 'Yapay zekâ dinlemesini kapat' : 'Yapay zekâ dinlesin, daha ayrıntılı değerlendirsin'}
           </Yazi>
         </Bas>
       ) : null}
-      <Pencere acik={sor} onKapat={() => setSor(false)} baslik="Cevabını yapay zekâ dinlesin mi?">
-        <Yazi boyut={15} style={s.karneNeden}>
-          İzin verirsen mülakat kayıtların Google’ın yapay zekâsına gönderilir. Söylediklerini yazıya döker, güçlü ve eksik yanlarını söyler. Kayıtlarını biz saklamayız.
-        </Yazi>
-        <Yazi boyut={14} renk={R.soluk} style={s.karneNeden}>
-          İzin vermezsen değerlendirmeyi telefonun yapar, bu kadar ayrıntılı olmaz. Seçimini kayıt düğmesinin altından istediğin zaman değiştirebilirsin.
-        </Yazi>
-        <Dugme metin="İzin veriyorum" onPress={() => sec(true)} />
-        <Dugme tur="ikinci" metin="Hayır, telefonum değerlendirsin" onPress={() => sec(false)} />
-      </Pencere>
+      <IzinPenceresi acik={sor} onKapat={() => setSor(false)} onSec={sec} />
     </Kart>
   );
 }
@@ -1027,7 +1029,9 @@ function ProvaEkrani({ secim }: { secim: Secim }) {
   const basla = () => {
     setCevaplar([]);
     setSira(0);
-    setDeste(provaSec(secim));
+    const d = provaSec(secim);
+    sorulariHazirla(d.map((k) => k.soru));
+    setDeste(d);
   };
 
   if (!deste)
@@ -1159,9 +1163,8 @@ const s = StyleSheet.create({
   ustCizgi: { borderTopWidth: 1, borderTopColor: R.kenar },
   gecis: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 64, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart },
   gecisSecili: { backgroundColor: R.yesilAcik, borderColor: R.yesil },
-  secimSerit: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56, paddingHorizontal: 4 },
-  nasil: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 14, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
-  gecme: { alignItems: 'center', minWidth: 70 },
+  secimSerit: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44, paddingHorizontal: 4 },
+  nasil: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 52, paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   halka: { alignSelf: 'center', marginTop: 12, width: 200, height: 200 },
   kilitNot: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 4 },
   halkaIc: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
@@ -1175,8 +1178,8 @@ const s = StyleSheet.create({
   olcum: { gap: 5 },
   resim: { width: '100%', aspectRatio: 1080 / 633, borderRadius: 20 },
   komisyon: { borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
-  komisyonResim: { width: '100%', aspectRatio: 2.2, borderTopLeftRadius: 19, borderTopRightRadius: 19 },
-  komisyonYazi: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 14 },
+  komisyonResim: { width: '100%', aspectRatio: 2.7, borderTopLeftRadius: 19, borderTopRightRadius: 19 },
+  komisyonYazi: { gap: 8, padding: 14, paddingBottom: 8 },
   puanKart: { gap: 18 },
   yan: { flexDirection: 'row', gap: 9 },
   karne: { flexDirection: 'row', alignItems: 'center', gap: 12 },

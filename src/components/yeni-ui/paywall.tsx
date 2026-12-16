@@ -71,7 +71,7 @@ export function YeniPaywall({
   const islemde = planlar.some((x) => x.mesgul);
   return (
     <YeniSayfa
-      baslik="Tam Erişim"
+      baslik="Premium"
       alt="Tek paket, uygulamadaki her şey dahil"
       onGeri={onGeri}
       geriIkon="close"

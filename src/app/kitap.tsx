@@ -12,6 +12,7 @@ import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, Spacing } from '@/constants/theme';
 import { KILIT_AKTIF } from '@/constants/urunler';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { kitapNotlari, kitapNotuKaydet } from '@/lib/brans-kitap';
 import { imzaliUrller } from '@/lib/imzali-url';
 import { useKisiselOzellik } from '@/lib/ozellik';
@@ -36,6 +37,7 @@ export default function KitapScreen() {
   const { yol, baslik } = useLocalSearchParams<{ yol?: string; baslik?: string }>();
   const [durum, setDurum] = useState<'yukleniyor' | 'hazir' | 'hata'>('yukleniyor');
   const [html, setHtml] = useState<string | null>(null);
+  useFiligranGizle(durum !== 'hazir');
   const pdfB64 = useRef<string | null>(null);
   const notlar = useRef<Record<number, unknown>>({});
   const baslangicSayfa = useRef(1);

@@ -213,7 +213,7 @@ export const GECIS_KARTLARI: Record<Gecis, Kart[]> = {
       takip: ['Astsubay olunca eski arkadaşlarına emir vereceksin, zorlanır mısın?', 'Kazanamazsan ne yaparsın?'] },
     { id: 'x-ua-arkadas', tur: 'liderlik', soru: 'Astsubay oldun. Eskiden birlikte uzmanlık yaptığın arkadaşın verdiğin görevi ağırdan alıyor. Ne yaparsın?',
       adimlar: ['Baş başa konuş.', 'Beklentini açıkça söyle.', 'Herkese aynı davran.', 'Devam ederse kuralı işlet.'],
-      ornek: 'Önce baş başa konuşur, arkadaşlığımızın sürdüğünü ama görevde herkese eşit davranmak zorunda olduğumu söylerim. Görevi neden zamanında istediğimi de açıklarım. Tekrar ederse başkasına ne yapıyorsam ona da onu yaparım. Birine ayrıcalık tanırsam bütün ekibin güvenini kaybederim.',
+      ornek: 'Önce baş başa konuşur, arkadaşlığımızın sürdüğünü ama görevde herkese eşit davranmak zorunda olduğumu söylerim. Görevi neden zamanında istediğimi de açıklarım. Tekrar ederse başkasına hangi kuralı uyguluyorsam ona da onu uygularım. Birine ayrıcalık tanırsam bütün ekibin güvenini kaybederim.',
       takip: ['Arkadaşın sana küserse ne yaparsın?'] },
   ],
   'asb-sb': [
@@ -327,8 +327,8 @@ const BRANS: Record<string, BransVeri> = {
   tabip: {
     gorev: 'Tabip olarak personelin sağlığını koruyor, hastalık ve yaralanmada ilk müdahaleyi yönetiyoruz. Sağlıklı personel, göreve hazır birlik demektir.',
     durum: 'Aynı birlikten kısa sürede çok sayıda kişi mide bulantısı ve ishalle geldi. Ne yaparsın?',
-    durumAdim: ['Ağır durumdakileri ayır ve tedaviye başla.', 'Ortak yiyecek ve suyu araştır.', 'Komutanı ve sağlık makamlarını bilgilendir.', 'Örnek alınmasını sağla, yayılmayı önle.'],
-    durumOrnek: 'Önce hastaları durumlarına göre ayırır, ağır olanlara hemen müdahale ederim. Aynı anda ne yediklerini ve içtiklerini sorarım. Ortak bir kaynaktan şüphelenirsem o yiyeceğin ve suyun kullanımını durdurmak için komutanı bilgilendiririm. Örnek alınmasını ve sağlık makamlarına bildirim yapılmasını sağlarım. Yeni hasta gelip gelmediğini izlerim.',
+    durumAdim: ['Ağır durumdakileri ayır ve tedaviye başla.', 'Ortak yiyecek ve suyu araştır.', 'Komutanı ve sağlık makamlarını bilgilendir.', 'Numune alınmasını sağla, yayılmayı önle.'],
+    durumOrnek: 'Önce hastaları durumlarına göre ayırır, ağır olanlara hemen müdahale ederim. Aynı anda ne yediklerini ve içtiklerini sorarım. Ortak bir kaynaktan şüphelenirsem o yiyeceğin ve suyun kullanımını durdurmak için komutanı bilgilendiririm. Numune alınmasını ve sağlık makamlarına bildirim yapılmasını sağlarım. Yeni hasta gelip gelmediğini izlerim.',
     gelisme: 'uzaktan sağlık hizmeti',
     gelismeOrnek: 'Uzaktan sağlık hizmeti, hastaneye uzak birliklerde uzman görüşüne hızlı ulaşmayı sağlayabilir. Yine de muayenenin yerini her zaman tutmaz. Hastanın bilgilerinin güvenli iletilmesi de şarttır. Ben bu imkânı, hastayı nereye ve ne kadar hızlı göndereceğimize karar verirken yararlı buluyorum.',
   },

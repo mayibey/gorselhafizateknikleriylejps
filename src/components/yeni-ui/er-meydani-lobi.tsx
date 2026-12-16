@@ -136,7 +136,7 @@ export function KanunSeciciYeni({
         brans.map((k) => <SeciciSatir key={k.id} secili={set.has(k.id)} ad={k.ad} onPress={() => toggle(k.id)} />)
       ) : (
         <Yazi boyut={13.5} renk={R.soluk} style={s.bosBrans}>
-          Branşın seçili değil. Profil, Ayarlar bölümünden branşını seçersen branş kanunların burada çıkar.
+          Branşın seçili değil. Profil ekranındaki Ayarlar bölümünden branşını seçersen branş kanunların burada çıkar.
         </Yazi>
       )}
     </View>

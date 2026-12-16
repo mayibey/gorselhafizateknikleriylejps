@@ -247,7 +247,7 @@ export default function SinavScreen() {
         setIndex(0);
       }
       kartlariYukle();
-    })();
+    })().catch(() => setHata(true));
   }, [lawIdNum, testNum, kartlariYukle, genelModu, genelNo, genelBlok, kaynakBrans, yeniDenemeler, rutbe]);
 
   /**
@@ -537,7 +537,7 @@ export default function SinavScreen() {
   const hedef = soru && secilen !== null ? kartHedefi(soru) : null;
 
   // Premium kilidi: erişim yoksa içerik gösterme (yukarıdaki effect paywall'a yönlendiriyor).
-  if (kilitli) return null;
+  if (kilitli || (genelPremium && uyelikYukleniyor)) return null;
 
   return (
     <SafeAreaView style={[styles.safe, yeniUI && styles.safeYeni]} edges={yeniUI && !hata && !bos && sorular && !bitti ? ['top', 'left', 'right'] : ['top', 'left', 'right', 'bottom']}>

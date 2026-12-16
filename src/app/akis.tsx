@@ -110,7 +110,8 @@ export default function AkisScreen() {
   const bolumModu = bolumId != null && bolumId !== '';
   const kanunModu = lawId != null && lawId !== '';
   const zayifModu = mod === 'zayif'; // geri-bes oturumu (zayıf mevzi kuyruğu)
-  const { premium } = useUyelik();
+  const { premium, yukleniyor: uyelikYukleniyor } = useUyelik();
+  const cevapKilit = useRef(false); // çift dokunuş aynı kartı iki kez yazıp sıradakini atlamasın
   // GECE KARARLARI A2/A3/A4/A5 (bayraklı — yalnız başkan + Ahmet Samet).
   // YENİ AÇIK TEMA (15 Ara 2026, başkan A'yı seçti): görünüm yeni-ui/kart.tsx'te.
   const yeniUI = useNewUI();
@@ -357,9 +358,10 @@ export default function AkisScreen() {
       .catch(() => setHata(true));
   }, [zayifModu, bolumModu, bolumId, kanunModu, lawId, kart, maddeKart, kapsam, premium, router, geceKarari]);
 
+  // Üyelik okunmadan başlama: premium üye ilk anda "premium değil" sayılıp ödeme ekranına gidiyordu.
   useEffect(() => {
-    yukle();
-  }, [yukle]);
+    if (!uyelikYukleniyor) yukle();
+  }, [yukle, uyelikYukleniyor]);
 
   // Kuyruk gelince BİR KEZ: bu kanun inmiş mi? İnmemişse indirmeyi teklif et (akış devam
   // eder; "İndirmeden devam" derse eskisi gibi akıtarak çalışır). Zayıf kuyruğu karma
@@ -382,8 +384,9 @@ export default function AkisScreen() {
   }
 
   async function cevapla(cevap: SrsCevap) {
-    if (!queue) return;
+    if (!queue || cevapKilit.current) return;
     const card = queue[index];
+    cevapKilit.current = true;
     try {
       setCevapHatasi(false);
       await recordReview(card.id, card.kutu, cevap);
@@ -392,6 +395,8 @@ export default function AkisScreen() {
     } catch {
       // Buton kilitlenmez; kullanıcı tekrar deneyebilir.
       setCevapHatasi(true);
+    } finally {
+      cevapKilit.current = false;
     }
   }
 

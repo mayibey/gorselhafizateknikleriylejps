@@ -102,6 +102,12 @@ export function AuthEkrani() {
     }
   }
 
+  // Yazmaya başlayınca eski uyarı kalkar (kutular doluyken "E-posta ve şifre gir" yazısı duruyordu).
+  const yaz = (ayarla: (m: string) => void) => (m: string) => {
+    setMesaj(null);
+    ayarla(m);
+  };
+
   async function gonder() {
     if (!eposta.trim() || !sifre) {
       setMesaj({ tip: 'hata', metin: 'E-posta ve şifre gir.' });
@@ -165,11 +171,11 @@ export function AuthEkrani() {
         kayitMi={kayitMi}
         onMod={(k) => modDegis(k ? 'kayit' : 'giris')}
         eposta={eposta}
-        onEposta={setEposta}
+        onEposta={yaz(setEposta)}
         sifre={sifre}
-        onSifre={setSifre}
+        onSifre={yaz(setSifre)}
         sifreTekrar={sifreTekrar}
-        onSifreTekrar={setSifreTekrar}
+        onSifreTekrar={yaz(setSifreTekrar)}
         sartlar={sartlar}
         onSartlar={() => setSartlar((x) => !x)}
         onSartlarAc={() => router.push({ pathname: '/yasal', params: { tip: 'sartlar' } })}

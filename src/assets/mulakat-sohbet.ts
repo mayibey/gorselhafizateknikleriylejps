@@ -97,7 +97,7 @@ export const KONULAR: {
       ['"Hayatta en hakiki mürşit ilimdir" sözünü açıkla.', 'İnsana en doğru yolu bilimin gösterdiğini söyler. Karar verirken söylentiye ya da alışkanlığa değil, bilgiye dayanmamızı ister. Görevde delile dayanarak çalışmamız da bu anlayışın sonucudur.'],
       ['"Egemenlik kayıtsız şartsız milletindir" ne demektir?', 'Ülkeyi yönetme gücünün hiçbir kişiye ya da aileye değil, millete ait olması demektir. 1921 Anayasası’nda yer aldı, bugünkü Anayasa’nın 6. maddesinde de vardır. Millet bu gücü seçimle ve yetkili organları eliyle kullanır.'],
       ['Misak-ı Millî nedir?', 'Millî Ant demektir. Son Osmanlı Mebusan Meclisi 28 Ocak 1920’de kabul etti. Türk yurdunun sınırlarını ve tam bağımsızlık isteğini açıkladı. Millî Mücadele’nin hedefini gösteren temel belgedir.'],
-      ['Lozan Antlaşması neden önemlidir?', '24 Temmuz 1923’te imzalandı ve yeni Türk devletinin bağımsızlığı dünyaca tanındı. Kapitülasyonlar kaldırıldı. Sevr’in yerini aldığı için savaş meydanındaki başarının masada onaylanması sayılır.'],
+      ['Lozan Antlaşması neden önemlidir?', '24 Temmuz 1923’te imzalandı ve yeni Türk devletinin bağımsızlığı dünyaca tanındı. Kapitülasyonlar kaldırıldı. Savaş meydanındaki başarımız masada da kabul edildi ve Sevr’in yerini bu antlaşma aldı.'],
       ['Atatürk’ün hangi özelliği seni en çok etkiliyor?', 'En zor günde bile umudunu kaybetmemesi ve hazırlıklı olması beni etkiliyor. Samsun’a çıktığında elinde büyük bir ordu yoktu ama ne yapacağını biliyordu. Okumaya verdiği önemi de örnek alıyorum.', 'Nutuk hangi olayla başlar? (19 Mayıs 1919, Samsun’a çıkış)'],
     ],
   },
@@ -130,7 +130,7 @@ export const KONULAR: {
       ['Trafik kazaları nasıl azaltılır?', 'Denetim, eğitim ve güvenli yol birlikte gerekir. Kazalarda en büyük pay sürücü hatasındadır. Ben emniyet kemeri ve hız kuralına önce kendim uyarım, çünkü vatandaş bizim ne yaptığımıza bakıyor.'],
       ['NATO Zirvesi’nin Ankara’da yapılması neden önemliydi?', 'Zirve 7-8 Temmuz 2026’da Ankara’da toplandı. Üye ülkeler, birine yapılan saldırının hepsine yapılmış sayılacağını söyleyen 5. maddeye bağlılıklarını yineledi. Ev sahipliği, Türkiye’nin ittifaktaki yerini ve güvenlik konusundaki ağırlığını gösterdi.', 'NATO’ya ne zaman üye olduk? (1952)'],
       ['Antalya’daki iklim konferansı (COP31) hakkında ne biliyorsun?', 'Birleşmiş Milletler’in iklim konferansı Kasım 2026’da Antalya’da yapıldı. İklim değişikliğine uyum ve finansman gibi konularda bazı kararlar alındı ama ortak siyasi metinde anlaşma sağlanamadı. Bence bu, ülkelerin ekonomik çıkarlarını uzlaştırmanın ne kadar zor olduğunu gösteriyor.', 'Sen günlük hayatında çevre için ne yapıyorsun?'],
-      ['Gündemden bir haber seç ve yorumla.', 'Cevabını şöyle kur: "Bu hafta şu haberi okudum. Olay şu. Önemli, çünkü şunu etkiliyor. Ben de şöyle düşünüyorum." Mülakattan önceki günlerde biri Türkiye’den, biri dünyadan iki haber seçip sesli çalış.', 'Bu haberi nereden okudun?'],
+      ['Gündemden bir haber seç ve yorumla.', 'Cevabını şöyle kur: "Bu hafta şu haberi okudum. Olay şu. Önemli, çünkü şunu etkiliyor. Ben de şöyle düşünüyorum." Mülakattan önceki günlerde biri Türkiye’den, biri dünyadan, biri güvenlikle ilgili üç haber seçip sesli çalış.', 'Bu haberi nereden okudun?'],
     ],
   },
   {

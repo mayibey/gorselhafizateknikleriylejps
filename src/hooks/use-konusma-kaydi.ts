@@ -20,6 +20,7 @@ export const TANIMA_VAR = Platform.OS !== 'web' && requireOptionalNativeModule('
 // Paket, yerel parça yokken içe aktarılınca hata verir; yalnız varsa yüklenir.
 const M: Modul | null = TANIMA_VAR ? (require('expo-speech-recognition') as { ExpoSpeechRecognitionModule: Modul }).ExpoSpeechRecognitionModule : null;
 
+export const konusmaIzniIste = async (): Promise<void> => void (await M?.requestPermissionsAsync());
 const sil = (l: string[]) => l.forEach((u) => void FileSystem.deleteAsync(u, { idempotent: true }).catch(() => {}));
 const normalMod = () => setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true, shouldPlayInBackground: false }).catch(() => {});
 /** Bu hatalarda konuşma sürüyor sayılır, tanıma yeniden açılır. */

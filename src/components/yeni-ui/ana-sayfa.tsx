@@ -335,7 +335,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
           <View style={s.satir}>
             <Image source={GORSEL.kitaplar} style={s.kitapMini} resizeMode="contain" />
             <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.esnek} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
-              JSPS yolculuğun başlasın!
+              Çalışmaya başla!
             </Yazi>
           </View>
           <Yazi boyut={14} renk={R.soluk}>

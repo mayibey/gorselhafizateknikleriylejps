@@ -23,6 +23,8 @@ export type YeniZayifProps = {
   onSekme: (s: ZayifSekme) => void;
   /** null = yükleniyor. */
   veri: ZayifVeri | null;
+  hata?: boolean;
+  onTekrar?: () => void;
   onCalis: () => void;
   karttanCalis: (lawId: number, cardId: number) => void;
   onDenemelere: () => void;
@@ -50,7 +52,7 @@ function Denemeler({ p }: { p: YeniZayifProps }) {
   const zayif = p.veri;
   // Kanun grupları katlanır; ilk grup açık başlar.
   const [acikKanunlar, setAcikKanunlar] = useState<Set<number> | null>(null);
-  if (zayif === null) return <DurumKart />;
+  if (zayif === null) return <DurumKart hata={p.hata} onTekrar={p.onTekrar} />;
   if (zayif.ozet.toplamDeneme === 0)
     return <BosDurum ikon="chart-line" baslik="Henüz yeterli veri yok" metin="Kart çalış ya da deneme çöz. Zorlandığın kartlar burada toplanır." />;
 

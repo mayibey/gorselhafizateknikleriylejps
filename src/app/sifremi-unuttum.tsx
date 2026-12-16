@@ -55,7 +55,7 @@ export default function SifremiUnuttumScreen() {
       const m = e instanceof Error ? e.message : '';
       setHata(
         /security|rate|seconds|too many/i.test(m)
-          ? 'Çok sık kod istedin — güvenlik için biraz bekle, birkaç dakika sonra tekrar dene.'
+          ? 'Çok sık kod istedin. Birkaç dakika bekleyip tekrar dene.'
           : 'Gönderilemedi. E-posta adresini kontrol edip tekrar dene.',
       );
     } finally {

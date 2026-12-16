@@ -29,15 +29,19 @@ export default function ZayifMevzilerScreen() {
   const yeniAd = useKisiselOzellik('sade-adlar');
   const yeniUI = useNewUI();
   const [veri, setVeri] = useState<ZayifVeri | null>(null);
+  const [hata, setHata] = useState(false);
   const [sekme, setSekme] = useState<'denemeler' | 'oyunlar'>('denemeler');
 
-  useFocusEffect(
-    useCallback(() => {
-      void zayifVeriYukle(kanunErisilebilir)
-        .then(setVeri)
-        .catch(() => setVeri(null));
-    }, [kanunErisilebilir]),
-  );
+  const yukle = useCallback(() => {
+    setHata(false);
+    void zayifVeriYukle(kanunErisilebilir)
+      .then(setVeri)
+      .catch(() => {
+        setVeri(null);
+        setHata(true);
+      });
+  }, [kanunErisilebilir]);
+  useFocusEffect(yukle);
 
   const kartAc = (lawId: number, cardId: number) =>
     router.push({ pathname: '/akis', params: { lawId: String(lawId), kart: String(cardId) } });
@@ -49,6 +53,8 @@ export default function ZayifMevzilerScreen() {
         sekme={sekme}
         onSekme={setSekme}
         veri={veri}
+        hata={hata}
+        onTekrar={yukle}
         onCalis={() => router.push({ pathname: '/akis', params: { mod: 'zayif' } })}
         karttanCalis={kartAc}
         onDenemelere={() => router.push('/tatbikat')}

@@ -14,6 +14,7 @@ import { AciklamaMetni } from '@/components/sinav/aciklama-metni';
 import { SoruMetni } from '@/components/sinav/soru-metni';
 import { hafifDokun } from '@/lib/dokunus';
 import type { KartSoru } from '@/lib/sinav';
+import { useYatayEkran } from '@/lib/yatay';
 
 import { Bas, golge, R, Yazi } from './ortak';
 
@@ -66,6 +67,7 @@ export function YeniSoru({
   onGeri: () => void;
   onIleri: () => void;
 }) {
+  const yatay = useYatayEkran();
   const altKenar = useSafeAreaInsets().bottom; // ekranın altı buraya ait: çekmece rengi en alta kadar iner
   const soru = sorular[index];
   const secilen = secimler[index] ?? null;
@@ -197,6 +199,7 @@ export function YeniSoru({
           key={`c${index}`}
           style={[
             s.cekmece,
+            yatay && s.cekmeceYatay,
             { backgroundColor: dogruMu ? R.yesilKoyu : R.kirmiziKoyu, paddingBottom: 10 + altKenar },
             { transform: [{ translateY: acilma.interpolate({ inputRange: [0, 1], outputRange: [60, 0] }) }] },
           ]}>
@@ -259,6 +262,8 @@ const s = StyleSheet.create({
   sikMetin: { flex: 1, minWidth: 0 },
   altBos: { paddingHorizontal: 14, paddingTop: 8, paddingBottom: 10 },
   cekmece: { maxHeight: '52%', borderTopLeftRadius: 24, borderTopRightRadius: 24, paddingHorizontal: 14, paddingTop: 14, paddingBottom: 10, gap: 9 },
+  // Yan ekranda yükseklik az: sabit parçalar yüksekliğin çoğunu yerdi, açıklamaya bir satır kalıyordu.
+  cekmeceYatay: { maxHeight: '82%', paddingTop: 10, gap: 6 },
   aciklamaKaydir: { flexShrink: 1, flexGrow: 0 },
   aciklamaIc: { gap: 6 },
   sonucSatir: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },

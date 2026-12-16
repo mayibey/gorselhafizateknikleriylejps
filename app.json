@@ -20,7 +20,7 @@
       "bundleIdentifier": "app.mevzujsps.ios",
       "supportsTablet": true,
       "requireFullScreen": true,
-      "buildNumber": "74",
+      "buildNumber": "75",
       "icon": "./assets/images/mevzu-icon-1024.png",
       "usesAppleSignIn": true,
       "associatedDomains": [
@@ -35,7 +35,7 @@
     },
     "android": {
       "package": "app.mevzujsps.android",
-      "versionCode": 74,
+      "versionCode": 75,
       "googleServicesFile": "./google-services.json",
       "allowBackup": false,
       "permissions": [

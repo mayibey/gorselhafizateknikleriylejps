@@ -95,7 +95,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
   const soz =
     toplam === null
       ? eksik.length === 0 ? 'Akıcı konuştun.' : 'Önce bunları düzelt, sonra yeniden anlat.'
-      : ilgisiz ? 'Cevabın sorunun konusuna değmedi. Örneğe bak, sonra yeniden anlat.'
+      : ilgisiz ? 'Cevabın sorunun konusuna değinmedi. Örneğe bak, sonra yeniden anlat.'
       : !bilgi ? (toplam >= 85 ? 'Anlatışın iyi.' : toplam >= 60 ? 'Anlatışın fena değil, eksikleri tamamla.' : 'Anlatışını toparla, sonra yeniden anlat.')
       : toplam >= 85 ? 'Çok iyi. Komisyonun karşısında da böyle anlat.' : toplam >= 65 ? 'İyi bir cevap, küçük eksikleri var.' : toplam >= 40 ? 'Temeli var, eksik kalanları tamamla.' : 'Örneğe bak, sonra yeniden anlat.';
   return { toplam, etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı', soz, guclu, eksik, ekle };

@@ -20,6 +20,7 @@ export type YeniAltinOzetProps = {
   /** Branş kitabı henüz yüklenmemiş. */
   bransHazirlaniyor: boolean;
   onAc: (k: BransKitap) => void;
+  onTekrar: () => void;
 };
 
 export function YeniAltinOzet(p: YeniAltinOzetProps) {
@@ -61,7 +62,7 @@ export function YeniAltinOzet(p: YeniAltinOzetProps) {
           )}
         </Bas>
       ))}
-      {!p.yukleniyor && p.bransHazirlaniyor ? (
+      {!p.yukleniyor && p.bransHazirlaniyor && p.liste.length > 0 ? (
         <View style={[s.kart, s.pasif]}>
           <View style={s.halka}>
             <MaterialCommunityIcons name="progress-clock" size={o(24)} color={R.soluk} />
@@ -77,7 +78,7 @@ export function YeniAltinOzet(p: YeniAltinOzetProps) {
         </View>
       ) : null}
       {!p.yukleniyor && p.liste.length === 0 ? (
-        <BosDurum ikon="wifi-off" baslik="Kitap listesi alınamadı" metin="Bağlantını kontrol edip tekrar dene." />
+        <BosDurum ikon="wifi-off" baslik="Kitap listesi alınamadı" metin="Bağlantını kontrol edip tekrar dene." dugme={{ metin: 'Tekrar dene', onPress: p.onTekrar }} />
       ) : null}
     </YeniSayfa>
   );

@@ -201,7 +201,7 @@ function SonucSatiri({ x, q, kilitli, ilk, son, onPress }: { x: AramaSonuc; q: s
     <Bas
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel={`${ad}, ${x.kanun}${kilitli ? ', Tam Erişim ile açılır' : ''}`}
+      accessibilityLabel={`${ad}, ${x.kanun}${kilitli ? ', Premium ile açılır' : ''}`}
       style={[s.sonuc, ilk && s.ilk, son && s.son]}>
       <View style={s.esnek}>
         <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
@@ -212,7 +212,7 @@ function SonucSatiri({ x, q, kilitli, ilk, son, onPress }: { x: AramaSonuc; q: s
         </Yazi>
         {kilitli ? (
           <Yazi boyut={13.5} agirlik="yari" renk={R.altinKoyu} style={s.parca}>
-            Tam Erişim ile açılır
+            Premium ile açılır
           </Yazi>
         ) : (
           <Parca metin={x.snippet} q={q} />

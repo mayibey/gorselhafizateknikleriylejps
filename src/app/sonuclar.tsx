@@ -32,6 +32,7 @@ import {
   type DenemeTakim,
   type SiraSatiri,
 } from '@/lib/deneme-servis';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
@@ -66,6 +67,7 @@ export default function SonuclarScreen() {
   const [sekme, setSekme] = useState<'sonuclarim' | 'siralama'>(ilkSekme === 'siralama' ? 'siralama' : 'sonuclarim');
   const [liste, setListe] = useState<DenemeSonuc[] | null>(null);
   const [acik, setAcik] = useState<string | null>(ac ?? null);
+  useFiligranGizle(sekme === 'siralama' || acik === null); // yalnız açılan denemenin yanlış soruları filigranlı
 
   useFocusEffect(
     useCallback(() => {

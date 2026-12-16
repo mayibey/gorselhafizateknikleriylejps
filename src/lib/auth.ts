@@ -233,7 +233,7 @@ async function tarayiciIleGiris(provider: 'google' | 'apple', queryParams?: Reco
   // Supabase dönüşü `?code=...#` formatında gelir (code query'de, sonda boş fragment).
   const params = paramAyikla(sonuc.url);
   if (params.error || params.error_description) {
-    throw new Error(`OAuth hata: ${params.error_description ?? params.error}`);
+    throw new Error('Giriş tamamlanamadı. Tekrar dene.');
   }
   if (params.code) {
     await oturumKoduIsle(params.code); // dedup'lu (deep-link ile yarışırsa çift işlenmez)

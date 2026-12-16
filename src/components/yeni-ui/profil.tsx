@@ -264,7 +264,7 @@ export function YeniProfil() {
             Ödüllerim
           </Yazi>
           <Yazi boyut={12.5} renk={R.soluk} numberOfLines={2}>
-            {odul > 0 ? `${odul} ödül kazandın` : 'Bir kanunun bütün testlerini tam puanla bitir, ilk takdirini kazan'}
+            {odul > 0 ? `${odul} ödül kazandın` : 'Bir kanunun bütün testlerini tam puanla bitir, ilk belgeni kazan'}
           </Yazi>
         </View>
         <Ok />

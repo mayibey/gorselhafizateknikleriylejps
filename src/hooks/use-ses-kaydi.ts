@@ -12,7 +12,7 @@ import { ozellikBellekte, useKisiselOzellik } from '@/lib/ozellik';
 import { sesiOlc, type SesOlcumu } from '@/lib/ses-olcumu';
 import { surumEnAz } from '@/lib/surum-en-az';
 
-import { TANIMA_VAR, useKonusmaKaydi } from './use-konusma-kaydi';
+import { konusmaIzniIste, TANIMA_VAR, useKonusmaKaydi } from './use-konusma-kaydi';
 
 export const KAYIT_VAR = Platform.OS !== 'android' || surumEnAz('1.0.48');
 
@@ -184,3 +184,6 @@ function useYalnizKayit(): SesKaydi {
 
 /** Konuşma tanıma parçası varsa (1.0.48) kayıt yazıya da çevrilir. Seçim uygulama açılırken bir kez yapılır. */
 export const useSesKaydi: () => SesKaydi = TANIMA_VAR ? useKonusmaKaydi : useYalnizKayit;
+
+/** Bölüm açılırken telefonun mikrofon iznini ister; sonuç kayda basınca yeniden okunur. */
+export const mikrofonIzniIste = (): Promise<unknown> => (TANIMA_VAR ? konusmaIzniIste() : requestRecordingPermissionsAsync()).catch(() => {});

@@ -57,6 +57,8 @@ export const golge = {
   elevation: 3,
 } as const;
 
+/** Playfair rakamları varsayılan olarak küçük harf boyunda ("Deneme 1" ezik duruyordu): tam boy rakam. */
+const RAKAM: TextStyle = { fontVariant: ['lining-nums'] };
 type Agirlik = 'orta' | 'yari' | 'kalin' | 'cokKalin' | 'serif';
 const FONT: Record<Agirlik, string> = {
   orta: 'Inter_500Medium',
@@ -76,7 +78,7 @@ export function Yazi({
 }: TextProps & { boyut?: number; agirlik?: Agirlik; renk?: string; style?: StyleProp<TextStyle> }) {
   return (
     <Text
-      style={[{ fontSize: o(boyut), lineHeight: o(Math.round(boyut * 1.3)), color: renk, fontFamily: FONT[agirlik] }, style]}
+      style={[{ fontSize: o(boyut), lineHeight: o(Math.round(boyut * 1.3)), color: renk, fontFamily: FONT[agirlik] }, agirlik === 'serif' && RAKAM, style]}
       {...rest}
     />
   );

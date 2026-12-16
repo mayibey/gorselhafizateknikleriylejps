@@ -40,6 +40,7 @@ import { otaGuncellemeUygula } from '@/lib/ota';
 import { useEkranKoruma } from '@/lib/ekran-koruma';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
 import { kisiselOzellikAcikMi, useKisiselOzellik } from '@/lib/ozellik';
+import { useFiligranGizliMi } from '@/lib/filigran-durum';
 import { filigranAdi, isimSorunu } from '@/lib/isim-dogrula';
 import { IsimTamamla } from '@/components/profil/isim-tamamla';
 import { SinavSonucSor } from '@/components/profil/sinav-sonuc-sor';
@@ -306,7 +307,8 @@ function RootNavigator() {
   const segments = useSegments();
   // Oyunlar sekmenin içinde oynandığı için o sekme de listede (başkan, 15 Ara: ana sayfada filigran gereksiz).
   const yolParca = segments as string[];
-  const filigranEkrani = FILIGRANLI_EKRANLAR.has((yolParca[0] === '(tabs)' ? yolParca[1] : yolParca[0]) ?? '');
+  const filigranGizli = useFiligranGizliMi(); // oyun menüsü, konu listesi gibi içeriksiz anlar
+  const filigranEkrani = !filigranGizli && FILIGRANLI_EKRANLAR.has((yolParca[0] === '(tabs)' ? yolParca[1] : yolParca[0]) ?? '');
   const router = useRouter();
   // TUR SONU ÖDEME EKRANI (17 Kas 2026, başkan; bayrak 'odeme-tur-sonu'): yeni hesap uygulama turunu
   // bitirince ödeme ekranı BİR KEZ kendiliğinden açılır (ilk gün indirimi o an geçerli; kapatmak serbest).

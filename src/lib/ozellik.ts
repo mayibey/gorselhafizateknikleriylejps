@@ -54,6 +54,7 @@ async function sunucudaAcikMi(ad: string): Promise<boolean> {
   try {
     if (sunucuListe) return sunucuListe.has(ad);
     const ham = (await ayarOku('ozellik_herkes'))?.trim();
+    if (ham == null) return false; // okunamadı (bağlantı): boş listeyi saklama, sonraki sorguda yeniden dene
     const dizi = ham ? (JSON.parse(ham) as string[]) : [];
     sunucuListe = new Set(Array.isArray(dizi) ? dizi : []);
     return sunucuListe.has(ad);

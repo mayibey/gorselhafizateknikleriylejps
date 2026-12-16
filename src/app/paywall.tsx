@@ -77,11 +77,11 @@ export default function PaywallScreen() {
   const yeniUI = useNewUI();
   if (yeniUI) {
     return Platform.OS === 'web' ? (
-      <YeniSayfa baslik="Tam Erişim" onGeri={() => router.back()} geriIkon="close" ortala>
+      <YeniSayfa baslik="Premium" onGeri={() => router.back()} geriIkon="close" ortala>
         <BosDurum
           ikon="cellphone-arrow-down"
           baslik="Satın alma telefonda yapılır"
-          metin="Tam Erişimi App Store ya da Google Play uygulamasından alabilirsin."
+          metin="Premium üyeliği App Store ya da Google Play uygulamasından alabilirsin."
         />
       </YeniSayfa>
     ) : (
@@ -241,7 +241,7 @@ function PaywallIcerik() {
       const sonuc = await satinAlmaDogrula(purchase.productId, token);
       if (!sonuc.ok) throw new Error('Sunucu doğrulaması başarısız.');
       await yenile();
-      setMesaj({ tip: 'basari', metin: 'Satın alma tamamlandı — erişimin açıldı.' });
+      setMesaj({ tip: 'basari', metin: 'Satın alma tamamlandı. Erişimin açıldı.' });
     } catch (e) {
       // Sunucunun NET reddi (başka hesaba bağlı / yükseltme şartı) → mesajı olduğu gibi göster.
       if (e instanceof DogrulamaReddi) {
@@ -252,7 +252,7 @@ function PaywallIcerik() {
         tip: 'hata',
         metin: __DEV__
           ? `Doğrulama hatası: ${e instanceof Error ? e.message : e}`
-          : 'Ödemen alındı ve kaydedildi. Doğrulama şu an tamamlanamadı — birkaç dakika sonra "Satın alımları geri yükle" ile erişimin açılır.',
+          : 'Ödemen alındı ve kaydedildi. Doğrulama şu an tamamlanamadı. Birkaç dakika sonra "Satın alımları geri yükle" ile erişimin açılır.',
       });
     } finally {
       setIslemUrun(null);
@@ -484,7 +484,7 @@ function PaywallIcerik() {
       await yenile();
       setMesaj(
         dogrulandi > 0
-          ? { tip: 'basari', metin: 'Satın alımların doğrulandı — erişimin açıldı.' }
+          ? { tip: 'basari', metin: 'Satın alımların doğrulandı. Erişimin açıldı.' }
           : {
               tip: 'hata',
               metin:
@@ -501,6 +501,7 @@ function PaywallIcerik() {
 
   if (yeniUI) {
     const pasif = (urun: string) => !connected || (!!islemUrun && islemUrun !== urun);
+    // Fiyat mağazadan gelmeden satın alma düğmesi açılmaz.
     const plan = (id: string, ad: string, f: string, alt: string, dugme: string, onAl: () => void, eski?: string): YeniPlan => ({
       id,
       ad,
@@ -509,7 +510,7 @@ function PaywallIcerik() {
       alt,
       dugme,
       mesgul: islemUrun === id,
-      pasif: pasif(id),
+      pasif: pasif(id) || f === '—',
       onAl,
     });
     const planlar: YeniPlan[] = [];

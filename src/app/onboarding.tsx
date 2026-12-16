@@ -75,7 +75,7 @@ function GorevAdim({ onTamam }: { onTamam: () => void }) {
   }, []);
 
   async function kaydet() {
-    if (!brans) return setHata('Branşını seç.');
+    if (!brans) return setHata(rutbe ? 'Branşını seç.' : 'Rütbeni ve branşını seç.');
     if (!rutbe) return setHata('Rütbeni/statünü seç.');
     setHata(null);
     setMesgul(true);

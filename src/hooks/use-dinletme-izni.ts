@@ -7,16 +7,16 @@ import { useCallback, useEffect, useState } from 'react';
 
 const ANAHTAR = 'mulakat-dinletme-izni';
 
-/** null = henüz sorulmadı. */
-export function useDinletmeIzni(): [boolean | null, (v: boolean) => void] {
-  const [izin, setIzin] = useState<boolean | null>(null);
+/** null = henüz sorulmadı, undefined = telefondan okunuyor. */
+export function useDinletmeIzni(): [boolean | null | undefined, (v: boolean) => void] {
+  const [izin, setIzin] = useState<boolean | null | undefined>(undefined);
   useEffect(() => {
     let iptal = false;
     AsyncStorage.getItem(ANAHTAR)
       .then((x) => {
-        if (!iptal && x !== null) setIzin((o) => o ?? x === '1');
+        if (!iptal) setIzin((o) => o ?? (x === null ? null : x === '1'));
       })
-      .catch(() => {});
+      .catch(() => !iptal && setIzin((o) => o ?? null));
     return () => {
       iptal = true;
     };

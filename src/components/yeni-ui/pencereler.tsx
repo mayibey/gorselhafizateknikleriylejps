@@ -33,7 +33,7 @@ type Ortak = { onizleme?: boolean };
 export function IndirSorPenceresi({ acik = true, ad, boyut, onIndir, onVazgec, onizleme }: Ortak & { acik?: boolean; ad: string; boyut: string; onIndir: () => void; onVazgec: () => void }) {
   return (
     <YeniPencere acik={acik} onKapat={onVazgec} ad="Kanun indirme" onizleme={onizleme}>
-      <PencereBaslik ikon="download-outline" baslik="Bu kanun henüz inmedi" metin={`${ad} içeriği (görseller ve sesli anlatım, ${boyut}) telefonunda yok. İndirince kartlar anında açılır ve sesler kesilmez.`} />
+      <PencereBaslik ikon="download-outline" baslik="Bu kanun henüz indirilmedi" metin={`${ad} içeriği (görseller ve sesli anlatım, ${boyut}) telefonunda yok. İndirince kartlar anında açılır ve sesler kesilmez.`} />
       <PencereDugmeler ana={{ metin: `İndir (${boyut})`, onPress: onIndir, ikon: 'download' }} ikinci={{ metin: 'Vazgeç', onPress: onVazgec }} />
     </YeniPencere>
   );
@@ -190,12 +190,12 @@ export function SinavSonucuYeni({
           JSPS · 10 EKİM 2026
         </Yazi>
         <Yazi boyut={24} agirlik="serif" renk={R.yesilKoyu} accessibilityRole="header">
-          {duzenleme ? 'Sınav sonucunuzu düzenleyin' : 'Sınav sonucunuzu bizimle paylaşmak ister misiniz?'}
+          {duzenleme ? 'Sınav sonucunu düzenle' : 'Sınav sonucunu bizimle paylaşmak ister misin?'}
         </Yazi>
         <Yazi boyut={14.5} renk={R.soluk}>
           {duzenleme
-            ? 'Yanlış girdiyseniz düzeltip kaydedin; önceki cevabınızın yerine geçer.'
-            : 'Kaç aldığınızı paylaşırsanız hazırlık içeriklerimizi buna göre geliştireceğiz. Bilgileriniz yalnızca istatistik için kullanılır, adınız hiçbir yerde yayınlanmaz.'}
+            ? 'Yanlış girdiysen düzeltip kaydet. Önceki cevabının yerine geçer.'
+            : 'Kaç aldığını paylaşırsan hazırlık içeriklerimizi buna göre geliştireceğiz. Bilgilerin yalnızca istatistik için kullanılır, adın hiçbir yerde yayınlanmaz.'}
         </Yazi>
       </View>
 
@@ -204,21 +204,21 @@ export function SinavSonucuYeni({
           <Yazi boyut={14} agirlik="kalin">
             Rütbe
           </Yazi>
-          <SecimKutuYeni ikonsuz ikon="shield-account-outline" metin={rutbeler.find((x) => x.k === rutbe)?.ad ?? 'Seçin'} bos={!rutbe} onPress={() => setAcikSecim('rutbe')} />
+          <SecimKutuYeni ikonsuz ikon="shield-account-outline" metin={rutbeler.find((x) => x.k === rutbe)?.ad ?? 'Seç'} bos={!rutbe} onPress={() => setAcikSecim('rutbe')} />
         </View>
         <View style={s.ayrac} />
         <View style={s.sutun}>
           <Yazi boyut={14} agirlik="kalin">
             Branş
           </Yazi>
-          <SecimKutuYeni ikonsuz ikon="briefcase-outline" metin={bransAdlari?.find((x) => x.k === brans)?.ad ?? (bransAdlari ? 'Seçin' : 'Önce rütbe')} bos={!brans} onPress={() => bransAdlari && setAcikSecim('brans')} />
+          <SecimKutuYeni ikonsuz ikon="briefcase-outline" metin={bransAdlari?.find((x) => x.k === brans)?.ad ?? (bransAdlari ? 'Seç' : 'Önce rütbe')} bos={!brans} onPress={() => bransAdlari && setAcikSecim('brans')} />
         </View>
       </View>
       <SecimYeni acik={acikSecim === 'rutbe'} baslik="Rütbe" secenekler={[...rutbeler]} deger={rutbe} onSec={(k) => { onRutbe(k); setAcikSecim(null); }} onKapat={() => setAcikSecim(null)} />
       <SecimYeni acik={acikSecim === 'brans' && !!bransAdlari} baslik="Branş" secenekler={bransAdlari ? [...bransAdlari] : []} deger={brans} onSec={(k) => { onBrans(k); setAcikSecim(null); }} onKapat={() => setAcikSecim(null)} />
 
       <Yazi boyut={14} agirlik="kalin">
-        Sonucunuz
+        Sonucun
       </Yazi>
       <Cipler
         esit

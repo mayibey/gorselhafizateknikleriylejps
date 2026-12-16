@@ -29,6 +29,7 @@ import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
 import { hafifDokun } from '@/lib/dokunus';
 import { imzaliAktif, imzaliUriSync, imzaliYenidenDene } from '@/lib/imzali-cache';
 import { SES_HIZLARI, sesHizDurum } from '@/lib/ses-hiz';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { useYatayEkran } from '@/lib/yatay';
 import { useNewUI } from '@/lib/yeni-ui';
 
@@ -65,6 +66,7 @@ export default function KonuEkrani() {
 }
 
 function KonuListe() {
+  useFiligranGizle(true);
   const [okunan, setOkunan] = useState<number[]>([]);
   useFocusEffect(
     useCallback(() => {
@@ -164,6 +166,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
   const calDurAl = useCallback((f: (() => void) | null) => void (calDur.current = f), []);
   const hizAl = useCallback((f: (() => void) | null) => void (hizDegis.current = f), []);
   const bitti = sira >= kuyruk.length;
+  useFiligranGizle(bitti);
   const k = kuyruk[Math.min(sira, kuyruk.length - 1)];
   const uri = gorselUri(k.gorsel);
   // Sıradaki görsel önceden istensin, beklenmesin.
@@ -193,7 +196,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
     .activeOffsetX([-20, 20])
     .failOffsetY([-15, 15])
     .onEnd((e) => {
-      if (!gorundu) return; // görsel görünene kadar kaydırma kilitli
+      if (!gorundu && !hata) return; // görsel görünene kadar kaydırma kilitli (yüklenemezse açık)
       if (e.translationX <= -SWIPE_ESIK && sira + 1 < kuyruk.length) git(sira + 1);
       else if (e.translationX >= SWIPE_ESIK && sira > 0) git(sira - 1);
     });
@@ -235,7 +238,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
           <GestureDetector gesture={kaydir}>
             <View style={[s.gorselSar, { width: en, height: en * 1.5 }]} collapsable={false}>
               <Pressable
-                disabled={!uri}
+                disabled={!uri && !hata}
                 onPress={() => {
                   if (hata) {
                     setHata(false);
@@ -246,7 +249,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
                 accessibilityLabel={hata ? 'Görseli yeniden yükle' : `${k.baslik} görseli, büyütmek için dokun`}
                 style={s.esnek}>
                 {uri && !hata ? (
-                  <Image key={k.no} source={{ uri }} style={s.esnek} contentFit="contain" transition={150} onLoad={() => setGorundu(true)} onError={() => setHata(true)} />
+                  <Image key={`${sira}-${k.no}`} source={{ uri }} style={s.esnek} contentFit="contain" transition={150} onLoad={() => setGorundu(true)} onError={() => setHata(true)} />
                 ) : (
                   <View style={[s.esnek, s.bekle]}>
                     {hata ? <MaterialCommunityIcons name="refresh" size={30} color={R.yesilKoyu} /> : <ActivityIndicator color={R.yesil} />}
@@ -313,7 +316,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
             }}
           />
           <KararDugmeleri
-            acik={gorundu}
+            acik={gorundu || hata}
             hata={false}
             onOgrendim={() => {
               void okunduYaz(k.no);

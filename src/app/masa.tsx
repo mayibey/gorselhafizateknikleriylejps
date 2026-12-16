@@ -1,3 +1,4 @@
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import * as FileSystem from 'expo-file-system/legacy';
 import { useRouter } from 'expo-router';
@@ -79,6 +80,8 @@ export default function MasaEkrani() {
   const [html, setHtml] = useState<string | null>(null);
   const [kayit, setKayit] = useState<string | null>(null); // JSON (sunucudaki ilerleme) — '{}' = yok
   const [hata, setHata] = useState(false);
+  const [deneme, setDeneme] = useState(0); // "Tekrar dene" sayacı
+  useFiligranGizle(hata);
   const [satir, setSatir] = useState(0);
   // Açılış sahnesi en az 5 sn dursun (başkan: "logo gibi olsun, yazılar okunsun").
   const [minSure, setMinSure] = useState(false);
@@ -159,7 +162,7 @@ export default function MasaEkrani() {
       donanim?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [bransYukleniyor, uyelikYukleniyor, premium]);
+  }, [bransYukleniyor, uyelikYukleniyor, premium, deneme]);
 
   // "Karta git" (başkan, 30 Eyl): check-up analizindeki eksik maddeden uygulamadaki konu kartına. Karargâh'taki
   // maddeKartinaGit ile aynı seçim: o kanun + o madde numaralı kartlar, özet/ayırt görseli olmayan önce.
@@ -239,7 +242,13 @@ export default function MasaEkrani() {
             hata={hata}
             hataBaslik="Sayfa yüklenemedi"
             hataMetin="İnternet bağlantını kontrol edip tekrar dene."
-            dugme={{ metin: 'Geri dön', onPress: () => router.back() }}
+            dugme={{
+              metin: 'Tekrar dene',
+              onPress: () => {
+                setHata(false);
+                setDeneme((n) => n + 1);
+              },
+            }}
           />
         )}
       </WebCerceve>

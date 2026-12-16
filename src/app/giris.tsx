@@ -40,7 +40,7 @@ export default function GirisScreen() {
     try {
       await girisYap();
     } catch (e) {
-      setHata(e instanceof Error ? e.message : 'Bilinmeyen hata');
+      setHata(e instanceof Error ? e.message : 'Giriş yapılamadı. Tekrar dene.');
     } finally {
       setMesgul(false);
     }

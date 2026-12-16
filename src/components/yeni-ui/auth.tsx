@@ -351,7 +351,7 @@ export function YeniHesap(a: YeniHesapProps) {
         </Kart>
       ) : (
         <>
-          <Dugme metin="Gmail ile giriş yap" tur="ikinci" ikon="google" onPress={a.onGiris} yukleniyor={a.mesgul} />
+          <Dugme metin="Google ile giriş yap" tur="ikinci" ikon="google" onPress={a.onGiris} yukleniyor={a.mesgul} />
           {a.hata ? (
             <View style={[s.mesaj, s.mesajHata]} accessibilityRole="alert">
               <MaterialCommunityIcons name="alert-circle-outline" size={o(20)} color={R.kirmiziKoyu} />

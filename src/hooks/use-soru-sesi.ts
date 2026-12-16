@@ -6,13 +6,13 @@ import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
 import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
 import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
+import { soruDosyasi, soruSesiGetir, soruSesiHazirMi } from '@/lib/mulakat-ses';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
-/** Hazır sesin adresi bu sürede gelmezse telefonun sesi okur. */
+/** Hazır ses bu sürede inmezse telefonun sesi okur. */
 const BEKLE_MS = 3000;
 
 export type SoruSesi = {
@@ -53,9 +53,7 @@ function useKovaAdresi(yol: string | null): string | null {
 }
 
 export function useSoruSesi(soru: string): SoruSesi {
-  // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
-  const dosya = MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')];
-  const yol = dosya ? `mulakat/${dosya}.mp3` : null;
+  const dosya = soruDosyasi(soru);
   const videoYol = dosya && MULAKAT_VIDEOLARI.has(dosya) ? `mulakat/${dosya}.mp4` : null;
   const video = useKovaAdresi(videoYol);
   const calar = useAudioPlayer(null);
@@ -90,8 +88,10 @@ export function useSoruSesi(soru: string): SoruSesi {
     const bit = () => {
       if (t === no.current) sus();
     };
+    let telefonda = false;
     const telefon = () => {
-      if (t !== no.current) return;
+      if (t !== no.current || telefonda) return;
+      telefonda = true;
       temizle.current?.();
       // Telefonda Türkçe ses yoksa bitiş haberi gelmeyebilir; süre sayacı beklemesin.
       const z = setTimeout(bit, 4000 + soru.length * 110);
@@ -100,13 +100,11 @@ export function useSoruSesi(soru: string): SoruSesi {
       setTur('telefon');
       Speech.speak(soru, { language: 'tr-TR', rate: 0.95, onDone: bit, onError: bit });
     };
-    if (!yol) return telefon();
-    setTur('bekle');
-    const dene = () => {
-      const k = t === no.current ? kovaSesKaynak(yol) : null;
-      if (!k) return false;
+    if (!dosya) return telefon();
+    const cal = (u: string) => {
+      if (t !== no.current) return;
       temizle.current?.();
-      // Ses inmez ya da bitiş haberi gelmezse takılma.
+      // Ses çalmaz ya da bitiş haberi gelmezse takılma.
       const z = setTimeout(bit, 6000 + soru.length * 120);
       const bitis = calar.addListener('playbackStatusUpdate', (d) => d.didJustFinish && bit());
       temizle.current = () => {
@@ -115,27 +113,29 @@ export function useSoruSesi(soru: string): SoruSesi {
       };
       setYedek(false);
       setTur('hazir');
-      calar.replace(k);
+      calar.replace({ uri: u });
       calar.play();
-      return true;
     };
-    if (dene()) return;
-    const birak = imzaliDinle(() => void dene());
+    const hazir = soruSesiHazirMi(dosya);
+    if (hazir) return cal(hazir);
+    setTur('bekle');
     const z = setTimeout(telefon, BEKLE_MS);
-    temizle.current = () => {
-      birak();
-      clearTimeout(z);
-    };
-  }, [durdur, sus, calar, soru, yol]);
+    temizle.current = () => clearTimeout(z);
+    void soruSesiGetir(dosya).then((u) => {
+      if (t !== no.current || telefonda) return;
+      if (u) cal(u);
+      else telefon();
+    });
+  }, [durdur, sus, calar, soru, dosya]);
 
   useEffect(() => {
     let z: ReturnType<typeof setTimeout>;
     let iptal = false;
-    if (yol) kovaSesKaynak(yol); // adresi şimdiden istet
+    if (dosya) void soruSesiGetir(dosya); // ses şimdiden insin
     void sesAcikOku().then((a) => {
       if (iptal) return;
       setAcik(a);
-      if (a) z = setTimeout(sor, 500);
+      if (a) z = setTimeout(sor, 60); // ekran çizilsin, soru hemen başlasın
       else setSoruldu(true);
     });
     return () => {
@@ -143,7 +143,7 @@ export function useSoruSesi(soru: string): SoruSesi {
       clearTimeout(z);
       durdur();
     };
-  }, [sor, durdur, yol]);
+  }, [sor, durdur, dosya]);
   const acKapa = () => {
     void sesAcikYaz(!acik);
     setAcik(!acik);

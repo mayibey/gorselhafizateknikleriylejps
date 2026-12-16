@@ -1,5 +1,5 @@
 /**
- * PLAY'E YÜKLE — 1.0.48 (versionCode 74), servis hesabı API'siyle. Tarayıcı gerekmez.
+ * PLAY'E YÜKLE — 1.0.48 (versionCode 75), servis hesabı API'siyle. Tarayıcı gerekmez.
  *   node scratchpad/play-yukle-1046.mjs           → kuru prova (sadece bağlanır, bilgi verir)
  *   node scratchpad/play-yukle-1046.mjs --yukle   → yükler + dahili test kanalına gönderir
  */
@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 
 const SA = 'D:/KISISEL/mazzzza üstü/vızzz/mevzu-jsps-0857dbdd570f.json';
-const AAB = 'D:/Mevzu/JSPS/yayin-build/buildler/mevzu-1048-vc74.aab';
+const AAB = 'D:/Mevzu/JSPS/yayin-build/buildler/mevzu-1048-vc75.aab';
 const PAKET = 'app.mevzujsps.android';
 const SURUM = '1.0.48';
 

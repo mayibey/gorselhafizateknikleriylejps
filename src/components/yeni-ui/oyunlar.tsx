@@ -82,7 +82,7 @@ function gununMaddesi(kayit: OyunKayit | null): { metin: string; tamam: boolean 
   const k = coz(kayit?.mevzu_gunun_maddesi) as { gun?: number; ok?: boolean } | null;
   const d = new Date();
   const bugun = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
-  if (k?.gun !== bugun) return { metin: 'Bugünün terimini altı hakta bul', tamam: false };
+  if (k?.gun !== bugun) return { metin: 'Bugünün terimini altı denemede bul', tamam: false };
   return k.ok ? { metin: 'Bugün bildin, yarın yeni terim var', tamam: true } : { metin: 'Bugün oynadın, yarın yeni terim var', tamam: true };
 }
 

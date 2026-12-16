@@ -76,7 +76,7 @@ export function YeniGeriBildirim({
   onGonder: () => void;
   onGeri: () => void;
 }) {
-  if (basarili) return <Basari baslik="Hata/Öneri Bildir" ad="Teşekkürler" metin="Değerlendirmen bize ulaştı." onGeri={onGeri} />;
+  if (basarili) return <Basari baslik="Hata/Öneri Bildir" ad="Teşekkürler" metin="Bildirimin bize ulaştı." onGeri={onGeri} />;
   const pasif = mesaj.trim().length === 0 || gonderiliyor;
   return (
     <YeniSayfa

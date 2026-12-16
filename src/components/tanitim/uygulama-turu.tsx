@@ -85,7 +85,7 @@ const TUR_ESKI: { ikon: Ikon; ekran: string; baslik: string; metin: string }[] =
 const YENI_TUR: TurAdim[] = [
   {
     baslik: 'Kanunları gözünde canlandır',
-    metin: 'Her maddeyi akılda kalan bir sahneyle, denemelerle ve ödül-sicil düzeniyle çalışırsın.',
+    metin: 'Her maddeyi akılda kalan bir sahneyle, testlerle ve sesli anlatımla çalışırsın.',
     not: RESMI_BAGLANTI_YOK,
     gorsel: require('../../../assets/ui/tur/kart.webp'),
     gorselAd: 'Kart ekranı örneği',
@@ -179,7 +179,7 @@ export function UygulamaTuru({ onTamam }: { onTamam: () => void }) {
           </AppText>
           <AppText variant="kucuk" color="beyaz" style={[styles.ortali, styles.altyazi, styles.solukBeyaz]}>
             Maddeleri kuru kuruya ezberlemeye çalışma. Her birini akılda kalan bir sahneyle,
-            denemelerle ve ödül-sicil düzeniyle çalış.
+            testlerle ve sesli anlatımla çalış.
           </AppText>
           <AppText variant="etiket" color="beyaz" style={[styles.ortali, styles.disclaimer, styles.solukBeyaz]}>
             {RESMI_BAGLANTI_YOK}

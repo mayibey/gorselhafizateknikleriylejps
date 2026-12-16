@@ -225,7 +225,7 @@ export function KonuSatiri(p: KonuSatiriProps) {
         }}
         accessibilityRole="button"
         accessibilityState={{ expanded: p.acik }}
-        accessibilityLabel={`${p.no}. ${p.ad}, ${bilgi}${p.kilitli ? ', Tam Erişim' : ''}`}
+        accessibilityLabel={`${p.no}. ${p.ad}, ${bilgi}${p.kilitli ? ', Premium' : ''}`}
         style={s.konuUst}>
         <LinearGradient colors={p.acik ? ['#2A7A50', R.yesilKoyu] : ['#F3DC96', '#DDB652']} style={s.no}>
           <Yazi boyut={15} agirlik="cokKalin" renk={p.acik ? R.altinZemin : R.yesilKoyu}>
@@ -300,7 +300,7 @@ function Panel(p: KonuSatiriProps & { testBiten: number; bitti: boolean; tekrar:
           {test.adet > 0 ? <Kutu deger={String(test.adet)} ad="test" /> : null}
           {test.soru > 0 ? <Kutu deger={String(test.soru)} ad="soru" /> : null}
         </View>
-        <Dugme ana ikon="lock-open-variant-outline" metin="Tam Erişimi Gör" onPress={p.onCalis} />
+        <Dugme ana ikon="lock-open-variant-outline" metin="Premium'a geç" onPress={p.onCalis} />
       </View>
     );
   }

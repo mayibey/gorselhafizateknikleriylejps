@@ -145,6 +145,15 @@ export default function ErMeydaniMacScreen() {
 
   const baslangicRef = useRef<number>(Date.now());
   const cevaplandiRef = useRef(false); // bu soru cevaplandı mı (süre+tıklama çift tetik guard)
+  // Ekran kapandı mı (sonuç gelince state yazılmasın). Efektin temizliği yetmez: 'İncele'ye erken basınca `faz`
+  // değişiyor, temizlik çalışıyor ve 'Puan kaydediliyor' yazısı takılı kalıyordu (16 Ara).
+  const kapandiRef = useRef(false);
+  useEffect(() => {
+    kapandiRef.current = false;
+    return () => {
+      kapandiRef.current = true;
+    };
+  }, []);
   const kaydettiRef = useRef(sonucModu); // sonuç bir kez yazıldı mı (offline'da bile döngü olmasın)
 
   const benSkor = sonucModu ? sunucuSkor : toplamPuan(benAdimlar);
@@ -203,7 +212,6 @@ export default function ErMeydaniMacScreen() {
   useEffect(() => {
     if (faz !== 'bitti' || kaydettiRef.current) return;
     kaydettiRef.current = true;
-    let iptal = false;
     setKaydediliyor(true);
     const benim = toplamPuan(benAdimlar);
     // Yanlış yapılan kanunları zayıf-kanun sayacına ekle (premium hunisi; tüm modlarda).
@@ -232,11 +240,11 @@ export default function ErMeydaniMacScreen() {
     );
     const yaz = dereceliMod
       ? dereceliSkor(benim).then((d) => {
-          if (!iptal && d) setDereceliSonuc(d); // 'bitti' ise ELO hazır; değilse poll bekler
+          if (!kapandiRef.current && d) setDereceliSonuc(d); // 'bitti' ise ELO hazır; değilse poll bekler
         })
       : odaMod
       ? odaSkor(odaId, benim).then((r) => {
-          if (!iptal && r && r.durum === 'bitti') setOdaSonuc(r.oyuncular); // herkes bitmişse sıralama hazır
+          if (!kapandiRef.current && r && r.durum === 'bitti') setOdaSonuc(r.oyuncular); // herkes bitmişse sıralama hazır
         })
       : ligMod
         ? ligSonuc({
@@ -246,7 +254,7 @@ export default function ErMeydaniMacScreen() {
             rakipRating: ligRakip.rating,
             rakipId: ligRakip.id,
           }).then((s) => {
-            if (!iptal) setLigSonucState(s);
+            if (!kapandiRef.current) setLigSonucState(s);
           })
         : sonucKaydet({
             mod,
@@ -257,14 +265,11 @@ export default function ErMeydaniMacScreen() {
             rakipId: null,
             rakipRumuz: golge.rumuz,
           }).then((s) => {
-            if (!iptal) setSunucu(s);
+            if (!kapandiRef.current) setSunucu(s);
           });
     void yaz.finally(() => {
-      if (!iptal) setKaydediliyor(false);
+      if (!kapandiRef.current) setKaydediliyor(false);
     });
-    return () => {
-      iptal = true;
-    };
   }, [faz, benAdimlar, golge, mod, seed, adet, ligMod, ligRakip, sorular, odaMod, odaId, dereceliMod]);
 
   // Dereceli (ASYNC): maç bitince rakip skorunu ~60sn poll et (rakip AYNI ANDA oynuyorsa sonuç hemen

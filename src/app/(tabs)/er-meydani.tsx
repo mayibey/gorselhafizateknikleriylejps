@@ -16,6 +16,7 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { useBrans } from '@/lib/brans-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { oyunKapsami } from '@/lib/oyun-kapsam';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { useNewUI } from '@/lib/yeni-ui';
 import { YeniOyunlar } from '@/components/yeni-ui/oyunlar';
 import { WebCerceve, WebDurum } from '@/components/yeni-ui/web-cerceve';
@@ -71,6 +72,7 @@ export default function OyunMerkeziScreen() {
   // arkada aynen çalışır; oyun seçilince önden çekilir, sayfa "menüdeyim" deyince geri gelir.
   const yeniUI = useNewUI();
   const [menuOnde, setMenuOnde] = useState(true);
+  useFiligranGizle(yeniUI && menuOnde); // menüde soru yok, yalnız oyunun içinde
   const [bolumSayilari, setBolumSayilari] = useState<Record<string, number>>({});
   const acilacak = useRef<string | null>(null);
   const sayfadaAc = useCallback((id: string) => {

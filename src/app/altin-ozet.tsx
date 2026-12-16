@@ -32,6 +32,7 @@ export default function AltinOzetScreen() {
   const kilitli = KILIT_AKTIF && !uyelikYukleniyor && !premium;
   const [musterek, setMusterek] = useState<BransKitap[] | null>(null);
   const [bransKitap, setBransKitap] = useState<BransKitap[] | null>(null);
+  const [deneme, setDeneme] = useState(0); // "Tekrar dene" sayacı
 
   useEffect(() => {
     let yasiyor = true;
@@ -42,7 +43,7 @@ export default function AltinOzetScreen() {
     return () => {
       yasiyor = false;
     };
-  }, [brans]);
+  }, [brans, deneme]);
 
   const ac = (k: BransKitap) => {
     hafifDokun();
@@ -62,6 +63,11 @@ export default function AltinOzetScreen() {
         kilitli={kilitli}
         bransHazirlaniyor={(bransKitap ?? []).length === 0}
         onAc={ac}
+        onTekrar={() => {
+          setMusterek(null);
+          setBransKitap(null);
+          setDeneme((n) => n + 1);
+        }}
       />
     );
 

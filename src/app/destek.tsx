@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, BackHandler, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { YeniDestek } from '@/components/yeni-ui/destek';
@@ -57,12 +57,14 @@ export default function DestekScreen() {
     }, [goruntu, listeYukle]),
   );
 
+  const acikTalep = useRef<string | null>(null); // geç gelen cevap başka talebin altına yazılmasın
   async function talepAc(talep: DestekTalebi) {
+    acikTalep.current = talep.id;
     setSeciliTalep(talep);
     setMesajlar(null);
     setGoruntu('thread');
     const liste = await talepMesajlariGetir(talep.id);
-    setMesajlar(liste);
+    if (acikTalep.current === talep.id) setMesajlar(liste);
   }
 
   function listeyeDon() {
