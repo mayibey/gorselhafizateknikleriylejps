@@ -35,3 +35,11 @@ En çok tekrar edenler: kendini tanıt, neden bu statü, kanuna aykırı emir, e
 
 ## 5. Öneri (başkan onayı bekliyor)
 İlk sürüm: (a) mülakat nasıl işler + puan formu, (b) resmî formdaki 8 başlığa göre çalışma, (c) kart çek, düşün, anlat provası: süre, ses kaydı telefonda kalır, formla kendi kendini puanlama, örnek cevap. Yapay zekâ puanlaması ücretli olduğu için sonraya.
+
+## 6. Rakip ekran kaydı (JSPS PRO / JSPS APP, 16 Ara 2026, başkan gönderdi)
+- Mülakat Merkezi: 18 başlık. Genel olanlar: mülakat ve parkur süreci, ortak sorulan sorular, kart çek ve stres odası, ne yapmalı/yapmamalı, muhtemel sorular, muvazzaflığa geçiş soruları, çıkmış sorular.
+- **İhtisas başlıkları (bizde yok):** trafik, istihbarat, TEM, KOM, JÖAK, JASAT, koruma, siber suçlar ve adli bilişim, OYİ, asayiş botu (JAK/SAK), narkotik. Kaydda içleri açılmadı.
+- Ortak sorular: inkılap tarihi, Atatürk ilkeleri, coğrafya, gündem, atasözleri, deyimler, önemli yerler/madenler/ürünler. Kısa soru, kısa cevap.
+- Süreç anlatımı: 1. gün boy kilo ve parkur, 2. gün mülakat; kapı, tekmil, baş selamı, oturuş. Kaynağı yazmıyor, doğrulanmadı.
+- Kart çek: 4 zarf, 45 sn, cevabı gör. Puanlama kayıtta görünmüyor. Yapay zekâ robotu: 7 hazırlık adımı, yalnız mülakat döneminde açık, ek ücretsiz; kayıtta 3. adımda bırakıldı, sesli kısmı görülmedi.
+- Metinleri kopyalanmaz; yalnız konu fikri alınır, içerik bizim kaynaklardan yazılır.
