@@ -31,6 +31,7 @@ import { duyurulariGetir, okunmamisVarMi } from '@/lib/duyuru';
 import { hafifDokun } from '@/lib/dokunus';
 import { o } from '@/lib/ekran-olcek';
 import { darAd, kisaAd } from '@/lib/kanun-adi';
+import { useKisiselOzellik } from '@/lib/ozellik';
 import { useRutbe } from '@/lib/rutbe-context';
 import { rutbeGorur } from '@/lib/rutbe-kapsam';
 import { RUTBELER } from '@/lib/rutbe-store';
@@ -287,6 +288,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
   const gunluk = useGunluk(kaldigin.veri);
   const sonDeneme = useSonDeneme();
   const [unutAcik, setUnutAcik] = useState(false);
+  const mulakat = useKisiselOzellik('mulakat');
   const enEski = p.unutulan[0];
 
   const isler: Is[] = [];
@@ -358,6 +360,28 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
       ) : (
         <View style={[s.kart, s.yukleniyor]} />
       )}
+
+      {mulakat ? (
+        <Bas
+          onPress={() => {
+            hafifDokun();
+            router.push('/mulakat');
+          }}
+          accessibilityRole="button"
+          accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, kendini puanla"
+          style={s.mulakat}>
+          <MaterialCommunityIcons name="account-tie-voice-outline" size={o(26)} color={R.altinKoyu} />
+          <View style={s.esnek}>
+            <Yazi boyut={15} agirlik="cokKalin" renk={R.metin} numberOfLines={1}>
+              Mülakat Hazırlık
+            </Yazi>
+            <Yazi boyut={12} renk={R.soluk} numberOfLines={1}>
+              Soru çek, sesli anlat, kendini puanla
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={o(22)} color={R.altinKoyu} />
+        </Bas>
+      ) : null}
 
       {yeniKullanici ? (
         <GenisKart
@@ -744,6 +768,7 @@ const s = StyleSheet.create({
   yesilBtnDar: { height: Math.max(44, o(44)), paddingHorizontal: 10, gap: 4 },
 
   ikili: { flexDirection: 'row', gap: 10 },
+  mulakat: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: Math.max(48, o(54)), paddingVertical: 6, paddingHorizontal: 14, borderWidth: 1, borderRadius: 16, backgroundColor: R.sari, borderColor: R.sariKenar, ...golge },
   hedef: { paddingTop: 10, paddingBottom: 6, minHeight: o(184) },
   hedefGorsel: { width: o(30), height: o(26) },
   is: {

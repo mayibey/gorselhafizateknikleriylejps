@@ -8,6 +8,7 @@ import { router } from 'expo-router';
 import { Image, StyleSheet, View, type ImageSourcePropType } from 'react-native';
 
 import { hafifDokun } from '@/lib/dokunus';
+import { useKisiselOzellik } from '@/lib/ozellik';
 
 import { Bas, EkranBaslik, R, Yazi, golge } from './ortak';
 
@@ -36,6 +37,7 @@ export function BolumSecimi({
   kaldigin?: { ad: string; onPress: () => void };
   onSec: (b: KonuBolum) => void;
 }) {
+  const mulakat = useKisiselOzellik('mulakat');
   // Soru sayıları 2026 sınavlarından ölçüldü (1-20, 21-60, 61-100).
   const liste: Bolum[] = [
     { k: 'genel', ad: 'Genel Kültür', aciklama: 'Türkçe, Atatürk İlkeleri, Anayasa, güncel konular, muhakeme', soru: '20 soru', resim: require('../../../assets/ui/oyunlar/hafiza.png'), yuzde: null },
@@ -94,6 +96,29 @@ export function BolumSecimi({
           <MaterialCommunityIcons name="chevron-right" size={26} color={R.altinKoyu} />
         </Bas>
       ))}
+      {mulakat ? (
+        <Bas
+          onPress={() => {
+            hafifDokun();
+            router.push('/mulakat');
+          }}
+          accessibilityRole="button"
+          accessibilityLabel="Mülakat. Yazılı sınavdan sonraki aşama. Soru çek, sesli anlat, kendini puanla"
+          style={[s.bolum, s.mulakat]}>
+          <View style={[s.resim, s.mulakatIkon]}>
+            <MaterialCommunityIcons name="account-tie-voice-outline" size={40} color={R.altinKoyu} />
+          </View>
+          <View style={s.orta}>
+            <Yazi boyut={19} agirlik="serif" renk={R.yesilKoyu}>
+              Mülakat
+            </Yazi>
+            <Yazi boyut={13.5} renk={R.soluk}>
+              Geçişine ve branşına göre sorular, örnek cevaplar, prova
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={26} color={R.altinKoyu} />
+        </Bas>
+      ) : null}
     </>
   );
 }
@@ -166,6 +191,8 @@ const s = StyleSheet.create({
   kaldigin: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 48, paddingHorizontal: 12, borderRadius: 14, backgroundColor: R.sari, borderWidth: 1, borderColor: R.sariKenar },
   bolum: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 18, paddingHorizontal: 14, backgroundColor: R.kart, borderColor: R.kenar, borderWidth: 1, borderRadius: 20, ...golge },
   resim: { width: 64, height: 64 },
+  mulakat: { backgroundColor: R.sari, borderColor: R.sariKenar },
+  mulakatIkon: { alignItems: 'center', justifyContent: 'center' },
   orta: { flex: 1, gap: 5 },
   altSatir: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginTop: 3 },
   etiket: { paddingHorizontal: 9, paddingVertical: 3, borderRadius: 9, backgroundColor: R.sari },

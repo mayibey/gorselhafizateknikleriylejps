@@ -1,0 +1,42 @@
+/**
+ * MÜLAKAT HAZIRLIK KAYDI (16 Ara 2026): hangi mülakat + branş, çalışılan kartlar, prova puanları.
+ * Yalnız cihazda durur; SRS, puan ve sicil etkilenmez.
+ */
+import AsyncStorage from '@react-native-async-storage/async-storage';
+
+import { GECISLER, type Gecis } from '../assets/mulakat';
+
+const SECIM = 'jsps.mulakat.secim';
+const CALISILAN = 'jsps.mulakat.calisilan';
+const PROVA = 'jsps.mulakat.prova';
+
+export type Secim = { gecis: Gecis; brans: string };
+export type Prova = { tarih: string; gecis: Gecis; puan: number };
+
+async function oku<T>(anahtar: string, gecerli: (x: unknown) => x is T, yedek: T): Promise<T> {
+  try {
+    const x: unknown = JSON.parse((await AsyncStorage.getItem(anahtar)) ?? 'null');
+    return gecerli(x) ? x : yedek;
+  } catch {
+    return yedek;
+  }
+}
+const yaz = (anahtar: string, deger: unknown) => AsyncStorage.setItem(anahtar, JSON.stringify(deger)).catch(() => {});
+
+const secimMi = (x: unknown): x is Secim | null =>
+  x === null ||
+  (typeof x === 'object' && 'gecis' in x && 'brans' in x && typeof x.brans === 'string' && GECISLER.some((g) => g.k === x.gecis));
+
+export const secimOku = () => oku<Secim | null>(SECIM, secimMi, null);
+export const secimYaz = (s: Secim) => yaz(SECIM, s);
+
+export const calisilanOku = () => oku<string[]>(CALISILAN, (x): x is string[] => Array.isArray(x), []);
+export async function calisildiYaz(id: string): Promise<void> {
+  const eski = await calisilanOku();
+  if (!eski.includes(id)) await yaz(CALISILAN, [...eski, id]);
+}
+
+export const provalarOku = () => oku<Prova[]>(PROVA, (x): x is Prova[] => Array.isArray(x), []);
+export async function provaYaz(p: Prova): Promise<void> {
+  await yaz(PROVA, [p, ...(await provalarOku())].slice(0, 20));
+}
