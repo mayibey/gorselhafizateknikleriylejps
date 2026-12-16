@@ -71,7 +71,7 @@ function IlkUc({ liste, onSikayet }: { liste: SiraKaydi[]; onSikayet?: (rumuz: s
             ) : null}
           </View>
           <PuanHap puan={r.puan} />
-          {onSikayet && !r.ben ? <SikayetDugme rumuz={r.rumuz} onSikayet={onSikayet} /> : null}
+          {onSikayet ? r.ben ? <View style={s.sikayet} /> : <SikayetDugme rumuz={r.rumuz} onSikayet={onSikayet} /> : null}
         </View>
       ))}
     </View>
@@ -104,7 +104,7 @@ function DigerleriListesi({ liste, onSikayet }: { liste: SiraKaydi[]; onSikayet?
             ) : null}
           </View>
           <PuanHap puan={r.puan} />
-          {onSikayet && !r.ben ? <SikayetDugme rumuz={r.rumuz} onSikayet={onSikayet} /> : null}
+          {onSikayet ? r.ben ? <View style={s.sikayet} /> : <SikayetDugme rumuz={r.rumuz} onSikayet={onSikayet} /> : null}
         </View>
       ))}
     </Kart>

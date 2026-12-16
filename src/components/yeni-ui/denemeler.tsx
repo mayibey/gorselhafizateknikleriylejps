@@ -10,6 +10,8 @@ import { Image, StyleSheet, View } from 'react-native';
 
 import { hafifDokun } from '@/lib/dokunus';
 
+import { puanYaz } from '@/lib/sinav-sonuc';
+
 import { Bas, EkranBaslik, R, Yazi, YeniEkran, golge } from './ortak';
 
 export type DenemeBlok = 'karma' | 'müşterek' | 'brans';
@@ -39,14 +41,14 @@ const SIRA = 5;
 
 function Kare({ k, secili, onSec }: { k: DenemeKalemi; secili: boolean; onSec: () => void }) {
   const cozuldu = k.puan !== undefined;
-  const alt = k.yarim ? 'Yarım' : cozuldu ? `${k.puan} puan` : null;
+  const alt = k.yarim ? 'Yarım' : cozuldu ? `${puanYaz(k.puan ?? 0)} puan` : null;
   const renk = cozuldu ? R.beyaz : R.metin;
   return (
     <Bas
       onPress={onSec}
       accessibilityRole="button"
       accessibilityState={{ selected: secili }}
-      accessibilityLabel={`${k.baslik}${cozuldu ? `, son puanın ${k.puan}` : ', henüz çözmedin'}${k.yarim ? ', yarım kaldı' : ''}${k.kilitli ? ', kilitli' : ''}`}
+      accessibilityLabel={`${k.baslik}${cozuldu ? `, son puanın ${puanYaz(k.puan ?? 0)}` : ', henüz çözmedin'}${k.yarim ? ', yarım kaldı' : ''}${k.kilitli ? ', kilitli' : ''}`}
       style={[s.kare, k.premium && s.karePremium, cozuldu && s.kareCozuldu, secili && s.kareSecili]}>
       <Yazi boyut={21} agirlik="kalin" renk={renk}>
         {k.no}
@@ -106,11 +108,11 @@ function SeciliKart({ k }: { k: DenemeKalemi }) {
           {k.soruSayisi} soru, {k.toplamPuan} puan
         </Yazi>
         <Yazi boyut={13.5} agirlik="yari" renk={cozuldu ? R.yesil : R.soluk}>
-          {cozuldu ? `Son puanın ${k.puan}/${k.puanToplam}` : k.yarim ? 'Yarım kaldı' : 'Henüz çözmedin'}
+          {cozuldu ? `Son puanın ${puanYaz(k.puan ?? 0)}/${k.puanToplam}` : k.yarim ? 'Yarım kaldı' : 'Henüz çözmedin'}
         </Yazi>
         {k.rekor !== undefined ? (
           <Yazi boyut={12.5} agirlik="yari" renk={R.altinKoyu} numberOfLines={1}>
-            {k.rekor ? `Rekor ${k.rekor.puan}/${k.rekor.toplam_puan}, ${k.rekor.ad}` : 'Rekor henüz yok'}
+            {k.rekor ? `Rekor ${puanYaz(k.rekor.puan)}/${k.rekor.toplam_puan}, ${k.rekor.ad}` : 'Rekor henüz yok'}
           </Yazi>
         ) : null}
         <Bas

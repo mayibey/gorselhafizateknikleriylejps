@@ -27,6 +27,11 @@ export async function ayarOku(anahtar: string): Promise<string | null> {
   }
 }
 
+/** Android'de "Apple ile giriş" düğmesi görünsün mü? (Apple ve Supabase ayarı bitince '1' yapılır.) */
+export async function appleAndroidAcikMi(): Promise<boolean> {
+  return (await ayarOku('apple_android')) === '1';
+}
+
 /** Telefon ile giriş/doğrulama açık mı? (MasGSM hazır olunca sunucudan '1' yapılır.) */
 export async function telefonGirisAcikMi(): Promise<boolean> {
   return (await ayarOku('telefon_giris')) === '1';

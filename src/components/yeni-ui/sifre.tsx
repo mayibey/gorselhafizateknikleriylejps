@@ -255,7 +255,7 @@ export function YeniSifreYenile(a: YeniSifreYenileProps) {
               Yeni şifreni belirle
             </Yazi>
             <Yazi boyut={14.5} renk={R.soluk} style={s.orta}>
-              Yeni şifreni belirle (en az 6 karakter).
+              En az 8 karakter olsun; içinde en az bir harf ve bir rakam bulunsun.
             </Yazi>
             <Girdi
               ikon="lock-outline"

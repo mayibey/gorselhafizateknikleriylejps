@@ -208,13 +208,18 @@ export async function gmailIleGiris(): Promise<void> {
     return nativeGoogleGiris();
   }
 
-  const redirectTo = donusAdresi(); // web: sayfanın origin'i
+  // prompt=select_account → Google HER ZAMAN hesap seçici gösterir (tek hesabı otomatik seçmez).
+  // Kullanıcı birden çok Google hesabı kullanıyorsa doğru olanı seçebilir; hesap yoksa giriş sayfası.
+  return tarayiciIleGiris('google', { prompt: 'select_account' });
+}
 
+/** Sağlayıcının giriş sayfasını tarayıcıda açar, dönüşte oturumu kurar (web'de Google, Android'de Apple). */
+async function tarayiciIleGiris(provider: 'google' | 'apple', queryParams?: Record<string, string>): Promise<void> {
+  if (!supabase) throw new KapaliHata();
+  const redirectTo = donusAdresi(); // web: sayfanın origin'i; telefon: mevzu://
   const { data, error } = await supabase.auth.signInWithOAuth({
-    provider: 'google',
-    // prompt=select_account → Google HER ZAMAN hesap seçici gösterir (tek hesabı otomatik seçmez).
-    // Kullanıcı birden çok Google hesabı kullanıyorsa doğru olanı seçebilir; hesap yoksa giriş sayfası.
-    options: { redirectTo, skipBrowserRedirect: true, queryParams: { prompt: 'select_account' } },
+    provider,
+    options: { redirectTo, skipBrowserRedirect: true, queryParams },
   });
   if (error) throw error;
   if (!data?.url) throw new Error('Giriş bağlantısı alınamadı.');
@@ -251,7 +256,7 @@ export class AppleGirisHatasi extends Error {
 }
 
 /**
- * NATIVE Apple girişi (YALNIZ iOS) — App Store Guideline 4.8: Google sunuluyorsa Apple da EŞDEĞER
+ * Apple girişi: iOS'ta NATIVE, Android'de tarayıcıyla — App Store Guideline 4.8: Google sunuluyorsa Apple da EŞDEĞER
  * seçenek olarak ZORUNLU. AppleAuthentication.signInAsync → identityToken → Supabase
  * signInWithIdToken({ provider:'apple' }). Dinamik import → Android/web bundle'ına iOS native
  * modülü GİRMEZ (nativeGoogleGiris ile aynı desen). Ad-soyad SADECE İLK girişte gelir (Apple
@@ -261,10 +266,17 @@ export class AppleGirisHatasi extends Error {
  */
 export async function appleIleGiris(): Promise<void> {
   if (!supabaseHazir || !supabase) throw new KapaliHata();
-  if (Platform.OS !== 'ios') {
-    throw new AppleGirisHatasi('Apple ile giriş yalnızca iPhone/iPad üzerinde kullanılabilir.');
-  }
   girisNiyetiIsaretle();
+  // ANDROID (16 Ara 2026): iPhone'da Apple ile üye olan, Android'e geçince hesabına girebilsin. Apple'ın
+  // web sayfası açılır; aynı Apple kimliği aynı hesaba düşer. Düğme yalnız `apple_android` ayarı '1' iken görünür
+  // (Apple'da web kimliği + anahtar, Supabase'de bunların kaydı gerekir).
+  if (Platform.OS !== 'ios') {
+    try {
+      return await tarayiciIleGiris('apple');
+    } catch {
+      throw new AppleGirisHatasi('Apple ile giriş yapılamadı. İnternetini kontrol edip tekrar dene.');
+    }
+  }
   const AppleAuthentication = await import('expo-apple-authentication');
   let credential: import('expo-apple-authentication').AppleAuthenticationCredential;
   try {

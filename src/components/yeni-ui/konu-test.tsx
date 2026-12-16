@@ -322,13 +322,13 @@ function Panel(p: KonuSatiriProps & { testBiten: number; bitti: boolean; tekrar:
   const yeni = hepsi.find((i) => oran(i) === null);
   const hedef = yarim ?? yeni ?? [...hepsi].sort((a, b) => (oran(a) ?? 0) - (oran(b) ?? 0))[0];
   const testAlt =
-    hedef === undefined ? '' : yarim !== undefined ? `Test ${hedef + 1} yarım kaldı` : yeni !== undefined ? `Sıradaki: Test ${hedef + 1}` : `En düşüğün: Test ${hedef + 1}`;
+    hedef === undefined ? '' : yarim !== undefined ? `Test ${hedef + 1} yarım kaldı` : yeni !== undefined ? `Sıradaki: Test ${hedef + 1}` : `En düşük sonucun: Test ${hedef + 1}`;
 
   const konuAlt =
     p.iniyor != null
       ? `İniyor %${p.iniyor}`
       : p.indirBoyut != null
-        ? `Önce inecek${p.indirBoyut ? `, ${p.indirBoyut}` : ''}`
+        ? `Önce indir${p.indirBoyut ? `, ${p.indirBoyut}` : ''}`
         : !kart
           ? 'Kitabı aç'
           : p.bitti
@@ -417,7 +417,7 @@ function Dugme({
           {metin}
         </Yazi>
         {alt ? (
-          <Yazi boyut={11.5} renk={ana ? 'rgba(255,255,255,0.88)' : R.soluk} numberOfLines={1}>
+          <Yazi boyut={11.5} renk={ana ? 'rgba(255,255,255,0.88)' : R.soluk} numberOfLines={2}>
             {alt}
           </Yazi>
         ) : null}

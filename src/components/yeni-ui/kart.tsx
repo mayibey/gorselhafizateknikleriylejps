@@ -23,7 +23,7 @@ export function KartUst({ baslik, alt, yuzde, onKapat, onBildir, sag }: { baslik
           <MaterialCommunityIcons name="close" size={24} color={R.yesilKoyu} />
         </Bas>
         <View style={s.ustOrta}>
-          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={1} accessibilityRole="header">
+          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75} accessibilityRole="header">
             {baslik}
           </Yazi>
           {alt ? (

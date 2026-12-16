@@ -119,7 +119,7 @@ export function HataBildirPenceresi({
       sabitAlt={
         <PencereDugmeler yanyana ikinci={{ metin: 'Vazgeç', onPress: onKapat }} ana={{ metin: 'Gönder', onPress: onGonder, yukleniyor: gonderiliyor }} />
       }>
-      <PencereBaslik sol baslik="Bu soruda ne var?" />
+      <PencereBaslik sol baslik="Bu soruda ne sorun var?" />
       <View style={s.soruKutu}>
         <Yazi boyut={13} renk={R.soluk} numberOfLines={3}>
           {soruMetni}
@@ -306,9 +306,9 @@ export function KilitKartiYeni({ kanunAd, onAc }: { kanunAd?: string | null; onA
 export function ZorunluGuncellemeYeni({ magazaAd, magazaIkon, onGuncelle, onizleme }: Ortak & { magazaAd: string; magazaIkon: IkonAdi; onGuncelle: () => void }) {
   return (
     <YeniPencere kapanmaz tamEkran orta ad="Yeni sürüm gerekli" onizleme={onizleme}>
-      <PencereBaslik ikon="download" baslik="Yeni sürüm gerekli" metin={`Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için ${magazaAd}'dan güncelle.`} />
+      <PencereBaslik ikon="download" baslik="Yeni sürüm gerekli" metin={`Uygulamanın yeni bir sürümü yayınlandı. Devam edebilmek için uygulamayı güncelle.`} />
       <PencereDugmeler ana={{ metin: 'Güncelle', onPress: onGuncelle, ikon: magazaIkon }} />
-      <PencereMetin boyut={12.5}>{`Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa ${magazaAd}'da "Mevzu JSPS" araması yapabilirsin.`}</PencereMetin>
+      <PencereMetin boyut={12.5}>{`Güncelledikten sonra uygulamayı yeniden aç. Düğme çalışmazsa ${magazaAd} uygulamasını açıp "Mevzu JSPS" diye arat.`}</PencereMetin>
     </YeniPencere>
   );
 }

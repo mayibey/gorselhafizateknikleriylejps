@@ -4,6 +4,7 @@
  * bileşeni (tasarım kuralı gereği); yalnız iOS'ta render edilir → Android/web'de hiç görünmez.
  * iOS Google native client (iosClientId + iosUrlScheme) yapılandırıldı → Google butonu iOS'ta da aktif.
  */
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import * as AppleAuthentication from 'expo-apple-authentication';
 import { Image } from 'expo-image';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
@@ -15,12 +16,15 @@ import { Palette, Radius, Spacing } from '@/constants/theme';
 export function SaglayiciButonlari({
   onGoogle,
   onApple,
+  appleAndroid,
   mesgul,
   kayit,
 }: {
   onGoogle: () => void;
   /** iOS'ta Apple ile giriş/kaydol. Verilmezse Apple butonu gösterilmez (Android/web). */
   onApple?: () => void;
+  /** Android'de Apple düğmesi (uzaktan ayarla açılır). */
+  appleAndroid?: boolean;
   mesgul?: boolean;
   /** true → "…ile kaydol" (kayıt modu), false/undefined → "…ile giriş yap". */
   kayit?: boolean;
@@ -53,6 +57,18 @@ export function SaglayiciButonlari({
             if (!mesgul) onApple();
           }}
         />
+      ) : appleAndroid && onApple ? (
+        <Pressable
+          disabled={mesgul}
+          accessibilityRole="button"
+          accessibilityLabel={`Apple ile ${eylem}`}
+          style={({ pressed }) => [styles.btn, pressed && styles.pressed, mesgul && styles.pasif]}
+          onPress={onApple}>
+          <MaterialCommunityIcons name="apple" size={28} color="#000000" />
+          <AppText variant="govde" bold color="anaMetin">
+            Apple ile {eylem}
+          </AppText>
+        </Pressable>
       ) : null}
     </View>
   );

@@ -64,6 +64,11 @@ const ONBELLEK_ONEK = 'ozellik-kisi:';
 // SONRAKİ her bileşen ilk karede doğru değerle başlar; titreme biter.
 const bellekHarita = new Map<string, boolean>();
 
+/** Bu oturumda son bilinen değer; sunucuya gitmez (her metinde çağrılabilecek kadar ucuz). */
+export function ozellikBellekte(ad: string): boolean {
+  return bellekHarita.get(ad) ?? false;
+}
+
 export async function kisiselOzellikAcikMi(ad: string): Promise<boolean> {
   if (yayindaAcik(ad)) return true; // YAYIN: herkese açık (gömülü liste)
   if (await sunucudaAcikMi(ad)) return true; // YAYIN: sunucudan açılmış (build gerekmez)

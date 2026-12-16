@@ -259,6 +259,8 @@ export default function TabsLayout() {
           ? { fontFamily: FontFamily, fontWeight: '700', fontSize: o(11), marginTop: -3 }
           : { fontFamily: FontFamily, fontWeight: '700', fontSize: o(10) },
         // Tablette yazı simgenin YANINA kaçmasın (iPad'de çubuk dağınık görünüyordu).
+        // Yeni tema: telefonda yazı büyütülse de sekme adları kesilmesin.
+        tabBarAllowFontScaling: yeniTema ? false : undefined,
         tabBarLabelPosition: 'below-icon',
       }}>
       <Tabs.Screen

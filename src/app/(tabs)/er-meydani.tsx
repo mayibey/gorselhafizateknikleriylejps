@@ -1,4 +1,5 @@
 import { useFocusEffect, useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { indirimEylemIsaretle } from '@/lib/indirim-hatirlatma';
@@ -273,7 +274,8 @@ export default function OyunMerkeziScreen() {
     }
 
     return (
-      <SafeAreaView style={[styles.safe, geceTema && styles.safeGece]} edges={['top', 'left', 'right']}>
+      <SafeAreaView style={[styles.safe, geceTema && styles.safeGece, yeniUI && styles.webYeni]} edges={['top', 'left', 'right']}>
+        {yeniUI ? <StatusBar style="dark" /> : null}
         <View style={styles.kap}>
           <WebView
             ref={web}

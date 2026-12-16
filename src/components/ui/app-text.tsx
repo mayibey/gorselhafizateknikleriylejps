@@ -1,6 +1,7 @@
 import { Text, type TextProps } from 'react-native';
 
 import { o } from '@/lib/ekran-olcek';
+import { ozellikBellekte } from '@/lib/ozellik';
 import { Palette, type PaletteColor, Type } from '@/constants/theme';
 
 type Variant = keyof typeof Type;
@@ -33,10 +34,18 @@ const VARIANT_FONT_BOLD: Record<Variant, string> = {
   etiket: 'Inter_700Bold',
 };
 
+// YENİ AÇIK TEMA: ortak bileşenlerde kalan lacivert yazılar koyu yeşile/koyu metne döner.
+const YENI_RENK: Partial<Record<PaletteColor, string>> = {
+  lacivert: '#173F2A',
+  lacivert2: '#173F2A',
+  anaMetin: '#1F2A22',
+};
+
 /** Tüm uygulamada ortak metin bileşeni: variant → font/punto, color → Palette anahtarı. */
 export function AppText({ variant = 'govde', color = 'anaMetin', bold, style, ...rest }: AppTextProps) {
   const fontFamily = (bold ? VARIANT_FONT_BOLD : VARIANT_FONT)[variant];
+  const renk = (YENI_RENK[color] && ozellikBellekte('yeni-acik-tema') && YENI_RENK[color]) || Palette[color];
   return (
-    <Text style={[{ fontSize: o(Type[variant]), color: Palette[color], fontFamily }, style]} {...rest} />
+    <Text style={[{ fontSize: o(Type[variant]), color: renk, fontFamily }, style]} {...rest} />
   );
 }

@@ -63,7 +63,7 @@ function Denemeler({ p }: { p: YeniZayifProps }) {
             <Not ikon="lock-outline" metin={`${zayif.kilitli} zorlandığın kart, üyelik gerektiren kanunlarda. Üyeliğini aldığında bu kartlar açılır ve burada çalışabilirsin.`} />
           ) : null}
           {zayif.inebilir > 0 ? (
-            <Not ikon="download-outline" metin={`${zayif.inebilir} zorlandığın kart, henüz indirilmemiş kanunlarda. Mevzuat'tan o kanunları indirince burada çalışabilirsin.`} />
+            <Not ikon="download-outline" metin={`Zorlandığın ${zayif.inebilir} kart, henüz indirmediğin kanunlarda. O kanunları Konu & Test bölümünden indirince burada çalışabilirsin.`} />
           ) : null}
         </>
       );
@@ -153,7 +153,7 @@ function Denemeler({ p }: { p: YeniZayifProps }) {
                           {z.yanlisSayisi} yanlış · {gun === 0 ? 'bugün denendi' : gun === 1 ? 'dün denendi' : `${gun} gündür bekliyor`}
                         </Yazi>
                         <Yazi boyut={12.5} agirlik={z.ardisikIyi > 0 ? 'cokKalin' : 'yari'} renk={z.ardisikIyi > 0 ? R.altinKoyu : R.soluk}>
-                          {z.ardisikIyi === 1 ? 'Bir iyi deneme daha kaldı' : `Doğru sayısı ${z.ardisikIyi}/2`}
+                          {z.ardisikIyi === 1 ? 'Bir doğru daha yaparsan listeden çıkar' : `Doğru sayısı ${z.ardisikIyi}/2`}
                         </Yazi>
                       </View>
                       <CalisHap />
@@ -277,7 +277,7 @@ export function YeniOyunZayif(a: YeniOyunZayifProps) {
                       </Yazi>
                     ) : a.acikMaddeler.length === 0 ? (
                       <Yazi boyut={13.5} renk={R.soluk}>
-                        Madde bilgisi yok. Eski maçlar madde kaydetmiyordu.
+                        Bu maçın madde bilgisi kayıtlı değil.
                       </Yazi>
                     ) : (
                       a.acikMaddeler.map((m) => <OyunSatiri key={m.anahtar} x={m} ikon="file-document-outline" />)

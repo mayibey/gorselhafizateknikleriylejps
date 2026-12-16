@@ -8,11 +8,12 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Image, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Image, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { MEVZU_LOGO } from '../../assets/auth-gorselleri';
 
+import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { AppText } from '@/components/ui/app-text';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { RESMI_BAGLANTI_YOK } from '@/constants/yasal-metin';
@@ -20,7 +21,8 @@ import { epostaGiris, epostaKayit, epostaKullanimda, girisDonusAdresi } from '@/
 import { useAuth } from '@/lib/auth-context';
 import { epostaHatasi, sifreHatasi } from '@/lib/dogrulama';
 import { sifreSizmisMi } from '@/lib/sifre-guvenlik';
-import { telefonGirisAcikMi } from '@/lib/uzak-ayar';
+import { appleAndroidAcikMi, telefonGirisAcikMi } from '@/lib/uzak-ayar';
+import { useKisiselOzellik } from '@/lib/ozellik';
 import { useNewUIGiris } from '@/lib/yeni-ui';
 import { R } from '@/components/yeni-ui/ortak';
 import { YeniAuth } from '@/components/yeni-ui/auth';
@@ -56,13 +58,17 @@ export function AuthEkrani() {
   const [mesgul, setMesgul] = useState(false);
   const [mesaj, setMesaj] = useState<Mesaj | null>(null);
   const [telefonAcik, setTelefonAcik] = useState(false);
+  const [appleAndroid, setAppleAndroid] = useState(false);
   const yeniUI = useNewUIGiris();
+  // Android'de klavye e-posta kutusunu örtmesin (16 Ara). Başkanın "yay" onayıyla `ozellik_herkes`e eklenince açılır.
+  const klavyeDuzeltme = useKisiselOzellik('giris-klavye');
 
   const kayitMi = mod === 'kayit';
 
   // Telefon ile giriş uzaktan bayrakla açılır (MasGSM hazır olunca build'siz aktive edilir).
   useEffect(() => {
     void telefonGirisAcikMi().then(setTelefonAcik);
+    if (Platform.OS === 'android') void appleAndroidAcikMi().then(setAppleAndroid);
   }, []);
 
   const RIZA_UYARI = "Devam etmek için Kullanım Şartları ve Gizlilik Politikası'nı kabul et.";
@@ -170,6 +176,7 @@ export function AuthEkrani() {
         mesaj={mesaj}
         oturumDustu={!!oturumDustu}
         telefonAcik={telefonAcik}
+        appleAndroid={appleAndroid}
         onGoogle={() => void google()}
         onApple={() => void apple()}
         onGonder={() => void gonder()}
@@ -183,6 +190,7 @@ export function AuthEkrani() {
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>
       <DekoratifArkaplan />
+      <KlavyeKap style={styles.esnek} acik={klavyeDuzeltme}>
       <ScrollView contentContainerStyle={styles.icerik} keyboardShouldPersistTaps="handled">
         {/* Üst: MEVZU logosu (sol, büyük) + teğmen (sağ) — ALTLARI aynı hizada. */}
         <View style={styles.ust}>
@@ -261,6 +269,7 @@ export function AuthEkrani() {
           <SaglayiciButonlari
             onGoogle={() => void google()}
             onApple={() => void apple()}
+            appleAndroid={appleAndroid}
             mesgul={mesgul}
             kayit={kayitMi}
           />
@@ -371,11 +380,13 @@ export function AuthEkrani() {
           </View>
         ) : null}
       </ScrollView>
+      </KlavyeKap>
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
+  esnek: { flex: 1 },
   safe: {
     flex: 1,
     backgroundColor: Palette.kremZemin,

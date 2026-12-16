@@ -33,6 +33,8 @@ export type YeniAuthProps = {
   mesaj: { tip: 'hata' | 'bilgi'; metin: string } | null;
   oturumDustu: boolean;
   telefonAcik: boolean;
+  /** Android'de Apple düğmesi (uzaktan ayarla açılır). */
+  appleAndroid?: boolean;
   onGoogle: () => void;
   onApple: () => void;
   onGonder: () => void;
@@ -77,7 +79,7 @@ export function YeniAuth(a: YeniAuthProps) {
               accessibilityLabel={x.ad}
               accessibilityState={{ selected: sec }}
               style={[s.bolmeDugme, sec && s.bolmeSecili]}>
-              <Yazi boyut={15} agirlik={sec ? 'cokKalin' : 'yari'} renk={sec ? R.metin : R.soluk} numberOfLines={1}>
+              <Yazi boyut={15} agirlik={sec ? 'cokKalin' : 'yari'} renk={sec ? R.beyaz : R.soluk} numberOfLines={1}>
                 {x.ad}
               </Yazi>
             </Bas>
@@ -131,6 +133,19 @@ export function YeniAuth(a: YeniAuthProps) {
               if (!a.mesgul) a.onApple();
             }}
           />
+        ) : a.appleAndroid ? (
+          <Bas
+            disabled={a.mesgul}
+            onPress={a.onApple}
+            accessibilityRole="button"
+            accessibilityLabel={`Apple ile ${eylem}`}
+            accessibilityState={{ disabled: a.mesgul }}
+            style={[s.google, a.mesgul && s.pasif]}>
+            <MaterialCommunityIcons name="apple" size={28} color="#000000" />
+            <Yazi boyut={16} agirlik="cokKalin" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
+              Apple ile {eylem}
+            </Yazi>
+          </Bas>
         ) : null}
       </View>
 
@@ -412,7 +427,7 @@ const s = StyleSheet.create({
   },
   bolme: { flexDirection: 'row', padding: 4, borderRadius: 16, backgroundColor: R.iz },
   bolmeDugme: { flex: 1, minHeight: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6, borderWidth: 1.5, borderColor: 'transparent' },
-  bolmeSecili: { backgroundColor: R.beyaz, borderColor: R.altin },
+  bolmeSecili: { backgroundColor: R.yesilKoyu, borderColor: R.altin },
   sart: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 },
   kutu: {
     width: 24,

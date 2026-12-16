@@ -540,7 +540,7 @@ export default function SinavScreen() {
   if (kilitli) return null;
 
   return (
-    <SafeAreaView style={[styles.safe, yeniUI && styles.safeYeni]} edges={['top', 'left', 'right', 'bottom']}>
+    <SafeAreaView style={[styles.safe, yeniUI && styles.safeYeni]} edges={yeniUI && !hata && !bos && sorular && !bitti ? ['top', 'left', 'right'] : ['top', 'left', 'right', 'bottom']}>
       {yeniUI ? (
         <>
           <StatusBar style="dark" />

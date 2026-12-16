@@ -12,6 +12,8 @@ import type { DenemeSonuc, SiraSatiri } from '@/lib/deneme-servis';
 import { hafifDokun } from '@/lib/dokunus';
 import { o } from '@/lib/ekran-olcek';
 
+import { puanYaz } from '@/lib/sinav-sonuc';
+
 import { Bas, DurumKart, R, Yazi, golge } from './ortak';
 import { BosDurum, Cipler, YeniSayfa } from './parcalar';
 
@@ -87,7 +89,7 @@ function Yanlis({ y }: { y: DenemeSonuc['yanlislar'][number] }) {
 function SonucKarti({ sonuc, p, acik }: { sonuc: DenemeSonuc; p: YeniSonuclarProps; acik: boolean }) {
   const yuzde = sonuc.toplam ? Math.round((100 * sonuc.dogru) / sonuc.toplam) : 0;
   const baslik = p.baslikOf(sonuc);
-  const ozet = `${sonuc.puan}/${sonuc.toplamPuan} puan, ${sonuc.dogru}/${sonuc.toplam} doğru, yüzde ${yuzde}`;
+  const ozet = `${puanYaz(sonuc.puan)}/${sonuc.toplamPuan} puan, ${sonuc.dogru}/${sonuc.toplam} doğru, yüzde ${yuzde}`;
   return (
     <View style={[s.kart, acik && s.kartAcik]}>
       <Bas
@@ -109,14 +111,14 @@ function SonucKarti({ sonuc, p, acik }: { sonuc: DenemeSonuc; p: YeniSonuclarPro
             </Yazi>
           )}
         </View>
-        <Rozet metin={`${sonuc.puan} puan`} />
+        <Rozet metin={`${puanYaz(sonuc.puan)} puan`} />
         <MaterialCommunityIcons name={acik ? 'chevron-up' : 'chevron-down'} size={o(22)} color={R.soluk} />
       </Bas>
 
       {acik ? (
         <View style={s.detay}>
           <View style={s.haplar}>
-            <Rozet metin={`${sonuc.puan}/${sonuc.toplamPuan} puan`} buyuk />
+            <Rozet metin={`${puanYaz(sonuc.puan)}/${sonuc.toplamPuan} puan`} buyuk />
             <Hap metin={`${sonuc.dogru}/${sonuc.toplam} doğru`} />
             <Hap metin={`%${yuzde}`} />
             <Hap metin={p.sureOf(sonuc.sureSn)} />
@@ -244,7 +246,7 @@ export function YeniSiralama(a: YeniSiralamaProps) {
               Senin sıran
             </Yazi>
             <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu}>
-              {a.benim.sira}. sıra, {a.benim.puan} puan
+              {a.benim.sira}. sıra, {puanYaz(a.benim.puan)} puan
             </Yazi>
             <Yazi boyut={12.5} renk={R.soluk}>
               {a.benim.toplam_kisi} kişi arasında
@@ -263,7 +265,7 @@ export function YeniSiralama(a: YeniSiralamaProps) {
             {a.satirlar.length} kişi, en yüksek puana göre
           </Yazi>
           {a.satirlar.map((r) => (
-            <View key={`${r.sira}-${r.ad}`} style={[s.siraSatir, r.benim && s.siraBenim]} accessible accessibilityLabel={`${r.sira}. sıra, ${r.ad}${r.benim ? ', sen' : ''}, ${r.puan} puan`}>
+            <View key={`${r.sira}-${r.ad}`} style={[s.siraSatir, r.benim && s.siraBenim]} accessible accessibilityLabel={`${r.sira}. sıra, ${r.ad}${r.benim ? ', sen' : ''}, ${puanYaz(r.puan)} puan`}>
               <View style={[s.siraNo, r.sira <= 3 && s.siraNoAltin]}>
                 <Yazi boyut={14} agirlik="cokKalin" renk={r.sira <= 3 ? R.yesilKoyu : R.soluk}>
                   {r.sira}
@@ -273,7 +275,7 @@ export function YeniSiralama(a: YeniSiralamaProps) {
                 {r.ad}
                 {r.benim ? ' (sen)' : ''}
               </Yazi>
-              <Rozet metin={`${r.puan}`} />
+              <Rozet metin={`${puanYaz(r.puan)}`} />
             </View>
           ))}
         </>

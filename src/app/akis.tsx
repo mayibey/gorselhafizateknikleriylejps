@@ -3,6 +3,7 @@ import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  BackHandler,
   type LayoutChangeEvent,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
@@ -430,6 +431,16 @@ export default function AkisScreen() {
 
   const hatirlaGoster =
     bitti && ogrenmeModu && !hatirlaBitti && !!hatirlaSorular && hatirlaSorular.length > 0;
+
+  // Yeni tema, Android geri tuşu: madde metni ya da ses paneli açıksa önce o kapanır, karttan çıkılmaz.
+  useEffect(() => {
+    if (!yeniUI || acikPanel === 'yok') return;
+    const abone = BackHandler.addEventListener('hardwareBackPress', () => {
+      setAcikPanel('yok');
+      return true;
+    });
+    return () => abone.remove();
+  }, [yeniUI, acikPanel]);
 
   // İlk kez kart akışı açılınca bağlamsal ipucu göster (bir kez; sonra AsyncStorage'da işaretli).
   useEffect(() => {
@@ -1179,7 +1190,7 @@ export default function AkisScreen() {
         />
       ) : null}
       {/* İndirme kapısı modalı (yüzdeli) — kanun inmemişse yukarıdaki efekt tetikler. */}
-      <IndirModal />
+      {yeniUI && kartIpucu && aktif ? null : <IndirModal />}
     </SafeAreaView>
   );
 }

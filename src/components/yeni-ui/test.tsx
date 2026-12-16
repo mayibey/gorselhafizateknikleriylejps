@@ -8,6 +8,8 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useEffect, useRef, useState } from 'react';
 import { Animated, ScrollView, StyleSheet, View } from 'react-native';
 
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
 import { AciklamaMetni } from '@/components/sinav/aciklama-metni';
 import { SoruMetni } from '@/components/sinav/soru-metni';
 import { hafifDokun } from '@/lib/dokunus';
@@ -64,6 +66,7 @@ export function YeniSoru({
   onGeri: () => void;
   onIleri: () => void;
 }) {
+  const altKenar = useSafeAreaInsets().bottom; // ekranın altı buraya ait: çekmece rengi en alta kadar iner
   const soru = sorular[index];
   const secilen = secimler[index] ?? null;
   const cevapli = secilen !== null;
@@ -194,7 +197,7 @@ export function YeniSoru({
           key={`c${index}`}
           style={[
             s.cekmece,
-            { backgroundColor: dogruMu ? R.yesilKoyu : R.kirmiziKoyu },
+            { backgroundColor: dogruMu ? R.yesilKoyu : R.kirmiziKoyu, paddingBottom: 10 + altKenar },
             { transform: [{ translateY: acilma.interpolate({ inputRange: [0, 1], outputRange: [60, 0] }) }] },
           ]}>
           <ScrollView style={s.aciklamaKaydir} contentContainerStyle={s.aciklamaIc}>
@@ -229,7 +232,7 @@ export function YeniSoru({
           {gezinme}
         </Animated.View>
       ) : (
-        <View style={s.altBos}>{gezinme}</View>
+        <View style={[s.altBos, { paddingBottom: 10 + altKenar }]}>{gezinme}</View>
       )}
     </View>
   );

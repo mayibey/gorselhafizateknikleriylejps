@@ -136,7 +136,7 @@ export function KanunSeciciYeni({
         brans.map((k) => <SeciciSatir key={k.id} secili={set.has(k.id)} ad={k.ad} onPress={() => toggle(k.id)} />)
       ) : (
         <Yazi boyut={13.5} renk={R.soluk} style={s.bosBrans}>
-          Branşın seçili değil. Sicil’den branşını seçersen branş kanunların burada çıkar.
+          Branşın seçili değil. Profil, Ayarlar bölümünden branşını seçersen branş kanunların burada çıkar.
         </Yazi>
       )}
     </View>
@@ -324,6 +324,7 @@ function KodSatiri({ aktif, onKod }: { aktif: boolean; onKod: (kod: string) => v
         returnKeyType="go"
         onSubmitEditing={katil}
         accessibilityLabel="Oda kodu, 4 rakam"
+        maxFontSizeMultiplier={1.1}
         style={[s.kodGirdi, { fontSize: o(18) }]}
       />
       <Bas
@@ -536,7 +537,7 @@ export function YeniErMeydaniLobi(a: YeniLobiProps) {
                 ? 'Seviyene uygun rakip aranıyor…'
                 : a.ligBilgi
                   ? `${a.ligBilgi.kademe}, ${a.ligBilgi.puan} puan, ${a.ligBilgi.sira}. sıra`
-                  : 'Seviyene göre rakip. Kazan puan al, kaybet puan ver'}
+                  : 'Seviyene yakın bir rakiple oyna, puanını yükselt'}
             </Yazi>
           </View>
           {a.eslesiyor ? <ActivityIndicator color={R.altinKoyu} /> : <MaterialCommunityIcons name="chevron-right" size={o(21)} color={R.soluk} />}
@@ -722,10 +723,10 @@ const s = StyleSheet.create({
   kodKart: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10 },
   kodEtiket: { flex: 1 },
   kodGirdi: {
-    width: 84,
+    width: 100,
     minHeight: 46,
     textAlign: 'center',
-    letterSpacing: 5,
+    letterSpacing: 4,
     fontFamily: 'Inter_700Bold',
     color: R.metin,
     paddingVertical: 8,

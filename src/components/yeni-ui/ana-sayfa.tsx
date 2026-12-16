@@ -646,7 +646,7 @@ function UstSatir() {
               </Yazi>
             ) : null}
             {kimlik.ad ? (
-              <Yazi boyut={14} agirlik="cokKalin" renk={R.metin} numberOfLines={1}>
+              <Yazi boyut={14} agirlik="cokKalin" renk={R.metin} numberOfLines={1} maxFontSizeMultiplier={1.15} adjustsFontSizeToFit minimumFontScale={0.7}>
                 {kimlik.ad}
               </Yazi>
             ) : null}

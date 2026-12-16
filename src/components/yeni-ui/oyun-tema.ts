@@ -489,6 +489,30 @@ ${T} .dyKart, ${T} #dK{background:none !important;background-image:none !importa
 ${T} .slotSat{padding:12px 14px !important}
 ${T} #dNo::before{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237A1F16' stroke-width='3' stroke-linecap='round'><path d='M6.5 6.5l11 11M17.5 6.5l-11 11'/></svg>") !important;border-color:${R.kirmizi} !important}
 ${T} #dYes::before{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23123F29' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12.6l4.3 4.4L19 7.6'/></svg>") !important;border-color:${R.yesil} !important}
+
+/* 16 Ara: oyun adı her yerde aynı yazılsın (betik --yt-ad verir); uzun ad iki satıra iner, kesilmez */
+${B}.yt-adli #tel #barBas .okAd, ${B}.yt-adli #tel #barBas .mAd, ${B}.yt-adli #tel #barBas .asBasAd, ${B}.yt-adli #tel #barBas .ayAd{font-size:0 !important;line-height:0 !important;overflow:visible !important;white-space:normal !important}
+${B}.yt-adli #tel #barBas .okAd::after, ${B}.yt-adli #tel #barBas .mAd::after, ${B}.yt-adli #tel #barBas .asBasAd::after, ${B}.yt-adli #tel #barBas .ayAd::after{content:var(--yt-ad);font-size:17px;line-height:1.15;white-space:normal}
+${T} #barBas{white-space:normal !important;line-height:1.15 !important}
+${B}.yt-uzun #tel#tel #barBas{font-size:16px !important}
+${B}.yt-uzun #tel#tel #barBas .okAd::after, ${B}.yt-uzun #tel#tel #barBas .mAd::after, ${B}.yt-uzun #tel#tel #barBas .asBasAd::after, ${B}.yt-uzun #tel#tel #barBas .ayAd::after{font-size:15.5px}
+/* adam asmaca: kanunun adı okunur, üst kutu kenardan taşmaz */
+${T} .asKunyeAlt{color:${R.soluk} !important;opacity:1 !important;text-shadow:none !important}
+${T} .asUst{margin-left:0 !important;margin-right:0 !important;max-width:100% !important;box-sizing:border-box !important}
+/* çengel: oyun adı diğerleri gibi, bölüm altında; ipucunun kaynağı harf sayısının üstüne binmez */
+${T} #barBas .cBas{display:flex !important;flex-direction:column !important;align-items:flex-start !important;gap:0 !important}
+${T} #barBas .cBasAd{font-size:0 !important}
+${T} #barBas .cBasAd > *{display:none !important}
+${T} #barBas .cBasAd{white-space:normal !important;overflow:visible !important}
+${T} #barBas .cBasAd::after{content:"Çengel Bulmaca";font-size:16px;line-height:1.1;white-space:normal}
+/* dar telefonda şık oku yazının üstüne binmesin */
+body.boDeri:not(#ya):not(#yb) #tel .sik::after{display:none !important}
+body.boDeri:not(#ya):not(#yb) #tel .sik{min-width:0 !important;overflow-wrap:anywhere}
+${T} .ipAcik{flex-wrap:wrap !important;column-gap:10px !important}
+${T} .ipAcik b{flex:none !important;white-space:nowrap !important}
+${T} .ipAcik .ipKunye{flex:0 1 auto !important;max-width:100% !important;text-transform:none !important;letter-spacing:0 !important;white-space:normal !important}
+/* şık harfinin ya da noktasının yuvarlakta tam ortada durması */
+${T} .sik .h{display:inline-flex !important;align-items:center !important;justify-content:center !important;line-height:1 !important}
 `;
 
 // Enjekte edilecek betik: dizeyi sayfaya <style id="yeni-tema"> olarak, sayfanın kendi
@@ -510,9 +534,16 @@ export const OYUN_TEMA_JS =
   'for(var i=0;i<k.length;i++){var h=k[i].getAttribute("data-h");var d=asBulunan.has(h);' +
   'k[i].classList.toggle("yt-dogru",d);k[i].classList.toggle("yt-yanlis",!d);}' +
   '}catch(e){}}' +
+  // Oyun adı: sayfa kimi oyunda büyük harfe çeviriyor; doğru yazımı CSS değişkeniyle veririz (yazıya dokunmadan).
+  'function adYaz(){try{' +
+  'var id=typeof acikOyun==="undefined"?null:acikOyun,o=id&&OYUNLAR.find(function(x){return x.id===id});' +
+  'var ad=o?o.ad:"",b=document.body;if(b.getAttribute("data-yt-ad")===ad)return;' +
+  'b.setAttribute("data-yt-ad",ad);b.style.setProperty("--yt-ad",JSON.stringify(ad));' +
+  'b.classList.toggle("yt-adli",!!ad);b.classList.toggle("yt-uzun",ad.length>15);' +
+  '}catch(e){}}' +
   'function gozle(){try{' +
   'if(window.__ytGozcu||!document.body||!window.MutationObserver)return;' +
-  'window.__ytGozcu=new MutationObserver(function(){asIsaret();});' +
+  'window.__ytGozcu=new MutationObserver(function(){asIsaret();adYaz();});' +
   'window.__ytGozcu.observe(document.body,{subtree:true,attributes:true,attributeFilter:["class"],childList:true});' +
   '}catch(e){}}' +
   'yerles();' +

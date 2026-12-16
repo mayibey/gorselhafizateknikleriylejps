@@ -223,7 +223,7 @@ export function YeniTelegramBaglan({
   return (
     <YeniSayfa baslik="Telegram'a Bağlan" onGeri={onGeri}>
       <Yazi boyut={15} renk={R.soluk}>
-        Telegram topluluğumuzdaki botta hesabını doğrula: premium isen Soru-Cevap'ta sınırsız soru sorabilir, rütbene özel gruba katılabilirsin.
+        Telegram topluluğumuzdaki botta hesabını doğrula. Premium üyeysen Soru-Cevap'ta sınırsız soru sorarsın ve rütbene özel gruba katılırsın.
       </Yazi>
 
       {!hazir ? (

@@ -103,10 +103,10 @@ export function YeniHatirlatma(p: YeniHatirlatmaProps) {
   const taniYazi =
     p.tani && p.tani.asama !== 'tamam' && p.tani.asama !== 'web'
       ? p.tani.asama === 'izin-verilmedi'
-        ? 'Uzak bildirimler kapalı. Telefon ayarlarından bu uygulamaya bildirim izni ver.'
+        ? 'Bildirimler kapalı. Telefonunun ayarlarından bu uygulamaya bildirim izni ver.'
         : p.tani.asama === 'gercek-cihaz-degil'
-          ? 'Uzak bildirimler yalnız gerçek telefonda çalışır.'
-          : `Uzak bildirimler bu cihazda kurulamadı (${p.tani.asama}${p.tani.hata ? ': ' + p.tani.hata : ''}).`
+          ? 'Bildirimler yalnız gerçek telefonda çalışır.'
+          : 'Bildirimler bu telefonda açılamadı. Biraz sonra tekrar dene.'
       : null;
   // Eski metindeki emoji yeni temada yazılmaz.
   const durum = p.durum ? p.durum.replace(/\s*\p{Extended_Pictographic}/gu, '').replace('içtimalar', 'hatırlatmalar') : null;

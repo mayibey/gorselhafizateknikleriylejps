@@ -7,8 +7,9 @@
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { type ReactNode } from 'react';
-import { KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { Modal, Pressable, ScrollView, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
+import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { o } from '@/lib/ekran-olcek';
 
 import { R, Yazi, golge } from './ortak';
@@ -83,12 +84,12 @@ export function YeniPencere({
   if (onizleme) return govde;
   return (
     <Modal visible={acik} transparent animationType={animasyonsuz ? 'none' : orta ? 'fade' : 'slide'} onRequestClose={kapat ?? (() => {})} statusBarTranslucent>
-      <KeyboardAvoidingView style={s.esnek} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <KlavyeKap style={s.esnek}>
         <View style={[s.perde, orta || tamEkran ? s.perdeOrta : s.perdeAlt, tamEkran && s.perdeTam]}>
           {tamEkran ? null : <Pressable style={StyleSheet.absoluteFill} onPress={kapat} accessibilityElementsHidden importantForAccessibility="no" />}
           {govde}
         </View>
-      </KeyboardAvoidingView>
+      </KlavyeKap>
     </Modal>
   );
 }

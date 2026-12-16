@@ -8,9 +8,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
-  KeyboardAvoidingView,
   Modal,
-  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -24,6 +22,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { MaxContentWidth } from '@/constants/theme';
 import { hafifDokun } from '@/lib/dokunus';
+import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { o } from '@/lib/ekran-olcek';
 
 import { Bas, R, Yazi, golge } from './ortak';
@@ -71,7 +70,7 @@ export function YeniSayfa({
   return (
     <SafeAreaView style={p.ekran} edges={altSabit ? ['top', 'left', 'right', 'bottom'] : ['top', 'left', 'right']}>
       <StatusBar style="dark" />
-      <KeyboardAvoidingView style={p.esnek} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <KlavyeKap style={p.esnek}>
         {baslik || onGeri || sag ? (
           <View style={p.ust}>
             {onGeri ? <YuvarlakDugme ikon={geriIkon} ad="Geri" onPress={onGeri} /> : null}
@@ -99,7 +98,7 @@ export function YeniSayfa({
           <View style={[govde, p.esnek, p.kenarOrta]}>{children}</View>
         )}
         {altSabit ? <View style={p.altSabit}>{altSabit}</View> : null}
-      </KeyboardAvoidingView>
+      </KlavyeKap>
     </SafeAreaView>
   );
 }
@@ -359,7 +358,7 @@ export function Pencere({
 }) {
   return (
     <Modal visible={acik} transparent animationType="fade" onRequestClose={kapanmaz ? () => {} : onKapat} statusBarTranslucent>
-      <KeyboardAvoidingView style={p.esnek} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <KlavyeKap style={p.esnek}>
         <View style={[p.perde, orta && p.perdeOrta]}>
           <Pressable style={StyleSheet.absoluteFill} onPress={kapanmaz ? undefined : onKapat} accessibilityLabel="Kapat" />
           <View style={[p.pencere, orta ? p.pencereOrta : p.pencereAlt]}>
@@ -383,7 +382,7 @@ export function Pencere({
             {children}
           </View>
         </View>
-      </KeyboardAvoidingView>
+      </KlavyeKap>
     </Modal>
   );
 }
