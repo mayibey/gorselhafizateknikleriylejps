@@ -45,6 +45,8 @@ type Faz = 'oyun' | 'geribildirim' | 'bitti' | 'inceleme';
 
 /** Kaynak referansından madde no çıkar ("5237 m.4/2" → "4", "MADDE 7" → "7"). */
 function maddeAyikla(kaynak: string): string {
+  // Ek/Geçici madde aynı numaralı asıl maddeyle karışmasın (Ek m.9 ≠ m.9) → zayıf listesine yazılmaz.
+  if (/(?:^|[\s.])(?:Ek|Geçici)\s*(?:m\.|madde|\d)/i.test(kaynak)) return '';
   const m = /m\.?\s*(\d+)/i.exec(kaynak) ?? /madde\s*(\d+)/i.exec(kaynak);
   return m ? m[1] : '';
 }

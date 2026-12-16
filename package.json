@@ -106,6 +106,7 @@
     "sinav:bilgi": "node scripts/kanun-bilgi-listesi.mjs",
     "hafiza:brief": "node scripts/hafiza-brief-uret.mjs --hepsi",
     "brans:deneme": "node scripts/brans-deneme-uret.mjs --yaz",
+    "denetim": "node --no-warnings scripts/denetim/index.cjs",
     "harita:uret": "node scripts/proje-haritasi.mjs uret",
     "harita:etki": "node scripts/proje-haritasi.mjs etki"
   },

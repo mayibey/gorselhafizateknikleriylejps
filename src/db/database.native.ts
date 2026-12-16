@@ -368,6 +368,13 @@ class SqliteBackend implements Backend {
       version = 33;
     }
 
+    if (version < 34) {
+      // 3091 sayılı Kanun (law 47, kartlı) İstihkâm, İkmal ve Bakım'a da bağlandı: Ek-1'de var,
+      // listelerinde görünmüyordu. TAMAMEN EKLEMELİ: yalnız üç branş bağı; kart ve ilerleme DEĞİŞMEZ.
+      await db.execAsync('INSERT OR IGNORE INTO law_branches (law_id, branch_id) VALUES (47, 6), (47, 7), (47, 8)');
+      version = 34;
+    }
+
     if (version !== (row?.user_version ?? 0)) {
       await db.execAsync(`PRAGMA user_version = ${version}`);
     }

@@ -113,6 +113,8 @@ export const SEED_BRANCHES: Branch[] = [
  */
 export const SEED_LAW_BRANCHES: LawBranch[] = [
   ...Array.from({ length: 42 }, (_, i) => ({ law_id: 26 + i, branch_id: 1 })), // 26-67 jandarma
+  // 3091 (kartlı) Ek-1'de İstihkâm, İkmal ve Bakım'da da var (17 Ara 2026; denetim buldu).
+  { law_id: 47, branch_id: 6 }, { law_id: 47, branch_id: 7 }, { law_id: 47, branch_id: 8 },
   ...SEED_LAW_BRANCHES_DIGER, // diğer 15 branş (çoklu bağ; _META.json.branslar)
 ];
 

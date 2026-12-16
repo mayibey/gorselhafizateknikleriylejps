@@ -22,6 +22,7 @@ import {
   eslesenKartIdleri,
   enUygunKartId,
   soruKanunId,
+  soruLawId,
   genelSanalLawId,
   getGenelDenemeSorulari,
   karmaSunucuNo,
@@ -302,7 +303,7 @@ export default function SinavScreen() {
       if (!kartlar) return;
       // İLGİLİ KART bayrağı: kanunu belli sorunun yanlışı yalnız O KANUNUN kartlarını zayıf havuza soksun
       // (eski kod madde numarasıyla başka kanunun kartını — ör. 5809 m.3 → TCK m.3 — havuza düşürüyordu).
-      const sk = (soru as { lawId?: number }).lawId ?? (genelModu ? null : lawIdNum);
+      const sk = (soru as { lawId?: number }).lawId ?? (genelModu ? soruLawId(soru.id) : lawIdNum);
       const aday = kartKitapBayrak && sk != null ? kartlar.filter((k) => k.law_id === sk) : kartlar;
       const ids = eslesenKartIdleri(soru.kaynak, aday);
       // Genel deneme (Tatbikat) yanlışı 'genel', Talim (kanun sınavı) yanlışı 'quiz' kaynağıyla
@@ -351,7 +352,7 @@ export default function SinavScreen() {
     // Kanun talimlerinde zaten ekranın law_id'si var. Kalanlarda metinden çıkarılır.
     const kanunId =
       (soru as { lawId?: number }).lawId ??
-      (genelModu ? soruKanunId(soru.soru, soru.kaynak ?? '', kartlar) : lawIdNum);
+      (genelModu ? (soruLawId(soru.id) ?? soruKanunId(soru.soru, soru.kaynak ?? '', kartlar)) : lawIdNum);
     const havuz = kanunId != null ? kartlar.filter((k) => k.law_id === kanunId) : [];
     if (havuz.length > 0) {
       const ids = eslesenKartIdleri(soru.kaynak, havuz);
@@ -375,7 +376,7 @@ export default function SinavScreen() {
     const liste = kartlar ?? [];
     const kanunId =
       (soru as { lawId?: number }).lawId ??
-      (genelModu ? (liste.length ? soruKanunId(soru.soru, soru.kaynak ?? '', liste) : null) : lawIdNum);
+      (genelModu ? (soruLawId(soru.id) ?? (liste.length ? soruKanunId(soru.soru, soru.kaynak ?? '', liste) : null)) : lawIdNum);
     if (kanunId == null) {
       if (liste.length === 0) return null;
       const ids = eslesenKartIdleri(soru.kaynak, liste);

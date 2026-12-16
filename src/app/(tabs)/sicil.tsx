@@ -724,7 +724,10 @@ function ProfilUyelikKarti() {
 function oyunKaynagindanKart(ref: string, cards: CardWithLaw[]): CardWithLaw | null {
   const no = ref.match(/\b(\d{3,5})\b/);
   if (!no) return null;
-  const havuz = cards.filter((c) => c.law_ad.includes(no[1]));
+  const adaylar = cards.filter((c) => c.law_ad.includes(no[1]));
+  // Aynı numarayı taşıyan kanun ve yönetmelik (6284, 1774…) karışmasın: künye hangisini diyorsa o.
+  const yon = /yönetmeli|yön\./i.test(ref);
+  const havuz = adaylar.filter((c) => /Yönetmeli/.test(c.law_ad) === yon);
   if (havuz.length === 0) return null;
   const ids = eslesenKartIdleri(ref, havuz);
   return ids.length > 0 ? (havuz.find((c) => c.id === ids[0]) ?? null) : null;

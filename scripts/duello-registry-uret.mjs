@@ -148,6 +148,8 @@ function lawMeta() {
   for (const m of diger.matchAll(/law_id:\s*(\d+),\s*branch_id:\s*(\d+)/g)) {
     if (meta[+m[1]] && !meta[+m[1]].branslar.includes(+m[2])) meta[+m[1]].branslar.push(+m[2]);
   }
+  // 3091 Ek-1'de İstihkâm, İkmal ve Bakım'da da var (seed.ts'te elle bağlı).
+  if (meta[47]) meta[47].branslar = [1, 6, 7, 8];
   return meta;
 }
 const META = lawMeta();

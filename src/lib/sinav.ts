@@ -12,7 +12,7 @@ import { type GenelDeneme } from '../assets/genel-denemeler';
 import { type PremiumDeneme, type PremiumDenemeHam, type PremiumSoruHam } from '../assets/premium-denemeler';
 import { KART_SORU_SAYILARI } from '../assets/kart-soru-sayilari';
 import { EMIR_MADDE_KAPSAM, EMIR_SORU_SAYILARI } from '../assets/emir-madde-kapsam';
-import { birlesikUyeler } from '@/lib/birlesik';
+import { birlesikUyeler, ozetMaddeBilgi } from '@/lib/birlesik';
 
 export type { KartSoru } from '../assets/kart-sorulari';
 export type { GenelDeneme, GenelSoru } from '../assets/genel-denemeler';
@@ -45,8 +45,11 @@ let _idHarita: Map<string, KartSoru> | null = null;
 function idHarita(): Map<string, KartSoru> {
   if (_idHarita) return _idHarita;
   _idHarita = new Map();
-  for (const liste of Object.values(bank())) {
-    for (const q of liste as KartSoru[]) if (q?.id) _idHarita.set(String(q.id), q);
+  // Soru, bankada durduğu kanunun kimliğini ÜSTÜNDE taşır (17 Ara 2026). Taşımayınca kimlik listesiyle
+  // kurulan denemelerde (14 branş + branşa göre karma) "İlgili kart" başka kanuna gidiyor, yanlış cevap
+  // bütün kanunların aynı numaralı maddesini zayıf havuza sokuyordu.
+  for (const [lawId, liste] of Object.entries(bank())) {
+    for (const q of liste as KartSoru[]) if (q?.id) _idHarita.set(String(q.id), { ...q, lawId: Number(lawId) } as KartSoru);
   }
   return _idHarita;
 }
@@ -356,23 +359,41 @@ export function getTestSorulari(
 }
 
 /**
- * Bir soru kaynağından ("5237 m.1/1", "5237 m.21-22", "5237 m.247-250-252") madde
- * numaralarını çıkarır. Yalnız "m." sonrası madde no(lar)ı alınır; alt-fıkra (/2) ve
- * fıkra-aralığı (-3) yok sayılır; "-" ile ayrılan madde no'ları DISKRET listedir
- * (kaynak verisi "247-250-252" gibi maddeleri tek tek sayar). Birden çok "m." atfı
- * (örn. "m.21/2, m.36") da toplanır. Madde no yoksa (Ek/Geçici madde atfı) boş dizi.
+ * MADDE ANAHTARI (17 Ara 2026) — aynı numaralı ama AYRI maddeler karışmasın:
+ *   "5" = madde 5 · "13/A" = harfli madde · "E9" = Ek Madde 9 · "G4" = Geçici Madde 4.
+ * Önce yalnız "m." sonrası sayıya bakılıyordu: "Ek Madde 3" sorusu kartı olduğu hâlde karta gitmiyor,
+ * "Ek m.9" sorusu da ilgisiz 9. maddenin kartını açıyordu.
+ * 5442'de büyük harf FIKRAYI gösterir ("m.11/D" = 11. maddenin D fıkrası); orada harf maddeye eklenmez.
  */
-export function kaynakMaddeNolari(kaynak: string): number[] {
-  const out = new Set<number>();
-  const re = /m\.\s*(\d+(?:-\d+)*)/gi;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(kaynak)) !== null) {
-    for (const parca of m[1].split('-')) {
-      const n = parseInt(parca, 10);
-      if (!Number.isNaN(n)) out.add(n);
-    }
+export function kaynakMaddeAnahtarlari(kaynak: string): string[] {
+  const out = new Set<string>();
+  const harfFikra = /5442|İl İdaresi/.test(kaynak);
+  const sayilar = (x: string) => x.split('-').map((v) => parseInt(v, 10)).filter((v) => !Number.isNaN(v));
+  const kalan = kaynak.replace(
+    /(?:m\.\s*)?(Ek|Geçici|Geç\.?)\s*(?:Madde|m\.)?\s*(\d+(?:-\d+)*)/gi,
+    (_t, tur: string, no: string) => {
+      for (const v of sayilar(no)) out.add(`${/^ek/i.test(tur) ? 'E' : 'G'}${v}`);
+      return ' ';
+    },
+  );
+  for (const m of kalan.matchAll(/m\.\s*(\d+(?:-\d+)*)(?:\/([A-ZÇĞİÖŞÜ])(?![a-zçğıöşü]))?/g)) {
+    const nolar = sayilar(m[1]);
+    if (m[2] && !harfFikra && nolar.length === 1) out.add(`${nolar[0]}/${m[2]}`);
+    else for (const v of nolar) out.add(String(v));
   }
   return [...out];
+}
+
+/** Kartın kapsadığı madde anahtarları (Ek/Geçici/harfli kartlar + birleşik kart üyeleri dahil). */
+export function kartMaddeAnahtarlari(k: { madde_no: string; gorsel_yolu: string | null }): Set<string> {
+  const oz = ozetMaddeBilgi(k.gorsel_yolu);
+  if (oz?.kind === 'ek') return new Set(oz.maddeler.map((v) => `E${v}`));
+  if (oz?.kind === 'gec') return new Set(oz.maddeler.map((v) => `G${v}`));
+  const s = new Set<string>();
+  const mm = k.madde_no.match(/m\.\s*(\d+)(?:\/([A-ZÇĞİÖŞÜ]))?/);
+  if (mm) s.add(mm[2] ? `${mm[1]}/${mm[2]}` : mm[1]);
+  for (const u of birlesikUyeler(k.gorsel_yolu) ?? []) s.add(String(u));
+  return s;
 }
 
 /** Zayıf havuz eşleştirmesi için karttan gereken minimum alanlar. */
@@ -434,21 +455,12 @@ export function soruKanunId(
  * Eşleşme yoksa boş dizi (çağıran sessiz geçer).
  */
 export function eslesenKartIdleri(kaynak: string, kartlar: readonly EslesmeKart[]): number[] {
-  const hedef = new Set(kaynakMaddeNolari(kaynak));
-  if (hedef.size === 0) return [];
+  const hedef = kaynakMaddeAnahtarlari(kaynak);
+  if (hedef.length === 0) return [];
   const ids: number[] = [];
   for (const k of kartlar) {
-    const kartNolari = new Set<number>();
-    const mm = k.madde_no.match(/m\.\s*(\d+)/i);
-    if (mm) kartNolari.add(parseInt(mm[1], 10));
-    const uyeler = birlesikUyeler(k.gorsel_yolu);
-    if (uyeler) for (const u of uyeler) kartNolari.add(u);
-    for (const n of kartNolari) {
-      if (hedef.has(n)) {
-        ids.push(k.id);
-        break;
-      }
-    }
+    const kartinki = kartMaddeAnahtarlari(k);
+    if (hedef.some((h) => kartinki.has(h))) ids.push(k.id);
   }
   return ids;
 }
@@ -501,16 +513,6 @@ export function enUygunKartId(
   return en;
 }
 
-/** Bir kartın kapsadığı madde no'ları (kendi madde_no + birleşik/ayırt-özet üyeleri). */
-function kartMaddeNolari(k: { madde_no: string; gorsel_yolu: string | null }): Set<number> {
-  const s = new Set<number>();
-  const mm = k.madde_no.match(/m\.\s*(\d+)/i);
-  if (mm) s.add(parseInt(mm[1], 10));
-  const uyeler = birlesikUyeler(k.gorsel_yolu);
-  if (uyeler) for (const u of uyeler) s.add(u);
-  return s;
-}
-
 /** Teyit-quiz için karttan gereken alanlar (law_id soru registry'sini seçer). */
 export type TeyitKart = { id: number; law_id: number; madde_no: string; gorsel_yolu: string | null };
 
@@ -530,10 +532,10 @@ export function teyitSorulari(
   for (const k of kartlar) {
     const sorular = bank()[k.law_id];
     if (!sorular || sorular.length === 0) continue;
-    const kartNo = kartMaddeNolari(k);
+    const kartNo = kartMaddeAnahtarlari(k);
     if (kartNo.size === 0) continue;
     const adaylar = sorular.filter(
-      (s) => !kullanilmis.has(s.id) && kaynakMaddeNolari(s.kaynak).some((n) => kartNo.has(n)),
+      (s) => !kullanilmis.has(s.id) && kaynakMaddeAnahtarlari(s.kaynak).some((n) => kartNo.has(n)),
     );
     if (adaylar.length === 0) continue;
     const secili = adaylar[Math.floor(rastgele() * adaylar.length)];
