@@ -156,6 +156,12 @@
 - Kullanıcı 3 Ara sözüne rağmen yatay gelmediğini sordu. Başkan onaylı cevap destek talebine yazıldı (mesaj 4c429f06, talep "cevaplandi") + iPhone bildirimi (Expo ok).
 - SÖZ: yatay kullanım BİR SONRAKİ MAĞAZA GÜNCELLEMESİYLE gelecek ve yayınlanınca bu talepten haber verilecek (docs/ILERI_PLAN.md madde 8). Mağaza sürümüne çıkmadan önce bunu unutma.
 
+## ✅ 16 ARA GECE: MÜLAKAT HAZIRLIK EKRANI (c578215, bayrak `mulakat`, YALNIZ BAŞKAN)
+- İlk açılışta hangi mülakat (uzman→astsubay, astsubay→subay, muvazzaf astsubay, muvazzaf subay) + branş sorulur. Form, kartlar ve örnekler buna göre gelir. Kişi başına 25 soru: 20 ortak, 2 geçişe özel, 3 branşa özel. Prova: muvazzafta 5 soru + 8 başlık, kart usulünde 1 soru + 5 başlık.
+- Giriş: yeni ana sayfada "Kaldığın yer" altında şerit, Konu & Test'te dördüncü kart. **Eski temada düğme YOK**; herkese açılırken eski temaya da düğme konmalı.
+- OTA: 1.0.47 696f4c22-a756-4ee4-bcc5-1d807be573c9, 1.0.46 3150b969-e8ae-4f1a-b509-be0082065e8b. Tarayıcıda dört geçişten üçü 402 ve 320 genişlikte baştan sona gezildi; telefonda denenmedi.
+- Ses kaydı yok: mikrofon izni pakette yok, ancak yeni mağaza sürümüyle eklenir. Sorular bizim çalışma kartımız, "çıkmış soru" denmez.
+
 ## ✅ 16 ARA AKŞAM 2: İNTERNET KAPISI + CEZA TERAZİSİ HERKESE AÇIK; SIRADA MÜLAKAT EKRANI
 - **internet-sart HERKESE AÇIK** (ozellik_herkes). Kapatmak için listeden çıkar. Son OTA 1.0.47 1ad70c0d, 1.0.46 5e10446d (0be5235). Emülatörde denendi: normal açılış, uçak modu, sunucu asılı. App Store açıklamasındaki "çevrimdışı çalış" sıradaki sürümle kalkacak (Apple yalnız yeni sürümle izin verir); Play'de yoktu, site düzeltildi.
 - **Ceza Terazisi herkese açık:** oyun_surum 20261216-1637 (geri alma 20261030-0944), yalnız terazi düzeltmesi. Oyun yazı düzeltmeleri + 2 soru düzeltmesi (d6a1d2a, 3b2a6cc) hâlâ yalnız 4 kişide, "yay" bekliyor.
