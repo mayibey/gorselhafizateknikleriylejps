@@ -4,6 +4,9 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 16 Ara — ATATÜRK ÖRNEK KONUSU (uygulamada değil)
+> - Kongreler ve Misak-ı Millî: 6 kart metni + 1 örnek görsel + karıştırılanlar sayfası; başkan onayı bekliyor. `scratchpad/ataturk-kongre`.
+>
 > ### 16 Ara — OYUN HARİTASI YOLU (yalnız yeni tema) + iki yeni test kişisi
 > - Sebep: oyun, sayfa yarıdayken açılıyordu; yol, son stiller gelmeden çiziliyordu. Artık sayfa bitince açılır (`sayfaBitince`), yol yerleşim değişince yeniden çizilir, harita sıradaki bölüme kayar, bölüm baştan başlar. Ölçüm (tarayıcı, telefon sırası): sapma 110 px → 0, 14 oyun, 390 ve 330 en.
 > - Boşluk Doldurma şık taşması ve başlığı, iki satırlık kanun etiketi düzeldi.
