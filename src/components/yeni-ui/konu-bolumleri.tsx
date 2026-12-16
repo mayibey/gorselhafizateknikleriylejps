@@ -4,7 +4,7 @@
  * o listede Genel Kültür'ün içindedir, ayrı bölüm değildir.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { router } from 'expo-router';
+import { router, type Href } from 'expo-router';
 import { Image, StyleSheet, View, type ImageSourcePropType } from 'react-native';
 
 import { hafifDokun } from '@/lib/dokunus';
@@ -17,10 +17,10 @@ export type KonuBolum = 'genel' | 'müşterek' | 'brans';
 type Bolum = { k: KonuBolum; ad: string; aciklama: string; soru: string; resim: ImageSourcePropType; yuzde: number | null };
 
 /** Emrin Ek-1 listesindeki Genel Kültür ve Muhakeme Yeteneği konuları, listedeki sırayla. */
-export const GENEL_KONULAR: { ad: string; alt: string; /** Hazırsa açılacak örnek konu. */ acik?: string }[] = [
+export const GENEL_KONULAR: { ad: string; alt: string; /** Hazırsa satırdaki not ve açılacak adres. */ acik?: string; hedef?: Href }[] = [
   { ad: 'Türkçe ve Dil Bilgisi', alt: 'Anlam, yazım ve dil bilgisi' },
-  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük', acik: 'Kongreler ve Misak-ı Millî' },
-  { ad: 'Türkiye Cumhuriyeti Anayasası', alt: 'Temel haklar, yasama, yürütme, yargı' },
+  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük', acik: 'Kongreler ve Misak-ı Millî', hedef: '/konu' },
+  { ad: 'Türkiye Cumhuriyeti Anayasası', alt: 'Temel haklar, yasama, yürütme, yargı', acik: '5 konu hazır', hedef: '/konu?grup=T%C3%BCrkiye%20Cumhuriyeti%20Anayasas%C4%B1' },
   { ad: 'Güncel Konular', alt: 'Son iki yılda Türkiye ve dünya' },
   { ad: 'Muhakeme Yeteneği', alt: 'Mantık ve problem soruları' },
 ];
@@ -147,11 +147,11 @@ export function GenelKonular() {
           disabled={!k.acik}
           onPress={() => {
             hafifDokun();
-            router.push('/konu');
+            if (k.hedef) router.push(k.hedef);
           }}
           accessibilityRole="button"
           accessibilityState={{ disabled: !k.acik }}
-          accessibilityLabel={`${k.ad}. ${k.acik ? `Hazır konu: ${k.acik}` : 'Hazırlanıyor'}`}
+          accessibilityLabel={`${k.ad}. ${k.acik ? k.acik : 'Hazırlanıyor'}`}
           style={s.konu}>
           <View style={s.no}>
             <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>

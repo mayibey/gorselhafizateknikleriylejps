@@ -1,6 +1,7 @@
 /**
- * GENEL KÜLTÜR KONUSU (16 Ara 2026, başkan: "uygulamaya ekle bakalım") — örnek konu Kongreler ve
- * Misak-ı Millî. Tek rota, üç görünüm: `/konu` kart listesi, `/konu?kart=3` kart, `/konu?test=1` test.
+ * GENEL KÜLTÜR KONULARI (16 Ara 2026, başkan: "uygulamaya ekle bakalım"). Tek rota, dört görünüm:
+ * `/konu?grup=...` dersin konuları, `/konu?konu=any1` kart listesi, `&kart=3` kart, `&test=1` test.
+ * `konu` verilmezse ilk örnek konu (Kongreler ve Misak-ı Millî) açılır.
  * Yalnız yeni temada. Kanun veritabanına GİRMEZ: kart sayısı, ilerleme, tekrar ve puan etkilenmez.
  * Ses kart açılınca başlar (kanun kartlarıyla aynı oynatıcı ve aynı başlatma tercihi).
  */
@@ -14,7 +15,9 @@ import { ActivityIndicator, BackHandler, Pressable, ScrollView, StyleSheet, View
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { KONGRE_KARISAN, KONGRE_KARTLARI, KONGRE_SORULARI, type KonuKart } from '../assets/konu-kongreler';
+import { KONGRE_KARISAN, KONGRE_KARTLARI, KONGRE_SORULARI } from '../assets/konu-kongreler';
+import { GENEL_KONU_LISTESI } from '../assets/konular';
+import type { KartSoru } from '../assets/kart-sorulari';
 import { GorselZoom } from '@/components/card-flow/gorsel-zoom';
 import { SesOynatici } from '@/components/card-flow/ses-oynatici';
 import { HataBildirDugmesi } from '@/components/sinav/hata-bildir';
@@ -33,21 +36,53 @@ import { useFiligranGizle } from '@/lib/filigran-durum';
 import { useYatayEkran } from '@/lib/yatay';
 import { useNewUI } from '@/lib/yeni-ui';
 
-const BASLIK = 'Kongreler ve Misak-ı Millî';
-const OKUNAN = 'jsps.konu.kongreler.okunan';
+/** İki kaynağın ortak biçimi: Kongreler (özet + ses) ve yazılı konular (anlatım metni). */
+type KonuKart = { no: number; baslik: string; tarih: string; bolumler: { ad: string; liste: string[]; duz?: boolean }[]; gorsel: string | null; ses: string | null };
+type Konu = { kod: string; ad: string; grup: string; kartlar: KonuKart[]; karisan: [string, string, string][]; sorular: (KartSoru & { kart: number })[] };
 
-async function okunanlar(): Promise<number[]> {
+const KONULAR: Konu[] = [
+  {
+    kod: 'kongreler',
+    ad: 'Kongreler ve Misak-ı Millî',
+    grup: 'Atatürk İlkeleri ve İnkılap Tarihi',
+    kartlar: KONGRE_KARTLARI.map((k) => ({
+      ...k,
+      bolumler: [
+        { ad: 'Bilmen gereken ayrıntılar', liste: k.ayrinti },
+        { ad: 'Sınavda nasıl sorulur?', liste: k.sinav },
+        { ad: 'Aklına çivile', liste: [k.civi] },
+      ],
+    })),
+    karisan: KONGRE_KARISAN,
+    sorular: KONGRE_SORULARI,
+  },
+  ...GENEL_KONU_LISTESI.map((x) => ({
+    ...x,
+    kartlar: x.kartlar.map((k) => ({
+      ...k,
+      ses: null,
+      bolumler: [
+        { ad: 'Anlatım', liste: k.metin.split('\n'), duz: true },
+        { ad: 'Aklına çivile', liste: [k.civi] },
+      ],
+    })),
+  })),
+];
+
+const okunanAnahtar = (kod: string) => `jsps.konu.${kod}.okunan`;
+
+async function okunanlar(kod: string): Promise<number[]> {
   try {
-    const x: unknown = JSON.parse((await AsyncStorage.getItem(OKUNAN)) ?? '[]');
+    const x: unknown = JSON.parse((await AsyncStorage.getItem(okunanAnahtar(kod))) ?? '[]');
     return Array.isArray(x) ? x.filter((n): n is number => typeof n === 'number') : [];
   } catch {
     return [];
   }
 }
 
-async function okunduYaz(no: number): Promise<void> {
-  const eski = await okunanlar();
-  if (!eski.includes(no)) await AsyncStorage.setItem(OKUNAN, JSON.stringify([...eski, no])).catch(() => {});
+async function okunduYaz(kod: string, no: number): Promise<void> {
+  const eski = await okunanlar(kod);
+  if (!eski.includes(no)) await AsyncStorage.setItem(okunanAnahtar(kod), JSON.stringify([...eski, no])).catch(() => {});
 }
 
 const gorselUri = (yol: string): string | null => (imzaliAktif() ? imzaliUriSync(yol) : `${ICERIK_TABANI}/${yol}`);
@@ -56,43 +91,99 @@ const geriDon = () => (router.canGoBack() ? router.back() : router.replace('/mev
 
 export default function KonuEkrani() {
   const yeniUI = useNewUI();
-  const { kart, test, yalniz } = useLocalSearchParams<{ kart?: string; test?: string; yalniz?: string }>();
+  const { konu: kod, grup, kart, test, yalniz } = useLocalSearchParams<{ konu?: string; grup?: string; kart?: string; test?: string; yalniz?: string }>();
   if (!yeniUI) return <Redirect href="/mevzuat" />;
-  if (test) return <KonuTest />;
+  if (grup) return <DersListe grup={grup} />;
+  const konu = KONULAR.find((x) => x.kod === (kod ?? 'kongreler'));
+  if (!konu) return <Redirect href="/mevzuat" />;
+  if (test) return <KonuTest key={konu.kod} konu={konu} />;
   // `yalniz=3,4`: testten gelindi, yalnız yanlış yapılan kartlar gezilir.
-  const secili = yalniz ? KONGRE_KARTLARI.filter((k) => yalniz.split(',').includes(String(k.no))) : KONGRE_KARTLARI;
+  const secili = yalniz ? konu.kartlar.filter((k) => yalniz.split(',').includes(String(k.no))) : konu.kartlar;
   const sira = secili.findIndex((k) => String(k.no) === kart);
-  return sira >= 0 ? <KonuKarti key={`${kart}-${yalniz ?? ''}`} liste={secili} ilk={sira} testten={!!yalniz} /> : <KonuListe />;
+  return sira >= 0 ? <KonuKarti key={`${konu.kod}-${kart}-${yalniz ?? ''}`} konu={konu} liste={secili} ilk={sira} testten={!!yalniz} /> : <KonuListe konu={konu} />;
 }
 
-function KonuListe() {
+/** Dersin konuları (ör. Anayasa: 5 konu). */
+function DersListe({ grup }: { grup: string }) {
+  useFiligranGizle(true);
+  const konular = KONULAR.filter((x) => x.grup === grup);
+  const [okunan, setOkunan] = useState<Record<string, number>>({});
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void Promise.all(KONULAR.filter((x) => x.grup === grup).map(async (x) => [x.kod, (await okunanlar(x.kod)).length] as const)).then((x) => {
+        if (!iptal) setOkunan(Object.fromEntries(x));
+      });
+      return () => {
+        iptal = true;
+      };
+    }, [grup]),
+  );
+  if (!konular.length) return <Redirect href="/mevzuat" />;
+  return (
+    <YeniSayfa baslik={grup.replace('Türkiye Cumhuriyeti ', 'T.C. ')} onGeri={geriDon}>
+      {konular.map((x, i) => {
+        const biten = Math.min(okunan[x.kod] ?? 0, x.kartlar.length);
+        const bitti = biten === x.kartlar.length;
+        return (
+          <Bas
+            key={x.kod}
+            onPress={() => {
+              hafifDokun();
+              router.push({ pathname: '/konu', params: { konu: x.kod } });
+            }}
+            accessibilityRole="button"
+            accessibilityLabel={`${x.ad}, ${x.kartlar.length} kart, ${x.sorular.length} soru${bitti ? ', tamamlandı' : biten ? `, ${biten} kart öğrenildi` : ''}`}
+            style={s.satir}>
+            <View style={s.no}>
+              <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
+                {i + 1}
+              </Yazi>
+            </View>
+            <View style={s.satirOrta}>
+              <Yazi boyut={16} agirlik="kalin">
+                {x.ad}
+              </Yazi>
+              <Yazi boyut={13} renk={R.soluk}>
+                {biten && !bitti ? `${biten}/${x.kartlar.length} kart öğrenildi` : `${x.kartlar.length} kart, ${x.sorular.length} soru`}
+              </Yazi>
+            </View>
+            <MaterialCommunityIcons name={bitti ? 'check-circle' : 'chevron-right'} size={24} color={bitti ? R.yesil : R.altinKoyu} />
+          </Bas>
+        );
+      })}
+    </YeniSayfa>
+  );
+}
+
+function KonuListe({ konu }: { konu: Konu }) {
   useFiligranGizle(true);
   const [okunan, setOkunan] = useState<number[]>([]);
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
-      void okunanlar().then((x) => {
+      void okunanlar(konu.kod).then((x) => {
         if (!iptal) setOkunan(x);
       });
       return () => {
         iptal = true;
       };
-    }, []),
+    }, [konu.kod]),
   );
   return (
     <YeniSayfa
-      baslik={BASLIK}
-      alt="Atatürk İlkeleri ve İnkılap Tarihi"
+      baslik={konu.ad}
+      alt={konu.grup}
       onGeri={geriDon}
-      altSabit={<Dugme metin={`Testi çöz, ${KONGRE_SORULARI.length} soru`} ikon="pencil-outline" onPress={() => router.push('/konu?test=1')} />}>
-      {KONGRE_KARTLARI.map((k) => {
+      altSabit={<Dugme metin={`Testi çöz, ${konu.sorular.length} soru`} ikon="pencil-outline" onPress={() => router.push({ pathname: '/konu', params: { konu: konu.kod, test: '1' } })} />}>
+      {konu.kartlar.map((k) => {
         const bitti = okunan.includes(k.no);
         return (
           <Bas
             key={k.no}
             onPress={() => {
               hafifDokun();
-              router.push({ pathname: '/konu', params: { kart: String(k.no) } });
+              router.push({ pathname: '/konu', params: { konu: konu.kod, kart: String(k.no) } });
             }}
             accessibilityRole="button"
             accessibilityLabel={`${k.baslik}, ${k.tarih}${bitti ? ', öğrenildi' : ''}`}
@@ -116,9 +207,9 @@ function KonuListe() {
       })}
       <Bolum ad="Karıştırılanlar" />
       <Kart style={s.karisan}>
-        {KONGRE_KARISAN.map(([konu, dogru, yanlis], i) => (
-          <View key={konu} style={[s.karisanSatir, i > 0 && s.ustCizgi]}>
-            <Yazi boyut={14.5}>{konu}</Yazi>
+        {konu.karisan.map(([ad, dogru, yanlis], i) => (
+          <View key={ad} style={[s.karisanSatir, i > 0 && s.ustCizgi]}>
+            <Yazi boyut={14.5}>{ad}</Yazi>
             <View style={s.ikili}>
               <MaterialCommunityIcons name="check-circle" size={17} color={R.yesil} />
               <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
@@ -145,7 +236,7 @@ const SWIPE_ESIK = 45;
  * Ölçüler app/akis.tsx ile aynı. Kanun tekrarına (SRS) girmez: "Öğrendim" yalnız bu konuda işaretler,
  * "Tekrar göster" kartı bu turun sonuna ekler.
  */
-function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; testten: boolean }) {
+function KonuKarti({ konu, liste, ilk, testten }: { konu: Konu; liste: KonuKart[]; ilk: number; testten: boolean }) {
   useImzaliTazele(); // imzalı bağlantı gelince görsel yerine oturur
   const yatay = useYatayEkran();
   const [kuyruk, setKuyruk] = useState(liste);
@@ -168,7 +259,10 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
   const bitti = sira >= kuyruk.length;
   useFiligranGizle(bitti);
   const k = kuyruk[Math.min(sira, kuyruk.length - 1)];
-  const uri = gorselUri(k.gorsel);
+  const uri = k.gorsel ? gorselUri(k.gorsel) : null;
+  // Görseli henüz çizilmemiş kart yazıyla açılır; düğmeler görsel beklemez.
+  const yazili = !k.gorsel;
+  const hazir = gorundu || yazili;
   // Sıradaki görsel önceden istensin, beklenmesin.
   const sonrakiYol = kuyruk[sira + 1]?.gorsel;
   const sonrakiUri = sonrakiYol ? gorselUri(sonrakiYol) : null;
@@ -196,23 +290,23 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
     .activeOffsetX([-20, 20])
     .failOffsetY([-15, 15])
     .onEnd((e) => {
-      if (!gorundu && !hata) return; // görsel görünene kadar kaydırma kilitli (yüklenemezse açık)
+      if (!hazir && !hata) return; // görsel görünene kadar kaydırma kilitli (yüklenemezse açık)
       if (e.translationX <= -SWIPE_ESIK && sira + 1 < kuyruk.length) git(sira + 1);
       else if (e.translationX >= SWIPE_ESIK && sira > 0) git(sira - 1);
     });
   const bildir = () =>
-    router.push({ pathname: '/geri-bildirim', params: { baslik: k.baslik, kanun: `Genel Kültür, ${BASLIK}`, madde_no: k.tarih } });
+    router.push({ pathname: '/geri-bildirim', params: { baslik: k.baslik, kanun: `Genel Kültür, ${konu.ad}`, madde_no: k.tarih } });
 
   if (bitti)
     return (
       <YeniSayfa
-        baslik={BASLIK}
+        baslik={konu.ad}
         onGeri={geriDon}
         geriIkon="close"
         altSabit={
           <View style={s.ikiDugme}>
-            <Dugme tur="ikinci" metin={testten ? 'Kartlara dön' : 'Konuya dön'} onPress={() => (testten ? router.replace('/konu') : geriDon())} style={s.esnek} />
-            <Dugme metin={testten ? 'Teste dön' : 'Testi çöz'} onPress={() => (testten ? geriDon() : router.replace('/konu?test=1'))} style={s.esnek} />
+            <Dugme tur="ikinci" metin={testten ? 'Kartlara dön' : 'Konuya dön'} onPress={() => (testten ? router.replace({ pathname: '/konu', params: { konu: konu.kod } }) : geriDon())} style={s.esnek} />
+            <Dugme metin={testten ? 'Teste dön' : 'Testi çöz'} onPress={() => (testten ? geriDon() : router.replace({ pathname: '/konu', params: { konu: konu.kod, test: '1' } }))} style={s.esnek} />
           </View>
         }>
         <Kart style={s.bitti}>
@@ -235,6 +329,13 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
       <KartUst baslik={k.baslik} alt={`${k.tarih}, kart ${sira + 1}/${kuyruk.length}`} yuzde={(sira / kuyruk.length) * 100} onKapat={geriDon} onBildir={bildir} />
       <View style={[s.kolon, yatay && s.kolonYatay]}>
         <View style={s.gorselAlan} onLayout={(e) => setAlan({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
+          {yazili ? (
+            <ScrollView key={`${sira}-${k.no}`} style={s.yaziKart} contentContainerStyle={s.yaziKartIc}>
+              {k.bolumler.map((b) => (
+                <OzetBolum key={b.ad} {...b} />
+              ))}
+            </ScrollView>
+          ) : (
           <GestureDetector gesture={kaydir}>
             <View style={[s.gorselSar, { width: en, height: en * 1.5 }]} collapsable={false}>
               <Pressable
@@ -242,7 +343,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
                 onPress={() => {
                   if (hata) {
                     setHata(false);
-                    imzaliYenidenDene(k.gorsel);
+                    if (k.gorsel) imzaliYenidenDene(k.gorsel);
                   } else setBuyuk(true);
                 }}
                 accessibilityRole="imagebutton"
@@ -261,29 +362,30 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
               </Pressable>
             </View>
           </GestureDetector>
+          )}
           {ozet ? (
             <>
               <Pressable style={s.panelArka} onPress={() => setOzet(false)} accessibilityLabel="Özet metni kapat" />
               <View style={[s.panel, yatay && s.panelYatay]}>
                 <View style={s.panelUst}>
                   <Yazi boyut={14} agirlik="kalin" renk={R.altinKoyu} style={s.esnek}>
-                    Özet metin
+                    {k.ses ? 'Özet metin' : 'Anlatım'}
                   </Yazi>
                   <Bas onPress={() => setOzet(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Özet metni kapat" style={s.panelKapat}>
                     <MaterialCommunityIcons name="close" size={22} color={R.yesilKoyu} />
                   </Bas>
                 </View>
                 <ScrollView key={k.no} style={s.esnek} contentContainerStyle={s.panelIc} showsVerticalScrollIndicator>
-                  <OzetBolum ad="Bilmen gereken ayrıntılar" liste={k.ayrinti} />
-                  <OzetBolum ad="Sınavda nasıl sorulur?" liste={k.sinav} />
-                  <OzetBolum ad="Aklına çivile" liste={[k.civi]} />
+                  {k.bolumler.map((b) => (
+                    <OzetBolum key={b.ad} {...b} />
+                  ))}
                 </ScrollView>
               </View>
             </>
           ) : null}
         </View>
         <View style={yatay ? s.yan : null}>
-          {gorundu ? (
+          {hazir && k.ses ? (
             <View style={s.gizli}>
               <SesOynatici
                 key={`${sira}-${k.no}`}
@@ -299,15 +401,15 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
             </View>
           ) : null}
           <SesSeridi
-            acik={gorundu}
-            sesVar
+            acik={hazir}
+            sesVar={!!k.ses}
             oynuyor={oynuyor}
             oran={ses.oran}
             sureSn={ses.sure}
             hiz={hiz}
             maddeAcik={ozet}
-            metinAdi="Özet metin"
-            onMadde={() => setOzet((x) => !x)}
+            metinAdi={k.ses ? 'Özet metin' : 'Anlatım'}
+            onMadde={yazili ? undefined : () => setOzet((x) => !x)}
             onCalDur={() => calDur.current?.()}
             onSar={(x) => sar.current?.(x)}
             onHiz={() => {
@@ -316,10 +418,10 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
             }}
           />
           <KararDugmeleri
-            acik={gorundu || hata}
+            acik={hazir || hata}
             hata={false}
             onOgrendim={() => {
-              void okunduYaz(k.no);
+              void okunduYaz(konu.kod, k.no);
               git(sira + 1);
             }}
             onTekrar={() => {
@@ -334,7 +436,7 @@ function KonuKarti({ liste, ilk, testten }: { liste: KonuKart[]; ilk: number; te
   );
 }
 
-function OzetBolum({ ad, liste }: { ad: string; liste: string[] }) {
+function OzetBolum({ ad, liste, duz }: { ad: string; liste: string[]; /** Madde işareti yok: düz anlatım. */ duz?: boolean }) {
   return (
     <View style={s.ozetBolum}>
       <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
@@ -342,7 +444,7 @@ function OzetBolum({ ad, liste }: { ad: string; liste: string[] }) {
       </Yazi>
       {liste.map((x) => (
         <View key={x} style={s.ozetSatir}>
-          <View style={s.ozetNokta} />
+          {duz ? null : <View style={s.ozetNokta} />}
           <Yazi boyut={16} style={[s.esnek, s.metin]}>
             {x}
           </Yazi>
@@ -352,8 +454,8 @@ function OzetBolum({ ad, liste }: { ad: string; liste: string[] }) {
   );
 }
 
-function KonuTest() {
-  const sorular = KONGRE_SORULARI;
+function KonuTest({ konu }: { konu: Konu }) {
+  const sorular = konu.sorular;
   const [secimler, setSecimler] = useState<(number | null)[]>(() => sorular.map(() => null));
   const [index, setIndex] = useState(0);
   const [bitti, setBitti] = useState(false);
@@ -362,7 +464,7 @@ function KonuTest() {
     kilit.current = false;
   }, [index]);
   const soru = sorular[index];
-  const kartaGit = (no: number) => router.push({ pathname: '/konu', params: { kart: String(no), yalniz: String(no) } });
+  const kartaGit = (no: number) => router.push({ pathname: '/konu', params: { konu: konu.kod, kart: String(no), yalniz: String(no) } });
   const dogru = sorular.filter((q, i) => secimler[i] === q.dogru).length;
   const yanlislar = sorular.flatMap((q, i) =>
     secimler[i] === q.dogru
@@ -374,7 +476,7 @@ function KonuTest() {
     <SafeAreaView style={s.ekran} edges={bitti ? ['top', 'left', 'right', 'bottom'] : ['top', 'left', 'right']}>
       <StatusBar style="dark" />
       <KartUst
-        baslik="Kongreler testi"
+        baslik={`${konu.ad} testi`}
         alt={bitti ? 'Sonuç' : `Soru ${index + 1}/${sorular.length}`}
         yuzde={null}
         onKapat={geriDon}
@@ -383,7 +485,7 @@ function KonuTest() {
           bitti ? undefined : (
             <HataBildirDugmesi
               yeni
-              soru={{ soruId: soru.id, soruMetni: soru.soru, siklar: soru.siklar, dogru: soru.dogru, kaynak: soru.kaynak, nerede: 'Genel Kültür, Kongreler testi' }}
+              soru={{ soruId: soru.id, soruMetni: soru.soru, siklar: soru.siklar, dogru: soru.dogru, kaynak: soru.kaynak, nerede: `Genel Kültür, ${konu.ad} testi` }}
             />
           )
         }
@@ -402,7 +504,7 @@ function KonuTest() {
           onSonraki={() => {}}
           onZayif={() => {
             const nolar = [...new Set(yanlislar.map((y) => sorular[y.no - 1].kart))].sort((a, b) => a - b);
-            router.push({ pathname: '/konu', params: { kart: String(nolar[0]), yalniz: nolar.join(',') } });
+            router.push({ pathname: '/konu', params: { konu: konu.kod, kart: String(nolar[0]), yalniz: nolar.join(',') } });
           }}
           onTekrar={() => {
             setSecimler(sorular.map(() => null));
@@ -450,6 +552,8 @@ const s = StyleSheet.create({
   yan: { width: '46%', maxWidth: 440, justifyContent: 'center' },
   gorselAlan: { flex: 1, justifyContent: 'center', alignItems: 'center', overflow: 'hidden', paddingVertical: 8 },
   gorselSar: { borderRadius: 22, borderWidth: 1.5, borderColor: R.altin, backgroundColor: R.kart, overflow: 'hidden' },
+  yaziKart: { flex: 1, alignSelf: 'stretch', marginHorizontal: 12, borderRadius: 22, borderWidth: 1.5, borderColor: R.altin, backgroundColor: R.kart },
+  yaziKartIc: { gap: 20, padding: 18 },
   bekle: { alignItems: 'center', justifyContent: 'center', gap: 10, padding: 20 },
   panelArka: { ...StyleSheet.absoluteFillObject, zIndex: 4 },
   panel: { position: 'absolute', left: 8, right: 8, bottom: 8, height: '46%', zIndex: 5, borderRadius: 18, borderWidth: 1, borderColor: R.altin, backgroundColor: R.kart, paddingHorizontal: 16, paddingTop: 10, ...golge, elevation: 8 },
