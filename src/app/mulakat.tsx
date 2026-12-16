@@ -2,7 +2,8 @@
  * MÜLAKAT HAZIRLIK (16 Ara 2026, başkan). Bayrak: `mulakat`.
  * İlk açılışta hangi mülakat + branş sorulur; puan formu, kartlar ve örnekler ona göre gelir.
  * Tek rota: `/mulakat` ana ekran, `?sec=1` seçim, `?nasil=1` mülakat nasıl geçer, `?tur=liderlik`
- * başlık, `?kart=id` tek kart, `?prova=1` prova. İçerik: src/assets/mulakat.ts.
+ * başlık, `?kart=id` tek kart, `?prova=1` prova, `?zarf=1` zarf çekme (`&konu=` ile tek konudan),
+ * `?konu=atasozu` soru konusu. İçerik: src/assets/mulakat.ts + mulakat-sohbet.ts (zarf soruları).
  * Ses kaydı YOK: uygulamanın mikrofon izni yok, ancak mağazadan yeni sürümle eklenebilir.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -11,6 +12,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
 
 import { GECISLER, kartlar, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis, type Kart as MKart, type Tur } from '../assets/mulakat';
+import { KONULAR, ZARFLAR, type Konu } from '../assets/mulakat-sohbet';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { SecimIzgara, SecimKarti, SecimListe } from '@/components/yeni-ui/secim';
@@ -26,6 +28,7 @@ import { bugunISO } from '@/lib/srs';
 // Yönetmelik süreyi yazmıyor; bunlar bizim alıştırma sürelerimiz.
 const DUSUN_SN = 60;
 const ANLAT_SN = 120;
+const ZARF_SN = 60;
 
 const geriDon = () => (router.canGoBack() ? router.back() : router.replace('/'));
 const anaya = () => (router.canGoBack() ? router.back() : router.replace('/mulakat'));
@@ -34,7 +37,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 
 export default function MulakatEkrani() {
   const acik = useKisiselOzellik('mulakat');
-  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tur?: string; kart?: string; prova?: string }>();
+  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tur?: string; kart?: string; prova?: string; zarf?: string; konu?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
     useCallback(() => {
@@ -67,6 +70,9 @@ export default function MulakatEkrani() {
   if (p.nasil) return <NasilGecer secim={secim} />;
   if (p.prova) return <ProvaEkrani secim={secim} />;
   if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} />;
+  const konu = KONULAR.find((x) => x.k === p.konu);
+  if (p.zarf) return <ZarfEkrani konu={konu?.k ?? null} />;
+  if (konu) return <KonuEkrani konu={konu.k} />;
   const tur = TURLER.find((t) => t.k === p.tur);
   if (tur) return <TurEkrani secim={secim} tur={tur.k} />;
   return <AnaEkran secim={secim} />;
@@ -202,7 +208,63 @@ function AnaEkran({ secim }: { secim: Secim }) {
         <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
       </Bas>
 
-      <Bolum ad="Başlık başlık çalış" />
+      <Bolum ad="Komisyon sana ne sorabilir?" />
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          router.push('/mulakat?zarf=1');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel="Zarf çek. Bütün konulardan karışık bir soru gelir"
+        style={s.zarfSerit}>
+        <MaterialCommunityIcons name="email" size={40} color={R.altinKoyu} />
+        <View style={s.esnek}>
+          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu}>
+            Zarf çek
+          </Yazi>
+          <Yazi boyut={13} renk={R.soluk}>
+            Bütün konulardan karışık bir soru gelir, 1 dakikada cevapla
+          </Yazi>
+        </View>
+        <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
+      </Bas>
+      <Kart style={s.listeKart}>
+        {KONULAR.map((x, i) => {
+          const bu = ZARFLAR.filter((k) => k.konu === x.k);
+          const biten = bu.filter((k) => calisilan.includes(k.id)).length;
+          return (
+            <Bas
+              key={x.k}
+              onPress={() => {
+                hafifDokun();
+                router.push({ pathname: '/mulakat', params: { konu: x.k } });
+              }}
+              accessibilityRole="button"
+              accessibilityLabel={`${x.ad}, ${bu.length} soru, ${biten} tamam`}
+              style={[s.satir, i > 0 && s.ustCizgi]}>
+              <MaterialCommunityIcons name={x.ikon} size={26} color={R.altinKoyu} />
+              <View style={s.esnek}>
+                <Yazi boyut={15.5} agirlik="kalin">
+                  {x.ad}
+                </Yazi>
+                <Yazi boyut={12.5} renk={R.soluk}>
+                  {x.alt}
+                </Yazi>
+              </View>
+              {biten === bu.length ? (
+                <MaterialCommunityIcons name="check-circle" size={22} color={R.yesil} />
+              ) : (
+                <Yazi boyut={13.5} agirlik="yari" renk={R.soluk}>
+                  {biten}/{bu.length}
+                </Yazi>
+              )}
+              <MaterialCommunityIcons name="chevron-right" size={22} color={R.soluk} />
+            </Bas>
+          );
+        })}
+      </Kart>
+
+      <Bolum ad="Puan formuna göre çalış" />
       <Kart style={s.listeKart}>
         {TURLER.map((t, i) => {
           const bu = liste.filter((k) => k.tur === t.k);
@@ -372,6 +434,141 @@ function TurEkrani({ secim, tur }: { secim: Secim; tur: Tur }) {
   );
 }
 
+function KonuEkrani({ konu }: { konu: Konu }) {
+  const b = KONULAR.find((x) => x.k === konu) ?? KONULAR[0];
+  const [calisilan, setCalisilan] = useState<string[]>([]);
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void calisilanOku().then((x) => {
+        if (!iptal) setCalisilan(x);
+      });
+      return () => {
+        iptal = true;
+      };
+    }, []),
+  );
+  return (
+    <YeniSayfa
+      baslik={b.ad}
+      alt={b.alt}
+      onGeri={anaya}
+      altSabit={<Dugme metin="Bu konudan zarf çek" onPress={() => router.push({ pathname: '/mulakat', params: { zarf: '1', konu } })} />}>
+      <Kart style={s.aralikli}>
+        <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
+          Cevabını şu sırayla kur
+        </Yazi>
+        {b.adimlar.map((x, i) => (
+          <Madde key={x} no={i + 1} metin={x} />
+        ))}
+      </Kart>
+      <Kart style={s.listeKart}>
+        {ZARFLAR.filter((k) => k.konu === konu).map((k, i) => {
+          const tamam = calisilan.includes(k.id);
+          return (
+            <Bas
+              key={k.id}
+              onPress={() => {
+                hafifDokun();
+                router.push({ pathname: '/mulakat', params: { kart: k.id } });
+              }}
+              accessibilityRole="button"
+              accessibilityLabel={`${k.soru}${tamam ? ', çalışıldı' : ''}`}
+              style={[s.satir, i > 0 && s.ustCizgi]}>
+              <Yazi boyut={15} agirlik="yari" style={s.esnek}>
+                {k.soru}
+              </Yazi>
+              <MaterialCommunityIcons name={tamam ? 'check-circle' : 'chevron-right'} size={22} color={tamam ? R.yesil : R.soluk} />
+            </Bas>
+          );
+        })}
+      </Kart>
+      <Yazi boyut={12.5} renk={R.soluk}>
+        Soruları ve cevapları biz yazdık. Mülakatta birebir aynısı çıkacak diye bir kural yok.
+      </Yazi>
+    </YeniSayfa>
+  );
+}
+
+type Zarf = (typeof ZARFLAR)[number];
+
+/** Dört kapalı zarf: önce hiç çalışılmamış sorular, bitince hepsi yeniden karışır. */
+async function zarfDagit(konu: Konu | null, haric: string | null): Promise<Zarf[]> {
+  const calisilan = await calisilanOku();
+  const havuz = ZARFLAR.filter((k) => (!konu || k.konu === konu) && k.id !== haric);
+  const karis = (l: Zarf[]) => l.map((k) => ({ k, r: Math.random() })).sort((a, b) => a.r - b.r).map((x) => x.k);
+  return [...karis(havuz.filter((k) => !calisilan.includes(k.id))), ...karis(havuz.filter((k) => calisilan.includes(k.id)))].slice(0, 4);
+}
+
+function ZarfEkrani({ konu }: { konu: Konu | null }) {
+  const [zarflar, setZarflar] = useState<Zarf[]>([]);
+  const [secili, setSecili] = useState<number | null>(null);
+  const [acik, setAcik] = useState<Zarf | null>(null);
+  const [son, setSon] = useState<string | null>(null);
+  useEffect(() => {
+    let iptal = false;
+    void zarfDagit(konu, son).then((x) => {
+      if (!iptal) setZarflar(x);
+    });
+    return () => {
+      iptal = true;
+    };
+  }, [konu, son]);
+  // Seçilen zarf kısa bir an açık görünür, sonra soru gelir.
+  useEffect(() => {
+    if (secili === null) return;
+    const z = setTimeout(() => setAcik(zarflar[secili] ?? null), 450);
+    return () => clearTimeout(z);
+  }, [secili, zarflar]);
+
+  if (acik)
+    return (
+      <KartAkisi
+        key={acik.id}
+        kart={acik}
+        konu={acik.konu}
+        baslik="Zarf çek"
+        alt={KONULAR.find((x) => x.k === acik.konu)?.ad ?? ''}
+        onKapat={anaya}
+        sonMetin="Yeni zarf çek"
+        onBitti={() => {
+          setSon(acik.id);
+          setSecili(null);
+          setAcik(null);
+        }}
+      />
+    );
+  return (
+    <YeniSayfa baslik="Zarf çek" alt={konu ? KONULAR.find((x) => x.k === konu)?.ad : 'Bütün konulardan karışık'} onGeri={anaya} geriIkon="close" ortala>
+      <Yazi boyut={20} agirlik="serif" renk={R.yesilKoyu} style={s.orta}>
+        Bir zarf seç
+      </Yazi>
+      <View style={s.zarflar}>
+        {zarflar.map((k, i) => (
+          <Bas
+            key={k.id}
+            disabled={secili !== null}
+            onPress={() => {
+              hafifDokun();
+              setSecili(i);
+            }}
+            accessibilityRole="button"
+            accessibilityLabel={`${i + 1}. zarf`}
+            style={[s.zarf, secili !== null && secili !== i && s.zarfSonuk]}>
+            <MaterialCommunityIcons name={secili === i ? 'email-open' : 'email'} size={64} color={R.altinKoyu} />
+            <Yazi boyut={18} agirlik="cokKalin" renk={R.altinKoyu}>
+              {i + 1}
+            </Yazi>
+          </Bas>
+        ))}
+      </View>
+      <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
+        Soru açılınca 1 dakikan başlar. Cevabını yüksek sesle söyle, sonra örnekle karşılaştır.
+      </Yazi>
+    </YeniSayfa>
+  );
+}
+
 type Asama = 'dusun' | 'anlat' | 'kontrol';
 
 /** Geri sayım: bitiş saatinden hesaplanır, uygulama arkada kalsa da doğru gösterir. */
@@ -405,9 +602,12 @@ function Sayac({ sn, ad }: { sn: number; ad: string }) {
 
 const ASAMA_DUGME: Record<Asama, string> = { dusun: 'Hazırım, anlatıyorum', anlat: 'Anlattım, örneğe bak', kontrol: 'Devam' };
 
-/** Bir kartın üç aşaması: düşün, sesli anlat, örnekle karşılaştır. */
-function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MKart; baslik: string; alt: string; onKapat: () => void; sonMetin: string; onBitti: () => void }) {
-  const [asama, setAsama] = useState<Asama>('dusun');
+/** Cevabı kişinin kendi hayatından gelen konular; ötekilerde örnek doğrudan bilgidir. */
+const KISISEL: Konu[] = ['kisi', 'kitap', 'guncel', 'dusun'];
+
+/** Bir kartın üç aşaması: düşün, sesli anlat, örnekle karşılaştır. Zarf sorusunda (konu) düşünme yok, tek süre var. */
+function KartAkisi({ kart, konu, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MKart; konu?: Konu; baslik: string; alt: string; onKapat: () => void; sonMetin: string; onBitti: () => void }) {
+  const [asama, setAsama] = useState<Asama>(konu ? 'anlat' : 'dusun');
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
   return (
     <YeniSayfa
@@ -418,7 +618,7 @@ function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MK
       geriIkon="close"
       altSabit={
         <Dugme
-          metin={asama === 'kontrol' ? sonMetin : ASAMA_DUGME[asama]}
+          metin={asama === 'kontrol' ? sonMetin : konu ? 'Cevapladım, örneğe bak' : ASAMA_DUGME[asama]}
           sagIkon="chevron-right"
           onPress={() => {
             if (asama === 'dusun') setAsama('anlat');
@@ -429,7 +629,7 @@ function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MK
           }}
         />
       }>
-      {asama === 'dusun' ? <Sayac key="d" sn={DUSUN_SN} ad="Düşünme süresi" /> : asama === 'anlat' ? <Sayac key="a" sn={ANLAT_SN} ad="Sesli anlat" /> : null}
+      {asama === 'dusun' ? <Sayac key="d" sn={DUSUN_SN} ad="Düşünme süresi" /> : asama === 'anlat' ? <Sayac key="a" sn={konu ? ZARF_SN : ANLAT_SN} ad={konu ? 'Sesli cevapla' : 'Sesli anlat'} /> : null}
       <Kart style={s.soruKart}>
         <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
           {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}
@@ -452,7 +652,7 @@ function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MK
       ) : null}
       {asama === 'kontrol' ? (
         <>
-          <Bolum ad="Bunları söyledin mi?" />
+          <Bolum ad={konu ? 'Cevabını böyle kur' : 'Bunları söyledin mi?'} />
           <Kart style={s.aralikli}>
             {kart.adimlar.map((x, i) => (
               <Madde key={x} no={i + 1} metin={x} />
@@ -465,14 +665,20 @@ function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MK
             </Yazi>
           </Kart>
           <Yazi boyut={13} renk={R.soluk}>
-            Örneği ezberleme, kendi yaşadığınla değiştir. Ezber, araya giren ilk soruda bozulur.
+            {!konu || KISISEL.includes(konu)
+              ? 'Örneği ezberleme, kendi yaşadığınla değiştir. Ezber, araya giren ilk soruda bozulur.'
+              : 'Cümleyi ezberleme, anlamını öğren ve kendi sözlerinle söyle.'}
           </Yazi>
-          <Bolum ad="Arkasından bunlar gelebilir" />
-          <Kart style={s.aralikli}>
-            {kart.takip.map((x) => (
-              <Madde key={x} metin={x} />
-            ))}
-          </Kart>
+          {kart.takip.length > 0 ? (
+            <>
+              <Bolum ad={kart.takip.length > 1 ? 'Arkasından bunlar gelebilir' : 'Arkasından bu gelebilir'} />
+              <Kart style={s.aralikli}>
+                {kart.takip.map((x) => (
+                  <Madde key={x} metin={x} />
+                ))}
+              </Kart>
+            </>
+          ) : null}
         </>
       ) : null}
     </YeniSayfa>
@@ -480,6 +686,8 @@ function KartAkisi({ kart, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MK
 }
 
 function TekKart({ secim, id }: { secim: Secim; id: string }) {
+  const zarf = ZARFLAR.find((k) => k.id === id);
+  if (zarf) return <KartAkisi kart={zarf} konu={zarf.konu} baslik="Soru" alt={KONULAR.find((x) => x.k === zarf.konu)?.ad ?? ''} onKapat={anaya} sonMetin="Bitir" onBitti={anaya} />;
   const kart = kartlar(secim.gecis, secim.brans, bransAdi(secim.brans)).find((k) => k.id === id);
   if (!kart) return <Redirect href="/mulakat" />;
   return <KartAkisi kart={kart} baslik="Soru" alt={TURLER.find((t) => t.k === kart.tur)?.ad ?? ''} onKapat={anaya} sonMetin="Bitir" onBitti={anaya} />;
@@ -489,7 +697,9 @@ function TekKart({ secim, id }: { secim: Secim; id: string }) {
 function provaSec(secim: Secim): MKart[] {
   const hepsi = kartlar(secim.gecis, secim.brans, bransAdi(secim.brans));
   const cek = (l: MKart[]) => l[Math.floor(Math.random() * l.length)];
-  return gecisOf(secim.gecis).form === 'kart' ? [cek(hepsi)] : TURLER.map((t) => cek(hepsi.filter((k) => k.tur === t.k)));
+  if (gecisOf(secim.gecis).form === 'kart') return [cek([...hepsi, ...ZARFLAR])];
+  // "Okuduğunu özetleme" başlığında parça şart, zarf sorusu karışmaz.
+  return TURLER.map((t) => cek([...hepsi, ...(t.k === 'metin' ? [] : ZARFLAR)].filter((k) => k.tur === t.k)));
 }
 
 function ProvaEkrani({ secim }: { secim: Secim }) {
@@ -660,6 +870,10 @@ const s = StyleSheet.create({
   secimSerit: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56, paddingHorizontal: 4 },
   nasil: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 14, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   gecme: { alignItems: 'center', minWidth: 70 },
+  zarfSerit: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 76, padding: 14, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
+  zarflar: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 14 },
+  zarf: { width: '46%', maxWidth: 190, minHeight: 138, alignItems: 'center', justifyContent: 'center', gap: 2, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
+  zarfSonuk: { opacity: 0.35 },
   satir: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56, paddingVertical: 10 },
   puanSatir: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 11 },
   madde: { flexDirection: 'row', gap: 10 },

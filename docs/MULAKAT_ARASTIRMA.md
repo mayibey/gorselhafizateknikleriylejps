@@ -43,3 +43,11 @@ En çok tekrar edenler: kendini tanıt, neden bu statü, kanuna aykırı emir, e
 - Süreç anlatımı: 1. gün boy kilo ve parkur, 2. gün mülakat; kapı, tekmil, baş selamı, oturuş. Kaynağı yazmıyor, doğrulanmadı.
 - Kart çek: 4 zarf, 45 sn, cevabı gör. Puanlama kayıtta görünmüyor. Yapay zekâ robotu: 7 hazırlık adımı, yalnız mülakat döneminde açık, ek ücretsiz; kayıtta 3. adımda bırakıldı, sesli kısmı görülmedi.
 - Metinleri kopyalanmaz; yalnız konu fikri alınır, içerik bizim kaynaklardan yazılır.
+
+## 7. Komisyonun sorabileceği sorular: açık kaynak taraması (16 Ara 2026)
+Başkanın yönü: kişiyi ve düşünme biçimini tanıyan sorular; silah, menzil gibi teknik soru YOK.
+- Altı hazırlık sayfası okundu (rehberpanda MSÜ ve POMEM, karar.com 2018, militaryapp, askerisinavlar, eleman.net). Kendini tanıtma/neden 5, güncel konu 5, tarih 5, vatandaşlık 5, genel kültür 4, Atatürk ilkeleri 2, kitap 2, atasözü 1 sayfada geçiyor. Hiçbiri kaynağını göstermiyor, "çıkmış" iddiaları kanıtsız.
+- Adayın kendi anlattığı tek kaynak: diken.com.tr, 2017 muvazzaf subay mülakatı (Çanakkale, Osmanlı tarihi, Nutuk, NATO). Haberdeki siyasi ve dinî sorular alınmadı.
+- Atasözü ve kitap sorusu için aday anlatımı bulunamadı; dayanak karar.com listesi ve başkanın kendi bilgisi.
+- Sonuç: `src/assets/mulakat-sohbet.ts`, 7 konu 96 soru. Soru ve cevaplar bizim yazımımız, "çıkmış soru" denmez.
+- Güncel bilgi dayanağı: NATO Ankara Zirvesi 7-8 Temmuz 2026 (ntv, medyascope), COP31 Antalya Kasım 2026 (carbonbrief, iisd). Güncel konular eskir, her mülakat döneminde gözden geçirilir.
