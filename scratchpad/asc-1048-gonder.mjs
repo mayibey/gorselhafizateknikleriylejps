@@ -1,4 +1,4 @@
-// 1.0.48 (76): sürüm, derleme, açıklama, not, inceleme notu, aşamalı yayın. --gonder: incelemeye yollar.
+// 1.0.48 (77): sürüm, derleme, açıklama, not, inceleme notu, aşamalı yayın. --gonder: incelemeye yollar.
 import { api, APPID } from './asc.mjs';
 const NOT = `Uygulamanın simgesi ve açılış ekranı yenilendi.
 Kart ve soru içerikleri güncellendi, yeni sorular eklendi.
@@ -13,12 +13,12 @@ The microphone and speech recognition permissions are used only in the interview
 The app requires an internet connection.`;
 const k = (r, ad) => { if (r.status >= 300) { console.log('HATA', ad, r.status, JSON.stringify(r.body).slice(0, 600)); process.exit(1); } console.log('tamam:', ad); return r; };
 const J = (data) => ({ body: JSON.stringify({ data }) });
-const b = (await api(`builds?filter[app]=${APPID}&filter[version]=76&filter[preReleaseVersion.version]=1.0.48`)).body.data[0];
-if (b?.attributes.processingState !== 'VALID') { console.log('76 hazır değil', b?.attributes.processingState); process.exit(2); }
+const b = (await api(`builds?filter[app]=${APPID}&filter[version]=77&filter[preReleaseVersion.version]=1.0.48`)).body.data[0];
+if (b?.attributes.processingState !== 'VALID') { console.log('77 hazır değil', b?.attributes.processingState); process.exit(2); }
 console.log('şifreleme beyanı', b.attributes.usesNonExemptEncryption);
 let v = (await api(`apps/${APPID}/appStoreVersions?filter[versionString]=1.0.48`)).body.data[0];
 if (!v) v = k(await api('appStoreVersions', { method: 'POST', ...J({ type: 'appStoreVersions', attributes: { platform: 'IOS', versionString: '1.0.48', releaseType: 'AFTER_APPROVAL' }, relationships: { app: { data: { type: 'apps', id: APPID } } } }) }), 'sürüm').body.data;
-k(await api(`appStoreVersions/${v.id}/relationships/build`, { method: 'PATCH', ...J({ type: 'builds', id: b.id }) }), 'derleme 76');
+k(await api(`appStoreVersions/${v.id}/relationships/build`, { method: 'PATCH', ...J({ type: 'builds', id: b.id }) }), 'derleme 77');
 for (const l of (await api(`appStoreVersions/${v.id}/appStoreVersionLocalizations`)).body.data) {
   const d = l.attributes.description.replace(ESKI, YENI); if (/çevrimdışı/i.test(d)) { console.log('çevrimdışı sözü kaldı'); process.exit(1); }
   k(await api(`appStoreVersionLocalizations/${l.id}`, { method: 'PATCH', ...J({ type: 'appStoreVersionLocalizations', id: l.id, attributes: { whatsNew: NOT, description: d } }) }), 'metin ' + l.attributes.locale);
