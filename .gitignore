@@ -68,3 +68,8 @@ scratchpad/**/User Data/
 gemini_calisma/
 # proje haritası çıktısı (npm run harita:uret ile yeniden üretilir)
 harita/
+
+scratchpad/mulakat-video/_baglanti.json
+scratchpad/mulakat-video/toplu.ipynb
+scratchpad/mulakat-video/sesler*
+scratchpad/mulakat-video/yt/

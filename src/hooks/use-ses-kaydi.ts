@@ -9,6 +9,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
 
 import { ozellikBellekte, useKisiselOzellik } from '@/lib/ozellik';
+import { sesiOlc, type SesOlcumu } from '@/lib/ses-olcumu';
 import { surumEnAz } from '@/lib/surum-en-az';
 
 import { TANIMA_VAR, useKonusmaKaydi } from './use-konusma-kaydi';
@@ -17,7 +18,11 @@ export const KAYIT_VAR = Platform.OS !== 'android' || surumEnAz('1.0.48');
 
 const bekle = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 /** Mikrofon ilk denemede açılmazsa son denemede en sade ayar (tek kanal) kullanılır. */
-const SADE = { ...RecordingPresets.HIGH_QUALITY, numberOfChannels: 1, bitRate: 64000 };
+const AYAR = { ...RecordingPresets.HIGH_QUALITY, isMeteringEnabled: true };
+const SADE = { ...AYAR, numberOfChannels: 1, bitRate: 64000 };
+const OLC_MS = 100;
+/** Kısık ortamda bile konuşma ile sessizlik arasında en az bu kadar dB fark olur. */
+const OLC_ARALIK = 12;
 
 const sil = (uri: string | null) => {
   if (uri && Platform.OS !== 'web') void FileSystem.deleteAsync(uri, { idempotent: true }).catch(() => {});
@@ -32,6 +37,8 @@ export type SesKaydi = {
   hata: string | null;
   /** Konuşmanın yazısı; yazıya çevirme yoksa null. */
   metin: string | null;
+  /** Duraklama ve süre ölçümü; ses seviyesi alınamadıysa null. */
+  olcum: SesOlcumu | null;
   /** Ses dosyası var mı (Kendini dinle). */
   dinlenir: boolean;
   baslat: () => Promise<void>;
@@ -40,13 +47,15 @@ export type SesKaydi = {
 };
 
 function useYalnizKayit(): SesKaydi {
-  const kaydedici = useAudioRecorder(RecordingPresets.HIGH_QUALITY);
+  const kaydedici = useAudioRecorder(AYAR);
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
   useKisiselOzellik('teshis');
   const [durum, setDurum] = useState<SesKaydi['durum']>('bos');
   const [saniye, setSaniye] = useState(0);
   const [hata, setHata] = useState<string | null>(null);
+  const [olcum, setOlcum] = useState<SesOlcumu | null>(null);
+  const seviye = useRef<number[]>([]);
   const dosya = useRef<string | null>(null);
   const suruyor = useRef(false);
   const mesgul = useRef(false);
@@ -61,6 +70,7 @@ function useYalnizKayit(): SesKaydi {
       await normalMod();
       if (!dosya.current) throw new Error('dosya yok');
       calar.replace({ uri: dosya.current });
+      setOlcum(sesiOlc(seviye.current, OLC_MS / 1000, OLC_ARALIK));
       setDurum('hazir');
     } catch {
       void normalMod();
@@ -92,7 +102,7 @@ function useYalnizKayit(): SesKaydi {
         try {
           await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true, shouldPlayInBackground: false, interruptionMode: 'doNotMix', interruptionModeAndroid: 'doNotMix' });
           // Ayar burada yeniden verilir: kaydedici, mikrofon açıldıktan sonra temiz dosyayla kurulur.
-          await kaydedici.prepareToRecordAsync(deneme < 3 ? RecordingPresets.HIGH_QUALITY : SADE);
+          await kaydedici.prepareToRecordAsync(deneme < 3 ? AYAR : SADE);
           if (kapandi.current) break;
           kaydedici.record();
           break;
@@ -108,6 +118,8 @@ function useYalnizKayit(): SesKaydi {
         return;
       }
       suruyor.current = true;
+      seviye.current = [];
+      setOlcum(null);
       setSaniye(0);
       setDurum('kayit');
     } catch (e) {
@@ -125,15 +137,25 @@ function useYalnizKayit(): SesKaydi {
     if (durum !== 'kayit') return;
     const bas = Date.now();
     const z = setInterval(() => setSaniye(Math.floor((Date.now() - bas) / 1000)), 250);
+    const o = setInterval(() => {
+      if (!suruyor.current) return;
+      try {
+        const m = kaydedici.getStatus().metering;
+        if (typeof m === 'number' && Number.isFinite(m)) seviye.current.push(Math.max(-80, m));
+      } catch {
+        // ölçüm alınamazsa kayıt sürer
+      }
+    }, OLC_MS);
     // Uygulama arkaya giderse kayıt yarım kalmasın, o ana kadarki dinlenebilsin.
     const a = AppState.addEventListener('change', (x) => {
       if (x === 'background') void bitir();
     });
     return () => {
       clearInterval(z);
+      clearInterval(o);
       a.remove();
     };
-  }, [durum, bitir]);
+  }, [durum, bitir, kaydedici]);
 
   useEffect(() => {
     kapandi.current = false;
@@ -155,7 +177,7 @@ function useYalnizKayit(): SesKaydi {
     }
     calar.play();
   };
-  return { durum, saniye, caliyor: calma.playing, hata, metin: null, dinlenir: durum === 'hazir', baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin: null, olcum, dinlenir: durum === 'hazir', baslat, bitir, oynat };
 }
 
 /** Konuşma tanıma parçası varsa (1.0.48) kayıt yazıya da çevrilir. Seçim uygulama açılırken bir kez yapılır. */

@@ -1,14 +1,25 @@
 /**
- * MÜLAKAT CEVAP PUANI (16 Ara 2026, başkan: "API ücreti olmadan puanlasın"). Cihazda çalışır, cevap
- * sunucuya gitmez. Anlamı DEĞİL sözü ölçer. Bilgi sorusunda (noktalar dolu) 100 üstünden puan verir.
- * Kişisel soruda puan YOK (toplam null), yalnız geri bildirim: kelimeye bakan puan orada yanıltıyor,
- * ölçtüm, alakasız bir hikâye 63 alırken kendi örneklerimiz 33 aldı. Saf fonksiyon.
+ * MÜLAKAT CEVAP DEĞERLENDİRMESİ (16 Ara 2026, başkan: kişi kendini puanlamasın, sistem "güçlü yanların bu,
+ * eksik yanların bu, bunları da söylersen daha güzel olur" desin). Cihazda çalışır, cevap sunucuya gitmez.
+ * Anlamı DEĞİL sözü ve sesi ölçer. Bilgi sorusunda (noktalar dolu) puan beklenen noktalardan gelir: "Cevap puanı".
+ * Kişisel soruda doğru cevap olmadığı için yalnız anlatış ölçülür ve adı "Anlatım puanı"dır; yazı yoksa
+ * (eski sürümde yalnız kayıt) puan verilmez, sesten ölçülen süre ve duraklama söylenir. Saf fonksiyon.
  */
-export type Nokta = { ad: string; kok: string };
-export type Satir = { ad: string; iyi: boolean; neden: string; /** Bilgi sorusunda bu eksik yüzünden düşen puan. */ kirpma?: number };
-export type CevapPuani = { toplam: number | null; soz: string; satirlar: Satir[] };
+import type { SesOlcumu } from './ses-olcumu';
 
-const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee']);
+export type Nokta = { ad: string; kok: string };
+export type CevapPuani = {
+  toplam: number | null;
+  etiket: 'Cevap puanı' | 'Anlatım puanı';
+  soz: string;
+  guclu: string[];
+  eksik: string[];
+  /** "Bunları da söylersen daha güzel olur." */
+  ekle: string[];
+};
+
+const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);
+const KARARSIZ = /(^| )(galiba|sanırım|herhalde|bilmiyorum|emin değilim|gibi bir şey)(?= |$)/g;
 const GEREKCE = /(çünkü|bu yüzden|bu nedenle|bundan dolayı|bu sebeple|nedeni|sebebi|sayesinde|dolayısıyla|amacıyla|([ıiuü](ğı|ği|ğu|ğü)|[dt][ıiuü]ğ[ıiuü]m|m[ae]k) için)/;
 const ORNEK = /(örneğin|mesela|örnek olarak|bir gün|geçen (yıl|sene|ay|hafta))/;
 /** Geçmiş zaman anlatımı (yaptım, gördüm) yaşanmış olaya işaret eder. */
@@ -20,41 +31,70 @@ const duz = (m: string) =>
 const kelimeler = (m: string) => (duz(m) ? duz(m).split(' ') : []);
 export const kelimeSay = (m: string) => kelimeler(m).length;
 const gecer = (metin: string, kok: string) => kok.split('|').some((k) => ` ${metin} `.includes(` ${k}`));
+const virgul = (n: number) => n.toFixed(1).replace('.', ',').replace(',0', '');
 
-export function cevabiPuanla(cevap: string, noktalar: Nokta[]): CevapPuani {
+/** Değerlendirecek bir şey yoksa (ne yazı ne ses ölçümü) null döner. */
+export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null): CevapPuani | null {
   const m = duz(cevap);
   const l = kelimeler(cevap);
   const n = l.length;
   const bilgi = noktalar.length > 0;
-  const enAz = bilgi ? 15 : 25;
-  const dolgu = l.filter((k) => DOLGU.has(k));
-  const dolguOran = n ? dolgu.length / n : 0;
+  // Bilgi sorusuna tek sözle de doğru cevap verilebilir ("Ağrı Dağı").
+  const yazili = n >= (bilgi ? 1 : 3);
+  if (!yazili && !olcum) return null;
+  const guclu: string[] = [];
+  const eksik: string[] = [];
+  const ekle: string[] = [];
+  let ceza = 0;
+  const bak = (iyi: boolean, arti: string, eksi: string, puan: number) => {
+    if (iyi) guclu.push(arti);
+    else {
+      eksik.push(eksi);
+      ceza += puan;
+    }
+  };
 
-  const uzunlukIyi = n >= enAz && n <= 220;
-  const uzunluk = { ad: 'Uzunluk', iyi: uzunlukIyi, neden: n < enAz ? `${n} kelime söyledin, kısa kaldı.` : uzunlukIyi ? `${n} kelime söyledin, uzunluğu yerinde.` : `${n} kelime söyledin, uzadı. Komisyon sözünü kesebilir.` };
-  const akici = { ad: 'Akıcılık', iyi: dolguOran <= 0.04, neden: dolgu.length === 0 ? 'Dolgu sözcük kullanmadın.' : `${dolgu.length} kez dolgu sözcük kullandın: ${[...new Set(dolgu)].join(', ')}.` };
-
-  if (bilgi) {
-    const eksik = noktalar.filter((x) => !gecer(m, x.kok));
-    const oran = (noktalar.length - eksik.length) / noktalar.length;
-    // Puan beklenen noktalardan gelir; kısa ya da dolgulu cevap 10'ar puan düşürür.
-    const satirlar: Satir[] = [
-      { ad: 'Beklenen noktalar', iyi: eksik.length === 0, neden: eksik.length === 0 ? 'Beklenen noktaların hepsine değindin.' : `${noktalar.length} noktadan ${noktalar.length - eksik.length} tanesine değindin. Cevabında bunlar geçmedi: ${eksik.map((x) => x.ad).join(', ')}.` },
-      { ...uzunluk, kirpma: uzunlukIyi ? undefined : 10 },
-      { ...akici, kirpma: akici.iyi ? undefined : 10 },
-    ];
-    const toplam = Math.max(0, Math.round(oran * 100) - satirlar.reduce((x, y) => x + (y.kirpma ?? 0), 0));
-    const soz = toplam >= 85 ? 'Çok iyi. Komisyonun karşısında da böyle anlat.' : toplam >= 65 ? 'İyi bir cevap, küçük eksikleri var.' : toplam >= 40 ? 'Temeli var, eksik noktaları tamamla.' : 'Bu konuya biraz daha çalış, sonra yeniden anlat.';
-    return { toplam, soz, satirlar };
+  let oran = 1;
+  if (yazili) {
+    if (bilgi) {
+      const olan = noktalar.filter((x) => gecer(m, x.kok));
+      oran = olan.length / noktalar.length;
+      if (olan.length) guclu.push(`Beklenen noktalardan şunlara değindin: ${olan.map((x) => x.ad).join(', ')}.`);
+      ekle.push(...noktalar.filter((x) => !olan.includes(x)).map((x) => x.ad.charAt(0).toLocaleUpperCase('tr') + x.ad.slice(1)));
+    } else {
+      const gerekce = GEREKCE.test(`${m} `);
+      const ornek = ORNEK.test(m) || l.some((k) => YASANMIS.test(k) && !YASANMIS_DEGIL.has(k));
+      if (gerekce) guclu.push('Söylediğini bir nedene bağladın.');
+      else ekle.push('Neden böyle düşündüğünü söyle. Bir cümleni "çünkü" ile sürdür.');
+      if (ornek) guclu.push('Yaşadığın bir olayı ya da örneği anlattın.');
+      else ekle.push('Yaşadığın bir olayı tek cümleyle anlat.');
+      // Kısa ve doğru cevapta ikisi birden gerekmez (kendi örneklerimizle ölçüldü); hiçbiri yoksa puan düşer.
+      if (!gerekce && !ornek) ceza += 15;
+    }
+    if (n < 15) bak(false, '', `Cevabın kısa kaldı, ${n} kelime söyledin.`, bilgi ? 10 : 25);
+    else bak(n <= 220, 'Cevabının uzunluğu yerinde.', `Cevabın uzadı, ${n} kelime söyledin. Komisyon sözünü kesebilir.`, 10);
+    const dolgu = l.filter((k) => DOLGU.has(k));
+    bak(dolgu.length <= 1 || dolgu.length / n <= 0.03, 'Araya boş söz katmadan konuştun.', `${dolgu.length} kez boş söz kullandın: ${[...new Set(dolgu)].join(', ')}. O an bir nefes al, sus.`, 10);
+    const kararsiz = [...new Set([...m.matchAll(KARARSIZ)].map((x) => x[2]))];
+    if (kararsiz.length) bak(false, '', `Kararsız duran söz kullandın: ${kararsiz.join(', ')}. Emin olduğun kadarını söyle.`, 10);
   }
-  const gerekce = GEREKCE.test(`${m} `);
-  const ornek = ORNEK.test(m) || l.some((k) => YASANMIS.test(k) && !YASANMIS_DEGIL.has(k));
-  const satirlar: Satir[] = [
-    { ad: 'Gerekçe', iyi: gerekce, neden: gerekce ? 'Söylediğini bir nedene bağladın.' : 'Neden böyle düşündüğünü söyle. Bir cümleni "çünkü" ile sürdür.' },
-    { ad: 'Örnek', iyi: ornek, neden: ornek ? 'Yaşadığın bir olayı ya da örneği ekledin.' : 'Yaşadığın bir olayı tek cümleyle ekle.' },
-    uzunluk,
-    akici,
-  ];
-  const iyi = satirlar.filter((x) => x.iyi).length;
-  return { toplam: null, satirlar, soz: iyi === 4 ? 'Cevabının yapısı sağlam.' : iyi >= 2 ? 'Cevabının yapısı iyi, eksik kalanları tamamla.' : 'Cevabını biraz daha aç.' };
+  if (olcum) {
+    if (!yazili) bak(olcum.konusma >= 15, `${Math.round(olcum.konusma)} saniye konuştun, süren yerinde.`, `${Math.round(olcum.konusma)} saniye konuştun, kısa kaldı. En az iki üç cümle kur.`, 0);
+    if (olcum.baslama >= 5) bak(false, '', `Söze başlaman ${virgul(olcum.baslama)} saniye sürdü. İlk cümlede doğrudan cevabı ver.`, 5);
+    bak(olcum.duraklama === 0, 'Uzun uzun susmadan konuştun.', `Konuşurken ${olcum.duraklama} kez uzun sustun, en uzunu ${virgul(olcum.enUzun)} saniye.`, 10);
+  }
+
+  const ilgisiz = yazili && bilgi && oran === 0;
+  if (ilgisiz) {
+    guclu.length = 0;
+    eksik.unshift('Beklenen noktaların hiçbirine değinmedin.');
+  }
+  const toplam = !yazili ? null : Math.max(0, Math.round(oran * 100) - ceza);
+  const soz =
+    toplam === null
+      ? eksik.length === 0 ? 'Akıcı konuştun.' : 'Önce bunları düzelt, sonra yeniden anlat.'
+      : ilgisiz ? 'Cevabın sorunun konusuna değmedi. Örneğe bak, sonra yeniden anlat.'
+      : !bilgi ? (toplam >= 85 ? 'Anlatışın iyi.' : toplam >= 60 ? 'Anlatışın fena değil, eksikleri tamamla.' : 'Anlatışını toparla, sonra yeniden anlat.')
+      : toplam >= 85 ? 'Çok iyi. Komisyonun karşısında da böyle anlat.' : toplam >= 65 ? 'İyi bir cevap, küçük eksikleri var.' : toplam >= 40 ? 'Temeli var, eksik kalanları tamamla.' : 'Örneğe bak, sonra yeniden anlat.';
+  return { toplam, etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı', soz, guclu, eksik, ekle };
 }

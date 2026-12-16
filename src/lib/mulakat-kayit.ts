@@ -8,7 +8,8 @@ import { GECISLER, type Gecis } from '../assets/mulakat';
 
 const SECIM = 'jsps.mulakat.secim';
 const CALISILAN = 'jsps.mulakat.calisilan';
-const PROVA = 'jsps.mulakat.prova';
+/** `prova` (eski ad) kişinin kendine verdiği puandı, artık okunmaz. */
+const PROVA = 'jsps.mulakat.prova2';
 const SES = 'jsps.mulakat.ses';
 
 export type Secim = { gecis: Gecis; brans: string };

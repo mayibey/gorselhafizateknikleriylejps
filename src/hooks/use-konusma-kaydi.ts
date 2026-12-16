@@ -12,6 +12,7 @@ import { AppState, Platform } from 'react-native';
 
 import { BOS_KONUSMA, kapat, konusmaMetni, sonucEkle, type Konusma } from '@/lib/konusma-metni';
 import { ozellikBellekte } from '@/lib/ozellik';
+import { sesiOlc, type SesOlcumu } from '@/lib/ses-olcumu';
 import type { SesKaydi } from './use-ses-kaydi';
 
 type Modul = typeof import('expo-speech-recognition').ExpoSpeechRecognitionModule;
@@ -22,7 +23,18 @@ const M: Modul | null = TANIMA_VAR ? (require('expo-speech-recognition') as { Ex
 const sil = (l: string[]) => l.forEach((u) => void FileSystem.deleteAsync(u, { idempotent: true }).catch(() => {}));
 const normalMod = () => setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true, shouldPlayInBackground: false }).catch(() => {});
 /** Bu hatalarda konuşma sürüyor sayılır, tanıma yeniden açılır. */
+const OLC_MS = 100;
 const GECICI = new Set(['no-speech', 'speech-timeout', 'nomatch', 'aborted']);
+
+/** Telefon seviyeyi düzenli aralıkla göndermeyebilir; eşit adımlara yerleştirilir, boşluk sessiz sayılır. */
+function olc(l: { t: number; v: number }[]): SesOlcumu | null {
+  if (l.length < 10) return null;
+  const bas = l[0].t;
+  const dizi = new Array<number>(Math.floor((l[l.length - 1].t - bas) / OLC_MS) + 1).fill(-2);
+  for (const x of l) dizi[Math.floor((x.t - bas) / OLC_MS)] = x.v;
+  for (let i = 1; i < dizi.length; i++) if (dizi[i] === -2 && dizi[i + 1] !== -2 && dizi[i + 1] !== undefined) dizi[i] = dizi[i - 1];
+  return sesiOlc(dizi, OLC_MS / 1000, 2.5);
+}
 
 export function useKonusmaKaydi(): SesKaydi {
   const calar = useAudioPlayer(null);
@@ -31,6 +43,8 @@ export function useKonusmaKaydi(): SesKaydi {
   const [saniye, setSaniye] = useState(0);
   const [hata, setHata] = useState<string | null>(null);
   const [metin, setMetin] = useState('');
+  const [olcum, setOlcum] = useState<SesOlcumu | null>(null);
+  const seviye = useRef<{ t: number; v: number }[]>([]);
   const konusma = useRef<Konusma>(BOS_KONUSMA);
   const dosyalar = useRef<string[]>([]);
   const [parca, setParca] = useState(-1);
@@ -47,6 +61,7 @@ export function useKonusmaKaydi(): SesKaydi {
       interimResults: true,
       continuous: true,
       addsPunctuation: false,
+      volumeChangeEventOptions: { enabled: true, intervalMillis: OLC_MS },
       maxAlternatives: 1,
       requiresOnDeviceRecognition: cihazda.current && M.supportsOnDeviceRecognition(),
       recordingOptions: M.supportsRecording() ? { persist: true, outputSampleRate: 16000, outputEncoding: 'pcmFormatInt16' } : undefined,
@@ -59,6 +74,7 @@ export function useKonusmaKaydi(): SesKaydi {
     konusma.current = kapat(konusma.current);
     setMetin(konusmaMetni(konusma.current));
     void normalMod();
+    setOlcum(olc(seviye.current));
     setDurum('hazir');
   }, []);
 
@@ -72,6 +88,9 @@ export function useKonusmaKaydi(): SesKaydi {
         ustUste.current = 0;
         konusma.current = sonucEkle(konusma.current, t, e.isFinal);
         yaz();
+      }),
+      M.addListener('volumechange', (e) => {
+        seviye.current.push({ t: Date.now(), v: e.value });
       }),
       M.addListener('audioend', (e) => {
         if (e.uri) dosyalar.current = [...dosyalar.current, e.uri];
@@ -137,6 +156,8 @@ export function useKonusmaKaydi(): SesKaydi {
       dosyalar.current = [];
       konusma.current = BOS_KONUSMA;
       setMetin('');
+      seviye.current = [];
+      setOlcum(null);
       setParca(-1);
       ustUste.current = 0;
       istenen.current = true;
@@ -187,5 +208,5 @@ export function useKonusmaKaydi(): SesKaydi {
   };
   // Android 12 ve öncesinde yazıya çevirirken ses dosyası tutulamaz; o durumda dinleme düğmesi çıkmaz.
   const dinlenir = durum === 'hazir' && !!M?.supportsRecording();
-  return { durum, saniye, caliyor: calma.playing, hata, metin, dinlenir, baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin, olcum, dinlenir, baslat, bitir, oynat };
 }
