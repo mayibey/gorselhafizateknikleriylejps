@@ -8,7 +8,7 @@
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
-import { Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
+import { type Href, Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
@@ -26,6 +26,7 @@ import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, provalarOku, provaYaz, secimOku, secimYaz, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
 import { useKisiselOzellik } from '@/lib/ozellik';
+import { useUyelik } from '@/lib/uyelik-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { o } from '@/lib/ekran-olcek';
 import { bugunISO } from '@/lib/srs';
@@ -52,6 +53,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 
 export default function MulakatEkrani() {
   const acik = useKisiselOzellik('mulakat');
+  const { premium, yukleniyor } = useUyelik();
   const p = useLocalSearchParams<{ sec?: string; nasil?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
@@ -66,7 +68,11 @@ export default function MulakatEkrani() {
     }, []),
   );
   if (!acik) return <Redirect href="/" />;
-  if (secim === undefined)
+  // PREMIUM'A ÖZEL (başkan, 16 Ara 2026): ana sayfa ve "Mülakat nasıl geçer?" herkese açık;
+  // sorular, zarf ve prova premium ister. Bağlantıyla doğrudan gelen de buradan geçer.
+  const kilitliYol = !premium && !!(p.prova || p.kart || p.zarf || p.konu || p.hepsi);
+  if (kilitliYol && !yukleniyor) return <Redirect href="/paywall" />;
+  if (secim === undefined || kilitliYol)
     return (
       <YeniSayfa baslik="Mülakat Hazırlık" onGeri={geriDon}>
         <ActivityIndicator color={R.yesil} />
@@ -153,6 +159,9 @@ function SecimEkrani({ eski, onBitti }: { eski: Secim | null; onBitti: (s: Secim
 
 function AnaEkran({ secim }: { secim: Secim }) {
   const g = gecisOf(secim.gecis);
+  const { premium, yukleniyor } = useUyelik();
+  const kilitli = !premium && !yukleniyor;
+  const git = (yol: Href) => router.push(kilitli ? '/paywall' : yol);
   const liste = useMemo(() => sorular(secim), [secim]);
   const [calisilan, setCalisilan] = useState<string[]>([]);
   const [son, setSon] = useState<Prova | null>(null);
@@ -173,7 +182,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
     <YeniSayfa
       baslik="Mülakat Hazırlık"
       onGeri={geriDon}
-      altSabit={<Dugme metin="Provaya başla" ikon="play" onPress={() => router.push('/mulakat?prova=1')} />}>
+      altSabit={<Dugme metin={kilitli ? "Premium'a geç" : 'Provaya başla'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => git('/mulakat?prova=1')} />}>
       <Bas
         onPress={() => {
           hafifDokun();
@@ -223,9 +232,17 @@ function AnaEkran({ secim }: { secim: Secim }) {
       </Bas>
 
       <Bolum ad="Komisyon sana ne sorabilir?" />
+      {kilitli ? (
+        <View style={s.kilitNot}>
+          <MaterialCommunityIcons name="lock" size={20} color={R.altinKoyu} />
+          <Yazi boyut={14} style={s.esnek}>
+            Sorular, örnek cevaplar ve prova premium üyelere açık.
+          </Yazi>
+        </View>
+      ) : null}
       <View style={s.ikili}>
-        <Kutu ikon="email" ad="Zarf çek" alt="Karışık bir soru gelir" onPress={() => router.push('/mulakat?zarf=1')} />
-        <Kutu ikon="format-list-bulleted" ad="Bütün sorular" alt="Hepsini gör, ara" onPress={() => router.push('/mulakat?hepsi=1')} />
+        <Kutu ikon="email" ad="Zarf çek" alt="Karışık bir soru gelir" onPress={() => git('/mulakat?zarf=1')} />
+        <Kutu ikon="format-list-bulleted" ad="Bütün sorular" alt="Hepsini gör, ara" onPress={() => git('/mulakat?hepsi=1')} />
       </View>
       <Kart style={s.listeKart}>
         {KONULAR.map((x, i) => {
@@ -236,10 +253,10 @@ function AnaEkran({ secim }: { secim: Secim }) {
               key={x.k}
               onPress={() => {
                 hafifDokun();
-                router.push({ pathname: '/mulakat', params: { konu: x.k } });
+                git({ pathname: '/mulakat', params: { konu: x.k } });
               }}
               accessibilityRole="button"
-              accessibilityLabel={`${x.ad}, ${bu.length} soru, ${biten} tamam`}
+              accessibilityLabel={kilitli ? `${x.ad}, premium'a özel` : `${x.ad}, ${bu.length} soru, ${biten} tamam`}
               style={[s.satir, i > 0 && s.ustCizgi]}>
               <MaterialCommunityIcons name={x.ikon} size={26} color={R.altinKoyu} />
               <View style={s.esnek}>
@@ -250,14 +267,14 @@ function AnaEkran({ secim }: { secim: Secim }) {
                   {x.alt}
                 </Yazi>
               </View>
-              {biten === bu.length ? (
+              {kilitli ? null : biten === bu.length ? (
                 <MaterialCommunityIcons name="check-circle" size={22} color={R.yesil} />
               ) : (
                 <Yazi boyut={13.5} agirlik="yari" renk={R.soluk}>
                   {biten}/{bu.length}
                 </Yazi>
               )}
-              <MaterialCommunityIcons name="chevron-right" size={22} color={R.soluk} />
+              <MaterialCommunityIcons name={kilitli ? 'lock' : 'chevron-right'} size={kilitli ? 19 : 22} color={kilitli ? R.altinKoyu : R.soluk} />
             </Bas>
           );
         })}
@@ -1003,6 +1020,7 @@ const s = StyleSheet.create({
   gecme: { alignItems: 'center', minWidth: 70 },
   kutu: { flex: 1, minHeight: 124, alignItems: 'center', justifyContent: 'center', gap: 3, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   halka: { alignSelf: 'center', marginTop: 28, width: 200, height: 200 },
+  kilitNot: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 4 },
   halkaIc: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   mikKart: { alignItems: 'center', gap: 8, paddingVertical: 18 },
   mik: { width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },

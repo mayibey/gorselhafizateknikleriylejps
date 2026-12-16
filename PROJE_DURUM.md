@@ -5,7 +5,7 @@
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
 > ### 🟡 16 ARA AKŞAM: MÜLAKAT SES + DEĞERLENDİRME, YENİ LOGO (YALNIZ BAŞKAN)
-- Başkan: mülakat "bugün yarın" herkese açılacak. Bekleyen karar: ücretsiz mi premium mu + "yay". Açmak için `ozellik_herkes` listesine `mulakat` ve `yeni-logo`.
+- Başkan: mülakat "bugün yarın" herkese açılacak. KARAR: mülakat PREMIUM'A ÖZEL; ana sayfa ve "Mülakat nasıl geçer?" herkese açık, soru/zarf/prova ödeme sayfasına gider (tarayıcıda sınandı). Bekleyen: "yay". Açmak için `ozellik_herkes` listesine `mulakat` ve `yeni-logo`.
 - Mülakat (39e9cb4, OTA 1.0.47 6ca5944d-fdde-49b1-9008-b1922b463c1c, 1.0.46 190189b3-5cdb-4e59-9870-d1abe6a8eca5): komisyon resimli prova, iPhone'da ses kaydı (Android'de yeni mağaza sürümü ister), klavye mikrofonuyla yazıya dökülen cevaba telefonda ücretsiz değerlendirme, "Bütün sorular" alanı. Bilgi sorusuna 100 üzerinden puan; kişisel soruya sayı YOK, yalnız geri bildirim (denendi, sayı yanıltıyordu). Telefonda denenmedi.
 - Eski temanın ana sayfasına "Mülakat Hazırlık" düğmesi eklendi (aynı bayrak).
 - Yeni logo (bd485d8, OTA 1.0.47 520735f7-642b-45b2-8bb5-05ec615efbe8, 1.0.46 aaafe7f9-130f-40fb-896a-ae231baa23cb, bayrak `yeni-logo`): açılışta 0,9 sn anka, bütün güncelleme ekranları, yeniden yükleme ekranı, giriş. Simge ve telefonun ilk açılış resmi app.json'da hazır, yeni mağaza sürümüyle çıkar (prebuild --clean).
