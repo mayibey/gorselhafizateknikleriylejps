@@ -222,7 +222,7 @@ function TatbikatIcerik() {
           );
     return (
       <YeniDenemeler
-        bloklar={karmaAcik ? ['karma', 'müşterek', 'brans'] : ['müşterek', 'brans']}
+        bloklar={karmaAcik ? ['müşterek', 'brans', 'karma'] : ['müşterek', 'brans']}
         blok={blok}
         onBlok={(b) => {
           secildiRef.current = true;
