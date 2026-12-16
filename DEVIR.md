@@ -2,6 +2,11 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## ✅ 16 ARA AKŞAM 2: İNTERNET KAPISI + CEZA TERAZİSİ HERKESE AÇIK; SIRADA MÜLAKAT EKRANI
+- **internet-sart HERKESE AÇIK** (ozellik_herkes). Kapatmak için listeden çıkar. Son OTA 1.0.47 1ad70c0d, 1.0.46 5e10446d (0be5235). Emülatörde denendi: normal açılış, uçak modu, sunucu asılı. App Store açıklamasındaki "çevrimdışı çalış" sıradaki sürümle kalkacak (Apple yalnız yeni sürümle izin verir); Play'de yoktu, site düzeltildi.
+- **Ceza Terazisi herkese açık:** oyun_surum 20261216-1637 (geri alma 20261030-0944), yalnız terazi düzeltmesi. Oyun yazı düzeltmeleri + 2 soru düzeltmesi (d6a1d2a, 3b2a6cc) hâlâ yalnız 4 kişide, "yay" bekliyor.
+- **MÜLAKAT EKRANI ŞİMDİ YAPILACAK (pazartesi 21 Ara başlıyor):** araştırma docs/MULAKAT_ARASTIRMA.md. Kapsam onayı bekleniyor. Anayasa işi (any5 Yargı) bunun arkasına kaldı.
+
 ## ✅ 16 ARA AKŞAM: İNTERNET KAPISI + KONGRELER SESLİ + CEZA TERAZİSİ + ANAYASA HAZIRLIĞI
 - **İnternet kapısı (9daf447, bayrak `internet-sart`, YALNIZ BAŞKAN):** internetsiz açılmaz, açılışta ve öne gelince sunucuya bakar; bizim sunucu çökerse son 24 saatte doğrulanan girer; biten abonelik internetsizken 3 günden sonra sayılmaz. OTA gitti (1.0.47 e23b815f-6b9f-48e3-afc4-b9e9aa8d9216, 1.0.46 ffaaf4c0-a6f9-4ee9-90e9-cf77f8c183cb). Tarayıcıda 10 durum geçti, telefonda denenmedi. "yay" gelince: ozellik_herkes + ÖNCE mağaza açıklamaları ve docs/iletisim.html içindeki "internetsiz çalış" vaadi kaldırılacak. kisiselOzellikAcikMi ağ yokken false yazdığı için kapı kendi kaydını tutar.
 - **Kongreler sesli, 24 soru (55666a7):** OTA 48885745 / 59569408, yalnız yeni temayı görenler.

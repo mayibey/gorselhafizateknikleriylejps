@@ -2,7 +2,7 @@
 set -e
 cd "D:/Mevzu/JSPS/uygulama"
 export PATH="/c/Program Files/nodejs:$(cygpath "$APPDATA")/npm:$PATH"
-MESAJ="Internet kapisi; yalniz bayrakli hesapta"
+MESAJ="Internet kapisi"
 SORU="src/assets/kart-sorulari.ts src/assets/kart-soru-sayilari.ts src/assets/emir-madde-kapsam.ts src/assets/genel-denemeler-brans-diger.ts"
 git checkout 6dc117d -- $SORU
 git checkout ee74926 -- src/assets/oyun-merkezi-html.ts
@@ -12,9 +12,9 @@ for V in 1.0.47 1.0.46; do
   echo "=== $V ==="
   for d in 1 2 3; do
     if EAS_NO_VCS=1 TMPDIR=D:/Mevzu/ortak/easbuild-tmp NODE_OPTIONS="--max-old-space-size=8192 --dns-result-order=ipv4first" \
-      eas update --branch production --message "$MESAJ ($V)" --non-interactive --clear-cache > "scratchpad/ota-16ara-internet-$V.log" 2>&1; then
-      grep -E "Runtime version|Update group ID|Platform" "scratchpad/ota-16ara-internet-$V.log" | head -6; break
-    else echo "deneme $d hata:"; tail -3 "scratchpad/ota-16ara-internet-$V.log"; fi
+      eas update --branch production --message "$MESAJ ($V)" --non-interactive --clear-cache > "scratchpad/ota-16ara-internet2-$V.log" 2>&1; then
+      grep -E "Runtime version|Update group ID|Platform" "scratchpad/ota-16ara-internet2-$V.log" | head -6; break
+    else echo "deneme $d hata:"; tail -3 "scratchpad/ota-16ara-internet2-$V.log"; fi
   done
 done
 git checkout -- app.json
