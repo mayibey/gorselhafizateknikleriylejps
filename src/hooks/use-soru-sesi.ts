@@ -7,6 +7,7 @@ import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
+import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
 import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
@@ -25,12 +26,38 @@ export type SoruSesi = {
   sor: () => void;
   sus: () => void;
   acKapa: () => void;
+  /** Bu sorunun konuşan videosu hazırsa adresi; sesle aynı anda başlar. */
+  video: string | null;
+  /** Çalan sesin yeri, saniye. */
+  konum: () => number;
 };
+
+/** Kovadaki dosyanın adresi; imzalı adres gelince dolar. */
+function useKovaAdresi(yol: string | null): string | null {
+  const [adres, setAdres] = useState<string | null>(null);
+  useEffect(() => {
+    if (!yol) return;
+    const bak = () => {
+      const k = kovaSesKaynak(yol);
+      if (!k || typeof k === 'number') return false;
+      setAdres((o) => o ?? k.uri);
+      return true;
+    };
+    const birak = bak() ? undefined : imzaliDinle(() => void bak());
+    return () => {
+      birak?.();
+      setAdres(null);
+    };
+  }, [yol]);
+  return adres;
+}
 
 export function useSoruSesi(soru: string): SoruSesi {
   // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
   const dosya = MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')];
   const yol = dosya ? `mulakat/${dosya}.mp3` : null;
+  const videoYol = dosya && MULAKAT_VIDEOLARI.has(dosya) ? `mulakat/${dosya}.mp4` : null;
+  const video = useKovaAdresi(videoYol);
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
   const [acik, setAcik] = useState(true);
@@ -131,5 +158,7 @@ export function useSoruSesi(soru: string): SoruSesi {
     sor,
     sus,
     acKapa,
+    video,
+    konum: () => calar.currentTime,
   };
 }

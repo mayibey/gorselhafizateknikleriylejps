@@ -815,7 +815,9 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const [izin, setIzin] = useDinletmeIzni();
   const dinletir = dinleAcik && izin === true;
   const dinleme = useDinleme(kart, kayit, dinletir);
-  const telefonPuani = useMemo(() => (asama === 'kontrol' || aninda ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, cevap, kart.noktalar, kayit.olcum]);
+  // Konuşma yazıya dökülebildiği hâlde tek söz çıkmadıysa ses ölçümüne güvenilmez: ortam gürültüsüne "akıcı konuştun" diyordu.
+  const anlasildi = !TANIMA_VAR || kelimeSay(cevap) > 0;
+  const telefonPuani = useMemo(() => ((asama === 'kontrol' || aninda) && anlasildi ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, anlasildi, cevap, kart.noktalar, kayit.olcum]);
   const dinleniyor = dinleme === 'bekliyor';
   const dinlendi = dinleme && dinleme !== 'bekliyor' ? dinleme : null;
   const puan = dinlendi ? (dinlendi.sessiz ? null : dinlendi.puan) : telefonPuani;
@@ -844,7 +846,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
         />
       }>
       <View style={yatay ? s.yanYana : s.altAlta}>
-        {asama === 'kontrol' ? null : <KonusanUye yedek={ses.yedek} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
+        {asama === 'kontrol' ? null : <KonusanUye yedek={ses.yedek} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
         <Kart style={[s.soruKart, yatay && s.esnek]}>
           <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
             {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}
@@ -854,7 +856,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           )}
         </Kart>
       </View>
-      {asama === 'anlat' ? <Sayac key="a" sn={uzun ? ANLAT_SN : KISA_SN} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
+      {asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN : KISA_SN} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
       {kart.parca && asama === 'dusun' ? (
         <Kart style={s.aralikli}>
           <Yazi boyut={16} style={s.parca}>
@@ -873,6 +875,19 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               Parça kapandı. Aklında kalanı kendi cümlelerinle anlat.
             </Yazi>
           ) : null}
+          {/* Değerlendirme, kayıt düğmesinin üstünde: alttaki düğmenin arkasında kalıp gözden kaçmasın. */}
+          {aninda && dinleniyor ? <DinleniyorKarti /> : null}
+          {aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
+          {aninda && !dinleniyor && !puan ? (
+            <Kart style={s.aralikli}>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
+                Sesin net duyulmadı
+              </Yazi>
+              <Yazi boyut={14.5} style={s.karneNeden}>
+                Bu kayıttan değerlendirme çıkaramadık. Telefonu biraz yaklaştırıp yeniden anlat.
+              </Yazi>
+            </Kart>
+          ) : null}
           {KAYIT_VAR ? <KayitKarti
               kayit={kayit}
               dinleAcik={dinleAcik}
@@ -883,18 +898,6 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
                 setElle(null);
               }}
             /> : null}
-          {aninda && dinleniyor ? <DinleniyorKarti /> : null}
-          {aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
-          {aninda && !dinleniyor && !puan ? (
-            <Kart style={s.aralikli}>
-              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
-                Sesin net duyulmadı
-              </Yazi>
-              <Yazi boyut={14.5} style={s.karneNeden}>
-                Bu kayıttan değerlendirme çıkaramadık. Telefonu biraz yaklaştırıp yeniden kaydet ya da cevabını aşağıdaki kutuya söyle.
-              </Yazi>
-            </Kart>
-          ) : null}
           {kayit.durum === 'bos' && !yazdi ? (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>

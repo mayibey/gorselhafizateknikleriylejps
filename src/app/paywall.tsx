@@ -64,6 +64,7 @@ const KAPSAM_YENI = [
   'Bütün kanunların görsel kartları',
   'Sesli anlatımlar ve madde metinleri',
   'Konu testleri ve denemeler',
+  'Mülakat hazırlığı: sesli sorular ve cevabına değerlendirme',
   'Altın Özet kitapları',
   'Zorlandığın kartların takibi',
 ];

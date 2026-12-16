@@ -369,7 +369,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
             router.push('/mulakat');
           }}
           accessibilityRole="button"
-          accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, kendini puanla"
+          accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, değerlendirmeni gör"
           style={s.mulakat}>
           <MaterialCommunityIcons name="account-tie-voice-outline" size={o(26)} color={R.altinKoyu} />
           <View style={s.esnek}>
@@ -377,7 +377,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
               Mülakat Hazırlık
             </Yazi>
             <Yazi boyut={12} renk={R.soluk} numberOfLines={1}>
-              Soru çek, sesli anlat, kendini puanla
+              Soru çek, sesli anlat, değerlendirmeni gör
             </Yazi>
           </View>
           <MaterialCommunityIcons name="chevron-right" size={o(22)} color={R.altinKoyu} />
@@ -645,7 +645,7 @@ function Kutu(k: {
 function Kapak() {
   const yatay = useYatayEkran();
   return (
-    <View style={[s.kapakKap, yatay && s.kapakYatay]}>
+    <View style={[s.kapakKap, !yatay && s.kapakDik]}>
       {yatay ? null : (
         <>
           <View style={s.kapak} pointerEvents="none">
@@ -742,9 +742,10 @@ const s = StyleSheet.create({
   harfHalka: { width: o(48), height: o(48), borderRadius: o(24), padding: 2, backgroundColor: R.altin },
   harf: { flex: 1, borderRadius: o(22), backgroundColor: R.yesilKoyu, alignItems: 'center', justifyContent: 'center' },
 
-  kapakKap: { marginHorizontal: -16, marginTop: -4, aspectRatio: KAPAK_ORAN },
-  // Yan ekranda kapak resmi yok (kısa boyda baş kesiliyor), yalnız logo ve profil satırı kalır.
-  kapakYatay: { aspectRatio: 'auto', marginHorizontal: -16 },
+  kapakKap: { marginHorizontal: -16, marginTop: -4 },
+  // Yan ekranda kapak resmi yok (kısa boyda baş kesiliyor), yalnız logo ve profil satırı kalır. Oran yalnız dikte
+  // verilir: telefonda aspectRatio: 'auto' önceki oranı silmiyor, resmin boşluğu kalıyordu.
+  kapakDik: { aspectRatio: KAPAK_ORAN },
   kapak: { position: 'absolute', left: 0, right: 0, bottom: 0, aspectRatio: KAPAK_GORSEL_ORAN },
   kapakGorsel: { width: '100%', height: '100%' },
   kapakSolma: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '12%' },

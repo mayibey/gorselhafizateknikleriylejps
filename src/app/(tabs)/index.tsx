@@ -1258,7 +1258,7 @@ export default function KarargahScreen() {
               onPress={() => { hafifDokun(); router.push('/mulakat'); }}
               style={({ pressed }) => [styles.gecePanel, styles.tekrarSatir, styles.blokArasi, pressed && styles.pressed]}
               accessibilityRole="button"
-              accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, kendini puanla">
+              accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, değerlendirmeni gör">
               <View style={styles.emirIkonHalka}>
                 <MaterialCommunityIcons name="account-tie-voice-outline" size={24} color={Palette.altinParlak} />
               </View>
