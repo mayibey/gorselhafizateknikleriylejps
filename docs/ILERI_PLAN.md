@@ -61,6 +61,9 @@
 - Sıra: önce TCK kartları (görsel + anlatım) toparlanır, sonra bu bölümün ilk örnekleri hazırlanır. Yeri ve adı başkanla belirlenecek.
 - Bağlı karar (açık): görsellerdeki "Aklına Çivile" şeridi yetersiz bulunuyor; kırpma / kaldırma / yeniden üretim TCK incelemesinden sonra kararlaştırılacak.
 
+## 9b. App Store açıklaması (sıradaki sürümle)
+- "İndir, çevrimdışı çalış" ifadesi kaldırılacak. Uygulama 16 Ara 2026'dan beri internetsiz açılmıyor. Apple açıklamayı yalnız yeni sürümle değiştirtiyor.
+
 ## 10. Mülakat hazırlık ekranı
 - Başkan (16 Ara 2026): "bu iş bitince hatırlat mülakat hazırlık ekranı yapacaz". Bu iş = Genel Kültür konuları (Anayasa, Atatürk İlkeleri ve öbürleri).
 - Genel Kültür bitince başkana HATIRLAT. İçeriği ve yeri henüz konuşulmadı.

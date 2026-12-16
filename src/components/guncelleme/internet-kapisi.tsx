@@ -1,3 +1,4 @@
+import { StatusBar } from 'expo-status-bar';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, AppState, BackHandler, Pressable, StyleSheet, View } from 'react-native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -81,6 +82,7 @@ export function InternetKapisi() {
 
   return (
     <View style={styles.kok} accessibilityViewIsModal>
+      <StatusBar style="dark" />
       {durum === 'kontrol' ? (
         <ActivityIndicator size="large" color={Palette.altinKoyu} accessibilityLabel="Bağlantı kontrol ediliyor" />
       ) : yeni ? (

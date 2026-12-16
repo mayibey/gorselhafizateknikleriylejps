@@ -45,6 +45,7 @@ export async function internetKapisiTazele(uid: string): Promise<boolean> {
         ? uid
         : '';
     await AsyncStorage.setItem(BAYRAK_KEY, kim);
+    await AsyncStorage.setItem(SON_KEY, String(Date.now())); // ayarlar okundu = sunucuya ulaşıldı
     return kim !== '';
   } catch {
     return internetKapisiAcikMi(uid);
@@ -69,17 +70,27 @@ const sunucuCevapVerdi = () =>
 
 const internetVar = () => cevapVarMi('https://connectivitycheck.gstatic.com/generate_204', async (r) => r.status === 204);
 
-/** Sunucuya ulaşılıyor mu? Uykudan uyanan telefon bağlantıyı geç kurar: kapatmadan önce 3 kez denenir. */
+/** Son 24 saatte sunucuyla konuşulmuş mu? (İleri tarihli kayıt sayılmaz: saat geri alınmış demektir.) */
+async function yakinDogrulandi(): Promise<boolean> {
+  const son = Number(await AsyncStorage.getItem(SON_KEY).catch(() => null)) || 0;
+  const gecen = Date.now() - son;
+  return son > 0 && gecen >= 0 && gecen < SUNUCU_PAYI_MS;
+}
+
+/** Sunucuya ulaşılıyor mu? Uykudan uyanan telefon bağlantıyı geç kurar: kapatmadan önce 3 kez denenir.
+ *  Sunucu asılı kalmışsa (internet var, son 24 saatte doğrulanmış) kullanıcı bekletilmez, ilk denemede girer. */
 export async function kapiKontrol(): Promise<KapiSonuc> {
+  let internet = false;
   for (let i = 0; i < 3; i++) {
     if (i) await new Promise((r) => setTimeout(r, 1500));
-    if (await sunucuCevapVerdi()) {
+    const sunucu = sunucuCevapVerdi();
+    const ag = internetVar();
+    if (await sunucu) {
       AsyncStorage.setItem(SON_KEY, String(Date.now())).catch(() => {});
       return 'acik';
     }
+    internet = await ag;
+    if (internet && (await yakinDogrulandi())) return 'acik';
   }
-  if (!(await internetVar())) return 'internet-yok';
-  const son = Number(await AsyncStorage.getItem(SON_KEY).catch(() => null)) || 0;
-  const gecen = Date.now() - son;
-  return son > 0 && gecen >= 0 && gecen < SUNUCU_PAYI_MS ? 'acik' : 'sunucu-yok';
+  return internet ? 'sunucu-yok' : 'internet-yok';
 }
