@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+> ### 16 Ara (gündüz) — EMÜLATÖR BULGULARI DÜZELTİLDİ (586f6ed, 3b2a6cc)
+> - 13 bulgu + yeni tema yazıları; Android klavyesi için ortak `ui/klavye-kap.tsx`. Emülatörde normal ve küçük ekranda bakıldı, tsc 0 hata.
+> - OTA: 1.0.47 8ecc7853, 1.0.46 c7bc4f0f.
+> - Yay bekleyen: giris-klavye bayrağı, docs/ortak-metin-16ara.patch, oyun sayfası taslağı 20261216-0907 (yalnız başkan).
+> - Android Apple girişi kodu hazır ve kapalı (`apple_android`); Apple ve Supabase panel ayarı başkan onayı bekliyor.
+>
 > ### 16 Ara (gece) — BÜTÜN EKRANLAR YENİ TEMADA (yalnız `yeni-acik-tema`: başkan + Kemalettin)
 > - Başkan uykudayken yapıldı, seçimler Claude'a bırakıldı. 33 bölüm: giriş, kayıt, şifre, ilk kurulum, tur, arama, Er Meydanı (lobi, oda, kuyruk, maç, sonuç, sıralama, lig, geçmiş), 13 oyunun içi, ayarlar, destek, geri bildirim, promosyon, Telegram, duyurular, yasal, ödeme, sonuçlar, zorlandıkların, hatırlatma, Altın Özet, Eksik Taraması, bütün pencereler, güncelleme perdeleri, yönetim, sayfa bulunamadı (`+not-found.tsx`).
 > - Görünüm `src/components/yeni-ui/`, mantık eski dosyalarda. Seçimler DEVIR.md başında, görüntüler `tasarim-yenileme/gece-16ara/`, masaüstünde "Mevzu Yeni Tema Ekranlar".

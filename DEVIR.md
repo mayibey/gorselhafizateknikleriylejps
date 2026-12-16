@@ -2,7 +2,19 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
-## 🔎 16 ARA: EMÜLATÖR TARAMASI (bulgular DÜZELTİLMEDİ, başkanın "düzelt" demesi bekleniyor)
+## ✅ 16 ARA: EMÜLATÖR BULGULARI DÜZELTİLDİ (586f6ed, 3b2a6cc)
+13 bulgunun hepsi + yeni tema yazıları düzeltildi, test APK'sıyla emülatörde bakıldı. OTA yalnız bayraklılara görünür (betik scratchpad/ota-16ara-duzeltme.sh; gömülü oyun sayfası ve yeni sorular pakete KONMADI).
+**OTA GİTTİ:** 1.0.47 8ecc7853, 1.0.46 c7bc4f0f. Telefonda henüz doğrulanmadı.
+**KONUŞULUYOR:** Atatürk İlkeleri ve İnkılap Tarihi bölümü (hafıza: ataturk-ilkeleri-konu); yer ve ücret kararı bekliyor, üretim başlamadı.
+**"YAY" BEKLEYENLER:**
+1. Eski giriş ekranı klavye düzeltmesi: kod pakette, `ozellik_herkes` listesine `giris-klavye` eklenince açılır.
+2. Ortak/eski ekran yazıları (21 dosya): `docs/ortak-metin-16ara.patch` (git apply). Koda UYGULANMADI. İçinde isim/sınav sonucu pencerelerinin Android klavye düzeltmesi de var.
+3. Oyun sayfası yazıları: taslak 20261216-0907 yalnız başkanda; herkese `node scripts/oyun-sunucuya-yukle.mjs --onayla`. İçinde 24 Kas'taki iki soru düzeltmesi de var.
+**ANDROID'DE APPLE İLE GİRİŞ:** kod hazır, kapalı (`uygulama_ayar.apple_android`='1' yapılınca düğme görünür). Eksik: Apple Developer'da Services ID (App ID app.mevzujsps.ios ile gruplu, dönüş = Supabase /auth/v1/callback) + Sign in with Apple anahtarı; Supabase Apple sağlayıcısına Services ID EKLE (mevcut `app.mevzujsps.ios` KALSIN) + client secret (en çok 6 ay, yenilenmeli). Ölçüldü: şu an "missing OAuth secret". Başkanın onayı ve Apple girişi gerekiyor. Açmadan önce gerçek Android'de, iPhone'da Apple ile açılmış bir hesapla dene.
+Telefonla giriş: kodu var, kapalı (telefon_giris=0, sunucuda da kapalı, 2626 üyede 0 kullanım); 4 Tem'de SMS şirket şartı yüzünden bırakıldı.
+Başkana sorulacak: sınav sonucu ve ad soyad pencereleri "siz" diliyle, kalan her yer "sen".
+
+## 🔎 16 ARA: İLK TARAMA NOTU (yukarıda kapandı)
 Test APK'sı (bugünkü kod, yerel sahte sunucu, başkanın 29 bayrağı) Android emülatöründe gezildi: 41 sayfa normal boy + 41 sayfa 360x640/yazı %130, kart, soru, test sonu, 12 oyun, pencereler, klavye. Normal boyda taşma yok, çökme yok. Görsel: scratchpad/emulator-bulgular-16ara.jpg
 1. Android'de klavye içeriği örtüyor (KeyboardAvoidingView Android'de kapalı + edge-to-edge): hata bildir penceresinde kutu hiç görünmüyor; görüş/promo/giriş düğmesi altta kalıyor; ESKİ giriş ekranında (herkeste) e-posta kutusu görünmüyor.
 2. Oyun içi durum çubuğu eski lacivert, saat okunmuyor. 3. Küçük ekran + büyük yazı: alt menü adları kesik, "Önce inecek" ve ad kesik. 4. Er Meydanı kod kutusu 0000 alta iniyor. 5. İlk kartta "Kart nasıl çalışır" ile indirme penceresi üst üste. 6. Oyun bilgi penceresi kapatılmadan çıkılırsa birikiyor (bağlantıyla geçişte görüldü). 7. Adam Asmaca'da kanun adı silik. 8. Doğru mu Yanlış mı: cevap vermeden bitince "tam isabet". 9. Gizlilik metninde elle konmuş satır sonları kırık. 10. Lacivert kalan yazılar: soru öncülleri, madde metni, Hesabım, Ödüllerim, Yönetim sekmesi. 11. Oyun başlıkları kimi büyük kimi küçük harf, ikisi kesik. 12. Kırmızı cevap panelinin altında krem şerit. 13. Madde metni açıkken Android geri tuşu karttan tamamen çıkarıyor.
