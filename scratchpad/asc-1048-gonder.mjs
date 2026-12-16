@@ -1,4 +1,4 @@
-// 1.0.48 (77): sürüm, derleme, açıklama, not, inceleme notu, aşamalı yayın. --gonder: incelemeye yollar.
+// 1.0.48 (78): sürüm, derleme, açıklama, not, inceleme notu, aşamalı yayın. --gonder: incelemeye yollar.
 import { api, APPID } from './asc.mjs';
 const NOT = `Uygulamanın simgesi ve açılış ekranı yenilendi.
 Kart ve soru içerikleri güncellendi, yeni sorular eklendi.
@@ -13,18 +13,18 @@ The microphone and speech recognition permissions are used only in the interview
 The app requires an internet connection.`;
 const k = (r, ad) => { if (r.status >= 300) { console.log('HATA', ad, r.status, JSON.stringify(r.body).slice(0, 600)); process.exit(1); } console.log('tamam:', ad); return r; };
 const J = (data) => ({ body: JSON.stringify({ data }) });
-const b = (await api(`builds?filter[app]=${APPID}&filter[version]=77&filter[preReleaseVersion.version]=1.0.48`)).body.data[0];
-if (b?.attributes.processingState !== 'VALID') { console.log('77 hazır değil', b?.attributes.processingState); process.exit(2); }
+const b = (await api(`builds?filter[app]=${APPID}&filter[version]=78&filter[preReleaseVersion.version]=1.0.48`)).body.data[0];
+if (b?.attributes.processingState !== 'VALID') { console.log('78 hazır değil', b?.attributes.processingState); process.exit(2); }
 console.log('şifreleme beyanı', b.attributes.usesNonExemptEncryption);
 let v = (await api(`apps/${APPID}/appStoreVersions?filter[versionString]=1.0.48`)).body.data[0];
 if (!v) v = k(await api('appStoreVersions', { method: 'POST', ...J({ type: 'appStoreVersions', attributes: { platform: 'IOS', versionString: '1.0.48', releaseType: 'AFTER_APPROVAL' }, relationships: { app: { data: { type: 'apps', id: APPID } } } }) }), 'sürüm').body.data;
-k(await api(`appStoreVersions/${v.id}/relationships/build`, { method: 'PATCH', ...J({ type: 'builds', id: b.id }) }), 'derleme 77');
+k(await api(`appStoreVersions/${v.id}/relationships/build`, { method: 'PATCH', ...J({ type: 'builds', id: b.id }) }), 'derleme 78');
 for (const l of (await api(`appStoreVersions/${v.id}/appStoreVersionLocalizations`)).body.data) {
   const d = l.attributes.description.replace(ESKI, YENI); if (/çevrimdışı/i.test(d)) { console.log('çevrimdışı sözü kaldı'); process.exit(1); }
   k(await api(`appStoreVersionLocalizations/${l.id}`, { method: 'PATCH', ...J({ type: 'appStoreVersionLocalizations', id: l.id, attributes: { whatsNew: NOT, description: d } }) }), 'metin ' + l.attributes.locale);
 }
 const r = (await api(`appStoreVersions/${v.id}/appStoreReviewDetail`)).body?.data;
-if (r) { const n = (r.attributes.notes ?? '').split('\n\nVERSION 1.0.48')[0]; console.log('eski inceleme notu:', n); console.log('demo hesap var:', !!r.attributes.demoAccountName, r.attributes.demoAccountRequired);
+if (r) { const n = (r.attributes.notes ?? '').split('\n\nVERSION 1.0.48')[0].replace('running this exact build', 'running the app'); console.log('eski inceleme notu:', n); console.log('demo hesap var:', !!r.attributes.demoAccountName, r.attributes.demoAccountRequired);
   k(await api(`appStoreReviewDetails/${r.id}`, { method: 'PATCH', ...J({ type: 'appStoreReviewDetails', id: r.id, attributes: { notes: (n + INCELEME).slice(0, 4000) } }) }), 'inceleme notu'); } else { console.log('inceleme bilgisi yok'); process.exit(1); }
 const a = await api('appStoreVersionPhasedReleases', { method: 'POST', ...J({ type: 'appStoreVersionPhasedReleases', attributes: { phasedReleaseState: 'INACTIVE' }, relationships: { appStoreVersion: { data: { type: 'appStoreVersions', id: v.id } } } }) });
 console.log('aşamalı yayın', a.status);

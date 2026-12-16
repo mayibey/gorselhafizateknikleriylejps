@@ -14,7 +14,7 @@ for m in sys.argv[1:]:
         print(' ',i,k[0],ln,f or 'temiz')
     h=collections.Counter(); d=collections.Counter()
     for n,s in enumerate(M.SORU,1):
-        assert len(s)==7 and len(s[3])==4 and s[2] not in s[3] and len(set(s[3]))==4 and 1<=s[0]<=len(M.KART),n
+        assert len(s) in(6,7) and len(s[3])==4 and s[2] not in s[3] and len(set(s[3]))==4 and 1<=s[0]<=len(M.KART),n
         h[s[4]]+=1; d[s[0]]+=1
         if len(s[2])>1.5*max(map(len,s[3])) and len(s[2])>45: print('  UZUN DOGRU SIK',n,s[2])
         if re.search(r'[–—]',s[1]+s[5]): print('  tire',n)

@@ -18,11 +18,13 @@ type Bolum = { k: KonuBolum; ad: string; aciklama: string; soru: string; resim: 
 
 /** Emrin Ek-1 listesindeki Genel Kültür ve Muhakeme Yeteneği konuları, listedeki sırayla. */
 export const GENEL_KONULAR: { ad: string; alt: string; /** Hazırsa satırdaki not ve açılacak adres. */ acik?: string; hedef?: Href }[] = [
-  { ad: 'Türkçe ve Dil Bilgisi', alt: 'Anlam, yazım ve dil bilgisi' },
-  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük', acik: 'Kongreler ve Misak-ı Millî', hedef: '/konu' },
+  { ad: 'Türkçe ve Dil Bilgisi', alt: 'Ses bilgisi, yazım, ögeler, anlam, anlatım bozukluğu', acik: '5 konu hazır', hedef: '/konu?grup=T%C3%BCrk%C3%A7e%20ve%20Dil%20Bilgisi' },
+  { ad: 'Atatürk İlkeleri ve İnkılap Tarihi', alt: 'Millî Mücadele, inkılaplar, Atatürkçülük', acik: '7 konu hazır', hedef: '/konu?grup=Atat%C3%BCrk%20%C4%B0lkeleri%20ve%20%C4%B0nk%C4%B1lap%20Tarihi' },
   { ad: 'Türkiye Cumhuriyeti Anayasası', alt: 'Temel haklar, yasama, yürütme, yargı', acik: '5 konu hazır', hedef: '/konu?grup=T%C3%BCrkiye%20Cumhuriyeti%20Anayasas%C4%B1' },
-  { ad: 'Güncel Konular', alt: 'Son iki yılda Türkiye ve dünya' },
-  { ad: 'Muhakeme Yeteneği', alt: 'Mantık ve problem soruları' },
+  { ad: 'Güncel Konular', alt: 'Savunma, uluslararası gündem, kültür ve spor', acik: '3 konu hazır', hedef: '/konu?grup=G%C3%BCncel%20Konular' },
+  { ad: 'Muhakeme Yeteneği', alt: 'Sıralama, yön, sayı ve problem soruları', acik: '2 konu hazır', hedef: '/konu?grup=Muhakeme%20Yetene%C4%9Fi' },
+  { ad: 'Türk ve Osmanlı Tarihi', alt: 'İlk Türk devletlerinden Osmanlı\'nın son dönemine', acik: '4 konu hazır', hedef: '/konu?grup=T%C3%BCrk%20ve%20Osmanl%C4%B1%20Tarihi' },
+  { ad: 'Türkiye Coğrafyası', alt: 'Yer şekilleri, iklim, nüfus ve ekonomi', acik: '3 konu hazır', hedef: '/konu?grup=T%C3%BCrkiye%20Co%C4%9Frafyas%C4%B1' },
 ];
 
 /** Giriş: kaldığın yer + üç bölüm kartı. */
@@ -40,7 +42,7 @@ export function BolumSecimi({
   const mulakat = useKisiselOzellik('mulakat');
   // Soru sayıları 2026 sınavlarından ölçüldü (1-20, 21-60, 61-100).
   const liste: Bolum[] = [
-    { k: 'genel', ad: 'Genel Kültür', aciklama: 'Türkçe, Atatürk İlkeleri, Anayasa, güncel konular, muhakeme', soru: '20 soru', resim: require('../../../assets/ui/oyunlar/hafiza.png'), yuzde: null },
+    { k: 'genel', ad: 'Genel Kültür', aciklama: 'Türkçe, tarih, coğrafya, Anayasa, güncel konular, muhakeme', soru: '20 soru', resim: require('../../../assets/ui/oyunlar/hafiza.png'), yuzde: null },
     { k: 'müşterek', ad: 'Müşterek Konular', aciklama: 'Her branşın ortak sorumlu olduğu kanun ve yönetmelikler', soru: '40 soru', resim: require('../../../assets/ui/oyunlar/esles.png'), yuzde: yuzde['müşterek'] },
     { k: 'brans', ad: 'Branş Konuları', aciklama: bransAd ? `${bransAd} branşının kendi mevzuatı` : 'Kendi branşının mevzuatı', soru: '40 soru', resim: require('../../../assets/ui/oyunlar/hangi.png'), yuzde: yuzde.brans },
   ];

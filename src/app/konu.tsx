@@ -40,7 +40,7 @@ import { useNewUI } from '@/lib/yeni-ui';
 type KonuKart = { no: number; baslik: string; tarih: string; bolumler: { ad: string; liste: string[]; duz?: boolean }[]; gorsel: string | null; ses: string | null };
 type Konu = { kod: string; ad: string; grup: string; kartlar: KonuKart[]; karisan: [string, string, string][]; sorular: (KartSoru & { kart: number })[] };
 
-const KONULAR: Konu[] = [
+const HAM_KONULAR: Konu[] = [
   {
     kod: 'kongreler',
     ad: 'Kongreler ve Misak-ı Millî',
@@ -68,6 +68,9 @@ const KONULAR: Konu[] = [
     })),
   })),
 ];
+
+/** Kongreler, zaman sırasına göre Birinci Dünya Savaşı konusundan sonra gelir. */
+const KONULAR: Konu[] = [...HAM_KONULAR.filter((x) => x.kod === 'ata1'), ...HAM_KONULAR.filter((x) => x.kod !== 'ata1')];
 
 const okunanAnahtar = (kod: string) => `jsps.konu.${kod}.okunan`;
 
@@ -121,7 +124,7 @@ function DersListe({ grup }: { grup: string }) {
   );
   if (!konular.length) return <Redirect href="/mevzuat" />;
   return (
-    <YeniSayfa baslik={grup.replace('Türkiye Cumhuriyeti ', 'T.C. ')} onGeri={geriDon}>
+    <YeniSayfa baslik={grup.replace('Türkiye Cumhuriyeti ', 'T.C. ').replace(' ve İnkılap Tarihi', '')} onGeri={geriDon}>
       {konular.map((x, i) => {
         const biten = Math.min(okunan[x.kod] ?? 0, x.kartlar.length);
         const bitti = biten === x.kartlar.length;
