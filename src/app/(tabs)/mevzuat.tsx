@@ -1,13 +1,13 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { useFocusEffect, useNavigation, useRouter } from 'expo-router';
+import { useCallback, useEffect, useState } from 'react';
+import { Alert, BackHandler, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { DogrulamaKapisi } from '@/components/auth/dogrulama-kapisi';
 import { AppText } from '@/components/ui/app-text';
 import { Screen } from '@/components/ui/screen';
 import { Palette, type PaletteColor, Radius, Spacing } from '@/constants/theme';
-import { getAllCards, getBolumKartIds, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
+import { getAllCards, getBolumKartIds, getBranches, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
 import type { LawWithCount, PerformansSatir, SinavSonuc } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { type BransKitap, bransKitaplari } from '@/lib/brans-kitap';
@@ -31,13 +31,13 @@ import { rutbeGorur } from '@/lib/rutbe-kapsam';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useNewUI } from '@/lib/yeni-ui';
 import {
-  BlokSecimi,
   KonuSatiri,
   type KonuSuzgec,
   OzetKart,
   SuzgecSeridi,
   TEKRAR_GUN,
 } from '@/components/yeni-ui/konu-test';
+import { BolumBaslik, BolumSecimi, GenelKonular, type KonuBolum } from '@/components/yeni-ui/konu-bolumleri';
 import { Bas, DurumKart, EkranBaslik, R, Yazi, YeniEkran } from '@/components/yeni-ui/ortak';
 import { zayifKartlar } from '@/lib/performans';
 
@@ -107,6 +107,34 @@ function MevzuatIcerik() {
   const [hata, setHata] = useState(false);
   // Üst seçim: Müşterek (mevcut liste) / Branş (Jandarma → kanun kartları; diğer branşlar → PDF kitaplar).
   const [blok, setBlok] = useState<'müşterek' | 'brans'>('müşterek');
+  // YENİ AÇIK TEMA (16 Ara, başkan): önce üç bölüm seçilir; null = seçim ekranı.
+  const [bolum, setBolum] = useState<KonuBolum | null>(null);
+  const [bransAd, setBransAd] = useState<string | null>(null);
+  const navigation = useNavigation();
+  const bolumAc = useCallback((b: KonuBolum | null) => {
+    setBolum(b);
+    if (b === 'müşterek' || b === 'brans') setBlok(b);
+    setAcikSatir(undefined);
+    setSuzgec('tumu');
+    setArama('');
+  }, []);
+  // Alttaki sekmeye yeniden basınca ve Android geri tuşunda bölüm seçimine dönülür.
+  useEffect(() => {
+    if (!yeniUI) return;
+    return navigation.addListener('tabPress' as never, () => {
+      if (navigation.isFocused()) bolumAc(null);
+    });
+  }, [navigation, yeniUI, bolumAc]);
+  useFocusEffect(
+    useCallback(() => {
+      if (!yeniUI || bolum === null) return;
+      const abone = BackHandler.addEventListener('hardwareBackPress', () => {
+        bolumAc(null);
+        return true;
+      });
+      return () => abone.remove();
+    }, [yeniUI, bolum, bolumAc]),
+  );
   // Branşın PDF özet kitapları (Jandarma dışı branşlarda dolu; branş sekmesinde liste olarak gösterilir).
   const [kitaplar, setKitaplar] = useState<BransKitap[] | null>(null);
   // Talim testlerinin durumu: law_id → (test → bitmiş sonuç) ve "law.test" → yarım kalmış.
@@ -186,6 +214,11 @@ function MevzuatIcerik() {
     void getFavoriler()
       .then((ids) => setFavoriler(new Set(ids)))
       .catch(() => {});
+    if (yeniUI) {
+      void getBranches()
+        .then((bs) => setBransAd(bs.find((b) => b.slug === brans)?.ad ?? null))
+        .catch(() => {});
+    }
     // Branşın PDF kitapları (Jandarma dışı branşlarda dolu → branş sekmesi liste gösterir).
     void bransKitaplari(brans)
       .then(setKitaplar)
@@ -291,18 +324,41 @@ function MevzuatIcerik() {
       .map((kitap, i) => ({ kitap, no: i + 1 }))
       .filter(({ kitap }) => !q || kitap.baslik.toLocaleLowerCase('tr').includes(q));
     const acikId = acikSatir === undefined && !q ? (devamLaw?.id ?? (kitapli ? null : musterek[0]?.id)) : acikSatir;
+    if (bolum === null) {
+      const oranOf = (b: 'müşterek' | 'branş') => {
+        const ids = (laws ?? []).filter((l) => l.blok === b && l.kartSayisi > 0 && rutbeGorur(l.id, rutbe)).map((l) => l.id);
+        const hepsi = new Map(ids.map((id) => [id, { calisilan: ilerleme?.get(id) ?? 0, toplam: toplamKart(id) }]));
+        const t = [...hepsi.values()].reduce((n, x) => ({ c: n.c + x.calisilan, t: n.t + x.toplam }), { c: 0, t: 0 });
+        return { hepsi, yuzde: t.t > 0 ? Math.min(100, Math.floor((t.c / t.t) * 100)) : null };
+      };
+      const m = oranOf('müşterek');
+      const b = oranOf('branş');
+      const son = perf && cardLawMap && ilerleme ? sonCalisilanKanun(perf, cardLawMap, new Map([...m.hepsi, ...b.hepsi])) : null;
+      const sonLaw = son && (son.tip === 'devam' || son.tip === 'siradaki') ? laws?.find((l) => l.id === son.lawId) : undefined;
+      return (
+        <YeniEkran>
+          <EkranBaslik baslik="Konu & Test" />
+          <BolumSecimi
+            bransAd={bransAd}
+            yuzde={{ 'müşterek': m.yuzde, brans: b.yuzde }}
+            kaldigin={sonLaw ? { ad: darAd(sonLaw.id, sonLaw.ad), onPress: () => kanunaGit(sonLaw) } : undefined}
+            onSec={bolumAc}
+          />
+        </YeniEkran>
+      );
+    }
+    if (bolum === 'genel') {
+      return (
+        <YeniEkran>
+          <BolumBaslik ad="Genel Kültür" onGeri={() => bolumAc(null)} />
+          <GenelKonular />
+        </YeniEkran>
+      );
+    }
     const satirAc = (id: number) => setAcikSatir(acikId === id ? null : id);
     return (
       <YeniEkran>
-        <EkranBaslik baslik="Konu & Test" />
-        <BlokSecimi
-          blok={blok}
-          onSec={(b) => {
-            setBlok(b);
-            setAcikSatir(undefined);
-            setSuzgec('tumu');
-          }}
-        />
+        <BolumBaslik ad={bolum === 'brans' ? 'Branş Konuları' : 'Müşterek Konular'} onGeri={() => bolumAc(null)} />
         <View style={yst.aramaKutu}>
           <MaterialCommunityIcons name="magnify" size={22} color={R.soluk} />
           <TextInput
