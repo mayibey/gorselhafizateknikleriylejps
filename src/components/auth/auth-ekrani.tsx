@@ -11,7 +11,7 @@ import { useEffect, useState } from 'react';
 import { Image, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { MEVZU_LOGO } from '../../assets/auth-gorselleri';
+import { ANKA_SIMGE, MEVZU_LOGO } from '../../assets/auth-gorselleri';
 
 import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { AppText } from '@/components/ui/app-text';
@@ -62,6 +62,7 @@ export function AuthEkrani() {
   const yeniUI = useNewUIGiris();
   // Android'de klavye e-posta kutusunu örtmesin (16 Ara). Başkanın "yay" onayıyla `ozellik_herkes`e eklenince açılır.
   const klavyeDuzeltme = useKisiselOzellik('giris-klavye');
+  const yeniLogo = useKisiselOzellik('yeni-logo');
 
   const kayitMi = mod === 'kayit';
 
@@ -194,7 +195,7 @@ export function AuthEkrani() {
       <ScrollView contentContainerStyle={styles.icerik} keyboardShouldPersistTaps="handled">
         {/* Üst: MEVZU logosu (sol, büyük) + teğmen (sağ) — ALTLARI aynı hizada. */}
         <View style={styles.ust}>
-          <Image source={MEVZU_LOGO} style={styles.logo} accessibilityLabel="MEVZU logosu" />
+          <Image source={yeniLogo ? ANKA_SIMGE : MEVZU_LOGO} style={styles.logo} accessibilityLabel="MEVZU logosu" />
           <KarakterFigur style={styles.karakter} />
         </View>
 

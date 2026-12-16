@@ -29,8 +29,10 @@ import { istemciSurumBildir } from '@/lib/istemci-surum';
 import { tanitimTamamla, tanitimTamamMi } from '@/lib/ipuclari';
 import { UygulamaTuru } from '@/components/tanitim/uygulama-turu';
 import { InternetKapisi } from '@/components/guncelleme/internet-kapisi';
+import { AcilisLogosu } from '@/components/guncelleme/acilis-logosu';
 import { OtaPerdesi } from '@/components/guncelleme/ota-perdesi';
 import { OtaYukleniyor } from '@/components/guncelleme/ota-yukleniyor';
+import { useAcilistaYeniLogo, useYeniLogo } from '@/lib/yeni-logo';
 import { ZorunluGuncelleme } from '@/components/guncelleme/zorunlu-guncelleme';
 import { zorunluGuncellemeGerekli } from '@/lib/guncelleme';
 import { otaGuncellemeUygula } from '@/lib/ota';
@@ -184,13 +186,26 @@ export default function RootLayout() {
     return () => sub.remove();
   }, []);
 
-  // Fontlar yüklenince (ya da yüklenemezse de) splash'i gizle.
+  // YENİ LOGO: açılışta anka. Cihazdaki son değer okunur, sunucu beklenmez.
+  useYeniLogo(); // bayrağı sonraki açılış için tazeler
+  const acilisLogo = useAcilistaYeniLogo();
+  const [logoBitti, setLogoBitti] = useState(false);
+  const hazir = (fontsLoaded || !!fontError) && acilisLogo !== null;
+
+  // Fontlar yüklenince (ya da yüklenemezse de) splash'i gizle. Yeni logoda resmin çizilmesi
+  // beklenir ki arada boş ekran görünmesin; resim gelmezse 600 ms sonra yine gizlenir.
   useEffect(() => {
-    if (fontsLoaded || fontError) void SplashScreen.hideAsync();
-  }, [fontsLoaded, fontError]);
+    if (!hazir) return;
+    if (!acilisLogo) {
+      void SplashScreen.hideAsync();
+      return;
+    }
+    const t = setTimeout(() => void SplashScreen.hideAsync(), 600);
+    return () => clearTimeout(t);
+  }, [hazir, acilisLogo]);
 
   // Fontlar gelene kadar render etme (splash görünür kalır).
-  if (!fontsLoaded && !fontError) return null;
+  if (!hazir) return null;
 
   // OTA indiriliyorken ya da indirilmiş güncelleme uygulanmayı beklerken hiçbir şeye
   // başlanmasın — yarım güncellemeyle gezilmesin. 'hazir' ekranında yeniden başlatma
@@ -225,6 +240,9 @@ export default function RootLayout() {
             </BransProvider>
           </UyelikProvider>
         </AuthProvider>
+        {acilisLogo && !logoBitti ? (
+          <AcilisLogosu onGorundu={() => void SplashScreen.hideAsync()} onBitti={() => setLogoBitti(true)} />
+        ) : null}
         {otaPerde && otaDurum !== 'yok' ? (
           <OtaPerdesi hazir={otaDurum === 'hazir'} onKapat={() => setOtaDurum('yok')} />
         ) : null}

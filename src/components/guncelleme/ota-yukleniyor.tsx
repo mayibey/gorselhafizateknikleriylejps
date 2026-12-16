@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useState } from 'react';
-import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Image, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/app-text';
@@ -8,6 +8,7 @@ import { OtaYukleniyorYeni } from '@/components/yeni-ui/pencereler';
 import { useNewUIGiris } from '@/lib/yeni-ui';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
+import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
 
 /**
  * OTA güncelleme ekranı — iki hâli var:
@@ -24,6 +25,8 @@ export function OtaYukleniyor({ hazir = false }: { hazir?: boolean }) {
   const [basildi, setBasildi] = useState(false);
   const yeni = useNewUIGiris() === true; // açılışta çalışır: okunmadıysa eski görünüm
 
+  const yeniLogo = useYeniLogo();
+
   async function yenidenBaslat() {
     setBasildi(true);
     const oldu = await otaYenidenBaslat();
@@ -37,6 +40,7 @@ export function OtaYukleniyor({ hazir = false }: { hazir?: boolean }) {
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
       <View style={styles.icerik}>
+        {yeniLogo ? <Image source={ANKA_LOGO} style={styles.anka} resizeMode="contain" /> : null}
         {hazir ? (
           <>
             <View style={styles.rozet}>
@@ -98,6 +102,7 @@ const styles = StyleSheet.create({
     maxWidth: MaxContentWidth,
     alignSelf: 'center',
   },
+  anka: { width: 220, height: 190 },
   rozet: {
     width: 62,
     height: 62,

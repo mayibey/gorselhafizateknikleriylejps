@@ -79,10 +79,12 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#F7F3EA",
+          "image": "./assets/images/anka-splash.png",
+          "imageWidth": 280,
           "android": {
-            "image": "./assets/images/splash-icon.png",
-            "imageWidth": 76
+            "image": "./assets/images/anka-splash.png",
+            "imageWidth": 170
           }
         }
       ],

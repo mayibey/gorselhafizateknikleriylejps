@@ -9,6 +9,7 @@ import { OtaPerdesiYeni } from '@/components/yeni-ui/pencereler';
 import { useNewUIGiris } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
+import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
 
 /**
  * OTA GÜNCELLEME PERDESİ (3 Ara 2026, başkan: "Yeniden başlat deyince siyah ekranda kalıyor,
@@ -32,6 +33,7 @@ const YENIDEN_BASLAMA_EMNIYET_MS = 8000;
 export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => void }) {
   const ins = useSafeAreaInsets();
   const yeni = useNewUIGiris() === true; // açılışta çalışır: okunmadıysa eski görünüm
+  const yeniLogo = useYeniLogo();
   const { downloadProgress } = Updates.useUpdates();
   const [baslatiliyor, setBaslatiliyor] = useState(false);
   const emniyet = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -62,7 +64,7 @@ export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => 
 
   return (
     <View style={[StyleSheet.absoluteFill, s.kok]}>
-      <Image source={require('@/assets/images/mevzu-icon-512.png')} style={s.logo} resizeMode="contain" />
+      <Image source={yeniLogo ? ANKA_LOGO : require('@/assets/images/mevzu-icon-512.png')} style={yeniLogo ? s.anka : s.logo} resizeMode="contain" />
       <View style={[s.alt, { bottom: ins.bottom + 40 }]}>
         <View style={s.yol}>
           <View style={[s.dolu, { width: `${yuzde ?? 8}%` }]} />
@@ -108,6 +110,7 @@ export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => 
 const s = StyleSheet.create({
   kok: { backgroundColor: Palette.kremZemin, alignItems: 'center', justifyContent: 'center', zIndex: 100, elevation: 100 },
   logo: { width: 160, height: 160, borderRadius: 32 },
+  anka: { width: 280, height: 280 },
   alt: { position: 'absolute', left: 32, right: 32, gap: Spacing.two + 2 },
   yol: { height: 10, borderRadius: 5, backgroundColor: Palette.ilerlemeTrack, overflow: 'hidden' },
   dolu: { height: '100%', borderRadius: 5, backgroundColor: Palette.ilerlemeDolu },

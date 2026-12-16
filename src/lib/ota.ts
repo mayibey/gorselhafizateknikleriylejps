@@ -18,6 +18,7 @@
  *
  * ⚠️ Geliştirme/Expo Go'da `Updates.isEnabled` false → hiçbir şey yapılmaz.
  */
+import { yuklemeLogosu } from '@/lib/yeni-logo';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Updates from 'expo-updates';
 
@@ -104,7 +105,7 @@ export async function otaYenidenBaslat(): Promise<boolean> {
     await Updates.reloadAsync({
       reloadScreenOptions: {
         backgroundColor: '#F7F3EA',
-        image: require('../../assets/images/mevzu-icon-512.png'),
+        image: yuklemeLogosu(),
         imageResizeMode: 'center',
         spinner: { enabled: true, color: '#0B1F3A', size: 'medium' },
         fade: true,

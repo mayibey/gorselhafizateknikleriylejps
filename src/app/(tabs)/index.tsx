@@ -315,6 +315,7 @@ export default function KarargahScreen() {
   const kutular = useKisiselOzellik('giris-kutular');
   // YENİ AÇIK TEMA (13 Ara 2026): yalnız geliştiricide (lib/yeni-ui). Kapalıyken ekran birebir eski.
   const yeniUI = useNewUI();
+  const mulakatAcik = useKisiselOzellik('mulakat');
   const yeniDuyuru = useKarargahDuyuru(yeniUI && duyuruAcik);
   // Tekrar Zamanı yarım kartı: dokununca paslanan kanun listesi açılır (10 Ağu gece yerleşimi).
   const [tekrarAcik, setTekrarAcik] = useState(false);
@@ -1252,6 +1253,31 @@ export default function KarargahScreen() {
             <GirisKutulari masaAcik={masaAcik} bekleyen={bekleyen} />
           ) : (
           <>
+          {mulakatAcik ? (
+            <Pressable
+              onPress={() => { hafifDokun(); router.push('/mulakat'); }}
+              style={({ pressed }) => [styles.gecePanel, styles.tekrarSatir, styles.blokArasi, pressed && styles.pressed]}
+              accessibilityRole="button"
+              accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, kendini puanla">
+              <View style={styles.emirIkonHalka}>
+                <MaterialCommunityIcons name="account-tie-voice-outline" size={24} color={Palette.altinParlak} />
+              </View>
+              <View style={[styles.erMetin, styles.tekrarYaziAlani]}>
+                <AppText variant="kucuk" bold color="beyaz" numberOfLines={1}>
+                  Mülakat Hazırlık
+                </AppText>
+                <AppText variant="etiket" color="kartMetinIkincil" numberOfLines={1}>
+                  Soru çek, sesli anlat
+                </AppText>
+              </View>
+              <View style={styles.tekrarEtKose}>
+                <AppText variant="etiket" bold color="altinParlak" style={styles.tekrarBaslik2}>
+                  BAŞLA
+                </AppText>
+                <MaterialCommunityIcons name="arrow-right" size={16} color={Palette.altinParlak} />
+              </View>
+            </Pressable>
+          ) : null}
           {altinOzetAcik ? (
             <Pressable
               onPress={() => { hafifDokun(); router.push('/altin-ozet'); }}

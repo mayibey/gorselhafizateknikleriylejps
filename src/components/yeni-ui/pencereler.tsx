@@ -7,6 +7,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { type ReactNode, useState } from 'react';
 import { ActivityIndicator, Image, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
+import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { o } from '@/lib/ekran-olcek';
@@ -315,8 +316,10 @@ export function ZorunluGuncellemeYeni({ magazaAd, magazaIkon, onGuncelle, onizle
 
 /** Eski tam sayfa güncelleme ekranının yeni hâli (indiriliyor / hazır). */
 export function OtaYukleniyorYeni({ hazir, basildi, onYenidenBaslat }: { hazir: boolean; basildi: boolean; onYenidenBaslat: () => void }) {
+  const yeniLogo = useYeniLogo();
   return (
     <SafeAreaView style={s.otaZemin} edges={['top', 'bottom', 'left', 'right']}>
+      {yeniLogo ? <Image source={ANKA_LOGO} style={s.ankaKucuk} resizeMode="contain" accessibilityIgnoresInvertColors /> : null}
       <PencereKart style={s.otaKart}>
         <View style={s.otaIc}>
           {hazir ? (
@@ -339,9 +342,10 @@ export function OtaYukleniyorYeni({ hazir, basildi, onYenidenBaslat }: { hazir: 
 
 /** Açılış perdesi: logo + indirme çubuğu; bitince "Güncelleme tamamlandı" kartı. */
 export function OtaPerdesiYeni({ hazir, yuzde, baslatiliyor, altBosluk, onOnayla }: { hazir: boolean; yuzde: number | null; baslatiliyor: boolean; altBosluk: number; onOnayla: () => void }) {
+  const yeniLogo = useYeniLogo();
   return (
     <View style={[StyleSheet.absoluteFill, s.perdeKok]}>
-      <Image source={require('@/assets/images/mevzu-icon-512.png')} style={s.logo} resizeMode="contain" accessibilityIgnoresInvertColors />
+      <Image source={yeniLogo ? ANKA_LOGO : require('@/assets/images/mevzu-icon-512.png')} style={yeniLogo ? s.anka : s.logo} resizeMode="contain" accessibilityIgnoresInvertColors />
       <View style={[s.perdeAlt, { bottom: altBosluk + 40 }]}>
         <PencereIlerleme yuzde={yuzde ?? 8} />
         <Yazi boyut={15} agirlik="yari" style={s.orta}>
@@ -570,6 +574,8 @@ const s = StyleSheet.create({
   tamGenislik: { maxWidth: undefined },
   perdeKok: { backgroundColor: R.krem, alignItems: 'center', justifyContent: 'center', zIndex: 100, elevation: 100 },
   logo: { width: 160, height: 160, borderRadius: 32 },
+  anka: { width: 280, height: 280 },
+  ankaKucuk: { width: 220, height: 190, alignSelf: 'center' },
   perdeAlt: { position: 'absolute', left: 32, right: 32, gap: 10 },
   perdeOrtu: { backgroundColor: PERDE, alignItems: 'center', justifyContent: 'center', padding: 20 },
   kolonlar: { flexDirection: 'row', gap: 8, height: 220 },
