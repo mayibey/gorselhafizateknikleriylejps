@@ -2,6 +2,13 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🟡 16 ARA GECE 2: GERÇEK SESLER, EKİBE AÇILDI, PLAY KONTROLÜ — BUILD BAŞKANIN SÖZÜNÜ BEKLİYOR
+- 163 soru ElevenLabs sesiyle (üç üye), kovada `mulakat/`, metin-dosya eşlemesi `src/assets/mulakat-sesleri.ts`, üreten `scratchpad/mulakat-ses/uret.py`. OTA: 1.0.47 grup c802b10f, 1.0.46 grup 01f8d37c. "Ağaç yaşken eğilir" sesi telefonda dinlenecek.
+- mulakat + yeni-logo + yatay EKİBE açık (başkan, Kemalettin, Ahmet Samet, Fıratcan; `scratchpad/ekip-bayrak.mjs`). HERKESE AÇMA YOK. Fıratcan premium değil, sorularda ödeme ekranı görür (karar bekliyor).
+- Site gizlilik metni mikrofon cümlesiyle yayında. Sürüm notu ve App Store satırı başkan onaylı.
+- PLAY CONSOLE (16 Ara bakıldı): gizlilik adresi `https://mevzujsps.com/gizlilik/` DOĞRU (200, yönlendirme yok), politika sorunu yok, bekleyen beyan yok, son yayın 15 Kas. 1.0.46 görünmesi ret yüzünden değil: daha yeni Android paketi hiç yüklenmedi. 1.0.48 ile yeni paket yeterli.
+- Play uyarıları: kod karartma %1 (en az %25, son tarih Şub 2027); bazı kitaplıklar eski NDK ile derlenmiş, 16 KB cihazda çökebilir (17 Kas). 1.0.48 gönderiminde Veri güvenliği formunda ses/mikrofon beyanına bakılacak.
+
 ## 🟡 16 ARA GECE: MÜLAKATTA KONUŞAN ÜYE + KONUŞMAYI PUANLAMA (YALNIZ BAŞKAN)
 - OTA gitti: 1.0.47 grup 325a1c0f, 1.0.46 grup 08c0557c. Build ve mağaza için 5 başkan cevabı bekleniyor (ses, sürüm notu, gizlilik cümlesi, build, herkese açma).
 - Komisyon üyesi soruyu sesli sorar, ağzı oynar, göz kırpar (`components/mulakat/konusan-uye.tsx`, resimler `assets/images/mulakat-uye*`, üreten `scratchpad/_uye_katman.py`). Süre soru bitince başlar. Ses: telefonun kendi Türkçe sesi (ücretsiz). Telefon sesi çoğunlukla kadın olduğu için şimdilik hep kadın üye sorar.
