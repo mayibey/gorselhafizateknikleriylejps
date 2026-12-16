@@ -2,7 +2,7 @@
  * GENEL KÜLTÜR KONUSU (16 Ara 2026, başkan: "uygulamaya ekle bakalım") — örnek konu Kongreler ve
  * Misak-ı Millî. Tek rota, üç görünüm: `/konu` kart listesi, `/konu?kart=3` kart, `/konu?test=1` test.
  * Yalnız yeni temada. Kanun veritabanına GİRMEZ: kart sayısı, ilerleme, tekrar ve puan etkilenmez.
- * Seslendirme bilerek yok (başkan: şu anda seslendirme).
+ * Ses kart açılınca başlar (kanun kartlarıyla aynı oynatıcı ve aynı başlatma tercihi).
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -15,8 +15,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { KONGRE_KARISAN, KONGRE_KARTLARI, KONGRE_SORULARI, type KonuKart } from '../assets/konu-kongreler';
 import { GorselZoom } from '@/components/card-flow/gorsel-zoom';
+import { SesOynatici } from '@/components/card-flow/ses-oynatici';
 import { HataBildirDugmesi } from '@/components/sinav/hata-bildir';
-import { KartUst } from '@/components/yeni-ui/kart';
+import { KartUst, SesSeridi } from '@/components/yeni-ui/kart';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { YeniSoru } from '@/components/yeni-ui/test';
@@ -25,6 +26,7 @@ import { ICERIK_TABANI } from '@/constants/config';
 import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
 import { hafifDokun } from '@/lib/dokunus';
 import { imzaliAktif, imzaliUriSync, imzaliYenidenDene } from '@/lib/imzali-cache';
+import { SES_HIZLARI, sesHizDurum } from '@/lib/ses-hiz';
 import { useNewUI } from '@/lib/yeni-ui';
 
 const BASLIK = 'Kongreler ve Misak-ı Millî';
@@ -138,6 +140,16 @@ function KonuKarti({ liste, sira, testten }: { liste: KonuKart[]; sira: number; 
   const [hata, setHata] = useState(false);
   const [buyuk, setBuyuk] = useState(false);
   const son = sira + 1 >= liste.length;
+  const [ses, setSes] = useState<{ oran: number; sure: number | null }>({ oran: 0, sure: null });
+  const [oynuyor, setOynuyor] = useState(false);
+  const [hiz, setHiz] = useState<number>(SES_HIZLARI[sesHizDurum.idx]);
+  const sar = useRef<((oran: number) => void) | null>(null);
+  const calDur = useRef<(() => void) | null>(null);
+  const hizDegis = useRef<(() => void) | null>(null);
+  const ilerleme = useCallback((oran: number, _kalan: number | null, sure?: number | null) => setSes({ oran, sure: sure ?? null }), []);
+  const sarAl = useCallback((f: ((oran: number) => void) | null) => void (sar.current = f), []);
+  const calDurAl = useCallback((f: (() => void) | null) => void (calDur.current = f), []);
+  const hizAl = useCallback((f: (() => void) | null) => void (hizDegis.current = f), []);
   useEffect(() => {
     void okunduYaz(k.no);
   }, [k.no]);
@@ -192,6 +204,35 @@ function KonuKarti({ liste, sira, testten }: { liste: KonuKart[]; sira: number; 
           </Yazi>
         </Kart>
       </ScrollView>
+      <View style={s.gizli}>
+        <SesOynatici
+          sesYolu={null}
+          kovaYolu={k.ses}
+          otomatikSor
+          onIlerleme={ilerleme}
+          onSarHazir={sarAl}
+          onCalDurHazir={calDurAl}
+          onHizHazir={hizAl}
+          onOynuyor={setOynuyor}
+        />
+      </View>
+      <View style={s.serit}>
+        <SesSeridi
+          acik
+          sesVar
+          oynuyor={oynuyor}
+          oran={ses.oran}
+          sureSn={ses.sure}
+          hiz={hiz}
+          maddeAcik={false}
+          onCalDur={() => calDur.current?.()}
+          onSar={(x) => sar.current?.(x)}
+          onHiz={() => {
+            hizDegis.current?.();
+            setHiz(SES_HIZLARI[sesHizDurum.idx]);
+          }}
+        />
+      </View>
       <View style={s.alt}>
         <Dugme tur="ikinci" metin="Önceki" ikon="chevron-left" pasif={sira === 0} onPress={() => git(sira - 1)} style={s.onceki} />
         <Dugme
@@ -305,6 +346,8 @@ const s = StyleSheet.create({
   civi: { backgroundColor: R.sari, borderColor: R.sariKenar, gap: 6 },
   metin: { lineHeight: 25 },
   alt: { width: '100%', maxWidth: 560, alignSelf: 'center', flexDirection: 'row', gap: 10, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 10 },
+  gizli: { display: 'none' },
+  serit: { width: '100%', maxWidth: 560, alignSelf: 'center', paddingTop: 6 },
   onceki: { flex: 2 },
   sonraki: { flex: 3 },
 });

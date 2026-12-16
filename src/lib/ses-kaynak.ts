@@ -35,6 +35,13 @@ export function sesKaynak(key?: string | null): SesKaynak | null {
   return KART_SESLERI[key] ?? null;
 }
 
+/** Kanun kartı olmayan içerik (Genel Kültür konuları): kovadaki yol doğrudan verilir, kayıt listesine girmez. */
+export function kovaSesKaynak(yol: string): SesKaynak | null {
+  if (!imzaliAktif()) return { uri: `${ICERIK_TABANI}/${yol}` };
+  const imzali = imzaliUriSync(yol);
+  return imzali ? { uri: imzali } : null;
+}
+
 /** Bu kart için ses var mı? (indirilmiş / uzak manifest / gömülü) */
 export function sesVarMi(key?: string | null): boolean {
   if (!key) return false;

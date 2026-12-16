@@ -1,7 +1,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Pressable,
   StyleSheet,
@@ -12,7 +12,7 @@ import {
 
 import { AppText } from '@/components/ui/app-text';
 import { useImzaliTazele } from '@/hooks/use-imzali-tazele';
-import { sesKaynak } from '@/lib/ses-kaynak';
+import { kovaSesKaynak, sesKaynak } from '@/lib/ses-kaynak';
 import { Palette, Spacing } from '@/constants/theme';
 import { SES_HIZLARI, sesHizDurum } from '@/lib/ses-hiz';
 import { otoBaslatTercihi } from '@/lib/ses-tercih';
@@ -34,6 +34,7 @@ function bicimSure(s: number): string {
 
 export function SesOynatici({
   sesYolu,
+  kovaYolu,
   onBitti,
   otomatikSor,
   onIlerleme,
@@ -44,6 +45,8 @@ export function SesOynatici({
 }: {
   /** Ses anahtarı = kartın gorsel_yolu (KART_SESLERI ile aynı namespace). */
   sesYolu: string | null;
+  /** Genel Kültür konuları: kayıt listesi yerine kovadaki mp3 yolu. */
+  kovaYolu?: string;
   /** Ses sonuna kadar çalınıp bitince çağrılır (kullanıcı durdurursa ÇAĞRILMAZ). */
   onBitti?: () => void;
   /** GECE KARARI A2 (bayraklı): ilk kartta "otomatik başlasın mı?" bir kez sorulur. */
@@ -62,7 +65,14 @@ export function SesOynatici({
   onHizHazir?: (degis: (() => void) | null) => void;
 }) {
   useImzaliTazele(); // web imzalı modda mp3 URL'i gelince yeniden çiz (native no-op)
-  const kaynak = sesKaynak(sesYolu);
+  const ham = kovaYolu ? kovaSesKaynak(kovaYolu) : sesKaynak(sesYolu);
+  const hamAnahtar = ham !== null && typeof ham === 'object' ? ham.uri : ham;
+  // Aynı adres = aynı nesne. Her çizimde yeni nesne gelince otomatik başlatma etkisi sökülüp
+  // iptal oluyordu (16 Ara: konu kartında ses kendiliğinden başlamadı).
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const sabit = useMemo(() => ham, [hamAnahtar]);
+  // Yalnız konu kartları: kanun kartlarının davranışı değişmedi (herkese açık yol, ayrı onay ister).
+  const kaynak = kovaYolu ? sabit : ham;
   const player = useAudioPlayer(kaynak);
   const durum = useAudioPlayerStatus(player);
   const [W, setW] = useState(0);

@@ -79,7 +79,8 @@ export function SesSeridi({
   onCalDur: () => void;
   onSar: (oran: number) => void;
   onHiz: () => void;
-  onMadde: () => void;
+  /** Yoksa "Madde metni" düğmesi çizilmez (metni altında duran konu kartları). */
+  onMadde?: () => void;
 }) {
   const [en, setEn] = useState(0);
   const sesli = acik && sesVar;
@@ -131,7 +132,7 @@ export function SesSeridi({
           {String(hiz).replace('.', ',')}x
         </Yazi>
       </Bas>
-      <Bas
+      {onMadde ? <Bas
         disabled={!acik}
         onPress={() => {
           hafifDokun();
@@ -144,7 +145,7 @@ export function SesSeridi({
         <Yazi boyut={12.5} agirlik="kalin" renk={maddeAcik ? R.yesilKoyu : R.beyaz} numberOfLines={1}>
           {maddeAcik ? 'Kartı göster' : 'Madde metni'}
         </Yazi>
-      </Bas>
+      </Bas> : null}
     </View>
   );
 }
