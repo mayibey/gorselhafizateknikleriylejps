@@ -156,6 +156,13 @@
 - Kullanıcı 3 Ara sözüne rağmen yatay gelmediğini sordu. Başkan onaylı cevap destek talebine yazıldı (mesaj 4c429f06, talep "cevaplandi") + iPhone bildirimi (Expo ok).
 - SÖZ: yatay kullanım BİR SONRAKİ MAĞAZA GÜNCELLEMESİYLE gelecek ve yayınlanınca bu talepten haber verilecek (docs/ILERI_PLAN.md madde 8). Mağaza sürümüne çıkmadan önce bunu unutma.
 
+## ✅ 16 ARA AKŞAM: İNTERNET KAPISI + KONGRELER SESLİ + CEZA TERAZİSİ + ANAYASA HAZIRLIĞI
+- **İnternet kapısı (9daf447, bayrak `internet-sart`, YALNIZ BAŞKAN):** internetsiz açılmaz, açılışta ve öne gelince sunucuya bakar; bizim sunucu çökerse son 24 saatte doğrulanan girer; biten abonelik internetsizken 3 günden sonra sayılmaz. OTA gitti (1.0.47 e23b815f-6b9f-48e3-afc4-b9e9aa8d9216, 1.0.46 ffaaf4c0-a6f9-4ee9-90e9-cf77f8c183cb). Tarayıcıda 10 durum geçti, telefonda denenmedi. "yay" gelince: ozellik_herkes + ÖNCE mağaza açıklamaları ve docs/iletisim.html içindeki "internetsiz çalış" vaadi kaldırılacak. kisiselOzellikAcikMi ağ yokken false yazdığı için kapı kendi kaydını tutar.
+- **Kongreler sesli, 24 soru (55666a7):** OTA 48885745 / 59569408, yalnız yeni temayı görenler.
+- **Ceza Terazisi (31052a7):** kaydırıcı haritaya atmıyor; taslak 4 kişide, herkese "yay" bekliyor.
+- **Anayasa (c4c98a0, scratchpad/gk/any1..any4.py):** 4 konu, 33 kart, 90 soru yazıldı; uygulamada DEĞİL. Kalan: any5 Yargı, çok konulu konu ekranı, görseller, ses (ücretli, onay ister).
+- Genel Kültür bitince başkana MÜLAKAT HAZIRLIK EKRANINI hatırlat.
+
 ## 🔎 16 ARA: EMÜLATÖR TARAMASI (bulgular DÜZELTİLMEDİ, başkanın "düzelt" demesi bekleniyor)
 Test APK'sı (bugünkü kod, yerel sahte sunucu, başkanın 29 bayrağı) Android emülatöründe gezildi: 41 sayfa normal boy + 41 sayfa 360x640/yazı %130, kart, soru, test sonu, 12 oyun, pencereler, klavye. Normal boyda taşma yok, çökme yok. Görsel: scratchpad/emulator-bulgular-16ara.jpg
 1. Android'de klavye içeriği örtüyor (KeyboardAvoidingView Android'de kapalı + edge-to-edge): hata bildir penceresinde kutu hiç görünmüyor; görüş/promo/giriş düğmesi altta kalıyor; ESKİ giriş ekranında (herkeste) e-posta kutusu görünmüyor.

@@ -2,6 +2,13 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## ✅ 16 ARA AKŞAM: İNTERNET KAPISI + KONGRELER SESLİ + CEZA TERAZİSİ + ANAYASA HAZIRLIĞI
+- **İnternet kapısı (9daf447, bayrak `internet-sart`, YALNIZ BAŞKAN):** internetsiz açılmaz, açılışta ve öne gelince sunucuya bakar; bizim sunucu çökerse son 24 saatte doğrulanan girer; biten abonelik internetsizken 3 günden sonra sayılmaz. OTA gitti (1.0.47 e23b815f-6b9f-48e3-afc4-b9e9aa8d9216, 1.0.46 ffaaf4c0-a6f9-4ee9-90e9-cf77f8c183cb). Tarayıcıda 10 durum geçti, telefonda denenmedi. "yay" gelince: ozellik_herkes + ÖNCE mağaza açıklamaları ve docs/iletisim.html içindeki "internetsiz çalış" vaadi kaldırılacak. kisiselOzellikAcikMi ağ yokken false yazdığı için kapı kendi kaydını tutar.
+- **Kongreler sesli, 24 soru (55666a7):** OTA 48885745 / 59569408, yalnız yeni temayı görenler.
+- **Ceza Terazisi (31052a7):** kaydırıcı haritaya atmıyor; taslak 4 kişide, herkese "yay" bekliyor.
+- **Anayasa (c4c98a0, scratchpad/gk/any1..any4.py):** 4 konu, 33 kart, 90 soru yazıldı; uygulamada DEĞİL. Kalan: any5 Yargı, çok konulu konu ekranı, görseller, ses (ücretli, onay ister).
+- Genel Kültür bitince başkana MÜLAKAT HAZIRLIK EKRANINI hatırlat.
+
 ## ✅ 16 ARA: EMÜLATÖR BULGULARI DÜZELTİLDİ (586f6ed, 3b2a6cc)
 13 bulgunun hepsi + yeni tema yazıları düzeltildi, test APK'sıyla emülatörde bakıldı. OTA yalnız bayraklılara görünür (betik scratchpad/ota-16ara-duzeltme.sh; gömülü oyun sayfası ve yeni sorular pakete KONMADI).
 **OTA GİTTİ:** 1.0.47 8ecc7853, 1.0.46 c7bc4f0f. Telefonda henüz doğrulanmadı.
