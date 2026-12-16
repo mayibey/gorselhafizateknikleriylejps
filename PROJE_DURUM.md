@@ -5,6 +5,7 @@
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
 ## 🟡 16 ARA GECE: MÜLAKATTA KONUŞAN ÜYE + KONUŞMAYI PUANLAMA (YALNIZ BAŞKAN)
+- OTA gitti: 1.0.47 grup 325a1c0f, 1.0.46 grup 08c0557c. Build ve mağaza için 5 başkan cevabı bekleniyor (ses, sürüm notu, gizlilik cümlesi, build, herkese açma).
 - Komisyon üyesi soruyu sesli sorar, ağzı oynar, göz kırpar (`components/mulakat/konusan-uye.tsx`, resimler `assets/images/mulakat-uye*`, üreten `scratchpad/_uye_katman.py`). Süre soru bitince başlar. Ses: telefonun kendi Türkçe sesi (ücretsiz). Telefon sesi çoğunlukla kadın olduğu için şimdilik hep kadın üye sorar.
 - 1.0.48 paketine `expo-speech-recognition` 3.1.3 (MIT, incelendi, ücretsiz) eklendi: konuşma yazıya çevrilip puanlanır (`hooks/use-konusma-kaydi.ts`). Eski sürümlerde klavye mikrofonu yolu sürer. TELEFONDA DENENMEDİ, yalnız tarayıcı. Ses Apple/Google'a gidebilir; gizlilik cümlesi buna göre yazıldı (taslak `scratchpad/magaza-1048-metin.md`, onay bekliyor).
 - ONAY BEKLEYEN: 169 soru cümlesini ElevenLabs ile seslendirmek (9.787 harf, TAHMİNEN 1.450 kredi, 0,5 dolar). Onaysız yapma.
