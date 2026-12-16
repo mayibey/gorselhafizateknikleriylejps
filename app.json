@@ -92,7 +92,7 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Mülakat provasında cevabını kaydedip dinleyebilmen için mikrofon kullanılır. Ses kaydın yalnız telefonunda kalır.",
+          "microphonePermission": "Mülakat provasında konuşmanı yazıya çevirip puanlamak ve kendini dinleyebilmen için mikrofon kullanılır.",
           "recordAudioAndroid": true
         }
       ],
@@ -139,6 +139,13 @@
         "expo-tracking-transparency",
         {
           "userTrackingPermission": "Bu izin, reklamlarımızın performansını ölçmek ve sana daha alakalı tanıtımlar gösterebilmek için kullanılır. Kişisel çalışma verilerin bu izinden bağımsızdır ve asla paylaşılmaz."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Mülakat provasında konuşmanı yazıya çevirip puanlamak ve kendini dinleyebilmen için mikrofon kullanılır.",
+          "speechRecognitionPermission": "Mülakat provasında söylediklerin yazıya çevrilip puanlanır. Bunun için telefonunun konuşma tanıma özelliği kullanılır."
         }
       ]
     ],

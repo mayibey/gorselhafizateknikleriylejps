@@ -4,23 +4,27 @@
  * Tek rota: `/mulakat` ana ekran, `?sec=1` seçim, `?nasil=1` mülakat nasıl geçer, `?konu=atasozu` konu,
  * `?hepsi=1` bütün sorular, `?kart=id` tek soru, `?zarf=1` zarf çekme (`&konu=` ile tek konudan), `?prova=1` prova.
  * İçerik: src/assets/mulakat.ts + mulakat-sohbet.ts. Puan: lib/mulakat-puan.ts (cihazda, ücretsiz).
- * Ses kaydı yalnız iPhone'da (hooks/use-ses-kaydi.ts); Android izni yeni mağaza sürümü ister.
+ * Soruyu konuşan bir komisyon üyesi sesli sorar (components/mulakat/konusan-uye.tsx, hooks/use-soru-sesi.ts).
+ * 1.0.48'den itibaren konuşma yazıya çevrilip puanlanır (hooks/use-konusma-kaydi.ts); eski sürümde yalnız kayıt.
  */
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { type Href, Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
 import { butunSorular, KONULAR, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
+import { KonusanUye } from '@/components/mulakat/konusan-uye';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
-import { Bolum, Dugme, Girdi, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
+import { Bolum, Dugme, Girdi, Kart, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
 import { SecimIzgara, SecimKarti } from '@/components/yeni-ui/secim';
 import { SEED_BRANCHES } from '@/db/seed';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
 import { KAYIT_VAR, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
+import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
+import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, provalarOku, provaYaz, secimOku, secimYaz, type Prova, type Secim } from '@/lib/mulakat-kayit';
@@ -30,6 +34,7 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { useRutbe } from '@/lib/rutbe-context';
 import { o } from '@/lib/ekran-olcek';
 import { bugunISO } from '@/lib/srs';
+import { useYatayEkran } from '@/lib/yatay';
 
 // Yönetmelik süreyi yazmıyor; bunlar bizim alıştırma sürelerimiz.
 const DUSUN_SN = 60;
@@ -41,7 +46,7 @@ const KART_ADIM = [
   { ad: 'Bir kart çekersin', ikon: 'cards-outline' },
   { ad: '1 dakika düşünürsün', ikon: 'timer-sand' },
   { ad: '2 dakika anlatırsın', ikon: 'microphone-outline' },
-  { ad: 'Örneğe bakıp kendini puanlarsın', ikon: 'clipboard-check-outline' },
+  { ad: 'Sistem konuşmanı puanlar, örneğe bakarsın', ikon: 'clipboard-check-outline' },
 ] as const;
 
 const geriDon = () => (router.canGoBack() ? router.back() : router.replace('/'));
@@ -239,7 +244,14 @@ function AnaEkran({ secim }: { secim: Secim }) {
             Sorular, örnek cevaplar ve prova premium üyelere açık.
           </Yazi>
         </View>
-      ) : null}
+      ) : (
+        <View style={s.kilitNot}>
+          <MaterialCommunityIcons name="microphone-message" size={22} color={R.altinKoyu} />
+          <Yazi boyut={14} style={[s.esnek, s.karneNeden]}>
+            {PUAN_NOTU}
+          </Yazi>
+        </View>
+      )}
       <View style={s.ikili}>
         <Kutu ikon="email" ad="Zarf çek" alt="Karışık bir soru gelir" onPress={() => git('/mulakat?zarf=1')} />
         <Kutu ikon="format-list-bulleted" ad="Bütün sorular" alt="Hepsini gör, ara" onPress={() => git('/mulakat?hepsi=1')} />
@@ -572,8 +584,8 @@ function useSayac(sn: number, calisiyor: boolean): number {
 }
 
 /** Büyük halka: düşünme süresi ekranın ortasında durur. */
-function BuyukSayac({ sn }: { sn: number }) {
-  const kalan = useSayac(sn, true);
+function BuyukSayac({ sn, calisiyor }: { sn: number; calisiyor: boolean }) {
+  const kalan = useSayac(sn, calisiyor);
   const r = 88;
   const cevre = 2 * Math.PI * r;
   return (
@@ -594,8 +606,8 @@ function BuyukSayac({ sn }: { sn: number }) {
   );
 }
 
-function Sayac({ sn, ad }: { sn: number; ad: string }) {
-  const kalan = useSayac(sn, true);
+function Sayac({ sn, ad, calisiyor }: { sn: number; ad: string; calisiyor: boolean }) {
+  const kalan = useSayac(sn, calisiyor);
   const bitti = kalan === 0;
   return (
     <View style={s.sayac} accessibilityLabel={`${ad}, ${kalan} saniye kaldı`}>
@@ -609,19 +621,27 @@ function Sayac({ sn, ad }: { sn: number; ad: string }) {
   );
 }
 
+/** Başkan: "sistemin konuşmaları puanlayacağını da söyleyelim". Eski sürümde konuşma yazıya klavyeyle dökülür. */
+const PUAN_NOTU = TANIMA_VAR
+  ? 'Konuşmanı sistem dinler, yazıya çevirir ve puanlar. Seni anlatan sorularda puan yerine neyi eksik bıraktığını söyler.'
+  : 'Cevabını yazıya dökersen sistem puanlar. Seni anlatan sorularda puan yerine neyi eksik bıraktığını söyler.';
 const SINIR_NOTU = 'Bu değerlendirmeyi telefonun yapar: sözlerini sayar, beklenen noktalar geçiyor mu diye bakar. Anlamı tam ölçemez, komisyonun puanı yerine geçmez.';
 
 const sure = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
 
-function KayitKarti({ kayit }: { kayit: SesKaydi }) {
+function KayitKarti({ kayit, onBasla }: { kayit: SesKaydi; onBasla: () => void }) {
   const suruyor = kayit.durum === 'kayit';
-  const ad = suruyor ? 'Kaydı bitir' : kayit.durum === 'hazir' ? 'Yeniden kaydet' : 'Sesini kaydet';
+  const ad = suruyor ? 'Kaydı bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden kaydet') : TANIMA_VAR ? 'Konuşmaya başla' : 'Sesini kaydet';
   return (
     <Kart style={s.mikKart}>
       <Bas
         onPress={() => {
           hafifDokun();
-          void (suruyor ? kayit.bitir() : kayit.baslat());
+          if (suruyor) void kayit.bitir();
+          else {
+            onBasla();
+            void kayit.baslat();
+          }
         }}
         accessibilityRole="button"
         accessibilityLabel={ad}
@@ -629,11 +649,16 @@ function KayitKarti({ kayit }: { kayit: SesKaydi }) {
         <MaterialCommunityIcons name={suruyor ? 'stop' : 'microphone'} size={38} color={R.beyaz} />
       </Bas>
       <Yazi boyut={16} agirlik="cokKalin" renk={suruyor ? R.kirmiziKoyu : R.yesilKoyu} style={s.rakam}>
-        {suruyor ? `Kaydediyor ${sure(kayit.saniye)}` : ad}
+        {suruyor ? `${TANIMA_VAR ? 'Seni dinliyor' : 'Kaydediyor'} ${sure(kayit.saniye)}` : ad}
       </Yazi>
-      {kayit.durum === 'hazir' ? <DinleDugmesi kayit={kayit} /> : null}
+      {suruyor && kayit.metin ? (
+        <Yazi boyut={15} style={[s.orta, s.metin]}>
+          {kayit.metin}
+        </Yazi>
+      ) : null}
+      {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? 'Kayıt yalnız telefonunda durur, bu sorudan çıkınca silinir.'}
+        {kayit.hata ?? (TANIMA_VAR ? 'Bitirince sistem konuşmanı puanlar. Kaydın telefonunda durur, sorudan çıkınca silinir.' : 'Kayıt yalnız telefonunda durur, bu sorudan çıkınca silinir.')}
       </Yazi>
     </Kart>
   );
@@ -692,8 +717,12 @@ function PuanKarti({ p }: { p: CevapPuani }) {
  */
 function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { kart: MulakatSorusu; prova?: boolean; baslik: string; alt: string; onKapat: () => void; sonMetin: string; onBitti: (puan: CevapPuani | null) => void }) {
   const [asama, setAsama] = useState<Asama>(prova || kart.parca ? 'dusun' : 'anlat');
-  const [cevap, setCevap] = useState('');
   const kayit = useSesKaydi();
+  const [elle, setElle] = useState<string | null>(null); // elle düzeltilen cevap, konuşmanın yazısından önce gelir
+  const cevap = elle ?? kayit.metin ?? '';
+  const ses = useSoruSesi(kart.soru);
+  const yatay = useYatayEkran();
+  const kisaEkran = useWindowDimensions().height < 700;
   const uzun = prova || !!kart.parca || kart.konu === 'liderlik' || kart.konu === 'brans';
   const yazdi = kelimeSay(cevap) >= 3;
   const puan = useMemo(() => (asama === 'kontrol' && yazdi ? cevabiPuanla(cevap, kart.noktalar) : null), [asama, yazdi, cevap, kart.noktalar]);
@@ -705,11 +734,13 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       alt={alt}
       onGeri={onKapat}
       geriIkon="close"
+      sag={asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
       altSabit={
         <Dugme
-          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : yazdi ? 'Cevabımı değerlendir' : 'Anlattım, örneğe bak'}
+          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : yazdi ? 'Konuşmamı puanla' : 'Anlattım, örneğe bak'}
           sagIkon="chevron-right"
           onPress={() => {
+            ses.sus();
             if (asama === 'dusun') setAsama('anlat');
             else if (asama === 'anlat') {
               void kayit.bitir();
@@ -719,12 +750,18 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           }}
         />
       }>
-      {asama === 'anlat' ? <Sayac key="a" sn={uzun ? ANLAT_SN : KISA_SN} ad="Sesli cevapla" /> : null}
-      <Kart style={s.soruKart}>
-        <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
-          {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}
-        </Yazi>
-      </Kart>
+      <View style={yatay ? s.yanYana : s.altAlta}>
+        {asama === 'kontrol' ? null : <KonusanUye uye={1} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
+        <Kart style={[s.soruKart, yatay && s.esnek]}>
+          <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
+            {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}
+          </Yazi>
+          {asama === 'kontrol' || kayit.durum === 'kayit' ? null : (
+            <Dugme tur="sade" kucuk ikon={ses.konusuyor ? 'stop' : 'volume-high'} metin={ses.konusuyor ? 'Sesi durdur' : 'Soruyu dinle'} onPress={ses.konusuyor ? ses.sus : ses.sor} />
+          )}
+        </Kart>
+      </View>
+      {asama === 'anlat' ? <Sayac key="a" sn={uzun ? ANLAT_SN : KISA_SN} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
       {kart.parca && asama === 'dusun' ? (
         <Kart style={s.aralikli}>
           <Yazi boyut={16} style={s.parca}>
@@ -735,7 +772,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           </Yazi>
         </Kart>
       ) : null}
-      {asama === 'dusun' ? <BuyukSayac sn={DUSUN_SN} /> : null}
+      {asama === 'dusun' ? <BuyukSayac sn={DUSUN_SN} calisiyor={ses.soruldu} /> : null}
       {asama === 'anlat' ? (
         <>
           {kart.parca ? (
@@ -743,16 +780,22 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               Parça kapandı. Aklında kalanı kendi cümlelerinle anlat.
             </Yazi>
           ) : null}
-          {KAYIT_VAR ? <KayitKarti kayit={kayit} /> : null}
-          {kayit.durum === 'kayit' ? null : (
+          {KAYIT_VAR ? <KayitKarti
+              kayit={kayit}
+              onBasla={() => {
+                ses.sus();
+                setElle(null);
+              }}
+            /> : null}
+          {kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
-                Cevabını değerlendirelim
+                {TANIMA_VAR ? 'Söylediklerin' : 'Sistem konuşmanı puanlasın'}
               </Yazi>
               <Yazi boyut={14} style={s.metin}>
-                Kutuya dokun, klavyendeki mikrofon tuşuna bas ve konuş. Sözlerin yazıya dönüşür. İstersen elle de yazabilirsin.
+                {TANIMA_VAR ? 'Telefonun yanlış anladığı bir yer varsa dokunup düzelt, sonra puanlat.' : 'Kutuya dokun, klavyendeki mikrofon tuşuna bas ve konuş. Sözlerin yazıya dönüşür, sistem de puanlar. İstersen elle de yazabilirsin.'}
               </Yazi>
-              <Girdi cokSatir placeholder="Cevabın burada görünecek" value={cevap} onChangeText={setCevap} />
+              <Girdi cokSatir placeholder="Cevabın burada görünecek" value={cevap} onChangeText={setElle} />
             </Kart>
           )}
         </>
@@ -760,7 +803,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       {asama === 'kontrol' ? (
         <>
           {puan ? <PuanKarti p={puan} /> : null}
-          {kayit.durum === 'hazir' ? <DinleDugmesi kayit={kayit} /> : null}
+          {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
           <Bolum ad="Örnek cevap" />
           <Kart style={s.ornek}>
             <Yazi boyut={15.5} style={s.parca}>
@@ -834,6 +877,12 @@ function ProvaEkrani({ secim }: { secim: Secim }) {
         <Yazi boyut={22} agirlik="serif" renk={R.yesilKoyu} style={s.orta}>
           {g.form === 'kart' ? 'Komisyon seni bekliyor' : 'Komisyon beş soru soracak'}
         </Yazi>
+        <View style={s.kilitNot}>
+          <MaterialCommunityIcons name="microphone-message" size={26} color={R.altinKoyu} />
+          <Yazi boyut={14} style={[s.esnek, s.karneNeden]}>
+            Sorular sana sesli sorulur. {PUAN_NOTU}
+          </Yazi>
+        </View>
         <Kart style={s.listeKart}>
           {(g.form === 'kart' ? KART_ADIM : TURLER).map((x, i) => (
             <View key={x.ad} style={[s.puanSatir, i > 0 && s.ustCizgi]}>
@@ -1005,6 +1054,8 @@ function ProvaEkrani({ secim }: { secim: Secim }) {
 
 const s = StyleSheet.create({
   esnek: { flex: 1 },
+  altAlta: { gap: 14 },
+  yanYana: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   orta: { textAlign: 'center' },
   metin: { lineHeight: 23 },
   parca: { lineHeight: 26 },
@@ -1019,7 +1070,7 @@ const s = StyleSheet.create({
   nasil: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 14, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   gecme: { alignItems: 'center', minWidth: 70 },
   kutu: { flex: 1, minHeight: 124, alignItems: 'center', justifyContent: 'center', gap: 3, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
-  halka: { alignSelf: 'center', marginTop: 28, width: 200, height: 200 },
+  halka: { alignSelf: 'center', marginTop: 12, width: 200, height: 200 },
   kilitNot: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 4 },
   halkaIc: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   mikKart: { alignItems: 'center', gap: 8, paddingVertical: 18 },

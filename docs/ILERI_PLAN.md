@@ -53,6 +53,8 @@
 - Yakınlaştırma şikâyeti ayrıca ölçülecek (hangi ekranda sığmıyor).
 - 15 Ara 2026: kullanıcıya (destek talebi 869c5320) "bir sonraki mağaza güncellemesiyle gelecek" SÖZÜ verildi; yayınlanınca o talepten haber verilecek.
 
+- 16 Ara 2026: KODLANDI (6479601), bayrak `yatay`, 1.0.48 ile çıkacak. Oyunlar, patika, canlı maç ve Eksik Taraması dik kalır.
+
 ## 9. Kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü)
 - Başkan fikri (3 Ara 2026): kart çalışması bittikten sonra ayrı bir bölüm. En çok karıştırılan, zor öğrenilen, kritik bilgiler görsel hafıza teknikleriyle kodlanacak.
 - Başkanın verdiği örnekler: amire yalan söyleyene 4 ay durdurma → burnu uzamış, jandarma kıyafetli Pinokyo dört ayaklı sandalyede; hâkimin 48 saatte onayı → üzerinde 48 yazan hızlı araç süren hâkim.

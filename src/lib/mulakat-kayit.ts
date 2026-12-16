@@ -9,6 +9,7 @@ import { GECISLER, type Gecis } from '../assets/mulakat';
 const SECIM = 'jsps.mulakat.secim';
 const CALISILAN = 'jsps.mulakat.calisilan';
 const PROVA = 'jsps.mulakat.prova';
+const SES = 'jsps.mulakat.ses';
 
 export type Secim = { gecis: Gecis; brans: string };
 export type Prova = { tarih: string; gecis: Gecis; puan: number };
@@ -40,3 +41,7 @@ export const provalarOku = () => oku<Prova[]>(PROVA, (x): x is Prova[] => Array.
 export async function provaYaz(p: Prova): Promise<void> {
   await yaz(PROVA, [p, ...(await provalarOku())].slice(0, 20));
 }
+
+/** Sorular kendiliğinden sesli sorulsun mu? */
+export const sesAcikOku = () => oku<boolean>(SES, (x): x is boolean => typeof x === 'boolean', true);
+export const sesAcikYaz = (acik: boolean) => yaz(SES, acik);

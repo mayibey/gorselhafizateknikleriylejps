@@ -11,6 +11,8 @@ import { AppState, Platform } from 'react-native';
 import { ozellikBellekte, useKisiselOzellik } from '@/lib/ozellik';
 import { surumEnAz } from '@/lib/surum-en-az';
 
+import { TANIMA_VAR, useKonusmaKaydi } from './use-konusma-kaydi';
+
 export const KAYIT_VAR = Platform.OS !== 'android' || surumEnAz('1.0.48');
 
 const bekle = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
@@ -28,12 +30,16 @@ export type SesKaydi = {
   saniye: number;
   caliyor: boolean;
   hata: string | null;
+  /** Konuşmanın yazısı; yazıya çevirme yoksa null. */
+  metin: string | null;
+  /** Ses dosyası var mı (Kendini dinle). */
+  dinlenir: boolean;
   baslat: () => Promise<void>;
   bitir: () => Promise<void>;
   oynat: () => void;
 };
 
-export function useSesKaydi(): SesKaydi {
+function useYalnizKayit(): SesKaydi {
   const kaydedici = useAudioRecorder(RecordingPresets.HIGH_QUALITY);
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
@@ -149,5 +155,8 @@ export function useSesKaydi(): SesKaydi {
     }
     calar.play();
   };
-  return { durum, saniye, caliyor: calma.playing, hata, baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin: null, dinlenir: durum === 'hazir', baslat, bitir, oynat };
 }
+
+/** Konuşma tanıma parçası varsa (1.0.48) kayıt yazıya da çevrilir. Seçim uygulama açılırken bir kez yapılır. */
+export const useSesKaydi: () => SesKaydi = TANIMA_VAR ? useKonusmaKaydi : useYalnizKayit;

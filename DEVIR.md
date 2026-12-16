@@ -2,6 +2,19 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🟡 16 ARA GECE: MÜLAKATTA KONUŞAN ÜYE + KONUŞMAYI PUANLAMA (YALNIZ BAŞKAN)
+- Komisyon üyesi soruyu sesli sorar, ağzı oynar, göz kırpar (`components/mulakat/konusan-uye.tsx`, resimler `assets/images/mulakat-uye*`, üreten `scratchpad/_uye_katman.py`). Süre soru bitince başlar. Ses: telefonun kendi Türkçe sesi (ücretsiz). Telefon sesi çoğunlukla kadın olduğu için şimdilik hep kadın üye sorar.
+- 1.0.48 paketine `expo-speech-recognition` 3.1.3 (MIT, incelendi, ücretsiz) eklendi: konuşma yazıya çevrilip puanlanır (`hooks/use-konusma-kaydi.ts`). Eski sürümlerde klavye mikrofonu yolu sürer. TELEFONDA DENENMEDİ, yalnız tarayıcı. Ses Apple/Google'a gidebilir; gizlilik cümlesi buna göre yazıldı (taslak `scratchpad/magaza-1048-metin.md`, onay bekliyor).
+- ONAY BEKLEYEN: 169 soru cümlesini ElevenLabs ile seslendirmek (9.787 harf, TAHMİNEN 1.450 kredi, 0,5 dolar). Onaysız yapma.
+
+## 🟡 16 ARA AKŞAM 2: 1.0.48 MAĞAZA SÜRÜMÜ HAZIRLIĞI (6479601) — BUILD İÇİN BAŞKAN ONAYI BEKLENİYOR
+- OTA (mikrofon düzeltmesi + yatay altyapı): 1.0.47 grup c639a68d, 1.0.46 grup 91515b31. Gizlilik metni bu OTA'ya KONMADI (onay bekliyor), 1.0.48 paketinde var.
+- iPhone "Mikrofon açılamadı": olası neden çalan sesin kapanması ile kaydın çakışması; üç deneme + bekleme yazıldı. TELEFONDA DOĞRULANMADI. `teshis` bayrağı başkanda açık: yine olursa ekranda gerçek neden yazar.
+- Yatay: bayrak `yatay` (başkanda açık, 1.0.48 paketinde işler). Ders kartı yan yana düzen, Denemeler/Profil/Ana Sayfa kayar, açılır pencereler yatayı destekler. DİK KALANLAR: Oyunlar sekmesi, patika, canlı maç, Eksik Taraması (`src/lib/yatay.ts`). Yalnız tarayıcıda bakıldı, telefonda dönme denenmedi.
+- app.json 1.0.48, Android 74 (Play son 63), iOS 73 → EAS 74 yapar. Android mikrofon izni temiz kurulumda ölçüldü: var. Eski `android/` klasöründe "kaldır" görünür, build-aab.sh temiz kurar.
+- Mağaza metni taslakları: `scratchpad/magaza-1048-metin.md`. Site gizlilik metnine mikrofon cümlesi EKLENMEDİ (onay bekliyor, docs/gizlilik push edilince yayınlanır).
+- ONAYSIZ YAPMA: iOS bulut build (kredi), mağazaya gönderim, `ozellik_herkes`. Yayınlanınca talep 869c5320'ye haber ver.
+
 ## 🟡 16 ARA AKŞAM: MÜLAKAT SES + DEĞERLENDİRME, YENİ LOGO (YALNIZ BAŞKAN)
 - Başkan: mülakat "bugün yarın" herkese açılacak. KARAR: mülakat PREMIUM'A ÖZEL; ana sayfa ve "Mülakat nasıl geçer?" herkese açık, soru/zarf/prova ödeme sayfasına gider (tarayıcıda sınandı). Bekleyen: "yay". Açmak için `ozellik_herkes` listesine `mulakat` ve `yeni-logo`.
 - Mülakat (39e9cb4, OTA 1.0.47 6ca5944d-fdde-49b1-9008-b1922b463c1c, 1.0.46 190189b3-5cdb-4e59-9870-d1abe6a8eca5): komisyon resimli prova, iPhone'da ses kaydı (Android'de yeni mağaza sürümü ister), klavye mikrofonuyla yazıya dökülen cevaba telefonda ücretsiz değerlendirme, "Bütün sorular" alanı. Bilgi sorusuna 100 üzerinden puan; kişisel soruya sayı YOK, yalnız geri bildirim (denendi, sayı yanıltıyordu). Telefonda denenmedi.

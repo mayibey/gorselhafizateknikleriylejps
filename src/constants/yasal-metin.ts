@@ -47,7 +47,7 @@ Veri sorumlusu: Adem Yılmaz (bireysel geliştirici) — Mevzu markası · İlet
   iletir. iPhone'da reklam kimliği (IDFA) YALNIZ açılışta sorulan izni verirsen paylaşılır; izin
   vermezsen paylaşılmaz. Android'de Google reklam kimliği kullanılır; telefonunun Ayarlar → Google →
   Reklamlar bölümünden reklam kimliğini silebilir veya sıfırlayabilirsin.
-• Mikrofon: yalnız mülakat provasında, sen "Sesini kaydet" düğmesine basınca kullanılır. Kaydın telefonunda durur, sunucumuza gönderilmez ve sorudan çıkınca silinir.
+• Mikrofon: yalnız mülakat provasında, sen kayıt düğmesine basınca kullanılır. Konuşmanı telefonunun konuşma tanıma özelliği (iPhone'da Apple, Android'de çoğunlukla Google) yazıya çevirir; bunun için ses bu şirketlere iletilebilir. Ses kaydın ve yazısı telefonunda kalır, sunucumuza gönderilmez; ses kaydın sorudan çıkınca silinir.
 Konum, rehber ve kamera verisi TOPLAMIYORUZ. Uygulamada reklam GÖSTERMİYORUZ ve verini satmıyoruz.
 
 2) AMAÇ ve HUKUKİ SEBEP (KVKK m.5)
