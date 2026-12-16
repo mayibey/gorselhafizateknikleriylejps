@@ -4,7 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
-> ### 16 Ara — ATATÜRK ÖRNEK KONUSU (uygulamada değil)
+> ### 16 Ara — KONGRELER KONUSU UYGULAMADA (939b4cb, yalnız yeni tema, OTA 1.0.47 2dba4b5f, 1.0.46 c0710e61)
+> - Konu & Test > Genel Kültür > Atatürk İlkeleri: 6 kart, karıştırılanlar, 18 soru. Sayfa `src/app/konu.tsx`, kanun veritabanına girmez. Görseller kovada `tck/gk/`, üyeliksiz test hesabıyla indirildi (6/6 aynı). Tarayıcıda 402/320/820 gezildi; telefonda DOĞRULANMADI.
+> - SESSİZ: başkan ses istemedi. Yanlış anlayıp üretilen 6 ses (5.294 karakter) `scratchpad/ataturk-kongre/ses/` içinde, kullanılmadı.
+>
+> ### 16 Ara — ATATÜRK ÖRNEK KONUSU (hazırlık)
 > - Kongreler ve Misak-ı Millî: 6 kart metni + 6 görsel + karıştırılanlar sayfası hazır (başkan örneği beğendi), görsellere yöre işaretleri eklendi, manda ve himaye iki kartta ayrı ayrı izah edildi; sırada test soruları, ses onayı ve uygulamaya koyma onayı. `scratchpad/ataturk-kongre`.
 >
 > ### 16 Ara — OYUN HARİTASI YOLU (yalnız yeni tema) + iki yeni test kişisi
