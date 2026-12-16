@@ -2,6 +2,14 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🔎 16 ARA: EMÜLATÖR TARAMASI (bulgular DÜZELTİLMEDİ, başkanın "düzelt" demesi bekleniyor)
+Test APK'sı (bugünkü kod, yerel sahte sunucu, başkanın 29 bayrağı) Android emülatöründe gezildi: 41 sayfa normal boy + 41 sayfa 360x640/yazı %130, kart, soru, test sonu, 12 oyun, pencereler, klavye. Normal boyda taşma yok, çökme yok. Görsel: scratchpad/emulator-bulgular-16ara.jpg
+1. Android'de klavye içeriği örtüyor (KeyboardAvoidingView Android'de kapalı + edge-to-edge): hata bildir penceresinde kutu hiç görünmüyor; görüş/promo/giriş düğmesi altta kalıyor; ESKİ giriş ekranında (herkeste) e-posta kutusu görünmüyor.
+2. Oyun içi durum çubuğu eski lacivert, saat okunmuyor. 3. Küçük ekran + büyük yazı: alt menü adları kesik, "Önce inecek" ve ad kesik. 4. Er Meydanı kod kutusu 0000 alta iniyor. 5. İlk kartta "Kart nasıl çalışır" ile indirme penceresi üst üste. 6. Oyun bilgi penceresi kapatılmadan çıkılırsa birikiyor (bağlantıyla geçişte görüldü). 7. Adam Asmaca'da kanun adı silik. 8. Doğru mu Yanlış mı: cevap vermeden bitince "tam isabet". 9. Gizlilik metninde elle konmuş satır sonları kırık. 10. Lacivert kalan yazılar: soru öncülleri, madde metni, Hesabım, Ödüllerim, Yönetim sekmesi. 11. Oyun başlıkları kimi büyük kimi küçük harf, ikisi kesik. 12. Kırmızı cevap panelinin altında krem şerit. 13. Madde metni açıkken Android geri tuşu karttan tamamen çıkarıyor.
+Bir kez beyaz ekran: çıkış yapılmışken dışarıdan bağlantıyla sayfa açılınca (SurfaceMountingManager addViewAt); iki denemede tekrarlanmadı.
+Araçlar: scratchpad/_testapk.sh (derleme), _emu_kur.mjs (hesap), _egez.py (sayfalar), _eakis.py (dokunma). Sunucu: D:/Mevzu/JSPS/_onizleme/sunucu. Görülmeyen: gerçek fiyatlı ödeme, Altın Özet kitap içi, Eksik Taraması içi, canlı maç.
+Denemeler sekme sırası Müşterek, Branş, Karma: OTA 1.0.47 998d55af, 1.0.46 fcde7cfb.
+
 ## ✅ 16 ARA SABAH: GECE GÖREVİ BİTTİ
 Bütün ekranlar yeni temada, OTA gitti (1.0.47 5f218e18, 1.0.46 1ccb57f9), masaüstü klasörü ve rapor hazır (claude.ai/artifact/V1M3mQwgxAM6m3XUcg9sWC). Sıradaki: başkanın bakıp vereceği düzeltmeler. Bekleyen onaylar: Ceza Terazisi otomatik geçiş ("yay"), bulut efekti ("yay"), 206 MEBS sorusu ("gönder"). Aşağısı gece görevinin kaydıdır.
 
