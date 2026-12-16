@@ -1072,7 +1072,7 @@ function useKanunMantik({
       }
       Alert.alert(
         'Önce indir',
-        `"${law.ad}" çalışmak için önce indirilmeli. İndirildikten sonra internetsiz, anında çalışır. Şimdi indirilsin mi?`,
+        `"${law.ad}" çalışmak için önce indirilmeli. İndirildikten sonra anında açılır. Şimdi indirilsin mi?`,
         [
           { text: 'Vazgeç', style: 'cancel' },
           { text: 'İndir', onPress: () => void indirVeGir() },
@@ -1150,7 +1150,7 @@ function KanunSatir({
   function bulutBas() {
     if (indirme.durum === 'iniyor') return;
     if (indirme.durum === 'indirildi') {
-      Alert.alert('İndirilen içerik', `"${law.ad}" cihazına indirilmiş — internetsiz çalışır.`, [
+      Alert.alert('İndirilen içerik', `"${law.ad}" cihazına indirilmiş, anında açılır.`, [
         { text: 'Kapat', style: 'cancel' },
         { text: 'Cihazdan Sil', style: 'destructive', onPress: () => void indirme.sil() },
       ]);
@@ -1158,7 +1158,7 @@ function KanunSatir({
     }
     Alert.alert(
       'İndir',
-      `"${law.ad}" indirilsin mi? İndirildikten sonra internetsiz, anında çalışır.`,
+      `"${law.ad}" indirilsin mi? İndirildikten sonra anında açılır.`,
       [
         { text: 'Vazgeç', style: 'cancel' },
         { text: 'İndir', onPress: () => void indirme.indir() },

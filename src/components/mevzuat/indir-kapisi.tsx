@@ -94,7 +94,7 @@ export function useIndirKapisi() {
       Alert.alert(
         'Bu kanun henüz inmedi',
         `${lawAdi} içeriği (görseller + sesli anlatım, ${boyut}) telefonunda yok.\n\n`
-          + 'İndirince kartlar anında açılır, sesler kesilmez ve internetsiz de çalışırsın.',
+          + 'İndirince kartlar anında açılır ve sesler kesilmez.',
         [
           { text: 'Vazgeç', style: 'cancel' },
           { text: `İndir (${boyut})`, onPress: () => indirVeAc(klasor, lawAdi, ac) },

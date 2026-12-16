@@ -16,6 +16,7 @@ import { kanunErisilebilirSaf, PREMIUM_URUNLERI } from '@/constants/urunler';
 import { abonelikTazele } from '@/lib/uyelik-tazele';
 import { getCihazKimlik } from '@/lib/cihaz-kimlik';
 import { depodakiOturumKullanicisi, geciciOturumHatasi, oturumKorumaAcikMi } from '@/lib/oturum-koruma';
+import { internetKapisiAcikMi } from '@/lib/internet-kapisi';
 import { supabase, supabaseHazir } from '@/lib/supabase';
 
 /** Aktif bir satın alma hakkı (kart/taç gösterimi için). */
@@ -59,6 +60,14 @@ async function sonHaklariYaz(uid: string, haklar: Haklar): Promise<void> {
   } catch {
     /* saklanamadı — sorun değil */
   }
+}
+
+/** İNTERNET KAPISI açıkken: sunucu okunamadığında bitişi 3 günden fazla geçmiş abonelik sayılmaz
+ * (3 gün: yenilenmiş ama cihazda eski bitişi duran abone mağdur olmasın). */
+function suresiGecenleriAyikla(h: Haklar): Haklar {
+  const sinir = Date.now() - 3 * 24 * 60 * 60 * 1000;
+  const liste = h.liste.filter((x) => x.tip === 'omurboyu' || (x.bitis != null && new Date(x.bitis).getTime() > sinir));
+  return { premium: h.premium && liste.some((x) => PREMIUM_URUNLERI.includes(x.urun)), liste };
 }
 
 /** Sunucudan hakları oku. OTURUM YOKSA (çıkış) → ok+boş (premium sıfırlanır, bayat kalmaz).
@@ -120,7 +129,9 @@ export function UyelikProvider({ children }: { children: ReactNode }) {
     if (sonuc.durum === 'offline') {
       // Sunucu okunamadı: bu kullanıcının son bilinen hakları varsa onunla devam (paywall'a atma).
       const son = await sonHaklariOku();
-      if (son && sonuc.uid && son.uid === sonuc.uid) setHaklar(son.haklar);
+      if (son && sonuc.uid && son.uid === sonuc.uid) {
+        setHaklar((await internetKapisiAcikMi(son.uid)) ? suresiGecenleriAyikla(son.haklar) : son.haklar);
+      }
     }
     if (sonuc.durum === 'ok') {
       setHaklar(sonuc.haklar);

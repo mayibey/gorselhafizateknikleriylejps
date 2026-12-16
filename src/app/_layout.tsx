@@ -28,6 +28,7 @@ import { bayatIcerikTazele } from '@/lib/bayat-icerik';
 import { istemciSurumBildir } from '@/lib/istemci-surum';
 import { tanitimTamamla, tanitimTamamMi } from '@/lib/ipuclari';
 import { UygulamaTuru } from '@/components/tanitim/uygulama-turu';
+import { InternetKapisi } from '@/components/guncelleme/internet-kapisi';
 import { OtaPerdesi } from '@/components/guncelleme/ota-perdesi';
 import { OtaYukleniyor } from '@/components/guncelleme/ota-yukleniyor';
 import { ZorunluGuncelleme } from '@/components/guncelleme/zorunlu-guncelleme';
@@ -218,6 +219,7 @@ export default function RootLayout() {
               <RutbeProvider>
                 <ErrorBoundary>
                   <RootNavigator />
+                  <InternetKapisi />
                 </ErrorBoundary>
               </RutbeProvider>
             </BransProvider>

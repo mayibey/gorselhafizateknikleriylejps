@@ -16,6 +16,7 @@ const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Bilerek herkese AÇILMAYAN bayraklar — sebebiyle birlikte.
 const KASITLI_KAPALI = {
+  'internet-sart': 'İNTERNET KAPISI (16 Ara 2026, başkan) — internetsiz çalışmaz, her açılışta sunucuya bakar. ÖNCE BAŞKAN DENEYECEK; "yay" gelince ozellik_herkes. Herkese açmadan ÖNCE mağaza açıklamaları ve docs/iletisim.html içindeki "çevrimdışı çalış" vaadi kaldırılır.',
   'giris-klavye': 'GİRİŞ KLAVYESİ (16 Ara 2026) — eski giriş ekranında Android klavyesi kutuyu örtmesin; başkanın "yay" onayını bekliyor, ozellik_herkes ile açılır.',
   'yeni-acik-tema': 'YENİ AÇIK TEMA (13 Ara 2026, başkan) — açık zemin, cam kartlar, renkli karolar; Ana Sayfa, Ders & Test, Oyunlar, Profil ve yüzen alt bar. YALNIZ BAŞKANIN HESABINDA; başka hiç kimse görmeyecek. Herkese açmak yalnız açık "yay" onayıyla.',
   'giris-kutular': 'GİRİŞ KUTULARI (11 Ara 2026, başkan) — ana sayfada satırlar + iki büyük kutu yerine eşit kutular (Ders & Test, Deneme, Oyun, Altın Özet, Eksik Taraması, Zorlandığın Kartlar); Mevzuat sekmesi "Ders & Test". ÖNCE BAŞKAN DENEYECEK; "yay" gelince ozellik_herkes.',

@@ -32,7 +32,7 @@ type Ortak = { onizleme?: boolean };
 export function IndirSorPenceresi({ acik = true, ad, boyut, onIndir, onVazgec, onizleme }: Ortak & { acik?: boolean; ad: string; boyut: string; onIndir: () => void; onVazgec: () => void }) {
   return (
     <YeniPencere acik={acik} onKapat={onVazgec} ad="Kanun indirme" onizleme={onizleme}>
-      <PencereBaslik ikon="download-outline" baslik="Bu kanun henüz inmedi" metin={`${ad} içeriği (görseller ve sesli anlatım, ${boyut}) telefonunda yok. İndirince kartlar anında açılır, sesler kesilmez ve internetsiz de çalışırsın.`} />
+      <PencereBaslik ikon="download-outline" baslik="Bu kanun henüz inmedi" metin={`${ad} içeriği (görseller ve sesli anlatım, ${boyut}) telefonunda yok. İndirince kartlar anında açılır ve sesler kesilmez.`} />
       <PencereDugmeler ana={{ metin: `İndir (${boyut})`, onPress: onIndir, ikon: 'download' }} ikinci={{ metin: 'Vazgeç', onPress: onVazgec }} />
     </YeniPencere>
   );
