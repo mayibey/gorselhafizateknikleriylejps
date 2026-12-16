@@ -2,6 +2,15 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🟢 16 ARA GECE 8: 1.0.48 PAKETLERİ HAZIR, İNCELEMEYE GÖNDERİM BAŞKAN ONAYINI BEKLİYOR
+- Başkan (22:16): yeni tema 1.0.48 ile herkese; açılışta eski sürümdekiler mağazaya yönlensin; paketler bugün yüklensin; öncelik mülakat, eksik konular acelesiz.
+- Android 1.0.48 (kod 74) Play DAHİLİ TEST kanalında (üretimde hâlâ 1.0.46). iPhone 1.0.48 (74) EAS derlemesi ba2da5b4; TestFlight'a `scratchpad/ios-1048.sh` + `eas submit`.
+- Mağazaya yönlendirme ÇALIŞMIYORDU (OTA sürüm kodunu değiştirdiği için hep "güncel" sanıyordu), ee398ff ile düzeldi: artık paketin gerçek sürümüne (runtimeVersion) bakar. Emülatörde denendi. AÇMAK İÇİN: sürüm mağazada CANLI olunca `uygulama_ayar.zorunlu_surum_android` / `zorunlu_surum_ios` = "1.0.48". Canlı olmadan AÇMA.
+- Emülatörde bulunup düzelen hatalar (06f4490): yan ekranda Ana Sayfa boş kalıyordu; sessiz kayda "Akıcı konuştun" diyordu; kayıt bitince süre akıyordu; değerlendirme alttaki düğmenin arkasında kalıyordu; "kendini puanla" yazısı ana sayfada kalmıştı.
+- Konuşan video: 50/163 soru pakete bağlı ve kovada; kalanı bitince OTA ile. Videosu olmayan soruda sabit resim + ses.
+- DENENMEYEN: iPhone'da hiçbir 1.0.48 özelliği; gerçek insan sesiyle kayıt ve değerlendirme; Er Meydanı odasından geri tuşuyla çıkış (telefonda).
+- Yayın günü sırası: inceleme onayı → `ozellik_herkes`e `mulakat-dinle` → `zorunlu_surum_*` → `oyun-sunucuya-yukle.mjs --onayla` → destek talebi 869c5320'ye haber. Metinler `scratchpad/magaza-1048-metin.md`, site gizlilik `scratchpad/gizlilik-1048.html` (push edilince yayınlanır, ONAYSIZ KOPYALAMA).
+
 ## ⛔ 16 ARA GECE 3: RESİMLİ AĞIZ HAREKETİ REDDEDİLDİ
 - Başkan telefonda gördü: "Ağız hareketleri son derece yapay, gerçek gibi olması lazım"; ses için "ElevenLabs'ten düzgün bi ses bulup ondan sorduralım". İki resim arası geçiş (katmanlı ağız) ve Flash v2.5 sesleri TUTMADI, bir daha önerme.
 - 16 ARA GECE 7: Mülakat cevabını Google yapay zekâsı dinleyecek (`mulakat-dinle` bayrağı). Uygulama: `src/lib/mulakat-dinle.ts` + mulakat.tsx; sunucu: `supabase/functions/mulakat-degerlendir` (gemini-3.5-flash-lite, puan = içerik 60 + anlatış 25 + tavır 15, günde 40 cevap, ses saklanmaz). Yerel denemede tutarlı: tam doğru 100, yarım 70, kötü 28, konu dışı 10. 3.1-flash-lite doğru bilgiye "yanlış" dediği için ELENDİ. Sunucu işlevi YÜKLENDİ ve bayrak 4 kişilik ekipte AÇIK (16 Ara gece; Supabase panelinden yüklendi, yönetim anahtarının 90 günü dolmuş, 401 veriyor). Anahtarı başkan ekledi; canlı sunucuda test hesabıyla uçtan uca denendi (`scratchpad/_dinle-canli.mjs`): yarım cevap 70, sessiz kayıt ayrıldı, bayraksız hesap 403 aldı. KALAN: gerçek sesle iPhone/Android denemesi. Cevap gelmezse telefonun kendi değerlendirmesi gösterilir. Herkese açmadan önce gizlilik metni değişmeli. Başkan 250 TL yükledi, hesap açıldı.

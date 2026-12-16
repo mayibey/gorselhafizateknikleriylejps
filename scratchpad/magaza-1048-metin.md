@@ -1,12 +1,18 @@
-# 1.0.48 SÜRÜM NOTU (iki mağaza, TASLAK, başkan onayı bekliyor)
-Mülakat Hazırlık bölümü eklendi: sorular, zarf çekme ve komisyon karşısında prova. Cevabını kaydedip kendini dinleyebilirsin.
-Uygulama artık telefonu yan çevirince de çalışıyor. Oyunlar dik kalır.
-Yeni logomuz geldi.
+# 1.0.48 SÜRÜM NOTU (iki mağaza, başkan onayı bekliyor)
+Mülakat Hazırlık geldi: komisyon üyesi soruyu sana sesli sorar, cevabını sesli verirsin. Güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini görürsün.
+Uygulama baştan sona yenilendi: açık renkler, sade ekranlar, yeni logo.
+Telefonu yan çevirince de çalışıyor. Oyunlar dik kalır.
 Çeşitli iyileştirmeler ve hata düzeltmeleri.
 
-# App Store açıklamasında değişecek tek satır
-ESKİ: - İndir, çevrimdışı çalış — ilerlemen hesabına yedeklenir, cihaz değiştirsen kaybolmaz
-YENİ: - İlerlemen hesabına yedeklenir, cihaz değiştirsen kaybolmaz
+# App Store açıklaması
+ÇIKACAK: - İndir, çevrimdışı çalış — ilerlemen hesabına yedeklenir, cihaz değiştirsen kaybolmaz
+GİRECEK: - İlerlemen hesabına yedeklenir, cihaz değiştirsen kaybolmaz
+EKLENECEK BÖLÜM ("DAHA FAZLASI"ndan önce):
+MÜLAKAT HAZIRLIK
+Komisyon üyesi soruyu sana sesli sorar, cevabını sesli verirsin. İstersen kaydını yapay zekâ dinler; güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini söyler. Her sorunun örnek cevabı vardır. Sorular ve örnek cevaplar bize aittir, mülakatta aynısı çıkacak diye bir kural yoktur.
 
-# Gizlilik metnine eklenecek (site + uygulama)
-Mikrofon: yalnız mülakat provasında, sen kayıt düğmesine basınca kullanılır. Konuşmanı telefonunun konuşma tanıma özelliği (iPhone'da Apple, Android'de çoğunlukla Google) yazıya çevirir; bunun için ses bu şirketlere iletilebilir. Ses kaydın ve yazısı telefonunda kalır, sunucumuza gönderilmez; ses kaydın sorudan çıkınca silinir.
+# Play açıklaması ("İÇERİDE NELER VAR?" bölümünden önce)
+🎤 MÜLAKATA DA HAZIRLAR
+Komisyon üyesi soruyu sana sesli sorar, cevabını sesli verirsin. İstersen kaydını yapay zekâ dinler; güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini söyler. Sorular ve örnek cevaplar bize aittir, mülakatta aynısı çıkacak diye bir kural yoktur.
+
+# Gizlilik metni: scratchpad/gizlilik-1048.html (site) = src/constants/yasal-metin.ts (uygulama)
