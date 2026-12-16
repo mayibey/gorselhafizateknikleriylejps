@@ -11,17 +11,13 @@ import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
-export type Uye = 0 | 1 | 2;
 /** Hazır sesin adresi bu sürede gelmezse telefonun sesi okur. */
 const BEKLE_MS = 3000;
-/** Telefonun Türkçe sesi çoğunlukla kadın sesi; yedekte soruyu hep kadın üye sorar. */
-const YEDEK_UYE: Uye = 1;
 
 export type SoruSesi = {
   konusuyor: boolean;
-  uye: Uye;
-  /** Hazır ses çalarken ağız zarfı (80 ms'de bir 0-9); telefonun sesinde yok. */
-  zarf?: string;
+  /** Telefonun sesi okuyor; o ses çoğunlukla kadın sesi olduğu için soruyu kadın üye sorar. */
+  yedek: boolean;
   /** Soru bir kez soruldu ya da geçildi; süre bundan sonra işler. */
   soruldu: boolean;
   /** Sorular kendiliğinden seslendirilsin mi (telefonda saklanır). */
@@ -33,7 +29,7 @@ export type SoruSesi = {
 
 export function useSoruSesi(soru: string): SoruSesi {
   // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
-  const [dosya, hazirUye, zarf] = MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')] ?? [null, YEDEK_UYE, ''];
+  const dosya = MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')];
   const yol = dosya ? `mulakat/${dosya}.mp3` : null;
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
@@ -129,8 +125,7 @@ export function useSoruSesi(soru: string): SoruSesi {
   };
   return {
     konusuyor: tur === 'telefon' || (tur === 'hazir' && calma.playing),
-    uye: yedek ? YEDEK_UYE : hazirUye,
-    zarf: tur === 'hazir' ? zarf : undefined,
+    yedek,
     soruldu,
     acik,
     sor,

@@ -658,7 +658,7 @@ function KayitKarti({ kayit, onBasla }: { kayit: SesKaydi; onBasla: () => void }
       ) : null}
       {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? (TANIMA_VAR ? 'Bitirince sistem konuşmanı puanlar. Kaydın telefonunda durur, sorudan çıkınca silinir.' : 'Kayıt yalnız telefonunda durur, bu sorudan çıkınca silinir.')}
+        {kayit.hata ?? (TANIMA_VAR ? 'Bitirince puanın hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.' : 'Bu kayıt puanlanmaz, yalnız kendini dinlemen için. Telefonunda durur, sorudan çıkınca silinir.')}
       </Yazi>
     </Kart>
   );
@@ -725,7 +725,9 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const kisaEkran = useWindowDimensions().height < 700;
   const uzun = prova || !!kart.parca || kart.konu === 'liderlik' || kart.konu === 'brans';
   const yazdi = kelimeSay(cevap) >= 3;
-  const puan = useMemo(() => (asama === 'kontrol' && yazdi ? cevabiPuanla(cevap, kart.noktalar) : null), [asama, yazdi, cevap, kart.noktalar]);
+  // 1.0.48: kayıt biter bitmez puan çıkar (başkan), metin düzeltilirse puan da değişir.
+  const aninda = TANIMA_VAR && kayit.durum === 'hazir';
+  const puan = useMemo(() => ((asama === 'kontrol' || aninda) && yazdi ? cevabiPuanla(cevap, kart.noktalar) : null), [asama, aninda, yazdi, cevap, kart.noktalar]);
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
   return (
     <YeniSayfa
@@ -737,7 +739,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       sag={asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
       altSabit={
         <Dugme
-          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : yazdi ? 'Konuşmamı puanla' : 'Anlattım, örneğe bak'}
+          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : aninda ? 'Örnek cevaba bak' : yazdi ? 'Konuşmamı puanla' : 'Anlattım, örneğe bak'}
           sagIkon="chevron-right"
           onPress={() => {
             ses.sus();
@@ -751,7 +753,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
         />
       }>
       <View style={yatay ? s.yanYana : s.altAlta}>
-        {asama === 'kontrol' ? null : <KonusanUye uye={ses.uye} zarf={ses.zarf} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
+        {asama === 'kontrol' ? null : <KonusanUye yedek={ses.yedek} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
         <Kart style={[s.soruKart, yatay && s.esnek]}>
           <Yazi boyut={asama === 'kontrol' ? 16 : 20} agirlik="cokKalin" renk={R.yesilKoyu} style={asama === 'kontrol' ? undefined : s.soru}>
             {asama === 'dusun' ? kart.soru : kart.soru.replace('Parçayı oku. ', '')}
@@ -787,13 +789,14 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
                 setElle(null);
               }}
             /> : null}
+          {aninda && puan ? <PuanKarti p={puan} /> : null}
           {kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 {TANIMA_VAR ? 'Söylediklerin' : 'Sistem konuşmanı puanlasın'}
               </Yazi>
               <Yazi boyut={14} style={s.metin}>
-                {TANIMA_VAR ? 'Telefonun yanlış anladığı bir yer varsa dokunup düzelt, sonra puanlat.' : 'Kutuya dokun, klavyendeki mikrofon tuşuna bas ve konuş. Sözlerin yazıya dönüşür, sistem de puanlar. İstersen elle de yazabilirsin.'}
+                {TANIMA_VAR ? (yazdi ? 'Telefonun yanlış anladığı bir yer varsa dokunup düzelt, puanın da değişir.' : 'Ne dediğin anlaşılamadı. Yeniden anlat ya da cevabını buraya yaz.') : 'Kutuya dokun, klavyendeki mikrofon tuşuna bas ve konuş. Sözlerin yazıya dönüşür, sistem de puanlar. İstersen elle de yazabilirsin.'}
               </Yazi>
               <Girdi cokSatir placeholder="Cevabın burada görünecek" value={cevap} onChangeText={setElle} />
             </Kart>

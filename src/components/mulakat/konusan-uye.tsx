@@ -1,28 +1,20 @@
 /**
- * KONUŞAN KOMİSYON ÜYESİ (16 Ara 2026, başkan: "karşıda birisi varmış ve konuşuyormuş gibi").
- * Aynı resmin üstünde iki ince katman: açık ağız ve kapalı göz. Hazır seste ağız sesin gerçek yüksekliğini
- * izler (zarf), telefonun sesinde düzensiz aralıklarla açılıp kapanır; her zaman arada göz kırpar ve hafifçe nefes alır. "Hareketi azalt" açıksa durağan kalır.
+ * KOMİSYON ÜYESİ (16 Ara 2026). Soru sesli sorulurken karşında oturur, arada göz kırpar ve hafifçe nefes alır.
+ * AĞIZ OYNATILMAZ: iki resim arasında açılıp kapanan ağız denendi, başkan "son derece yapay" deyip reddetti.
+ * "Hareketi azalt" açıksa tamamen durağandır.
  */
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, StyleSheet, View } from 'react-native';
 
 import { R } from '@/components/yeni-ui/ortak';
 
-const UYELER = [
-  { yuz: require('../../../assets/images/mulakat-uye1.webp'), agiz: require('../../../assets/images/mulakat-uye1-acik.webp'), goz: require('../../../assets/images/mulakat-uye1-goz.webp') },
-  { yuz: require('../../../assets/images/mulakat-uye2.webp'), agiz: require('../../../assets/images/mulakat-uye2-acik.webp'), goz: require('../../../assets/images/mulakat-uye2-goz.webp') },
-  { yuz: require('../../../assets/images/mulakat-uye3.webp'), agiz: require('../../../assets/images/mulakat-uye3-acik.webp'), goz: require('../../../assets/images/mulakat-uye3-goz.webp') },
-] as const;
+const ANA = { yuz: require('../../../assets/images/mulakat-uye3.webp'), goz: require('../../../assets/images/mulakat-uye3-goz.webp') };
+const YEDEK = { yuz: require('../../../assets/images/mulakat-uye2.webp'), goz: require('../../../assets/images/mulakat-uye2-goz.webp') };
 
-export function KonusanUye({ uye, konusuyor, zarf, kucuk }: { uye: 0 | 1 | 2; konusuyor: boolean; zarf?: string; kucuk?: boolean }) {
-  const [agiz] = useState(() => new Animated.Value(0));
+export function KonusanUye({ yedek, konusuyor, kucuk }: { yedek: boolean; konusuyor: boolean; kucuk?: boolean }) {
   const [goz] = useState(() => new Animated.Value(0));
   const [nefes] = useState(() => new Animated.Value(0));
   const [duragan, setDuragan] = useState(false);
-  const konus = useRef(konusuyor);
-  useEffect(() => {
-    konus.current = konusuyor;
-  }, [konusuyor]);
   useEffect(() => {
     void AccessibilityInfo.isReduceMotionEnabled().then(setDuragan);
   }, []);
@@ -52,41 +44,11 @@ export function KonusanUye({ uye, konusuyor, zarf, kucuk }: { uye: 0 | 1 | 2; ko
     };
   }, [duragan, goz, nefes]);
 
-  useEffect(() => {
-    if (!konusuyor || duragan) {
-      Animated.timing(agiz, { toValue: 0, duration: 90, useNativeDriver: true }).start();
-      return;
-    }
-    if (zarf) {
-      const a = Animated.sequence([...zarf].map((x) => Animated.timing(agiz, { toValue: Math.min(1, Number(x) / 7), duration: 80, easing: Easing.linear, useNativeDriver: true })));
-      a.start();
-      return () => a.stop();
-    }
-    let dur = false;
-    const oynat = () => {
-      if (dur || !konus.current) return;
-      const ac = Math.random();
-      Animated.sequence([
-        Animated.timing(agiz, { toValue: ac < 0.2 ? 0.55 : 1, duration: 70 + Math.random() * 40, useNativeDriver: true }),
-        Animated.delay(20 + Math.random() * 60),
-        Animated.timing(agiz, { toValue: 0, duration: 70 + Math.random() * 40, useNativeDriver: true }),
-        // Arada bir kelime arası boşluk.
-        Animated.delay(Math.random() < 0.18 ? 180 : 15),
-      ]).start(({ finished }) => finished && oynat());
-    };
-    oynat();
-    return () => {
-      dur = true;
-      agiz.stopAnimation();
-    };
-  }, [konusuyor, duragan, agiz, zarf]);
-
-  const u = UYELER[uye];
+  const u = yedek ? YEDEK : ANA;
   return (
     <View style={[s.kap, kucuk && s.kucuk]} accessible accessibilityLabel={konusuyor ? 'Komisyon üyesi soruyu soruyor' : 'Komisyon üyesi seni dinliyor'}>
       <Animated.View style={[s.resim, { transform: [{ scale: nefes.interpolate({ inputRange: [0, 1], outputRange: [1, 1.012] }) }] }]}>
         <Animated.Image source={u.yuz} style={s.kat} resizeMode="cover" fadeDuration={0} />
-        <Animated.Image source={u.agiz} style={[s.kat, { opacity: agiz }]} resizeMode="cover" fadeDuration={0} />
         <Animated.Image source={u.goz} style={[s.kat, { opacity: goz }]} resizeMode="cover" fadeDuration={0} />
       </Animated.View>
     </View>
