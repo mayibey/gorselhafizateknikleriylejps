@@ -9,7 +9,7 @@ export default function BulunamadiEkrani() {
   const router = useRouter();
   if (!yeniUI) return <Unmatched />;
   return (
-    <YeniSayfa baslik="Sayfa bulunamadı" ortala>
+    <YeniSayfa baslik="Sayfa bulunamadı" onGeri={() => router.replace('/')} ortala>
       <BosDurum
         ikon="link-off"
         baslik="Bu sayfa açılamadı"

@@ -37,6 +37,7 @@ export function YeniOda(a: YeniOdaProps) {
     <YeniSayfa
       baslik="Bekleme Odası"
       onGeri={a.onGeri}
+      geriOzel
       altSabit={
         a.hazir ? (
           a.benKuran ? (
@@ -200,6 +201,7 @@ export function YeniKuyruk(a: YeniKuyrukProps) {
     <YeniSayfa
       baslik="Dereceli Maç"
       onGeri={a.onGeri}
+      geriOzel
       ortala
       altSabit={
         a.faz === 'araniyor' ? (

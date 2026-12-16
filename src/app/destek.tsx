@@ -1,5 +1,5 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
-import { Stack, useFocusEffect, useRouter } from 'expo-router';
+import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, BackHandler, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
@@ -93,9 +93,8 @@ export default function DestekScreen() {
 
   if (yeniUI) {
     return (
-      <KenarGeri acik={goruntu !== 'liste'} onGeri={listeyeDon}>
+      <KenarGeri sayfa acik={goruntu !== 'liste'} onGeri={listeyeDon}>
       {/* Talep ya da yeni talep açıkken kaydırma sayfayı kapatmaz, listeye döner. */}
-      <Stack.Screen options={{ gestureEnabled: goruntu === 'liste' }} />
       <YeniDestek
         goruntu={goruntu}
         talepler={talepler}

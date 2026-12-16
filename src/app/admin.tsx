@@ -86,7 +86,7 @@ export default function AdminScreen() {
 
   if (yeniUI)
     return (
-      <YeniSayfa baslik={baslik} onGeri={geriBas}>
+      <YeniSayfa baslik={baslik} onGeri={geriBas} geriOzel={!!seciliTalep}>
         {icerik}
       </YeniSayfa>
     );

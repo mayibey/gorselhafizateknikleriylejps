@@ -4,6 +4,7 @@ import { type ImageSourcePropType, Pressable, StyleSheet, View } from 'react-nat
 
 import { Watermark } from '@/components/card-flow/watermark';
 import { R } from '@/components/yeni-ui/ortak';
+import { KenarGeri } from '@/components/yeni-ui/kenar-geri';
 import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Spacing } from '@/constants/theme';
 
@@ -42,6 +43,7 @@ export function GorselZoom({
         isPanEnabled
       />
       {filigranMetin ? <Watermark metin={filigranMetin} /> : null}
+      {yeniUI ? <KenarGeri serit sayfa onGeri={onKapat} /> : null}
       <Pressable
         style={({ pressed }) => [styles.kapat, yeniUI && styles.kapatYeni, pressed && styles.pressed]}
         onPress={onKapat}
@@ -78,7 +80,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  kapatYeni: { backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
+  kapatYeni: { right: undefined, left: Spacing.three, backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
   pressed: {
     opacity: 0.8,
   },

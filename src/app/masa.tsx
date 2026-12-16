@@ -191,6 +191,7 @@ export default function MasaEkrani() {
   const mesaj = (e: WebViewMessageEvent) => {
     try {
       const m = JSON.parse(e.nativeEvent.data) as { tip?: string; veri?: unknown; n?: number; kanun?: number; madde?: string };
+      if (m.tip === 'geri') { geri(); return; }
       if (m.tip === 'derinlik') { derinlik.current = Number(m.n) || 0; return; }
       if (m.tip === 'kart') { void kartaGit(Number(m.kanun), String(m.madde ?? '')); return; }
       if (m.tip === 'paywall') { router.push('/paywall'); return; }
@@ -226,7 +227,7 @@ export default function MasaEkrani() {
               allowsBackForwardNavigationGestures={false}
               injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; ${MASA_TEMA_JS}`}
               // Android'de ilk ekleme kaçarsa: sayfa yüklenince bir kez daha (ikinci kez çalışmaz).
-              injectedJavaScript={MASA_TEMA_JS}
+              injectedJavaScript={MASA_TEMA_JS + KENAR_JS}
               onMessage={mesaj}
             />
             <View style={{ height: alt, backgroundColor: R.krem }} />
@@ -306,6 +307,15 @@ export default function MasaEkrani() {
     </SafeAreaView>
   );
 }
+
+/** iPhone: sol kenardan kaydırınca geri düğmesinin işi yapılır (sayfa kendi geçmişinde bir adım döner). */
+const KENAR_JS =
+  Platform.OS === 'ios'
+    ? `(function(){if(window.__kenar)return;window.__kenar=1;var b=null;
+document.addEventListener('touchstart',function(e){var t=e.touches[0];b=e.touches.length===1&&t.clientX<32?t:null;},{passive:true});
+document.addEventListener('touchend',function(e){if(!b)return;var t=e.changedTouches[0],x=t.clientX-b.clientX,y=Math.abs(t.clientY-b.clientY);b=null;
+if(x>60&&x>y*2)window.ReactNativeWebView.postMessage(JSON.stringify({tip:'geri'}));},{passive:true});})(); true;`
+    : '';
 
 const styles = StyleSheet.create({
   kap: { flex: 1, backgroundColor: ZEMIN },

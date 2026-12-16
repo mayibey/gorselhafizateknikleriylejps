@@ -327,7 +327,7 @@ function Yanlislar({ sorular, adimlar, onIncele }: { sorular: DuelloSoru[]; adim
 
 function SonucSayfa({ onGeri, altSabit, children }: { onGeri: () => void; altSabit?: ReactNode; children?: ReactNode }) {
   return (
-    <YeniSayfa baslik="Er Meydanı" onGeri={onGeri} altSabit={altSabit}>
+    <YeniSayfa baslik="Er Meydanı" onGeri={onGeri} geriOzel altSabit={altSabit}>
       {children}
     </YeniSayfa>
   );
@@ -458,7 +458,7 @@ export function YeniMacDereceli({
 }) {
   if (!bitti) {
     return (
-      <YeniSayfa baslik="Dereceli Maç" onGeri={onCik} ortala>
+      <YeniSayfa baslik="Dereceli Maç" onGeri={onCik} geriOzel ortala>
         <Bekleme
           skor={ben.skor}
           metin="Maçını tamamladın. Rakibin sınavı bitince sonuç hesaplanır ve derecen bildirimle gelir. Beklemen gerekmez, çıkabilirsin."
@@ -521,7 +521,7 @@ export function YeniMacOda({
 }) {
   if (oyuncular == null) {
     return (
-      <YeniSayfa baslik="Oda Sonucu" onGeri={onCik} ortala>
+      <YeniSayfa baslik="Oda Sonucu" onGeri={onCik} geriOzel ortala>
         <Bekleme skor={benSkor} metin="Diğer oyuncular hâlâ oynuyor. Hepsi bitince sıralama burada çıkacak." onIncele={onIncele} onCik={onCik} />
       </YeniSayfa>
     );
@@ -617,7 +617,7 @@ export function YeniMacIncele({
   onGeri: () => void;
 }) {
   return (
-    <YeniSayfa baslik="İncele / Hata Bildir" onGeri={onGeri}>
+    <YeniSayfa baslik="İncele / Hata Bildir" onGeri={onGeri} geriOzel>
       {adimlar.map((a, i) => {
         const soru = sorular[i];
         if (!soru) return null;

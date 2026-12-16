@@ -228,7 +228,7 @@ export function YeniSifreYenile(a: YeniSifreYenileProps) {
       <Dugme metin="Giriş ekranına dön" onPress={a.onDon} />
     ) : undefined;
   return (
-    <YeniSayfa baslik="Yeni Şifre" altSabit={alt}>
+    <YeniSayfa baslik="Yeni Şifre" onGeri={a.onDon} altSabit={alt}>
       <Kart style={s.icerik}>
         {a.durum === 'isleniyor' ? (
           <View style={s.merkez} accessibilityLiveRegion="polite">

@@ -177,6 +177,8 @@ export function SinavSonucuYeni({
   const [acikSecim, setAcikSecim] = useState<'rutbe' | 'brans' | null>(null);
   return (
     <YeniSayfa
+      onGeri={duzenleme && !kaydediliyor ? onVazgec : undefined}
+      geriOzel
       altSabit={
         <PencereDugmeler
           ana={{ metin: duzenleme ? 'Kaydet' : 'Gönder ve devam et', onPress: onGonder, yukleniyor: kaydediliyor }}

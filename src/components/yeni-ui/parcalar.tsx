@@ -26,6 +26,7 @@ import { KlavyeKap } from '@/components/ui/klavye-kap';
 import { o } from '@/lib/ekran-olcek';
 
 import { Bas, R, Yazi, golge } from './ortak';
+import { KenarGeri } from './kenar-geri';
 
 export type IkonAdi = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -46,6 +47,7 @@ export function YeniSayfa({
   baslik,
   alt,
   onGeri,
+  geriOzel,
   geriIkon = 'chevron-left',
   sag,
   sabitUst,
@@ -57,6 +59,8 @@ export function YeniSayfa({
   baslik?: string;
   alt?: string;
   onGeri?: () => void;
+  /** Geri düğmesi yalnız sayfayı kapatmıyorsa: kaydırma da aynı işi yapar. */
+  geriOzel?: boolean;
   geriIkon?: IkonAdi;
   sag?: ReactNode;
   sabitUst?: ReactNode;
@@ -67,7 +71,7 @@ export function YeniSayfa({
   children?: ReactNode;
 }) {
   const govde = [p.govde, ortala && p.ortala];
-  return (
+  const sayfa = (
     <SafeAreaView style={p.ekran} edges={altSabit ? ['top', 'left', 'right', 'bottom'] : ['top', 'left', 'right']}>
       <StatusBar style="dark" />
       <KlavyeKap style={p.esnek}>
@@ -100,6 +104,13 @@ export function YeniSayfa({
         {altSabit ? <View style={p.altSabit}>{altSabit}</View> : null}
       </KlavyeKap>
     </SafeAreaView>
+  );
+  return geriOzel && onGeri ? (
+    <KenarGeri sayfa onGeri={onGeri}>
+      {sayfa}
+    </KenarGeri>
+  ) : (
+    sayfa
   );
 }
 

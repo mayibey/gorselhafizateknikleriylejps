@@ -19,6 +19,7 @@ import { o } from '@/lib/ekran-olcek';
 import { kisaAd } from '@/lib/kanun-adi';
 
 import { Bas, R, Yazi, golge } from './ortak';
+import { KenarGeri } from './kenar-geri';
 
 export type YolMadde = {
   id: number;
@@ -143,15 +144,16 @@ function MaddeListesi({ acik, maddeler, onSec, onKapat }: { acik: boolean; madde
   return (
     <Modal supportedOrientations={['portrait', 'landscape']} visible={acik} animationType="slide" onRequestClose={kapat}>
       <SafeAreaProvider>
+        <KenarGeri onGeri={kapat}>
         <SafeAreaView style={s.ekran}>
           <View style={s.govde}>
             <View style={s.ust}>
-              <Yazi boyut={24} agirlik="serif" renk={R.yesilKoyu} style={s.esnek}>
+              <Bas onPress={kapat} hitSlop={8} accessibilityRole="button" accessibilityLabel="Geri" style={s.yuvarlak}>
+                <MaterialCommunityIcons name="chevron-left" size={26} color={R.yesilKoyu} />
+              </Bas>
+              <Yazi boyut={24} agirlik="serif" renk={R.yesilKoyu} style={s.esnek} accessibilityRole="header">
                 Maddeye git
               </Yazi>
-              <Bas onPress={kapat} hitSlop={8} accessibilityRole="button" accessibilityLabel="Kapat" style={s.yuvarlak}>
-                <MaterialCommunityIcons name="close" size={22} color={R.yesilKoyu} />
-              </Bas>
             </View>
             <View style={s.aramaKap}>
               <MaterialCommunityIcons name="magnify" size={20} color={R.soluk} />
@@ -204,6 +206,7 @@ function MaddeListesi({ acik, maddeler, onSec, onKapat }: { acik: boolean; madde
             />
           </View>
         </SafeAreaView>
+        </KenarGeri>
       </SafeAreaProvider>
     </Modal>
   );
