@@ -61,9 +61,14 @@
 - Sıra: önce TCK kartları (görsel + anlatım) toparlanır, sonra bu bölümün ilk örnekleri hazırlanır. Yeri ve adı başkanla belirlenecek.
 - Bağlı karar (açık): görsellerdeki "Aklına Çivile" şeridi yetersiz bulunuyor; kırpma / kaldırma / yeniden üretim TCK incelemesinden sonra kararlaştırılacak.
 
+## 10. Mülakat hazırlık ekranı
+- Başkan (16 Ara 2026): "bu iş bitince hatırlat mülakat hazırlık ekranı yapacaz". Bu iş = Genel Kültür konuları (Anayasa, Atatürk İlkeleri ve öbürleri).
+- Genel Kültür bitince başkana HATIRLAT. İçeriği ve yeri henüz konuşulmadı.
+
 ---
 ## Ekleme geçmişi
 - 21 Kas 2026 — liste açıldı (madde 1-6).
 - 21 Kas 2026 — madde 7 eklendi: Telegram kanalı geliştirme çalışmaları.
 - 3 Ara 2026 — madde 8 eklendi: bütün uygulama yatay da çalışsın.
 - 3 Ara 2026 — madde 9 eklendi: kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü).
+- 16 Ara 2026 — madde 10 eklendi: mülakat hazırlık ekranı (Genel Kültür bitince hatırlat).
