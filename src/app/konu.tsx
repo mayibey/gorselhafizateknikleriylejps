@@ -20,6 +20,7 @@ import { GENEL_KONU_LISTESI } from '../assets/konular';
 import type { KartSoru } from '../assets/kart-sorulari';
 import { GorselZoom } from '@/components/card-flow/gorsel-zoom';
 import { SesOynatici } from '@/components/card-flow/ses-oynatici';
+import { TtsBar } from '@/components/card-flow/tts-bar';
 import { HataBildirDugmesi } from '@/components/sinav/hata-bildir';
 import { KararDugmeleri, KartUst, SesSeridi } from '@/components/yeni-ui/kart';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
@@ -266,6 +267,8 @@ function KonuKarti({ konu, liste, ilk, testten }: { konu: Konu; liste: KonuKart[
   // Görseli henüz çizilmemiş kart yazıyla açılır; düğmeler görsel beklemez.
   const yazili = !k.gorsel;
   const hazir = gorundu || yazili;
+  // Kaydı olmayan kartı telefonun kendi sesi okur (kanun kartlarındaki yedekle aynı).
+  const okunacak = k.ses ? null : (k.bolumler.find((b) => b.duz)?.liste.join(' ') ?? null);
   // Sıradaki görsel önceden istensin, beklenmesin.
   const sonrakiYol = kuyruk[sira + 1]?.gorsel;
   const sonrakiUri = sonrakiYol ? gorselUri(sonrakiYol) : null;
@@ -402,10 +405,24 @@ function KonuKarti({ konu, liste, ilk, testten }: { konu: Konu; liste: KonuKart[
                 onOynuyor={setOynuyor}
               />
             </View>
+          ) : hazir && okunacak ? (
+            <View style={s.gizli}>
+              <TtsBar
+                key={`${sira}-${k.no}`}
+                gorselYolu={null}
+                duzMetin={okunacak}
+                otomatikSor
+                onIlerleme={ilerleme}
+                onSarHazir={sarAl}
+                onCalDurHazir={calDurAl}
+                onHizHazir={hizAl}
+                onOynuyor={setOynuyor}
+              />
+            </View>
           ) : null}
           <SesSeridi
             acik={hazir}
-            sesVar={!!k.ses}
+            sesVar={!!k.ses || !!okunacak}
             oynuyor={oynuyor}
             oran={ses.oran}
             sureSn={ses.sure}

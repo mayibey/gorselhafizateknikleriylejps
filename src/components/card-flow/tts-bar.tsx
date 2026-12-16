@@ -48,6 +48,7 @@ function cumlelereBol(metin: string): string[] {
 
 export function TtsBar({
   gorselYolu,
+  duzMetin,
   onBitti,
   otomatikSor,
   onIlerleme,
@@ -57,6 +58,8 @@ export function TtsBar({
   onSarHazir,
 }: {
   gorselYolu: string | null;
+  /** Genel Kültür konuları: kayıt listesi yerine doğrudan okunacak metin. */
+  duzMetin?: string;
   /** Son cümle de okunup anlatım bitince çağrılır (kullanıcı durdurursa ÇAĞRILMAZ). */
   onBitti?: () => void;
   /** GECE KARARI A2 (bayraklı): ilk kartta "otomatik başlasın mı?" bir kez sorulur. */
@@ -73,7 +76,7 @@ export function TtsBar({
   /** Yeni tema: dışarıdaki çubuktan sarma; orana en yakın CÜMLEDEN okur. */
   onSarHazir?: (sar: ((oran: number) => void) | null) => void;
 }) {
-  const metin = sesMetni(gorselYolu) ?? undefined;
+  const metin = duzMetin ?? sesMetni(gorselYolu) ?? undefined;
   const cumleler = useMemo(() => (metin ? cumlelereBol(metin) : []), [metin]);
 
   const [aktif, setAktif] = useState(0); // okunan cümle indeksi

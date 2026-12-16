@@ -4653,7 +4653,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 88 ve 89",
     "metin": "Görseldeki tren, tekliften yayıma kadar giden kanunu simgeler. Trenin kalktığı istasyonda yalnız milletvekilleri vardır, çünkü kanun teklif etmeye onlar yetkilidir. Bakanlar ya da Cumhurbaşkanı kanun teklif edemez. İkinci istasyon Meclistir.\nKanun burada görüşülür ve kabul edilir. Üçüncü istasyon Cumhurbaşkanlığıdır ve duvarında on beş gün yazar. Cumhurbaşkanı kanunu bu süre içinde yayımlar ya da gerekçesiyle geri gönderir. Geri dönen treni Meclis, üye tamsayısının salt çoğunluğuyla yani üç yüz bir oyla aynen kabul edebilir.\nO zaman Cumhurbaşkanı kanunu yayımlar. Kırmızı vagon bütçe kanunudur ve geri gönderilemez. Son istasyon Resmî Gazetedir. Meclis geri gelen kanunda yeni bir değişiklik yaparsa, Cumhurbaşkanı onu yeniden geri gönderebilir.",
     "civi": "Kanun treni yalnız vekillerin istasyonundan kalkar. Cumhurbaşkanlığında en çok on beş gün bekler ve bütçe vagonu geri dönmez.",
-    "gorsel": null
+    "gorsel": "tck/gk/any3_5.webp"
    },
    {
     "no": 6,
@@ -4661,7 +4661,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 94, 95 ve 96",
     "metin": "Görseldeki Meclisin iki kapısı vardır. Birinci kapı toplantı kapısıdır ve üzerinde iki yüz yazar. Meclis, altı yüz üyenin en az üçte biriyle toplanır.\nİkinci kapı karar kapısıdır ve üzerinde yüz elli bir yazar. Meclis, kural olarak toplantıya katılanların salt çoğunluğuyla karar verir. Ancak bu sayı, üye tamsayısının dörtte birinin bir fazlasından az olamaz. Altı yüzün dörtte biri yüz ellidir, bir fazlası yüz elli birdir.\nKürsüdeki Meclis Başkanı elini kaldırmaz, çünkü Başkan oy kullanamaz. Siyasi parti grupları Başkanlık için aday da gösteremez. Duvardaki yirmi sandalye ise grup kurma şartını anlatır. Bir partinin Mecliste grup kurabilmesi için en az yirmi üyesi olmalıdır.",
     "civi": "Toplantı kapısında iki yüz, karar kapısında yüz elli bir yazar. Grup kurmak için de yirmi sandalye gerekir.",
-    "gorsel": null
+    "gorsel": "tck/gk/any3_6.webp"
    },
    {
     "no": 7,
@@ -4669,7 +4669,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 98",
     "metin": "Meclis yürütmeyi dört yolla denetler. Görseldeki çalışma odasında bu dört yolun araçları durur. Büyüteç Meclis araştırmasını simgeler.\nBu yol, belli bir konuda bilgi edinmek için yapılan incelemedir. Yuvarlak masa genel görüşmedir. Toplumu ilgilendiren bir konu burada Genel Kurulca konuşulur.\nMühürlü dosya Meclis soruşturmasıdır. Bu yol yalnız Cumhurbaşkanı yardımcıları ve bakanlar hakkında işletilir. Zarf ise yazılı sorudur.\nYazılı soru da yardımcılara ve bakanlara sorulur, en geç on beş gün içinde cevaplanır. Cumhurbaşkanına yazılı soru sorulamaz. Çöp kutusundaki kâğıtta gensoru yazar. Gensoru ve sözlü soru 2017 değişikliğiyle Anayasadan çıkarıldı.",
     "civi": "Büyüteç, masa, dosya ve zarf Meclisin dört denetim yoludur. Gensoru ise artık çöp kutusundadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/any3_7.webp"
    },
    {
     "no": 8,
@@ -5136,7 +5136,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 101, 103 ve 116",
     "metin": "Cumhurbaşkanını doğrudan halk seçer. Görseldeki merdivenin ilk basamakları adaylık şartlarını gösterir. Aday Türk vatandaşı olmalı, kırk yaşını doldurmalı ve yükseköğrenim yapmış olmalıdır. Milletvekili seçilme yeterliliği de aranır.\nBir partiye üye olmak ise şart değildir. Adayı siyasi parti grupları ya da en az yüz bin seçmen gösterebilir. Son genel seçimde toplam oyların en az yüzde beşini alan partiler de aday çıkarabilir. Merdivenin iki katlı olması, seçimin iki tur olabileceğini anlatır.\nİlk oylamada geçerli oyların salt çoğunluğu aranır. Kimse bu çoğunluğu alamazsa, izleyen ikinci pazar günü en çok oy alan iki aday yarışır. Görev süresi beş yıldır ve bir kişi en fazla iki defa seçilebilir. Cumhurbaşkanı Meclis önünde andiçerek göreve başlar.",
     "civi": "Kırk yaş, yükseköğrenim ve yüz bin imza merdivenin basamaklarıdır. Tepeye beş yıllığına ve en fazla iki defa çıkılır.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_1.webp"
    },
    {
     "no": 2,
@@ -5144,7 +5144,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 104",
     "metin": "Cumhurbaşkanı devletin başıdır ve yürütme yetkisi ona aittir. Görseldeki makam masasının üç çekmecesi bu yetkileri ayırır. Birinci çekmece yasamayla ilgilidir. Cumhurbaşkanı kanunları yayımlar, geri gönderir ve Anayasa Mahkemesinde iptal davası açar.\nİkinci çekmece yürütmeyle ilgilidir. Yardımcılarını, bakanları ve üst kademe yöneticileri atar. Milletlerarası antlaşmaları onaylar ve millî güvenlik politikalarını belirler. Üçüncü çekmece yargıyla ilgilidir.\nAnayasa Mahkemesine, Danıştaya ve Hâkimler ve Savcılar Kuruluna üye seçer. Sürekli hastalık, sakatlık ve kocama sebebiyle cezayı hafifletir veya kaldırır. Genel ve özel af ise bu masada yoktur, çünkü o yetki Meclisindir. Yargıtay ve Sayıştay üyelerini de Cumhurbaşkanı seçmez.",
     "civi": "Üç çekmecede yayımlama, atama ve üye seçme vardır. Genel af bu masada bulunmaz, onu Meclisin masasında arayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_2.webp"
    },
    {
     "no": 3,
@@ -5152,7 +5152,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 104",
     "metin": "Cumhurbaşkanı, yürütme yetkisine ilişkin konularda kararname çıkarabilir. Görseldeki geminin rotası bu kararnameyi simgeler ve denizde gidemeyeceği üç yer vardır. Birinci yasak bölge haklardır.\nTemel haklar, kişi hakları ve siyasi haklar kararnameyle düzenlenemez. Sosyal ve ekonomik haklar ise bu yasağın dışındadır. İkinci yasak bölge, Anayasanın yalnız kanunla düzenlenmesini istediği konulardır.\nÜçüncü yasak bölge, kanunda açıkça düzenlenmiş konulardır. Limandaki büyük fener kanunu simgeler. Kararname ile kanun çelişirse kanun uygulanır.\nMeclis aynı konuda kanun çıkarırsa kararname hükümsüz hâle gelir. Bakanlıklar kararnameyle kurulur ve kaldırılır. Kararnameler Resmî Gazetede yayımlanır. Bunların denetimini Anayasa Mahkemesi yapar.",
     "civi": "Kararname gemisi, kanun fenerine göre yol alır. Fenerle rota çelişirse her zaman fener, yani kanun geçerlidir.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_3.webp"
    },
    {
     "no": 4,
@@ -5168,7 +5168,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 105",
     "metin": "Cumhurbaşkanı hakkında bir suç iddiası varsa soruşturmayı Meclis başlatır. Görseldeki üç demir kapı bu yolu anlatır ve her kapıda bir sayı yazar. Birinci kapı önergedir ve üç yüz bir imza ister. Bu sayı üye tamsayısının salt çoğunluğudur.\nİkinci kapı soruşturma açılmasıdır ve üç yüz altmış gizli oy ister. Bu sayı beşte üçtür. Soruşturmayı on beş kişilik bir komisyon yapar. Üçüncü kapı Yüce Divana sevktir ve dört yüz gizli oy ister.\nBu sayı üçte ikidir. Koridorun sonundaki salon Yüce Divandır ve burada Anayasa Mahkemesi yargılama yapar. Yargılama üç ay içinde tamamlanır, bir defalık üç ay ek süre verilebilir. Yardımcılar ve bakanlar için de görevleriyle ilgili suçlarda aynı sayılar geçerlidir.",
     "civi": "Önerge üç yüz bir, soruşturma üç yüz altmış, sevk dört yüz oy ister. Kapılar ilerledikçe kilit ağırlaşır.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_5.webp"
    },
    {
     "no": 6,
@@ -5176,7 +5176,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 117 ve 118",
     "metin": "Başkomutanlık, Meclisin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil edilir. Savaşta bu görevleri Cumhurbaşkanı adına Genelkurmay Başkanı yerine getirir. Görseldeki uzun masa Millî Güvenlik Kuruludur. Masanın başında Cumhurbaşkanı oturur.\nYanında Cumhurbaşkanı yardımcıları vardır. Masada dört bakan bulunur. Bunlar Adalet, Millî Savunma, İçişleri ve Dışişleri bakanlarıdır. Karşı tarafta Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri komutanları oturur.\nKapıda kalanlar Kurul üyesi değildir. Meclis Başkanı, Ulaştırma Bakanı ve Jandarma Genel Komutanı üyeler arasında yoktur. Kurul tavsiye kararı alır ve bunu Cumhurbaşkanına bildirir. Cumhurbaşkanı katılamazsa toplantıya yardımcısı başkanlık eder.",
     "civi": "Masada dört bakan ve dört komutan vardır. Meclis Başkanı ile Jandarma Genel Komutanı bu masada oturmaz.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_6.webp"
    },
    {
     "no": 7,
@@ -5184,7 +5184,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 119",
     "metin": "Olağanüstü hâli Cumhurbaşkanı ilan eder. Savaş, seferberlik, ayaklanma, yaygın şiddet, tabii afet, tehlikeli salgın ve ağır ekonomik bunalım bu sebepler arasındadır. Görseldeki kum saati süreyi simgeler ve üzerinde altı ay yazar.\nCumhurbaşkanı, yurdun tamamında ya da bir bölgesinde en çok altı ay için ilan edebilir. Karar aynı gün Resmî Gazetede yayımlanır ve aynı gün Meclisin onayına sunulur. Meclis süreyi kısaltabilir, uzatabilir ya da olağanüstü hâli kaldırabilir.\nKüçük kum saati uzatmadır ve üzerinde dört ay yazar. Uzatma, Cumhurbaşkanının talebiyle her defasında en çok dört aydır. Savaşta bu sınır aranmaz. Bu dönemde çıkan kararnameler üç ay içinde Mecliste karara bağlanmazsa kendiliğinden yürürlükten kalkar.",
     "civi": "İlan altı ay, uzatma dört ay, kararnamenin Meclisteki süresi üç aydır. Altı, dört ve üçü küçülen kum saatleri gibi sıralayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/any4_7.webp"
    },
    {
     "no": 8,
