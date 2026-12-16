@@ -41,6 +41,8 @@ export type SesKaydi = {
   olcum: SesOlcumu | null;
   /** Ses dosyası var mı (Kendini dinle). */
   dinlenir: boolean;
+  /** Kaydın telefondaki dosyaları (yapay zekâya dinletmek için). */
+  dosyalar: () => string[];
   baslat: () => Promise<void>;
   bitir: () => Promise<void>;
   oynat: () => void;
@@ -177,7 +179,7 @@ function useYalnizKayit(): SesKaydi {
     }
     calar.play();
   };
-  return { durum, saniye, caliyor: calma.playing, hata, metin: null, olcum, dinlenir: durum === 'hazir', baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin: null, olcum, dinlenir: durum === 'hazir', dosyalar: () => (dosya.current ? [dosya.current] : []), baslat, bitir, oynat };
 }
 
 /** Konuşma tanıma parçası varsa (1.0.48) kayıt yazıya da çevrilir. Seçim uygulama açılırken bir kez yapılır. */

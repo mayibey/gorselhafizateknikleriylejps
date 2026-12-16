@@ -12,7 +12,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { type Href, Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
@@ -30,6 +30,7 @@ import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, provalarOku, provaYaz, secimOku, secimYaz, type Prova, type Secim } from '@/lib/mulakat-kayit';
+import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
@@ -633,12 +634,13 @@ function Sayac({ sn, ad, calisiyor }: { sn: number; ad: string; calisiyor: boole
 /** Başkan: "sistemin konuşmaları puanlayacağını da söyleyelim". Eski sürümde konuşma yazıya klavyeyle dökülür. */
 const PUAN_NOTU = 'Sesini kaydedersin, sistem güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini söyler.';
 const SINIR_NOTU = 'Değerlendirmeyi telefonun yapar: sözlerine, sürene ve duraklamalarına bakar. Kişisel sorularda ne söylediğine değil, nasıl anlattığına puan verir. Beden dilini göremez, komisyonun puanı yerine geçmez.';
+const DINLENDI_NOTU = 'Kaydını Google yapay zekâsı dinledi, bazen yanılabilir. Beden dilini göremez, komisyonun puanı yerine geçmez.';
 /** Kayıttan önce gösterilir: sistem neye bakıyorsa kişi onu baştan bilir. */
 const BAKILAN = ['İlk cümlede soruya doğrudan cevap ver.', 'Neden öyle düşündüğünü söyle, bir örnekle destekle.', '"Iıı", "şey", "yani" deme. Takılırsan kısa bir nefes al.', 'Uzun uzun susma, "galiba" ve "sanırım" gibi kararsız sözler kullanma.'];
 
 const sure = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
 
-function KayitKarti({ kayit, onBasla }: { kayit: SesKaydi; onBasla: () => void }) {
+function KayitKarti({ kayit, dinletir, onBasla }: { kayit: SesKaydi; dinletir: boolean; onBasla: () => void }) {
   const suruyor = kayit.durum === 'kayit';
   const ad = suruyor ? 'Kaydı bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden kaydet') : TANIMA_VAR ? 'Konuşmaya başla' : 'Sesini kaydet';
   return (
@@ -667,7 +669,7 @@ function KayitKarti({ kayit, onBasla }: { kayit: SesKaydi; onBasla: () => void }
       ) : null}
       {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.'}
+        {kayit.hata ?? (dinletir ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.')}
       </Yazi>
     </Kart>
   );
@@ -722,7 +724,44 @@ function PuanKarti({ p }: { p: CevapPuani }) {
         ),
       )}
       <Yazi boyut={12.5} renk={R.soluk}>
-        {SINIR_NOTU}
+        {p.dinlendi ? DINLENDI_NOTU : SINIR_NOTU}
+      </Yazi>
+    </Kart>
+  );
+}
+
+/** Kayıt bitince yapay zekâya dinletir. Cevap gelmezse null kalır, telefonun değerlendirmesi gösterilir. */
+function useDinleme(kart: MulakatSorusu, kayit: SesKaydi, acik: boolean): Dinleme | 'bekliyor' | null {
+  const [sonuc, setSonuc] = useState<Dinleme | 'bekliyor' | null>(null);
+  const { durum, dosyalar } = kayit;
+  const son = useRef({ dosyalar, kart });
+  useEffect(() => {
+    son.current = { dosyalar, kart };
+  });
+  useEffect(() => {
+    if (durum !== 'hazir' || !acik) return;
+    let yasiyor = true;
+    const l = son.current.dosyalar();
+    if (l.length === 0) return;
+    setSonuc('bekliyor');
+    void cevabiDinlet(son.current.kart, l).then((x) => yasiyor && setSonuc(x));
+    return () => {
+      yasiyor = false;
+      setSonuc(null);
+    };
+  }, [durum, acik, kart.id]);
+  return sonuc;
+}
+
+function DinleniyorKarti() {
+  return (
+    <Kart style={s.mikKart}>
+      <ActivityIndicator color={R.yesil} />
+      <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityLiveRegion="polite">
+        Cevabın dinleniyor
+      </Yazi>
+      <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
+        Birkaç saniye içinde değerlendirmen çıkar.
       </Yazi>
     </Kart>
   );
@@ -744,7 +783,12 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const yazdi = kelimeSay(cevap) >= 3;
   // Kayıt biter bitmez değerlendirme çıkar (başkan), metin yazılır ya da düzeltilirse o da değişir.
   const aninda = kayit.durum === 'hazir';
-  const puan = useMemo(() => (asama === 'kontrol' || aninda ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, cevap, kart.noktalar, kayit.olcum]);
+  const dinletir = useKisiselOzellik('mulakat-dinle');
+  const dinleme = useDinleme(kart, kayit, dinletir);
+  const telefonPuani = useMemo(() => (asama === 'kontrol' || aninda ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, cevap, kart.noktalar, kayit.olcum]);
+  const dinleniyor = dinleme === 'bekliyor';
+  const dinlendi = dinleme && dinleme !== 'bekliyor' ? dinleme : null;
+  const puan = dinlendi ? (dinlendi.sessiz ? null : dinlendi.puan) : telefonPuani;
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
   return (
     <YeniSayfa
@@ -801,13 +845,15 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           ) : null}
           {KAYIT_VAR ? <KayitKarti
               kayit={kayit}
+              dinletir={dinletir}
               onBasla={() => {
                 ses.sus();
                 setElle(null);
               }}
             /> : null}
-          {aninda && puan ? <PuanKarti p={puan} /> : null}
-          {aninda && !puan ? (
+          {aninda && dinleniyor ? <DinleniyorKarti /> : null}
+          {aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
+          {aninda && !dinleniyor && !puan ? (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 Sesin net duyulmadı
@@ -827,7 +873,17 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               ))}
             </Kart>
           ) : null}
-          {kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
+          {dinlendi && !dinlendi.sessiz ? (
+            <Kart style={s.aralikli}>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
+                Söylediklerin
+              </Yazi>
+              <Yazi boyut={14.5} style={s.metin}>
+                {dinlendi.metin}
+              </Yazi>
+            </Kart>
+          ) : null}
+          {dinleme || kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 {TANIMA_VAR ? 'Söylediklerin' : 'Ne söylediğine de bakalım'}
@@ -842,7 +898,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       ) : null}
       {asama === 'kontrol' ? (
         <>
-          {puan ? <PuanKarti p={puan} /> : null}
+          {dinleniyor ? <DinleniyorKarti /> : puan ? <PuanKarti p={puan} /> : null}
           {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
           <Bolum ad="Örnek cevap" />
           <Kart style={s.ornek}>

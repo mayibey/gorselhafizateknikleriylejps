@@ -16,6 +16,8 @@ export type CevapPuani = {
   eksik: string[];
   /** "Bunları da söylersen daha güzel olur." */
   ekle: string[];
+  /** Yapay zekâ kaydı dinleyerek verdi (lib/mulakat-dinle). */
+  dinlendi?: boolean;
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);

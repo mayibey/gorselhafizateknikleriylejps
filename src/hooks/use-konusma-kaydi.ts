@@ -208,5 +208,5 @@ export function useKonusmaKaydi(): SesKaydi {
   };
   // Android 12 ve öncesinde yazıya çevirirken ses dosyası tutulamaz; o durumda dinleme düğmesi çıkmaz.
   const dinlenir = durum === 'hazir' && !!M?.supportsRecording();
-  return { durum, saniye, caliyor: calma.playing, hata, metin, olcum, dinlenir, baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin, olcum, dinlenir, dosyalar: () => dosyalar.current, baslat, bitir, oynat };
 }
