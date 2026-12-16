@@ -2,7 +2,7 @@
 set -e
 cd "D:/Mevzu/JSPS/uygulama"
 export PATH="/c/Program Files/nodejs:$(cygpath "$APPDATA")/npm:$PATH"
-MESAJ="Mulakat sorulari gercek sesle"
+MESAJ="Mulakat tek ses, agiz oynamiyor"
 SORU="src/assets/kart-sorulari.ts src/assets/kart-soru-sayilari.ts src/assets/emir-madde-kapsam.ts src/assets/genel-denemeler-brans-diger.ts"
 git checkout 6dc117d -- $SORU
 git checkout ee74926 -- src/assets/oyun-merkezi-html.ts
