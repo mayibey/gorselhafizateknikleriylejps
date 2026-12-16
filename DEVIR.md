@@ -2,6 +2,11 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## ⛔ 16 ARA GECE 3: RESİMLİ AĞIZ HAREKETİ REDDEDİLDİ
+- Başkan telefonda gördü: "Ağız hareketleri son derece yapay, gerçek gibi olması lazım"; ses için "ElevenLabs'ten düzgün bi ses bulup ondan sorduralım". İki resim arası geçiş (katmanlı ağız) ve Flash v2.5 sesleri TUTMADI, bir daha önerme.
+- Yeni yol: tek iyi ses (multilingual_v2 / v3; Flash değil) + sese göre gerçek konuşan yüz videosu. Bu PC'de ekran kartı yok. Başkanın Google planında Colab "premium hesap birimleri" dahil görünüyor (miktar ölçülmedi). Aday: InfiniteTalk / EchoMimicV3 (Apache 2.0 diye geçiyor, lisans dosyası OKUNMADI). ÖNCE TEK ÖRNEK video, beğenirse 163.
+- Bekleyen: 5 ses adayından seçim (`scratchpad/mulakat-ses/secim/sun`), Colab birimi kullanma onayı. Kadın sesleri "muvazzaf"ı bozuk okudu, elendi.
+
 ## 🟡 16 ARA GECE 2: GERÇEK SESLER, EKİBE AÇILDI, PLAY KONTROLÜ — BUILD BAŞKANIN SÖZÜNÜ BEKLİYOR
 - 163 soru ElevenLabs sesiyle (üç üye), kovada `mulakat/`, metin-dosya eşlemesi `src/assets/mulakat-sesleri.ts`, üreten `scratchpad/mulakat-ses/uret.py`. OTA: 1.0.47 grup c802b10f, 1.0.46 grup 01f8d37c. "Ağaç yaşken eğilir" sesi telefonda dinlenecek.
 - mulakat + yeni-logo + yatay EKİBE açık (başkan, Kemalettin, Ahmet Samet, Fıratcan; `scratchpad/ekip-bayrak.mjs`). HERKESE AÇMA YOK. Fıratcan ve Bahattin Çelebi'ye 16 Ara ömür boyu premium tanımlandı (Bahattin ekipte değil, yeni bölümleri görmez).
