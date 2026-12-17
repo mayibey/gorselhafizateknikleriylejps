@@ -667,7 +667,7 @@ function KonuEkrani({ secim, konu, kilitli }: { secim: Secim; konu: Konu; kilitl
       baslik={b.ad}
       alt={b.alt}
       onGeri={anaya}
-      altSabit={kilitli ? PREMIUM_DUGME : konu === 'ozet' ? undefined : <Dugme metin="Bu konudan zarf çek" onPress={() => router.push({ pathname: '/mulakat', params: { zarf: '1', konu } })} />}>
+      altSabit={kilitli ? PREMIUM_DUGME : konu === 'ozet' ? undefined : <Dugme metin="Zarf çek, soruyu cevapla" ikon="email-open-outline" onPress={() => router.push({ pathname: '/mulakat', params: { zarf: '1', konu } })} />}>
       {kilitli ? <KilitNotu /> : <Kart style={s.aralikli}>
         <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
           Cevabını şu sırayla kur
