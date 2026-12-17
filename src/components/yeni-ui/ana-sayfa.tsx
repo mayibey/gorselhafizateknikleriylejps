@@ -705,6 +705,8 @@ const s = StyleSheet.create({
   mvKap: { borderRadius: 18, borderWidth: 2, borderColor: R.altin, overflow: 'hidden', ...golge },
   mvIc: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 10, paddingRight: 12 },
   mvResim: { width: o(84), height: o(60), borderRadius: 12 },
+  mvKapBuyuk: { borderRadius: 22 },
+  mvResimBuyuk: { width: o(112), height: o(84), borderRadius: 14 },
   mvParilti: { position: 'absolute', top: -20, bottom: -20, width: 60, backgroundColor: 'rgba(255,255,255,0.55)', transform: [{ rotate: '18deg' }] },
   mvRozet: { position: 'absolute', top: 0, right: 0, paddingHorizontal: 10, paddingVertical: 3, borderBottomLeftRadius: 12, backgroundColor: R.yesil },
   satir: { flexDirection: 'row', alignItems: 'center', gap: 8 },
@@ -814,7 +816,8 @@ const KOMISYON_RESMI = require('../../../assets/images/mulakat-komisyon.webp');
  * Altın çerçeve + altın zemin + üstünden geçen parıltı + "YENİ" köşe rozeti. Taç YOK (marka kuralı).
  * Hareket azaltma açıksa parıltı durur.
  */
-function MulakatVitrini() {
+/** Mülakat vitrini; Konu & Test bölümlerinde de aynı parlak kart kullanılır (17 Ara, başkan). */
+export function MulakatVitrini({ buyuk, alt = 'Komisyonun karşısına geç, sorulara konuşarak cevap ver.' }: { buyuk?: boolean; alt?: string } = {}) {
   const router = useRouter();
   const [en, setEn] = useState(0);
   const [x] = useState(() => new Animated.Value(0));
@@ -840,16 +843,16 @@ function MulakatVitrini() {
       }}
       onLayout={(e) => setEn(e.nativeEvent.layout.width)}
       accessibilityRole="button"
-      accessibilityLabel="Yeni: Mülakat Hazırlık. Komisyonun karşısına geç, sorulara konuşarak cevap ver."
-      style={s.mvKap}>
+      accessibilityLabel={`Yeni: Mülakat Hazırlık. ${alt}`}
+      style={[s.mvKap, buyuk && s.mvKapBuyuk]}>
       <LinearGradient colors={['#F6E3A6', '#FCF1D2']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mvIc}>
-        <Image source={KOMISYON_RESMI} style={s.mvResim} resizeMode="cover" />
+        <Image source={KOMISYON_RESMI} style={buyuk ? s.mvResimBuyuk : s.mvResim} resizeMode="cover" />
         <View style={s.esnek}>
-          <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={1}>
+          <Yazi boyut={buyuk ? 19 : 16} agirlik={buyuk ? 'serif' : 'cokKalin'} renk={R.yesilKoyu} numberOfLines={1}>
             Mülakat Hazırlık
           </Yazi>
-          <Yazi boyut={12.5} renk={R.metin} numberOfLines={2}>
-            Komisyonun karşısına geç, sorulara konuşarak cevap ver.
+          <Yazi boyut={buyuk ? 13.5 : 12.5} renk={R.metin} numberOfLines={buyuk ? 3 : 2}>
+            {alt}
           </Yazi>
         </View>
         <MaterialCommunityIcons name="chevron-right" size={o(24)} color={R.altinKoyu} />

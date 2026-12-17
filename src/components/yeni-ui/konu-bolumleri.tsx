@@ -3,6 +3,7 @@
  * Branş), sonra her bölümün kendi ekranı. Bölümler emrin Ek-1 listesindeki üç başlıktır; Anayasa
  * o listede Genel Kültür'ün içindedir, ayrı bölüm değildir.
  */
+import { MulakatVitrini } from '@/components/yeni-ui/ana-sayfa';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { router, type Href } from 'expo-router';
 import { Image, StyleSheet, View, type ImageSourcePropType } from 'react-native';
@@ -98,29 +99,7 @@ export function BolumSecimi({
           <MaterialCommunityIcons name="chevron-right" size={26} color={R.altinKoyu} />
         </Bas>
       ))}
-      {mulakat ? (
-        <Bas
-          onPress={() => {
-            hafifDokun();
-            router.push('/mulakat');
-          }}
-          accessibilityRole="button"
-          accessibilityLabel="Mülakat. Yazılı sınavdan sonraki aşama. Soru çek, sesli anlat, sistem değerlendirsin"
-          style={[s.bolum, s.mulakat]}>
-          <View style={[s.resim, s.mulakatIkon]}>
-            <MaterialCommunityIcons name="account-tie-voice-outline" size={40} color={R.altinKoyu} />
-          </View>
-          <View style={s.orta}>
-            <Yazi boyut={19} agirlik="serif" renk={R.yesilKoyu}>
-              Mülakat
-            </Yazi>
-            <Yazi boyut={13.5} renk={R.soluk}>
-              Geçişine ve branşına göre sorular, örnek cevaplar, prova
-            </Yazi>
-          </View>
-          <MaterialCommunityIcons name="chevron-right" size={26} color={R.altinKoyu} />
-        </Bas>
-      ) : null}
+      {mulakat ? <MulakatVitrini buyuk alt="Komisyon soruyu sesli sorar, sen konuşarak cevap verirsin. Sorular, örnek cevaplar ve deneme mülakatı." /> : null}
     </>
   );
 }
