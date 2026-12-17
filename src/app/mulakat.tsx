@@ -1203,9 +1203,9 @@ function DinleDugmesi({ kayit }: { kayit: SesKaydi }) {
 }
 
 const YANLAR = [
-  { k: 'guclu', ad: 'Güçlü yanların', ikon: 'check-circle', renk: R.yesil },
-  { k: 'eksik', ad: 'Eksik yanların', ikon: 'alert-circle-outline', renk: R.kirmiziKoyu },
-  { k: 'ekle', ad: 'Bunları da söylersen daha güzel olur', ikon: 'plus-circle-outline', renk: R.altinKoyu },
+  { k: 'guclu', ad: 'Güçlü yanların', ikon: 'check-circle', renk: R.yesil, zemin: '#E7F2E8', baslikIkon: 'thumb-up' },
+  { k: 'eksik', ad: 'Eksik yanların', ikon: 'alert-circle', renk: '#B3261E', zemin: '#FBE9E7', baslikIkon: 'alert' },
+  { k: 'ekle', ad: 'Bunları da söylersen daha iyi olur', ikon: 'plus-circle', renk: R.altinKoyu, zemin: '#FBF1D6', baslikIkon: 'lightbulb-on' },
 ] as const;
 
 function PuanKarti({ p }: { p: CevapPuani }) {
@@ -1231,18 +1231,24 @@ function PuanKarti({ p }: { p: CevapPuani }) {
       </View>
       {YANLAR.map((y) =>
         p[y.k].length === 0 ? null : (
-          <View key={y.k} style={s.olcum}>
-            <Yazi boyut={15.5} agirlik="cokKalin">
-              {y.ad}
-            </Yazi>
-            {p[y.k].map((x) => (
-              <View key={x} style={s.yan}>
-                <MaterialCommunityIcons name={y.ikon} size={20} color={y.renk} />
-                <Yazi boyut={14.5} style={[s.esnek, s.karneNeden]}>
-                  {x}
-                </Yazi>
-              </View>
-            ))}
+          // 17 Ara, başkan: güçlü ve eksik yanlar asıl göze çarpması gereken yer; renkli başlık bandıyla ayrı kutu.
+          <View key={y.k} style={[s.yanKutu, { borderColor: y.renk, backgroundColor: y.zemin }]}>
+            <View style={[s.yanBant, { backgroundColor: y.renk }]}>
+              <MaterialCommunityIcons name={y.baslikIkon} size={20} color={R.beyaz} />
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.beyaz} accessibilityRole="header">
+                {y.ad} ({p[y.k].length})
+              </Yazi>
+            </View>
+            <View style={s.yanIc}>
+              {p[y.k].map((x) => (
+                <View key={x} style={s.yan}>
+                  <MaterialCommunityIcons name={y.ikon} size={20} color={y.renk} />
+                  <Yazi boyut={15.5} agirlik="yari" style={[s.esnek, s.karneNeden]}>
+                    {x}
+                  </Yazi>
+                </View>
+              ))}
+            </View>
           </View>
         ),
       )}
@@ -2052,6 +2058,9 @@ const s = StyleSheet.create({
   anaDugme: { flex: 1.25 },
   puanKart: { gap: 18 },
   yan: { flexDirection: 'row', gap: 9 },
+  yanKutu: { borderWidth: 1.5, borderRadius: 16, overflow: 'hidden' },
+  yanBant: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, paddingVertical: 10 },
+  yanIc: { gap: 10, padding: 14 },
   karne: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   karneNeden: { lineHeight: 20 },
   zarflar: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 14 },

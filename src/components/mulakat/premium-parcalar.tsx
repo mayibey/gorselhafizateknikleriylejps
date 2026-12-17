@@ -64,6 +64,11 @@ export function KonusmaKarnesiKart({ k, kilitli, baslik = 'Konuşma karnesi' }: 
             <Olcu ad="dolgu sözü" deger={String(k.dolguToplam)} iyi={k.dolguToplam < 3} />
             <Olcu ad="uzun susma" deger={k.uzunSusma === null ? '-' : String(k.uzunSusma)} iyi={k.uzunSusma === null ? null : k.uzunSusma < 2} />
           </View>
+          {k.hiz !== null && k.sure !== null ? (
+            <Yazi boyut={13.5} renk={R.soluk}>
+              Hız hesabı: {k.kelime} kelimeyi {saniye(k.sure)} içinde söyledin.{k.sure < 20 ? ' Cevap kısa olduğu için bu hız kaba bir ölçümdür; 20 saniyeden uzun cevaplarda daha doğru çıkar.' : ''}
+            </Yazi>
+          ) : null}
           {k.dolgu.length ? (
             <Yazi boyut={13.5} renk={R.soluk}>
               Dolgu sözlerin: {k.dolgu.map((d) => `"${d.soz}" ${d.sayi} kez`).join(', ')}.
