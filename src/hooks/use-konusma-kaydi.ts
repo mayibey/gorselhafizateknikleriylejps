@@ -37,6 +37,18 @@ function olc(l: { t: number; v: number }[]): SesOlcumu | null {
   return sesiOlc(dizi, OLC_MS / 1000, 2.5);
 }
 
+/**
+ * MÜLAKAT KELİMELERİ (17 Ara, Fırat: "MEBS diyorum MEB yazıyor, teğmen diyorum teyim yazdı").
+ * Ses tanımaya bu kelimelerin geçebileceği söylenir; Android 13+ ve iPhone kullanır, eski Android yok sayar.
+ */
+const KELIMELER = [
+  'Jandarma', 'Sahil Güvenlik', 'MEBS', 'astsubay', 'uzman çavuş', 'uzman erbaş', 'sözleşmeli', 'subay', 'teğmen', 'asteğmen', 'üsteğmen', 'yüzbaşı',
+  'binbaşı', 'yarbay', 'albay', 'çavuş', 'onbaşı', 'astsubay çavuş', 'astsubay üstçavuş', 'astsubay başçavuş', 'astsubay kıdemli başçavuş', 'kıdemli',
+  'karakol', 'karakol komutanı', 'tim komutanı', 'bölük', 'tabur', 'alay', 'tugay', 'il jandarma komutanlığı', 'ilçe jandarma komutanlığı', 'komutanım',
+  'komisyon', 'mülakat', 'personel', 'muhabere', 'elektronik', 'bilgi sistemleri', 'havacılık', 'harita', 'ikmal', 'bakım', 'maliye', 'asayiş', 'terörle mücadele',
+  'operasyon', 'nöbet', 'devriye', 'emir komuta', 'disiplin', 'Atatürk', 'Kurtuluş Savaşı', 'Anayasa', 'TSK', 'JASAT', 'JÖAK', 'JAK', 'Çanakkale', 'Sakarya',
+];
+
 export function useKonusmaKaydi(): SesKaydi {
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
@@ -69,6 +81,7 @@ export function useKonusmaKaydi(): SesKaydi {
       addsPunctuation: false,
       volumeChangeEventOptions: { enabled: true, intervalMillis: OLC_MS },
       maxAlternatives: 1,
+      contextualStrings: KELIMELER,
       requiresOnDeviceRecognition: cihazda.current && M.supportsOnDeviceRecognition(),
       recordingOptions: M.supportsRecording() ? { persist: true, outputSampleRate: 16000, outputEncoding: 'pcmFormatInt16' } : undefined,
     });
