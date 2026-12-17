@@ -5,6 +5,7 @@
  * Kişisel soruda doğru cevap olmadığı için yalnız anlatış ölçülür ve adı "Anlatım puanı"dır; yazı yoksa
  * (eski sürümde yalnız kayıt) puan verilmez, sesten ölçülen süre ve duraklama söylenir. Saf fonksiyon.
  */
+import type { KonusmaKarnesi } from './mulakat-karne';
 import type { SesOlcumu } from './ses-olcumu';
 
 export type Nokta = { ad: string; kok: string };
@@ -18,6 +19,8 @@ export type CevapPuani = {
   ekle: string[];
   /** Yapay zekâ kaydı dinleyerek verdi (lib/mulakat-dinle). */
   dinlendi?: boolean;
+  /** Konuşma karnesi (premium'da gösterilir). */
+  karne?: KonusmaKarnesi | null;
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);

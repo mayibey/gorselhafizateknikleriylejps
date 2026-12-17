@@ -333,5 +333,31 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
   };
 }
 
+/** Kişinin kendi bilgileriyle açılış örneği. Girilen sözler eksiz kullanılır ki Türkçe ek hatası çıkmasın. */
+export type TanitimBilgi = { ad: string; rutbe: string; okul: string; yil: string; yer: string; gorev: string; ozel: string; neden: string };
+const nokta = (m: string) => (m.trim() ? (/[.!?]$/.test(m.trim()) ? m.trim() : `${m.trim()}.`) : '');
+const buyuk = (m: string) => (m ? m[0].toLocaleUpperCase('tr') + m.slice(1) : m);
+export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string): string {
+  const h = HEDEF[gecis];
+  const p = [
+    `Komutanım, ben ${[t.rutbe.trim(), t.ad.trim()].filter(Boolean).join(' ')}.`,
+    `Branşım ${bransAd}.`,
+    t.okul.trim() ? `${t.okul.trim()} mezunuyum.` : '',
+    /^\d+$/.test(t.yil.trim()) ? `${t.yil.trim()} yıldır görevdeyim.` : '',
+    t.yer.trim() ? `Görev yerim ${t.yer.trim().replace(/[.]$/, '')}.` : '',
+    t.gorev.trim() ? `Burada ${t.gorev.trim().replace(/[.]$/, '')} olarak görev yapıyorum.` : '',
+    buyuk(nokta(t.ozel)),
+    t.neden.trim() ? buyuk(nokta(t.neden)) : `Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
+  ];
+  return p.filter(Boolean).join(' ');
+}
+
+/** Açılıştan sonra komisyonun araya girdiği ek sorular (premium, 17 Ara). Biri rastgele sorulur. */
+export const GIRIS_TAKIP = [
+  'Kaç yıldır bu görevdesin? En çok neyi öğrendin?',
+  'Anlattığın o işte senin payın tam olarak neydi?',
+  'Görev yerinde seni en çok zorlayan olay neydi?',
+];
+
 /** Zarftan ÇIKMAYAN sorular: açılış ve kapanış soruları yerinde sorulur (17 Ara: ilk soru "sonunda sormak istediğin" çıkmıştı). */
 export const ZARFTAN_CIKMAZ = new Set(['z-dusun-12', 'z-kisi-12']);

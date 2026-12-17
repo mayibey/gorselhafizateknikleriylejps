@@ -1318,5 +1318,661 @@
   "soru": "Teşekkür ederiz. Şimdi önündeki zarflardan birini çek bakalım.",
   "duyulan": "Teşekkür ederiz. Şimdi önündeki zartlardan birine çek bakalım.",
   "sn": 3.84
+ },
+ "a7459bec5": {
+  "kredi": 15,
+  "deneme": 1,
+  "oran": 0.969,
+  "soru": "Astsubay olunca eski arkadaşlarına emir vereceksin, zorlanır mısın?",
+  "duyulan": "Az subay olunca eski arkadaşlarına emir vereceksin. Zorlanır mısın?",
+  "sn": 4.4
+ },
+ "a234a26ff": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kazanamazsan ne yaparsın?",
+  "duyulan": "Kazanamazsan ne yaparsın?",
+  "sn": 1.52
+ },
+ "a76f8e356": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bu işi sana kim verdi, yoksa kendin mi başlattın?",
+  "duyulan": "Bu işi sana kim verdi yoksa kendin mi başlattın?",
+  "sn": 3.68
+ },
+ "aa8b41126": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Planın bozulduğunda ne yaptın?",
+  "duyulan": "planın bozulduğunda ne yaptın?",
+  "sn": 1.6
+ },
+ "a0dd99f0b": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.94,
+  "soru": "Görev verdiğin kişi hata yaparsa ne yaparsın?",
+  "duyulan": "Göre verdin kişi, hata yaparsan yaparsın.",
+  "sn": 2.8
+ },
+ "acb4746b5": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Ailevi bir sorunun görevini etkilerse ne yaparsın?",
+  "duyulan": "Ailevi bir sorunun görevini etkilerse ne yaparsın?",
+  "sn": 3.12
+ },
+ "ad1641ec2": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.912,
+  "soru": "En son okuduğun kitap ne anlatıyor?",
+  "duyulan": "En son okuduğun kitabını anlatıyor.",
+  "sn": 2.16
+ },
+ "af843cf21": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "Öğrendiğin bir bilgiyi arkadaşlarına aktardın mı?",
+  "duyulan": "Öğrendiğim bir bilgiyi arkadaşlarına aktardın mı?",
+  "sn": 2.72
+ },
+ "a9ba7d898": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.941,
+  "soru": "Mesleğin en zor yanı sence nedir?",
+  "duyulan": "Mesleğin en zor bir yanı sence nedir?",
+  "sn": 2.0
+ },
+ "a73414504": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bunun için şimdiden ne yapıyorsun?",
+  "duyulan": "Bunun için şimdiden ne yapıyorsun?",
+  "sn": 2.32
+ },
+ "a2b7f6fb9": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.943,
+  "soru": "Seni şimdi haksız yere eleştirsem ne yaparsın?",
+  "duyulan": "...seni şimdi haksız yerleştirsem de yaparsın.",
+  "sn": 2.56
+ },
+ "afbe96ee0": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "En son hangi kitabı okudun?",
+  "duyulan": "En son hangi kitabı okudun?",
+  "sn": 1.44
+ },
+ "a45b72fcb": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Seni sevmeyen biri ne derdi?",
+  "duyulan": "seni sevmeyen biri ne derdi?",
+  "sn": 2.0
+ },
+ "a1f0f43d7": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Eşin ya da ailen tayin yerine gelmek istemezse ne yaparsın?",
+  "duyulan": "Eşin ya da ailen, tayin yerine gelmek istemezse ne yaparsın?",
+  "sn": 4.08
+ },
+ "acdd606c5": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.989,
+  "soru": "Branşında karşılaştığın en büyük zorluk nedir?",
+  "duyulan": "Braşında karşılaştığın en büyük zorluk nedir?",
+  "sn": 2.8
+ },
+ "a39fab877": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.971,
+  "soru": "Branşında bir şeyi değiştirebilsen neyi değiştirirdin?",
+  "duyulan": "Braşında bir şeyi değiştirebilsen, neyi değiştirdin?",
+  "sn": 3.2
+ },
+ "a1d88a140": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bu kararını üstün onaylamazsa ne yaparsın?",
+  "duyulan": "Bu kararını üstün onaylamazsa ne yaparsın?",
+  "sn": 3.36
+ },
+ "aff1d1691": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Böyle bir durumu önceden önlemek için ne yaparsın?",
+  "duyulan": "Böyle bir durumu önceden önlemek için ne yaparsın?",
+  "sn": 2.96
+ },
+ "ac4029726": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bunu nereden takip ediyorsun?",
+  "duyulan": "Bunu nereden takip ediyorsun?",
+  "sn": 1.52
+ },
+ "a01ca31f6": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Birliğinde nasıl uygulanabilir?",
+  "duyulan": "Birliğinde nasıl uygulanabilir?",
+  "sn": 1.76
+ },
+ "a07faff97": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Arkadaşın sana küserse ne yaparsın?",
+  "duyulan": "Arkadaşın sana küserse, ne yaparsın?",
+  "sn": 2.64
+ },
+ "add33aa31": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.982,
+  "soru": "Vatandaşlardan biri yaralıyı taşımaya kalkarsa ne yaparsın?",
+  "duyulan": "Vatandaşlardan biri yaralı taşımaya kalkarsa ne yaparsın?",
+  "sn": 3.76
+ },
+ "a5147a393": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.96,
+  "soru": "Ekibinden biri paniklerse ne yaparsın?",
+  "duyulan": "ekibinden biri panik derse ne yaparsın?",
+  "sn": 2.8
+ },
+ "aef80a416": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.987,
+  "soru": "Biri senin yakın arkadaşınsa ne değişir?",
+  "duyulan": "Biri senin yakına arkadaşınsa ne değişir?",
+  "sn": 2.48
+ },
+ "adac6521b": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "Vatandaş, evini terk etmek istemezse ne yaparsın?",
+  "duyulan": "Batandaş evini terk etmek istemezse, ne yaparsın?",
+  "sn": 3.36
+ },
+ "ae6326802": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "İki yerden aynı anda yardım istenirse nasıl seçersin?",
+  "duyulan": "İki yerden aynı anda yardım istenirse nasıl seçersin?",
+  "sn": 3.28
+ },
+ "ae9d7e1fa": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.971,
+  "soru": "Buna benzer bir hatanı anlatır mısın?",
+  "duyulan": "Buna benzer bir hata anlatır mısın?",
+  "sn": 1.84
+ },
+ "a6e8b4a06": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.957,
+  "soru": "Hukuk devleti senin görevinde ne anlama geliyor?",
+  "duyulan": "Hukuk teyleti senin görevinde ne anlama geliyor?",
+  "sn": 3.28
+ },
+ "af304edf1": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Değiştirilemeyen diğer maddeler hangileri?",
+  "duyulan": "Değiştirilemeyen diğer maddeler hangileri?",
+  "sn": 2.96
+ },
+ "a5b381b6c": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Güvenlik ile özgürlük arasında denge nasıl kurulur?",
+  "duyulan": "Güvenlik ile özgürlük arasında denge nasıl kurulur?",
+  "sn": 3.2
+ },
+ "a16740b17": {
+  "kredi": 16,
+  "deneme": 1,
+  "oran": 0.972,
+  "soru": "Çocuklar ve engelliler için alınan özel tedbirler eşitliğe aykırı mıdır?",
+  "duyulan": "Çocuklar ve engelliler için alınan özel tedbirler eşitliği haykırımıdır.",
+  "sn": 4.24
+ },
+ "a48f3a3e8": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Emrin suç olup olmadığından emin değilsen ne yaparsın?",
+  "duyulan": "Emrin suç olup olmadığından emin değilsen ne yaparsın?",
+  "sn": 3.52
+ },
+ "a77671c8e": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bunu üstüne nasıl söylersin?",
+  "duyulan": "Bunu üstüne nasıl söylersin?",
+  "sn": 1.84
+ },
+ "a4d552fff": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.951,
+  "soru": "Manda ve himaye fikrine karşı nasıl bir tutum alındı?",
+  "duyulan": "Manda ve Himayef ikune karşı nasıl bir tutum alındı?",
+  "sn": 3.2
+ },
+ "afa9903e4": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.957,
+  "soru": "Bu mücadelenin liderlik yönü sana ne öğretiyor?",
+  "duyulan": "Bu mücadelenin liderlik günü sana ne öğretiyor?",
+  "sn": 3.36
+ },
+ "aafd8fbd8": {
+  "kredi": 13,
+  "deneme": 1,
+  "oran": 0.991,
+  "soru": "Halkçılık ile cumhuriyetçilik arasında nasıl bir bağ var?",
+  "duyulan": "Hakçılık ile Cumhuriyetçi'lik arasında nasıl bir bağ var?",
+  "sn": 3.52
+ },
+ "a1ab399a9": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Her işi ekiple yapmak doğru mudur?",
+  "duyulan": "Her işi ekiple yapmak doğru mudur?",
+  "sn": 2.0
+ },
+ "a51593f09": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Yaşlanan insan değişemez mi?",
+  "duyulan": "Yaşlanan insan değişemez mi?",
+  "sn": 2.16
+ },
+ "ad971373f": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.975,
+  "soru": "O zaman astın fikrini sormak gereksiz mi?",
+  "duyulan": "O zaman astım fikrini sormak gereksiz mi?",
+  "sn": 2.48
+ },
+ "ab62b2a16": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Öfkelendiğinde ne yaparsın?",
+  "duyulan": "Öfkelendiğinde ne yaparsın?",
+  "sn": 1.76
+ },
+ "a14a3f062": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "Bir deyim söyleyip cümle içinde kullanır mısın?",
+  "duyulan": "Bir dehim söyleyip cümle içinde kullanır mısın?",
+  "sn": 2.88
+ },
+ "afd4840dd": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.947,
+  "soru": "Cumhuriyet ile demokrasi aynı şey midir?",
+  "duyulan": "Cumhuriyette demokrasi aynı şey midir?",
+  "sn": 2.56
+ },
+ "a3d9f0b93": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bunun ırkçılıktan farkı nedir?",
+  "duyulan": "Bunun ırkçılıktan farkı nedir?",
+  "sn": 1.92
+ },
+ "a2dff7570": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bugün devlet hangi alanlarda yatırım yapmalı?",
+  "duyulan": "Bugün devlet hangi alanlarda yatırım yapmalı?",
+  "sn": 2.72
+ },
+ "a8cabb987": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.911,
+  "soru": "Laiklik ilkesi Anayasa’ya ne zaman girdi?",
+  "duyulan": "layıklı kilkesi anayasa'ya ne zaman girdi?",
+  "sn": 2.8
+ },
+ "ad0cc3f12": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Aynı gün başka hangi önemli adım atıldı?",
+  "duyulan": "Aynı gün başka hangi önemli adım atıldı?",
+  "sn": 2.4
+ },
+ "ade25ecf3": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 0.941,
+  "soru": "Nutuk hangi olayla başlar?",
+  "duyulan": "Mutluk hangi olayla başlar?",
+  "sn": 2.08
+ },
+ "ad89e9bb1": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kitabın sonu nasıl bitiyor?",
+  "duyulan": "Kitabın sonu nasıl bitiyor?",
+  "sn": 1.52
+ },
+ "a739bda45": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.963,
+  "soru": "Bu yazarın başka bir eserini söyler misin?",
+  "duyulan": "Bu yazarın başka bileserini söyler misin?",
+  "sn": 2.16
+ },
+ "a54a2bc59": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Marş neden \"Korkma\" diye başlar?",
+  "duyulan": "Marş neden korkma diye başlar.",
+  "sn": 2.08
+ },
+ "a3c7c474c": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Yılda kaç kitap okuyorsun?",
+  "duyulan": "Yılda kaç kitap okuyorsun?",
+  "sn": 1.44
+ },
+ "a0088de76": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 0.98,
+  "soru": "Bu haberi nereden okudun?",
+  "duyulan": "Bu haberin nereden okudun?",
+  "sn": 1.44
+ },
+ "a25168e87": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Aynı konuda karşı görüş ne söylüyor?",
+  "duyulan": "Aynı konuda karşı görüş ne söylüyor?",
+  "sn": 2.56
+ },
+ "ae2108fa7": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.968,
+  "soru": "Görev bilgisi sosyal medyada paylaşılırsa ne olur?",
+  "duyulan": "Görebilisi sosyal medyada paylaşılırsa ne olur?",
+  "sn": 3.28
+ },
+ "a047a0384": {
+  "kredi": 14,
+  "deneme": 2,
+  "oran": 1.0,
+  "soru": "Sen hangi önlemleri alıyorsun?",
+  "duyulan": "Sen hangi önlemleri alıyorsun?",
+  "sn": 1.52
+ },
+ "a80e04471": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.9,
+  "soru": "Deprem anında birliğinde ilk ne yaparsın?",
+  "duyulan": "Deple manonda bildiğinde ilk ne yaparsın?",
+  "sn": 2.48
+ },
+ "abe7bcd6b": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bu ürünlerden birini görevinde kullandın mı?",
+  "duyulan": "Bu ürünlerden birini görevinde kullandın mı?",
+  "sn": 2.56
+ },
+ "ab095b1fc": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bir ürün yerli diye hemen tercih edilmeli mi?",
+  "duyulan": "Bir ürün yerli diye hemen tercih edilmeli mi?",
+  "sn": 2.48
+ },
+ "a85ff6ad4": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.978,
+  "soru": "Elde edilen görüntü delil olarak nasıl korunur?",
+  "duyulan": "elde edilen görüntü dil olarak nasıl korunur?",
+  "sn": 3.2
+ },
+ "a4525676a": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sahte bir videoyu nasıl anlarsın?",
+  "duyulan": "Sahte bir videoyu nasıl anlarsın?",
+  "sn": 2.24
+ },
+ "ab329869d": {
+  "kredi": 12,
+  "deneme": 1,
+  "oran": 0.972,
+  "soru": "Görev bilgisini yapay zekâ uygulamasına yazmak doğru mu?",
+  "duyulan": "Görey Bilgisini Yapay Zeka Uygulamasına Yazmak Doğru mu?",
+  "sn": 3.52
+ },
+ "a4886c092": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Yetkin olsa ilk ne yapardın?",
+  "duyulan": "Yetkin olsa, ilk ne yapardın?",
+  "sn": 2.08
+ },
+ "ada587c17": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Yalan haberi nasıl anlarsın?",
+  "duyulan": "Yalan Haberi nasıl anlarsın?",
+  "sn": 1.6
+ },
+ "a2491188b": {
+  "kredi": 7,
+  "deneme": 1,
+  "oran": 0.966,
+  "soru": "KADES uygulaması ne işe yarar?",
+  "duyulan": "KADE suygulaması ne işe yarar?",
+  "sn": 2.08
+ },
+ "a51f09302": {
+  "kredi": 6,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "NATO’ya ne zaman üye olduk?",
+  "duyulan": "NATO'ya ne zaman üye olduk?",
+  "sn": 1.76
+ },
+ "a7f437744": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sen günlük hayatında çevre için ne yapıyorsun?",
+  "duyulan": "Sen günlük hayatında çevre için ne yapıyorsun?",
+  "sn": 3.36
+ },
+ "ae9dafc71": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kendini geride bırakman doğru mu, seni bekleyen bir ailen var?",
+  "duyulan": "Kendini geride bırakman doğru mu seni bekleyen bir ailen var.",
+  "sn": 3.68
+ },
+ "aee1b4f92": {
+  "kredi": 5,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sana yalvarsa ne dersin?",
+  "duyulan": "Sana yalvarsa ne dersin?",
+  "sn": 1.68
+ },
+ "a95f31a03": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Disiplin ile korku arasında ne fark var?",
+  "duyulan": "Disiplin ile korku arasında ne fark var?",
+  "sn": 2.72
+ },
+ "a8b184dc8": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Çok zor durumda olsan ve kimse bilmeyecek olsa?",
+  "duyulan": "Çok zor durumda olsan ve kimse bilmeyecek olsa.",
+  "sn": 3.04
+ },
+ "a16918844": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.95,
+  "soru": "Subay ile astsubayın görev farkını anlat.",
+  "duyulan": "Subay ile az subayın görev farkını anlat.",
+  "sn": 2.72
+ },
+ "a0cd2f213": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.968,
+  "soru": "Senden kıdemli bir astsubay kararını yanlış bulursa ne yaparsın?",
+  "duyulan": "Senden kıdemli bir az subay, kararını yanlış bulursa, ne yaparsın?",
+  "sn": 6.08
+ },
+ "ae3d7b80a": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Kararın yanlış çıkarsa ne söylersin?",
+  "duyulan": "Kararın yanlış çıkarsa ne söylersin?",
+  "sn": 2.4
+ },
+ "a17f18d79": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Sözleşmeli dönemde yaptığın en önemli iş neydi?",
+  "duyulan": "Sözleşmeli dönemde yaptığın en önemli iş neydi?",
+  "sn": 2.72
+ },
+ "a66ae4cfb": {
+  "kredi": 8,
+  "deneme": 1,
+  "oran": 0.986,
+  "soru": "Muvazzaf olunca çalışman değişecek mi?",
+  "duyulan": "Muazzaf olunca çalışman değişecek mi?",
+  "sn": 2.24
+ },
+ "ac5a65e5d": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Bütün çabana rağmen düzelmezse ne yaparsın?",
+  "duyulan": "Bütün çabana rağmen düzelmezse ne yaparsın?",
+  "sn": 2.96
+ },
+ "a736c720b": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.956,
+  "soru": "Sözleşmeli dönemde aldığın en zor karar neydi?",
+  "duyulan": "Sözleşmini dönemde aldığın en zor karar neydi?",
+  "sn": 2.88
+ },
+ "a1fa9cc06": {
+  "kredi": 18,
+  "deneme": 2,
+  "oran": 0.973,
+  "soru": "On yıl sonra kendini nerede görüyorsun?",
+  "duyulan": "10 yıl sonra kendini nerede görüyorsun?",
+  "sn": 2.16
+ },
+ "a014c42ed": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Üstün ikisini de hemen isterse ne yaparsın?",
+  "duyulan": "Üstün ikisini de hemen isterse ne yaparsın?",
+  "sn": 3.04
+ },
+ "aa66a5f73": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 0.944,
+  "soru": "Kaç yıldır bu görevdesin? En çok neyi öğrendin?",
+  "duyulan": "Kaç yıldır bu gerebesin, en çok neyi öğrendin?",
+  "sn": 2.96
+ },
+ "ae6c9a301": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Anlattığın o işte senin payın tam olarak neydi?",
+  "duyulan": "Anlattığın o işte senin payın tam olarak neydi?",
+  "sn": 3.12
+ },
+ "a1b7fb6d3": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Görev yerinde seni en çok zorlayan olay neydi?",
+  "duyulan": "görev yerinde seni en çok zorlayan olay neydi?",
+  "sn": 2.96
  }
 }

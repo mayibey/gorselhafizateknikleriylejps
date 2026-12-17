@@ -3,7 +3,7 @@ Her ses whisper ile dinlenir; tutmazsa en çok 3 deneme, en iyisi kalır. Var ol
 import os,json,re,subprocess,hashlib,sys,difflib,requests; import numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__))); from el import K
 from faster_whisper import WhisperModel
-FF='D:/Mevzu/JSPS/video-reklam/mevzu-video/ffmpeg.exe'; V='ZsYcqahfiS2dy4J6XYC5'; TAVAN=3000
+FF='D:/Mevzu/JSPS/video-reklam/mevzu-video/ffmpeg.exe'; V='ZsYcqahfiS2dy4J6XYC5'; TAVAN=7000
 DUZ=[(' (COP31)',''),('30 Ağustos','Otuz Ağustos'),('15 Temmuz 2016’da','On beş Temmuz iki bin on altıda')]
 l=json.load(open('sorular.json',encoding='utf8')); os.makedirs('ham3',exist_ok=True); os.makedirs('son3',exist_ok=True)
 D='durum3.json'; S=json.load(open(D,encoding='utf8')) if os.path.exists(D) else {}; top=sum(x['kredi'] for x in S.values())

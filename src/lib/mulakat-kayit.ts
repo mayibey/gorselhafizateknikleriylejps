@@ -14,7 +14,16 @@ const SES = 'jsps.mulakat.ses';
 const DENEME = 'jsps.mulakat.deneme';
 
 export type Secim = { gecis: Gecis; brans: string };
-export type Prova = { tarih: string; gecis: Gecis; puan: number };
+export type Prova = {
+  tarih: string;
+  gecis: Gecis;
+  puan: number;
+  /** 17 Ara: konu başına ortalama puan (gelişim çizelgesi, en zayıf başlık). */
+  konular?: Record<string, number>;
+  /** Dakikada kelime ve dolgu sözü sayısı (konuşma karnesi). */
+  hiz?: number | null;
+  dolgu?: number;
+};
 
 async function oku<T>(anahtar: string, gecerli: (x: unknown) => x is T, yedek: T): Promise<T> {
   try {
@@ -41,7 +50,7 @@ export async function calisildiYaz(id: string): Promise<void> {
 
 export const provalarOku = () => oku<Prova[]>(PROVA, (x): x is Prova[] => Array.isArray(x), []);
 export async function provaYaz(p: Prova): Promise<void> {
-  await yaz(PROVA, [p, ...(await provalarOku())].slice(0, 20));
+  await yaz(PROVA, [p, ...(await provalarOku())].slice(0, 40));
 }
 
 /** Sorular kendiliğinden sesli sorulsun mu? */
@@ -54,3 +63,10 @@ export const denemeSayisiOku = () => oku<number>(DENEME, (x): x is number => typ
 export async function denemeKullan(): Promise<void> {
   await yaz(DENEME, (await denemeSayisiOku()) + 1);
 }
+
+/** KİŞİYE ÖZEL TANITIM (17 Ara, premium): kişinin kendi bilgileri; açılış sorusunun örneği bunlardan kurulur. Yalnız cihazda. */
+const TANITIM = 'jsps.mulakat.tanitim';
+export type Tanitim = { ad: string; rutbe: string; okul: string; yil: string; yer: string; gorev: string; ozel: string; neden: string };
+export const BOS_TANITIM: Tanitim = { ad: '', rutbe: '', okul: '', yil: '', yer: '', gorev: '', ozel: '', neden: '' };
+export const tanitimOku = () => oku<Tanitim | null>(TANITIM, (x): x is Tanitim | null => x === null || (typeof x === 'object' && 'ad' in x), null);
+export const tanitimYaz = (t: Tanitim) => yaz(TANITIM, t);
