@@ -2,8 +2,17 @@
 
 > Bu dosya projenin "seyir defteri"dir. Yeni bir Claude sohbeti açtığında bunu yapıştır → kaldığın yerden devam.
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
-> Son güncelleme: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
+> Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🌙 17 ARA SABAHA KARŞI: ÇAPRAZ DENETİM + EKRAN TURU (572476a, c0cd688)
+- **`npm run denetim`**: 22 denetçi, sıfır ve ilerlemeli kullanıcı yolculuğu dahil. Her denetçi bilerek bozulmuş veriyle sınanır, kör kalan hata sayılır. Güncelleme betiği (`ota-1048.sh`) denetim geçmezse durur. Gözle bakılan ekran: `node scripts/denetim/index.cjs --bakildi AD` (yalnız gerçekten görülen).
+- **Düzelen:** sorular yanlış kanunun kartına gidiyordu; 3091 üç branşta yoktu; eski temada okunmayan yazılar; "0 GÜN" sayacı; İngilizce hata sayfası.
+- **Notlar ve öneri listesi:** `docs/GECE_NOTLARI_17ARA.md`. Başkan bakacak, kendiliğinden başlama.
+- **Er Meydanı soru bankasını YENİLEME** (1.491 soru geride): iki sürüm aynı maçta farklı soru görür; herkes 1.0.48'e geçince.
+- **Resim:** 697 ve 700 numaralı ChatGPT sekmeleri çiziyor. `baslik.py` bandı artık en üstten başlatıyor (harf artığı kalmasın). ata2-2 ve muh2-5 yeniden çizilecek. Her resim harf harf okunmadan bağlanmaz (Ğ ve İ sık bozuk).
+- **Video:** 162/163 bağlı, premium olmayana kapalı.
+- **Tarayıcı dersi:** sayfa betiği çıktısı gizli veri filtresine takılırsa çıktıyı değiştirip aşmaya çalışma, o bilgisiz devam et.
+
 ## 🌙 17 ARA GECE 2: GENEL KÜLTÜR, 56 KART DÜZELTMESİ, MAĞAZALAR (523d764)
 - **Mağazalar (17 Ara gece okundu):** App Store 1.0.48 (78) WAITING_FOR_REVIEW, yayında 1.0.47. Play üretim 1.0.48 (75) %20 aşamalı gönderildi, kalan herkeste 1.0.46 (63). Hiçbir şey herkese açılmadı.
 - **Genel Kültür tamam (yalnız yeni tema):** 28 konu, kart ve soruları `scratchpad/gk/*.py` → `denetle.py` → `uret.py` → `src/assets/konular.ts` → `src/app/konu.tsx`. Ses kaydı olmayan kartı telefonun kendi sesi okur (ücretsiz); düğme tarayıcıda görüldü, sesin çalması TELEFONDA DENENMEDİ.
