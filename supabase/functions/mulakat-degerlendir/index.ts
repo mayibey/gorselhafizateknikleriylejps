@@ -8,6 +8,7 @@ import { degerlendir } from './degerlendir.ts';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type', 'Access-Control-Allow-Methods': 'POST, OPTIONS' };
 const URL_ = Deno.env.get('SUPABASE_URL')!;
 const GUNLUK = 40;
+const EKIP_GUNLUK = 500;
 const KAYNAK = 'mulakat-degerlendir';
 /** 3 dakikalık kaydın base64 hâli: eski sürümde yaklaşık 3,8, 1.0.48'de (sıkıştırılmamış ses) 7,7 milyon harf. */
 const EN_BUYUK = 8_500_000;
@@ -46,7 +47,8 @@ Deno.serve(async (req) => {
   // Sayaç okunamazsa KAPALI davran: ücretli iş sınırsız kalmasın.
   const { count, error } = await admin.from('icerik_erisim_log').select('*', { count: 'exact', head: true }).eq('user_id', user.id).eq('kaynak', KAYNAK).gte('zaman', new Date(Date.now() - 86_400_000).toISOString());
   if (error) { console.error('sayac', error.message); return yanit({ hata: 'Şu an olmadı' }, 503); }
-  if ((count ?? 0) >= GUNLUK) return yanit({ hata: 'Bugünlük sınır doldu' }, 429);
+  // Ekip deneme yapıyor (başkan, 17 Ara): Bahattin 40'a takıldı, ekipte sınır 500.
+  if ((count ?? 0) >= (ekip ? EKIP_GUNLUK : GUNLUK)) return yanit({ hata: 'Bugünlük sınır doldu' }, 429);
   const { error: yazHata } = await admin.from('icerik_erisim_log').insert({ user_id: user.id, yol: 'mulakat', kaynak: KAYNAK });
   if (yazHata) { console.error('sayac yaz', yazHata.message); return yanit({ hata: 'Şu an olmadı' }, 503); }
 
