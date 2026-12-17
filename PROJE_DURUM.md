@@ -4,6 +4,14 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🧪 18 ARA GECE: EMÜLATÖRDE MÜLAKAT DENEMESİ + DÜZELTMELER (3fd6048, OTA herkese)
+- Emülatörde mikrofon yok: deneme paketine sahte konuşma tanıma (`src/lib/sahte-tanima.ts`, yalnız `_testapk.sh`'te `EXPO_PUBLIC_SAHTE_TANIMA=1`). Konuşma = `D:/Mevzu/JSPS/_mulakat-test/kuyruk.txt`'e cümle yazmak; deneme sunucusu `/sahte-konusma` verir. Emülatör `-no-audio` ile açılır.
+- Normal + zor mülakat baştan sona denendi, ücretsiz kullanıcı (3 hak, zor kilitli, premium sayfası) denendi.
+- Düzeltilen: izin penceresi açıkken ve mikrofon açılırken süre akıyordu; uzun sessizlikte telefon dinlemeyi kapatınca söylenen kayboluyordu (artık söz varsa gönderilir, yoksa "Seni duyamadık"); bilgi ek soruları ("Nutuk hangi olayla başlar?") ipucuna göre puanlanıyor.
+- Yeni sayım: premium olmayanın mülakatta premium sayfasına gittiği yer `mulakat_ilerleme.veri.kilit` (rapor: `python -X utf8 scratchpad/mulakat-istatistik.py`). Genel premium sayfası açılışı hâlâ sayılmıyor.
+- Açık kalan: konu dışı cevap kişisel soruda 100 alabiliyor (telefon puanı içeriğe bakmıyor); ücretsiz hak, açılış sorusu görülünce düşüyor.
+- OTA "Mulakat: sure izinde durur…": 1.0.48 f7d695a5, 1.0.47 3e4d5a9b, 1.0.46 5974a194. Telefonda doğrulanmadı.
+
 ## 17 ARA GECE: MÜLAKAT AÇIKLARI (Fırat + Bahattin) — OTA GİTTİ, yalnız ekip
 - Kök: Fırat'ın Android'i eski sürüm (1.0.46/47, mikrofon yok) → yazılı yol + telefonun basit puanı. Play 1.0.48 %20.
 - Bahattin (zor komisyon, ek sorudan sonra atlama): kayıt kendiliğinden başlıyor, aynı yerdeki düğme "Yanıtını gönder"e dönüyor; ikinci dokunuş boş gönderiyordu (güçlü tahmin, ekran kaydı yok). Düzeltme: kayıt <3 sn ya da söz yokken <8 sn gönderilmez, "Önce cevabını söyle" yazar.

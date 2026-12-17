@@ -2,6 +2,14 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🧪 18 ARA GECE: EMÜLATÖRDE MÜLAKAT DENEMESİ + DÜZELTMELER (3fd6048, OTA herkese)
+- Emülatörde mikrofon yok: deneme paketine sahte konuşma tanıma (`src/lib/sahte-tanima.ts`, yalnız `_testapk.sh`'te `EXPO_PUBLIC_SAHTE_TANIMA=1`). Konuşma = `D:/Mevzu/JSPS/_mulakat-test/kuyruk.txt`'e cümle yazmak; deneme sunucusu `/sahte-konusma` verir. Emülatör `-no-audio` ile açılır.
+- Normal + zor mülakat baştan sona denendi, ücretsiz kullanıcı (3 hak, zor kilitli, premium sayfası) denendi.
+- Düzeltilen: izin penceresi açıkken ve mikrofon açılırken süre akıyordu; uzun sessizlikte telefon dinlemeyi kapatınca söylenen kayboluyordu (artık söz varsa gönderilir, yoksa "Seni duyamadık"); bilgi ek soruları ("Nutuk hangi olayla başlar?") ipucuna göre puanlanıyor.
+- Yeni sayım: premium olmayanın mülakatta premium sayfasına gittiği yer `mulakat_ilerleme.veri.kilit` (rapor: `python -X utf8 scratchpad/mulakat-istatistik.py`). Genel premium sayfası açılışı hâlâ sayılmıyor.
+- Açık kalan: konu dışı cevap kişisel soruda 100 alabiliyor (telefon puanı içeriğe bakmıyor); ücretsiz hak, açılış sorusu görülünce düşüyor.
+- OTA "Mulakat: sure izinde durur…": 1.0.48 f7d695a5, 1.0.47 3e4d5a9b, 1.0.46 5974a194. Telefonda doğrulanmadı.
+
 ## 🚀 17 ARA ~22:00: HERKESE YAYIN YAPILDI (başkan "herkese aç")
 - `surum_1048_herkes=1` (yeni tema + mülakat 1.0.48 paketlerinde herkese), `ozellik_herkes`e `mulakat-dinle` (sunucu üye olmayana 402 verir, telefon değerlendirmesi çıkar). Betik `scratchpad/herkese-ac-1048.mjs`.
 - Play 1.0.48 %20 → %100 (`scratchpad/play-1048-tam.mjs --gonder`, ölçüldü completed). App Store aşamalı yayın COMPLETE (`scratchpad/asc-1048-tam.mjs`).
