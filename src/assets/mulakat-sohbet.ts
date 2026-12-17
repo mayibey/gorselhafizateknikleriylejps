@@ -327,10 +327,10 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
     adimlar: ['Rütbeni, adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${hd} olmak istediğini söyleyip bitir.`],
     ornek: `Komutanım, ben ${r.rutbe} Ahmet Yılmaz, branşım ${bransAd}. ${okul} Şu an ${b.yer} ${rol ? `${rol} ` : ''}görev yapıyorum. Geçen yıl birliğimde yapılan denetimde sorumlu olduğum işin hazırlığını ekibimle ben yürüttüm ve eksiksiz tamamladık. Bu görevde ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${hd} olmak istiyorum. (Kendi rütbeni, görev yerini ve görevini söyle.)`,
     noktalar: [
-      { ad: 'Adını söyledin', kok: 'ad|ben |ismim' },
-      { ad: 'Branşını söyledin', kok: 'branş' },
-      { ad: 'Görevinden söz ettin', kok: 'görev' },
-      { ad: 'Neden istediğini söyledin', kok: 'iste|isti|amac|amaç|hedef' },
+      { ad: 'adını söylemek', kok: 'ad|ben |ismim' },
+      { ad: 'branşını söylemek', kok: 'branş' },
+      { ad: 'görevinden söz etmek', kok: 'görev' },
+      { ad: 'neden istediğini söylemek', kok: 'iste|isti|amac|amaç|hedef' },
     ],
   };
 }
