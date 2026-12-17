@@ -11,6 +11,7 @@
 - **DİKKAT, yarım soru değişikliği:** çalışma klasöründe kimin yaptığı belli olmayan soru bankası değişikliği vardı (5 dosya, denemelerde 11 eksik soru, denetim durdurdu). Yanlışlıkla bir kayda girdi, geri alındı (c6747a7). Dosyalar kayıtlı hâline döndürüldü, yedek + fark: `scratchpad/_yarim-soru-yedek-17ara/`. Sahibi çıkarsa oradan alır.
 - **Bütün değişiklikler yalnız bayraklılarda** (başkan, Kemalettin, Ayten). Son OTA 2daf18db.
 - **SIRADAKİ (başkan isteği, 17 Ara 14:10):** 1) mülakatta kurt gibi hata arama (cevap ver, değerlendirmeye bak, örnek cevaplarda saçma cümle) 2) herkese yayın 3) Instagram profil fotoğrafı 4) "uygulama yenilendi" duyurusu + mülakat ekranı tanıtım videosu (parmakla dokunma, komisyon soruyor, kişi konuşarak cevaplıyor; Google Flow) 5) App Store ve Play görselleri yeni temaya göre 6) mağaza sürümleri.
+- **Başkan kararları (17 Ara 14:30):** video = gerçek ekran kaydı + Flow'da telefonu tutan/dokunan/konuşan kişi çekimleri, birleştirilir (yalnız mülakat ekranı tanıtılır). Instagram profil = anka logosu krem zemin. Video ve mağaza görselleri hata aramasıyla PARALEL yürür; herkese yayın yine 'yay' ile.
 
 ## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
 - **Genel Kültür:** kalan 76 kartın resmi Google Flow'da (aboneliğe dahil, 0 kredi) çizildi. 28 konunun bütün kartları resimli. Her resim okundu, 10 kadar hatalı yazı ya da nesne düzeltildi, test hesabıyla indirilip kıyaslandı.

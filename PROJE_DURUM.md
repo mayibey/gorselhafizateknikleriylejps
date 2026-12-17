@@ -13,6 +13,7 @@
 - **DİKKAT, yarım soru değişikliği:** çalışma klasöründe kimin yaptığı belli olmayan soru bankası değişikliği vardı (5 dosya, denemelerde 11 eksik soru, denetim durdurdu). Yanlışlıkla bir kayda girdi, geri alındı (c6747a7). Dosyalar kayıtlı hâline döndürüldü, yedek + fark: `scratchpad/_yarim-soru-yedek-17ara/`. Sahibi çıkarsa oradan alır.
 - **Bütün değişiklikler yalnız bayraklılarda** (başkan, Kemalettin, Ayten). Son OTA 2daf18db.
 - **SIRADAKİ (başkan isteği, 17 Ara 14:10):** 1) mülakatta kurt gibi hata arama (cevap ver, değerlendirmeye bak, örnek cevaplarda saçma cümle) 2) herkese yayın 3) Instagram profil fotoğrafı 4) "uygulama yenilendi" duyurusu + mülakat ekranı tanıtım videosu (parmakla dokunma, komisyon soruyor, kişi konuşarak cevaplıyor; Google Flow) 5) App Store ve Play görselleri yeni temaya göre 6) mağaza sürümleri.
+- **Başkan kararları (17 Ara 14:30):** video = gerçek ekran kaydı + Flow'da telefonu tutan/dokunan/konuşan kişi çekimleri, birleştirilir (yalnız mülakat ekranı tanıtılır). Instagram profil = anka logosu krem zemin. Video ve mağaza görselleri hata aramasıyla PARALEL yürür; herkese yayın yine 'yay' ile.
 
 ## 📱 17 ARA SABAH 4: MÜLAKAT EKRANI SIĞDI + KONTROL USULÜ (5cf8e23)
 - Mülakat ana ekranı tek ekrana sığdı: komisyon resmi köşede, iki düğme yan yana, 10 konu iki sütun. **OTA GİTTİ** 1.0.48 grup 9f5ab00d (yalnız `mulakat` bayrağı olanlar). Emülatörde gerçek girişle görüldü.
