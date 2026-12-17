@@ -10,6 +10,7 @@
 - **Eski sürümlere de gitti (başkanın iPhone'u 1.0.47'de, App Store 1.0.48 inceleme bekliyor):** 1.0.47 grup 85a5bf96, 1.0.46 grup 881a1c35 (yeni sorular hariç). `ota-1048.sh` artık üç sürüme birden gönderiyor.
 - **Ayten Yılmaz (22b95d8c, iPhone 1.0.47):** başkanın 35 bayrağı verildi, elle verilmiş ömür boyu premium KALDIRILDI (başkan istedi; yedek `scratchpad/_ayten-yedek-17ara.json`, geri almak için uyelik satırını yeniden ekle).
 - **App Store 1.0.48 ONAYLANDI (17 Ara 09:53):** READY_FOR_SALE, Apple kademeli dağıtım 1. gün (09:54 başladı, 7 günde herkese). Play 1.0.48 %20. Yeni tema ve özellikler hâlâ bayrakla yalnız ekipte (`surum_1048_herkes` açılmadı).
+- **iPhone minik yazı (başkanın ekranı, ödeme sayfası):** yeni temada `Yazi` iPhone'da sığdırma (adjustsFontSizeToFit) yapmıyor; yan yana düğme ve fiyat yazıları okunmaz küçülüyordu. OTA 1.0.48 416156f8, 1.0.47 6d3a2304, 1.0.46 629ed571. Telefonda doğrulanmadı; uzun yazılar küçülmek yerine "…" ile kesilebilir.
 - **Kontrol usulü:** ekranlar emülatörde yeni test hesabıyla (başkanın bayrakları) gezilir: `_emu_kur.mjs` → `_testapk.sh` → `scratchpad/acilis/mk/gez.py`. 58 ekran yeni temada, sorun yok. Küçük pürüz: oyunlarda bozuk davet bağlantısının uyarı başlığı "JavaScript" (düzeltilmedi).
 
 ## 🔥 17 ARA SABAH 3: YENİ AÇILIŞ EKRANI (yanan anka + imza yazısı + yükleniyor şeridi)
