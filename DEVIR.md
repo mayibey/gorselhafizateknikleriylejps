@@ -2,9 +2,17 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🔥 17 ARA AKŞAM: ZOR KOMİSYON + MÜLAKAT DENETİM DÜZELTMELERİ + PAZARLAMA HAZIRLIĞI (3700110 → son)
+- **Başkan emri (17 Ara):** "Eksik, yarım iş bırakma. Şu an yalnız ekip; herkese yayın yok. Yayında AI dinleme premiumda, ücretsiz 3 mülakat hakkı, zor komisyon yalnız premium, ücretsiz normalini görür."
+- **Zor komisyon (3700110):** `/mulakat?zarf=1&zor=1`, premium değilse kilitli düğme → ödeme ekranı. Masadaki kadın üye sorar (fotoğraf, videosu yok), 252 ses (Mia sesi `PdYVUd1CAGSXsTvZZTNn`, eleven_v3, ~5130 kredi; `scratchpad/mulakat-ses/uret_zor.py`, harita `src/assets/mulakat-sesleri-zor.ts`, kovada `mulakat/z*.mp3`). Süre 30/90/45 sn. Her cevaba baskı sorusu (`BASKI` + `baskiSec`: kısa→"Bu kadar mı", uzun→"Kısa kes", bilgi sorusu zayıf→"Emin misin", yoksa takip sorusu). Ek soru aynı mülakatta sorulmuş soruyu tekrar etmez (normal modda da).
+- **Denetim düzeltmeleri:** `scratchpad/mulakat-denetim-17ara.md` 30 bulgu işlendi. Yeni sesli 3 soru (horoz, "Ayağını yorganına göre uzat", kaza). Eski 3 video listeden çıktı (`mulakat-video/eski-video/`); bu üç sorunun konuşan videosu YOK (fotoğraf + ses). Örnek cevaplar yeniden puanlandı: 127 sorunun hepsi ≥85, ortalama 97.
+- **Kıyas videoları** başkana gönderildi; 163 videoyu güçlü ayarla yeniden üretmek onay bekliyor.
+- **Pazarlama (YAYINLANMADI, onay bekliyor):** Instagram profil `scratchpad/instagram/profil-anka-krem.png` (yuvarlakta kesilmiyor). Mağaza görselleri 6 adet `scratchpad/magaza-yeni/0*.png` (1290x2796; "ücretsiz" yazan ekran bilerek alınmadı). Duyuru taslağı `scratchpad/magaza-yeni/duyuru-taslak.md`. Tanıtım videosu: komisyon parçası `scratchpad/tanitim-video/ekran-1-komisyon.mp4` hazır; Flow'da asker görünümlü iki çekim üretildi (başkan: "arkadaşta asker tipi yok" → yeniden), ama Chrome art arda indirmeyi engelliyor, başkandan izin istendi.
+- **Yayın günü yapılacak:** `mulakat-dinle` ozellik_herkes'e eklenir (uç zaten premium + günlük sınır ister), `mulakat` bayrağı herkese.
+
 ## 🎤 17 ARA ÖĞLEDEN SONRA: PREMIUM MÜLAKAT + DENEME GERÇEK SINAV + ÖNCÜL KUTUSU (d0b8c01 → son)
 - **Premium mülakat (d0b8c01):** komisyon ek sorusu (82 yeni ses, ~760 kredi), konuşma karnesi, gelişim çizelgesi, kişiye özel tanıtım metni (`?tanitim=1`), premium tanıtım penceresi (premiumsuza günde bir kez). Kamera ve haftalık gündem başkan kararıyla YOK.
-- **Zor komisyon modu YAPILMADI:** başlanmıştı (4 ses denemesi `scratchpad/mulakat-ses/zor/`), başkan araya girdi. Sırada.
+- **Zor komisyon modu:** yapıldı, yukarıya bak.
 - **Video:** iki eksik video (açılış, zarf daveti) eklendi (3db5ee9). Güçlü ayar kıyası `scratchpad/mulakat-video/kiyas_*.mp4` hazır, başkana GÖSTERİLMEDİ. 163 videoyu yeniden üretmek onaya bağlı. Colab kapatıldı.
 - **Denemeler:** müşterek sekmesiyle açılır (0b58125). Denemeler gerçek sınav gibi: doğru cevap sonda, geri dönüp cevap değişir, boş geçilir; kanun testleri aynen (başkan kararı). Son deneme kutusu hep Sonuçlar'a gider, boşta "Hemen deneme çöz", doluysa "Yeni deneme çöz".
 - **Öncüllü sorular:** yeni temada öncüller ayrı kutuda, numara rozetli (567 soru ölçüldü, hepsi ayrılıyor).
