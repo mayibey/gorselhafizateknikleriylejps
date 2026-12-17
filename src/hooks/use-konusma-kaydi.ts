@@ -49,6 +49,11 @@ export function useKonusmaKaydi(): SesKaydi {
   const konusma = useRef<Konusma>(BOS_KONUSMA);
   const dosyalar = useRef<string[]>([]);
   const [parca, setParca] = useState(-1);
+  const [kesildi, setKesildi] = useState(false);
+  /** Devam edilince aradaki boşluk duraklama sayılmasın diye zaman kaydırılır. */
+  const kayma = useRef(0);
+  const sure0 = useRef(0);
+  const sonSaniye = useRef(0);
   const istenen = useRef(false);
   const cihazda = useRef(Platform.OS === 'ios');
   const ustUste = useRef(0);
@@ -91,7 +96,7 @@ export function useKonusmaKaydi(): SesKaydi {
         yaz();
       }),
       M.addListener('volumechange', (e) => {
-        seviye.current.push({ t: Date.now(), v: e.value });
+        seviye.current.push({ t: Date.now() - kayma.current, v: e.value });
       }),
       M.addListener('audioend', (e) => {
         if (e.uri) dosyalar.current = [...dosyalar.current, e.uri];
@@ -140,10 +145,11 @@ export function useKonusmaKaydi(): SesKaydi {
     zaman.current = setTimeout(tamamla, 1500);
   }, [tamamla]);
 
-  const baslat = useCallback(async () => {
+  const baslat = useCallback(async (devam = false) => {
     if (!M || mesgul.current || istenen.current) return;
     mesgul.current = true;
     setHata(null);
+    setKesildi(false);
     try {
       const izin = await M.requestPermissionsAsync();
       if (!izin.granted) {
@@ -153,16 +159,24 @@ export function useKonusmaKaydi(): SesKaydi {
       if (zaman.current) clearTimeout(zaman.current);
       calar.pause();
       await new Promise((r) => setTimeout(r, 350));
-      sil(dosyalar.current);
-      dosyalar.current = [];
-      konusma.current = BOS_KONUSMA;
-      setMetin('');
-      seviye.current = [];
+      if (!devam) {
+        sil(dosyalar.current);
+        dosyalar.current = [];
+        konusma.current = BOS_KONUSMA;
+        setMetin('');
+        seviye.current = [];
+        kayma.current = 0;
+        sure0.current = 0;
+      } else {
+        const son = seviye.current[seviye.current.length - 1];
+        kayma.current = son ? Date.now() - son.t - OLC_MS : 0;
+        sure0.current = sonSaniye.current;
+      }
       setOlcum(null);
       setParca(-1);
       ustUste.current = 0;
       istenen.current = true;
-      setSaniye(0);
+      setSaniye(sure0.current);
       setDurum('kayit');
       ac();
     } catch {
@@ -176,10 +190,16 @@ export function useKonusmaKaydi(): SesKaydi {
 
   useEffect(() => {
     if (durum !== 'kayit') return;
-    const bas = Date.now();
-    const z = setInterval(() => setSaniye(Math.floor((Date.now() - bas) / 1000)), 250);
+    const bas = Date.now() - sure0.current * 1000;
+    const z = setInterval(() => {
+      sonSaniye.current = Math.floor((Date.now() - bas) / 1000);
+      setSaniye(sonSaniye.current);
+    }, 250);
+    // Telefon çalar ya da başka uygulama açılırsa o ana kadarki konuşma kalır; dönünce devam edilebilir.
     const a = AppState.addEventListener('change', (x) => {
-      if (x === 'background') void bitir();
+      if (x !== 'background' || !istenen.current) return;
+      setKesildi(true);
+      void bitir();
     });
     return () => {
       clearInterval(z);
@@ -209,5 +229,5 @@ export function useKonusmaKaydi(): SesKaydi {
   };
   // Android 12 ve öncesinde yazıya çevirirken ses dosyası tutulamaz; o durumda dinleme düğmesi çıkmaz.
   const dinlenir = durum === 'hazir' && !!M?.supportsRecording();
-  return { durum, saniye, caliyor: calma.playing, hata, metin, olcum, dinlenir, dosyalar: () => dosyalar.current, baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin, olcum, dinlenir, dosyalar: () => dosyalar.current, kesildi, baslat, bitir, oynat };
 }

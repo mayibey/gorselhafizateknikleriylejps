@@ -37,6 +37,7 @@ import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
 import { sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
+import { useMesgul } from '@/lib/mesgul';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useRutbe } from '@/lib/rutbe-context';
@@ -622,6 +623,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   const { premium } = useUyelik();
   // Zor komisyon: ses, yüz ve süreler ilk çizimden önce ayarlanır; akıştan çıkınca normale döner.
   useState(() => zorKomisyon.ayarla(!!zor));
+  useMesgul(true, 'mulakat-komisyon'); // telefon çalıp dönünce anlık güncelleme mülakatı sıfırlamasın
   useEffect(() => {
     zorKomisyon.ayarla(!!zor);
     if (zor) sorulariHazirla(Object.values(BASKI));
@@ -946,9 +948,9 @@ function IzinPenceresi({ acik, onKapat, onSec, kapanmaz }: { acik: boolean; onKa
 /** `izin`: yapay zekâ dinlesin mi; null = henüz sorulmadı, ilk kayıtta bir kez sorulur. */
 function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKaydi; dinleAcik: boolean; izin: boolean | null | undefined; onIzin: (v: boolean) => void; onBasla: () => void }) {
   const [sor, setSor] = useState(false);
-  const basla = () => {
+  const basla = (devam = false) => {
     onBasla();
-    void kayit.baslat();
+    void kayit.baslat(devam);
   };
   const sec = (v: boolean) => {
     const ilk = izin == null;
@@ -957,9 +959,21 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
     if (ilk) setTimeout(basla, 350); // pencere kapansın, telefonun mikrofon izni onun üstüne gelmesin
   };
   const suruyor = kayit.durum === 'kayit';
-  const ad = suruyor ? 'Bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden konuş') : TANIMA_VAR ? 'Konuşmaya başla' : 'Konuş, komisyon dinlesin';
+  const yarim = kayit.kesildi && kayit.durum === 'hazir';
+  const ad = suruyor ? 'Bitir' : yarim ? 'Baştan anlat' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden konuş') : TANIMA_VAR ? 'Konuşmaya başla' : 'Konuş, komisyon dinlesin';
   return (
     <Kart style={s.mikKart}>
+      {yarim ? (
+        <>
+          <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
+            Konuşman yarıda kaldı
+          </Yazi>
+          <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
+            Uygulamadan çıktığın için kayıt durdu. Söylediklerin duruyor, kaldığın yerden devam edebilirsin.
+          </Yazi>
+          <Dugme ikon="microphone" metin="Kaldığın yerden devam et" onPress={() => basla(true)} />
+        </>
+      ) : null}
       <Bas
         onPress={() => {
           hafifDokun();
@@ -1120,6 +1134,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
     [asama, aninda, anlasildi, dinlendi, cevap, kayit.olcum],
   );
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
+  useMesgul(true, 'mulakat-soru'); // uygulamadan çıkıp dönünce güncelleme soruyu sıfırlamasın
   return (
     <YeniSayfa
       key={asama}
@@ -1235,6 +1250,20 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           {dinleniyor ? <DinleniyorKarti /> : puan ? <PuanKarti p={puan} /> : null}
           {dinleniyor ? null : <KonusmaKarnesiKart k={karne} kilitli={!premium} />}
           {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
+          {/* Deneme mülakatında yok: komisyonda ikinci şans olmaz, puan dürüst kalsın. */}
+          {KAYIT_VAR && !prova ? (
+            <Dugme
+              tur="ikinci"
+              ikon="microphone"
+              metin="Bir daha konuş, yeniden dene"
+              onPress={() => {
+                ses.sus();
+                setElle(null);
+                setAsama('anlat');
+                void kayit.baslat();
+              }}
+            />
+          ) : null}
           {kart.ornek ? <Bolum ad="Örnek cevap" /> : null}
           {kart.ornek ? (
             <Kart style={s.ornek}>

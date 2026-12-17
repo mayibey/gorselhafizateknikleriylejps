@@ -34,13 +34,15 @@ async function denetleVeUygula(mesgulRef: { current: boolean }): Promise<void> {
   if (mesgulRef.current) return;
   if (!acilisOturdu()) return; // açılış otursun; yoksa siyah ekran
   if (AppState.currentState !== 'active') return; // arka planda yenileme YOK
+  // 17 Ara (başkan): mülakat ortasında telefon çalıp dönünce soru gitmesin. Ekip kademesi de bekler.
+  if (mesgulMu()) return;
   mesgulRef.current = true;
   try {
     const sonuc = await Updates.checkForUpdateAsync();
     if (sonuc.isAvailable) {
       await Updates.fetchUpdateAsync();
       // İndirme sürerken kullanıcı işe başlamış ya da uygulama arkaya düşmüş olabilir.
-      if (AppState.currentState !== 'active') return;
+      if (AppState.currentState !== 'active' || mesgulMu()) return;
       await Updates.reloadAsync(); // anında uygula — dönüşü olmayan çağrı
     }
   } catch {

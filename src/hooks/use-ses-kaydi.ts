@@ -43,7 +43,10 @@ export type SesKaydi = {
   dinlenir: boolean;
   /** Kaydın telefondaki dosyaları (yapay zekâya dinletmek için). */
   dosyalar: () => string[];
-  baslat: () => Promise<void>;
+  /** Kayıt, uygulama arkaya gittiği için (telefon çaldı, başka uygulama açıldı) kesildi. */
+  kesildi: boolean;
+  /** `devam`: önceki kayıt silinmez, yeni konuşma arkasına eklenir. */
+  baslat: (devam?: boolean) => Promise<void>;
   bitir: () => Promise<void>;
   oynat: () => void;
 };
@@ -57,8 +60,14 @@ function useYalnizKayit(): SesKaydi {
   const [saniye, setSaniye] = useState(0);
   const [hata, setHata] = useState<string | null>(null);
   const [olcum, setOlcum] = useState<SesOlcumu | null>(null);
+  const [kesildi, setKesildi] = useState(false);
+  const [parca, setParca] = useState(-1);
   const seviye = useRef<number[]>([]);
+  /** Bitmiş kayıt parçaları (devam edilince birden çok olur) ve şu an yazılan dosya. */
+  const parcalar = useRef<string[]>([]);
   const dosya = useRef<string | null>(null);
+  const sure0 = useRef(0);
+  const sonSaniye = useRef(0);
   const suruyor = useRef(false);
   const mesgul = useRef(false);
   const kapandi = useRef(false);
@@ -71,7 +80,9 @@ function useYalnizKayit(): SesKaydi {
       dosya.current = kaydedici.uri ?? dosya.current;
       await normalMod();
       if (!dosya.current) throw new Error('dosya yok');
-      calar.replace({ uri: dosya.current });
+      if (!parcalar.current.includes(dosya.current)) parcalar.current = [...parcalar.current, dosya.current];
+      dosya.current = null;
+      setParca(-1);
       setOlcum(sesiOlc(seviye.current, OLC_MS / 1000, OLC_ARALIK));
       setDurum('hazir');
     } catch {
@@ -81,10 +92,11 @@ function useYalnizKayit(): SesKaydi {
     }
   }, [kaydedici, calar]);
 
-  const baslat = useCallback(async () => {
+  const baslat = useCallback(async (devam = false) => {
     if (mesgul.current || suruyor.current) return;
     mesgul.current = true;
     setHata(null);
+    setKesildi(false);
     try {
       const izin = await requestRecordingPermissionsAsync();
       if (!izin.granted) {
@@ -98,7 +110,13 @@ function useYalnizKayit(): SesKaydi {
         calar.pause();
         await bekle(350);
       }
-      sil(dosya.current);
+      if (!devam || parcalar.current.length === 0) {
+        parcalar.current.forEach(sil);
+        parcalar.current = [];
+        seviye.current = [];
+        sure0.current = 0;
+      } else sure0.current = sonSaniye.current;
+      setParca(-1);
       dosya.current = null;
       for (let deneme = 1; ; deneme++) {
         try {
@@ -120,9 +138,8 @@ function useYalnizKayit(): SesKaydi {
         return;
       }
       suruyor.current = true;
-      seviye.current = [];
       setOlcum(null);
-      setSaniye(0);
+      setSaniye(sure0.current);
       setDurum('kayit');
     } catch (e) {
       void normalMod();
@@ -137,8 +154,11 @@ function useYalnizKayit(): SesKaydi {
 
   useEffect(() => {
     if (durum !== 'kayit') return;
-    const bas = Date.now();
-    const z = setInterval(() => setSaniye(Math.floor((Date.now() - bas) / 1000)), 250);
+    const bas = Date.now() - sure0.current * 1000;
+    const z = setInterval(() => {
+      sonSaniye.current = Math.floor((Date.now() - bas) / 1000);
+      setSaniye(sonSaniye.current);
+    }, 250);
     const o = setInterval(() => {
       if (!suruyor.current) return;
       try {
@@ -148,9 +168,11 @@ function useYalnizKayit(): SesKaydi {
         // ölçüm alınamazsa kayıt sürer
       }
     }, OLC_MS);
-    // Uygulama arkaya giderse kayıt yarım kalmasın, o ana kadarki dinlenebilsin.
+    // Uygulama arkaya giderse kayıt yarım kalmasın, o ana kadarki dinlenebilsin; dönünce devam edilebilir.
     const a = AppState.addEventListener('change', (x) => {
-      if (x === 'background') void bitir();
+      if (x !== 'background' || !suruyor.current) return;
+      setKesildi(true);
+      void bitir();
     });
     return () => {
       clearInterval(z);
@@ -168,18 +190,31 @@ function useYalnizKayit(): SesKaydi {
         void normalMod();
       }
       sil(dosya.current);
+      parcalar.current.forEach(sil);
     };
   }, []);
 
+  // Devam edilen kayıt birkaç dosyadır; sırayla çalınır.
+  const cal = useCallback(
+    (i: number) => {
+      const u = parcalar.current[i];
+      setParca(u ? i : -1);
+      if (!u) return;
+      calar.replace({ uri: u });
+      calar.play();
+    },
+    [calar],
+  );
+  useEffect(() => {
+    if (calma.didJustFinish && parca >= 0) cal(parca + 1);
+  }, [calma.didJustFinish, parca, cal]);
+
   const oynat = () => {
     if (calma.playing) return calar.pause();
-    if (calma.didJustFinish || (calma.duration > 0 && calma.currentTime >= calma.duration - 0.1)) {
-      void calar.seekTo(0).then(() => calar.play());
-      return;
-    }
-    calar.play();
+    if (parca >= 0) return calar.play();
+    cal(0);
   };
-  return { durum, saniye, caliyor: calma.playing, hata, metin: null, olcum, dinlenir: durum === 'hazir', dosyalar: () => (dosya.current ? [dosya.current] : []), baslat, bitir, oynat };
+  return { durum, saniye, caliyor: calma.playing, hata, metin: null, olcum, dinlenir: durum === 'hazir', dosyalar: () => parcalar.current, kesildi, baslat, bitir, oynat };
 }
 
 /** Konuşma tanıma parçası varsa (1.0.48) kayıt yazıya da çevrilir. Seçim uygulama açılırken bir kez yapılır. */
