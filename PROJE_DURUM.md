@@ -7,7 +7,7 @@
 ## 🔥 17 ARA SABAH 3: YENİ AÇILIŞ EKRANI (yanan anka + imza yazısı + yükleniyor şeridi)
 - **Başkan onayladı ("Bu güzel oldu girişe koyalım").** Kıvılcımdan anka doğar, logoya oturur, kanat uçları yanar ve nefes alır; "JSPS yolculuğunda daima yanında" imza gibi yazılır (Damion fontu); altta şerit dolar. Arka planda bere, helikopter, gemi.
 - Günün ilk açılışı yaklaşık 6,5 sn, aynı gün sonrakiler 1,5 sn ya da uygulama hazır olana kadar; hazır haberi gelmezse 12 sn'de kalkar. Hareket azaltma açıksa duran logo.
-- Dosyalar: `acilis-logosu.tsx`, `lib/acilis-durumu.ts`, `assets/images/acilis/` (2,2 MB), üretim `scratchpad/acilis/varlik.py`, tarayıcı denetimi `cek.py`. Yalnız `yeni-logo` bayrağı (başkan + Kemalettin). Tarayıcıda 4 ekran boyunda bakıldı, TELEFONDA ÖLÇÜLMEDİ.
+- Dosyalar: `acilis-logosu.tsx`, `lib/acilis-durumu.ts`, `assets/images/acilis/` (2,2 MB), üretim `scratchpad/acilis/varlik.py`, tarayıcı denetimi `cek.py`. Yalnız `yeni-logo` bayrağı (başkan + Kemalettin). Tarayıcıda 4 ekran boyunda bakıldı, TELEFONDA ÖLÇÜLMEDİ. **OTA GİTTİ (17 Ara 07:31):** 1.0.48, grup fbf51c34.
 - Reddedilen sözler: "Maddeyi ezberleme, sahnesini hatırla", "Kanun akılda, rütbe omuzda", "Bu yolda yalnız değilsin", "Yolun açık, nöbetin sakin olsun". Reddedilen font: Whisper (ince, okunmuyor).
 
 ## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
