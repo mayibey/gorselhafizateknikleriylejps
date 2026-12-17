@@ -1402,6 +1402,30 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
     () => ((asama === 'kontrol' || aninda) && anlasildi ? konusmaKarnesi(dinlendi && !dinlendi.sessiz ? dinlendi.metin : cevap, kayit.olcum) : null),
     [asama, aninda, anlasildi, dinlendi, cevap, kayit.olcum],
   );
+  // TEK DÜĞME (başkan, 17 Ara): "Cevap ver" → konuşurken kırmızı "Yanıtını gönder" → puan ve ders → altta "Tekrar dene" / "Devam".
+  const tekDugme = KAYIT_VAR;
+  const [izinSor, setIzinSor] = useState(false);
+  const suruyor = kayit.durum === 'kayit';
+  const yarim = kayit.kesildi && kayit.durum === 'hazir';
+  const konusBasla = () => {
+    ses.sus();
+    setElle(null);
+    void kayit.baslat();
+  };
+  const cevapVer = () => {
+    if (dinleAcik && izin == null) setIzinSor(true);
+    else konusBasla();
+  };
+  const gonder = () => {
+    ses.sus();
+    void kayit.bitir();
+    void calisildiYaz(kart.id);
+    setAsama('kontrol');
+  };
+  const tekrar = () => {
+    setAsama('anlat');
+    konusBasla();
+  };
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
   useMesgul(true, 'mulakat-soru'); // uygulamadan çıkıp dönünce güncelleme soruyu sıfırlamasın
   return (
@@ -1413,6 +1437,18 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       geriIkon="close"
       sag={asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
       altSabit={
+        tekDugme && asama === 'anlat' ? (
+          suruyor || yarim ? (
+            <Dugme tur="kirmizi" ikon="send" metin="Yanıtını gönder" onPress={gonder} />
+          ) : (
+            <Dugme ikon="microphone" metin="Cevap ver" onPress={cevapVer} />
+          )
+        ) : tekDugme && asama === 'kontrol' && !prova ? (
+          <View style={s.ikili}>
+            <Dugme tur="ikinci" ikon="microphone" metin="Tekrar dene" onPress={tekrar} style={s.esnek} />
+            <Dugme metin={sonMetin} sagIkon="chevron-right" onPress={() => onBitti(puan ? { ...puan, karne } : null)} style={s.esnek} />
+          </View>
+        ) : (
         <Dugme
           metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : aninda ? 'Örnek cevaba bak' : yazdi ? 'Cevabımı değerlendir' : 'Anlattım, örneğe bak'}
           sagIkon="chevron-right"
@@ -1426,6 +1462,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
             } else onBitti(puan ? { ...puan, karne } : null);
           }}
         />
+        )
       }>
       <View style={yatay ? s.yanYana : s.altAlta}>
         {asama === 'kontrol' ? null : <KonusanUye yedek={ses.yedek} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} kucuk={yatay || kisaEkran || asama === 'anlat' || !!kart.parca} />}
@@ -1458,10 +1495,10 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
             </Yazi>
           ) : null}
           {/* Değerlendirme, kayıt düğmesinin üstünde: alttaki düğmenin arkasında kalıp gözden kaçmasın. */}
-          {aninda && dinleniyor ? <DinleniyorKarti /> : null}
-          {aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
-          {aninda && !dinleniyor ? <KonusmaKarnesiKart k={karne} kilitli={!premium} /> : null}
-          {aninda && !dinleniyor && !puan ? (
+          {!tekDugme && aninda && dinleniyor ? <DinleniyorKarti /> : null}
+          {!tekDugme && aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
+          {!tekDugme && aninda && !dinleniyor ? <KonusmaKarnesiKart k={karne} kilitli={!premium} /> : null}
+          {!tekDugme && aninda && !dinleniyor && !puan ? (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 Sesin net duyulmadı
@@ -1471,7 +1508,57 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               </Yazi>
             </Kart>
           ) : null}
-          {KAYIT_VAR ? <KayitKarti
+          {tekDugme && suruyor ? (
+            <Kart style={s.mikKart}>
+              <View style={[s.mik, s.mikKayit]}>
+                <MaterialCommunityIcons name="microphone" size={38} color={R.beyaz} />
+              </View>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.kirmiziKoyu} style={s.rakam}>
+                {`${TANIMA_VAR ? 'Seni dinliyor' : 'Dinliyor'} ${sure(kayit.saniye)}`}
+              </Yazi>
+              {kayit.metin ? (
+                <Yazi boyut={15} style={[s.orta, s.metin]}>
+                  {kayit.metin}
+                </Yazi>
+              ) : null}
+            </Kart>
+          ) : null}
+          {tekDugme && yarim ? (
+            <Kart style={s.mikKart}>
+              <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
+                Konuşman yarıda kaldı
+              </Yazi>
+              <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
+                Uygulamadan çıktığın için kayıt durdu. Söylediklerin duruyor, kaldığın yerden devam edebilir ya da gönderebilirsin.
+              </Yazi>
+              <Dugme tur="ikinci" ikon="microphone" metin="Kaldığın yerden devam et" onPress={() => void kayit.baslat(true)} />
+            </Kart>
+          ) : null}
+          {tekDugme && kayit.hata ? (
+            <Yazi boyut={13.5} renk={R.kirmiziKoyu} style={s.orta}>
+              {kayit.hata}
+            </Yazi>
+          ) : null}
+          {tekDugme && !suruyor && dinleAcik && izin != null ? (
+            <Bas onPress={() => setIzinSor(true)} accessibilityRole="button" hitSlop={10} style={[s.izinBag, { alignSelf: 'center' }]}>
+              <Yazi boyut={13.5} agirlik="kalin" renk={R.yesil}>
+                {izin ? 'Yapay zekâ dinlemesini kapat' : 'Yapay zekâ dinlesin, daha ayrıntılı değerlendirsin'}
+              </Yazi>
+            </Bas>
+          ) : null}
+          {tekDugme ? (
+            <IzinPenceresi
+              acik={izinSor}
+              onKapat={() => setIzinSor(false)}
+              onSec={(v) => {
+                const ilk = izin == null;
+                setIzinSor(false);
+                setIzin(v);
+                if (ilk) setTimeout(konusBasla, 350);
+              }}
+            />
+          ) : null}
+          {KAYIT_VAR && !tekDugme ? <KayitKarti
               kayit={kayit}
               dinleAcik={dinleAcik}
               izin={izin}
@@ -1491,7 +1578,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               ))}
             </Kart>
           ) : null}
-          {dinlendi && !dinlendi.sessiz ? (
+          {!tekDugme && dinlendi && !dinlendi.sessiz ? (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 Söylediklerin
@@ -1501,7 +1588,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               </Yazi>
             </Kart>
           ) : null}
-          {dinleme || kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
+          {tekDugme || dinleme || kayit.durum === 'kayit' || (TANIMA_VAR && kayit.durum === 'bos' && !kayit.hata && elle === null) ? null : (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
                 {TANIMA_VAR ? 'Söylediklerin' : 'Ne söylediğine de bakalım'}
@@ -1519,8 +1606,28 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           {dinleniyor ? <DinleniyorKarti /> : puan ? <PuanKarti p={puan} /> : null}
           {dinleniyor ? null : <KonusmaKarnesiKart k={karne} kilitli={!premium} />}
           {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
+          {tekDugme && !dinleniyor && (dinlendi && !dinlendi.sessiz ? dinlendi.metin : cevap) ? (
+            <Kart style={s.aralikli}>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
+                Söylediklerin
+              </Yazi>
+              <Yazi boyut={14.5} style={s.metin}>
+                {dinlendi && !dinlendi.sessiz ? dinlendi.metin : cevap}
+              </Yazi>
+            </Kart>
+          ) : null}
+          {tekDugme && !dinleniyor && !puan ? (
+            <Kart style={s.aralikli}>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
+                Sesin net duyulmadı
+              </Yazi>
+              <Yazi boyut={14.5} style={s.karneNeden}>
+                Bu kayıttan değerlendirme çıkaramadık. Telefonu biraz yaklaştırıp tekrar dene.
+              </Yazi>
+            </Kart>
+          ) : null}
           {/* Deneme mülakatında yok: komisyonda ikinci şans olmaz, puan dürüst kalsın. */}
-          {KAYIT_VAR && !prova ? (
+          {!tekDugme && KAYIT_VAR && !prova ? (
             <Dugme
               tur="ikinci"
               ikon="microphone"
