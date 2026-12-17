@@ -12,6 +12,7 @@ import { AppState, Platform } from 'react-native';
 
 import { BOS_KONUSMA, kapat, konusmaMetni, sonucEkle, type Konusma } from '@/lib/konusma-metni';
 import { ozellikBellekte } from '@/lib/ozellik';
+import { MULAKAT_KELIMELERI } from '@/lib/mulakat-kelimeleri';
 import { sesiOlc, type SesOlcumu } from '@/lib/ses-olcumu';
 import type { SesKaydi } from './use-ses-kaydi';
 
@@ -36,18 +37,6 @@ function olc(l: { t: number; v: number }[]): SesOlcumu | null {
   for (let i = 1; i < dizi.length; i++) if (dizi[i] === -2 && dizi[i + 1] !== -2 && dizi[i + 1] !== undefined) dizi[i] = dizi[i - 1];
   return sesiOlc(dizi, OLC_MS / 1000, 2.5);
 }
-
-/**
- * MÜLAKAT KELİMELERİ (17 Ara, Fırat: "MEBS diyorum MEB yazıyor, teğmen diyorum teyim yazdı").
- * Ses tanımaya bu kelimelerin geçebileceği söylenir; Android 13+ ve iPhone kullanır, eski Android yok sayar.
- */
-const KELIMELER = [
-  'Jandarma', 'Sahil Güvenlik', 'MEBS', 'astsubay', 'uzman çavuş', 'uzman erbaş', 'sözleşmeli', 'subay', 'teğmen', 'asteğmen', 'üsteğmen', 'yüzbaşı',
-  'binbaşı', 'yarbay', 'albay', 'çavuş', 'onbaşı', 'astsubay çavuş', 'astsubay üstçavuş', 'astsubay başçavuş', 'astsubay kıdemli başçavuş', 'kıdemli',
-  'karakol', 'karakol komutanı', 'tim komutanı', 'bölük', 'tabur', 'alay', 'tugay', 'il jandarma komutanlığı', 'ilçe jandarma komutanlığı', 'komutanım',
-  'komisyon', 'mülakat', 'personel', 'muhabere', 'elektronik', 'bilgi sistemleri', 'havacılık', 'harita', 'ikmal', 'bakım', 'maliye', 'asayiş', 'terörle mücadele',
-  'operasyon', 'nöbet', 'devriye', 'emir komuta', 'disiplin', 'Atatürk', 'Kurtuluş Savaşı', 'Anayasa', 'TSK', 'JASAT', 'JÖAK', 'JAK', 'Çanakkale', 'Sakarya',
-];
 
 export function useKonusmaKaydi(): SesKaydi {
   const calar = useAudioPlayer(null);
@@ -81,7 +70,8 @@ export function useKonusmaKaydi(): SesKaydi {
       addsPunctuation: false,
       volumeChangeEventOptions: { enabled: true, intervalMillis: OLC_MS },
       maxAlternatives: 1,
-      contextualStrings: KELIMELER,
+      // iPhone 100'den uzun listede yavaşlayabilir (Apple önerisi); Android'e tamamı gider.
+      contextualStrings: Platform.OS === 'ios' ? MULAKAT_KELIMELERI.slice(0, 100) : MULAKAT_KELIMELERI,
       requiresOnDeviceRecognition: cihazda.current && M.supportsOnDeviceRecognition(),
       recordingOptions: M.supportsRecording() ? { persist: true, outputSampleRate: 16000, outputEncoding: 'pcmFormatInt16' } : undefined,
     });
