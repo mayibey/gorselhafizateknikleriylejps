@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { DogrulamaKapisi } from '@/components/auth/dogrulama-kapisi';
@@ -82,12 +82,7 @@ function TatbikatIcerik() {
         .map((d, i) => ({ ...d, baslik: `Premium Deneme ${i + 1}` })),
     [brans, rutbe],
   );
-  // Açılışta KARMA seçili gelsin — bayraklar sonradan yüklendiği için bir kez, kullanıcı
-  // henüz sekme seçmediyse uygulanır.
-  const secildiRef = useRef(false);
-  useEffect(() => {
-    if (yeniDuzen && karmaAcik && !secildiRef.current) setBlok('karma');
-  }, [yeniDuzen, karmaAcik]);
+  // Açılışta MÜŞTEREK seçili gelir (başkan, 17 Ara 2026). Eskiden karma açılıyordu.
   const yeniUI = useNewUI();
   // Yarım kalan denemeler ("<sanal law_id>.0"), yalnız yeni tasarımda gösterilir.
   const [yarimlar, setYarimlar] = useState<Set<string>>(new Set());
@@ -225,7 +220,6 @@ function TatbikatIcerik() {
         bloklar={karmaAcik ? ['müşterek', 'brans', 'karma'] : ['müşterek', 'brans']}
         blok={blok}
         onBlok={(b) => {
-          secildiRef.current = true;
           setBlok(b);
         }}
         liste={liste}
@@ -256,7 +250,6 @@ function TatbikatIcerik() {
             <Pressable
               key={b}
               onPress={() => {
-                secildiRef.current = true;
                 setBlok(b);
               }}
               style={[
