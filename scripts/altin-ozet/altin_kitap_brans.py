@@ -154,7 +154,7 @@ def md2html(md):
                 out.append(f'<li>{ici(govde)}</li>')
         elif re.match(r'^\s*\d+[.)]\s+', l):
             if liste != 'ol': kapat(); out.append('<ol>'); liste = 'ol'
-            out.append(f'<li>{ici(re.sub(r"^\s*\d+[.)]\s+", "", l))}</li>')
+            out.append('<li>' + ici(re.sub(r'^(["“].+?["”]\S{0,3})\s*→\s*(?:YANLIŞ[;,.]\s*)?', r'\1 **Doğrusu:** ', re.sub(r"^\s*\d+[.)]\s+", "", l))) + '</li>')
         elif l.strip().startswith('>'):
             kapat(); out.append(f'<div class="not">{ici(l.strip().lstrip(">").strip())}</div>')
         elif l.strip() == '' or l.strip() == '---':

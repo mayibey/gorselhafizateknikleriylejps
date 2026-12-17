@@ -4,6 +4,13 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 📚 17 ARA SABAH: ALTIN ÖZET DİLİ + EKSİK TARAMASI DENETİMİ (49e49f5 ve öncesi)
+- **Başkanın isteği:** kitaplardaki bozuk Türkçe düzelsin, Eksik Taraması kanıtlı denetlensin.
+- **Kitaplar (müşterek, jandarma, MEBS, havacılık, personel):** hüküm, "Ne demek", "Tuzak", örnek ve giriş metinleri tam cümleye çevrildi; 29 kanundaki yanlış hükümler düzeltildi. Uzun hüküm madde madde basılıyor. PDF'ler basıldı (269/234/82/34/80 sayfa), **SUNUCUYA YÜKLENMEDİ, başkanın "yay" demesi bekleniyor.** Yükleme: `scripts/altin-ozet-yukle.mjs`.
+- **Yapılmayan:** diğer 11 branşın kendi mevzuatı (3 Eki kuralı: premium üyesi 3'ten az; 17 Ara ölçümü maliye 2, bakım 2, ikmal 1, kalanlar 0). Ortak bölümleri düzeldi.
+- **Düzeltme yolu:** `scripts/altin-ozet/duzelt/*.txt` + `python -X utf8 scripts/altin-ozet/kitap_duzelt.py` (sonunda `kutu_dili.py` kendiliğinden çalışır). Kart sayısı ve sırası DEĞİŞMEZ (ilerleme kimliği). Sayı bekçisi: `sayi_denetle.py <eski commit>`.
+- **Eksik Taraması:** kayıt ve geri tuşu hataları, yana taşma, kelimeyi bölen vurgu düzeldi; "Akılda tut" satırları cümle oldu. `sayfa_denetle.py` 16 branşı gerçek tarayıcıda gezer. Yeni sayfalar yalnız `tarama/v2/` (yeni tema: başkan + Kemalettin). Eski temadaki herkes için "yay" gerekir.
+
 ## 🌙 17 ARA SABAHA KARŞI: ÇAPRAZ DENETİM + EKRAN TURU (572476a, c0cd688)
 - **`npm run denetim`**: 22 denetçi, sıfır ve ilerlemeli kullanıcı yolculuğu dahil. Her denetçi bilerek bozulmuş veriyle sınanır, kör kalan hata sayılır. Güncelleme betiği (`ota-1048.sh`) denetim geçmezse durur. Gözle bakılan ekran: `node scripts/denetim/index.cjs --bakildi AD` (yalnız gerçekten görülen).
 - **Düzelen:** sorular yanlış kanunun kartına gidiyordu; 3091 üç branşta yoktu; eski temada okunmayan yazılar; "0 GÜN" sayacı; İngilizce hata sayfası.
