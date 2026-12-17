@@ -59,6 +59,7 @@ import { sesMetni } from '@/lib/ses-metni';
 import { KararDugmeleri, KartUst, SesSeridi } from '@/components/yeni-ui/kart';
 import { R } from '@/components/yeni-ui/ortak';
 import { StatusBar } from 'expo-status-bar';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { indirimEylemIsaretle } from '@/lib/indirim-hatirlatma';
 import type { SrsCevap } from '@/lib/srs';
 
@@ -473,6 +474,8 @@ export default function AkisScreen() {
   }, [bitti, zayifModu, teyitBitti, teyitListe, queue]);
 
   const teyitGoster = bitti && zayifModu && !teyitBitti && !!teyitListe && teyitListe.length > 0;
+  // Filigran yalnız kart/soru ekrandayken; yükleniyor, hata, boş ve "turu tamamladın" ekranında gizli (başkan, 17 Ara).
+  useFiligranGizle(!aktif && !teyitGoster && !hatirlaGoster);
 
   // Teyit sorusu cevaplanınca: DOĞRU → kart havuz çıkışına ('quiz'/'dogru'), YANLIŞ → havuzda
   // kalır ('quiz'/'yanlis'). Öz-rapor "biliyorum" tek başına yetmez; objektif teyit belirler.

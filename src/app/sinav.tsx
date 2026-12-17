@@ -1,4 +1,5 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { useFiligranGizle } from '@/lib/filigran-durum';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -462,6 +463,8 @@ export default function SinavScreen() {
 
   const bitti = sorular !== null && index >= sorular.length;
   const aktif = sorular !== null && !bitti;
+  // Filigran yalnız soru ve sonuç (yanlışlar açılabiliyor) ekranında; yükleniyor/hata/boş ekranda gizli (başkan, 17 Ara).
+  useFiligranGizle(hata || bos || sorular === null);
   const soru = aktif ? sorular[index] : null;
   // Sınav sürerken uygulama kendini YENİLEMESİN — cevaplar uçmasın.
   useMesgul(aktif, 'sinav');

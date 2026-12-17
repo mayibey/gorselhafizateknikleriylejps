@@ -82,7 +82,9 @@ export default function MasaEkrani() {
   const [kayit, setKayit] = useState<string | null>(null); // JSON (sunucudaki ilerleme) — '{}' = yok
   const [hata, setHata] = useState(false);
   const [deneme, setDeneme] = useState(0); // "Tekrar dene" sayacı
-  useFiligranGizle(hata);
+  // Filigran yalnız telifli içerik ekrandayken (soru, Altın Özet, yanlış listesi). Giriş ve liste sayfalarında gizli (başkan, 17 Ara).
+  const [icerikVar, setIcerikVar] = useState(false);
+  useFiligranGizle(hata || !icerikVar);
   const [satir, setSatir] = useState(0);
   // Açılış sahnesi en az 5 sn dursun (başkan: "logo gibi olsun, yazılar okunsun").
   const [minSure, setMinSure] = useState(false);
@@ -197,6 +199,7 @@ export default function MasaEkrani() {
       const m = JSON.parse(e.nativeEvent.data) as { tip?: string; veri?: unknown; n?: number; kanun?: number; madde?: string };
       if (m.tip === 'geri') { geri(); return; }
       if (m.tip === 'derinlik') { derinlik.current = Number(m.n) || 0; return; }
+      if (m.tip === 'icerik') { setIcerikVar(!!(m as { v?: boolean }).v); return; }
       if (m.tip === 'kart') { void kartaGit(Number(m.kanun), String(m.madde ?? '')); return; }
       if (m.tip === 'paywall') { router.push('/paywall'); return; }
       if (m.tip === 'olay') { olayYaz(String((m as { olay?: string }).olay ?? ''), (m as { ayrinti?: unknown }).ayrinti); return; }
@@ -231,7 +234,7 @@ export default function MasaEkrani() {
               allowsBackForwardNavigationGestures={false}
               injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_UID = ${JSON.stringify(uid.current ?? '')}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; ${MASA_TEMA_JS}`}
               // Android'de ilk ekleme kaçarsa: sayfa yüklenince bir kez daha (ikinci kez çalışmaz).
-              injectedJavaScript={MASA_TEMA_JS + KENAR_JS}
+              injectedJavaScript={MASA_TEMA_JS + KENAR_JS + ICERIK_JS}
               onMessage={mesaj}
             />
             <View style={{ height: alt, backgroundColor: R.krem }} />
@@ -277,6 +280,7 @@ export default function MasaEkrani() {
           // Yerel geri hareketi KAPALI (pushState ile birlikte WKWebView ekranı donduruyordu); kenar kaydırmasını sayfa kendi algılar.
           allowsBackForwardNavigationGestures={false}
           injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_UID = ${JSON.stringify(uid.current ?? '')}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; true;`}
+          injectedJavaScript={ICERIK_JS}
           onMessage={mesaj}
         />
       ) : (
@@ -317,6 +321,12 @@ export default function MasaEkrani() {
     </SafeAreaView>
   );
 }
+
+/** Sayfada telifli içerik (soru, şık, Altın Özet maddesi, yanlış soru listesi, konu notu) var mı? Değiştikçe uygulamaya bildirir. */
+const ICERIK_JS = `(function(){if(window.__icerik)return;window.__icerik=1;var son=null;
+var SEC='.kart.soru,.siklar,.ySoru,.yoSoru,.yoKart,.mBlok,.not,.yanlisListe';
+function bak(){var v=!!document.querySelector(SEC);if(v!==son){son=v;try{window.ReactNativeWebView.postMessage(JSON.stringify({tip:'icerik',v:v}));}catch(e){}}}
+new MutationObserver(function(){clearTimeout(window.__icZ);window.__icZ=setTimeout(bak,80);}).observe(document.body,{childList:true,subtree:true});bak();})(); true;`;
 
 /** iPhone: sol kenardan kaydırınca geri düğmesinin işi yapılır (sayfa kendi geçmişinde bir adım döner). */
 const KENAR_JS =
