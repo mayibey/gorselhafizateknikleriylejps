@@ -60,7 +60,17 @@ if SADECE_MUSTEREK: OUT = MASA + 'JSPS 2026 - ALTIN OZET (MUSTEREK).pdf'
 elif YALNIZ_BRANS: OUT = MASA + 'JSPS 2026 - ALTIN OZET (' + BRANSLAR[BRANS][1] + ').pdf'
 else: OUT = MASA + 'JSPS 2026 - ALTIN OZET (Musterek + ' + BRANSLAR[BRANS][1] + ').pdf'
 
+def duz_yazi(s):
+    """Yalnız basımda: uzun tire ve eşittir işaretini düz yazıya çevirir (md kaynağı değişmez)."""
+    s = re.sub(r'^\s*(Kapsam:[^—]*?) — ', r'\1: ', s) if s.lstrip().startswith('Kapsam:') else s
+    s = re.sub(r'(?<=[^\s*:])\*\* (?:—|=) ', ':** ', s)
+    s = re.sub(r'\(([^()]*)\)', lambda m: '(' + m[1].replace(' — ', ', ') + ')', s)
+    s = re.sub(r' — ([^—;.:]{2,60}) — ', r' (\1) ', s)
+    s = re.sub(r'(?<=\S) = (?=\S)', ': ', s)
+    return s.replace(' — ', '; ')
+
 def ici(t):
+    t = duz_yazi(t)
     t = H.escape(t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'(?<!\*)\*(?!\*)(.+?)\*(?!\*)', r'<i>\1</i>', t)
@@ -103,7 +113,7 @@ def nokta_html(l):
     if bas or etiket:
         h += '<div class="nb">'
         if etiket: h += f'<span class="rozet">{etiket}</span>'
-        if bas: h += f'<span class="nbas">{ici(bas)}</span>'
+        if bas: h += f'<span class="nbas">{ici(bas.replace(" — ", ": "))}</span>'
         h += '</div>'
     if govde: h += f'<div class="ng">{hukum_html(" · ".join(govde))}</div>'
     for y in yani: h += f'<div class="ny"><span class="et">NE DEMEK</span>{ici(y)}</div>'
@@ -133,13 +143,14 @@ def md2html(md):
                 out.append(f'<div class="kanun"><div class="kanun-ad">{ici(ad.strip())}</div>' +
                            (f'<div class="kanun-kap">{ici(kap.strip())}</div>' if kap.strip() else '') + '</div>')
             else:
-                out.append(f'<h{n}>{ici(t)}</h{n}>')
+                out.append(f'<h{n}>{ici(t.replace(" — ", ": "))}</h{n}>')
         elif re.match(r'^\s*[-*•]\s+', l):
             govde = re.sub(r'^\s*[-*•]\s+', '', l)
             if re.search(r'\bTuzak:|\bNe demek:|^\*\*|★', govde):
                 kapat(); out.append(nokta_html(l))
             else:
                 if liste != 'ul': kapat(); out.append('<ul>'); liste = 'ul'
+                govde = re.sub(r'^(["“].+?["”]\S{0,3})\s*→\s*(?:YANLIŞ[;,.]\s*)?', r'\1 **Doğrusu:** ', govde)   # yanlış cümle → doğrusu
                 out.append(f'<li>{ici(govde)}</li>')
         elif re.match(r'^\s*\d+[.)]\s+', l):
             if liste != 'ol': kapat(); out.append('<ol>'); liste = 'ol'
@@ -162,9 +173,9 @@ def dosya(ad):
 MUSTEREK_BOLUMLER = [
             ('giris', 'Sınavı Yapan Kurumun Soru Mantığı', 'Bu yıl soruları ATA-AÖF yazıyor. Kurumun üslubu ve eski JSPS kitapçıklarının kalıpları.'),
             ('sozluk', 'Mevzuat Dilinin Sözlüğü', 'Kitapta geçen hukuk terimlerinin günlük Türkçe karşılığı. Anlamadığınız satırda buraya dönün.'),
-            ('ozet_A', 'Müşterek Mevzuat I — Yedi Kanun', 'Türk Ceza Kanunu · Jandarma Teşkilat Kanunu · KVKK · Tebligat · İl İdaresi · Kabahatler · Terörle Mücadele'),
-            ('ozet_B', 'Müşterek Mevzuat II — Yedi Kanun', 'Olağanüstü Hal · Atatürk Aleyhine Suçlar · Ailenin Korunması · Türk Bayrağı · Disiplin · Sözleşmeli Sb/Asb · Elektronik İmza'),
-            ('ozet_C', 'Müşterek Mevzuat III — Yönetmelikler ve Ateşli Silahlar', 'Resmî Yazışma · Sözleşmeli Yön. · Jandarma Teşkilat Yön. · Veri Silme · Bilgi Edinme · Av Tüfekleri · 6284 Uygulama · Personel · Hizmet Esasları · İzin · 6136'),
+            ('ozet_A', 'Müşterek Mevzuat I: Yedi Kanun', 'Türk Ceza Kanunu · Jandarma Teşkilat Kanunu · KVKK · Tebligat · İl İdaresi · Kabahatler · Terörle Mücadele'),
+            ('ozet_B', 'Müşterek Mevzuat II: Yedi Kanun', 'Olağanüstü Hal · Atatürk Aleyhine Suçlar · Ailenin Korunması · Türk Bayrağı · Disiplin · Sözleşmeli Sb/Asb · Elektronik İmza'),
+            ('ozet_C', 'Müşterek Mevzuat III: Yönetmelikler ve Ateşli Silahlar', 'Resmî Yazışma · Sözleşmeli Yön. · Jandarma Teşkilat Yön. · Veri Silme · Bilgi Edinme · Av Tüfekleri · 6284 Uygulama · Personel · Hizmet Esasları · İzin · 6136'),
             ]
 # Branş kitabı TEK BAŞINA basılır (başkanın ikili düzeni): müşterek bölümleri girmez.
 # Sözlük her iki kitapta da lazım — branş kitabını tek başına okuyan da terimlere takılıyor.
@@ -216,7 +227,7 @@ for dos, baslik, alt in bolumler:
               f'<div class="balt">{H.escape(alt)}</div></div>{md2html(md)}</section>')
 
 ic_html = ''.join(f'<div class="icb">{H.escape(b)}</div>' + ''.join(
-    f'<div class="ics">{H.escape(re.sub(r"\s*—\s*Sınav kapsamı.*$", "", x))}</div>' for x in alt) for b, alt in ic)
+    f'<div class="ics">{H.escape(re.sub(r"\s*—\s*Sınav kapsamı.*$", "", x).replace(" — ", ": "))}</div>' for x in alt) for b, alt in ic)
 bugun = datetime.date.today().strftime('%d.%m.%Y')
 
 # --- KAPAK RAKAMLARI: elle yazılmaz, basılan kitabın kendisinden SAYILIR -----------------
@@ -235,10 +246,10 @@ try:
 except Exception:
     incelenen_soru = incelenen_kitapcik = 0
 if SADECE_MUSTEREK:
-    kapak_alt = f'Müşterek Mevzuat — {musterek_sayisi} Kanun ve Yönetmelik'
+    kapak_alt = f'Müşterek Mevzuat: {musterek_sayisi} Kanun ve Yönetmelik'
     kapak_ust = ' · MÜŞTEREK'
 elif YALNIZ_BRANS:
-    kapak_alt = f'{BRANSLAR[BRANS][2]} — {brans_sayisi} Kanun ve Yönetmelik'
+    kapak_alt = f'{BRANSLAR[BRANS][2]}: {brans_sayisi} Kanun ve Yönetmelik'
     kapak_ust = ' · ' + BRANSLAR[BRANS][2].replace(' Branş Mevzuatı', '').upper() + ' BRANŞI'
 else:
     kapak_alt = f'Müşterek Mevzuat ({musterek_sayisi}) &nbsp;+&nbsp; {BRANSLAR[BRANS][2]} ({brans_sayisi})'

@@ -11,7 +11,7 @@ Kapsam: Personel branşının emirde sorumlu olduğu 14 mevzuat — uzman erbaş
 ## 3269 sayılı Uzman Erbaş Kanunu (personel hükümleri) — Sınav kapsamı: m.3, 4, 5, 6, 9, 11, 12, 14, 15
 
 ### Bu mevzuattan nasıl soruluyor
-Personel branşının en çok sorulan kısa kanunlarından. Çıkmış sorular: **sözleşme süresi (2-5 yıl)**, **657 m.92'den yararlanma için 7 hizmet yılı**, **derece yükselmesi şartları (3 yıl + 3. kademede 1 yıl)**. Yaş sınırları (27/29), intibak dönemi (5 ay), izinler (30 gün + 15 gün) ve astsubaylığa geçiş şartları da klasik.
+Personel branşının en çok sorulan kısa kanunlarından. Çıkmış sorularda şunlar soruldu: **sözleşme süresi (2-5 yıl)**, **657 m.92'den yararlanma için 7 hizmet yılı**, **derece yükselmesi şartları (3 yıl + 3. kademede 1 yıl)**. Yaş sınırları (27/29), intibak dönemi (5 ay), izinler (30 gün + 15 gün) ve astsubaylığa geçiş şartları da sık sorulur.
 
 ### Altın noktalar
 - **Tanımlar** — **Uzman çavuş**: en az lise/dengi mezunu çavuşlar veya en az ilköğretim mezunu olup muvazzaflığı çavuş rütbesiyle tamamlayanlardan teknik-kritik görev yerlerinde istihdam edilenler (ve yönetmelikle uzman onbaşılıktan geçirilenler); **uzman onbaşı**: en az ilköğretim mezunu, teknik-kritik uzmanlık görev yerlerinde istihdam edilenler; **uzman erbaş**: bu Kanuna göre istihdam edilen uzman çavuş ve onbaşılar (m.3). · **Ne demek:** Uzman çavuş için lise, uzman onbaşı için ilköğretim yeter. · *Tuzak:* "Uzman erbaş yalnız uzman çavuştur" ifadesi yanlıştır. Uzman onbaşı da uzman erbaştır.
@@ -63,7 +63,7 @@ Personel branşının en çok sorulan kısa kanunlarından. Çıkmış sorular: 
 ## 3466 sayılı Uzman Jandarma Kanunu (personel hükümleri) — Sınav kapsamı: m.8, 9, 13, 18
 
 ### Bu mevzuattan nasıl soruluyor
-Uzman jandarma statüsü hem personel hem müşterek kitapçıklarda sık: **bekleme süreleri (normal 3, en fazla 4 yıl; terfi 30 Ağustos)**, **eğitim en az 6 ay**, **mecburi hizmet 15 yıl / yaş haddi 56**, **sicil notu %60 ve 2 yıllık sicil**, **astsubaylığa geçiş şartları (35 yaş, en az 3 yıl)**, **emeklilik ayları (Ocak, Şubat, Temmuz, Ağustos)**. Emir kapsamı m.8, 9, 13, 18 olsa da kitapçıklar diğer maddelerden de sormuş; hepsi aşağıda.
+Uzman jandarma statüsü hem personel hem müşterek kitapçıklarda sık sorulur: **bekleme süreleri (normal 3, en fazla 4 yıl; terfi 30 Ağustos)**, **eğitim en az 6 ay**, **mecburi hizmet 15 yıl / yaş haddi 56**, **sicil notu %60 ve 2 yıllık sicil**, **astsubaylığa geçiş şartları (35 yaş, en az 3 yıl)**, **emeklilik ayları (Ocak, Şubat, Temmuz, Ağustos)**. Emir kapsamı m.8, 9, 13, 18 olsa da kitapçıklar diğer maddelerden de sormuş; hepsi aşağıda.
 
 ### Altın noktalar
 - **Görevler** — Uzman jandarmalar (a) İç Hizmet Kanun ve Yönetmeliğinde **erbaşlar için** belirtilen görevlerle kadro açıklamalarındaki görevleri, (b) **zabıta memuru** olarak **2803 sayılı Kanunun** verdiği görevleri yapar ve yetkileri kullanır (m.8). · **Ne demek:** Uzman jandarma hem asker hem kolluktur. Kimlik sorabilir, yakalama ve arama yapabilir. · *Tuzak:* "Uzman jandarma kolluk yetkisi kullanamaz" ifadesi yanlıştır.
@@ -116,7 +116,7 @@ Uzman jandarma statüsü hem personel hem müşterek kitapçıklarda sık: **bek
 ## 7179 sayılı Askeralma Kanunu — Sınav kapsamı: m.3, 5, 12, 28, 29, 30, 31, 32, 34, 35, 36, 37, 40, 42, 46, 48
 
 ### Bu mevzuattan nasıl soruluyor
-Personel işlemlerinde askerlik durumu sorgulanır. Çıkmış: **askerliğe devam eden erbaş/erde aranan şartlar (m.5/5 — olumlu nitelik belgesi)**. Sık gelebilecekler: **askerlik çağı (20-41)**, **hizmet süresi (6 ay / yedek subay-astsubay 12 ay)**, **izinler (ayda 1 gün, radyoaktif 2 gün, doğum-ölüm 10 gün)**, **hizmetten sayılan/sayılmayan süreler**, **muafiyet (şehit kardeşi)**, **TSK'dan ayrılanların hizmet sürelerinin sayılması (üçte bir)**.
+Personel işlemlerinde askerlik durumu sorgulanır. Çıkmış sorularda şunlar soruldu: **askerliğe devam eden erbaş/erde aranan şartlar (m.5/5 — olumlu nitelik belgesi)**. Şunlar da sorulabilir: **askerlik çağı (20-41)**, **hizmet süresi (6 ay / yedek subay-astsubay 12 ay)**, **izinler (ayda 1 gün, radyoaktif 2 gün, doğum-ölüm 10 gün)**, **hizmetten sayılan/sayılmayan süreler**, **muafiyet (şehit kardeşi)**, **TSK'dan ayrılanların hizmet sürelerinin sayılması (üçte bir)**.
 
 ### Altın noktalar
 - **Tanımlar** — **Askerlik çağı**, erkeğin **20 yaşına** girdiği yılın 1 Ocak'ında başlar, **41 yaşına** girdiği yılın 1 Ocak'ında biter. **Yoklama kaçağı**, yoklama yılında yoklamasını yaptırmayandır. **Bakaya**, sevkini yaptırmayan veya birliğine katılmayandır. **Saklı**, 20 yaşına girdiği hâlde nüfusa kayıtlı olmayandır. **Firar**, kıtasından izinsiz **6 günden fazla** uzaklaşmaktır. **İzin tecavüzü**, izinden dönmesi gereken günden sonra **6 gün** içinde özürsüz gelmemektir. **Erbaş** onbaşı ve çavuştur, **er** rütbesizdir. **Yedek subay aday adayı** 4 yıl ve üstü, **yedek astsubay aday adayı** 2-3 yıllık yükseköğrenim mezunudur (m.3). · **Ne demek:** Askerlik çağı 20 yaşında başlar, 41 yaşında biter. Birliğinden 6 günden fazla izinsiz ayrı kalan firar etmiş sayılır. · *Tuzak:* "Askerlik çağı 18'de başlar" ifadesi yanlıştır. Doğrusu: 20.
@@ -231,7 +231,7 @@ Jandarma personel subayı sivil memur işlemleri de yürüttüğünden çıkmı�
 ## 926 sayılı TSK Personel Kanunu (personel hükümleri) — Sınav kapsamı: m.3, 4, 31-38, 79-83, 85, 93, 109, 112, 201
 
 ### Bu mevzuattan nasıl soruluyor
-Subay-astsubay terfi mekanizmasının kanunu. Çıkmış sorular: **tanımlar (en az bekleme süresi, itibari rütbe)**, **savaşta bekleme sürelerinin Cumhurbaşkanı kararıyla yarısına indirilmesi**, **lisansüstü kıdemleri (tıpta uzmanlık 2 yıl; kıdem toplamı 3 yılı aşamaz)**, **kıdem sırası (harp okulu → …)**, **astsubaylıktan subaylık (kıdemli çavuş, 4.-7. yıl, %90 sicil, yaş hadleri)**, **istifa için 15 yıl**, **yabancı ordu hizmeti için MSB izni**. Yüzdeler (%60, %70, %90, %95, %8/%4) ezber ister.
+Subay ve astsubayların terfisini düzenleyen kanundur. Çıkmış sorularda şunlar soruldu: **tanımlar (en az bekleme süresi, itibari rütbe)**, **savaşta bekleme sürelerinin Cumhurbaşkanı kararıyla yarısına indirilmesi**, **lisansüstü kıdemleri (tıpta uzmanlık 2 yıl; kıdem toplamı 3 yılı aşamaz)**, **kıdem sırası (harp okulu → …)**, **astsubaylıktan subaylık (kıdemli çavuş, 4.-7. yıl, %90 sicil, yaş hadleri)**, **istifa için 15 yıl**, **yabancı ordu hizmeti için MSB izni**. Yüzdeler (%60, %70, %90, %95, %8/%4) ezber ister.
 
 ### Altın noktalar
 - ★ çıkmış **Tanımlar** — **Rütbe**, subaylığın veya astsubaylığın başında ve bekleme süresinin sonunda kazanılan askerî unvandır. **Nasıp**, yeni rütbenin bekleme süresinin başladığı tarihtir. **Kıdem**, nasıptan itibaren geçen süre veya aynı nasıplılar arasındaki üstünlük sırasıdır. **Terfi yılı, 30 Ağustos'tan ertesi 30 Ağustos'a** kadardır. **Kademe bekleme süresi** en az bir terfi yılıdır. **Normal bekleme süresi** terfiye hak kazanmak için, **en az bekleme süresi** bundan **kısa**, **en çok bekleme süresi** rütbede en fazla kalınabilecek süredir. **Sicil tam notu 100'dür**. **Sicil notu ortalamasında** bulunulan rütbe **%100**, önceki rütbeler daha düşük yüzdeyle hesaba girer. **İtibari rütbe**, yurt dışı göreve giden personele görev süresince verilen **bir üst rütbedir** (m.3). · **Ne demek:** Sicil ortalamasında bulunulan rütbenin notu tam sayılır. Rütbe geriye gittikçe notun ağırlığı azalır. · *Örnek:* Çıkmış sorular: "normal bekleme süresinden noksan bekleyecekleri süre" → **En az bekleme süresi**; yurt dışında bir üst rütbe → **İtibari rütbe**. · *Tuzak:* "Terfi yılı 1 Ocak-31 Aralık" ifadesi yanlıştır. Doğrusu: 30 Ağustos.
@@ -299,7 +299,7 @@ Subay-astsubay terfi mekanizmasının kanunu. Çıkmış sorular: **tanımlar (e
 ## 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu — Sınav kapsamı: m.3-10, 13, 14, 15, 25, 28, 29, 37, 40, 42, 44-49, 56, 57, 60-62, 65-67, 70, 80, 81, 86-91, 102, 104
 
 ### Bu mevzuattan nasıl soruluyor
-Personel subayı emeklilik, malullük ve sağlık işlemlerinde 5510'a bakar. Çıkmış: **bakmakla yükümlü olunan çocuk yaş sınırları (18 / 20 / 25)**, **sigortalının kendini bildirme süresi (1 ay)**. Ezber isteyenler: 4/a-4/b-4/c ayrımı, işe giriş bildirgesi süreleri (önce / 15 gün), iş kazası bildirimi (3 iş günü), yaşlılık aylığı şartları (58/60 yaş, 9000/7200 gün), fiilî hizmet zammı (asker-polis 90 gün), vazife/harp malullüğü, sağlıktan yararlanma (son 1 yılda 30 gün prim), prim oranları (%21 / %2,25 / %12,5), gecikme cezası (%3), belge saklama (10 / 30 yıl).
+Personel subayı emeklilik, malullük ve sağlık işlemlerinde 5510'a bakar. Çıkmış sorularda şunlar soruldu: **bakmakla yükümlü olunan çocuk yaş sınırları (18 / 20 / 25)**, **sigortalının kendini bildirme süresi (1 ay)**. Ezberlenmesi gerekenler şunlardır: 4/a-4/b-4/c ayrımı, işe giriş bildirgesi süreleri (önce / 15 gün), iş kazası bildirimi (3 iş günü), yaşlılık aylığı şartları (58/60 yaş, 9000/7200 gün), fiilî hizmet zammı (asker ve Emniyet mensubu 90 gün), vazife/harp malullüğü, sağlıktan yararlanma (son 1 yılda 30 gün prim), prim oranları (%21 / %2,25 / %12,5), gecikme cezası (%3), belge saklama (10 / 30 yıl).
 
 ### Altın noktalar
 - ★ çıkmış **Tanımlar ve bakmakla yükümlü olunan kişi** — **Kurum**, Sosyal Güvenlik Kurumudur. **Kısa vadeli sigorta**; iş kazası, meslek hastalığı, hastalık ve analıktır. **Uzun vadeli sigorta**; malullük, yaşlılık ve ölümdür. **Hak sahibi**, sigortalı ölünce aylık alacak **eş, çocuk, ana ve babadır**. **Bakmakla yükümlü olunan kişiler** sigortalı olmayan ve aylık almayan **eş**, evli olmayan çocuk ve geçimini sigortalının sağladığı **ana ve babadır**. Çocukta yaş sınırı **18**, lisede okuyorsa **20**, üniversitede okuyorsa **25'tir**, **malul çocukta** yaş aranmaz. Bir yıl **360 gün** sayılır (m.3). · **Ne demek:** Çocuk okumuyorsa 18, lisede 20, üniversitede 25'e kadar sağlıktan yararlanır. · *Örnek:* Çıkmış soru: bakmakla yükümlü **sayılmayan** → **üniversitede okuyan 26 yaşındaki çocuk** (24 yaş üniversiteli sayılır). · *Tuzak:* "Lise öğrencisi 19 yaş sayılmaz" ifadesi yanlıştır. Doğrusu: 20'ye kadar sayılır.
@@ -383,7 +383,9 @@ Personel subayı emeklilik, malullük ve sağlık işlemlerinde 5510'a bakar. Ç
 ## JGK ve SGK Kurum Kimlik Kartı Yönetmeliği — Sınav kapsamı: m.3, 6, 7, 8
 
 ### Bu mevzuattan nasıl soruluyor
-Kısa ve nettir. Çıkmış: **kimlik kartının sürekli geri alınmasını gerektiren hâllerden olmayan** (yurt dışı lisansüstü eğitim). Üç madde ezberlenir: genel esaslar (tek kart, kayıp, müstafi), **geçici geri alma** (tutuklanma, hapis infazı, görevden uzaklaştırma, seçim için istifa, silahaltı), **sürekli geri alma** (çıkarma, rütbe geri alma, YDK ayırma, vatandaşlıktan çıkma, yedek subay terhisi, uzman erbaşın emeklilik hakkı kazanmadan ilişik kesmesi, öğrencinin ilişik kesmesi, ahlâka aykırı yaşam).
+Kısa bir yönetmeliktir. Çıkmış soruda kartın **sürekli** geri alınmasını gerektirmeyen hâl soruldu, cevap yurt dışında lisansüstü eğitimdi.
+- Önce genel esasları öğren: herkesin tek kartı vardır, kaybolan kart yenilenir ve istifa edenin hakkı hizmet süresine göre değişir.
+- Sonra **geçici** ve **sürekli** geri alma hâllerini ayır. Sınav bir listedeki hâli diğerine taşır.
 
 ### Altın noktalar
 - **Dayanak** — Yönetmelik şunlara dayanır (m.3): 2803 sayılı Kanun m.24, 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu m.23 ve JGK ve SGK **Personel Yönetmeliği m.61**. · **Ne demek:** Kimlik kartı yetkisi Personel Yönetmeliğinden gelir. · *Tuzak:* "Kıyafet Yönetmeliği m.55" dayanağı Kıyafet Yönetmeliğinindir.
@@ -416,7 +418,10 @@ Kısa ve nettir. Çıkmış: **kimlik kartının sürekli geri alınmasını ger
 ## Şehitlik Yönetmeliği — Sınav kapsamı: m.1-16
 
 ### Bu mevzuattan nasıl soruluyor
-Personel şubesi şehit işlemlerini yürütür. Çıkmış: **şehitlik altyapı standartlarını valilikler belirler**, **yurt dışı şehitlik ödeneği Ağustos sonuna kadar Dışişleri Bakanlığına**. Ezber: kimler defnedilir/edilmez (m.3), defin kararı makamları (m.4), yazılı beyan sırası (eş → en büyük reşit çocuk → ana → baba → en büyük reşit kardeş), tescil (büyükşehirde YİKOB, diğer illerde il özel idaresi), yurt içi keşif raporları Mart sonu → İçişleri.
+Çıkmış sorularda **şehitlik altyapısının standardını valiliğin belirlediği** ve **yurt dışı ödenek isteğinin ağustos sonuna kadar Dışişleri Bakanlığına gönderildiği** soruldu.
+- Kimlerin defnedileceği ve kimlerin defnedilmeyeceği (m.3) ile defin kararını kimin verdiği (m.4) sorulabilir.
+- Yazılı beyanda öncelik sırası eş, en büyük reşit çocuk, ana, baba ve en büyük reşit kardeştir.
+- Tapunun büyükşehirde YİKOB, diğer illerde il özel idaresi adına yazıldığını bil.
 
 ### Altın noktalar
 - **Amaç ve tanımlar** — Yönetmelik şehitlik yerinin belirlenmesini, tescilini, yapımını, bakımını ve **kimlerin defnedileceğini** düzenler (m.1). **Tahsis**, kamu taşınmazının **YİKOB'a veya il özel idaresine** ayrılmasıdır. **Tescil**, taşınmazın **büyükşehirde YİKOB, diğer illerde il özel idaresi** adına tapuya yazılmasıdır (m.2). · **Ne demek:** Şehitliğin tapusu büyükşehirde YİKOB'a, diğer illerde il özel idaresine aittir. · *Tuzak:* "Şehitlikler MSB adına tescil edilir" ifadesi yanlıştır.
@@ -458,7 +463,9 @@ Personel şubesi şehit işlemlerini yürütür. Çıkmış: **şehitlik altyap�
 ## Jandarma Genel Komutanlığı Kıyafet Yönetmeliği — Sınav kapsamı: m.3, 5, 9-19
 
 ### Bu mevzuattan nasıl soruluyor
-Çıkmış: **yazlık-kışlık kıyafet zamanı: Ankara'da JGK, diğer illerde il J.K. teklifi üzerine valilik**. Genel esaslar (m.5) uzun ama sorulabilir: sakal-bıyık-favori yasağı, kadın saçı, başörtüsü, şapka mesafesi (1-1,5 parmak), atkı (2 parmak), çorap rengi, çanta (sol el), sarhoşluk, sakız-poşet yasağı, dövme yasağı (2025 eklendi). Tasarım Lojistik K., işaretler Personel Başkanlığı; işaret-sembolleri **personel kendisi** temin eder (erbaş-er hariç).
+Çıkmış soruda **yazlık ve kışlık kıyafete geçiş zamanını** kimin belirlediği soruldu. Ankara'da JGK, diğer illerde il jandarma komutanlığının teklifiyle valilik belirler.
+- 5. madde uzundur ve her cümlesi sorulabilir. Sakal ve bıyık yasağını, başlık mesafesini, çantanın sol elle taşınmasını ve dövme yasağını öğren.
+- Kıyafeti Lojistik Komutanlığı tasarlar, işaretleri Personel Başkanlığı belirler. Er ve erbaş dışındaki personel işaretini **kendisi** alır.
 
 ### Altın noktalar
 - **Dayanak** — Yönetmelik 2803 sayılı Kanun m.24'e ve JGK ve SGK **Personel Yönetmeliği m.55'e** dayanır (m.3). · **Ne demek:** Personel Yönetmeliğinin 55. maddesi kıyafetin, 61. maddesi kimlik kartının dayanağıdır. · *Tuzak:* İki dayanak maddesi çapraz sorulabilir.
@@ -501,7 +508,10 @@ Personel şubesi şehit işlemlerini yürütür. Çıkmış: **şehitlik altyap�
 ## Ordu Evleri, Askerî Gazinolar, Kışla Gazinoları ve Vardiya Yatakhaneleri ile Eğitim Merkezleri Yönetmeliği — Sınav kapsamı: m.6-11, 14-17, 22
 
 ### Bu mevzuattan nasıl soruluyor
-Çıkmış: **m.22'de tesis ihtiyaçlarının karşılanması ve kaynağın tahsisini yürüten birim → İhtiyaç Değerlendirme ve Kaynak Tahsis Komisyonu**. Ezber: kuruluş **MSB izniyle** (211 m.98-99), yönetim kurulu **3 asil 2 yedek, 1 yıl, kıdemli başkan**, her tesise **müdür**, üye aidatı **binde birden az olamaz**, denetim türleri (6), idari denetleme yılda **en az 2**, özel denetleme asgari **kolordu (JGK/SGK için tugay)**.
+Çıkmış soruda tesislere para dağıtan birim soruldu, cevap **İhtiyaç Değerlendirme ve Kaynak Tahsis Komisyonuydu**.
+- Tesis **MSB izniyle** kurulur. Yönetim kurulu **3 asil ve 2 yedek** üyedir, görev 1 yıldır ve en kıdemli üye başkandır.
+- Üye aidatı **binde birden az olamaz**.
+- Altı denetim türü vardır. İdari denetleme yılda **en az 2 kez** yapılır, özel denetlemeyi jandarmada **en az tugay** seviyesi yaptırır.
 
 ### Altın noktalar
 - **Kuruluş** — Orduevi, askerî gazino, kışla gazinosu ve vardiya yatakhanesi, personelin sosyal ihtiyacı ve barınması için **211 sayılı Kanun m.98'e** göre **Millî Savunma Bakanlığının izniyle** kurulur. **Özel, yerel ve kış eğitim merkezleri** de **m.99'a** göre MSB izniyle kurulur. İşleyişi **MSB** belirler. Tesisler **askerî bina ve askerî mahal** sayılır. Aynı üst komutanlığa bağlı tesislerden biri diğerinin içinde işletilebilir (m.6). · **Ne demek:** Orduevi açmak MSB izni ister. · *Tuzak:* "Orduevi Kuvvet Komutanlığı izniyle kurulur" ifadesi yanlıştır. Doğrusu: MSB.
@@ -542,7 +552,10 @@ Personel şubesi şehit işlemlerini yürütür. Çıkmış: **şehitlik altyap�
 ## Jandarma Kantin Yönetmeliği — Sınav kapsamı: m.3, 5-13, 18-21, 23, 24, 35-45, 49-54
 
 ### Bu mevzuattan nasıl soruluyor
-Çıkmış 4 soru: **kantin heyeti teşkili (başkan subay + muhasip + mutemet = en az 3; en az 1 astsubay; muhasip-mutemet aynı kişide birleşemez; seçimle 1 yıl, atamayla en fazla 3 yıl)**, **sermaye kaynakları (borç verme amacıyla kullanılamaz)**, **muaddel cetveli**. Ezber: kuruluş izni (en az tugay/bölge komutanlığınca JGK'dan izin), aynı birlikte tek kantin, aday sayısı asil üyenin 3 katı, seçim yarıdan bir fazla, kapatma JGK onayı, sermaye artışı TÜFE (en fazla %4), avans ay sonuna kadar, kredili alım sermayenin 3 katı, hazine payı %1 (ayın 20'si), üst komutanlık payı ≤%10 (ayın 10'u), idari denetleme yılda 2.
+Bu yönetmelikten dört soru çıktı. Konular **kantin heyetinin kuruluşu**, **sermayenin kaynakları** ve **muaddel cetvelidir**.
+- Heyet en az 3 kişidir: subay başkan, muhasip ve mutemet. En az biri astsubay olur, muhasip ve mutemet aynı kişi olamaz. Seçilen 1 yıl, atanan en çok 3 yıl görev yapar.
+- Kuruluş iznini JGK'dan en az tugay veya bölge komutanlığı ister. Aynı birlikte tek kantin kurulur.
+- Oranları ve günleri öğren: sermaye artışı en çok %4, hazine payı %1 (ayın 20'si), üst komutanlık payı en çok %10 (ayın 10'u).
 
 ### Altın noktalar
 - **Dayanak ve kuruluş** — Yönetmelik, **2803 sayılı Kanunun** 19. ve ek 8. maddelerine dayanır (m.3). Personelin zorunlu ihtiyaçlarını ucuz ve kolay sağlamak için her birlikte kantin kurulabilir; **dayanıklı tüketim malları** bunun dışındadır. Aynı birlikte birden fazla kantin kurulamaz, ihtiyaç olursa **şube** açılır. Kantin, en az **tugay, bölge veya eşiti komutanlığın Jandarma Genel Komutanlığından izin almasından** sonra kurulur. Kapalı ve güvenli yerde kurulur; arazide araçta veya çadırda da çalışabilir (m.5). · **Ne demek:** Dayanıklı tüketim malı, buzdolabı gibi uzun süre kullanılan maldır ve kantinde satılmaz. · *Tuzak:* "Aynı birlikte birden fazla kantin kurulabilir" denir.
@@ -597,7 +610,11 @@ Personel şubesi şehit işlemlerini yürütür. Çıkmış: **şehitlik altyap�
 ## JGK Subay, Astsubay ve Uzman Jandarma Atama Yönetmeliği — Sınav kapsamı: m.1-53 (tam metin)
 
 ### Bu mevzuattan nasıl soruluyor
-Personel branşının kalbi. Çıkmış: **atanma istekleri (m.18 — karşılıklı yer değiştirme YOK)**, **görevden ayrı kalınan sürelerin 120 günü hizmet süresinden sayılır (m.25)**. Ezber: tanımlar (genel atama dönemi Mayıs-Ekim, sıralı hizmet bölgesi = 4. ve 5. derece, emre/nokta atama, temdit/erteleme), hizmet bölgesi asgari 2 yıl, nüfusa kayıtlı il yasağı (4 milyon / 1 milyon istisnası), atama teklifi makamları, 5 dereceli bölge, sıralı bölge 2 yıl olan hâller, 120 gün kuralları, erteleme hâlleri, temdit en fazla 4, çıkış hesabı (43800 / 1095 / 730 puan, katsayılar, 31 Aralık / 30 Eylül), atama yetkisi İçişleri Bakanı, kura muafiyeti (%1, 10 kişi), sağlık mazereti (3 yıl akıl-ruh, 4+1 yıl tüp bebek), eş durumu, çocuk eğitimi (24 yaş), vefat-boşanma (2 hak), şehit yakını (2 hak), ilişik kesme 10 gün / katılış 24 saat-15 gün.
+Personel branşının en önemli yönetmeliğidir. Çıkmış sorularda **iki kişinin anlaşıp yer değiştiremeyeceği (m.18)** ve **görevden ayrı kalınan sürenin 120 gününün sayılacağı (m.25)** soruldu.
+- Tanımları öğren: genel atama dönemi mayıs ile ekim arasıdır, sıralı hizmet bölgesi 4 ve 5. derecedir. Emre atama ile nokta atama, erteleme ile temdit karıştırılır.
+- Süreleri ve puanları öğren: her bölgede en az 2 yıl kalınır, süre en çok 4 kez uzatılır, 43.800, 1.095 ve 730 puan ayrı hesaplardır.
+- Çıkış tarihi 1, 2 ve 3. bölgede 31 Aralık, sıralı bölgede 30 Eylül'dür.
+- Atamayı İçişleri Bakanı onaylar. Sağlık, eş, çocuk, ölüm ve şehit yakınlığı nedeniyle tanınan hakların sayısı sorulabilir.
 
 ### Altın noktalar
 - **Kapsam ve dayanak** — Yönetmelik JGK'daki **subay, sözleşmeli subay, astsubay, sözleşmeli astsubay, uzman jandarma ve yükümlü personeli** (yedek subay ve yedek astsubay) kapsar. **Cumhurbaşkanlığı kararnamesiyle veya Cumhurbaşkanının onayıyla yapılan atamalar kapsam dışıdır** (m.2). Dayanağı 2803 sayılı Kanun m.13, 13/A ve 14 ile Personel Yönetmeliği m.10-14'tür (m.3). · **Ne demek:** Uzman erbaş bu yönetmelikte yok; general atamaları da yok. · *Tuzak:* "Uzman erbaşları da kapsar" ifadesi yanlıştır.
@@ -678,7 +695,11 @@ Personel branşının kalbi. Çıkmış: **atanma istekleri (m.18 — karşılı
 ## Astsubay Sicil Yönetmeliği — Sınav kapsamı: m.1-57, 59, 62-64, 66, 68, 71-80, 82-84
 
 ### Bu mevzuattan nasıl soruluyor
-Doğrudan çıkmış soru yok; ancak 926'nın terfi-sicil soruları (%60, %90, %95, %8/%4, kıdem sırası) bu yönetmelikten de sorulabilir. Ezber hattı: **sicil üstleri (1. sicil üstü en az başçavuş; astsubay 2.-3. sicil üstü olamaz)**, **3 ay birlikte çalışma şartı (1 ay mazeret sayılır)**, **sicil 2 Mayıs'ta düzenlenir, 30 Mayıs'ta personel başkanlığında; 30 Ağustos'ta düzenlenmiş sayılır**, **kategori notları (93/85/71/59,99)**, **sicil notu = 95'e tahvil + FYDT 5**, **20 puan fark → kurul**, **%60 altı kademe yok**, **yetersizlik: 10 yılda 3 kez %60 altı (4 farklı sicil üstü)**, **başçavuşun 3. yıl ortalaması %60 altı → istifade edilemez**, **üstün başarı %95 + %90 ortalama, %8/%4, en fazla 3 defa**, **savaş takdirnamesi 2 yıl kıdem**, **rütbe kademeliliği 3 yıl + %60**, **yükseköğrenim intibakı (3 yıl → 1, 4 yıl → 2, 5 yıl → 2+1, 6 yıl → 2+2)**.
+Bu yönetmelikten doğrudan soru çıkmadı. 926 sayılı Kanunun terfi ve sicil soruları buradaki bilgilerle de çözülür.
+- **Sicil üstünü** öğren: birinci sicil üstü en az başçavuştur, astsubay ikinci veya üçüncü sicil üstü olamaz ve en az 3 ay birlikte çalışmak gerekir.
+- **Tarihleri** öğren: sicil 2 Mayıs'ta düzenlenir, 30 Mayıs'a kadar teslim edilir, 30 Ağustos'ta düzenlenmiş sayılır.
+- **Notları** öğren: kategoriler 93, 85, 71 ve 59,99 puandır. %60'ın altında kademe ilerlemez, on yılda üç kez %60'ın altında kalan ayrılır.
+- **Üstün başarı** için her yıl %95, ortalamada %90 aranır ve bu haktan en çok 3 kez yararlanılır.
 
 ### Altın noktalar
 - **Tanımlar** — Rütbe, nasıp, kıdem ve bekleme süresi 926 sayılı Kanundaki anlamdadır. **Fiilî bekleme süresi**, rütbede gerçekten geçirilen süredir. **Terfi yılı 30 Ağustos'tan 30 Ağustos'adır**. **Sicil alma eğilimi**, en az **beş yıllık** notu olan astsubayın alışılmış not aralığıdır: ortalamaya **standart sapmanın üç katı** eklenip çıkarılarak bulunur. **Rütbe kademeliliği**, **üç yılını** dolduran başçavuşun kademeli başçavuş, kıdemli başçavuşun kademeli kıdemli başçavuş olmasıdır. **Sicil notu**, sicil belgesi notlarının ortalaması ile fiziki yeterlik notunun toplamıdır ve **tam notu 100'dür**. Kategori notları şöyledir: **ÜSTÜN BAŞARILI 93, BAŞARILI 85, YETERLİ 71, YETERSİZ 59,99** (m.3). · **Ne demek:** Sicil üstü kategori işaretler, bilgisayar bunu nota çevirir. Üstün başarılı 93, başarılı 85, yeterli 71, yetersiz 59,99 puandır. · *Tuzak:* "Yetersiz kategorisi 60 puandır" ifadesi yanlıştır. Puan 59,99'dur ve bu not kademe ilerlemesini keser.
@@ -762,7 +783,12 @@ Doğrudan çıkmış soru yok; ancak 926'nın terfi-sicil soruları (%60, %90, %
 ## Subay Sicil Yönetmeliği — Sınav kapsamı: m.1-45, 56-85, 87, 88, 90, 93-96, 98, 100, 103-119, 121-123
 
 ### Bu mevzuattan nasıl soruluyor
-Doğrudan çıkmış soru yok; 926 üzerinden sorulan terfi konuları (savaşta bekleme indirimi, kıdemler, kıdem sırası, astsubaylıktan subaylık, üstün başarı) burada ayrıntılanır. Astsubay Sicil Yönetmeliğiyle **aynı iskelet**: sicil üstleri (1. sicil üstü en az **üsteğmen**; KKK'da en az **bölük komutanı / kısım amiri**), 3 ay-1 ay kuralı, 2 Mayıs-30 Mayıs (albay ve general terfi sırasında **1 Nisan-30 Nisan**), 93/85/71/59,99, 95 + FYDT 5 (general/amiralde FYDT yok), 20 puan fark, %60 kademe, 10 yılda 3 kez %60 altı (teğmen hariç), üstün başarı üsteğmen-yüzbaşı-binbaşı %95/%90, %8/%4, 3 kez; **rütbe kıdemliliği**: albay 2 yıl, üsteğmen-yüzbaşı-binbaşı 3 yıl, %60; **generallerde kıt'a görevi**: korgeneral için 20 ay, orgeneral için 30 ay; **kadrosuzluk**: yüzbaşı 21., binbaşı 22., yarbay 25. yıl, bekleyenler %10'u geçemez; **astsubaylıktan subaylık** (m.105-114): sınav %80 meslek + %20 genel kültür, 70 puan, ceza puanı 0,118 katsayı, Şubat sonu müracaat, Nisan sonu liste; **lisansüstü kıdemleri** (m.116); **fakülte fazla süresi** (m.117).
+Bu yönetmelikten doğrudan soru çıkmadı. 926 sayılı Kanundan sorulan terfi, kıdem ve astsubaylıktan subaylığa geçiş konuları burada ayrıntılı anlatılır.
+- Yapısı Astsubay Sicil Yönetmeliğine benzer, **farkları** öğren: birinci sicil üstü en az **üsteğmen** rütbesinde bölük komutanıdır. Albay ve generalin terfi sicili **1-30 Nisan'da** düzenlenir. General ve amiralde fiziki yeterlik notu yoktur.
+- **Kıdemlilik** için albay 2 yıl, üsteğmen, yüzbaşı ve binbaşı 3 yıl bekler.
+- **Kıt'a görevi** korgeneral için 20 ay, orgeneral için 30 aydır.
+- **Boş kadro bekleme** sınırı yüzbaşıda 21, binbaşıda 22, yarbayda 25. hizmet yılıdır.
+- **Astsubaylıktan subaylık** sınavının %80'i meslek bilgisi, %20'si genel kültürdür.
 
 ### Altın noktalar
 - **Tanımlar ve farklar** — Subay yönetmeliğinde tanımlar astsubaydakine benzer (m.3). **Rütbe kıdemliliği**, **2 yılını** dolduran **albayın kıdemli albay**, **3 yılını** dolduran **binbaşı, yüzbaşı ve üsteğmenin** kıdemli binbaşı, yüzbaşı ve üsteğmen olmasıdır. **Sicil notu**, sicil üstlerinin notlarının ortalaması ile fiziki yeterlik notunun toplamıdır, **general ve amiralde fiziki yeterlik eklenmez**. **General ve amiralin ortalaması** yalnız bulunduğu rütbenin notlarından hesaplanır. Kategori notları **93, 85, 71 ve 59,99'dur**. · **Ne demek:** Kıdemlilik için albay 2 yıl, diğer rütbeler 3 yıl bekler. General ve amiralin notuna fiziki yeterlik eklenmez. · *Tuzak:* "Kıdemli albaylık için 3 yıl" ifadesi yanlıştır. Doğrusu: 2.
