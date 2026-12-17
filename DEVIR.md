@@ -2,6 +2,13 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
+- **Genel Kültür:** kalan 76 kartın resmi Google Flow'da (aboneliğe dahil, 0 kredi) çizildi. 28 konunun bütün kartları resimli. Her resim okundu, 10 kadar hatalı yazı ya da nesne düzeltildi, test hesabıyla indirilip kıyaslandı.
+- **Hat:** istek `scratchpad/gk/flow/g*.txt` → Flow sohbeti ("stil-kart" eki) → pano → `flow_ac.py` (sayfadaki sıra istek sırası DEĞİL, başlıktan eşle) → `baslik.py` → `yerlestir.py`. Küçük levha yazısı `flow/levha.py` ile yeniden yazılır.
+- **Açılış animasyonu:** kıvılcım ankaya dönüşür, kanat çırpar, logoya oturur (2,7 sn). Yalnız `yeni-logo` bayrağı açık olanlarda. Üç seçenek başkana gönderildi (A uygulamada), seçimi bekleniyor. Telefonda ÖLÇÜLMEDİ, tarayıcıda izlendi.
+- **Mülakat sayfası:** aşağıda devamı olduğunu gösteren düğme eklendi (f8e2f21).
+- **Mağazalar (17 Ara 05:50):** Play 1.0.48 (75) incelemeyi geçti, %20 yayında, politika görevi 0. App Store 1.0.48 (78) inceleme bekliyor. Apple postası (ITMS-90725) yalnız Nisan 2027 uyarısı, ILERI_PLAN madde 11.
+
 ## 📚 17 ARA SABAH: ALTIN ÖZET DİLİ + EKSİK TARAMASI DENETİMİ (49e49f5 ve öncesi)
 - **Başkanın isteği:** kitaplardaki bozuk Türkçe düzelsin, Eksik Taraması kanıtlı denetlensin.
 - **Kitaplar (müşterek, jandarma, MEBS, havacılık, personel):** hüküm, "Ne demek", "Tuzak", örnek ve giriş metinleri tam cümleye çevrildi; 29 kanundaki yanlış hükümler düzeltildi. Uzun hüküm madde madde basılıyor. PDF'ler basıldı (269/234/82/34/80 sayfa), **SUNUCUYA YÜKLENMEDİ, başkanın "yay" demesi bekleniyor.** Yükleme: `scripts/altin-ozet-yukle.mjs`.

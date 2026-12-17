@@ -70,6 +70,11 @@
 - Başkan (16 Ara 2026): "bu iş bitince hatırlat mülakat hazırlık ekranı yapacaz". Bu iş = Genel Kültür konuları (Anayasa, Atatürk İlkeleri ve öbürleri).
 - Genel Kültür bitince başkana HATIRLAT. İçeriği ve yeri henüz konuşulmadı.
 
+## 11. Apple: Nisan 2027 derleme şartı
+- Apple postası (ITMS-90725, 17 Ara 2026): Nisan 2027'den itibaren yüklenen paketler iOS 27 SDK ile derlenmiş olmalı. Yalnız uyarı; 1.0.48 incelemesini durdurmuyor.
+- Mart 2027'de yapılacak: Expo sürümü ve derleme kalıbı birlikte güncellenir (şimdiki SDK 54 sabit, başkan onayı gerekir).
+- Google'da karşılığı: Şubat 2027'ye kadar kod karartma en az %25 (şimdi %1) ve eski NDK ile derlenmiş kitaplıklar (16 KB cihaz uyarısı).
+
 ---
 ## Ekleme geçmişi
 - 21 Kas 2026 — liste açıldı (madde 1-6).
@@ -77,3 +82,5 @@
 - 3 Ara 2026 — madde 8 eklendi: bütün uygulama yatay da çalışsın.
 - 3 Ara 2026 — madde 9 eklendi: kodlama alanı (görsel hafıza teknikleriyle ek çalışma bölümü).
 - 16 Ara 2026 — madde 10 eklendi: mülakat hazırlık ekranı (Genel Kültür bitince hatırlat).
+
+- 17 Ara 2026 — madde 11 eklendi: Apple Nisan 2027 ve Google Şubat 2027 şartları.

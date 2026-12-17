@@ -19,7 +19,14 @@ for a in sys.argv[1:]:
         y1=y
     if y0<71: y0=0
     h=y1-y0+1; renk=tuple(int(v) for v in np.median(k[y0+8:y1-8],axis=0)); d=ImageDraw.Draw(i); d.rectangle((0,y0,W,y1),fill=renk)
-    n=len(s); pay=h*.11; kat=(h-2*pay)/n; b=int(min(kat*.86,H*.05))
-    F=lambda t,b:next(ImageFont.truetype(INTER,z) for z in range(b,8,-1) if d.textlength(t,font=ImageFont.truetype(INTER,z))<=W*.94)
-    for j,t in enumerate(s): d.text((W/2,y0+pay+kat*(j+.5)),t,font=F(t,b),fill='white',anchor='mm')
-    i.save(f'ham/{a}.webp',quality=94); print(a,y0,y1,s)
+    # Ana başlık her zaman alt başlıktan büyük; uzun başlık yer varsa iki satıra iner.
+    E=lambda t,b:next((z for z in range(int(b),8,-1) if d.textlength(t,font=ImageFont.truetype(INTER,z))<=W*.92),9)
+    def yerles(L):
+        b=min(E(t,H*.05) for t in L); u=min(E(s[1],H*.05),int(b*.7)) if len(s)>1 else 0
+        o=min(1,h*.8/((len(L)*b+u)*1.18)); return int(b*o),int(u*o),L
+    k=s[0].split(' '); A2=[yerles([s[0]])]+[yerles([' '.join(k[:j]),' '.join(k[j:])]) for j in range(1,len(k))]
+    b,u,L=max(A2,key=lambda x:(x[0]-(6 if len(x[2])>1 else 0)))
+    y=y0+(h-(len(L)*b+u)*1.18)/2
+    for t,z in [(t,b) for t in L]+([(s[1],u)] if u else []):
+        d.text((W/2,y+z*.59),t,font=ImageFont.truetype(INTER,z),fill='white',anchor='mm'); y+=z*1.18
+    i.save(f'ham/{a}.webp',quality=94); print(a,y0,y1,b,u,L)
