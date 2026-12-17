@@ -957,7 +957,7 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
     if (ilk) setTimeout(basla, 350); // pencere kapansın, telefonun mikrofon izni onun üstüne gelmesin
   };
   const suruyor = kayit.durum === 'kayit';
-  const ad = suruyor ? 'Kaydı bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden kaydet') : TANIMA_VAR ? 'Konuşmaya başla' : 'Sesini kaydet';
+  const ad = suruyor ? 'Bitir' : kayit.durum === 'hazir' ? (TANIMA_VAR ? 'Yeniden anlat' : 'Yeniden konuş') : TANIMA_VAR ? 'Konuşmaya başla' : 'Konuş, komisyon dinlesin';
   return (
     <Kart style={s.mikKart}>
       <Bas
@@ -973,7 +973,7 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
         <MaterialCommunityIcons name={suruyor ? 'stop' : 'microphone'} size={38} color={R.beyaz} />
       </Bas>
       <Yazi boyut={16} agirlik="cokKalin" renk={suruyor ? R.kirmiziKoyu : R.yesilKoyu} style={s.rakam}>
-        {suruyor ? `${TANIMA_VAR ? 'Seni dinliyor' : 'Kaydediyor'} ${sure(kayit.saniye)}` : ad}
+        {suruyor ? `${TANIMA_VAR ? 'Seni dinliyor' : 'Dinliyor'} ${sure(kayit.saniye)}` : ad}
       </Yazi>
       {suruyor && kayit.metin ? (
         <Yazi boyut={15} style={[s.orta, s.metin]}>
@@ -982,7 +982,7 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
       ) : null}
       {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? (dinleAcik && izin ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Kaydın telefonunda durur, sorudan çıkınca silinir.')}
+        {kayit.hata ?? (dinleAcik && izin ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Sesin bir yere gönderilmez, sorudan çıkınca silinir.')}
       </Yazi>
       {dinleAcik && izin != null && !suruyor ? (
         <Bas onPress={() => setSor(true)} accessibilityRole="button" hitSlop={10} style={s.izinBag}>

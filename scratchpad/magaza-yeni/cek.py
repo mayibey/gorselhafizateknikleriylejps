@@ -12,12 +12,13 @@ class S(http.server.SimpleHTTPRequestHandler):
   def log_message(s,*a): pass
 h=http.server.ThreadingHTTPServer(('127.0.0.1',PORT),functools.partial(S,directory=dist)); threading.Thread(target=h.serve_forever,daemon=True).start()
 ON="localStorage.setItem('jsps.tanitim.tamam','1');localStorage.setItem('jsps.brans','jandarma');localStorage.setItem('jsps.rutbe','asb');localStorage.setItem('jsps.mulakat.premium-pencere','2026-12-17');localStorage.setItem('jsps.mulakat.secim',JSON.stringify({gecis:'uzman-asb',brans:'jandarma'}));"
-E=[('1-ana','',[]),('2-mulakat','mulakat',[]),('3-komisyon','mulakat?zarf=1',[('bekle',2500)]),('4-konular','mevzuat',[]),('5-kart','akis?lawId=1',[('tikla','Anladım')]),('6-soru','sinav?lawId=1&test=0',[('tikla','Anladım')]),('7-denemeler','tatbikat',[])]
+E=[('1-ana','',[]),('2-mulakat','mulakat',[]),('3-komisyon','mulakat?zarf=1',[('bekle',2500)]),('4-konular','mevzuat',[]),('5-kart','akis?lawId=1',[('tikla','Anladım')]),('6-soru','sinav?lawId=1&test=0',[('tikla','Anladım'),('bekle',800),('sik','B'),('bekle',800)]),('7-denemeler','tatbikat',[])]
 E+=[('8-degerlendirme','mulakat?zarf=1',[('bekle',2500),('yaz','Komutanım, ben Ahmet Yılmaz. Altı yıldır asayiş timinde görev yapıyorum.'),('tikla','Cevabımı değerlendir'),('bekle',2500)]),
  ('9-zor','mulakat?zarf=1&zor=1',[('bekle',2500)]),
  ('10-deneme','sinav?genel=1',[('tikla','Anladım'),('bekle',1500),('tikla','Kendi yorumunu katarak'),('bekle',800)]),
  ('11-kart2','akis?lawId=1',[('tikla','Anladım'),('tikla','Öğrendim'),('bekle',1500)])]
 E+=[('k%d'%i,'akis?lawId=%d'%i,[('tikla','Anladım'),('bekle',1500)]) for i in range(2,9)]
+E+=[('12-oyunlar','er-meydani',[('bekle',2500)]),('13-altin','altin-ozet',[('bekle',2500)])]
 if len(sys.argv)>2: E=[e for e in E if e[0] in sys.argv[2].split(',')]
 with sync_playwright() as p:
   b=p.chromium.launch(executable_path='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe')
@@ -28,6 +29,7 @@ with sync_playwright() as p:
     for t,v in adim:
       try:
         if t=='tikla': g.get_by_text(v,exact=True).last.click()
+        elif t=='sik': g.get_by_text(v,exact=True).first.click()
         elif t=='bekle': g.wait_for_timeout(v)
         elif t=='yaz': g.locator('textarea,input').last.fill(v)
         elif t=='kaydir': g.mouse.move(215,466); g.mouse.wheel(0,v)

@@ -1259,7 +1259,7 @@ export const EMIR_SORU_SAYILARI: Record<string, Record<number, number>> = {
   "personel": {
     "75": 46,
     "76": 56,
-    "105": 34,
+    "105": 35,
     "106": 12,
     "109": 25,
     "110": 29,
