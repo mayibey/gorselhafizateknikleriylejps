@@ -17,7 +17,7 @@ import { ActivityIndicator, StyleSheet, useWindowDimensions, View } from 'react-
 import Svg, { Circle } from 'react-native-svg';
 
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
-import { butunSorular, KONULAR, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
+import { butunSorular, girisSorusu, KONULAR, ZARF_DAVETI, ZARFTAN_CIKMAZ, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
 import { KonusanUye } from '@/components/mulakat/konusan-uye';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Girdi, Kart, Pencere, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
@@ -104,7 +104,7 @@ export default function MulakatEkrani() {
   if (p.prova) return <ProvaEkrani secim={secim} deneme={deneme} />;
   if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} kilitli={kilitli && !ucretsizIdler(secim).has(p.kart)} />;
   const konu = KONULAR.find((x) => x.k === p.konu);
-  if (p.zarf) return <ZarfEkrani secim={secim} konu={konu?.k ?? null} deneme={deneme} />;
+  if (p.zarf) return konu ? <ZarfEkrani secim={secim} konu={konu.k} deneme={deneme} /> : <KomisyonAkisi secim={secim} deneme={deneme} />;
   if (konu) return <KonuEkrani secim={secim} konu={konu.k} kilitli={kilitli} />;
   if (p.hepsi) return <HepsiEkrani secim={secim} kilitli={kilitli} />;
   return <AnaEkran secim={secim} />;
@@ -533,12 +533,41 @@ function HepsiEkrani({ secim, kilitli }: { secim: Secim; kilitli: boolean }) {
 /** Dört kapalı zarf: önce hiç çalışılmamış sorular, bitince hepsi yeniden karışır. Parçalı sorular zarfa girmez. */
 async function zarfDagit(secim: Secim, konu: Konu | null, haric: string | null): Promise<MulakatSorusu[]> {
   const calisilan = await calisilanOku();
-  const havuz = sorular(secim).filter((k) => !k.parca && (!konu || k.konu === konu) && k.id !== haric);
+  const havuz = sorular(secim).filter((k) => !k.parca && !ZARFTAN_CIKMAZ.has(k.id) && (!konu || k.konu === konu) && k.id !== haric);
   const karis = (l: MulakatSorusu[]) => l.map((k) => ({ k, r: Math.random() })).sort((a, b) => a.r - b.r).map((x) => x.k);
   return [...karis(havuz.filter((k) => !calisilan.includes(k.id))), ...karis(havuz.filter((k) => calisilan.includes(k.id)))].slice(0, 4);
 }
 
-function ZarfEkrani({ secim, konu, deneme }: { secim: Secim; konu: Konu | null; deneme?: boolean }) {
+/**
+ * KOMİSYONUN KARŞISINA ÇIK (17 Ara, başkan): gerçek mülakat sırası. Önce komisyon "kendini tanıt" der,
+ * sonra "zarf çek" der, zarftaki soruyu sorar. Hak (ücretsiz deneme) giriş sorusunda düşer.
+ */
+function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
+  const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf'>('giris');
+  const giris = useMemo(() => girisSorusu(secim.gecis, bransAdi(secim.brans)), [secim]);
+  useEffect(() => {
+    if (deneme) void denemeKullan();
+  }, [deneme]);
+  if (adim === 'giris')
+    return <KartAkisi key="giris" kart={giris} baslik="Komisyon" alt="Açılış" onKapat={anaya} sonMetin="Devam" onBitti={() => setAdim('davet')} />;
+  if (adim === 'davet')
+    return (
+      <YeniSayfa baslik="Komisyon" alt="Sıra zarfta" onGeri={anaya} geriIkon="close" altSabit={<Dugme metin="Zarflara geç" sagIkon="chevron-right" onPress={() => setAdim('zarf')} />}>
+        <KonusanUye yedek={false} video={null} konum={() => 0} konusuyor={false} />
+        <Kart style={s.soruKart}>
+          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
+            {ZARF_DAVETI}
+          </Yazi>
+        </Kart>
+        <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
+          Masada kapalı zarflar var. Birini seç, içindeki soruyu komisyon üyesi sana okusun.
+        </Yazi>
+      </YeniSayfa>
+    );
+  return <ZarfEkrani secim={secim} konu={null} deneme={deneme} sayilmis />;
+}
+
+function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean }) {
   const [zarflar, setZarflar] = useState<MulakatSorusu[]>([]);
   const [secili, setSecili] = useState<number | null>(null);
   const [acik, setAcik] = useState<MulakatSorusu | null>(null);
@@ -590,7 +619,7 @@ function ZarfEkrani({ secim, konu, deneme }: { secim: Secim; konu: Konu | null; 
             disabled={secili !== null}
             onPress={() => {
               hafifDokun();
-              if (deneme) void denemeKullan();
+              if (deneme && !sayilmis) void denemeKullan();
               setSecili(i);
             }}
             accessibilityRole="button"

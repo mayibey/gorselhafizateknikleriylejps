@@ -274,3 +274,27 @@ export function butunSorular(gecis: Gecis, brans: string, bransAd: string): Mula
     })),
   ]).map((k) => ({ ...k, noktalar: noktalar(k.id) }));
 }
+
+/**
+ * MÜLAKAT AÇILIŞI (17 Ara, başkan: "önce bir girsin, kendini tanıt desin, sonra zarf çek desin").
+ * Komisyonun ilk sorusu hep budur; zarftan çıkmaz.
+ */
+export const GIRIS_SORUSU = 'Hoş geldin, otur. Kendini kısaca tanıtır mısın?';
+export const ZARF_DAVETI = 'Teşekkür ederiz. Şimdi önündeki zarflardan birini çek bakalım.';
+export function girisSorusu(gecis: Gecis, bransAd: string): MulakatSorusu {
+  const h = HEDEF[gecis];
+  return {
+    id: 'giris-tanit', konu: 'kisi', tur: 'tanitim', soru: GIRIS_SORUSU, takip: [],
+    adimlar: ['Adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${h} olmak istediğini söyleyip bitir.`],
+    ornek: `Komutanım, adım Ahmet Yılmaz. ${bransAd} branşında görev yapıyorum. Meslek yüksekokulunu bitirdikten sonra göreve başladım, şu an bir ilçe komutanlığında görevliyim. Görevim sırasında ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
+    noktalar: [
+      { ad: 'Adını söyledin', kok: 'ad' },
+      { ad: 'Branşını söyledin', kok: 'branş' },
+      { ad: 'Görevinden söz ettin', kok: 'görev' },
+      { ad: 'Neden istediğini söyledin', kok: 'iste' },
+    ],
+  };
+}
+
+/** Zarftan ÇIKMAYAN sorular: açılış ve kapanış soruları yerinde sorulur (17 Ara: ilk soru "sonunda sormak istediğin" çıkmıştı). */
+export const ZARFTAN_CIKMAZ = new Set(['z-dusun-12', 'z-kisi-12']);

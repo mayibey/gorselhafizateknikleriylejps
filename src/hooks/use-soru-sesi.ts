@@ -13,7 +13,7 @@ import { soruDosyasi, soruSesiGetir, soruSesiHazirMi } from '@/lib/mulakat-ses';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
 /** Hazır ses bu sürede inmezse telefonun sesi okur. */
-const BEKLE_MS = 3000;
+const BEKLE_MS = 6000; // kayıtlı ses bu kadar beklenir, gelmezse soru yazılı kalır
 
 export type SoruSesi = {
   konusuyor: boolean;
@@ -89,16 +89,13 @@ export function useSoruSesi(soru: string): SoruSesi {
       if (t === no.current) sus();
     };
     let telefonda = false;
+    // ROBOT SES YOK (17 Ara, başkan: "kadın sesi robot olmuş, adam başladı kadına döndü"): kayıtlı ses gelmezse
+    // telefonun sesi ve yedek resim KULLANILMAZ; soru yazılı kalır, süre başlar.
     const telefon = () => {
       if (t !== no.current || telefonda) return;
       telefonda = true;
       temizle.current?.();
-      // Telefonda Türkçe ses yoksa bitiş haberi gelmeyebilir; süre sayacı beklemesin.
-      const z = setTimeout(bit, 4000 + soru.length * 110);
-      temizle.current = () => clearTimeout(z);
-      setYedek(true);
-      setTur('telefon');
-      Speech.speak(soru, { language: 'tr-TR', rate: 0.95, onDone: bit, onError: bit });
+      sus();
     };
     if (!dosya) return telefon();
     const cal = (u: string) => {

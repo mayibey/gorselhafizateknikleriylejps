@@ -35,7 +35,8 @@ const KILIT = Deno.env.get('KILIT_AKTIF') !== '0';
 // sürüm zaten aynı içeriği her kullanıcının cihazında taşıyor. (8 Ağu 2026)
 // 'tarama-ucretsiz': Harekât Merkezi'nin İÇERİKSİZ sürümü (soru metni/özet notu yok, yalnız sayılar) — üye olmayan
 // içeride gezer, soru çözmeye/özete basınca ödeme ekranı (30 Eyl 2026). Tam sürüm 'tarama/' premium kalır.
-const UCRETSIZ_KLASOR = ['tck', 'brtck', 'oyun', 'tarama-ucretsiz']; // her zaman serbest klasörler (istemci UCRETSIZ ile hizalı)
+// 'mulakat': komisyonun soru SESLERİ ve videoları (cevap yok). Premium olmayan 3 ücretsiz provada robot sese düşmesin (17 Ara, başkan).
+const UCRETSIZ_KLASOR = ['tck', 'brtck', 'oyun', 'tarama-ucretsiz', 'mulakat']; // her zaman serbest klasörler (istemci UCRETSIZ ile hizalı)
 const ucretsizMi = (yol: string) => UCRETSIZ_KLASOR.includes(yol.split('/')[0]);
 
 // ÖNİZLEME (3 Ara 2026): yeni kart görselleri önce YALNIZ belirli hesaplara (başkan) gösterilir.
