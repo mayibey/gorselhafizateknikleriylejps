@@ -14,6 +14,8 @@ type Soru = [soru: string, cevap: string, takip?: string];
 export const KONULAR: {
   k: Konu;
   ad: string;
+  /** Ana sayfadaki kutuda görünen açıklayıcı ad (17 Ara, başkan: "başlıklar daha açıklayıcı olsun"). */
+  uzun: string;
   alt: string;
   ikon: 'account-heart-outline' | 'comment-quote-outline' | 'flag-outline' | 'bookshelf' | 'newspaper-variant-outline' | 'head-question-outline' | 'earth' | 'badge-account-outline' | 'compass-outline' | 'book-open-page-variant-outline';
   tur: Tur;
@@ -21,7 +23,7 @@ export const KONULAR: {
   sorular: Soru[];
 }[] = [
   {
-    k: 'kisi', ad: 'Seni tanımak için', alt: 'Neden istiyorsun, nasıl birisin', ikon: 'account-heart-outline', tur: 'tanitim',
+    k: 'kisi', ad: 'Seni tanımak için', uzun: 'Kendini tanıtma ve neden bu meslek', alt: 'Neden istiyorsun, nasıl birisin', ikon: 'account-heart-outline', tur: 'tanitim',
     adimlar: ['Soruya ilk cümlede cevap ver.', 'Kendi hayatından bir örnek söyle.', 'Kısa kes, gerisini onlar sorar.'],
     sorular: [
       ['Asker olmayı, bu mesleği neden seçtin?', 'Düzenli bir hayatı ve insanlara yardım etmeyi sevdiğim için seçtim. Göreve başlayınca vatandaşın en zor anında yanında olmanın nasıl bir duygu olduğunu gördüm. Bugün yeniden seçecek olsam yine aynı mesleği seçerim.', 'Mesleğin en zor yanı sence nedir?'],
@@ -40,19 +42,19 @@ export const KONULAR: {
   },
   // Bu üç konunun soruları mulakat.ts'ten gelir (branşa ve geçişe göre değişir).
   {
-    k: 'brans', ad: 'Branşın', alt: 'Ne iş yaparsın, ne değişiyor', ikon: 'badge-account-outline', tur: 'gelisim',
+    k: 'brans', ad: 'Branşın', uzun: 'Branşın ve yaptığın iş', alt: 'Ne iş yaparsın, ne değişiyor', ikon: 'badge-account-outline', tur: 'gelisim',
     adimlar: ['İşini, bilmeyen birine anlatır gibi söyle.', 'Kendi yaptığın bir işi örnek ver.', 'Görevine katkısını söyle.'], sorular: [],
   },
   {
-    k: 'liderlik', ad: 'Liderlik ve ani durum', alt: 'Böyle bir olayda ne yaparsın', ikon: 'compass-outline', tur: 'liderlik',
+    k: 'liderlik', ad: 'Liderlik ve ani durum', uzun: 'Liderlik ve zor anlar', alt: 'Böyle bir olayda ne yaparsın', ikon: 'compass-outline', tur: 'liderlik',
     adimlar: ['Önce can güvenliğini sağla.', 'Durumu anla ve üstüne bildir.', 'Görev dağıt, kimin ne yapacağını söyle.', 'Sonucu takip et.'], sorular: [],
   },
   {
-    k: 'ozet', ad: 'Okuduğunu özetleme', alt: 'Kısa bir parçayı oku, anlat', ikon: 'book-open-page-variant-outline', tur: 'metin',
+    k: 'ozet', ad: 'Okuduğunu özetleme', uzun: 'Parçayı oku, kendi sözünle anlat', alt: 'Kısa bir parçayı oku, anlat', ikon: 'book-open-page-variant-outline', tur: 'metin',
     adimlar: ['Parçayı bir kez baştan sona oku.', 'Önce ana fikri, sonra iki destekleyici bilgiyi söyle.', 'Günlük hayattan ya da görevden bir örnekle bitir.'], sorular: [],
   },
   {
-    k: 'atasozu', ad: 'Atasözü ve deyim', alt: 'Ne anlatıyor, açıkla', ikon: 'comment-quote-outline', tur: 'metin',
+    k: 'atasozu', ad: 'Atasözü ve deyim', uzun: 'Atasözü ve deyim yorumlama', alt: 'Ne anlatıyor, açıkla', ikon: 'comment-quote-outline', tur: 'metin',
     adimlar: ['Sözün gerçek anlamını tek cümleyle söyle.', 'Günlük hayattan ya da görevden bir örnek ver.', 'Senin bundan çıkardığın dersi söyle.'],
     sorular: [
       ['"Bir elin nesi var, iki elin sesi var" ne anlatır?', 'Tek başına yapılan işin sınırlı kaldığını, birlikte çalışınca sonucun büyüdüğünü anlatır. Bir arama görevinde tek kişi günlerce dolaşır, iyi dağılmış bir ekip aynı yeri birkaç saatte tarar. Ekip içinde herkes işini bilirse güç de artar.', 'Her işi ekiple yapmak doğru mudur?'],
@@ -79,7 +81,7 @@ export const KONULAR: {
     ],
   },
   {
-    k: 'inkilap', ad: 'Atatürk ilkeleri ve inkılaplar', alt: 'Ne demek, neden önemli', ikon: 'flag-outline', tur: 'metin',
+    k: 'inkilap', ad: 'Atatürk ilkeleri ve inkılaplar', uzun: 'Atatürk ilkeleri ve inkılaplar', alt: 'Ne demek, neden önemli', ikon: 'flag-outline', tur: 'metin',
     adimlar: ['Kavramı tek cümleyle, kendi sözünle tanımla.', 'Bir inkılap ya da örnek söyle.', 'Bugün neden önemli olduğunu ekle.'],
     sorular: [
       ['Cumhuriyetçilik ne demektir?', 'Egemenliğin millete ait olması ve yöneticilerin seçimle gelmesi demektir. Saltanatın kaldırılması ve 29 Ekim 1923’te Cumhuriyet’in ilan edilmesi bu ilkenin temel adımlarıdır. Bugün oy kullanmamız bu ilkenin sonucudur.', 'Cumhuriyet ile demokrasi aynı şey midir?'],
@@ -102,7 +104,7 @@ export const KONULAR: {
     ],
   },
   {
-    k: 'kitap', ad: 'Kitap ve kültür', alt: 'Ne okudun, ne öğrendin', ikon: 'bookshelf', tur: 'gelisim',
+    k: 'kitap', ad: 'Kitap ve kültür', uzun: 'Okuduğun kitaplar ve kültür', alt: 'Ne okudun, ne öğrendin', ikon: 'bookshelf', tur: 'gelisim',
     adimlar: ['Kitabın adını ve yazarını söyle.', 'Konusunu iki cümlede özetle.', 'Sende ne bıraktığını anlat.'],
     sorular: [
       ['En son hangi kitabı okudun? Ne anlatıyor?', 'Sabahattin Ali’nin Kuyucaklı Yusuf romanını okudum. Anne ve babası öldürülen Yusuf’un, kasabadaki güçlü insanların haksızlıklarıyla mücadelesini anlatıyor. Adalet gecikince insanın nasıl çaresiz kaldığını düşündürdü. (Gerçekten okuduğun kitabı anlat.)', 'Kitabın sonu nasıl bitiyor?'],
@@ -116,7 +118,7 @@ export const KONULAR: {
     ],
   },
   {
-    k: 'guncel', ad: 'Güncel konular', alt: 'Ne düşünüyorsun', ikon: 'newspaper-variant-outline', tur: 'gundem',
+    k: 'guncel', ad: 'Güncel konular', uzun: 'Gündem ve güncel olaylar', alt: 'Ne düşünüyorsun', ikon: 'newspaper-variant-outline', tur: 'gundem',
     adimlar: ['Konuyu iki cümlede özetle.', 'Bir yararını ya da sorununu söyle.', 'Siyasi tartışmaya girmeden kendi yorumunu ekle.'],
     sorular: [
       ['Türkiye’nin en önemli sorunu sence nedir?', 'Tek bir sorun seçmem gerekirse eğitim derim, çünkü diğer sorunların çoğu ona bağlı. İyi eğitim alan insan daha verimli çalışır, kuralları bilir ve kolay kandırılmaz. Çözümün uzun zaman isteyeceğini de biliyorum.', 'Yetkin olsa ilk ne yapardın?'],
@@ -134,7 +136,7 @@ export const KONULAR: {
     ],
   },
   {
-    k: 'dusun', ad: 'Düşündüren sorular', alt: 'Doğru cevap tek değil, yolun önemli', ikon: 'head-question-outline', tur: 'liderlik',
+    k: 'dusun', ad: 'Düşündüren sorular', uzun: 'Tek doğrusu olmayan sorular', alt: 'Doğru cevap tek değil, yolun önemli', ikon: 'head-question-outline', tur: 'liderlik',
     adimlar: ['Acele etme, soruyu gerekirse tekrar et.', 'Kararını söyle.', 'Neden öyle düşündüğünü iki cümleyle açıkla.'],
     sorular: [
       ['Batan bir gemide altı kişi var, filikada dört kişilik yer var. Nasıl karar verirsin?', 'Önce herkesi kurtaracak bir yol ararım. Can yeleği, tahta ya da sırayla tutunma olabilir. Yol yoksa çocuklara ve yardıma muhtaç olanlara öncelik veririm ve kendimi son sıraya koyarım. Böyle bir kararı makama ya da paraya göre vermem.', 'Kendini geride bırakman doğru mu, seni bekleyen bir ailen var?'],
@@ -152,7 +154,7 @@ export const KONULAR: {
     ],
   },
   {
-    k: 'kultur', ad: 'Genel kültür', alt: 'Tarih, coğrafya, vatandaşlık', ikon: 'earth', tur: 'gundem',
+    k: 'kultur', ad: 'Genel kültür', uzun: 'Genel kültür: tarih, coğrafya', alt: 'Tarih, coğrafya, vatandaşlık', ikon: 'earth', tur: 'gundem',
     adimlar: ['Bildiğin cevabı doğrudan söyle.', 'Bir cümle ekleyip konuyu açıkla.', 'Bilmiyorsan tahmin etme, bilmediğini söyle.'],
     sorular: [
       ['Türkiye’nin kara komşuları hangileridir?', 'Sekiz kara komşumuz var: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye. En uzun kara sınırımız Suriye iledir.'],

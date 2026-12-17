@@ -30,7 +30,7 @@ import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
-import { calisildiYaz, calisilanOku, provalarOku, provaYaz, secimOku, secimYaz, type Prova, type Secim } from '@/lib/mulakat-kayit';
+import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku, provaYaz, secimOku, secimYaz, UCRETSIZ_PROVA, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
 import { sorulariHazirla } from '@/lib/mulakat-ses';
@@ -64,7 +64,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 export default function MulakatEkrani() {
   const acik = useKisiselOzellik('mulakat');
   const { premium, yukleniyor } = useUyelik();
-  const p = useLocalSearchParams<{ sec?: string; nasil?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string }>();
+  const p = useLocalSearchParams<{ sec?: string; nasil?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
     useCallback(() => {
@@ -81,7 +81,9 @@ export default function MulakatEkrani() {
   // PREMIUM'A ÖZEL (başkan, 16 Ara 2026): zarf ve prova ödeme ekranına gider. Soru listeleri herkese açılır
   // ama premium olmayan soruyu ve cevabı yıldızlı görür. Bağlantıyla doğrudan gelen de buradan geçer.
   const kilitli = !premium;
-  if (kilitli && !yukleniyor && (p.prova || p.zarf)) return <Redirect href="/paywall" />;
+  // 17 Ara: premium olmayan UCRETSIZ_PROVA kez "deneme" ile girer (hak ana ekranda düşülür).
+  const deneme = kilitli && !!p.deneme;
+  if (kilitli && !yukleniyor && (p.prova || p.zarf) && !deneme) return <Redirect href="/paywall" />;
   if (secim === undefined || (kilitli && yukleniyor && (p.prova || p.kart || p.zarf || p.konu || p.hepsi)))
     return (
       <YeniSayfa baslik="Mülakat Hazırlık" onGeri={geriDon}>
@@ -99,10 +101,10 @@ export default function MulakatEkrani() {
       />
     );
   if (p.nasil) return <NasilGecer secim={secim} />;
-  if (p.prova) return <ProvaEkrani secim={secim} />;
-  if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} kilitli={kilitli} />;
+  if (p.prova) return <ProvaEkrani secim={secim} deneme={deneme} />;
+  if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} kilitli={kilitli && !ucretsizIdler(secim).has(p.kart)} />;
   const konu = KONULAR.find((x) => x.k === p.konu);
-  if (p.zarf) return <ZarfEkrani secim={secim} konu={konu?.k ?? null} />;
+  if (p.zarf) return <ZarfEkrani secim={secim} konu={konu?.k ?? null} deneme={deneme} />;
   if (konu) return <KonuEkrani secim={secim} konu={konu.k} kilitli={kilitli} />;
   if (p.hepsi) return <HepsiEkrani secim={secim} kilitli={kilitli} />;
   return <AnaEkran secim={secim} />;
@@ -171,16 +173,25 @@ function AnaEkran({ secim }: { secim: Secim }) {
   const g = gecisOf(secim.gecis);
   const { premium, yukleniyor } = useUyelik();
   const kilitli = !premium && !yukleniyor;
-  const prova = (yol: Href) => router.push(kilitli ? '/paywall' : yol);
+  const [kullanilan, setKullanilan] = useState(UCRETSIZ_PROVA);
+  const kalan = Math.max(0, UCRETSIZ_PROVA - kullanilan);
+  const prova = (yol: string) => {
+    if (!kilitli) return router.push(yol as Href);
+    if (kalan === 0) return router.push('/paywall');
+    setKullanilan(kullanilan + 1);
+    void denemeKullan();
+    router.push(`${yol}&deneme=1` as Href);
+  };
   const liste = useMemo(() => sorular(secim), [secim]);
   const [calisilan, setCalisilan] = useState<string[]>([]);
   const [son, setSon] = useState<Prova | null>(null);
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
-      void Promise.all([calisilanOku(), provalarOku()]).then(([c, pr]) => {
+      void Promise.all([calisilanOku(), provalarOku(), denemeSayisiOku()]).then(([c, pr, d]) => {
         if (iptal) return;
         setCalisilan(c);
+        setKullanilan(d);
         setSon(pr.find((x) => x.gecis === secim.gecis) ?? null);
       });
       return () => {
@@ -195,7 +206,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   return (
     <YeniSayfa baslik="Mülakat Hazırlık" devam="Devamı aşağıda" onGeri={geriDon}>
       <IzinPenceresi
-        acik={KAYIT_VAR && premium && dinleAcik && izin === null}
+        acik={KAYIT_VAR && (premium || kalan > 0) && dinleAcik && izin === null}
         kapanmaz
         onKapat={() => {}}
         onSec={(v) => {
@@ -233,9 +244,19 @@ function AnaEkran({ secim }: { secim: Secim }) {
           </View>
         </View>
         <View style={s.ikili}>
-          <Dugme metin={kilitli ? "Premium'a geç" : 'Karşısına çık'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => prova('/mulakat?zarf=1')} style={s.anaDugme} />
-          <Dugme tur="ikinci" kucuk ikon={kilitli ? 'lock' : 'timer-sand'} metin={provaAdi} onPress={() => prova('/mulakat?prova=1')} style={s.esnek} />
+          <Dugme
+            metin={!kilitli ? 'Karşısına çık' : kalan > 0 ? 'Ücretsiz dene' : "Premium'a geç"}
+            ikon={kilitli && kalan === 0 ? 'lock-open-variant' : 'play'}
+            onPress={() => prova('/mulakat?zarf=1')}
+            style={s.anaDugme}
+          />
+          <Dugme tur="ikinci" kucuk ikon={kilitli && kalan === 0 ? 'lock' : 'timer-sand'} metin={provaAdi} onPress={() => prova('/mulakat?prova=1')} style={s.esnek} />
         </View>
+        {kilitli ? (
+          <Yazi boyut={12.5} agirlik="yari" renk={R.altinKoyu} style={s.orta}>
+            {kalan > 0 ? `Premium olmadan ${UCRETSIZ_PROVA} ücretsiz prova hakkın var. Kalan: ${kalan}` : 'Ücretsiz prova hakların bitti.'}
+          </Yazi>
+        ) : null}
       </View>
 
       <Bas
@@ -278,12 +299,12 @@ function AnaEkran({ secim }: { secim: Secim }) {
                 router.push({ pathname: '/mulakat', params: { konu: x.k } });
               }}
               accessibilityRole="button"
-              accessibilityLabel={kilitli ? `${x.ad}, ${bu.length} soru, premium'a özel` : `${x.ad}, ${bu.length} soru, ${biten} tamam`}
+              accessibilityLabel={kilitli ? `${x.uzun}, ${bu.length} soru` : `${x.uzun}, ${bu.length} soru, ${biten} tamam`}
               style={s.kutu}>
               <MaterialCommunityIcons name={x.ikon} size={22} color={R.altinKoyu} />
               <View style={s.esnek}>
                 <Yazi boyut={13.5} agirlik="kalin" numberOfLines={2} style={s.kutuAd}>
-                  {x.ad}
+                  {x.uzun}
                 </Yazi>
                 {biten === bu.length && !kilitli ? (
                   <Yazi boyut={12} agirlik="yari" renk={R.yesil}>Tamam</Yazi>
@@ -383,14 +404,24 @@ function useCalisilan(): string[] {
   return calisilan;
 }
 
-/** Premium olmayana soru ve cevap yıldızlı görünür: harfler gizli, uzunluk ve noktalama belli. */
+/** Premium olmayana kilitli soru ve cevap: her kelimenin ilk harfi görünür, gerisi yıldız (17 Ara, başkan). */
 // Soru işareti yanındaki yıldızlar yazı tipinde aşağı kaydığı için nokta ve virgül dışındaki imler atılır.
-const yildizla = (m: string) => m.replace(/[;:?!"“”'’()]/g, '').replace(/[^\s.,]/g, '*');
+const yildizla = (m: string) =>
+  m.replace(/[;:?!"“”'’()]/g, '').replace(/\S+/g, (w) => w[0] + w.slice(1).replace(/[^.,]/g, '*'));
 
-function SoruListesi({ liste, calisilan, kilitli }: { liste: MulakatSorusu[]; calisilan: string[]; kilitli: boolean }) {
+/** Premium olmayana her konunun ilk iki sorusu açık (17 Ara, başkan). */
+const ACIK_SORU = 2;
+function ucretsizIdler(secim: Secim): Set<string> {
+  const l = sorular(secim);
+  return new Set(KONULAR.flatMap((x) => l.filter((k) => k.konu === x.k).slice(0, ACIK_SORU).map((k) => k.id)));
+}
+
+function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim: Secim; liste: MulakatSorusu[]; calisilan: string[]; kilitli: boolean }) {
+  const acik = useMemo(() => ucretsizIdler(secim), [secim]);
   return (
     <Kart style={s.listeKart}>
       {liste.map((k, i) => {
+        const kilitli = tumuKilitli && !acik.has(k.id);
         const tamam = !kilitli && calisilan.includes(k.id);
         return (
           <Bas
@@ -400,11 +431,16 @@ function SoruListesi({ liste, calisilan, kilitli }: { liste: MulakatSorusu[]; ca
               router.push({ pathname: '/mulakat', params: { kart: k.id } });
             }}
             accessibilityRole="button"
-            accessibilityLabel={kilitli ? `${i + 1}. soru, premium'a özel` : `${k.soru}${tamam ? ', çalışıldı' : ''}`}
+            accessibilityLabel={kilitli ? `${i + 1}. soru, premium üyelere açık` : `${k.soru}${tamam ? ', çalışıldı' : ''}. En uygun cevabı görmek için dokun`}
             style={[s.satir, i > 0 && s.ustCizgi]}>
-            <Yazi boyut={15} agirlik="yari" renk={kilitli ? R.soluk : R.metin} style={s.esnek}>
-              {kilitli ? yildizla(k.soru) : k.soru}
-            </Yazi>
+            <View style={s.esnek}>
+              <Yazi boyut={15} agirlik="yari" renk={kilitli ? R.soluk : R.metin}>
+                {kilitli ? yildizla(k.soru) : k.soru}
+              </Yazi>
+              <Yazi boyut={12.5} agirlik="kalin" renk={kilitli ? R.altinKoyu : R.yesil}>
+                {kilitli ? 'En uygun cevap premium üyelere açık' : 'En uygun cevabı görmek için dokun'}
+              </Yazi>
+            </View>
             <MaterialCommunityIcons name={kilitli ? 'lock' : tamam ? 'check-circle' : 'chevron-right'} size={kilitli ? 19 : 22} color={kilitli ? R.altinKoyu : tamam ? R.yesil : R.soluk} />
           </Bas>
         );
@@ -422,7 +458,7 @@ function KilitNotu() {
     <View style={s.kilitNot}>
       <MaterialCommunityIcons name="lock" size={20} color={R.altinKoyu} />
       <Yazi boyut={14} style={[s.esnek, s.karneNeden]}>
-        Sorular ve örnek cevapları hazır. Premium üyeler hepsini açık görür.
+        Her konunun ilk iki sorusu ve cevabı açık. Premium üyeler bütün soruları ve cevapları görür.
       </Yazi>
     </View>
   );
@@ -457,7 +493,7 @@ function KonuEkrani({ secim, konu, kilitli }: { secim: Secim; konu: Konu; kilitl
           </View>
         ) : null}
       </Kart>}
-      <SoruListesi liste={liste} calisilan={calisilan} kilitli={kilitli} />
+      <SoruListesi secim={secim} liste={liste} calisilan={calisilan} kilitli={kilitli} />
       <Yazi boyut={12.5} renk={R.soluk}>
         {BIZIM_NOT}
       </Yazi>
@@ -484,7 +520,7 @@ function HepsiEkrani({ secim, kilitli }: { secim: Secim; kilitli: boolean }) {
         return bu.length === 0 ? null : (
           <View key={b.k} style={s.aralikli}>
             <Bolum ad={b.ad} />
-            <SoruListesi liste={bu} calisilan={calisilan} kilitli={kilitli} />
+            <SoruListesi secim={secim} liste={bu} calisilan={calisilan} kilitli={kilitli} />
           </View>
         );
       })}
@@ -503,7 +539,7 @@ async function zarfDagit(secim: Secim, konu: Konu | null, haric: string | null):
   return [...karis(havuz.filter((k) => !calisilan.includes(k.id))), ...karis(havuz.filter((k) => calisilan.includes(k.id)))].slice(0, 4);
 }
 
-function ZarfEkrani({ secim, konu }: { secim: Secim; konu: Konu | null }) {
+function ZarfEkrani({ secim, konu, deneme }: { secim: Secim; konu: Konu | null; deneme?: boolean }) {
   const [zarflar, setZarflar] = useState<MulakatSorusu[]>([]);
   const [secili, setSecili] = useState<number | null>(null);
   const [acik, setAcik] = useState<MulakatSorusu | null>(null);
@@ -534,8 +570,9 @@ function ZarfEkrani({ secim, konu }: { secim: Secim; konu: Konu | null }) {
         baslik="Zarf çek"
         alt={konuOf(acik.konu).ad}
         onKapat={anaya}
-        sonMetin="Yeni zarf çek"
+        sonMetin={deneme ? 'Bitir' : 'Yeni zarf çek'}
         onBitti={() => {
+          if (deneme) return anaya(); // ücretsiz hak tek zarf
           setSon(acik.id);
           setSecili(null);
           setAcik(null);
@@ -1017,7 +1054,7 @@ const ortalama = (l: (CevapPuani | null)[]): number | null => {
   return p.length ? Math.round(p.reduce((a, b) => a + b, 0) / p.length) : null;
 };
 
-function ProvaEkrani({ secim }: { secim: Secim }) {
+function ProvaEkrani({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   const g = gecisOf(secim.gecis);
   const [deste, setDeste] = useState<MulakatSorusu[] | null>(null);
   const [sira, setSira] = useState(0);
@@ -1096,7 +1133,7 @@ function ProvaEkrani({ secim }: { secim: Secim }) {
       altSabit={
         <View style={s.ikili}>
           <Dugme tur="ikinci" metin="Bitir" onPress={anaya} style={s.esnek} />
-          <Dugme metin="Yeni prova" onPress={basla} style={s.esnek} />
+          {deneme ? null : <Dugme metin="Yeni prova" onPress={basla} style={s.esnek} />}
         </View>
       }>
       {puan === null ? null : (

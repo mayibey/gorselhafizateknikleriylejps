@@ -11,6 +11,7 @@ const CALISILAN = 'jsps.mulakat.calisilan';
 /** `prova` (eski ad) kişinin kendine verdiği puandı, artık okunmaz. */
 const PROVA = 'jsps.mulakat.prova2';
 const SES = 'jsps.mulakat.ses';
+const DENEME = 'jsps.mulakat.deneme';
 
 export type Secim = { gecis: Gecis; brans: string };
 export type Prova = { tarih: string; gecis: Gecis; puan: number };
@@ -46,3 +47,10 @@ export async function provaYaz(p: Prova): Promise<void> {
 /** Sorular kendiliğinden sesli sorulsun mu? */
 export const sesAcikOku = () => oku<boolean>(SES, (x): x is boolean => typeof x === 'boolean', true);
 export const sesAcikYaz = (acik: boolean) => yaz(SES, acik);
+
+/** ÜCRETSİZ PROVA (17 Ara, başkan): premium olmayan en çok 3 kez zarf ya da prova açabilir. Yalnız cihazda sayılır. */
+export const UCRETSIZ_PROVA = 3;
+export const denemeSayisiOku = () => oku<number>(DENEME, (x): x is number => typeof x === 'number', 0);
+export async function denemeKullan(): Promise<void> {
+  await yaz(DENEME, (await denemeSayisiOku()) + 1);
+}
