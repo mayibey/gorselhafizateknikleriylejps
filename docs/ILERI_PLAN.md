@@ -75,6 +75,13 @@
 - Mart 2027'de yapılacak: Expo sürümü ve derleme kalıbı birlikte güncellenir (şimdiki SDK 54 sabit, başkan onayı gerekir).
 - Google'da karşılığı: Şubat 2027'ye kadar kod karartma en az %25 (şimdi %1) ve eski NDK ile derlenmiş kitaplıklar (16 KB cihaz uyarısı).
 
+## 12. Sanal gerçeklik gözlüğüyle mülakat (seneye)
+- Fikir Bahattin Çelebi'den (17 Ara 2026): mülakat sanal gerçeklik gözlüğüyle yapılsın, komisyon odasındaymış gibi olsun. Başkan: seneye gözlükleri toplu alıp uygulamayla birlikte satalım.
+- Araştırma (17 Ara, sitelerin arama sonuçları, kesin teklif değil): telefon takılan Shinecon G12/G13 (kafa bantlı, lens ayarlı) Trendyol'da 1.040-1.100 TL; Çin'den toplu alımda 10-15 $/adet görünüyor (gümrük, vergi, kargo hariç, doğrulanmadı). Meta Quest 3S 21-23 bin TL, öğrenciye pahalı, Türkiye resmî garantisi belirsiz.
+- Uygulamada gereken: ekranı ikiye bölen gözlük modu (mevcut düz videolar kullanılır), dokunmadan kullanım (sesle ya da küçük kumandayla). Mağazaya yeni sürüm ister.
+- Satış: ithalat, fatura, CE, Türkçe kılavuz, 2 yıl yasal garanti bizde; önce mali müşavire danışılır.
+- İlk adım: 5-10 adet alıp ekiple dene (gözlük içinde mikrofon duyuyor mu, 15 dakikada baş ağrıtıyor mu). Satış kararı seneye.
+
 ---
 ## Ekleme geçmişi
 - 21 Kas 2026 — liste açıldı (madde 1-6).
@@ -84,3 +91,4 @@
 - 16 Ara 2026 — madde 10 eklendi: mülakat hazırlık ekranı (Genel Kültür bitince hatırlat).
 
 - 17 Ara 2026 — madde 11 eklendi: Apple Nisan 2027 ve Google Şubat 2027 şartları.
+- 17 Ara 2026 — madde 12 eklendi: sanal gerçeklik gözlüğüyle mülakat ve gözlük satışı (seneye).
