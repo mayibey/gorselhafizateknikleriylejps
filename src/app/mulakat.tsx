@@ -19,7 +19,7 @@ import Svg, { Circle } from 'react-native-svg';
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
 import { butunSorular, GIRIS_SORUSU, GIRIS_TAKIP, girisSorusu, KONULAR, ozelTanitim, ZARF_DAVETI, ZARFTAN_CIKMAZ, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
 import { KonusanUye } from '@/components/mulakat/konusan-uye';
-import { GelisimCizelgesi, KonusmaKarnesiKart, PremiumMulakatPenceresi, usePremiumPenceresi } from '@/components/mulakat/premium-parcalar';
+import { GelisimCizelgesi, KonusmaKarnesiKart, PremiumMulakatPenceresi } from '@/components/mulakat/premium-parcalar';
 import { TanitimFormu } from '@/components/mulakat/tanitim-formu';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Girdi, Kart, Pencere, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
@@ -27,7 +27,7 @@ import { SecimIzgara, SecimKarti } from '@/components/yeni-ui/secim';
 import { SEED_BRANCHES } from '@/db/seed';
 import { useDinletmeIzni } from '@/hooks/use-dinletme-izni';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
-import { KAYIT_VAR, mikrofonIzniIste, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
+import { KAYIT_VAR, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
 import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
@@ -80,7 +80,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 export default function MulakatEkrani() {
   const acik = useKisiselOzellik('mulakat');
   const { premium, yukleniyor } = useUyelik();
-  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string }>();
+  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string; giris?: string; calis?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
     useCallback(() => {
@@ -116,11 +116,12 @@ export default function MulakatEkrani() {
         }}
       />
     );
+  if (p.giris) return <GirisSecimi />;
   if (p.nasil) return <NasilGecer secim={secim} />;
   if (p.tanitim) return kilitli ? <Redirect href="/paywall" /> : <TanitimFormu gecis={secim.gecis} bransAd={bransAdi(secim.brans)} brans={secim.brans} />;
   // Zor komisyon yalnız premiumda; ücretsiz deneme normal komisyonla açılır.
   if (p.prova) return <KomisyonAkisi secim={secim} deneme={deneme} zor={!!p.zor && !kilitli} />; // eski bağlantı: prova artık tek tip mülakat
-  if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} kilitli={kilitli && !ucretsizIdler(secim).has(p.kart)} />;
+  if (p.kart) return <TekKart key={p.kart + (p.calis ?? '')} secim={secim} id={p.kart} calis={!!p.calis} kilitli={kilitli && !ucretsizIdler(secim).has(p.kart)} />;
   const konu = KONULAR.find((x) => x.k === p.konu);
   if (p.zarf) return konu ? <ZarfEkrani secim={secim} konu={konu.k} deneme={deneme} /> : <KomisyonAkisi secim={secim} deneme={deneme} zor={!!p.zor && !kilitli} />;
   if (konu) return <KonuEkrani secim={secim} konu={konu.k} kilitli={kilitli} />;
@@ -191,25 +192,16 @@ function AnaEkran({ secim }: { secim: Secim }) {
   const g = gecisOf(secim.gecis);
   const { premium, yukleniyor } = useUyelik();
   const kilitli = !premium && !yukleniyor;
-  const [kullanilan, setKullanilan] = useState(UCRETSIZ_PROVA);
-  const kalan = Math.max(0, UCRETSIZ_PROVA - kullanilan);
-  const prova = (yol: string) => {
-    if (!kilitli) return router.push(yol as Href);
-    if (kalan === 0) return router.push('/paywall');
-    // Hak, zarf seçilince ya da prova başlayınca düşer (ZarfEkrani / ProvaEkrani); ekranı açıp çıkan hak kaybetmez.
-    router.push(`${yol}&deneme=1` as Href);
-  };
   const liste = useMemo(() => sorular(secim), [secim]);
   const [calisilan, setCalisilan] = useState<string[]>([]);
   const [provalar, setProvalar] = useState<Prova[]>([]);
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
-      sorulariHazirla([GIRIS_SORUSU, ZARF_DAVETI]); // "Karşısına çık"a basınca ilk ses beklemesin
-      void Promise.all([calisilanOku(), provalarOku(), denemeSayisiOku()]).then(([c, pr, d]) => {
+      sorulariHazirla([GIRIS_SORUSU, ZARF_DAVETI]); // "Mülakata gir"e basınca ilk ses beklemesin
+      void Promise.all([calisilanOku(), provalarOku()]).then(([c, pr]) => {
         if (iptal) return;
         setCalisilan(c);
-        setKullanilan(d);
         setProvalar(pr.filter((x) => x.gecis === secim.gecis));
       });
       return () => {
@@ -217,23 +209,10 @@ function AnaEkran({ secim }: { secim: Secim }) {
       };
     }, [secim.gecis]),
   );
-  // İZİN BÖLÜM AÇILIRKEN BİR KEZ (başkan): önce yapay zekâ izni, hemen ardından telefonun mikrofon izni.
-  const dinleAcik = useKisiselOzellik('mulakat-dinle');
-  const [izin, setIzin] = useDinletmeIzni();
-  const izinAcik = KAYIT_VAR && (premium || kalan > 0) && dinleAcik && izin === null;
-  const [tanit, setTanit] = usePremiumPenceresi(kilitli, izinAcik);
+  // SADE GİRİŞ (17 Ara, başkan: "girişte 2-3 şey ekranı kapatıyor"): açılışta pencere yok. Yapay zekâ izni
+  // mülakat başlarken, mikrofon izni ilk kayıtta sorulur; normal / zor seçimi "Mülakata gir"den sonra gelir.
   return (
     <YeniSayfa baslik="Mülakat Hazırlık" devam="Devamı aşağıda" onGeri={geriDon}>
-      <PremiumMulakatPenceresi acik={tanit} onKapat={() => setTanit(false)} />
-      <IzinPenceresi
-        acik={izinAcik}
-        kapanmaz
-        onKapat={() => {}}
-        onSec={(v) => {
-          setIzin(v);
-          setTimeout(() => void mikrofonIzniIste(), 500); // pencere kapansın, telefonun izni onun üstüne gelmesin
-        }}
-      />
       <Bas
         onPress={() => {
           hafifDokun();
@@ -250,87 +229,30 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
       </Bas>
 
-      {/* SIĞDIRMA (17 Ara, başkan): resim küçük köşe resmi oldu, konular iki sütunlu kutu → ekran tek bakışta görünür. */}
       <View style={s.komisyon}>
         <View style={s.komisyonUst}>
           <Image source={KOMISYON} style={s.komisyonKucuk} contentFit="cover" contentPosition="top" accessible={false} />
           <View style={s.komisyonYazi}>
             <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityRole="header">
-              Komisyon sana sorsun
+              Komisyonun karşısına çık
             </Yazi>
             <Yazi boyut={13} renk={R.soluk}>
-              Komisyon üyesi soruyu yüksek sesle sorar, sen de gerçek mülakattaki gibi konuşarak cevap verirsin. Açılış sorusu ve üç zarf sorulur. Her cevabından sonra puanını, neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.
+              Komisyon soruyu sesli sorar, sen konuşarak cevap verirsin.
             </Yazi>
           </View>
         </View>
-        <View style={s.ikili}>
-          <Dugme
-            metin={!kilitli ? 'Mülakata gir' : kalan > 0 ? 'Ücretsiz mülakata gir' : "Premium'a geç"}
-            ikon={kilitli && kalan === 0 ? 'lock-open-variant' : 'play'}
-            onPress={() => prova('/mulakat?zarf=1')}
-            style={s.anaDugme}
-          />
-        </View>
         <Dugme
-          tur="ikinci"
-          ikon={kilitli ? 'lock' : 'fire'}
-          metin={kilitli ? 'Zor komisyon (premium)' : 'Zor komisyonla gir'}
-          onPress={() => router.push((kilitli ? '/paywall' : '/mulakat?zarf=1&zor=1') as Href)}
+          metin="Mülakata gir"
+          ikon="play"
+          onPress={() => {
+            hafifDokun();
+            router.push('/mulakat?giris=1');
+          }}
         />
-        {!kilitli ? (
-          <Yazi boyut={12.5} renk={R.soluk} style={s.orta}>
-            Zor komisyon gerçeği gibi: düşünmeni beklemez, uzatırsan lafını keser, her cevabın arkasından sıkıştırır. Puanın en sonda.
-          </Yazi>
-        ) : null}
-        {kilitli ? (
-          <Yazi boyut={12.5} agirlik="yari" renk={R.altinKoyu} style={s.orta}>
-            {kalan > 0 ? `Premium olmadan ${UCRETSIZ_PROVA} ücretsiz mülakat hakkın var. Kalan: ${kalan}` : 'Ücretsiz mülakat hakların bitti.'}
-          </Yazi>
-        ) : null}
-        {kilitli ? <Dugme tur="sade" kucuk ikon="star-circle-outline" metin="Premium mülakatta neler var?" onPress={() => setTanit(true)} /> : null}
       </View>
 
-      <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
-      <Bas
-        onPress={() => {
-          hafifDokun();
-          router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1');
-        }}
-        accessibilityRole="button"
-        accessibilityLabel={kilitli ? 'Sana özel tanıtım metni, premium üyelere açık' : 'Sana özel tanıtım metni hazırla'}
-        style={s.nasil}>
-        <MaterialCommunityIcons name={kilitli ? 'lock' : 'card-account-details-outline'} size={24} color={R.altinKoyu} />
-        <View style={s.esnek}>
-          <Yazi boyut={15.5} agirlik="cokKalin">
-            Sana özel tanıtım metni
-          </Yazi>
-          <Yazi boyut={12.5} renk={R.soluk}>
-            Rütbeni, görev yerini yaz; açılış cevabın hazırlansın.
-          </Yazi>
-        </View>
-        <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
-      </Bas>
-
-      <Bas
-        onPress={() => {
-          hafifDokun();
-          router.push('/mulakat?nasil=1');
-        }}
-        accessibilityRole="button"
-        accessibilityLabel={`Mülakat nasıl geçer? Geçme notu ${g.gecme}`}
-        style={s.nasil}>
-        <MaterialCommunityIcons name="information-outline" size={24} color={R.altinKoyu} />
-        <Yazi boyut={15.5} agirlik="kalin" style={s.esnek}>
-          Mülakat nasıl geçer?
-        </Yazi>
-        <Yazi boyut={13.5} agirlik="kalin" renk={R.altinKoyu}>
-          Geçme notu {g.gecme}
-        </Yazi>
-        <MaterialCommunityIcons name="chevron-right" size={22} color={R.altinKoyu} />
-      </Bas>
-
       <Bolum
-        ad="Sorular ve cevapları"
+        ad="Sorular"
         sag={
           <Bas onPress={() => router.push('/mulakat?hepsi=1')} accessibilityRole="button" accessibilityLabel="Bütün soruları gör" hitSlop={12}>
             <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
@@ -339,6 +261,9 @@ function AnaEkran({ secim }: { secim: Secim }) {
           </Bas>
         }
       />
+      <Yazi boyut={13} renk={R.soluk} style={s.soruAlt}>
+        Konuyu seç. Her sorunun örnek cevabını gör, istersen komisyonla o soruyu çalış.
+      </Yazi>
       <View style={s.izgara}>
         {KONULAR.map((x) => {
           const bu = liste.filter((k) => k.konu === x.k);
@@ -371,6 +296,127 @@ function AnaEkran({ secim }: { secim: Secim }) {
         })}
       </View>
 
+      <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
+
+      <Bolum ad="Hazırlık" />
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel={kilitli ? 'Sana özel tanıtım metni, premium üyelere açık' : 'Sana özel tanıtım metni hazırla'}
+        style={s.nasil}>
+        <MaterialCommunityIcons name={kilitli ? 'lock' : 'card-account-details-outline'} size={24} color={R.altinKoyu} />
+        <View style={s.esnek}>
+          <Yazi boyut={15.5} agirlik="cokKalin">
+            Sana özel tanıtım metni
+          </Yazi>
+          <Yazi boyut={12.5} renk={R.soluk}>
+            Rütbeni, görev yerini yaz; açılış cevabın hazırlansın.
+          </Yazi>
+        </View>
+        <MaterialCommunityIcons name="chevron-right" size={24} color={R.altinKoyu} />
+      </Bas>
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          router.push('/mulakat?nasil=1');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel={`Mülakat nasıl geçer? Geçme notu ${g.gecme}`}
+        style={s.nasil}>
+        <MaterialCommunityIcons name="information-outline" size={24} color={R.altinKoyu} />
+        <Yazi boyut={15.5} agirlik="kalin" style={s.esnek}>
+          Mülakat nasıl geçer?
+        </Yazi>
+        <Yazi boyut={13.5} agirlik="kalin" renk={R.altinKoyu}>
+          Geçme notu {g.gecme}
+        </Yazi>
+        <MaterialCommunityIcons name="chevron-right" size={22} color={R.altinKoyu} />
+      </Bas>
+    </YeniSayfa>
+  );
+}
+
+/** MÜLAKATA GİR (17 Ara, başkan): seçenekler ana ekranda değil burada. Normal = antrenman, zor = gerçeği gibi. */
+function GirisSecimi() {
+  const { premium, yukleniyor } = useUyelik();
+  const kilitli = !premium && !yukleniyor;
+  const [kullanilan, setKullanilan] = useState(UCRETSIZ_PROVA);
+  const kalan = Math.max(0, UCRETSIZ_PROVA - kullanilan);
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void denemeSayisiOku().then((d) => {
+        if (!iptal) setKullanilan(d);
+      });
+      return () => {
+        iptal = true;
+      };
+    }, []),
+  );
+  const [tanit, setTanit] = useState(false);
+  const normal = () => {
+    hafifDokun();
+    if (!kilitli) return router.replace('/mulakat?zarf=1');
+    if (kalan === 0) return router.push('/paywall');
+    // Hak, zarf seçilince ya da mülakat başlayınca düşer; ekranı açıp çıkan hak kaybetmez.
+    router.replace('/mulakat?zarf=1&deneme=1' as Href);
+  };
+  const zor = () => {
+    hafifDokun();
+    if (kilitli) return router.push('/paywall');
+    router.replace('/mulakat?zarf=1&zor=1' as Href);
+  };
+  return (
+    <YeniSayfa baslik="Mülakata gir" alt="Nasıl bir komisyon istersin?" onGeri={anaya}>
+      <PremiumMulakatPenceresi acik={tanit} onKapat={() => setTanit(false)} />
+      <Bas onPress={normal} accessibilityRole="button" accessibilityLabel="Normal mülakat, antrenman" style={s.secenek}>
+        <View style={s.secenekUst}>
+          <MaterialCommunityIcons name="account-tie-voice-outline" size={28} color={R.yesil} />
+          <View style={s.esnek}>
+            <Yazi boyut={18} agirlik="cokKalin" renk={R.yesilKoyu}>
+              Normal mülakat
+            </Yazi>
+            <Yazi boyut={13} agirlik="kalin" renk={R.yesil}>
+              Antrenman
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name={kilitli && kalan === 0 ? 'lock' : 'chevron-right'} size={24} color={R.altinKoyu} />
+        </View>
+        <Yazi boyut={14} style={s.metin}>
+          Açılış sorusu ve üç zarf. Her cevabından sonra puanını ve örnek cevabı görürsün. İstersen aynı soruyu yeniden cevaplarsın.
+        </Yazi>
+        {kilitli ? (
+          <Yazi boyut={13} agirlik="yari" renk={R.altinKoyu}>
+            {kalan > 0 ? `Ücretsiz mülakat hakkın: ${kalan}` : 'Ücretsiz mülakat hakların bitti.'}
+          </Yazi>
+        ) : null}
+      </Bas>
+      <Bas onPress={zor} accessibilityRole="button" accessibilityLabel={kilitli ? 'Zor komisyon, premium üyelere açık' : 'Zor komisyon, gerçeği gibi'} style={[s.secenek, s.secenekZor]}>
+        <View style={s.secenekUst}>
+          <MaterialCommunityIcons name="fire" size={28} color={R.kirmizi} />
+          <View style={s.esnek}>
+            <Yazi boyut={18} agirlik="cokKalin" renk={R.yesilKoyu}>
+              Zor komisyon
+            </Yazi>
+            <Yazi boyut={13} agirlik="kalin" renk={R.kirmizi}>
+              Gerçeği gibi
+            </Yazi>
+          </View>
+          <MaterialCommunityIcons name={kilitli ? 'lock' : 'chevron-right'} size={24} color={R.altinKoyu} />
+        </View>
+        <Yazi boyut={14} style={s.metin}>
+          Düşünmeni beklemez, uzatırsan lafını keser, her cevabın arkasından sıkıştırır. Puanını en sonda topluca görürsün.
+        </Yazi>
+        {kilitli ? (
+          <Yazi boyut={13} agirlik="yari" renk={R.altinKoyu}>
+            Premium üyelere açık.
+          </Yazi>
+        ) : null}
+      </Bas>
+      {kilitli ? <Dugme tur="sade" kucuk ikon="star-circle-outline" metin="Premium mülakatta neler var?" onPress={() => setTanit(true)} /> : null}
     </YeniSayfa>
   );
 }
@@ -478,14 +524,14 @@ function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim:
               router.push({ pathname: '/mulakat', params: { kart: k.id } });
             }}
             accessibilityRole="button"
-            accessibilityLabel={kilitli ? `${i + 1}. soru, premium üyelere açık` : `${k.soru}${tamam ? ', çalışıldı' : ''}. En uygun cevabı görmek için dokun`}
+            accessibilityLabel={kilitli ? `${i + 1}. soru, premium üyelere açık` : `${k.soru}${tamam ? ', çalışıldı' : ''}. Örnek cevabı görmek için dokun`}
             style={[s.satir, i > 0 && s.ustCizgi]}>
             <View style={s.esnek}>
               <Yazi boyut={15} agirlik="yari" renk={kilitli ? R.soluk : R.metin}>
                 {kilitli ? yildizla(k.soru) : k.soru}
               </Yazi>
               <Yazi boyut={12.5} agirlik="kalin" renk={kilitli ? R.altinKoyu : R.yesil}>
-                {kilitli ? 'En uygun cevap premium üyelere açık' : 'En uygun cevabı görmek için dokun'}
+                {kilitli ? 'Örnek cevap premium üyelere açık' : 'Örnek cevabı gör, komisyonla çalış'}
               </Yazi>
             </View>
             <MaterialCommunityIcons name={kilitli ? 'lock' : tamam ? 'check-circle' : 'chevron-right'} size={kilitli ? 19 : 22} color={kilitli ? R.altinKoyu : tamam ? R.yesil : R.soluk} />
@@ -1702,28 +1748,39 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   );
 }
 
-function TekKart({ secim, id, kilitli }: { secim: Secim; id: string; kilitli: boolean }) {
+function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kilitli: boolean; calis: boolean }) {
   const kart = sorular(secim).find((k) => k.id === id);
   if (!kart) return <Redirect href="/mulakat" />;
-  if (kilitli)
+  // ÖNCE CEVABI GÖR (17 Ara, başkan): soruya dokununca örnek cevap ve kuruluş açılır; komisyonla çalışmak isteğe bağlı.
+  if (!calis || kilitli)
     return (
-      <YeniSayfa baslik="Soru" alt={konuOf(kart.konu).ad} onGeri={anaya} geriIkon="close" altSabit={PREMIUM_DUGME}>
+      <YeniSayfa
+        baslik="Soru"
+        alt={konuOf(kart.konu).ad}
+        onGeri={() => router.back()}
+        altSabit={
+          kilitli ? (
+            PREMIUM_DUGME
+          ) : KAYIT_VAR ? (
+            <Dugme metin="Komisyonla çalış" ikon="microphone" onPress={() => router.push({ pathname: '/mulakat', params: { kart: kart.id, calis: '1' } })} />
+          ) : undefined
+        }>
         <Kart style={s.soruKart}>
-          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru} accessibilityLabel="Soru premium üyelere açık">
-            {yildizla(kart.soru)}
+          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru} accessibilityLabel={kilitli ? 'Soru premium üyelere açık' : undefined}>
+            {kilitli ? yildizla(kart.soru) : kart.soru}
           </Yazi>
         </Kart>
-        <KilitNotu />
+        {kilitli ? <KilitNotu /> : null}
         <Bolum ad="Örnek cevap" />
         <Kart style={s.ornek}>
-          <Yazi boyut={15.5} style={s.parca} accessibilityLabel="Örnek cevap premium üyelere açık">
-            {yildizla(kart.ornek)}
+          <Yazi boyut={15.5} style={s.parca} accessibilityLabel={kilitli ? 'Örnek cevap premium üyelere açık' : undefined}>
+            {kilitli ? yildizla(kart.ornek) : kart.ornek}
           </Yazi>
         </Kart>
         <Bolum ad="Cevabını böyle kur" />
         <Kart style={s.aralikli}>
           {kart.adimlar.map((x, i) => (
-            <Madde key={x} no={i + 1} metin={yildizla(x)} />
+            <Madde key={x} no={i + 1} metin={kilitli ? yildizla(x) : x} />
           ))}
         </Kart>
         {kart.takip.length > 0 ? (
@@ -1731,14 +1788,14 @@ function TekKart({ secim, id, kilitli }: { secim: Secim; id: string; kilitli: bo
             <Bolum ad={kart.takip.length > 1 ? 'Arkasından bunlar gelebilir' : 'Arkasından bu gelebilir'} />
             <Kart style={s.aralikli}>
               {kart.takip.map((x) => (
-                <Madde key={x} metin={yildizla(takipYaz(x))} />
+                <Madde key={x} metin={kilitli ? yildizla(takipYaz(x)) : takipYaz(x)} />
               ))}
             </Kart>
           </>
         ) : null}
       </YeniSayfa>
     );
-  return <KartAkisi kart={kart} baslik="Soru" alt={konuOf(kart.konu).ad} onKapat={anaya} sonMetin="Bitir" onBitti={anaya} />;
+  return <KartAkisi kart={kart} baslik="Soru" alt={konuOf(kart.konu).ad} onKapat={() => router.back()} sonMetin="Bitir" onBitti={() => router.back()} />;
 }
 
 /** Prova soruları: muvazzaf formunda her başlıktan birer soru, kart çekilen mülakatta tek soru. */
@@ -1852,6 +1909,10 @@ const s = StyleSheet.create({
   olcum: { gap: 5 },
   resim: { width: '100%', aspectRatio: 1080 / 633, borderRadius: 20 },
   komisyon: { gap: 10, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
+  soruAlt: { marginTop: -6 },
+  secenek: { gap: 8, padding: 16, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.kart, ...golge },
+  secenekZor: { borderColor: '#E8B4AE' },
+  secenekUst: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   komisyonUst: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   komisyonKucuk: { width: 108, height: 64, borderRadius: 12 },
   komisyonYazi: { flex: 1, gap: 3 },
