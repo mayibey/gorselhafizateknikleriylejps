@@ -552,7 +552,7 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf' | 'kapanis'>('giris');
   const [tur, setTur] = useState(0);
   const [deste, setDeste] = useState<MulakatSorusu[] | null>(null);
-  const giris = useMemo(() => girisSorusu(secim.gecis, bransAdi(secim.brans)), [secim]);
+  const giris = useMemo(() => girisSorusu(secim.gecis, secim.brans, bransAdi(secim.brans)), [secim]);
   const kapanis = useMemo(() => sorular(secim).find((k) => k.id === KAPANIS_ID) ?? null, [secim]);
   useEffect(() => {
     if (deneme) void denemeKullan();

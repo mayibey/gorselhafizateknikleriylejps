@@ -74,7 +74,7 @@ export const TURLER: { k: Tur; ad: string; ikon: 'account-tie-outline' | 'book-o
   {
     k: 'tanitim', ad: 'Kendini tanıtma', ikon: 'account-tie-outline',
     istenen: 'Kim olduğunu, nerede görev yaptığını ve neden burada olduğunu kısa ve düzenli anlatman.',
-    yontem: ['Adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini tek cümlede topla.', 'Seni öne çıkaran bir işini somut örnekle anlat.', 'Neden bu mülakatta olduğunu söyleyip bitir.'],
+    yontem: ['Rütbeni, adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini tek cümlede topla.', 'Seni öne çıkaran bir işini somut örnekle anlat.', 'Neden bu mülakatta olduğunu söyleyip bitir.'],
     hata: 'Ezberlenmiş metni tek tonda okumak. Komisyon araya girip soru sorduğunda ezber bozulur.',
   },
   {

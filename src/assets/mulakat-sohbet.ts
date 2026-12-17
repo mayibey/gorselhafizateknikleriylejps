@@ -281,12 +281,47 @@ export function butunSorular(gecis: Gecis, brans: string, bransAd: string): Mula
  */
 export const GIRIS_SORUSU = 'Hoş geldin, otur. Kendini kısaca tanıtır mısın?';
 export const ZARF_DAVETI = 'Teşekkür ederiz. Şimdi önündeki zarflardan birini çek bakalım.';
-export function girisSorusu(gecis: Gecis, bransAd: string): MulakatSorusu {
+/**
+ * Açılış örneği gerçek bir aday gibi konuşur (17 Ara, başkan: "ilçe komutanlığı diye bir şey yok, ilçe jandarma
+ * komutanlığı var; meslek yüksekokulu değil üniversite; 'falanca ilçe jandarma komutanlığına bağlı bilmem ne karakol
+ * komutanlığında asayiş tim komutanıyım' gibi yaz"). Rütbe geçişe, görev yeri ve görev branşa göre değişir.
+ */
+const GIRIS_RUTBE: Record<Gecis, { rutbe: string; baslangic: string }> = {
+  'uzman-asb': { rutbe: 'Uzman Çavuş', baslangic: 'uzman erbaş olarak göreve başladım' },
+  'asb-sb': { rutbe: 'Astsubay Kıdemli Çavuş', baslangic: 'astsubay olarak göreve başladım' },
+  'muv-asb': { rutbe: 'Astsubay Çavuş', baslangic: 'sözleşmeli astsubay olarak göreve başladım' },
+  'muv-sb': { rutbe: 'Teğmen', baslangic: 'sözleşmeli subay olarak göreve başladım' },
+};
+const IL = 'Kocaeli İl Jandarma Komutanlığı';
+const GIRIS_BRANS: Record<string, { yer: string; asb: string; sb?: string; uzman?: string; okul?: string }> = {
+  jandarma: { yer: 'Kartepe İlçe Jandarma Komutanlığına bağlı Uzunçiftlik Jandarma Karakol Komutanlığında', asb: 'asayiş tim komutanı olarak', sb: 'karakol komutanı olarak', uzman: 'asayiş timinde' },
+  mebs: { yer: `${IL} Muhabere Elektronik ve Bilgi Sistemleri Şube Müdürlüğünde`, asb: 'bilgi sistemleri astsubayı olarak' },
+  havacilik: { yer: 'Van Jandarma Hava Grup Komutanlığında', asb: 'helikopter bakım astsubayı olarak' },
+  personel: { yer: `${IL} Personel Şube Müdürlüğünde`, asb: 'özlük işleri astsubayı olarak' },
+  maliye: { yer: `${IL} Maliye Şube Müdürlüğünde`, asb: 'maaş ve ödeme işlerinden sorumlu astsubay olarak' },
+  istihkam: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'istihkam astsubayı olarak' },
+  ikmal: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'ikmal ve depo astsubayı olarak' },
+  bakim: { yer: `${IL} Lojistik Şube Müdürlüğüne bağlı bakım onarım atölyesinde`, asb: 'araç bakım astsubayı olarak' },
+  bando: { yer: 'Jandarma Genel Komutanlığı Bando Komutanlığında', asb: 'bando astsubayı olarak' },
+  tabip: { yer: `${IL} revirinde`, asb: 'tabip olarak', sb: 'tabip olarak', okul: 'Tıp fakültesini' },
+  dis_tabibi: { yer: `${IL} revirinde`, asb: 'diş tabibi olarak', sb: 'diş tabibi olarak', okul: 'Diş hekimliği fakültesini' },
+  eczaci: { yer: `${IL} revirinde`, asb: 'eczacı olarak', sb: 'eczacı olarak', okul: 'Eczacılık fakültesini' },
+  saglik: { yer: `${IL} revirinde`, asb: 'sağlık astsubayı olarak' },
+  kimyager: { yer: 'Jandarma Kriminal Daire Başkanlığına bağlı bölge kriminal laboratuvarında', asb: 'kimyager olarak', sb: 'kimyager olarak', okul: 'Kimya bölümünü' },
+  veteriner: { yer: 'Jandarma Köpek Eğitim Merkezi Komutanlığında', asb: 'veteriner olarak', sb: 'veteriner olarak', okul: 'Veteriner fakültesini' },
+  muhendis: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'mühendis olarak', sb: 'mühendis olarak', okul: 'Mühendislik fakültesini' },
+};
+
+export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): MulakatSorusu {
   const h = HEDEF[gecis];
+  const r = GIRIS_RUTBE[gecis];
+  const b = GIRIS_BRANS[brans] ?? { yer: `${IL} bünyesinde`, asb: `${bransAd} astsubayı olarak` };
+  const rol = gecis === 'uzman-asb' ? (b.uzman ?? '') : gecis === 'muv-sb' ? (b.sb ?? `${bransAd} subayı olarak`) : b.asb;
+  const okul = `${b.okul ?? 'Üniversiteyi'} bitirdikten sonra ${r.baslangic}.`;
   return {
     id: 'giris-tanit', konu: 'kisi', tur: 'tanitim', soru: GIRIS_SORUSU, takip: [],
-    adimlar: ['Adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${h} olmak istediğini söyleyip bitir.`],
-    ornek: `Komutanım, adım Ahmet Yılmaz. ${bransAd} branşında görev yapıyorum. Meslek yüksekokulunu bitirdikten sonra göreve başladım, şu an bir ilçe komutanlığında görevliyim. Görevim sırasında ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
+    adimlar: ['Rütbeni, adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${h} olmak istediğini söyleyip bitir.`],
+    ornek: `Komutanım, ben ${r.rutbe} Ahmet Yılmaz, branşım ${bransAd}. ${okul} Şu an ${b.yer} ${rol ? `${rol} ` : ''}görev yapıyorum. Görevim sırasında ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum. (Kendi rütbeni, görev yerini ve görevini söyle.)`,
     noktalar: [
       { ad: 'Adını söyledin', kok: 'ad' },
       { ad: 'Branşını söyledin', kok: 'branş' },
