@@ -339,18 +339,63 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
 export type TanitimBilgi = { ad: string; rutbe: string; okul: string; yil: string; yer: string; gorev: string; ozel: string; neden: string };
 const nokta = (m: string) => (m.trim() ? (/[.!?]$/.test(m.trim()) ? m.trim() : `${m.trim()}.`) : '');
 const buyuk = (m: string) => (m ? m[0].toLocaleUpperCase('tr') + m.slice(1) : m);
+/**
+ * TANITIM GİRDİSİNİ TEMİZLE (17 Ara, başkan: "bilmiyom yazdım, metne bilmiyom diye koymuş"). Yapay zekâ yok;
+ * yalnız boş cevaplar atılır, kısaltmalar açılır, ad ve okul büyük harfle başlar. Kişinin bilgisi değiştirilmez.
+ */
+const BOS_CEVAP = /^(bilmiyorum|bilmiyom|bilmiyrm|bilmem|bilmiorum|yok|hiç|hic|yoktur|belli değil|bos|boş|x+|-+|\?+|\.+|yok ki|hatırlamıyorum|aklıma gelmiyor|geç|gec|pas)$/i;
+export const bosCevapMi = (m: string) => BOS_CEVAP.test(m.trim().toLocaleLowerCase('tr').replace(/[.!?,\s]+$/g, ''));
+const temiz = (m: string) => (bosCevapMi(m) ? '' : m.trim().replace(/\s+/g, ' '));
+const kelimeBuyuk = (m: string) =>
+  m
+    .split(' ')
+    .map((k) => (k.length <= 1 || /^(ve|ile|ilçe|il)$/.test(k) ? k : k[0].toLocaleUpperCase('tr') + k.slice(1)))
+    .join(' ');
+const KISALT: [RegExp, string][] = [
+  [/(?<!\p{L})ast\.?(?!\p{L})/giu, 'astsubay'], [/(?<!\p{L})kd\.?(?!\p{L})/giu, 'kıdemli'], [/(?<!\p{L})üst\s*çvş\.?/giu, 'üstçavuş'], [/(?<!\p{L})baş\s*çvş\.?|(?<!\p{L})bçvş\.?/giu, 'başçavuş'],
+  [/(?<!\p{L})çvş\.?/giu, 'çavuş'], [/(?<!\p{L})uzm\.?(?!\p{L})/giu, 'uzman'], [/(?<!\p{L})ütğm\.?/giu, 'üsteğmen'], [/(?<!\p{L})astğm\.?/giu, 'asteğmen'], [/(?<!\p{L})tğm\.?/giu, 'teğmen'],
+  [/(?<!\p{L})yzb\.?/giu, 'yüzbaşı'], [/(?<!\p{L})söz\.?(?!\p{L})/giu, 'sözleşmeli'], [/(?<!\p{L})j\.?(?!\p{L})/giu, 'jandarma'], [/(?<!\p{L})önb\.?/giu, 'onbaşı'],
+];
+const rutbeYaz = (m: string) => kelimeBuyuk(KISALT.reduce((x, [r, y]) => x.replace(r, y), temiz(m).toLocaleLowerCase('tr')));
+const okulYaz = (m: string) => kelimeBuyuk(temiz(m).replace(/(?<!\p{L})üni(?!\p{L})\.?|(?<!\p{L})üniv(?!\p{L})\.?/giu, 'Üniversitesi').replace(/(?<!\p{L})myo(?!\p{L})/giu, 'Meslek Yüksekokulu').replace(/(?<!\p{L})meb(?!\p{L})/giu, 'MEB'));
+const gorevYaz = (m: string) =>
+  temiz(m)
+    .replace(/[.]$/, '')
+    .replace(/\s+olarak$/i, '')
+    .replace(/(?<!\p{L})(k|kom|kom\.|k\.)$/iu, 'komutanı')
+    .replace(/(?<!\p{L})kh(?!\p{L})/giu, 'komutan yardımcısı')
+    .toLocaleLowerCase('tr');
+/** Tam cümle beklenen alan: en az üç kelime ve boş cevap değilse kullanılır. */
+const cumle = (m: string) => {
+  const x = temiz(m);
+  return x.split(' ').length >= 3 ? buyuk(nokta(x)) : '';
+};
+
+/** Formda alanın altına yazılacak uyarı; sorun yoksa null. */
+export function tanitimUyari(k: keyof TanitimBilgi, m: string): string | null {
+  if (!m.trim()) return null;
+  if (bosCevapMi(m)) return 'Bu cevap metne girmez. Bilmiyorsan boş bırak.';
+  if ((k === 'ozel' || k === 'neden') && m.trim().split(/\s+/).length < 3) return 'Bunu tam bir cümleyle yaz, yoksa metne girmez.';
+  if (k === 'yil' && !/^\d+$/.test(m.trim())) return 'Yalnız rakam yaz, örneğin 6.';
+  return null;
+}
+
 export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string, brans?: string): string {
   // Meslek branşı (tabip, eczacı...) subaydır; hedefi de subaylıktır.
   const h = brans && GIRIS_BRANS[brans]?.okul ? HEDEF['muv-sb'] : HEDEF[gecis];
+  const okul = okulYaz(t.okul);
+  const yer = kelimeBuyuk(temiz(t.yer).replace(/[.]$/, ''));
+  const gorev = gorevYaz(t.gorev);
+  const neden = cumle(t.neden);
   const p = [
-    `Komutanım, ben ${[t.rutbe.trim(), t.ad.trim()].filter(Boolean).join(' ')}.`,
+    `Komutanım, ben ${[rutbeYaz(t.rutbe), kelimeBuyuk(temiz(t.ad))].filter(Boolean).join(' ')}.`,
     `Branşım ${bransAd}.`,
-    t.okul.trim() ? `${buyuk(t.okul.trim())} mezunuyum.` : '',
+    okul ? `${okul} mezunuyum.` : '',
     /^\d+$/.test(t.yil.trim()) && Number(t.yil.trim()) > 0 ? `${Number(t.yil.trim())} yıldır görevdeyim.` : '',
-    t.yer.trim() ? `Görev yerim ${t.yer.trim().replace(/[.]$/, '')}.` : '',
-    t.gorev.trim() ? `Burada ${t.gorev.trim().replace(/[.]$/, '').replace(/\s+olarak$/, '')} olarak görev yapıyorum.` : '',
-    buyuk(nokta(t.ozel)),
-    t.neden.trim() ? buyuk(nokta(t.neden)) : `Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
+    yer ? `Görev yerim ${yer}.` : '',
+    gorev ? `${yer ? 'Burada' : 'Şu an'} ${gorev} olarak görev yapıyorum.` : '',
+    cumle(t.ozel),
+    neden || `Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
   ];
   return p.filter(Boolean).join(' ');
 }

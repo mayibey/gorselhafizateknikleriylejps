@@ -197,6 +197,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   const liste = useMemo(() => sorular(secim), [secim]);
   const [calisilan, setCalisilan] = useState<string[]>([]);
   const [provalar, setProvalar] = useState<Prova[]>([]);
+  const [tumKonu, setTumKonu] = useState(false);
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
@@ -253,53 +254,6 @@ function AnaEkran({ secim }: { secim: Secim }) {
         />
       </View>
 
-      <Bolum
-        ad="Sorular"
-        sag={
-          <Bas onPress={() => router.push('/mulakat?hepsi=1')} accessibilityRole="button" accessibilityLabel="Bütün soruları gör" hitSlop={12}>
-            <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
-              Hepsini gör
-            </Yazi>
-          </Bas>
-        }
-      />
-      <Yazi boyut={13} renk={R.soluk} style={s.soruAlt}>
-        Konuyu seç. Her sorunun örnek cevabını gör, istersen komisyonla o soruyu çalış.
-      </Yazi>
-      <View style={s.izgara}>
-        {KONULAR.map((x) => {
-          const bu = liste.filter((k) => k.konu === x.k);
-          const biten = bu.filter((k) => calisilan.includes(k.id)).length;
-          return (
-            <Bas
-              key={x.k}
-              onPress={() => {
-                hafifDokun();
-                router.push({ pathname: '/mulakat', params: { konu: x.k } });
-              }}
-              accessibilityRole="button"
-              accessibilityLabel={kilitli ? `${x.uzun}, ${bu.length} soru` : `${x.uzun}, ${bu.length} soru, ${biten} tamam`}
-              style={s.kutu}>
-              <MaterialCommunityIcons name={x.ikon} size={22} color={R.altinKoyu} />
-              <View style={s.esnek}>
-                <Yazi boyut={13.5} agirlik="kalin" numberOfLines={2} style={s.kutuAd}>
-                  {x.uzun}
-                </Yazi>
-                {biten === bu.length && !kilitli ? (
-                  <Yazi boyut={12} agirlik="yari" renk={R.yesil}>Tamam</Yazi>
-                ) : (
-                  <Yazi boyut={12} agirlik="yari" renk={R.soluk}>
-                    {kilitli ? `${bu.length} soru` : `${biten}/${bu.length}`}
-                  </Yazi>
-                )}
-              </View>
-            </Bas>
-          );
-        })}
-      </View>
-
-      <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
-
       <Bolum ad="Hazırlık" />
       <Bas
         onPress={() => {
@@ -337,6 +291,68 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
         <MaterialCommunityIcons name="chevron-right" size={22} color={R.altinKoyu} />
       </Bas>
+
+      <Bolum
+        ad="Sorular"
+        sag={
+          <Bas onPress={() => router.push('/mulakat?hepsi=1')} accessibilityRole="button" accessibilityLabel="Bütün soruları gör" hitSlop={12}>
+            <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
+              Hepsini gör
+            </Yazi>
+          </Bas>
+        }
+      />
+      <Yazi boyut={13} renk={R.soluk} style={s.soruAlt}>
+        Konuyu seç. Her sorunun örnek cevabını gör, istersen komisyonla o soruyu çalış.
+      </Yazi>
+      <View style={s.izgara}>
+        {(tumKonu ? KONULAR : KONULAR.slice(0, 4)).map((x) => {
+          const bu = liste.filter((k) => k.konu === x.k);
+          const biten = bu.filter((k) => calisilan.includes(k.id)).length;
+          return (
+            <Bas
+              key={x.k}
+              onPress={() => {
+                hafifDokun();
+                router.push({ pathname: '/mulakat', params: { konu: x.k } });
+              }}
+              accessibilityRole="button"
+              accessibilityLabel={kilitli ? `${x.uzun}, ${bu.length} soru` : `${x.uzun}, ${bu.length} soru, ${biten} tamam`}
+              style={s.kutu}>
+              <MaterialCommunityIcons name={x.ikon} size={22} color={R.altinKoyu} />
+              <View style={s.esnek}>
+                <Yazi boyut={13.5} agirlik="kalin" numberOfLines={2} style={s.kutuAd}>
+                  {x.uzun}
+                </Yazi>
+                {biten === bu.length && !kilitli ? (
+                  <Yazi boyut={12} agirlik="yari" renk={R.yesil}>Tamam</Yazi>
+                ) : (
+                  <Yazi boyut={12} agirlik="yari" renk={R.soluk}>
+                    {kilitli ? `${bu.length} soru` : `${biten}/${bu.length}`}
+                  </Yazi>
+                )}
+              </View>
+            </Bas>
+          );
+        })}
+      </View>
+
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          setTumKonu((v) => !v);
+        }}
+        accessibilityRole="button"
+        accessibilityLabel={tumKonu ? 'Konuları daralt' : `Bütün konuları gör, ${KONULAR.length} konu`}
+        style={s.devamGor}>
+        <Yazi boyut={14.5} agirlik="kalin" renk={R.yesil}>
+          {tumKonu ? 'Daha az göster' : `Bütün konuları gör (${KONULAR.length})`}
+        </Yazi>
+        <MaterialCommunityIcons name={tumKonu ? 'chevron-up' : 'chevron-down'} size={22} color={R.yesil} />
+      </Bas>
+
+      <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
+
     </YeniSayfa>
   );
 }
@@ -1956,6 +1972,7 @@ const s = StyleSheet.create({
   resim: { width: '100%', aspectRatio: 1080 / 633, borderRadius: 20 },
   komisyon: { gap: 10, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   soruAlt: { marginTop: -6 },
+  devamGor: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4, minHeight: 44, marginTop: -4 },
   secenek: { gap: 8, padding: 16, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.kart, ...golge },
   secenekZor: { borderColor: '#E8B4AE' },
   dinleAyar: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 16, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart },

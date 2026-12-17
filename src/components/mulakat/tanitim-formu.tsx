@@ -7,10 +7,10 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet } from 'react-native';
 
-import { ozelTanitim } from '../../assets/mulakat-sohbet';
+import { ozelTanitim, tanitimUyari } from '../../assets/mulakat-sohbet';
 import type { Gecis } from '../../assets/mulakat';
 import { R, Yazi } from '@/components/yeni-ui/ortak';
-import { Bolum, Dugme, Girdi, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
+import { Dugme, Girdi, Kart, YeniSayfa } from '@/components/yeni-ui/parcalar';
 import { BOS_TANITIM, tanitimOku, tanitimYaz, type Tanitim } from '@/lib/mulakat-kayit';
 
 const ALANLAR: { k: keyof Tanitim; etiket: string; ornek: string; cok?: boolean; sayi?: boolean }[] = [
@@ -26,31 +26,58 @@ const ALANLAR: { k: keyof Tanitim; etiket: string; ornek: string; cok?: boolean;
 
 export function TanitimFormu({ gecis, bransAd, brans }: { gecis: Gecis; bransAd: string; brans: string }) {
   const [t, setT] = useState<Tanitim>(BOS_TANITIM);
-  const [kayitli, setKayitli] = useState(false);
+  // KAYDEDİNCE METİN ÖNE GELİR (17 Ara, başkan: "kaydete basınca attı, metni arayıp bulmak zorunda kaldım").
+  // Kayıtlı metin varsa ekran metinle açılır; "Bilgilerini düzenle" formu açar, "Kaydet" yeniden metne döner.
+  const [mod, setMod] = useState<'yukleniyor' | 'metin' | 'form'>('yukleniyor');
   useEffect(() => {
-    void tanitimOku().then((x) => x && setT(x));
+    void tanitimOku().then((x) => {
+      if (x) setT(x);
+      setMod(x && x.rutbe.trim() && x.ad.trim() && x.yer.trim() ? 'metin' : 'form');
+    });
   }, []);
   const metin = ozelTanitim(t, gecis, bransAd, brans);
   const dolu = !!(t.rutbe.trim() && t.ad.trim() && t.yer.trim());
+  if (mod === 'yukleniyor') return <YeniSayfa baslik="Tanıtım metnin" onGeri={() => router.back()}>{null}</YeniSayfa>;
+  if (mod === 'metin')
+    return (
+      <YeniSayfa
+        key="metin"
+        baslik="Tanıtım metnin"
+        alt="Komisyona kendini böyle tanıt"
+        onGeri={() => router.back()}
+        altSabit={<Dugme tur="ikinci" ikon="pencil-outline" metin="Bilgilerini düzenle" onPress={() => setMod('form')} />}>
+        <Yazi boyut={14.5} renk={R.soluk} style={s.metin}>
+          Komisyon &quot;Kendini tanıtır mısın?&quot; dediğinde bu sırayla anlat. Mülakatta açılış sorusunun örnek cevabı da bu metin olur.
+        </Yazi>
+        <Kart style={s.ornek}>
+          <Yazi boyut={17} style={s.buyukParca}>
+            {metin}
+          </Yazi>
+        </Kart>
+        <Yazi boyut={13} renk={R.soluk}>
+          Metni ezberleme, sırasını öğren. Komisyon araya girip soru sorunca ezber bozulur, sıra bozulmaz.
+        </Yazi>
+      </YeniSayfa>
+    );
   return (
     <YeniSayfa
+      key="form"
       baslik="Tanıtım metnin"
-      alt="Komisyona kendini böyle tanıt"
+      alt="Bilgilerini yaz"
       onGeri={() => router.back()}
       altSabit={
         <Dugme
-          metin={kayitli ? 'Kaydedildi' : 'Kaydet'}
-          ikon={kayitli ? 'check' : 'content-save-outline'}
+          metin="Kaydet ve metni gör"
+          ikon="content-save-outline"
           onPress={() => {
             void tanitimYaz(t);
-            setKayitli(true);
-            setTimeout(() => router.back(), 600);
+            setMod('metin');
           }}
           pasif={!dolu}
         />
       }>
       <Yazi boyut={14.5} renk={R.soluk} style={s.metin}>
-        Bilgilerini yaz, komisyonun ilk sorusu olan &quot;Kendini tanıtır mısın?&quot; için sana özel cevabın hazırlansın. Mülakatta açılış sorusunun örneği bu metin olur. Bilgilerin yalnız telefonunda durur.
+        Bilgilerini yaz, komisyonun ilk sorusu olan &quot;Kendini tanıtır mısın?&quot; için sana özel cevabın hazırlansın. Bilmediğin alanı boş bırak. Bilgilerin yalnız telefonunda durur.
       </Yazi>
       <Kart style={s.kart}>
         {ALANLAR.map((a) => (
@@ -60,27 +87,21 @@ export function TanitimFormu({ gecis, bransAd, brans }: { gecis: Gecis; bransAd:
             placeholder={a.ornek}
             value={t[a.k]}
             cokSatir={a.cok}
+            hata={tanitimUyari(a.k, t[a.k])}
             keyboardType={a.sayi ? 'number-pad' : 'default'}
             autoCapitalize={a.k === 'gorev' ? 'none' : 'sentences'}
             autoComplete={a.k === 'ad' ? 'name' : 'off'}
             textContentType={a.k === 'ad' ? 'name' : 'none'}
             maxLength={a.cok ? 300 : 120}
-            onChangeText={(v) => {
-              setKayitli(false);
-              setT((o) => ({ ...o, [a.k]: v }));
-            }}
+            onChangeText={(v) => setT((o) => ({ ...o, [a.k]: v }))}
           />
         ))}
       </Kart>
-      <Bolum ad="Senin tanıtım metnin" />
-      <Kart style={s.ornek}>
-        <Yazi boyut={15.5} style={s.parca}>
-          {dolu ? metin : 'Rütbeni, adını ve görev yerini yazınca metnin burada belirir.'}
+      {!dolu ? (
+        <Yazi boyut={13} renk={R.soluk}>
+          Rütbeni, adını ve görev yerini yazınca kaydedebilirsin.
         </Yazi>
-      </Kart>
-      <Yazi boyut={13} renk={R.soluk}>
-        Metni ezberleme, sırasını öğren. Komisyon araya girip soru sorunca ezber bozulur, sıra bozulmaz.
-      </Yazi>
+      ) : null}
     </YeniSayfa>
   );
 }
@@ -89,5 +110,5 @@ const s = StyleSheet.create({
   metin: { lineHeight: 22 },
   kart: { gap: 12 },
   ornek: { backgroundColor: R.sari, borderColor: R.sariKenar },
-  parca: { lineHeight: 26 },
+  buyukParca: { lineHeight: 29 },
 });
