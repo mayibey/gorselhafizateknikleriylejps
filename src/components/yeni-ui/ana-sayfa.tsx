@@ -20,7 +20,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Animated, Easing, Image, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { getAllCards, getBolumKartIds, getLaws, getPerformans, getSinavSonuclari, getStudyCards } from '@/db/database';
 import { profilGetir } from '@/lib/auth';
@@ -362,27 +362,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
         <View style={[s.kart, s.yukleniyor]} />
       )}
 
-      {mulakat ? (
-        <Bas
-          onPress={() => {
-            hafifDokun();
-            router.push('/mulakat');
-          }}
-          accessibilityRole="button"
-          accessibilityLabel="Mülakat Hazırlık. Soru çek, sesli anlat, değerlendirmeni gör"
-          style={s.mulakat}>
-          <MaterialCommunityIcons name="account-tie-voice-outline" size={o(26)} color={R.altinKoyu} />
-          <View style={s.esnek}>
-            <Yazi boyut={15} agirlik="cokKalin" renk={R.metin} numberOfLines={1}>
-              Mülakat Hazırlık
-            </Yazi>
-            <Yazi boyut={12} renk={R.soluk} numberOfLines={1}>
-              Soru çek, sesli anlat, değerlendirmeni gör
-            </Yazi>
-          </View>
-          <MaterialCommunityIcons name="chevron-right" size={o(22)} color={R.altinKoyu} />
-        </Bas>
-      ) : null}
+      {mulakat ? <MulakatVitrini /> : null}
 
       {yeniKullanici ? (
         <GenisKart
@@ -722,6 +702,11 @@ function Zil() {
 
 const s = StyleSheet.create({
   esnek: { flex: 1 },
+  mvKap: { borderRadius: 18, borderWidth: 2, borderColor: R.altin, overflow: 'hidden', ...golge },
+  mvIc: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 10, paddingRight: 12 },
+  mvResim: { width: o(84), height: o(60), borderRadius: 12 },
+  mvParilti: { position: 'absolute', top: -20, bottom: -20, width: 60, backgroundColor: 'rgba(255,255,255,0.55)', transform: [{ rotate: '18deg' }] },
+  mvRozet: { position: 'absolute', top: 0, right: 0, paddingHorizontal: 10, paddingVertical: 3, borderBottomLeftRadius: 12, backgroundColor: R.yesil },
   satir: { flexDirection: 'row', alignItems: 'center', gap: 8 },
 
   ust: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, paddingHorizontal: 16, paddingTop: 2 },
@@ -821,3 +806,60 @@ const s = StyleSheet.create({
   genisGorsel: { width: o(62), height: o(62) },
 
 });
+
+const KOMISYON_RESMI = require('../../../assets/images/mulakat-komisyon.webp');
+
+/**
+ * MÜLAKAT VİTRİNİ (17 Ara, başkan: "ilk girenin gözüne direkt o çarpsın, parlasın").
+ * Altın çerçeve + altın zemin + üstünden geçen parıltı + "YENİ" köşe rozeti. Taç YOK (marka kuralı).
+ * Hareket azaltma açıksa parıltı durur.
+ */
+function MulakatVitrini() {
+  const router = useRouter();
+  const [en, setEn] = useState(0);
+  const [x] = useState(() => new Animated.Value(0));
+  useEffect(() => {
+    if (!en) return;
+    let dur = false;
+    let dongu: Animated.CompositeAnimation | null = null;
+    void AccessibilityInfo.isReduceMotionEnabled().then((azalt) => {
+      if (azalt || dur) return;
+      dongu = Animated.loop(Animated.sequence([Animated.timing(x, { toValue: 1, duration: 1300, easing: Easing.inOut(Easing.quad), useNativeDriver: true }), Animated.delay(2200), Animated.timing(x, { toValue: 0, duration: 0, useNativeDriver: true })]));
+      dongu.start();
+    });
+    return () => {
+      dur = true;
+      dongu?.stop();
+    };
+  }, [en, x]);
+  return (
+    <Bas
+      onPress={() => {
+        hafifDokun();
+        router.push('/mulakat');
+      }}
+      onLayout={(e) => setEn(e.nativeEvent.layout.width)}
+      accessibilityRole="button"
+      accessibilityLabel="Yeni: Mülakat Hazırlık. Komisyonun karşısına geç, sorulara konuşarak cevap ver."
+      style={s.mvKap}>
+      <LinearGradient colors={['#F6E3A6', '#FCF1D2']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={s.mvIc}>
+        <Image source={KOMISYON_RESMI} style={s.mvResim} resizeMode="cover" />
+        <View style={s.esnek}>
+          <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu} numberOfLines={1}>
+            Mülakat Hazırlık
+          </Yazi>
+          <Yazi boyut={12.5} renk={R.metin} numberOfLines={2}>
+            Komisyonun karşısına geç, sorulara konuşarak cevap ver.
+          </Yazi>
+        </View>
+        <MaterialCommunityIcons name="chevron-right" size={o(24)} color={R.altinKoyu} />
+      </LinearGradient>
+      {en ? <Animated.View pointerEvents="none" style={[s.mvParilti, { transform: [{ translateX: x.interpolate({ inputRange: [0, 1], outputRange: [-80, en + 20] }) }, { rotate: '18deg' }] }]} /> : null}
+      <View style={s.mvRozet} pointerEvents="none">
+        <Yazi boyut={11} agirlik="cokKalin" renk={R.beyaz}>
+          YENİ
+        </Yazi>
+      </View>
+    </Bas>
+  );
+}

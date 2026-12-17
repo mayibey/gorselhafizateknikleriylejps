@@ -9,7 +9,8 @@ import { OtaPerdesiYeni } from '@/components/yeni-ui/pencereler';
 import { useNewUIGiris } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
-import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
+import { ACILIS_ZEMIN, YananAnka } from '@/components/guncelleme/yanan-anka';
+import { useYeniLogo } from '@/lib/yeni-logo';
 
 /**
  * OTA GÜNCELLEME PERDESİ (3 Ara 2026, başkan: "Yeniden başlat deyince siyah ekranda kalıyor,
@@ -63,8 +64,8 @@ export function OtaPerdesi({ hazir, onKapat }: { hazir: boolean; onKapat: () => 
   if (yeni) return <OtaPerdesiYeni hazir={hazir} yuzde={yuzde} baslatiliyor={baslatiliyor} altBosluk={ins.bottom} onOnayla={onayla} />;
 
   return (
-    <View style={[StyleSheet.absoluteFill, s.kok]}>
-      <Image source={yeniLogo ? ANKA_LOGO : require('@/assets/images/mevzu-icon-512.png')} style={yeniLogo ? s.anka : s.logo} resizeMode="contain" />
+    <View style={[StyleSheet.absoluteFill, s.kok, yeniLogo && { backgroundColor: ACILIS_ZEMIN }]}>
+      {yeniLogo ? <YananAnka genislik={260} /> : <Image source={require('@/assets/images/mevzu-icon-512.png')} style={s.logo} resizeMode="contain" />}
       <View style={[s.alt, { bottom: ins.bottom + 40 }]}>
         <View style={s.yol}>
           <View style={[s.dolu, { width: `${yuzde ?? 8}%` }]} />

@@ -8,7 +8,8 @@ import { OtaYukleniyorYeni } from '@/components/yeni-ui/pencereler';
 import { useNewUIGiris } from '@/lib/yeni-ui';
 import { MaxContentWidth, Palette, Radius, Spacing } from '@/constants/theme';
 import { otaYenidenBaslat } from '@/lib/ota';
-import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
+import { ACILIS_ZEMIN, YananAnka } from '@/components/guncelleme/yanan-anka';
+import { useYeniLogo } from '@/lib/yeni-logo';
 
 /**
  * OTA güncelleme ekranı — iki hâli var:
@@ -38,9 +39,9 @@ export function OtaYukleniyor({ hazir = false }: { hazir?: boolean }) {
   if (yeni) return <OtaYukleniyorYeni hazir={hazir} basildi={basildi} onYenidenBaslat={() => void yenidenBaslat()} />;
 
   return (
-    <SafeAreaView style={styles.safe} edges={['top', 'bottom', 'left', 'right']}>
+    <SafeAreaView style={[styles.safe, yeniLogo && { backgroundColor: ACILIS_ZEMIN }]} edges={['top', 'bottom', 'left', 'right']}>
       <View style={styles.icerik}>
-        {yeniLogo ? <Image source={ANKA_LOGO} style={styles.anka} resizeMode="contain" /> : null}
+        {yeniLogo ? <YananAnka genislik={190} /> : null}
         {hazir ? (
           <>
             <View style={styles.rozet}>

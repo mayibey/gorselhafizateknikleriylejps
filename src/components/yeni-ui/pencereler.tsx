@@ -7,7 +7,8 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { type ReactNode, useState } from 'react';
 import { ActivityIndicator, Image, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
-import { ANKA_LOGO, useYeniLogo } from '@/lib/yeni-logo';
+import { ACILIS_ZEMIN, YananAnka } from '@/components/guncelleme/yanan-anka';
+import { useYeniLogo } from '@/lib/yeni-logo';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { o } from '@/lib/ekran-olcek';
@@ -320,8 +321,8 @@ export function ZorunluGuncellemeYeni({ magazaAd, magazaIkon, onGuncelle, onizle
 export function OtaYukleniyorYeni({ hazir, basildi, onYenidenBaslat }: { hazir: boolean; basildi: boolean; onYenidenBaslat: () => void }) {
   const yeniLogo = useYeniLogo();
   return (
-    <SafeAreaView style={s.otaZemin} edges={['top', 'bottom', 'left', 'right']}>
-      {yeniLogo ? <Image source={ANKA_LOGO} style={s.ankaKucuk} resizeMode="contain" accessibilityIgnoresInvertColors /> : null}
+    <SafeAreaView style={[s.otaZemin, yeniLogo && { backgroundColor: ACILIS_ZEMIN }]} edges={['top', 'bottom', 'left', 'right']}>
+      {yeniLogo ? <YananAnka genislik={190} /> : null}
       <PencereKart style={s.otaKart}>
         <View style={s.otaIc}>
           {hazir ? (
@@ -346,8 +347,8 @@ export function OtaYukleniyorYeni({ hazir, basildi, onYenidenBaslat }: { hazir: 
 export function OtaPerdesiYeni({ hazir, yuzde, baslatiliyor, altBosluk, onOnayla }: { hazir: boolean; yuzde: number | null; baslatiliyor: boolean; altBosluk: number; onOnayla: () => void }) {
   const yeniLogo = useYeniLogo();
   return (
-    <View style={[StyleSheet.absoluteFill, s.perdeKok]}>
-      <Image source={yeniLogo ? ANKA_LOGO : require('@/assets/images/mevzu-icon-512.png')} style={yeniLogo ? s.anka : s.logo} resizeMode="contain" accessibilityIgnoresInvertColors />
+    <View style={[StyleSheet.absoluteFill, s.perdeKok, yeniLogo && { backgroundColor: ACILIS_ZEMIN }]}>
+      {yeniLogo ? <YananAnka genislik={260} /> : <Image source={require('@/assets/images/mevzu-icon-512.png')} style={s.logo} resizeMode="contain" accessibilityIgnoresInvertColors />}
       <View style={[s.perdeAlt, { bottom: altBosluk + 40 }]}>
         <PencereIlerleme yuzde={yuzde ?? 8} />
         <Yazi boyut={15} agirlik="yari" style={s.orta}>

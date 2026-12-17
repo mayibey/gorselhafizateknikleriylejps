@@ -17,7 +17,7 @@ import { ActivityIndicator, StyleSheet, useWindowDimensions, View } from 'react-
 import Svg, { Circle } from 'react-native-svg';
 
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
-import { butunSorular, girisSorusu, KONULAR, ZARF_DAVETI, ZARFTAN_CIKMAZ, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
+import { butunSorular, GIRIS_SORUSU, girisSorusu, KONULAR, ZARF_DAVETI, ZARFTAN_CIKMAZ, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
 import { KonusanUye } from '@/components/mulakat/konusan-uye';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Girdi, Kart, Pencere, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
@@ -51,7 +51,7 @@ const KART_ADIM = [
   { ad: 'Bir kart çekersin', ikon: 'cards-outline' },
   { ad: '1 dakika düşünürsün', ikon: 'timer-sand' },
   { ad: '2 dakika anlatırsın', ikon: 'microphone-outline' },
-  { ad: 'Sistem güçlü ve eksik yanlarını söyler', ikon: 'clipboard-check-outline' },
+  { ad: 'Neyi iyi, neyi eksik anlattığını görürsün', ikon: 'clipboard-check-outline' },
 ] as const;
 
 const geriDon = () => (router.canGoBack() ? router.back() : router.replace('/'));
@@ -187,6 +187,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
+      sorulariHazirla([GIRIS_SORUSU, ZARF_DAVETI]); // "Karşısına çık"a basınca ilk ses beklemesin
       void Promise.all([calisilanOku(), provalarOku(), denemeSayisiOku()]).then(([c, pr, d]) => {
         if (iptal) return;
         setCalisilan(c);
@@ -201,7 +202,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   // İZİN BÖLÜM AÇILIRKEN BİR KEZ (başkan): önce yapay zekâ izni, hemen ardından telefonun mikrofon izni.
   const dinleAcik = useKisiselOzellik('mulakat-dinle');
   const [izin, setIzin] = useDinletmeIzni();
-  const provaAdi = g.form === 'kart' ? 'Süreli prova' : 'Beş soruluk prova';
+  const provaAdi = g.form === 'kart' ? 'Süreli prova' : 'Puanlı prova';
   return (
     <YeniSayfa baslik="Mülakat Hazırlık" devam="Devamı aşağıda" onGeri={geriDon}>
       <IzinPenceresi
@@ -238,7 +239,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
               Komisyon sana sorsun
             </Yazi>
             <Yazi boyut={13} renk={R.soluk}>
-              Sesli sorar, sesli cevaplarsın. Güçlü ve eksik yanlarını söyler.
+              Komisyon üyesi soruyu yüksek sesle sorar, sen de gerçek mülakattaki gibi konuşarak cevap verirsin. Cevabın bitince neyi iyi anlattığını ve neyi eksik bıraktığını gösterir.
             </Yazi>
           </View>
         </View>
@@ -531,27 +532,64 @@ function HepsiEkrani({ secim, kilitli }: { secim: Secim; kilitli: boolean }) {
 }
 
 /** Dört kapalı zarf: önce hiç çalışılmamış sorular, bitince hepsi yeniden karışır. Parçalı sorular zarfa girmez. */
-async function zarfDagit(secim: Secim, konu: Konu | null, haric: string | null): Promise<MulakatSorusu[]> {
+async function zarfDagit(secim: Secim, konu: Konu | null, haric: string | null, adet = 4): Promise<MulakatSorusu[]> {
   const calisilan = await calisilanOku();
   const havuz = sorular(secim).filter((k) => !k.parca && !ZARFTAN_CIKMAZ.has(k.id) && (!konu || k.konu === konu) && k.id !== haric);
   const karis = (l: MulakatSorusu[]) => l.map((k) => ({ k, r: Math.random() })).sort((a, b) => a.r - b.r).map((x) => x.k);
-  return [...karis(havuz.filter((k) => !calisilan.includes(k.id))), ...karis(havuz.filter((k) => calisilan.includes(k.id)))].slice(0, 4);
+  return [...karis(havuz.filter((k) => !calisilan.includes(k.id))), ...karis(havuz.filter((k) => calisilan.includes(k.id)))].slice(0, adet);
 }
 
 /**
  * KOMİSYONUN KARŞISINA ÇIK (17 Ara, başkan): gerçek mülakat sırası. Önce komisyon "kendini tanıt" der,
  * sonra "zarf çek" der, zarftaki soruyu sorar. Hak (ücretsiz deneme) giriş sorusunda düşer.
  */
+/** Bir mülakatta çekilen zarf sayısı (17 Ara, başkan: "çok kısa sürdü, çok az soru sorduk"). */
+const ZARF_SAYISI = 3;
+/** Mülakatın son sorusu: zarftan çıkmaz, en sonda sorulur. */
+const KAPANIS_ID = 'z-dusun-12';
+
 function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
-  const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf'>('giris');
+  const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf' | 'kapanis'>('giris');
+  const [tur, setTur] = useState(0);
+  const [deste, setDeste] = useState<MulakatSorusu[] | null>(null);
   const giris = useMemo(() => girisSorusu(secim.gecis, bransAdi(secim.brans)), [secim]);
+  const kapanis = useMemo(() => sorular(secim).find((k) => k.id === KAPANIS_ID) ?? null, [secim]);
   useEffect(() => {
     if (deneme) void denemeKullan();
-  }, [deneme]);
+    // GEÇ SES (başkan): bütün zarflar ve sesleri en başta hazırlanır; kişi kendini tanıtırken iner.
+    sorulariHazirla([giris.soru, ZARF_DAVETI, ...(kapanis ? [kapanis.soru] : [])]);
+    let iptal = false;
+    void zarfDagit(secim, null, null, ZARF_SAYISI * 4).then((x) => {
+      if (iptal) return;
+      setDeste(x);
+      sorulariHazirla(x.map((k) => k.soru));
+    });
+    return () => {
+      iptal = true;
+    };
+  }, [deneme, secim, giris, kapanis]);
   if (adim === 'giris')
-    return <KartAkisi key="giris" kart={giris} baslik="Komisyon" alt="Açılış" onKapat={anaya} sonMetin="Devam" onBitti={() => setAdim('davet')} />;
+    return <KartAkisi key="giris" kart={giris} baslik="Komisyon" alt="Açılış sorusu" onKapat={anaya} sonMetin="Devam" onBitti={() => setAdim('davet')} />;
   if (adim === 'davet') return <ZarfDaveti onDevam={() => setAdim('zarf')} />;
-  return <ZarfEkrani secim={secim} konu={null} deneme={deneme} sayilmis />;
+  if (adim === 'kapanis' && kapanis)
+    return <KartAkisi key="kapanis" kart={kapanis} baslik="Komisyon" alt="Son soru" onKapat={anaya} sonMetin="Mülakatı bitir" onBitti={anaya} />;
+  const sonra = () => {
+    if (tur + 1 < ZARF_SAYISI) setTur(tur + 1);
+    else if (kapanis) setAdim('kapanis');
+    else anaya();
+  };
+  return (
+    <ZarfEkrani
+      key={tur}
+      secim={secim}
+      konu={null}
+      sayilmis
+      hazir={deste ? deste.slice(tur * 4, tur * 4 + 4) : undefined}
+      baslikAlt={`${tur + 1}. zarf, toplam ${ZARF_SAYISI}`}
+      onCevap={sonra}
+      sonMetin={tur + 1 < ZARF_SAYISI ? 'Sıradaki zarf' : 'Son soruya geç'}
+    />
+  );
 }
 
 /** Komisyon üyesi "şimdi zarf çek" der (kayıtlı ses, aynı üye). */
@@ -586,12 +624,16 @@ function ZarfDaveti({ onDevam }: { onDevam: () => void }) {
   );
 }
 
-function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean }) {
-  const [zarflar, setZarflar] = useState<MulakatSorusu[]>([]);
+function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, sonMetin }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean; hazir?: MulakatSorusu[]; baslikAlt?: string; onCevap?: () => void; sonMetin?: string }) {
+  const [zarflar, setZarflar] = useState<MulakatSorusu[]>(hazir ?? []);
   const [secili, setSecili] = useState<number | null>(null);
   const [acik, setAcik] = useState<MulakatSorusu | null>(null);
   const [son, setSon] = useState<string | null>(null);
   useEffect(() => {
+    if (hazir && hazir.length && son === null) {
+      setZarflar(hazir);
+      return;
+    }
     let iptal = false;
     void zarfDagit(secim, konu, son).then((x) => {
       if (iptal) return;
@@ -601,7 +643,7 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Kon
     return () => {
       iptal = true;
     };
-  }, [secim, konu, son]);
+  }, [secim, konu, son, hazir]);
   // Seçilen zarf kısa bir an açık görünür, sonra soru gelir.
   useEffect(() => {
     if (secili === null) return;
@@ -617,8 +659,9 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Kon
         baslik="Zarf çek"
         alt={konuOf(acik.konu).ad}
         onKapat={anaya}
-        sonMetin={deneme ? 'Bitir' : 'Yeni zarf çek'}
+        sonMetin={sonMetin ?? (deneme ? 'Bitir' : 'Yeni zarf çek')}
         onBitti={() => {
+          if (onCevap) return onCevap();
           if (deneme) return anaya(); // ücretsiz hak tek zarf
           setSon(acik.id);
           setSecili(null);
@@ -627,7 +670,7 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Kon
       />
     );
   return (
-    <YeniSayfa baslik="Zarf çek" alt={konu ? konuOf(konu).ad : 'Bütün konulardan karışık'} onGeri={anaya} geriIkon="close" ortala>
+    <YeniSayfa baslik="Zarf çek" alt={baslikAlt ?? (konu ? konuOf(konu).ad : 'Bütün konulardan karışık')} onGeri={anaya} geriIkon="close" ortala>
       <Yazi boyut={20} agirlik="serif" renk={R.yesilKoyu} style={s.orta}>
         Bir zarf seç
       </Yazi>
@@ -652,7 +695,7 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Kon
         ))}
       </View>
       <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
-        Komisyon üyesi soruyu sana sorar. Cevabını sesli ver, sistem güçlü ve eksik yanlarını söylesin.
+        Zarftaki soruyu komisyon üyesi sana okur. Gerçek mülakattaki gibi konuşarak cevap ver. Cevabın bitince neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.
       </Yazi>
     </YeniSayfa>
   );
