@@ -12,6 +12,7 @@ import { StyleSheet, View } from 'react-native';
 import { KONULAR } from '../../assets/mulakat-sohbet';
 import { Bas, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Dugme, Kart, Pencere } from '@/components/yeni-ui/parcalar';
+import { premiumaGit } from '@/lib/mulakat-istatistik';
 import { HIZ_ALT, HIZ_UST, karneOgut, saniye, type KonusmaKarnesi } from '@/lib/mulakat-karne';
 import type { Prova } from '@/lib/mulakat-kayit';
 import { bugunISO } from '@/lib/srs';
@@ -25,7 +26,7 @@ function Kilit({ metin }: { metin: string }) {
           {metin}
         </Yazi>
       </View>
-      <Dugme kucuk metin="Premium'a geç" ikon="lock-open-variant" onPress={() => router.push('/paywall')} />
+      <Dugme kucuk metin="Premium'a geç" ikon="lock-open-variant" onPress={() => premiumaGit('kilit-satiri')} />
     </View>
   );
 }
@@ -324,7 +325,7 @@ export function PremiumMulakatPenceresi({ acik, onKapat }: { acik: boolean; onKa
         ikon="lock-open-variant"
         onPress={() => {
           onKapat();
-          router.push('/paywall');
+          premiumaGit('sonuc-ekrani');
         }}
       />
       <Dugme tur="sade" metin="Şimdi değil" onPress={onKapat} />

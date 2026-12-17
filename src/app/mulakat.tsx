@@ -32,14 +32,14 @@ import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
-import { cevapVerildi, mulakatBasladi, soruAcildi, useMulakatIstatistigi } from '@/lib/mulakat-istatistik';
+import { cevapVerildi, mulakatBasladi, premiumaGit, soruAcildi, useMulakatIstatistigi } from '@/lib/mulakat-istatistik';
 import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku, provaYaz, secimOku, secimYaz, tanitimOku, UCRETSIZ_PROVA, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import * as FileSystem from 'expo-file-system/legacy';
 import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { ORNEK_CEVAP_SESLERI } from '../assets/mulakat-cevap-sesleri';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
-import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
+import { cevabiPuanla, kelimeSay, type CevapPuani, type Nokta } from '@/lib/mulakat-puan';
 import { soruSesiGetir, sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
 import { useMesgul } from '@/lib/mesgul';
 import { useKisiselOzellik } from '@/lib/ozellik';
@@ -340,7 +340,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
           ikon={kilitli ? 'lock' : 'card-account-details-outline'}
           baslik="Kendini tanıtma metnin"
           alt="Bilgilerini yaz, komisyona kendini nasıl tanıtacağını öğren"
-          onPress={() => router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1')}
+          onPress={() => (kilitli ? premiumaGit('tanitim') : router.push('/mulakat?tanitim=1'))}
         />
       </View>
       {/* 3 ve 4 ayrı kutularda, sorular en belirgini (17 Ara, başkan) */}
@@ -461,13 +461,13 @@ function GirisSecimi() {
   const normal = () => {
     hafifDokun();
     if (!kilitli) return router.replace('/mulakat?zarf=1');
-    if (kalan === 0) return router.push('/paywall');
+    if (kalan === 0) return premiumaGit('deneme-bitti');
     // Hak, zarf seçilince ya da mülakat başlayınca düşer; ekranı açıp çıkan hak kaybetmez.
     router.replace('/mulakat?zarf=1&deneme=1' as Href);
   };
   const zor = () => {
     hafifDokun();
-    if (kilitli) return router.push('/paywall');
+    if (kilitli) return premiumaGit('zor-komisyon');
     router.replace('/mulakat?zarf=1&zor=1' as Href);
   };
   return (
@@ -685,7 +685,7 @@ function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim:
 
 const BIZIM_NOT = 'Soruları ve örnek cevapları biz yazdık. Mülakatta aynısı çıkacak diye bir kural yok.';
 
-const PREMIUM_DUGME = <Dugme metin="Premium'a geç" ikon="lock-open-variant" onPress={() => router.push('/paywall')} />;
+const PREMIUM_DUGME = <Dugme metin="Premium'a geç" ikon="lock-open-variant" onPress={() => premiumaGit('kilitli-soru')} />;
 
 function KilitNotu() {
   return (
@@ -788,6 +788,26 @@ const takipYaz = (t: string) => {
   const m = /\s*\(([^)]*)\)\s*$/.exec(t);
   return m ? `${ekTemiz(t)} Kısa cevap: ${m[1]}.` : t;
 };
+/**
+ * Bilgi ek sorusunun "(19 Mayıs 1919, Samsun’a çıkış)" ipucundan beklenen noktalar çıkar.
+ * Yoksa "Nutuk hangi olayla başlar?" kişisel soru gibi puanlanıyor, "yaşadığın bir olayı anlat" deniyordu (18 Ara emülatör denemesi).
+ */
+const IPUCU_DOLGU = new Set(['ve', 'ile', 'bir', 'da', 'de']);
+const ipucuNoktalari = (ipucu: string): Nokta[] =>
+  ipucu
+    .split(',')
+    .map((x) => x.trim())
+    .filter(Boolean)
+    .map((ad) => {
+      const kok = ad
+        .toLocaleLowerCase('tr')
+        .replace(/[’'`]/g, '')
+        .split(/[^a-zçğıöşüâîû0-9]+/)
+        .filter((w) => w && !IPUCU_DOLGU.has(w) && (/^\d+$/.test(w) ? w.length >= 2 : w.length >= 3))
+        .map((w) => (/^\d+$/.test(w) ? w : w.slice(0, 5)));
+      return { ad, kok: kok.join('|') };
+    })
+    .filter((x) => x.kok);
 function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
   const ipucu = t.match(/\(([^)]*)\)\s*$/)?.[1];
   return {
@@ -798,7 +818,7 @@ function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
     ornek: ipucu ? `Beklenen bilgi: ${ipucu}.` : '',
     adimlar: ['Kısa ve doğrudan cevap ver.', 'Önceki cevabını tamamla, onunla çelişme.', 'Bilmediğin bir şeyi uydurma; bilmiyorsan bunu dürüstçe söyle.'],
     takip: [],
-    noktalar: [],
+    noktalar: ipucu ? ipucuNoktalari(ipucu) : [],
   };
 }
 
@@ -1114,9 +1134,12 @@ type Asama = 'dusun' | 'anlat' | 'kontrol';
 /** Geri sayım: bitiş saatinden hesaplanır, uygulama arkada kalsa da doğru gösterir. */
 function useSayac(sn: number, calisiyor: boolean): number {
   const [kalan, setKalan] = useState(sn);
+  // Durdurulup yeniden başlayınca kaldığı yerden devam eder (izin penceresi açıkken süre akmasın, 18 Ara).
+  const kalanRef = useRef(sn);
+  kalanRef.current = kalan;
   useEffect(() => {
     if (!calisiyor) return;
-    const bitis = Date.now() + sn * 1000;
+    const bitis = Date.now() + kalanRef.current * 1000;
     const tik = () => setKalan(Math.max(0, Math.ceil((bitis - Date.now()) / 1000)));
     tik();
     const z = setInterval(tik, 250);
@@ -1688,10 +1711,30 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const [izinSor, setIzinSor] = useState(false);
   const suruyor = kayit.durum === 'kayit';
   const yarim = kayit.kesildi && kayit.durum === 'hazir';
+  // "Cevap ver"den mikrofon açılana dek (telefonun mikrofon izni penceresi dahil) süre durur.
+  const [aciliyor, setAciliyor] = useState(false);
+  useEffect(() => {
+    if (suruyor || kayit.hata) setAciliyor(false);
+  }, [suruyor, kayit.hata]);
+  // Telefon dinlemeyi kendisi kapatırsa (uzun sessizlik) ekran boş "Cevap ver"e dönüyor, söylenen kayboluyordu (18 Ara emülatör denemesi):
+  // söz varsa cevap gönderilmiş sayılır, yoksa "duyamadık" yazılır.
+  const [duyulmadi, setDuyulmadi] = useState(false);
+  const oncekiDurum = useRef(kayit.durum);
+  useEffect(() => {
+    const o = oncekiDurum.current;
+    oncekiDurum.current = kayit.durum;
+    if (!tekDugme || asama !== 'anlat' || o !== 'kayit' || kayit.durum !== 'hazir' || kayit.kesildi) return;
+    if (kelimeSay(kayit.metin ?? '') > 0) {
+      void calisildiYaz(kart.id);
+      setAsama('kontrol');
+    } else setDuyulmadi(true);
+  }, [tekDugme, asama, kayit.durum, kayit.kesildi, kayit.metin, kart.id]);
   const konusBasla = () => {
     ses.sus();
     setElle(null);
-    void kayit.baslat();
+    setDuyulmadi(false);
+    setAciliyor(true);
+    void kayit.baslat().finally(() => setTimeout(() => setAciliyor(false), 1500));
   };
   const cevapVer = () => {
     if (dinleAcik && izin == null) setIzinSor(true);
@@ -1728,7 +1771,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       alt={alt}
       onGeri={onKapat}
       geriIkon="close"
-      sabitUst={asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu} /> : undefined}
+      sabitUst={asama === 'anlat' && (tekDugme || !aninda) ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu && !izinSor && !aciliyor} /> : undefined}
       sag={
         <View style={s.sagIkili}>
           {suruyor ? null : <BildirBayragi kart={kart} />}
@@ -1823,6 +1866,11 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
                 </Yazi>
               ) : null}
             </Kart>
+          ) : null}
+          {tekDugme && duyulmadi && !suruyor ? (
+            <Yazi boyut={14.5} agirlik="kalin" renk={R.kirmiziKoyu} style={s.orta} accessibilityRole="alert">
+              Seni duyamadık. "Cevap ver"e dokunup yeniden konuş.
+            </Yazi>
           ) : null}
           {tekDugme && yarim ? (
             <Kart style={s.mikKart}>
@@ -1965,7 +2013,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               ikon="lock-open-variant"
               onPress={() => {
                 setTekrarKilit(false);
-                router.push('/paywall');
+                premiumaGit('yeniden-cevap');
               }}
             />
             <Dugme tur="sade" kucuk metin="Şimdi değil" onPress={() => setTekrarKilit(false)} />

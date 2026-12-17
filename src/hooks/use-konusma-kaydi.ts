@@ -17,9 +17,15 @@ import { sesiOlc, type SesOlcumu } from '@/lib/ses-olcumu';
 import type { SesKaydi } from './use-ses-kaydi';
 
 type Modul = typeof import('expo-speech-recognition').ExpoSpeechRecognitionModule;
-export const TANIMA_VAR = Platform.OS !== 'web' && requireOptionalNativeModule('ExpoSpeechRecognition') != null;
+// Deneme paketi: mikrofonsuz emülatörde sahte tanıma (src/lib/sahte-tanima.ts). Mağaza paketinde kapalı.
+const SAHTE = process.env.EXPO_PUBLIC_SAHTE_TANIMA === '1';
+export const TANIMA_VAR = SAHTE || (Platform.OS !== 'web' && requireOptionalNativeModule('ExpoSpeechRecognition') != null);
 // Paket, yerel parça yokken içe aktarılınca hata verir; yalnız varsa yüklenir.
-const M: Modul | null = TANIMA_VAR ? (require('expo-speech-recognition') as { ExpoSpeechRecognitionModule: Modul }).ExpoSpeechRecognitionModule : null;
+const M: Modul | null = SAHTE
+  ? ((require('@/lib/sahte-tanima') as { SahteTanima: unknown }).SahteTanima as Modul)
+  : TANIMA_VAR
+    ? (require('expo-speech-recognition') as { ExpoSpeechRecognitionModule: Modul }).ExpoSpeechRecognitionModule
+    : null;
 
 export const konusmaIzniIste = async (): Promise<void> => void (await M?.requestPermissionsAsync());
 const sil = (l: string[]) => l.forEach((u) => void FileSystem.deleteAsync(u, { idempotent: true }).catch(() => {}));

@@ -4,7 +4,7 @@
  * Kişi başına tek satır: `mulakat_ilerleme.veri`. Gönderirken sunucudakiyle birleştirilir, telefon değişince sayı düşmez.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { useFocusEffect } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import { useCallback } from 'react';
 import { AppState, Platform } from 'react-native';
 
@@ -12,9 +12,10 @@ import { calisilanOku, denemeSayisiOku, provalarOku, secimOku, type Prova } from
 import { supabase } from '@/lib/supabase';
 
 const ANAHTAR = 'jsps.mulakat.istatistik';
-type Sayac = { acilan: string[]; normal: number; zor: number; cevap: number; sn: number };
+/** kilit: premium olmayanın mülakatta premium sayfasına gönderildiği yer ve sayısı (18 Ara, başkan). */
+type Sayac = { acilan: string[]; normal: number; zor: number; cevap: number; sn: number; kilit: Record<string, number> };
 type Veri = Sayac & { calisilan: string[]; provalar: Prova[]; deneme: number; gecis?: string; brans?: string };
-const BOS: Sayac = { acilan: [], normal: 0, zor: 0, cevap: 0, sn: 0 };
+const BOS: Sayac = { acilan: [], normal: 0, zor: 0, cevap: 0, sn: 0, kilit: {} };
 
 let sayac: Promise<Sayac> | null = null;
 const sayacOku = () =>
@@ -37,6 +38,12 @@ export const mulakatBasladi = (zor: boolean) => degistir((s) => void (zor ? (s.z
 /** Mülakatta bir soru cevaplandı (yarım bırakanların nereye kadar geldiği de görünsün). */
 export const cevapVerildi = () => degistir((s) => void (s.cevap += 1));
 
+/** Premium sayfasına gönderir ve nereden gidildiğini sayar. */
+export function premiumaGit(neden: string): void {
+  void degistir((s) => void (s.kilit = { ...s.kilit, [neden]: (s.kilit?.[neden] ?? 0) + 1 })).then(gonder);
+  router.push('/paywall');
+}
+
 const birlesim = (a: string[] | undefined, b: string[]) => [...new Set([...(a ?? []), ...b])];
 
 async function gonder(): Promise<void> {
@@ -56,6 +63,7 @@ async function gonder(): Promise<void> {
       zor: Math.max(e.zor ?? 0, s.zor),
       cevap: Math.max(e.cevap ?? 0, s.cevap),
       sn: Math.max(e.sn ?? 0, Math.round(s.sn)),
+      kilit: Object.fromEntries([...new Set([...Object.keys(e.kilit ?? {}), ...Object.keys(s.kilit ?? {})])].map((k) => [k, Math.max(e.kilit?.[k] ?? 0, s.kilit?.[k] ?? 0)])),
       deneme: Math.max(e.deneme ?? 0, deneme),
       provalar: [...tek.values()].slice(0, 60),
       gecis: secim?.gecis ?? e.gecis,

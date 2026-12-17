@@ -2,7 +2,7 @@
 cd /d/Mevzu/JSPS/uygulama; export PATH="/c/Program Files/nodejs:$PATH"
 export JAVA_HOME="D:/ARACLAR/jdk-21.0.13.1+2" ANDROID_HOME=D:/ARACLAR/android-sdk
 mkdir -p D:/Mevzu/ortak/easbuild-tmp/test-apk; export TMPDIR=D:/Mevzu/ortak/easbuild-tmp/test-apk TEMP='D:\Mevzu\ortak\easbuild-tmp\test-apk' TMP='D:\Mevzu\ortak\easbuild-tmp\test-apk'
-export NODE_OPTIONS="--max-old-space-size=8192" EXPO_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 EXPO_PUBLIC_SUPABASE_ANON_KEY=deneme EXPO_PUBLIC_ICERIK_TABANI=http://127.0.0.1:54321/icerik EXPO_PUBLIC_IMZALI_URL=0
+export NODE_OPTIONS="--max-old-space-size=8192" EXPO_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 EXPO_PUBLIC_SUPABASE_ANON_KEY=deneme EXPO_PUBLIC_ICERIK_TABANI=http://127.0.0.1:54321/icerik EXPO_PUBLIC_IMZALI_URL=0 EXPO_PUBLIC_SAHTE_TANIMA=1
 npm run icerik:manifest >/dev/null
 # Deneme paketi canlı güncellemeyi indirmesin (17 Ara: indirip canlı sunucuya bağlanıyordu); derleme sonunda geri açılır.
 sed -i 's|updates.ENABLED" android:value="true"|updates.ENABLED" android:value="false"|' android/app/src/main/AndroidManifest.xml
