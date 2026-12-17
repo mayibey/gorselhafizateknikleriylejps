@@ -170,7 +170,16 @@ export default function KitapScreen() {
         onGeri={() => router.back()}
         tam={tam}
         tamZemin="#e9e4d8"
-        sag={<YuvarlakDugme ikon="fullscreen" ad="Tam ekran" onPress={() => tamDegistir(true)} />}>
+        sag={
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            <YuvarlakDugme
+              ikon="flag-outline"
+              ad="Hata ya da öneri bildir"
+              onPress={() => router.push({ pathname: '/geri-bildirim', params: { baslik: baslik ?? 'Kitap', kanun: 'Altın Özet' } })}
+            />
+            <YuvarlakDugme ikon="fullscreen" ad="Tam ekran" onPress={() => tamDegistir(true)} />
+          </View>
+        }>
         <View style={styles.govde}>
           {html ? (
             <WebView

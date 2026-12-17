@@ -20,6 +20,7 @@ import { useUyelik } from '@/lib/uyelik-context';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { MASA_TEMA_JS } from '@/components/yeni-ui/masa-tema';
 import { R } from '@/components/yeni-ui/ortak';
+import { YuvarlakDugme } from '@/components/yeni-ui/parcalar';
 import { WebCerceve, WebDurum } from '@/components/yeni-ui/web-cerceve';
 import { useNewUI } from '@/lib/yeni-ui';
 
@@ -220,7 +221,18 @@ export default function MasaEkrani() {
   }, [hazir]);
   if (yeniUI)
     return (
-      <WebCerceve baslik={yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'} onGeri={geri}>
+      <WebCerceve
+        baslik={yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi'}
+        onGeri={geri}
+        sag={
+          <YuvarlakDugme
+            ikon="flag-outline"
+            ad="Hata ya da öneri bildir"
+            onPress={() =>
+              router.push({ pathname: '/geri-bildirim', params: { baslik: yeniAd ? 'Eksik Taraması' : 'Harekât Merkezi', kanun: 'Eksik Taraması' } })
+            }
+          />
+        }>
         {hazir ? (
           <>
             <WebView
