@@ -2,6 +2,16 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🎤 17 ARA ÖĞLEDEN SONRA: PREMIUM MÜLAKAT + DENEME GERÇEK SINAV + ÖNCÜL KUTUSU (d0b8c01 → son)
+- **Premium mülakat (d0b8c01):** komisyon ek sorusu (82 yeni ses, ~760 kredi), konuşma karnesi, gelişim çizelgesi, kişiye özel tanıtım metni (`?tanitim=1`), premium tanıtım penceresi (premiumsuza günde bir kez). Kamera ve haftalık gündem başkan kararıyla YOK.
+- **Zor komisyon modu YAPILMADI:** başlanmıştı (4 ses denemesi `scratchpad/mulakat-ses/zor/`), başkan araya girdi. Sırada.
+- **Video:** iki eksik video (açılış, zarf daveti) eklendi (3db5ee9). Güçlü ayar kıyası `scratchpad/mulakat-video/kiyas_*.mp4` hazır, başkana GÖSTERİLMEDİ. 163 videoyu yeniden üretmek onaya bağlı. Colab kapatıldı.
+- **Denemeler:** müşterek sekmesiyle açılır (0b58125). Denemeler gerçek sınav gibi: doğru cevap sonda, geri dönüp cevap değişir, boş geçilir; kanun testleri aynen (başkan kararı). Son deneme kutusu hep Sonuçlar'a gider, boşta "Hemen deneme çöz", doluysa "Yeni deneme çöz".
+- **Öncüllü sorular:** yeni temada öncüller ayrı kutuda, numara rozetli (567 soru ölçüldü, hepsi ayrılıyor).
+- **DİKKAT, yarım soru değişikliği:** çalışma klasöründe kimin yaptığı belli olmayan soru bankası değişikliği vardı (5 dosya, denemelerde 11 eksik soru, denetim durdurdu). Yanlışlıkla bir kayda girdi, geri alındı (c6747a7). Dosyalar kayıtlı hâline döndürüldü, yedek + fark: `scratchpad/_yarim-soru-yedek-17ara/`. Sahibi çıkarsa oradan alır.
+- **Bütün değişiklikler yalnız bayraklılarda** (başkan, Kemalettin, Ayten). Son OTA 2daf18db.
+- **SIRADAKİ (başkan isteği, 17 Ara 14:10):** 1) mülakatta kurt gibi hata arama (cevap ver, değerlendirmeye bak, örnek cevaplarda saçma cümle) 2) herkese yayın 3) Instagram profil fotoğrafı 4) "uygulama yenilendi" duyurusu + mülakat ekranı tanıtım videosu (parmakla dokunma, komisyon soruyor, kişi konuşarak cevaplıyor; Google Flow) 5) App Store ve Play görselleri yeni temaya göre 6) mağaza sürümleri.
+
 ## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
 - **Genel Kültür:** kalan 76 kartın resmi Google Flow'da (aboneliğe dahil, 0 kredi) çizildi. 28 konunun bütün kartları resimli. Her resim okundu, 10 kadar hatalı yazı ya da nesne düzeltildi, test hesabıyla indirilip kıyaslandı.
 - **Hat:** istek `scratchpad/gk/flow/g*.txt` → Flow sohbeti ("stil-kart" eki) → pano → `flow_ac.py` (sayfadaki sıra istek sırası DEĞİL, başlıktan eşle) → `baslik.py` → `yerlestir.py`. Küçük levha yazısı `flow/levha.py` ile yeniden yazılır.

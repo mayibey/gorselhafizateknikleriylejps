@@ -4,6 +4,16 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🎤 17 ARA ÖĞLEDEN SONRA: PREMIUM MÜLAKAT + DENEME GERÇEK SINAV + ÖNCÜL KUTUSU (d0b8c01 → son)
+- **Premium mülakat (d0b8c01):** komisyon ek sorusu (82 yeni ses, ~760 kredi), konuşma karnesi, gelişim çizelgesi, kişiye özel tanıtım metni (`?tanitim=1`), premium tanıtım penceresi (premiumsuza günde bir kez). Kamera ve haftalık gündem başkan kararıyla YOK.
+- **Zor komisyon modu YAPILMADI:** başlanmıştı (4 ses denemesi `scratchpad/mulakat-ses/zor/`), başkan araya girdi. Sırada.
+- **Video:** iki eksik video (açılış, zarf daveti) eklendi (3db5ee9). Güçlü ayar kıyası `scratchpad/mulakat-video/kiyas_*.mp4` hazır, başkana GÖSTERİLMEDİ. 163 videoyu yeniden üretmek onaya bağlı. Colab kapatıldı.
+- **Denemeler:** müşterek sekmesiyle açılır (0b58125). Denemeler gerçek sınav gibi: doğru cevap sonda, geri dönüp cevap değişir, boş geçilir; kanun testleri aynen (başkan kararı). Son deneme kutusu hep Sonuçlar'a gider, boşta "Hemen deneme çöz", doluysa "Yeni deneme çöz".
+- **Öncüllü sorular:** yeni temada öncüller ayrı kutuda, numara rozetli (567 soru ölçüldü, hepsi ayrılıyor).
+- **DİKKAT, yarım soru değişikliği:** çalışma klasöründe kimin yaptığı belli olmayan soru bankası değişikliği vardı (5 dosya, denemelerde 11 eksik soru, denetim durdurdu). Yanlışlıkla bir kayda girdi, geri alındı (c6747a7). Dosyalar kayıtlı hâline döndürüldü, yedek + fark: `scratchpad/_yarim-soru-yedek-17ara/`. Sahibi çıkarsa oradan alır.
+- **Bütün değişiklikler yalnız bayraklılarda** (başkan, Kemalettin, Ayten). Son OTA 2daf18db.
+- **SIRADAKİ (başkan isteği, 17 Ara 14:10):** 1) mülakatta kurt gibi hata arama (cevap ver, değerlendirmeye bak, örnek cevaplarda saçma cümle) 2) herkese yayın 3) Instagram profil fotoğrafı 4) "uygulama yenilendi" duyurusu + mülakat ekranı tanıtım videosu (parmakla dokunma, komisyon soruyor, kişi konuşarak cevaplıyor; Google Flow) 5) App Store ve Play görselleri yeni temaya göre 6) mağaza sürümleri.
+
 ## 📱 17 ARA SABAH 4: MÜLAKAT EKRANI SIĞDI + KONTROL USULÜ (5cf8e23)
 - Mülakat ana ekranı tek ekrana sığdı: komisyon resmi köşede, iki düğme yan yana, 10 konu iki sütun. **OTA GİTTİ** 1.0.48 grup 9f5ab00d (yalnız `mulakat` bayrağı olanlar). Emülatörde gerçek girişle görüldü.
 - **Başkan kararı:** her değişiklik sormadan başkan + ekibe (bayraklı) telefona gönderilir; herkese yine "yay" ile.
