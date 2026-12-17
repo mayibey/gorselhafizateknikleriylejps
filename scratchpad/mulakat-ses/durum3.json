@@ -1974,5 +1974,29 @@
   "soru": "Görev yerinde seni en çok zorlayan olay neydi?",
   "duyulan": "görev yerinde seni en çok zorlayan olay neydi?",
   "sn": 2.96
+ },
+ "acdc2355e": {
+  "kredi": 11,
+  "deneme": 1,
+  "oran": 0.979,
+  "soru": "\"Horozu çok olan köyün sabahı geç olur\" ne anlatır?",
+  "duyulan": "Horozu çok olan köyün sabahı geç olur. Ne anladır?",
+  "sn": 3.68
+ },
+ "a96215f41": {
+  "kredi": 9,
+  "deneme": 1,
+  "oran": 0.974,
+  "soru": "\"Ayağını yorganına göre uzat\" ne anlatır?",
+  "duyulan": "Ayağını, yorganını göre uzat, ne anlatır?",
+  "sn": 2.96
+ },
+ "ab26409e9": {
+  "kredi": 28,
+  "deneme": 1,
+  "oran": 0.966,
+  "soru": "Devriye sırasında yaralıların olduğu bir trafik kazasıyla karşılaştın. Ekibin küçük, çevrede kalabalık toplanıyor. Ne yaparsın?",
+  "duyulan": "Deviye sırasında yaralların olduğu bir trafik kazasıyla karşılaştın. 2000 küçük çevrede kalabalık toplanıyor. Ne yaparsın?",
+  "sn": 7.6
  }
 }

@@ -35,7 +35,7 @@ const KART_USUL = [
   'Soruların yazılı olduğu kartlardan birini çekersin.',
   'Düşünmen ve anlatman için süre verilir. Yönetmelik bu sürenin kaç dakika olduğunu yazmıyor.',
   'Anlattıktan sonra komisyon aynı konuda sana soru sorabilir.',
-  'Komisyon üyeleri puanı ayrı ayrı verir. Üyelerden biri psikolog ya da rehberlik uzmanıdır.',
+  'Komisyon üyeleri puanı ayrı ayrı verir. Üyelerden biri psikologdur.',
 ];
 const MUV_USUL = [
   'Heyet en az 3, en çok 5 kişidir.',
@@ -154,7 +154,7 @@ export const ORTAK_KARTLAR: Kart[] = [
     takip: ['Halkçılık ile cumhuriyetçilik arasında nasıl bir bağ var?'] },
 
   // --- LİDERLİK ---
-  { id: 'l-kaza', tur: 'liderlik', soru: 'Devriye sırasında yaralıların olduğu bir trafik kazasıyla karşılaştın. Ekibin küçük ve kalabalık toplanıyor. Ne yaparsın?',
+  { id: 'l-kaza', tur: 'liderlik', soru: 'Devriye sırasında yaralıların olduğu bir trafik kazasıyla karşılaştın. Ekibin küçük, çevrede kalabalık toplanıyor. Ne yaparsın?',
     adimlar: ['Olay yerini ikinci bir kazaya karşı güvene al.', 'Sağlık ekibini iste ve üstüne bildir.', 'Görev dağıt: yaralı, trafik, kalabalık.', 'İzleri koru ve olanı kayda geçir.'],
     ornek: 'Önce aracımızı ve uyarı işaretlerini kullanarak ikinci bir kazayı önlerim. Aynı anda 112’ye haber verir, durumu üstüme bildiririm. Bir arkadaşımı yaralıların yanına, birini trafiğe, birini de kalabalığa yönlendiririm. Yaralıları tehlike yoksa yerinden oynatmam. Sağlık ekibi gelince bilgi verir, delillerin korunmasını sağlarım. Böyle bir anda ekibin sakin kalması için benim sakin ve kısa konuşmam gerekir.',
     takip: ['Vatandaşlardan biri yaralıyı taşımaya kalkarsa ne yaparsın?', 'Ekibinden biri paniklerse ne yaparsın?'] },
@@ -174,7 +174,7 @@ export const ORTAK_KARTLAR: Kart[] = [
   // --- GÜNDEM ---
   { id: 'g-secim', tur: 'gundem', soru: 'Son bir ayda takip ettiğin bir haberi özetle ve yorumla.',
     adimlar: ['Mülakattan önceki hafta üç haber seç: biri Türkiye, biri dünya, biri güvenlik.', 'Her haberi iki cümlede özetle.', 'Haberin kaynağını ve tarihini bil.', 'Yorumunu siyasi tartışmaya girmeden yap.'],
-    ornek: 'Cevabını şu kalıpla kur: "Geçtiğimiz hafta şu gelişme yaşandı. Bu konu şu yüzden önemli. Ülkemizi ya da görevimizi şöyle etkiliyor. Ben bu konuda şunu düşünüyorum." Haberi mülakattan önceki günlerde resmî kaynaktan ya da güvendiğin bir haber kuruluşundan seç.',
+    ornek: 'Son dönemde takip ettiğim haber, 6 Şubat depremlerinden sonra yapılan kalıcı konutların hak sahiplerine teslim edilmesi. Haberi resmî kaynaklardan ve güvendiğim haber kuruluşlarından takip ettim. Bu konuyu önemsiyorum, çünkü afetten sonra insanların yeniden düzenli bir hayata dönmesi bölgenin huzurunu da güvenliğini de doğrudan etkiliyor. Bence buradan çıkan ders, binaların depreme dayanıklı yapılmasının ve denetimin ne kadar önemli olduğu. (Haberi mülakattan önceki günlerde resmî kaynaktan ya da güvendiğin bir haber kuruluşundan seç.)',
     takip: ['Bu haberi nereden okudun?', 'Aynı konuda karşı görüş ne söylüyor?'] },
   { id: 'g-siber', tur: 'gundem', soru: 'Siber güvenlik bir ülke için neden önemlidir?',
     adimlar: ['Hangi sistemlerin internete bağlı olduğunu söyle.', 'Bir saldırının sonucunu örnekle.', 'Kişisel sorumluluğu ekle.'],
@@ -200,7 +200,7 @@ export const ORTAK_KARTLAR: Kart[] = [
     takip: ['Sahte bir videoyu nasıl anlarsın?', 'Görev bilgisini yapay zekâ uygulamasına yazmak doğru mu?'] },
   { id: 'k-kendin', tur: 'gelisim', soru: 'Son bir yılda kendini geliştirmek için ne yaptın?',
     adimlar: ['Gerçekten yaptığın bir şeyi söyle: kurs, kitap, belge, spor.', 'Ne öğrendiğini anlat.', 'Görevinde nasıl kullandığını ekle.'],
-    ornek: 'Bu yıl JSPS’ye hazırlanırken her gün bir saatimi mevzuata ayırdım. Kanun maddelerini yalnız ezberlemek yerine görevde karşıma çıkan olaylarla eşleştirdim. Bunun faydasını tutanak yazarken gördüm, çünkü artık hangi işlemi neye dayanarak yaptığımı daha açık yazabiliyorum. Sırada ilk yardım eğitimimi yenilemek var.',
+    ornek: 'Bu yıl sınava hazırlanırken her gün bir saatimi mevzuata ayırdım. Kanun maddelerini yalnız ezberlemek yerine görevde karşıma çıkan olaylarla eşleştirdim. Bunun faydasını tutanak yazarken gördüm, çünkü artık hangi işlemi neye dayanarak yaptığımı daha açık yazabiliyorum. Sırada ilk yardım eğitimimi yenilemek var.',
     takip: ['En son okuduğun kitap ne anlatıyor?', 'Öğrendiğin bir bilgiyi arkadaşlarına aktardın mı?'] },
 ];
 
@@ -266,7 +266,7 @@ const BRANS: Record<string, BransVeri> = {
     durumAdim: ['Yedek haberleşme yoluna geç.', 'Komutana durumu bildir.', 'Arızayı sırayla ara: güç, anten, cihaz, kanal.', 'Arızayı ve çözümü kayda geçir.'],
     durumOrnek: 'Önce arızayı aramaya değil, ekiplerle yeniden bağlantı kurmaya bakarım. Planlanmış yedek kanala ya da yedek cihaza geçerim ve komutana durumu bildiririm. Bağlantı sağlanınca arızayı basitten zora doğru ararım: güç kaynağı, kablo, anten, cihaz ayarı. Haberleşme geri gelince nedenini yazarım ki aynı sorun tekrar etmesin.',
     gelisme: 'kriptolu haberleşme ve siber güvenlik',
-    gelismeOrnek: 'Haberleşmenin kesilmemesi kadar dinlenmemesi de önemli. Bu yüzden kriptolu haberleşme ve ağ güvenliğindeki gelişmeleri takip ediyorum. Ancak en güçlü sistem bile yanında yazılı bırakılan bir şifreyle açılabilir. Bu nedenle kullanıcı eğitimini teknik önlem kadar önemli buluyorum.',
+    gelismeOrnek: 'Haberleşmenin kesilmemesi kadar dinlenmemesi de önemli. Bu yüzden kriptolu haberleşme ve ağ güvenliğindeki gelişmeleri takip ediyorum. Ancak en güçlü sistem bile cihazın yanında yazılı bırakılan bir şifreyle açılabilir. Bu nedenle kullanıcı eğitimini teknik önlem kadar önemli buluyorum.',
   },
   havacilik: {
     gorev: 'Havacılık branşında hava araçlarının güvenli ve göreve hazır şekilde uçmasını sağlıyoruz. Keşif, arama kurtarma ve taşıma görevleri bu hazırlığa bağlıdır.',
@@ -312,7 +312,7 @@ const BRANS: Record<string, BransVeri> = {
     gorev: 'Bakım branşında araç, silah ve teçhizatı göreve hazır tutuyoruz. Zamanında yapılan bakım, görev sırasındaki arızayı önler.',
     durum: 'Sabah göreve çıkacak araçta fren sorunu buldun. Yedek parça da yok. Ne yaparsın?',
     durumAdim: ['Aracı göreve verme.', 'Durumu hemen bildir.', 'Başka araç ya da parça seçeneği bul.', 'Arızayı kayda geçir.'],
-    durumOrnek: 'Freni sorunlu aracı hiçbir şekilde göreve çıkarmam. Bunu gece de olsa amirime bildiririm ki plan değiştirilebilsin. Başka bir araç ya da yakın birlikten parça bulma seçeneklerini sunarım. Arızayı kayda geçirir, aynı tip araçlarda da aynı kontrolü yaparım.',
+    durumOrnek: 'Freni sorunlu aracı hiçbir şekilde göreve çıkarmam. Bunu hemen amirime bildiririm ki plan değiştirilebilsin. Başka bir araç ya da yakın birlikten parça bulma seçeneklerini sunarım. Arızayı kayda geçirir, aynı tip araçlarda da aynı kontrolü yaparım.',
     gelisme: 'arızayı önceden haber veren elektronik teşhis sistemleri',
     gelismeOrnek: 'Yeni araçlarda arıza çıkmadan önce uyarı veren elektronik sistemler var. Bu sayede parça bozulmadan değiştirilebiliyor. Ancak cihazın gösterdiği hata kodu her zaman asıl nedeni söylemiyor. Ben bu yüzden cihaz bilgisini gözle ve elle yapılan kontrolle birlikte kullanıyorum.',
   },

@@ -141,7 +141,7 @@ export function GelisimCizelgesi({ provalar, kilitli }: { provalar: Prova[]; kil
           {zayif ? (
             <View style={s.zayif}>
               <Yazi boyut={14} style={s.esnek}>
-                En zayıf başlığın <Yazi boyut={14} agirlik="cokKalin">{konuAdi(zayif.k)}</Yazi>, ortalaman {zayif.o}.
+                En zayıf başlığın: <Yazi boyut={14} agirlik="cokKalin">{konuAdi(zayif.k)}</Yazi> (ortalama {zayif.o})
               </Yazi>
               <Dugme kucuk tur="ikinci" metin="Çalış" onPress={() => router.push(`/mulakat?zarf=1&konu=${zayif.k}`)} />
             </View>
@@ -156,6 +156,7 @@ const KOMISYON = require('../../../assets/images/mulakat-komisyon.webp');
 /** Premium mülakatta olanlar (17 Ara, başkan: "premium'da neler olduğunu görebilsinler"). Yalnız gerçekten olanı yaz. */
 export const PREMIUM_MULAKAT: { ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; ad: string; metin: string }[] = [
   { ikon: 'account-voice', ad: 'Komisyon araya girer', metin: 'Her cevabından sonra komisyon bir ek soru sorar. Gerçek mülakattaki gibi ezberin değil, hazırlığın ölçülür.' },
+  { ikon: 'fire', ad: 'Zor komisyon', metin: 'Masadaki başka üye sorar. Süre kısadır, her cevabının arkasından "Emin misin?", "Somut bir örnek ver" gibi baskı sorusu gelir.' },
   { ikon: 'microphone-variant', ad: 'Konuşma karnesi', metin: 'Ne kadar hızlı konuştuğunu, kaç kez "şey, yani, ııı" dediğini ve ne kadar sustuğunu görürsün.' },
   { ikon: 'card-account-details-outline', ad: 'Sana özel tanıtım metni', metin: 'Rütbeni, görev yerini ve öne çıkan işini yaz; açılış cevabın sana göre hazırlansın.' },
   { ikon: 'chart-bar', ad: 'Gelişim çizelgesi', metin: 'Her mülakatının puanı çizelgede birikir, en zayıf başlığın gösterilir.' },

@@ -9,6 +9,7 @@ import { AccessibilityInfo, Animated, Easing, Platform, StyleSheet, View } from 
 
 import { UyeVideosu } from '@/components/mulakat/uye-videosu';
 import { R } from '@/components/yeni-ui/ortak';
+import { zorKomisyon } from '@/lib/mulakat-ses';
 
 const ANA = { yuz: require('../../../assets/images/mulakat-uye3.webp'), goz: require('../../../assets/images/mulakat-uye3-goz.webp') };
 const YEDEK = { yuz: require('../../../assets/images/mulakat-uye2.webp'), goz: require('../../../assets/images/mulakat-uye2-goz.webp') };
@@ -46,7 +47,9 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: b
     };
   }, [duragan, goz, nefes]);
 
-  const u = yedek ? YEDEK : ANA;
+  // Zor komisyonda soruyu masadaki kadın üye sorar (videosu yok, nefes ve göz kırpma sürer).
+  const kadin = yedek || zorKomisyon.acik();
+  const u = kadin ? YEDEK : ANA;
   return (
     <View style={[s.kap, kucuk && s.kucuk]} accessible accessibilityLabel={konusuyor ? 'Komisyon üyesi soruyu soruyor' : 'Komisyon üyesi seni dinliyor'}>
       <Animated.View style={[s.resim, { transform: [{ scale: nefes.interpolate({ inputRange: [0, 1], outputRange: [1, 1.012] }) }] }]}>
@@ -54,7 +57,7 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: b
         <Animated.Image source={u.goz} style={[s.kat, { opacity: goz }]} resizeMode="cover" fadeDuration={0} />
       </Animated.View>
       {/* Nefes ve göz kırpma katmanının dışında: video kendi hareketini taşır, büyüyüp küçülmesin. */}
-      {video && !yedek && !duragan && Platform.OS !== 'web' ? (
+      {video && !kadin && !duragan && Platform.OS !== 'web' ? (
         <View style={s.resim} pointerEvents="none">
           <UyeVideosu key={video} url={video} oynuyor={konusuyor} konum={konum} />
         </View>

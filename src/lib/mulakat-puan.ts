@@ -24,7 +24,7 @@ export type CevapPuani = {
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);
-const KARARSIZ = /(^| )(galiba|sanırım|herhalde|bilmiyorum|emin değilim|gibi bir şey)(?= |$)/g;
+const KARARSIZ = /(^| )(galiba|sanırım|herhalde|emin değilim|gibi bir şey)(?= |$)/g;
 const GEREKCE = /(çünkü|bu yüzden|bu nedenle|bundan dolayı|bu sebeple|nedeni|sebebi|sayesinde|dolayısıyla|amacıyla|([ıiuü](ğı|ği|ğu|ğü)|[dt][ıiuü]ğ[ıiuü]m|m[ae]k) için)/;
 const ORNEK = /(örneğin|mesela|örnek olarak|bir gün|geçen (yıl|sene|ay|hafta))/;
 /** Geçmiş zaman anlatımı (yaptım, gördüm) yaşanmış olaya işaret eder. */
@@ -70,7 +70,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       const gerekce = GEREKCE.test(`${m} `);
       const ornek = ORNEK.test(m) || l.some((k) => YASANMIS.test(k) && !YASANMIS_DEGIL.has(k));
       if (gerekce) guclu.push('Söylediğini bir nedene bağladın.');
-      else ekle.push('Neden böyle düşündüğünü söyle. Bir cümleni "çünkü" ile sürdür.');
+      else ekle.push('Neden böyle düşündüğünü söyle. Cümlene "çünkü" diyerek devam et.');
       if (ornek) guclu.push('Yaşadığın bir olayı ya da örneği anlattın.');
       else ekle.push('Yaşadığın bir olayı tek cümleyle anlat.');
       // Kısa ve doğru cevapta ikisi birden gerekmez (kendi örneklerimizle ölçüldü); hiçbiri yoksa puan düşer.

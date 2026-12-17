@@ -62,7 +62,7 @@ export const KONULAR: {
       ['"Sakla samanı, gelir zamanı" ne anlatır?', 'Bugün işe yaramaz görünen bir şeyin ileride lazım olabileceğini anlatır. Tutumlu olmayı ve hazırlıklı bulunmayı öğütler. Depoda sayımı düzgün tutulan bir malzeme, acil bir günde çok işe yarar.'],
       ['"Acı patlıcanı kırağı çalmaz" ne anlatır?', 'Zorluk görmüş, dayanıklı insanın küçük sıkıntılardan etkilenmeyeceğini anlatır. Zor bir bölgede görev yapmış biri, sonraki görevlerindeki güçlüklere daha kolay dayanır.'],
       ['"Ne ekersen onu biçersin" ne anlatır?', 'İnsanın yaptığının karşılığını gördüğünü anlatır. Vatandaşa saygılı davranan görevli, zor bir günde ondan yardım görür. Emek verilen personel de bir gün birliğin yükünü taşır.'],
-      ['"Horozu çok olan köyde sabah geç olur" ne anlatır?', 'Bir işte söz söyleyen çok olursa kararın gecikeceğini anlatır. Fikir almak iyidir ama sonunda bir kişinin karar vermesi gerekir. Görevde komutanın tek olmasının nedeni de budur.', 'O zaman astın fikrini sormak gereksiz mi?'],
+      ['"Horozu çok olan köyün sabahı geç olur" ne anlatır?', 'Bir işte söz söyleyen çok olursa kararın gecikeceğini anlatır. Fikir almak iyidir ama sonunda bir kişinin karar vermesi gerekir. Görevde komutanın tek olmasının nedeni de budur.', 'O zaman astın fikrini sormak gereksiz mi?'],
       ['"Damlaya damlaya göl olur" ne anlatır?', 'Küçük birikimlerin zamanla büyük sonuç verdiğini anlatır. Para için söylenir ama çalışma için de doğrudur. Her gün yarım saat okuyan kişi, yıl sonunda birçok kitap bitirir.'],
       ['"Dost acı söyler" ne anlatır?', 'Gerçek dostun, hoşumuza gitmese de doğruyu söylediğini anlatır. Hatamı yüzüme söyleyen arkadaşım, beni öven arkadaşımdan daha çok işime yarar. Önemli olan bunu kırmadan söylemektir.'],
       ['"Üzüm üzüme baka baka kararır" ne anlatır?', 'İnsanın birlikte olduğu kişilerden etkilendiğini anlatır. Bir ekipte birkaç kişi işini ciddiye alırsa diğerleri de ona uyar. Kötü örnek de aynı hızla yayılır.'],
@@ -71,7 +71,7 @@ export const KONULAR: {
       ['"Su testisi su yolunda kırılır" ne anlatır?', 'İnsanın uğraştığı işin tehlikesiyle karşılaşabileceğini anlatır. Bizim mesleğimizin de riski vardır ve bunu bilerek seçtik. Ama bu söz tedbirsizliğe bahane olmamalıdır.'],
       ['"Minareyi çalan kılıfını hazırlar" ne anlatır?', 'Kötü bir iş yapan kişinin onu gizleyecek bahaneyi de önceden düşündüğünü anlatır. Bu yüzden bir olayı incelerken ilk anlatılana hemen inanmamak, sözü delille karşılaştırmak gerekir.'],
       ['"Aslan yattığı yerden belli olur" ne anlatır?', 'İnsanın düzeninin, yaşadığı ve çalıştığı yerden anlaşıldığını anlatır. Temiz ve düzenli bir karakol, içindeki personelin işine verdiği önemi gösterir.'],
-      ['"Parayı zapt etmek deliyi zapt etmekten zordur" ne anlatır?', 'Para kazanmaktan çok onu doğru kullanmanın zor olduğunu anlatır. Geliri ne kadar olursa olsun hesabını bilmeyen kişi sıkıntı çeker. Ben aylık gider planı yaparak bunu dengeliyorum.'],
+      ['"Ayağını yorganına göre uzat" ne anlatır?', 'Harcamayı gelire göre yapmak gerektiğini anlatır. Geliri ne kadar olursa olsun hesabını bilmeyen kişi borca girer ve sıkıntı çeker. Ben aylık gider planı yaparak harcamamı maaşıma göre ayarlıyorum.'],
       ['"Taşıma suyla değirmen dönmez" ne anlatır?', 'Başkasının yardımıyla bir işin uzun süre yürümeyeceğini anlatır. Kalıcı olmak için kendi gücünü kurmak gerekir. Yerli üretimin önemi de buradan gelir.'],
       ['"Yalancının mumu yatsıya kadar yanar" ne anlatır?', 'Yalanın kısa sürede ortaya çıktığını anlatır. Görevde yanlış bir bilgi vermek o anı kurtarabilir ama güveni bitirir. Hatayı açıkça söylemek her zaman daha az zarar verir.'],
       ['"Besle kargayı, oysun gözünü" ne anlatır?', 'İyilik gören birinin nankörlük edebileceğini anlatır. Bu söz insanlara hiç yardım etmemek gerektiği anlamına gelmez. Güvenirken dikkatli olmayı hatırlatır.'],
@@ -87,7 +87,7 @@ export const KONULAR: {
       ['Cumhuriyetçilik ne demektir?', 'Egemenliğin millete ait olması ve yöneticilerin seçimle gelmesi demektir. Saltanatın kaldırılması ve 29 Ekim 1923’te Cumhuriyet’in ilan edilmesi bu ilkenin temel adımlarıdır. Bugün oy kullanmamız bu ilkenin sonucudur.', 'Cumhuriyet ile demokrasi aynı şey midir?'],
       ['Milliyetçilik ilkesinden ne anlıyorsun?', 'Atatürk milliyetçiliği, aynı vatanı ve ortak geleceği paylaşan insanları birleştirir. Soy ya da mezhep ayrımı yapmaz. "Ne mutlu Türk’üm diyene" sözü de bunu anlatır. Başka milletlere düşmanlık içermez.', 'Bunun ırkçılıktan farkı nedir?'],
       ['Halkçılık ne demektir?', 'Hiç kimseye, aileye ya da sınıfa ayrıcalık tanınmaması ve devletin herkese eşit hizmet götürmesi demektir. Aşar vergisinin kaldırılması ve kadınlara siyasi hakların verilmesi bu ilkeyle ilgilidir.'],
-      ['Devletçilik ne demektir?', 'Özel girişimin gücünün yetmediği alanlarda devletin ekonomiye yatırım yapması demektir. 1930’larda kurulan Sümerbank ve Birinci Beş Yıllık Sanayi Planı bunun örnekleridir. Özel girişimi yasaklamaz, eksik kalan yeri tamamlar.', 'Bugün devlet hangi alanlarda yatırım yapmalı?'],
+      ['Devletçilik ne demektir?', 'Özel girişimin gücünün yetmediği alanlarda devletin ekonomiye yatırım yapması demektir. 1930’larda kurulan Sümerbank ve uygulanan Birinci Beş Yıllık Sanayi Planı bunun örnekleridir. Özel girişimi yasaklamaz, eksik kalan yeri tamamlar.', 'Bugün devlet hangi alanlarda yatırım yapmalı?'],
       ['Laiklik ne demektir?', 'Devlet düzeninin din kurallarına dayanmaması ve herkesin inancında özgür olması demektir. Dinsizlik anlamına gelmez. Devlet bütün inançlara eşit uzaklıkta durur. Halifeliğin kaldırılması bu yolda önemli bir adımdır.', 'Laiklik ilkesi Anayasa’ya ne zaman girdi? (1937)'],
       ['İnkılapçılık ne demektir?', 'Eskimiş ve işe yaramayan kurumların yerine çağın ihtiyacına uygun olanları koymak demektir. Yapılan yenilikleri korumayı ve yeniliğe açık kalmayı da içerir. Durmadan kendini yenileyen bir anlayıştır.'],
       ['İnkılap ne demektir? Islahattan farkı nedir?', 'İnkılap, eski düzeni kaldırıp yerine yenisini kuran köklü değişikliktir. Islahat ise var olan düzenin içinde yapılan düzeltmedir. Tanzimat dönemindeki yenilikler ıslahattır, saltanatın kaldırılması inkılaptır.'],
@@ -132,11 +132,11 @@ export const KONULAR: {
       ['Trafik kazaları nasıl azaltılır?', 'Denetim, eğitim ve güvenli yol birlikte gerekir. Kazalarda en büyük pay sürücü hatasındadır. Ben emniyet kemeri ve hız kuralına önce kendim uyarım, çünkü vatandaş bizim ne yaptığımıza bakıyor.'],
       ['NATO Zirvesi’nin Ankara’da yapılması neden önemliydi?', 'Zirve 7-8 Temmuz 2026’da Ankara’da toplandı. Üye ülkeler, birine yapılan saldırının hepsine yapılmış sayılacağını söyleyen 5. maddeye bağlılıklarını yineledi. Ev sahipliği, Türkiye’nin ittifaktaki yerini ve güvenlik konusundaki ağırlığını gösterdi.', 'NATO’ya ne zaman üye olduk? (1952)'],
       ['Antalya’daki iklim konferansı (COP31) hakkında ne biliyorsun?', 'Birleşmiş Milletler’in iklim konferansı Kasım 2026’da Antalya’da yapıldı. İklim değişikliğine uyum ve finansman gibi konularda bazı kararlar alındı ama ortak siyasi metinde anlaşma sağlanamadı. Bence bu, ülkelerin ekonomik çıkarlarını uzlaştırmanın ne kadar zor olduğunu gösteriyor.', 'Sen günlük hayatında çevre için ne yapıyorsun?'],
-      ['Gündemden bir haber seç ve yorumla.', 'Cevabını şöyle kur: "Bu hafta şu haberi okudum. Olay şu. Önemli, çünkü şunu etkiliyor. Ben de şöyle düşünüyorum." Mülakattan önceki günlerde biri Türkiye’den, biri dünyadan, biri güvenlikle ilgili üç haber seçip sesli çalış.', 'Bu haberi nereden okudun?'],
+      ['Gündemden bir haber seç ve yorumla.', 'Son dönemde takip ettiğim haber, 6 Şubat depremlerinden sonra yapılan kalıcı konutların hak sahiplerine teslim edilmesi. Haberi resmî kaynaklardan ve güvendiğim haber kuruluşlarından takip ettim. Bu konuyu önemsiyorum, çünkü afetten sonra insanların yeniden düzenli bir hayata dönmesi bölgenin huzurunu da güvenliğini de doğrudan etkiliyor. Bence buradan çıkan ders, binaların depreme dayanıklı yapılmasının ve denetimin ne kadar önemli olduğu. (Mülakattan önceki günlerde kendi seçtiğin güncel bir haberle çalış.)', 'Bu haberi nereden okudun?'],
     ],
   },
   {
-    k: 'dusun', ad: 'Düşündüren sorular', uzun: 'Tek doğrusu olmayan sorular', alt: 'Doğru cevap tek değil, yolun önemli', ikon: 'head-question-outline', tur: 'liderlik',
+    k: 'dusun', ad: 'Düşündüren sorular', uzun: 'Tek doğrusu olmayan sorular', alt: 'Doğru cevap tek değil, nasıl düşündüğün önemli', ikon: 'head-question-outline', tur: 'liderlik',
     adimlar: ['Acele etme, soruyu gerekirse tekrar et.', 'Kararını söyle.', 'Neden öyle düşündüğünü iki cümleyle açıkla.'],
     sorular: [
       ['Batan bir gemide altı kişi var, filikada dört kişilik yer var. Nasıl karar verirsin?', 'Önce herkesi kurtaracak bir yol ararım. Can yeleği, tahta ya da sırayla tutunma olabilir. Yol yoksa çocuklara ve yardıma muhtaç olanlara öncelik veririm ve kendimi son sıraya koyarım. Böyle bir kararı makama ya da paraya göre vermem.', 'Kendini geride bırakman doğru mu, seni bekleyen bir ailen var?'],
@@ -150,7 +150,7 @@ export const KONULAR: {
       ['Önündeki kalemi bize satmaya çalış. Bizi nasıl ikna edersin?', 'Önce size sorardım: Ne sıklıkla yazıyorsunuz, en çok neye kızıyorsunuz? Cevabınıza göre anlatırdım. Örneğin imza atarken mürekkebin bitmesi sizi rahatsız ediyorsa size uzun süre yazan bir kalem öneririm. İhtiyacı bilmeden ikna etmek zordur.'],
       ['Bir günlüğüne görünmez olsan ne yapardın?', 'Merak ettiğim yerleri gezerdim. Ama başkasının evine ya da özeline girmezdim. Bence bu sorunun asıl konusu, insanın kimse görmezken nasıl davrandığı. Ben görünürken yapmayacağım şeyi görünmezken de yapmam.'],
       ['Hayatında tek bir şeyi geri alabilsen neyi geri alırdın? Neden?', 'Gençken kaybettiğim zamanı geri almak isterdim. Daha çok okur, bir dil öğrenirdim. Yine de hatalarımın beni bugüne getirdiğini düşünüyorum. Bugün o eksiği kapatmaya çalışıyorum.'],
-      ['Mülakatın sonunda komisyona sormak istediğin bir şey var mı?', 'Teşekkür ederim, beni dinlediğiniz için memnun oldum. Yeni görevimde ilk aylarda en çok hangi konuda kendimi geliştirmemi önerirsiniz? Bunu bilmek hazırlığıma yardımcı olur.'],
+      ['Mülakatın sonunda komisyona sormak istediğin bir şey var mı?', 'Beni dinlediğiniz için teşekkür ederim. Yeni görevimde ilk aylarda en çok hangi konuda kendimi geliştirmemi önerirsiniz? Bunu bilmek hazırlığıma yardımcı olur.'],
     ],
   },
   {
@@ -191,7 +191,7 @@ const NOKTALAR: Record<string, string> = {
   'z-atasozu-12': 'işin tehlikesi:tehlike|risk;uğraşılan iş:işin|işi |işimiz|uğraş|meslek;tedbir almak:tedbir|önlem|dikkat',
   'z-atasozu-13': 'kötü iş, suç:kötü|suç|hırsız|yanlış;bahane hazırlamak:bahane|gizle|önceden|kılıf;araştırmak:delil|araştır|incele|sorgula|inan',
   'z-atasozu-14': 'düzen ve temizlik:düzen|temiz|tertip;kişiyi yaşadığı yerden tanımak:yaşadı|yaşadığı yer|yattığı yer|çalıştığı yer|oda|çalıştı|karakol;kişilik göstergesi:göster|anlaş|belli|kişilik|karakter',
-  'z-atasozu-15': 'para yönetmek:para|gelir|harca;zorluk:zordur|zor olduğ|daha zor;hesap bilmek:hesap|plan|birik|tutum|doğru kullan',
+  'z-atasozu-15': 'harcamayı gelire göre yapmak:harca|gelir|maaş|kazan;borca girmemek:borç|borca|sıkıntı|aşma;hesap bilmek:hesap|plan|birik|tutum|ayarla',
   'z-atasozu-16': 'başkasına bağımlılık:başka|dışarı|yardım|bağımlı;kalıcı olmamak:uzun süre|kalıcı|sürek|yürüme;kendi gücünü kurmak:kendi gücü|kendi ayak|kendi kaynağ|yerli|üret',
   'z-atasozu-17': 'yalan:yalan;ortaya çıkmak:ortaya|anlaş|er geç|kısa sür;güven kaybı:güven kayb|güveni kaybet|güveni bitir|güvenini|güvenilmez|itibar|doğru',
   'z-atasozu-18': 'iyilik:iyilik|yardım|emek;nankörlük:nankör|karşılık|ihanet|zarar;dikkatli güvenmek:dikkat|kime güven|güvenirken|seçerek|seçmek',
@@ -203,7 +203,7 @@ const NOKTALAR: Record<string, string> = {
   'z-inkilap-3': 'ayrıcalık tanımamak:ayrıcalı|imtiyaz|üstün;eşitlik:eşit|aynı;bir örnek (aşar, kadın hakları):aşar|kadın|köylü|soyadı|kıyafet',
   'z-inkilap-4': 'devletin yatırım yapması:yatırım|fabrika|devlet;özel girişimin yetmediği alan:özel|girişim|sermaye;bir örnek (Sümerbank, sanayi planı):sümerbank|sanayi|plan|etibank|demiryol',
   'z-inkilap-5': 'devlet din kurallarına dayanmaz:din;inanç özgürlüğü:inan|özgür|vicdan;dinsizlik değildir ya da eşit uzaklık:dinsiz|eşit|tarafsız|uzaklık;bir adım (halifelik, 1937):halife|1937|1928|tevhid|medeni',
-  'z-inkilap-6': 'eskiyeni değiştirmek:eski|yerine|değiş;çağa uymak:çağa|çağın|çağdaş|ihtiyaç|modern;korumak ve sürdürmek:koru|sürek|durma|açık',
+  'z-inkilap-6': 'eskiyi yeniyle değiştirmek:eski|yerine|değiş;çağa uymak:çağa|çağın|çağdaş|ihtiyaç|modern;korumak ve sürdürmek:koru|sürek|durma|açık',
   'z-inkilap-7': 'inkılap köklü değişiklik:köklü|temelden|baştan|değiş;ıslahat düzeltme:düzelt|iyileştir|ıslahat;bir örnek:tanzimat|saltanat|harf|cumhuriyet|halife',
   'z-inkilap-8': 'okuma yazmayı kolaylaştırmak:okuma|kolay;1928:1928|yirmi sekiz;eğitimi yaymak:eğitim|yay|millet mektep|öğret',
   'z-inkilap-9': 'eğitimin birleştirilmesi:birleş|tek çatı|bağlan|bağlı;3 Mart 1924:1924|mart;Millî Eğitim Bakanlığı:bakanlı|maarif|milli eğitim|millî eğitim',
@@ -287,7 +287,7 @@ export const ZARF_DAVETI = 'Teşekkür ederiz. Şimdi önündeki zarflardan biri
  * komutanlığında asayiş tim komutanıyım' gibi yaz"). Rütbe geçişe, görev yeri ve görev branşa göre değişir.
  */
 const GIRIS_RUTBE: Record<Gecis, { rutbe: string; baslangic: string }> = {
-  'uzman-asb': { rutbe: 'Uzman Jandarma', baslangic: 'uzman erbaş olarak göreve başladım' },
+  'uzman-asb': { rutbe: 'Uzman Jandarma', baslangic: 'uzman jandarma olarak göreve başladım' },
   'asb-sb': { rutbe: 'Astsubay Kıdemli Çavuş', baslangic: 'astsubay olarak göreve başladım' },
   'muv-asb': { rutbe: 'Astsubay Çavuş', baslangic: 'sözleşmeli astsubay olarak göreve başladım' },
   'muv-sb': { rutbe: 'Teğmen', baslangic: 'sözleşmeli subay olarak göreve başladım' },
@@ -317,18 +317,20 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
   const b = GIRIS_BRANS[brans] ?? { yer: `${IL} bünyesinde`, asb: `${bransAd} astsubayı olarak` };
   // Fakülte mezunu meslek branşları (tabip, eczacı, kimyager...) hep subaydır; astsubay/uzman gibi konuşturma.
   const meslek = !!b.okul;
+  // Meslek branşı subaydır; hedef de subaylık (17 Ara denetimi: "Teğmen ... astsubay olmak istiyorum" çelişkisi).
+  const hd = meslek ? HEDEF['muv-sb'] : h;
   const r = meslek ? GIRIS_RUTBE['muv-sb'] : GIRIS_RUTBE[gecis];
   const rol = meslek ? (b.sb ?? b.asb) : gecis === 'uzman-asb' ? (b.uzman ?? '') : gecis === 'muv-sb' ? (b.sb ?? `${bransAd} subayı olarak`) : b.asb;
   const okul = `${b.okul ?? 'Üniversiteyi'} bitirdikten sonra ${r.baslangic}.`;
   return {
     id: 'giris-tanit', konu: 'kisi', tur: 'tanitim', soru: GIRIS_SORUSU, takip: [],
-    adimlar: ['Rütbeni, adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${h} olmak istediğini söyleyip bitir.`],
-    ornek: `Komutanım, ben ${r.rutbe} Ahmet Yılmaz, branşım ${bransAd}. ${okul} Şu an ${b.yer} ${rol ? `${rol} ` : ''}görev yapıyorum. Görevim sırasında ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum. (Kendi rütbeni, görev yerini ve görevini söyle.)`,
+    adimlar: ['Rütbeni, adını, branşını ve görev yerini söyle.', 'Eğitimini ve görev geçmişini bir iki cümlede topla.', 'Seni öne çıkaran bir işini kısaca örnekle.', `Neden ${hd} olmak istediğini söyleyip bitir.`],
+    ornek: `Komutanım, ben ${r.rutbe} Ahmet Yılmaz, branşım ${bransAd}. ${okul} Şu an ${b.yer} ${rol ? `${rol} ` : ''}görev yapıyorum. Geçen yıl birliğimde yapılan denetimde sorumlu olduğum işin hazırlığını ekibimle ben yürüttüm ve eksiksiz tamamladık. Bu görevde ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${hd} olmak istiyorum. (Kendi rütbeni, görev yerini ve görevini söyle.)`,
     noktalar: [
-      { ad: 'Adını söyledin', kok: 'ad' },
+      { ad: 'Adını söyledin', kok: 'ad|ben |ismim' },
       { ad: 'Branşını söyledin', kok: 'branş' },
       { ad: 'Görevinden söz ettin', kok: 'görev' },
-      { ad: 'Neden istediğini söyledin', kok: 'iste' },
+      { ad: 'Neden istediğini söyledin', kok: 'iste|isti|amac|amaç|hedef' },
     ],
   };
 }
@@ -337,15 +339,16 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
 export type TanitimBilgi = { ad: string; rutbe: string; okul: string; yil: string; yer: string; gorev: string; ozel: string; neden: string };
 const nokta = (m: string) => (m.trim() ? (/[.!?]$/.test(m.trim()) ? m.trim() : `${m.trim()}.`) : '');
 const buyuk = (m: string) => (m ? m[0].toLocaleUpperCase('tr') + m.slice(1) : m);
-export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string): string {
-  const h = HEDEF[gecis];
+export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string, brans?: string): string {
+  // Meslek branşı (tabip, eczacı...) subaydır; hedefi de subaylıktır.
+  const h = brans && GIRIS_BRANS[brans]?.okul ? HEDEF['muv-sb'] : HEDEF[gecis];
   const p = [
     `Komutanım, ben ${[t.rutbe.trim(), t.ad.trim()].filter(Boolean).join(' ')}.`,
     `Branşım ${bransAd}.`,
-    t.okul.trim() ? `${t.okul.trim()} mezunuyum.` : '',
-    /^\d+$/.test(t.yil.trim()) ? `${t.yil.trim()} yıldır görevdeyim.` : '',
+    t.okul.trim() ? `${buyuk(t.okul.trim())} mezunuyum.` : '',
+    /^\d+$/.test(t.yil.trim()) && Number(t.yil.trim()) > 0 ? `${Number(t.yil.trim())} yıldır görevdeyim.` : '',
     t.yer.trim() ? `Görev yerim ${t.yer.trim().replace(/[.]$/, '')}.` : '',
-    t.gorev.trim() ? `Burada ${t.gorev.trim().replace(/[.]$/, '')} olarak görev yapıyorum.` : '',
+    t.gorev.trim() ? `Burada ${t.gorev.trim().replace(/[.]$/, '').replace(/\s+olarak$/, '')} olarak görev yapıyorum.` : '',
     buyuk(nokta(t.ozel)),
     t.neden.trim() ? buyuk(nokta(t.neden)) : `Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${h} olmak istiyorum.`,
   ];

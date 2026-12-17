@@ -87,6 +87,6 @@ export function karneOgut(k: KonusmaKarnesi): string[] {
   if (k.hiz !== null && k.hiz < HIZ_ALT) o.push(`Dakikada ${k.hiz} kelimeyle yavaş konuştun. Cevabı önceden iki üç maddeye bölersen akış hızlanır.`);
   if (k.dolguToplam >= 3) o.push(`${k.dolguToplam} kez dolgu sözü kullandın (en çok "${k.dolgu[0].soz}"). Duraksadığında söz yerine kısa bir sessizlik daha iyi durur.`);
   if (k.uzunSusma !== null && k.uzunSusma >= 2) o.push(`${k.uzunSusma} kez iki saniyeden uzun sustun. Cevabın ana fikrini ilk cümlede söylersen arkası kolay gelir.`);
-  if (k.baslama !== null && k.baslama >= 5) o.push(`Söze başlaman ortalama ${virgul(k.baslama)} saniye sürdü. Soruyu kendi sözünle tekrar ederek başlamak zaman kazandırır.`);
+  if (k.baslama !== null && k.baslama >= 5) o.push(`Söze başlaman ortalama ${virgul(k.baslama)} saniye sürdü. Soruyu içinden bir kez tekrar et, sonra ilk cümlede doğrudan cevabı ver.`);
   return o;
 }

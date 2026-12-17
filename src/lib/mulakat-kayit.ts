@@ -23,6 +23,8 @@ export type Prova = {
   /** Dakikada kelime ve dolgu sözü sayısı (konuşma karnesi). */
   hiz?: number | null;
   dolgu?: number;
+  /** Zor komisyonla yapıldı (premium). */
+  zor?: boolean;
 };
 
 async function oku<T>(anahtar: string, gecerli: (x: unknown) => x is T, yedek: T): Promise<T> {

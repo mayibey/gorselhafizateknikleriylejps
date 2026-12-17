@@ -7,6 +7,7 @@ import * as FileSystem from 'expo-file-system/legacy';
 import { Platform } from 'react-native';
 
 import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
+import { MULAKAT_SESLERI_ZOR } from '../assets/mulakat-sesleri-zor';
 import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
 import { imzaliDinle, imzaliUnut } from '@/lib/imzali-cache';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
@@ -15,8 +16,18 @@ const KLASOR = `${FileSystem.cacheDirectory ?? ''}mulakat/`;
 const inen = new Map<string, Promise<string | null>>();
 const hazir = new Map<string, string>();
 
+/**
+ * ZOR KOMİSYON (17 Ara, premium): soruları masadaki kadın üye kendi sesiyle sorar, videosu yoktur.
+ * Mülakat akışı açılırken açılır, çıkınca kapanır; ses ve yüz seçimi buna bakar.
+ */
+let zor = false;
+export const zorKomisyon = { acik: () => zor, ayarla: (v: boolean) => void (zor = v) };
+
 // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
-export const soruDosyasi = (soru: string): string | undefined => MULAKAT_SESLERI[soru.replace(/ \([^)]*\)$/, '')];
+export const soruDosyasi = (soru: string): string | undefined => {
+  const k = soru.replace(/ \([^)]*\)$/, '');
+  return (zor ? MULAKAT_SESLERI_ZOR[k] : undefined) ?? MULAKAT_SESLERI[k];
+};
 
 /** Kovadaki yolun adresi; gelmezse null. */
 function adres(yol: string, ms: number): Promise<string | null> {

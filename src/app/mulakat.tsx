@@ -36,7 +36,7 @@ import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku,
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
-import { sorulariHazirla } from '@/lib/mulakat-ses';
+import { sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useRutbe } from '@/lib/rutbe-context';
@@ -45,9 +45,26 @@ import { bugunISO } from '@/lib/srs';
 import { useYatayEkran } from '@/lib/yatay';
 
 // Yönetmelik süreyi yazmıyor; bunlar bizim alıştırma sürelerimiz.
-const DUSUN_SN = 60;
-const ANLAT_SN = 120;
-const KISA_SN = 60;
+// Zor komisyonda (premium) süreler kısalır: düşünme 30, uzun anlatım 90, kısa anlatım 45 saniye.
+const DUSUN_SN = () => (zorKomisyon.acik() ? 30 : 60);
+const ANLAT_SN = () => (zorKomisyon.acik() ? 90 : 120);
+const KISA_SN = () => (zorKomisyon.acik() ? 45 : 60);
+
+/** Zor komisyonun baskı soruları (kadın üyenin sesiyle kayıtlı). Cevaba göre seçilir. */
+const BASKI = {
+  kisa: 'Bu kadar mı? Biraz daha açar mısın?',
+  ornek: 'Somut bir örnek ver. Sen ne yaptın?',
+  uzun: 'Kısa kes. Bir cümleyle özetle.',
+  emin: 'Emin misin? Bir daha düşün.',
+  ters: 'Peki, tersini savunan birine ne dersin?',
+};
+function baskiSec(k: MulakatSorusu, x: CevapPuani | null): string {
+  if (!x || x.toplam === null || x.eksik.some((e) => e.startsWith('Cevabın kısa kaldı'))) return BASKI.kisa;
+  if (x.eksik.some((e) => e.startsWith('Cevabın uzadı'))) return BASKI.uzun;
+  if (k.noktalar.length > 0) return x.toplam < 70 ? BASKI.emin : (k.takip[0] ?? BASKI.emin);
+  if (x.ekle.some((e) => e.startsWith('Yaşadığın bir olayı'))) return BASKI.ornek;
+  return k.takip[0] ?? BASKI.ters;
+}
 
 const KOMISYON = require('../../assets/images/mulakat-komisyon.webp') as number;
 
@@ -61,7 +78,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 export default function MulakatEkrani() {
   const acik = useKisiselOzellik('mulakat');
   const { premium, yukleniyor } = useUyelik();
-  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string }>();
+  const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
     useCallback(() => {
@@ -98,11 +115,12 @@ export default function MulakatEkrani() {
       />
     );
   if (p.nasil) return <NasilGecer secim={secim} />;
-  if (p.tanitim) return kilitli ? <Redirect href="/paywall" /> : <TanitimFormu gecis={secim.gecis} bransAd={bransAdi(secim.brans)} />;
-  if (p.prova) return <KomisyonAkisi secim={secim} deneme={deneme} />; // eski bağlantı: prova artık tek tip mülakat
+  if (p.tanitim) return kilitli ? <Redirect href="/paywall" /> : <TanitimFormu gecis={secim.gecis} bransAd={bransAdi(secim.brans)} brans={secim.brans} />;
+  // Zor komisyon yalnız premiumda; ücretsiz deneme normal komisyonla açılır.
+  if (p.prova) return <KomisyonAkisi secim={secim} deneme={deneme} zor={!!p.zor && !kilitli} />; // eski bağlantı: prova artık tek tip mülakat
   if (p.kart) return <TekKart key={p.kart} secim={secim} id={p.kart} kilitli={kilitli && !ucretsizIdler(secim).has(p.kart)} />;
   const konu = KONULAR.find((x) => x.k === p.konu);
-  if (p.zarf) return konu ? <ZarfEkrani secim={secim} konu={konu.k} deneme={deneme} /> : <KomisyonAkisi secim={secim} deneme={deneme} />;
+  if (p.zarf) return konu ? <ZarfEkrani secim={secim} konu={konu.k} deneme={deneme} /> : <KomisyonAkisi secim={secim} deneme={deneme} zor={!!p.zor && !kilitli} />;
   if (konu) return <KonuEkrani secim={secim} konu={konu.k} kilitli={kilitli} />;
   if (p.hepsi) return <HepsiEkrani secim={secim} kilitli={kilitli} />;
   return <AnaEkran secim={secim} />;
@@ -251,6 +269,17 @@ function AnaEkran({ secim }: { secim: Secim }) {
             style={s.anaDugme}
           />
         </View>
+        <Dugme
+          tur="ikinci"
+          ikon={kilitli ? 'lock' : 'fire'}
+          metin={kilitli ? 'Zor komisyon (premium)' : 'Zor komisyonla gir'}
+          onPress={() => router.push((kilitli ? '/paywall' : '/mulakat?zarf=1&zor=1') as Href)}
+        />
+        {!kilitli ? (
+          <Yazi boyut={12.5} renk={R.soluk} style={s.orta}>
+            Zor komisyonda süre kısa, her cevabın arkasından baskı sorusu gelir.
+          </Yazi>
+        ) : null}
         {kilitli ? (
           <Yazi boyut={12.5} agirlik="yari" renk={R.altinKoyu} style={s.orta}>
             {kalan > 0 ? `Premium olmadan ${UCRETSIZ_PROVA} ücretsiz mülakat hakkın var. Kalan: ${kalan}` : 'Ücretsiz mülakat hakların bitti.'}
@@ -566,6 +595,11 @@ const KAPANIS_ID = 'z-dusun-12';
 
 /** Ek sorudaki parantez içi ipucu seslendirilmez, örnek cevap olarak gösterilir. */
 const ekTemiz = (t: string) => t.replace(/\s*\([^)]*\)\s*$/, '');
+/** Listede ek sorunun sonundaki "(1937)" ipucu soru gibi değil, kısa cevap olarak yazılır. */
+const takipYaz = (t: string) => {
+  const m = /\s*\(([^)]*)\)\s*$/.exec(t);
+  return m ? `${ekTemiz(t)} Kısa cevap: ${m[1]}.` : t;
+};
 function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
   const ipucu = t.match(/\(([^)]*)\)\s*$/)?.[1];
   return {
@@ -584,9 +618,16 @@ function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
  * TEK TİP MÜLAKAT (17 Ara). Açılış, 3 zarf, kapanış; sonunda karne.
  * EK SORU (premium, 17 Ara, başkan): her cevaptan sonra komisyon araya girip bir ek soru sorar, gerçek mülakattaki gibi.
  */
-function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
+function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean; zor?: boolean }) {
   const { premium } = useUyelik();
-  const araya = premium && !deneme;
+  // Zor komisyon: ses, yüz ve süreler ilk çizimden önce ayarlanır; akıştan çıkınca normale döner.
+  useState(() => zorKomisyon.ayarla(!!zor));
+  useEffect(() => {
+    zorKomisyon.ayarla(!!zor);
+    if (zor) sorulariHazirla(Object.values(BASKI));
+    return () => zorKomisyon.ayarla(false);
+  }, [zor]);
+  const araya = (premium && !deneme) || !!zor;
   const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf' | 'kapanis'>('giris');
   const [tur, setTur] = useState(0);
   const [deste, setDeste] = useState<MulakatSorusu[] | null>(null);
@@ -601,7 +642,7 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   };
   const [ozel, setOzel] = useState<string | null>(null);
   useEffect(() => {
-    if (premium) void tanitimOku().then((t) => t && t.ad.trim() && t.yer.trim() && setOzel(ozelTanitim(t, secim.gecis, bransAdi(secim.brans))));
+    if (premium) void tanitimOku().then((t) => t && t.ad.trim() && t.yer.trim() && setOzel(ozelTanitim(t, secim.gecis, bransAdi(secim.brans), secim.brans)));
   }, [premium, secim]);
   const giris = useMemo(() => {
     const g = girisSorusu(secim.gecis, secim.brans, bransAdi(secim.brans));
@@ -626,8 +667,13 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   /** Ek soru varsa onu sor, yoksa doğrudan devam et. */
   const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void) => {
     const lp = kaydet(k, x);
-    const t = k.id === giris.id ? girisEk : k.takip[0];
-    if (araya && t) setEk({ kart: ekKart(k, t), sonra: devam });
+    // Aynı mülakatta sorulmuş bir soru ek soru olarak yeniden gelmesin (17 Ara denetimi: "Kazanamazsan ne yaparsın?").
+    const sorulan = new Set(kayit.current.k.map((q) => ekTemiz(q.soru)));
+    const takip = k.takip.find((x) => !sorulan.has(ekTemiz(x)));
+    const t = zor ? (k.id === giris.id ? girisEk : baskiSec({ ...k, takip: takip ? [takip] : [] }, x)) : k.id === giris.id ? girisEk : takip;
+    // Baskı sorusunda örnek ve beklenen noktalar ilk sorununkidir: kişi cevabını toparlayıp yeniden anlatır.
+    const baski = zor && Object.values(BASKI).includes(t ?? '');
+    if (araya && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), sonra: devam });
     else devam(lp);
   };
   const bitir = (lp: (CevapPuani | null)[]) => {
@@ -647,16 +693,17 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
         konular: Object.fromEntries(Object.entries(konular).map(([k, v]) => [k, Math.round(v.reduce((a, b) => a + b, 0) / v.length)])),
         hiz: kt?.hiz ?? null,
         dolgu: kt?.dolguToplam ?? 0,
+        zor: !!zor,
       });
     setBitti(true);
   };
-  if (bitti) return <ProvaSonucu secim={secim} deste={kayit.current.k} cevaplar={kayit.current.p} />;
+  if (bitti) return <ProvaSonucu secim={secim} deste={kayit.current.k} cevaplar={kayit.current.p} zor={!!zor} />;
   if (ek)
     return (
       <KartAkisi
         key={ek.kart.id}
         kart={ek.kart}
-        baslik="Komisyon"
+        baslik={zor ? 'Zor komisyon' : 'Komisyon'}
         alt="Ek soru"
         onKapat={anaya}
         sonMetin="Devam"
@@ -673,7 +720,7 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
       <KartAkisi
         key="giris"
         kart={giris}
-        baslik="Komisyon"
+        baslik={zor ? 'Zor komisyon' : 'Komisyon'}
         alt="Açılış sorusu"
         onKapat={anaya}
         sonMetin="Devam"
@@ -686,7 +733,7 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
       <KartAkisi
         key="kapanis"
         kart={kapanis}
-        baslik="Komisyon"
+        baslik={zor ? 'Zor komisyon' : 'Komisyon'}
         alt="Son soru"
         onKapat={anaya}
         sonMetin="Mülakatı bitir"
@@ -718,7 +765,7 @@ function ZarfDaveti({ onDevam }: { onDevam: () => void }) {
   const ses = useSoruSesi(ZARF_DAVETI);
   return (
     <YeniSayfa
-      baslik="Komisyon"
+      baslik={zorKomisyon.acik() ? 'Zor komisyon' : 'Komisyon'}
       alt="Sıra zarfta"
       onGeri={anaya}
       geriIkon="close"
@@ -1107,7 +1154,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           )}
         </Kart>
       </View>
-      {asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN : KISA_SN} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
+      {asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
       {kart.parca && asama === 'dusun' ? (
         <Kart style={s.aralikli}>
           <Yazi boyut={16} style={s.parca}>
@@ -1118,7 +1165,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           </Yazi>
         </Kart>
       ) : null}
-      {asama === 'dusun' ? <BuyukSayac sn={DUSUN_SN} calisiyor={ses.soruldu} /> : null}
+      {asama === 'dusun' ? <BuyukSayac sn={DUSUN_SN()} calisiyor={ses.soruldu} /> : null}
       {asama === 'anlat' ? (
         <>
           {kart.parca ? (
@@ -1197,7 +1244,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
             </Kart>
           ) : null}
           <Yazi boyut={13} renk={R.soluk}>
-            {!kart.ornek ? 'Ek soruda kısa ve somut cevap beklenir. Komisyon, ilk cevabını ezberleyip ezberlemediğini böyle anlar.' : kart.noktalar.length === 0 ? 'Örneği ezberleme, kendi yaşadığınla değiştir. Ezber, araya giren ilk soruda bozulur.' : 'Cümleyi ezberleme, anlamını öğren ve kendi sözlerinle söyle.'}
+            {!kart.ornek ? 'Ek soruda kısa ve somut cevap beklenir. Komisyon, ilk cevabını ezberleyip ezberlemediğini böyle anlar.' : kart.noktalar.length === 0 ? 'Örneği ezberleme, kendi yaşadığın bir olayla değiştir. Ezber, araya giren ilk soruda bozulur.' : 'Cümleyi ezberleme, anlamını öğren ve kendi sözlerinle söyle.'}
           </Yazi>
           <Bolum ad="Cevabını böyle kur" />
           <Kart style={s.aralikli}>
@@ -1210,7 +1257,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               <Bolum ad={kart.takip.length > 1 ? 'Arkasından bunlar gelebilir' : 'Arkasından bu gelebilir'} />
               <Kart style={s.aralikli}>
                 {kart.takip.map((x) => (
-                  <Madde key={x} metin={x} />
+                  <Madde key={x} metin={takipYaz(x)} />
                 ))}
               </Kart>
             </>
@@ -1250,7 +1297,7 @@ function TekKart({ secim, id, kilitli }: { secim: Secim; id: string; kilitli: bo
             <Bolum ad={kart.takip.length > 1 ? 'Arkasından bunlar gelebilir' : 'Arkasından bu gelebilir'} />
             <Kart style={s.aralikli}>
               {kart.takip.map((x) => (
-                <Madde key={x} metin={yildizla(x)} />
+                <Madde key={x} metin={yildizla(takipYaz(x))} />
               ))}
             </Kart>
           </>
@@ -1267,7 +1314,7 @@ const ortalama = (l: (CevapPuani | null)[]): number | null => {
 };
 
 /** Mülakat sonu karnesi (17 Ara, başkan: "provayı tek tip yapalım"): bütün cevapların puanı ve eksikleri. */
-function ProvaSonucu({ secim, deste, cevaplar }: { secim: Secim; deste: MulakatSorusu[]; cevaplar: (CevapPuani | null)[] }) {
+function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: MulakatSorusu[]; cevaplar: (CevapPuani | null)[]; zor?: boolean }) {
   const g = gecisOf(secim.gecis);
   const puan = ortalama(cevaplar);
   const puanli = cevaplar.filter((x) => x && x.toplam !== null).length;
@@ -1276,7 +1323,7 @@ function ProvaSonucu({ secim, deste, cevaplar }: { secim: Secim; deste: MulakatS
   return (
     <YeniSayfa
       key="sonuc"
-      baslik="Mülakat sonucu"
+      baslik={zor ? 'Zor komisyon sonucu' : 'Mülakat sonucu'}
       alt={g.kisa}
       onGeri={anaya}
       geriIkon="close"

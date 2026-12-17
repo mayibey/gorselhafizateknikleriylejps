@@ -18,19 +18,19 @@ const ALANLAR: { k: keyof Tanitim; etiket: string; ornek: string; cok?: boolean;
   { k: 'ad', etiket: 'Adın ve soyadın', ornek: 'Ahmet Yılmaz' },
   { k: 'okul', etiket: 'Mezun olduğun okul', ornek: 'Kocaeli Üniversitesi' },
   { k: 'yil', etiket: 'Kaç yıldır görevdesin?', ornek: '6', sayi: true },
-  { k: 'yer', etiket: 'Görev yerin', ornek: 'Kartepe İlçe Jandarma Komutanlığına bağlı Uzunçiftlik Jandarma Karakol Komutanlığı' },
-  { k: 'gorev', etiket: 'Görevin', ornek: 'asayiş tim komutanı' },
+  { k: 'yer', etiket: 'Görev yerin (birimin tam adı, sonuna ek koymadan)', ornek: 'Kartepe İlçe Jandarma Komutanlığına bağlı Uzunçiftlik Jandarma Karakol Komutanlığı' },
+  { k: 'gorev', etiket: 'Görevin (unvanın)', ornek: 'asayiş tim komutanı' },
   { k: 'ozel', etiket: 'Seni öne çıkaran bir işin (tam cümle)', ornek: 'Geçen yıl ilçemizdeki kayıp çocuk aramasında ekibimle köyleri tek tek taradık ve çocuğu sağ bulduk.', cok: true },
   { k: 'neden', etiket: 'Neden bu geçişi istiyorsun? (boş bırakabilirsin)', ornek: 'Sahada öğrendiklerimi planlama tarafında kullanmak istiyorum.', cok: true },
 ];
 
-export function TanitimFormu({ gecis, bransAd }: { gecis: Gecis; bransAd: string }) {
+export function TanitimFormu({ gecis, bransAd, brans }: { gecis: Gecis; bransAd: string; brans: string }) {
   const [t, setT] = useState<Tanitim>(BOS_TANITIM);
   const [kayitli, setKayitli] = useState(false);
   useEffect(() => {
     void tanitimOku().then((x) => x && setT(x));
   }, []);
-  const metin = ozelTanitim(t, gecis, bransAd);
+  const metin = ozelTanitim(t, gecis, bransAd, brans);
   const dolu = !!(t.rutbe.trim() && t.ad.trim() && t.yer.trim());
   return (
     <YeniSayfa
