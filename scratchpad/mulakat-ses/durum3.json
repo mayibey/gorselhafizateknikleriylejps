@@ -1302,5 +1302,21 @@
   "soru": "Aynı anda iki görev geldi ve personelin ikisine birden yetmiyor. Nasıl karar verirsin?",
   "duyulan": "Aynı anda iki görev geldi ve Percenel'in ikisine birden yetmiyor. Nasıl karar verirsin?",
   "sn": 6.0
+ },
+ "ac8ee5c26": {
+  "kredi": 10,
+  "deneme": 1,
+  "oran": 1.0,
+  "soru": "Hoş geldin, otur. Kendini kısaca tanıtır mısın?",
+  "duyulan": "Hoş geldin. Otur. Kendini kısaca tanıtır mısın?",
+  "sn": 3.12
+ },
+ "a9c7c2fcb": {
+  "kredi": 14,
+  "deneme": 1,
+  "oran": 0.967,
+  "soru": "Teşekkür ederiz. Şimdi önündeki zarflardan birini çek bakalım.",
+  "duyulan": "Teşekkür ederiz. Şimdi önündeki zartlardan birine çek bakalım.",
+  "sn": 3.84
  }
 }

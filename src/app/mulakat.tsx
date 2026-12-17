@@ -550,21 +550,40 @@ function KomisyonAkisi({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   }, [deneme]);
   if (adim === 'giris')
     return <KartAkisi key="giris" kart={giris} baslik="Komisyon" alt="Açılış" onKapat={anaya} sonMetin="Devam" onBitti={() => setAdim('davet')} />;
-  if (adim === 'davet')
-    return (
-      <YeniSayfa baslik="Komisyon" alt="Sıra zarfta" onGeri={anaya} geriIkon="close" altSabit={<Dugme metin="Zarflara geç" sagIkon="chevron-right" onPress={() => setAdim('zarf')} />}>
-        <KonusanUye yedek={false} video={null} konum={() => 0} konusuyor={false} />
-        <Kart style={s.soruKart}>
-          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
-            {ZARF_DAVETI}
-          </Yazi>
-        </Kart>
-        <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
-          Masada kapalı zarflar var. Birini seç, içindeki soruyu komisyon üyesi sana okusun.
-        </Yazi>
-      </YeniSayfa>
-    );
+  if (adim === 'davet') return <ZarfDaveti onDevam={() => setAdim('zarf')} />;
   return <ZarfEkrani secim={secim} konu={null} deneme={deneme} sayilmis />;
+}
+
+/** Komisyon üyesi "şimdi zarf çek" der (kayıtlı ses, aynı üye). */
+function ZarfDaveti({ onDevam }: { onDevam: () => void }) {
+  const ses = useSoruSesi(ZARF_DAVETI);
+  return (
+    <YeniSayfa
+      baslik="Komisyon"
+      alt="Sıra zarfta"
+      onGeri={anaya}
+      geriIkon="close"
+      altSabit={
+        <Dugme
+          metin="Zarflara geç"
+          sagIkon="chevron-right"
+          onPress={() => {
+            ses.sus();
+            onDevam();
+          }}
+        />
+      }>
+      <KonusanUye yedek={false} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} />
+      <Kart style={s.soruKart}>
+        <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
+          {ZARF_DAVETI}
+        </Yazi>
+      </Kart>
+      <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
+        Masada kapalı zarflar var. Birini seç, içindeki soruyu komisyon üyesi sana okusun.
+      </Yazi>
+    </YeniSayfa>
+  );
 }
 
 function ZarfEkrani({ secim, konu, deneme, sayilmis }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean }) {

@@ -163,4 +163,6 @@ export const MULAKAT_SESLERI: Record<string, string> = {
   "Muvazzaf subay olursan beş yıl sonra kendini nerede görüyorsun?": 'acee0a213',
   "Muvazzaf subay olmak istemen hakkında ailen, evliysen eşin ne düşünüyor?": 'a723fb3e2',
   "Aynı anda iki görev geldi ve personelin ikisine birden yetmiyor. Nasıl karar verirsin?": 'a160c7e5e',
+  "Hoş geldin, otur. Kendini kısaca tanıtır mısın?": 'ac8ee5c26',
+  "Teşekkür ederiz. Şimdi önündeki zarflardan birini çek bakalım.": 'a9c7c2fcb',
 };
