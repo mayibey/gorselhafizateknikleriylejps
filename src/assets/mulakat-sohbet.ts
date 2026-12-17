@@ -92,7 +92,7 @@ export const KONULAR: {
       ['İnkılapçılık ne demektir?', 'Eskimiş ve işe yaramayan kurumların yerine çağın ihtiyacına uygun olanları koymak demektir. Yapılan yenilikleri korumayı ve yeniliğe açık kalmayı da içerir. Durmadan kendini yenileyen bir anlayıştır.'],
       ['İnkılap ne demektir? Islahattan farkı nedir?', 'İnkılap, eski düzeni kaldırıp yerine yenisini kuran köklü değişikliktir. Islahat ise var olan düzenin içinde yapılan düzeltmedir. Tanzimat dönemindeki yenilikler ıslahattır, saltanatın kaldırılması inkılaptır.'],
       ['Harf İnkılabı neden yapıldı?', 'Okuma yazmayı kolaylaştırmak ve eğitimi halka yaymak için yapıldı. Yeni Türk harfleri 1 Kasım 1928’de kabul edildi. Ardından açılan Millet Mektepleri’nde yetişkinlere de okuma yazma öğretildi.'],
-      ['Tevhid-i Tedrisat Kanunu nedir?', 'Eğitim ve öğretimin birleştirilmesi kanunudur. 3 Mart 1924’te kabul edildi ve bütün okullar Millî Eğitim Bakanlığı’na bağlandı. Böylece birbirinden kopuk okullarda farklı dünya görüşleriyle yetişen kuşakların önüne geçildi.', 'Aynı gün başka hangi önemli adım atıldı? (Halifelik kaldırıldı)'],
+      ['Tevhid-i Tedrisat Kanunu nedir?', 'Eğitim ve öğretimin birleştirilmesi kanunudur. 3 Mart 1924’te kabul edildi ve bütün okullar Maarif Vekâleti’ne, yani bugünkü Millî Eğitim Bakanlığı’na bağlandı. Böylece birbirinden kopuk okullarda farklı dünya görüşleriyle yetişen kuşakların önüne geçildi.', 'Aynı gün başka hangi önemli adım atıldı? (Halifelik kaldırıldı)'],
       ['Türk Medeni Kanunu neyi değiştirdi?', '1926’da kabul edildi. Resmî nikâhı ve tek eşle evliliği zorunlu kıldı. Kadına boşanma, miras ve tanıklıkta erkekle eşit haklar verdi. Aile hayatını din kuralları yerine ortak bir kanuna bağladı.'],
       ['Soyadı Kanunu neden çıkarıldı?', 'Aynı adı taşıyan insanların karışmasını önlemek ve resmî işlemleri düzene sokmak için 1934’te çıkarıldı. Ayrıcalık bildiren eski unvanların kullanılması da aynı yıl yasaklandı. Bu yönüyle eşitlikle de ilgilidir.'],
       ['"Yurtta sulh, cihanda sulh" sözünden ne anlıyorsun?', 'İçeride huzuru, dışarıda barışı birlikte istemek demektir. Ülke içinde birlik olmadan dışarıda güçlü durmak zordur. Bu söz zayıflık anlatmaz. Türkiye hakkını korurken savaşı en son yol olarak görür.'],
@@ -108,7 +108,7 @@ export const KONULAR: {
     adimlar: ['Kitabın adını ve yazarını söyle.', 'Konusunu iki cümlede özetle.', 'Sende ne bıraktığını anlat.'],
     sorular: [
       ['En son hangi kitabı okudun? Ne anlatıyor?', 'Sabahattin Ali’nin Kuyucaklı Yusuf romanını okudum. Anne ve babası öldürülen Yusuf’un, kasabadaki güçlü insanların haksızlıklarıyla mücadelesini anlatıyor. Adalet gecikince insanın nasıl çaresiz kaldığını düşündürdü. (Gerçekten okuduğun kitabı anlat.)', 'Kitabın sonu nasıl bitiyor?'],
-      ['Nutuk neyi anlatır?', 'Mustafa Kemal Atatürk’ün 15-20 Ekim 1927 tarihleri arasında Cumhuriyet Halk Partisi kurultayında okuduğu büyük konuşmadır. 1919’dan 1927’ye kadar olan olayları belgeleriyle anlatır. Samsun’a çıkışla başlar, Gençliğe Hitabe ile biter.'],
+      ['Nutuk neyi anlatır?', 'Mustafa Kemal Atatürk’ün 15-20 Ekim 1927 tarihleri arasında Cumhuriyet Halk Fırkası’nın (bugünkü CHP) ikinci kurultayında okuduğu büyük konuşmadır. 1919’dan 1927’ye kadar olan olayları belgeleriyle anlatır. Samsun’a çıkışla başlar, Gençliğe Hitabe ile biter.'],
       ['Beğendiğin bir yazar kim? Neden?', 'Yaşar Kemal. Çukurova’nın insanını, yoksulluğunu ve direncini çok canlı anlatıyor. İnce Memed’i okurken haksızlığa uğrayan birinin neden isyan ettiğini daha iyi anladım. (Kendi sevdiğin yazarı söyle.)', 'Bu yazarın başka bir eserini söyler misin?'],
       ['İstiklal Marşı’nın yazarını ve hangi ortamda yazıldığını anlat.', 'Mehmet Akif Ersoy yazdı. Millî Mücadele’nin sürdüğü günlerde orduya ve millete moral vermek için açılan yarışmada seçildi. Meclis 12 Mart 1921’de millî marş olarak kabul etti. Akif, para ödülünü kendisi için almadı.', 'Marş neden "Korkma" diye başlar?'],
       ['Safahat kimin eseridir?', 'Mehmet Akif Ersoy’un şiir kitabıdır. Yedi bölümden oluşur ve dönemin toplumsal sorunlarını anlatır. Akif, İstiklal Marşı’nı bu kitaba almamıştır, çünkü marşı millete ait saymıştır.'],
@@ -287,7 +287,7 @@ export const ZARF_DAVETI = 'Teşekkür ederiz. Şimdi önündeki zarflardan biri
  * komutanlığında asayiş tim komutanıyım' gibi yaz"). Rütbe geçişe, görev yeri ve görev branşa göre değişir.
  */
 const GIRIS_RUTBE: Record<Gecis, { rutbe: string; baslangic: string }> = {
-  'uzman-asb': { rutbe: 'Uzman Çavuş', baslangic: 'uzman erbaş olarak göreve başladım' },
+  'uzman-asb': { rutbe: 'Uzman Jandarma', baslangic: 'uzman erbaş olarak göreve başladım' },
   'asb-sb': { rutbe: 'Astsubay Kıdemli Çavuş', baslangic: 'astsubay olarak göreve başladım' },
   'muv-asb': { rutbe: 'Astsubay Çavuş', baslangic: 'sözleşmeli astsubay olarak göreve başladım' },
   'muv-sb': { rutbe: 'Teğmen', baslangic: 'sözleşmeli subay olarak göreve başladım' },
@@ -295,18 +295,18 @@ const GIRIS_RUTBE: Record<Gecis, { rutbe: string; baslangic: string }> = {
 const IL = 'Kocaeli İl Jandarma Komutanlığı';
 const GIRIS_BRANS: Record<string, { yer: string; asb: string; sb?: string; uzman?: string; okul?: string }> = {
   jandarma: { yer: 'Kartepe İlçe Jandarma Komutanlığına bağlı Uzunçiftlik Jandarma Karakol Komutanlığında', asb: 'asayiş tim komutanı olarak', sb: 'karakol komutanı olarak', uzman: 'asayiş timinde' },
-  mebs: { yer: `${IL} Muhabere Elektronik ve Bilgi Sistemleri Şube Müdürlüğünde`, asb: 'bilgi sistemleri astsubayı olarak' },
-  havacilik: { yer: 'Van Jandarma Hava Grup Komutanlığında', asb: 'helikopter bakım astsubayı olarak' },
-  personel: { yer: `${IL} Personel Şube Müdürlüğünde`, asb: 'özlük işleri astsubayı olarak' },
-  maliye: { yer: `${IL} Maliye Şube Müdürlüğünde`, asb: 'maaş ve ödeme işlerinden sorumlu astsubay olarak' },
-  istihkam: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'istihkam astsubayı olarak' },
-  ikmal: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'ikmal ve depo astsubayı olarak' },
-  bakim: { yer: `${IL} Lojistik Şube Müdürlüğüne bağlı bakım onarım atölyesinde`, asb: 'araç bakım astsubayı olarak' },
-  bando: { yer: 'Jandarma Genel Komutanlığı Bando Komutanlığında', asb: 'bando astsubayı olarak' },
+  mebs: { yer: `${IL} Muhabere Elektronik ve Bilgi Sistemleri Şube Müdürlüğünde`, asb: 'bilgi sistemleri astsubayı olarak', sb: 'bilgi sistemlerinden sorumlu subay olarak' },
+  havacilik: { yer: 'Van Jandarma Hava Grup Komutanlığında', asb: 'helikopter bakım astsubayı olarak', sb: 'helikopter pilotu olarak' },
+  personel: { yer: `${IL} Personel Şube Müdürlüğünde`, asb: 'özlük işleri astsubayı olarak', sb: 'özlük işlerinden sorumlu subay olarak' },
+  maliye: { yer: `${IL} Maliye Şube Müdürlüğünde`, asb: 'maaş ve ödeme işlerinden sorumlu astsubay olarak', sb: 'maaş ve ödeme işlerinden sorumlu subay olarak' },
+  istihkam: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'istihkam astsubayı olarak', sb: 'istihkam subayı olarak' },
+  ikmal: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'ikmal ve depo astsubayı olarak', sb: 'ikmal subayı olarak' },
+  bakim: { yer: `${IL} Lojistik Şube Müdürlüğüne bağlı bakım onarım atölyesinde`, asb: 'araç bakım astsubayı olarak', sb: 'bakım onarımdan sorumlu subay olarak' },
+  bando: { yer: 'Jandarma Genel Komutanlığı Bando Komutanlığında', asb: 'bando astsubayı olarak', sb: 'bando subayı olarak' },
   tabip: { yer: `${IL} revirinde`, asb: 'tabip olarak', sb: 'tabip olarak', okul: 'Tıp fakültesini' },
   dis_tabibi: { yer: `${IL} revirinde`, asb: 'diş tabibi olarak', sb: 'diş tabibi olarak', okul: 'Diş hekimliği fakültesini' },
   eczaci: { yer: `${IL} revirinde`, asb: 'eczacı olarak', sb: 'eczacı olarak', okul: 'Eczacılık fakültesini' },
-  saglik: { yer: `${IL} revirinde`, asb: 'sağlık astsubayı olarak' },
+  saglik: { yer: `${IL} revirinde`, asb: 'sağlık astsubayı olarak', sb: 'sağlık hizmetlerinden sorumlu subay olarak' },
   kimyager: { yer: 'Jandarma Kriminal Daire Başkanlığına bağlı bölge kriminal laboratuvarında', asb: 'kimyager olarak', sb: 'kimyager olarak', okul: 'Kimya bölümünü' },
   veteriner: { yer: 'Jandarma Köpek Eğitim Merkezi Komutanlığında', asb: 'veteriner olarak', sb: 'veteriner olarak', okul: 'Veteriner fakültesini' },
   muhendis: { yer: `${IL} Lojistik Şube Müdürlüğünde`, asb: 'mühendis olarak', sb: 'mühendis olarak', okul: 'Mühendislik fakültesini' },
@@ -314,9 +314,11 @@ const GIRIS_BRANS: Record<string, { yer: string; asb: string; sb?: string; uzman
 
 export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): MulakatSorusu {
   const h = HEDEF[gecis];
-  const r = GIRIS_RUTBE[gecis];
   const b = GIRIS_BRANS[brans] ?? { yer: `${IL} bünyesinde`, asb: `${bransAd} astsubayı olarak` };
-  const rol = gecis === 'uzman-asb' ? (b.uzman ?? '') : gecis === 'muv-sb' ? (b.sb ?? `${bransAd} subayı olarak`) : b.asb;
+  // Fakülte mezunu meslek branşları (tabip, eczacı, kimyager...) hep subaydır; astsubay/uzman gibi konuşturma.
+  const meslek = !!b.okul;
+  const r = meslek ? GIRIS_RUTBE['muv-sb'] : GIRIS_RUTBE[gecis];
+  const rol = meslek ? (b.sb ?? b.asb) : gecis === 'uzman-asb' ? (b.uzman ?? '') : gecis === 'muv-sb' ? (b.sb ?? `${bransAd} subayı olarak`) : b.asb;
   const okul = `${b.okul ?? 'Üniversiteyi'} bitirdikten sonra ${r.baslangic}.`;
   return {
     id: 'giris-tanit', konu: 'kisi', tur: 'tanitim', soru: GIRIS_SORUSU, takip: [],

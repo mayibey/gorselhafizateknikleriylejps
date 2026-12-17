@@ -253,10 +253,10 @@ type BransVeri = { gorev: string; durum: string; durumAdim: string[]; durumOrnek
 /** Branşa özel üçer kart bu veriden kurulur. */
 const BRANS: Record<string, BransVeri> = {
   jandarma: {
-    gorev: 'Jandarma branşında kırsalın emniyet ve asayişini sağlıyoruz. Suçu önlemek, suç işlenince delili korumak ve vatandaşa yardım etmek işimizin temelidir.',
+    gorev: 'Karakolda asayiş ve devriye görevlerini yürütüyoruz. Suçu önlüyor, suç işlenince delilleri koruyup adli kolluk görevini yapıyoruz. Vatandaşa yardım da işimizin temelidir.',
     durum: 'Aile içi şiddet ihbarına gittin. Kapıyı açan kişi "Yanlış anlaşılma olmuş, bir şey yok" diyor. Ne yaparsın?',
-    durumAdim: ['Hemen ayrılma, mağduru yalnız başına dinle.', 'Can güvenliğini ve sağlık durumunu kontrol et.', 'Üstüne ve Cumhuriyet savcısına bilgi ver.', 'Gerekli koruma tedbirini ve tutanağı tamamla.'],
-    durumOrnek: 'Kapıdaki sözle yetinmem. Evdekileri ayrı ayrı dinlerim, çünkü mağdur karşısındaki kişinin yanında konuşamayabilir. Yaralanma varsa sağlık ekibini çağırırım. Durumu üstüme ve Cumhuriyet savcısına bildirir, 6284 sayılı Kanun kapsamındaki koruma tedbirlerini değerlendiririm. Gördüğümü ve duyduğumu tutanağa olduğu gibi yazarım.',
+    durumAdim: ['Hemen ayrılma, mağduru yalnız başına dinle.', 'Can güvenliğini ve sağlık durumunu kontrol et.', 'Üstüne, Cumhuriyet savcısına ve mülki amire bilgi ver.', 'Gerekli koruma tedbirini ve tutanağı tamamla.'],
+    durumOrnek: 'Kapıdaki sözle yetinmem. Evdekileri ayrı ayrı dinlerim, çünkü mağdur karşısındaki kişinin yanında konuşamayabilir. Yaralanma varsa sağlık ekibini çağırırım. Durumu üstüme, Cumhuriyet savcısına ve mülki amire bildirir, 6284 sayılı Kanun kapsamında koruyucu ve önleyici tedbir kararı için gereğini yaparım. Gördüğümü ve duyduğumu tutanağa olduğu gibi yazarım.',
     gelisme: 'suçla mücadelede sayısal delillerin ve kamera kayıtlarının kullanılması',
     gelismeOrnek: 'Artık birçok olayda telefon kayıtları, kamera görüntüleri ve konum bilgileri delil oluyor. Bu bilgiler doğru toplanmazsa mahkemede işe yaramaz. Ben de olay yerinde hangi kameraların bulunduğunu hemen not etmeye ve kayıtların silinmeden istenmesine dikkat ediyorum.',
   },
