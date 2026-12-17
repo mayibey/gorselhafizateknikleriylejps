@@ -7,6 +7,7 @@
 ## 📱 17 ARA SABAH 4: MÜLAKAT EKRANI SIĞDI + KONTROL USULÜ (5cf8e23)
 - Mülakat ana ekranı tek ekrana sığdı: komisyon resmi köşede, iki düğme yan yana, 10 konu iki sütun. **OTA GİTTİ** 1.0.48 grup 9f5ab00d (yalnız `mulakat` bayrağı olanlar). Emülatörde gerçek girişle görüldü.
 - **Başkan kararı:** her değişiklik sormadan başkan + ekibe (bayraklı) telefona gönderilir; herkese yine "yay" ile.
+- **Eski sürümlere de gitti (başkanın iPhone'u 1.0.47'de, App Store 1.0.48 inceleme bekliyor):** 1.0.47 grup 85a5bf96, 1.0.46 grup 881a1c35 (yeni sorular hariç). `ota-1048.sh` artık üç sürüme birden gönderiyor.
 - **Kontrol usulü:** ekranlar emülatörde yeni test hesabıyla (başkanın bayrakları) gezilir: `_emu_kur.mjs` → `_testapk.sh` → `scratchpad/acilis/mk/gez.py`. 58 ekran yeni temada, sorun yok. Küçük pürüz: oyunlarda bozuk davet bağlantısının uyarı başlığı "JavaScript" (düzeltilmedi).
 
 ## 🔥 17 ARA SABAH 3: YENİ AÇILIŞ EKRANI (yanan anka + imza yazısı + yükleniyor şeridi)
