@@ -13,6 +13,8 @@ on:
     # NOT: workflow'un kendisini test etmek için manuel "Run workflow" (workflow_dispatch) kullan.
     paths:
       - 'docs/**'
+      # İç notlar (.md) siteye çıkmaz; onlar değişince boşuna yayın ve posta olmasın.
+      - '!docs/**/*.md'
   workflow_dispatch:
 
 permissions:
