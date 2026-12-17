@@ -49,7 +49,7 @@ dikey('yarbay-soru-rutbeli.mp4',0,3.4,'s6.mp4','n3b.png',0.3,kirp='crop=405:720:
 telefon(HAM+'15-egitim.png',4.4,'s7.mp4','n3.png',vid='yarbay-soru-rutbeli.mp4',vss=3.4,ses='yarbay-soru-rutbeli.mp4',sss=3.4)
 dikey('cevap1.mp4',0.8,6.9,'s8.mp4','n4.png',0.5)
 dikey('cevap2.mp4',0,8.0,'s9.mp4','n5.png',0.5)
-telefon(HAM+'17-iyi.png',3.2,'s10.mp4','n6.png')
+telefon(HAM+'17-iyi-dolu.png',3.2,'s10.mp4','n6.png')
 subprocess.run(['python','-X','utf8','kapanis.py'],check=True)  # hareketli kapanış -> s11.mp4
 L=['q1n.mp4','s2.mp4','s3.mp4','s4.mp4','s5.mp4','s6.mp4','s7.mp4','s8.mp4','s9.mp4','s10.mp4','s11.mp4']
 open('_liste4.txt','w').write(''.join(f"file {x}\n" for x in L))

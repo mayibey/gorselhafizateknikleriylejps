@@ -3,10 +3,12 @@ set -e
 # 1.0.47 ve 1.0.46 paketlerine güncelleme (App Store 1.0.48 onaylanana kadar başkanın iPhone'u 1.0.47). Yeni sorular hariç (eski kararla aynı).
 cd "D:/Mevzu/JSPS/uygulama"
 export PATH="/c/Program Files/nodejs:$(cygpath "$APPDATA")/npm:$PATH"
-MESAJ="Acilis ekrani, mulakat ekrani, Genel Kultur resimleri"
+MESAJ="Mulakat devam + temiz soru bankasi"
 SORU="src/assets/kart-sorulari.ts src/assets/kart-soru-sayilari.ts src/assets/emir-madde-kapsam.ts src/assets/genel-denemeler-brans-diger.ts"
-git checkout 6dc117d -- $SORU
-git checkout ee74926 -- src/assets/oyun-merkezi-html.ts
+# 17 Ara dersi: "git checkout <kayit> -- dosya" dosyayı kayda hazır işaretliyordu; o sırada alınan başka bir kayda karıştı.
+# git show yalnız çalışma kopyasını değiştirir.
+for f in $SORU; do git show 6dc117d:$f > $f; done
+git show ee74926:src/assets/oyun-merkezi-html.ts > src/assets/oyun-merkezi-html.ts
 npm run icerik:manifest >/dev/null
 for V in 1.0.47 1.0.46; do
   node -e "const fs=require('fs');const j=JSON.parse(fs.readFileSync('app.json','utf8'));j.expo.version='$V';fs.writeFileSync('app.json',JSON.stringify(j,null,2)+'\n')"
