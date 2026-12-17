@@ -9260,7 +9260,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "no": 5,
     "baslik": "Ekonomi Grupları",
     "tarih": "BRICS, G20, D-8",
-    "metin": "BRICS adını ilk beş üyesinin baş harflerinden alır. Bunlar Brezilya, Rusya, Hindistan, Çin ve Güney Afrika'dır. Ocak 2024'te Mısır, Etiyopya, İran ve Birleşik Arap Emirlikleri de katıldı.\nSınavda bu katılım soruldu. Endonezya ise 2025'te üye oldu. Türkiye BRICS üyesi değildir.\nG20 ise dünyanın en büyük ekonomilerini toplayan gruptur ve Türkiye bunun üyesidir. 2015 zirvesi Antalya'da yapılmıştı. 2026 zirvesi ABD'nin Miami şehrinde toplandı.\nD-8 ise gelişmekte olan sekiz Müslüman ülkenin iş birliği için kuruldu. 1997'de İstanbul'da Türkiye'nin öncülüğünde doğdu. İslam İşbirliği Teşkilatı'nın merkezi Cidde'dedir ve 57 üyesi vardır. Petrol ihraç eden ülkelerin örgütü ise OPEC'tir.",
+    "metin": "BRICS adını ilk beş üyesinin baş harflerinden alır. Bunlar Brezilya, Rusya, Hindistan, Çin ve Güney Afrika'dır. Ocak 2024'te Mısır, Etiyopya, İran ve Birleşik Arap Emirlikleri de katıldı.\nSınavda bu katılım soruldu. Endonezya ise 2025'te üye oldu. Türkiye BRICS üyesi değildir.\nG20 ise dünyanın en büyük ekonomilerini toplayan gruptur ve Türkiye bunun üyesidir. 2015 zirvesi Antalya'da yapılmıştı. 2026 zirvesinin ev sahibi ABD'nin Miami şehridir.\nD-8 ise gelişmekte olan sekiz Müslüman ülkenin iş birliği için kuruldu. 1997'de İstanbul'da Türkiye'nin öncülüğünde doğdu. İslam İşbirliği Teşkilatı'nın merkezi Cidde'dedir ve 57 üyesi vardır. Petrol ihraç eden ülkelerin örgütü ise OPEC'tir.",
     "civi": "Türkiye G20 üyesidir ama BRICS üyesi değildir. BRICS'e 2024'te Mısır, Etiyopya, İran ve Birleşik Arap Emirlikleri katıldı.",
     "gorsel": "tck/gk/gun2_5.webp"
    },

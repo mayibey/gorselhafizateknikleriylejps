@@ -325,6 +325,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
           onPress={() => router.push('/mulakat?gelisim=1')}
         />
       </View>
+      <Dugme tur="sade" kucuk ikon="message-alert-outline" metin="Hata ya da öneri bildir" onPress={() => bildir('Mülakat bölümü', 'Genel')} />
     </YeniSayfa>
   );
 }
@@ -628,7 +629,7 @@ function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim:
             style={[s.satir, i > 0 && s.ustCizgi]}>
             <View style={s.esnek}>
               <Yazi boyut={15} agirlik="yari" renk={kilitli ? R.soluk : R.metin}>
-                {kilitli ? yildizla(k.soru) : k.soru}
+                {kilitli ? yildizla(parcasiz(k.soru)) : parcasiz(k.soru)}
               </Yazi>
               <Yazi boyut={12.5} agirlik="kalin" renk={kilitli ? R.altinKoyu : R.yesil}>
                 {kilitli ? 'Örnek cevap premium üyelere açık' : 'Örnek cevabı görmek için dokun'}
@@ -1419,7 +1420,12 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
       alt={alt}
       onGeri={onKapat}
       geriIkon="close"
-      sag={<YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
+      sag={
+        <View style={s.sagIkili}>
+          {suruyor || gonderildi ? null : <BildirBayragi kart={kart} />}
+          <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />
+        </View>
+      }
       altSabit={
         !basladi ? (
           <Dugme metin="Mülakatı başlat" ikon="microphone" onPress={() => setBasladi(true)} />
@@ -1611,7 +1617,12 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       onGeri={onKapat}
       geriIkon="close"
       sabitUst={asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu} /> : undefined}
-      sag={asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
+      sag={
+        <View style={s.sagIkili}>
+          {suruyor ? null : <BildirBayragi kart={kart} />}
+          {asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
+        </View>
+      }
       altSabit={
         tekDugme && asama === 'anlat' ? (
           suruyor || yarim ? (
@@ -1897,6 +1908,7 @@ function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kili
         baslik="Soru"
         alt={konuOf(kart.konu).ad}
         onGeri={() => router.back()}
+        sag={kilitli ? undefined : <BildirBayragi kart={kart} />}
         altSabit={
           kilitli ? (
             PREMIUM_DUGME
@@ -1906,7 +1918,7 @@ function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kili
         }>
         <Kart style={s.soruKart}>
           <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru} accessibilityLabel={kilitli ? 'Soru premium üyelere açık' : undefined}>
-            {kilitli ? yildizla(kart.soru) : kart.soru}
+            {kilitli ? yildizla(parcasiz(kart.soru)) : parcasiz(kart.soru)}
           </Yazi>
         </Kart>
         {kilitli ? <KilitNotu /> : null}
@@ -1936,6 +1948,17 @@ function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kili
       </YeniSayfa>
     );
   return <KartAkisi kart={kart} baslik="Soru" alt={konuOf(kart.konu).ad} onKapat={() => router.back()} sonMetin="Bitir" onBitti={() => router.back()} />;
+}
+
+/** Parça yalnız düşünme aşamasında görünür; listede ve soru ayrıntısında "Parçayı oku" yazmaz (17 Ara, Bahattin). */
+const parcasiz = (m: string) => m.replace('Parçayı oku. ', '');
+
+/** HATA / ÖNERİ BİLDİR (17 Ara, başkan: "açmadan önce hata öneri bildir alanlarını her yere ekle"). */
+function bildir(baslik: string, nerede: string) {
+  router.push({ pathname: '/geri-bildirim', params: { baslik, kanun: 'Mülakat', madde_no: nerede } });
+}
+function BildirBayragi({ kart }: { kart: MulakatSorusu }) {
+  return <YuvarlakDugme ikon="flag-outline" ad="Bu soruda hata ya da öneri bildir" onPress={() => bildir(kart.soru, `${konuOf(kart.konu).ad} (${kart.id})`)} />;
 }
 
 /** Prova soruları: muvazzaf formunda her başlıktan birer soru, kart çekilen mülakatta tek soru. */
@@ -2019,6 +2042,7 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
                 </Yazi>
               </View>
             ) : null}
+            <Dugme tur="sade" kucuk ikon="flag-outline" metin="Bu soruda ya da puanda hata bildir" onPress={() => bildir(k.soru, `Mülakat sonucu, puan ${c?.toplam ?? 'yok'} (${k.id})`)} />
           </Kart>
         );
       })}
@@ -2031,6 +2055,7 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
 
 const s = StyleSheet.create({
   esnek: { flex: 1 },
+  sagIkili: { flexDirection: 'row', gap: 8 },
   altAlta: { gap: 14 },
   yanYana: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   orta: { textAlign: 'center' },

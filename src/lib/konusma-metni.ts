@@ -16,4 +16,11 @@ export function sonucEkle(k: Konusma, metin: string, kesin: boolean): Konusma {
 }
 /** Tanıma yarıda kapanınca (sessizlik, süre sınırı) elde kalan ara söz kaybolmaz. */
 export const kapat = (k: Konusma): Konusma => ({ tam: ekle(k.tam, k.ara), ara: '' });
-export const konusmaMetni = (k: Konusma) => ekle(k.tam, k.ara);
+/**
+ * SES TANIMA DÜZELTMESİ (17 Ara, Fırat: "MEBS diyorum MEB yazıyor"). Kelime listesi yetmedi.
+ * Mülakatta Millî Eğitim Bakanlığı geçmez; tek başına "MEB" (ekiyle birlikte) MEBS'tir.
+ */
+const EK = "(?:['’]?(e|i|in|de|te|den|ten|le|li|ci|çi|ye|yi|nin|deyim|teyim|liyim|ciyim|çiyim|dir|tir|deki|teki))?";
+const DUZELT: [RegExp, (...a: string[]) => string][] = [[new RegExp(`(?<!\\p{L})mebs?${EK}(?!\\p{L})`, 'giu'), (_x, ek) => (ek ? `MEBS'${ek}` : 'MEBS')]];
+export const tanimaDuzelt = (m: string) => DUZELT.reduce((x, [a, b]) => x.replace(a, b as (s: string, ...r: string[]) => string), m);
+export const konusmaMetni = (k: Konusma) => tanimaDuzelt(ekle(k.tam, k.ara));

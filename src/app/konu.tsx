@@ -16,6 +16,7 @@ import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { KONGRE_KARISAN, KONGRE_KARTLARI, KONGRE_SORULARI } from '../assets/konu-kongreler';
+import { KONU_SESLERI } from '../assets/konu-sesleri';
 import { GENEL_KONU_LISTESI } from '../assets/konular';
 import type { KartSoru } from '../assets/kart-sorulari';
 import { GorselZoom } from '@/components/card-flow/gorsel-zoom';
@@ -61,7 +62,8 @@ const HAM_KONULAR: Konu[] = [
     ...x,
     kartlar: x.kartlar.map((k) => ({
       ...k,
-      ses: null,
+      // 17 Ara: anlatımın kendisi seslendirildi (kanun kartlarıyla aynı ses); kaydı olmayan kartı telefon okur.
+      ses: KONU_SESLERI.has(`${x.kod}_${k.no}`) ? `tck/gk/ses/${x.kod}_${k.no}.mp3` : null,
       bolumler: [
         { ad: 'Anlatım', liste: k.metin.split('\n'), duz: true },
         { ad: 'Aklına çivile', liste: [k.civi] },
@@ -375,7 +377,7 @@ function KonuKarti({ konu, liste, ilk, testten }: { konu: Konu; liste: KonuKart[
               <View style={[s.panel, yatay && s.panelYatay]}>
                 <View style={s.panelUst}>
                   <Yazi boyut={14} agirlik="kalin" renk={R.altinKoyu} style={s.esnek}>
-                    {k.ses ? 'Özet metin' : 'Anlatım'}
+                    {k.bolumler.some((b) => b.duz) ? 'Anlatım' : 'Özet metin'}
                   </Yazi>
                   <Bas onPress={() => setOzet(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Özet metni kapat" style={s.panelKapat}>
                     <MaterialCommunityIcons name="close" size={22} color={R.yesilKoyu} />
@@ -428,7 +430,7 @@ function KonuKarti({ konu, liste, ilk, testten }: { konu: Konu; liste: KonuKart[
             sureSn={ses.sure}
             hiz={hiz}
             maddeAcik={ozet}
-            metinAdi={k.ses ? 'Özet metin' : 'Anlatım'}
+            metinAdi={k.bolumler.some((b) => b.duz) ? 'Anlatım' : 'Özet metin'}
             onMadde={yazili ? undefined : () => setOzet((x) => !x)}
             onCalDur={() => calDur.current?.()}
             onSar={(x) => sar.current?.(x)}
