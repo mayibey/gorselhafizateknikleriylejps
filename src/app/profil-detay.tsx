@@ -12,12 +12,14 @@ import { KisiselBilgiler, SicilBolum, type SicilVeri } from '@/app/(tabs)/sicil'
 import { UyelikKarti } from '@/components/premium/uyelik-rozeti';
 import { Bas, DurumKart, R, Yazi, YeniEkran, golge } from '@/components/yeni-ui/ortak';
 import { SINAV_TARIHI } from '@/constants/sinav-tarihi';
-import { getGeriBesDurum, getLaws, getSicilKayitlari, getSinavSonuclari } from '@/db/database';
+import { getBranches, getGeriBesDurum, getLaws, getSicilKayitlari, getSinavSonuclari } from '@/db/database';
 import type { SinavSonuc } from '@/db/schema';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
 import { darAd } from '@/lib/kanun-adi';
 import { type IlerlemeOzet, useKanunIlerleme } from '@/lib/kanun-ilerleme';
+import { useRutbe } from '@/lib/rutbe-context';
+import { RUTBELER } from '@/lib/rutbe-store';
 import { useUyelik } from '@/lib/uyelik-context';
 
 const BASLIK = { ilerleme: 'İlerlemem', hesap: 'Hesabım', odul: 'Ödüllerim' } as const;
@@ -53,12 +55,72 @@ function Hesap() {
       <View style={s.kart}>
         <KisiselBilgiler gomulu />
       </View>
+      <RutbeBrans />
       {aktifHaklar.length > 0 ? (
         <View style={s.kart}>
           <UyelikKarti gomulu />
         </View>
       ) : null}
     </>
+  );
+}
+
+/** RÜTBE VE BRANŞ (17 Ara, başkan: "adıma basınca branşın buradan değişeceğini sanıyor"): branş buradan değişir, rütbe kilitli. */
+function RutbeBrans() {
+  const router = useRouter();
+  const { brans } = useBrans();
+  const { rutbe } = useRutbe();
+  const [bransAd, setBransAd] = useState<string | null>(null);
+  useFocusEffect(
+    useCallback(() => {
+      let iptal = false;
+      void getBranches()
+        .then((l) => !iptal && setBransAd(l.find((x) => x.slug === brans)?.ad ?? null))
+        .catch(() => {});
+      return () => {
+        iptal = true;
+      };
+    }, [brans]),
+  );
+  const rutbeAd = RUTBELER.find((r) => r.slug === rutbe)?.ad ?? 'Seçilmedi';
+  return (
+    <View style={s.kart}>
+      <Yazi boyut={13} agirlik="cokKalin" renk={R.soluk}>
+        RÜTBE VE BRANŞ
+      </Yazi>
+      <View style={s.rbSatir}>
+        <MaterialCommunityIcons name="chevron-triple-up" size={22} color={R.altinKoyu} />
+        <Yazi boyut={15.5} style={s.rbEsnek}>
+          Rütbe
+        </Yazi>
+        <Yazi boyut={15} agirlik="kalin">
+          {rutbeAd}
+        </Yazi>
+        <MaterialCommunityIcons name="lock-outline" size={18} color={R.soluk} />
+      </View>
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          router.push('/brans-sec');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel={`Branş: ${bransAd ?? 'seçilmedi'}. Değiştir`}
+        style={s.rbSatir}>
+        <MaterialCommunityIcons name="account-group-outline" size={22} color={R.altinKoyu} />
+        <Yazi boyut={15.5} style={s.rbEsnek}>
+          Branş
+        </Yazi>
+        <Yazi boyut={15} agirlik="kalin">
+          {bransAd ?? 'Seçilmedi'}
+        </Yazi>
+        <Yazi boyut={14} agirlik="kalin" renk={R.altinKoyu}>
+          Değiştir
+        </Yazi>
+      </Bas>
+      <Yazi boyut={12.5} renk={R.soluk}>
+        Rütbe bir kez seçilir, sonradan değiştirilemez. Yanlış seçtiysen Destek bölümünden bize yaz.
+      </Yazi>
+    </View>
   );
 }
 
@@ -226,6 +288,8 @@ const s = StyleSheet.create({
   esnek: { flex: 1 },
   ust: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   geri: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
+  rbSatir: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 44 },
+  rbEsnek: { flex: 1 },
   kart: { padding: 14, gap: 8, borderRadius: 20, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart, ...golge },
   ozet: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   segment: { flexDirection: 'row', padding: 4, borderRadius: 16, backgroundColor: R.kart, borderWidth: 1, borderColor: R.kenar },
