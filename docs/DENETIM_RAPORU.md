@@ -15,7 +15,7 @@
 | Ekranda yazan soru sayısı ile açılan soru sayısı aynı mı | 449 | yok |
 | Her kartın resmi, sesi ve patikadaki yeri var mı | 1504 | yok |
 | Genel kültür kartları, resimleri ve testleri birbirine bağlı mı | 627 | yok |
-| Mülakat sorularının örnek cevabı, sesi ve videosu yerinde mi | 7906 | yok |
+| Mülakat sorularının örnek cevabı, sesi ve videosu yerinde mi | 7907 | yok |
 | Sıfır ve ilerlemeli kullanıcı: telefon koduyla baştan sona | 1177 | yok |
 | Uygulama güncellenince eski telefondaki ilerleme duruyor, yeni içerik geliyor | 4 | yok |
 | Emirde (Ek-1) branşa yazılı, uygulamada olan kanun o branşta görünüyor | 97 | yok |
@@ -50,7 +50,7 @@
 - telegram-baglan
 
 ### Bakıldıktan sonra değişmiş ekranlar
-- yok
+- mulakat (2026-12-17)
 
 ### Otomatik ekran taramasında olmayan ekranlar
 - oda/[kod]
