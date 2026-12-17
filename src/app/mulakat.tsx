@@ -686,6 +686,7 @@ function KonuEkrani({ secim, konu, kilitli }: { secim: Secim; konu: Konu; kilitl
           </View>
         ) : null}
       </Kart>}
+      <Bolum ad={`Sorular (${liste.length})`} />
       <SoruListesi secim={secim} liste={liste} calisilan={calisilan} kilitli={kilitli} />
       <Yazi boyut={12.5} renk={R.soluk}>
         {BIZIM_NOT}
