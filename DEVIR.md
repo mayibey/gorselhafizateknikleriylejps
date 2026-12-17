@@ -5,7 +5,7 @@
 ## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
 - **Genel Kültür:** kalan 76 kartın resmi Google Flow'da (aboneliğe dahil, 0 kredi) çizildi. 28 konunun bütün kartları resimli. Her resim okundu, 10 kadar hatalı yazı ya da nesne düzeltildi, test hesabıyla indirilip kıyaslandı.
 - **Hat:** istek `scratchpad/gk/flow/g*.txt` → Flow sohbeti ("stil-kart" eki) → pano → `flow_ac.py` (sayfadaki sıra istek sırası DEĞİL, başlıktan eşle) → `baslik.py` → `yerlestir.py`. Küçük levha yazısı `flow/levha.py` ile yeniden yazılır.
-- **Açılış animasyonu:** kıvılcım ankaya dönüşür, kanat çırpar, logoya oturur (2,7 sn). Yalnız `yeni-logo` bayrağı açık olanlarda. Üç seçenek başkana gönderildi (A uygulamada), seçimi bekleniyor. Telefonda ÖLÇÜLMEDİ, tarayıcıda izlendi.
+- **Açılış ekranı (başkan onayladı):** yanan anka, imza gibi "JSPS yolculuğunda daima yanında" (Damion), yükleniyor şeridi. Günün ilk açılışı 6,5 sn, sonrakiler 1,5 sn. Yalnız `yeni-logo` bayrağı. Telefonda ÖLÇÜLMEDİ, başkanın görüşü bekleniyor. Reddedilen söz ve fontlar PROJE_DURUM'da.
 - **OTA GİTTİ (17 Ara 06:02):** 1.0.48, grup c42993c4 (animasyon + resimler + mülakat düğmesi).
 - **Mülakat sayfası:** aşağıda devamı olduğunu gösteren düğme eklendi (f8e2f21).
 - **Mağazalar (17 Ara 05:50):** Play 1.0.48 (75) incelemeyi geçti, %20 yayında, politika görevi 0. App Store 1.0.48 (78) inceleme bekliyor. Apple postası (ITMS-90725) yalnız Nisan 2027 uyarısı, ILERI_PLAN madde 11.

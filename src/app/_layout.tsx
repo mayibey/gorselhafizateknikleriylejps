@@ -33,6 +33,7 @@ import { AcilisLogosu } from '@/components/guncelleme/acilis-logosu';
 import { OtaPerdesi } from '@/components/guncelleme/ota-perdesi';
 import { OtaYukleniyor } from '@/components/guncelleme/ota-yukleniyor';
 import { useYatayKullanim } from '@/lib/yatay';
+import { acilisHazirBildir } from '@/lib/acilis-durumu';
 import { useAcilistaYeniLogo, useYeniLogo } from '@/lib/yeni-logo';
 import { ZorunluGuncelleme } from '@/components/guncelleme/zorunlu-guncelleme';
 import { zorunluGuncellemeGerekli } from '@/lib/guncelleme';
@@ -355,6 +356,10 @@ function RootNavigator() {
   }, [kullanici, authYukleniyor]);
 
   const yukleniyor = bransYukleniyor || rutbeYukleniyor || authYukleniyor;
+  // Açılış ekranı kalkabilir: ilk gösterilecek ekran belli oldu.
+  useEffect(() => {
+    if (!yukleniyor && tanitimTamam !== null) acilisHazirBildir();
+  }, [yukleniyor, tanitimTamam]);
   // Giriş ZORUNLU: Supabase yapılandırıldıysa (hazir) ve oturum yoksa giriş ister.
   // (hazir=false ise — anahtar yok — gate kapanır, uygulama girişsiz çalışır: güvenli fallback.)
   const girisGerek = hazir && !kullanici;

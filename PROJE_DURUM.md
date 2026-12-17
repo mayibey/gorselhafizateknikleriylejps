@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🔥 17 ARA SABAH 3: YENİ AÇILIŞ EKRANI (yanan anka + imza yazısı + yükleniyor şeridi)
+- **Başkan onayladı ("Bu güzel oldu girişe koyalım").** Kıvılcımdan anka doğar, logoya oturur, kanat uçları yanar ve nefes alır; "JSPS yolculuğunda daima yanında" imza gibi yazılır (Damion fontu); altta şerit dolar. Arka planda bere, helikopter, gemi.
+- Günün ilk açılışı yaklaşık 6,5 sn, aynı gün sonrakiler 1,5 sn ya da uygulama hazır olana kadar; hazır haberi gelmezse 12 sn'de kalkar. Hareket azaltma açıksa duran logo.
+- Dosyalar: `acilis-logosu.tsx`, `lib/acilis-durumu.ts`, `assets/images/acilis/` (2,2 MB), üretim `scratchpad/acilis/varlik.py`, tarayıcı denetimi `cek.py`. Yalnız `yeni-logo` bayrağı (başkan + Kemalettin). Tarayıcıda 4 ekran boyunda bakıldı, TELEFONDA ÖLÇÜLMEDİ.
+- Reddedilen sözler: "Maddeyi ezberleme, sahnesini hatırla", "Kanun akılda, rütbe omuzda", "Bu yolda yalnız değilsin", "Yolun açık, nöbetin sakin olsun". Reddedilen font: Whisper (ince, okunmuyor).
+
 ## 🌅 17 ARA SABAH 2: GENEL KÜLTÜR RESİMLERİ BİTTİ, AÇILIŞ ANİMASYONU (502e90c, b1dd063)
 - **Genel Kültür:** kalan 76 kartın resmi Google Flow'da (aboneliğe dahil, 0 kredi) çizildi. 28 konunun bütün kartları resimli. Her resim okundu, 10 kadar hatalı yazı ya da nesne düzeltildi, test hesabıyla indirilip kıyaslandı.
 - **Hat:** istek `scratchpad/gk/flow/g*.txt` → Flow sohbeti ("stil-kart" eki) → pano → `flow_ac.py` (sayfadaki sıra istek sırası DEĞİL, başlıktan eşle) → `baslik.py` → `yerlestir.py`. Küçük levha yazısı `flow/levha.py` ile yeniden yazılır.
