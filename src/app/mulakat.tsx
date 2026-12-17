@@ -178,8 +178,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   const prova = (yol: string) => {
     if (!kilitli) return router.push(yol as Href);
     if (kalan === 0) return router.push('/paywall');
-    setKullanilan(kullanilan + 1);
-    void denemeKullan();
+    // Hak, zarf seçilince ya da prova başlayınca düşer (ZarfEkrani / ProvaEkrani); ekranı açıp çıkan hak kaybetmez.
     router.push(`${yol}&deneme=1` as Href);
   };
   const liste = useMemo(() => sorular(secim), [secim]);
@@ -591,6 +590,7 @@ function ZarfEkrani({ secim, konu, deneme }: { secim: Secim; konu: Konu | null; 
             disabled={secili !== null}
             onPress={() => {
               hafifDokun();
+              if (deneme) void denemeKullan();
               setSecili(i);
             }}
             accessibilityRole="button"
@@ -1060,6 +1060,7 @@ function ProvaEkrani({ secim, deneme }: { secim: Secim; deneme?: boolean }) {
   const [sira, setSira] = useState(0);
   const [cevaplar, setCevaplar] = useState<(CevapPuani | null)[]>([]);
   const basla = () => {
+    if (deneme) void denemeKullan();
     setCevaplar([]);
     setSira(0);
     const d = provaSec(secim);
