@@ -52,7 +52,7 @@ export function EmptyState({
     );
   }
   return (
-    <View style={styles.center}>
+    <View style={[styles.center, styles.kremPanel]}>
       <MaterialCommunityIcons name={ikon} size={64} color={Palette[ikonRenk]} />
       <AppText variant="baslik" bold style={styles.ortala}>
         {baslik}
@@ -92,6 +92,16 @@ const styles = StyleSheet.create({
     gap: Spacing.three,
     padding: Spacing.four,
     minHeight: 240,
+  },
+  // Koyu dağlı zeminde yazı okunmuyordu (17 Ara): yazılar krem kartta durur.
+  kremPanel: {
+    flexGrow: 0,
+    flexShrink: 0,
+    flexBasis: 'auto',
+    backgroundColor: Palette.kartKremi,
+    borderRadius: Radius.m,
+    borderWidth: 1,
+    borderColor: Palette.kenarlik,
   },
   yeniDaire: {
     width: 76,

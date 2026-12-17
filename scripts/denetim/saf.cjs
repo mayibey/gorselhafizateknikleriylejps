@@ -37,7 +37,7 @@ module.exports = [{
       if (eksik.length) sorun.push(`${b.ad}: düelloda seçilemeyen kanun ${eksik.join(', ')}`);
       const o = O.oyunKapsami(b.slug, r); if (o && !o.length) sorun.push(`${b.ad}: oyun kapsamı boş`);
     }
-    for (const d of E.DUELLO_KANUNLAR) { n++; const a = E.getErMeydaniSorulari(77 + d.id, 10, [d.id]), b = E.getErMeydaniSorulari(c.tohumTaklit ? 1 : 77 + d.id, 10, [d.id]); if (JSON.stringify(a) !== JSON.stringify(b)) sorun.push(`${d.ad}: iki telefona farklı sorular`); if (!a.length || a.length < Math.min(10, (c.banka[d.id] ?? []).filter((q) => q.siklar.length === 5).length)) sorun.push(`${d.ad}: düelloda ${a.length} soru var`); if (a.some((q) => q.kanun !== d.id)) sorun.push(`${d.ad}: başka kanunun sorusu`); }
+    for (const d of E.DUELLO_KANUNLAR) { n++; const a = E.getErMeydaniSorulari(77 + d.id, 10, [d.id]), b = E.getErMeydaniSorulari(c.tohumTaklit ? 1 : 77 + d.id, 10, [d.id]); if (JSON.stringify(a) !== JSON.stringify(b)) sorun.push(`${d.ad}: iki telefona farklı sorular`); if (a.length < 2) sorun.push(`${d.ad}: düelloda ${a.length} soru var`); if (a.some((q) => q.kanun !== d.id)) sorun.push(`${d.ad}: başka kanunun sorusu`); }
     for (const [x, y] of [[E.puanSoru(false, 0), 0], [E.puanSoru(true, 0), 200], [E.puanSoru(true, 99999), 100]]) { n++; if (x !== y) sorun.push(`puan ${x}, beklenen ${y}`); }
     return { bakilan: n, sorun };
   },

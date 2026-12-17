@@ -11,6 +11,9 @@ import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { type GecmisMac, gecmisOzet, macGecmisi, modAdi } from '@/lib/er-meydani';
 
+/** Dağlı zeminin parlak ufkunda yazı okunmuyordu (17 Ara): boş ekran yazısı koyu panelde durur. */
+const GECE_PANEL = { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', marginTop: Spacing.five, paddingHorizontal: Spacing.four, borderRadius: Radius.m, backgroundColor: 'rgba(3,47,69,0.92)' } as const;
+
 /**
  * ER MEYDANI — GEÇMİŞ MAÇLAR.
  * Kayıtlar zaten `er_meydani_mac` tablosunda tutuluyordu; eksik olan görüntüleyen ekrandı.
@@ -88,7 +91,7 @@ export default function ErMeydaniGecmisScreen() {
       {liste === null ? (
         <ActivityIndicator color={gece ? Palette.kartMetinAcik : Palette.lacivert} style={styles.yukleniyor} />
       ) : liste.length === 0 ? (
-        <View style={styles.bos}>
+        <View style={[styles.bos, gece && GECE_PANEL]}>
           <MaterialCommunityIcons name="sword-cross" size={44} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
             Henüz maç oynamadın. Meydana çık — buradan tüm maçlarını takip edebilirsin.

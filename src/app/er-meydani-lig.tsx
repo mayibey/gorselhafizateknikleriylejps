@@ -11,6 +11,9 @@ import { useNewUI } from '@/lib/yeni-ui';
 import { Palette, Radius, Spacing } from '@/constants/theme';
 import { type LigDurum, type LigTabloSatir, ligDurum, ligTablo } from '@/lib/er-meydani';
 
+/** Dağlı zeminin parlak ufkunda yazı okunmuyordu (17 Ara): boş ekran yazısı koyu panelde durur. */
+const GECE_PANEL = { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', marginTop: Spacing.five, paddingHorizontal: Spacing.four, borderRadius: Radius.m, backgroundColor: 'rgba(3,47,69,0.92)' } as const;
+
 /** ER MEYDANI — LİG TABLOSU. Kendi derecen (rating/kademe/sıra) + bu sezonun sıralaması. */
 export default function ErMeydaniLigScreen() {
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
@@ -85,7 +88,7 @@ export default function ErMeydaniLigScreen() {
       {tablo === null ? (
         <ActivityIndicator color={gece ? Palette.kartMetinAcik : Palette.lacivert} style={styles.yukleniyor} />
       ) : tablo.length === 0 ? (
-        <View style={styles.bos}>
+        <View style={[styles.bos, gece && GECE_PANEL]}>
           <MaterialCommunityIcons name="trophy-outline" size={44} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
             Bu sezon henüz dereceli maç oynanmadı. İlk dereceli maçı sen oyna, zirveye çık!

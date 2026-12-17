@@ -80,6 +80,28 @@ export function SinavProjeksiyonu() {
   const tahminiYuzde = Math.round((tahmini / veri.toplam) * 100);
   const gerekliGunluk = Math.ceil((veri.toplam - veri.calisilan) / veri.kalanGun);
 
+  // Sınav geçtiyse "1 gün kaldı, günde 1500 kart" demesin (17 Ara); yeni tarih SINAV_TARIHI'ne yazılınca eskiye döner.
+  if (SINAV_TARIHI.getTime() <= Date.now()) {
+    const kalan = veri.toplam - veri.calisilan;
+    const gun = veri.tempo >= 1 ? Math.ceil(kalan / veri.tempo) : null;
+    return (
+      <EvsafKategori ikon="chart-line" baslik="Çalışma Tempon" altYazi={`Kartların %${Math.round((veri.calisilan / veri.toplam) * 100)}'ini çalıştın`}>
+        <View style={st.satirlar}>
+          <AppText variant="kucuk" color="beyaz">
+            Yeni sınav tarihi henüz açıklanmadı. Açıklanınca sınav gününe göre hesabı burada göreceksin.
+          </AppText>
+          <AppText variant="kucuk" color="beyaz">
+            {kalan <= 0
+              ? 'Bütün kartları çalıştın. Şimdi tekrar ve deneme zamanı.'
+              : gun === null
+                ? 'Son iki haftada günde 1 karttan az çalıştın. Günde 10 kartla başlaman yeterli.'
+                : `Son iki haftada günde ortalama ${Math.round(veri.tempo)} kart çalıştın. Bu tempoyla kalan kartları ${gun} günde bitirirsin.`}
+          </AppText>
+        </View>
+      </EvsafKategori>
+    );
+  }
+
   const tempoDusuk = veri.tempo < 1; // günde 1 karttan az → "~0 kart" saçmalığına düşme
   return (
     <EvsafKategori

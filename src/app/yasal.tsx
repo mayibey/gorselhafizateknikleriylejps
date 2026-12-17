@@ -6,7 +6,7 @@ import { Screen } from '@/components/ui/screen';
 import { GIZLILIK_URL, SARTLAR_URL } from '@/constants/config';
 import { Palette, Spacing } from '@/constants/theme';
 import { GIZLILIK_METNI, SARTLAR_METNI } from '@/constants/yasal-metin';
-import { YeniYasal } from '@/components/yeni-ui/yasal';
+import { satirlariBirlestir, YeniYasal } from '@/components/yeni-ui/yasal';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useNewUI } from '@/lib/yeni-ui';
 
@@ -42,7 +42,7 @@ export default function YasalScreen() {
     <Screen title={baslik} onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
       <ScrollView contentContainerStyle={styles.icerik}>
         <AppText variant="kucuk" style={[styles.metin, gece && styles.metinGece]}>
-          {metin}
+          {satirlariBirlestir(metin)}
         </AppText>
         {url ? (
           <Pressable onPress={() => void Linking.openURL(url)}>
@@ -75,7 +75,9 @@ const styles = StyleSheet.create({
   },
   metinGece: {
     color: Palette.beyaz,
-    opacity: 0.92,
+    backgroundColor: 'rgba(3,47,69,0.92)',
+    borderRadius: 14,
+    padding: 14,
   },
   link: {
     textAlign: 'center',

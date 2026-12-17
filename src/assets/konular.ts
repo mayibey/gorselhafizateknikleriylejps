@@ -1019,7 +1019,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kalıplaşmış sözler",
     "metin": "İkisi de kalıplaşmıştır ve sözcükleri değiştirilemez. Atasözü bir öğüt verir ya da genel bir kural söyler. Tam bir cümledir ve herkes için geçerlidir. \"Damlaya damlaya göl olur\" sözü böyledir.\nDeyim ise öğüt vermez, bir durumu etkili biçimde anlatır. \"Göz boyamak\" ve \"etekleri zil çalmak\" böyledir. Deyimler genellikle mek, mak ile biter ve kişiye göre çekilir. \"Eteklerim zil çaldı\" diyebiliriz.\nAtasözünü ise çekemeyiz. \"Damladım göl oldum\" demeyiz. Pratik yol şudur. Söz size ne yapmanız gerektiğini öğretiyorsa atasözüdür.\nYalnız bir hâli resmediyorsa deyimdir. Deyimlerin çoğu mecaz anlamlıdır. Hepsi mecaz değildir. \"Yükte hafif pahada ağır\" gibi bazı deyimler gerçek anlamını korur.",
     "civi": "Atasözü öğüt verir ve çekilmez, deyim bir hâli anlatır ve çekilir. Nine öğüdü duyduğunuzda atasözünü hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_3.webp"
    },
    {
     "no": 4,
@@ -1027,7 +1027,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Cümlede anlam ilişkisi",
     "metin": "Neden sonuç cümlesinde bir iş, daha önce olan bir sebepten doğar. \"Yağmur yağdığı için maç ertelendi\" cümlesinde yağmur yağmış ve sonuç ortaya çıkmıştır. Amaç sonuç cümlesinde ise iş bir hedef için yapılır.\nO hedef henüz gerçekleşmemiştir. \"Sınavı kazanmak için çalışıyor\" cümlesi böyledir. Ayırmak için cümleye amacıyla sözünü koyun. Cümle anlamlı kalıyorsa amaç vardır.\n\"Kazanmak amacıyla çalışıyor\" denebilir. \"Yağmur yağmak amacıyla\" denemez, çünkü orada neden vardır. Koşul cümlesinde bir işin olması başka bir işe bağlıdır.\n\"Erken gelirsen birlikte gideriz\" cümlesinde gitmek, erken gelmeye bağlanmıştır. Koşul anlamını genellikle sa, se eki verir. Ama üzere, yeter ki ve mi sözcükleri de koşul kurabilir. \"Akşam getirmek üzere alabilirsin\" cümlesi buna örnektir.",
     "civi": "Sebep geride kalmıştır, amaç ileride durur. Amacıyla sözü cümleye uyuyorsa amaç cümlesidir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_4.webp"
    },
    {
     "no": 5,
@@ -1035,7 +1035,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Cümlede yargı",
     "metin": "Nesnel yargı herkese göre aynıdır ve kanıtlanabilir. \"Ağrı Dağı 5137 metredir\" cümlesi nesneldir, çünkü ölçülebilir. Öznel yargı ise kişinin beğenisini ve duygusunu taşır. \"Ağrı Dağı çok etkileyicidir\" cümlesi özneldir, çünkü bunu herkes aynı biçimde düşünmeyebilir.\nGüzel, sıkıcı, harika ve en iyisi gibi sözler öznelliği ele verir. Örtülü anlam, cümlede açıkça söylenmeyen ama anlaşılan yargıdır. \"Ahmet de sınavı kazandı\" cümlesinden başkalarının da kazandığını anlarız. \"Artık geç kalmıyor\" cümlesinden eskiden geç kaldığını anlarız.\nDe, artık, yine, bile ve hâlâ sözcükleri örtülü anlamı taşır. Soruda çıkarılabilir yargı isteniyorsa cümlenin dışına taşmayın. Yazılmayan bir bilgiyi kendi hayalinizden eklemeyin. Cümle ne kadar diyorsa siz de o kadarını seçin.",
     "civi": "Metreyle ölçülen yargı nesnel, gönülle ölçülen yargı özneldir. De, artık ve bile sözcükleri örtülü anlamı fısıldar.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_5.webp"
    },
    {
     "no": 6,
@@ -1043,7 +1043,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ana düşünce ve yardımcı düşünce",
     "metin": "Önce soru kökünü okuyun, sonra paragrafa geçin. Böylece metinde ne aradığınızı bilirsiniz. Konu, paragrafta neden söz edildiğidir.\nAna düşünce ise yazarın asıl söylemek istediğidir. Konuyu bir iki sözcük anlatır, ana düşünceyi bir cümle anlatır. Ana düşünce çoğu zaman ilk ya da son cümlede durur.\nAma, oysa, kısacası ve bu yüzden gibi sözlerden sonrasına dikkat edin, çünkü yazar asıl sözünü orada söyler. Değinilmemiştir diye soran sorularda şıkları tek tek metinde arayın ve bulduklarınızı eleyin. Akışı bozan cümlede konu birden değişir.\nBoşluk doldururken öncesini ve sonrasını birlikte okuyun. Olumsuz sorulara ayrıca dikkat edin. Hangisi söylenemez sorusunda doğru şıkkı görünce işaretleyen çok kişi vardır. Kendi bilginizi değil, yazarın söylediğini işaretleyin.",
     "civi": "Önce soruyu, sonra paragrafı okuyun. Yazar asıl sözünü çoğunlukla ilk ya da son cümlede söyler.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_6.webp"
    }
   ],
   "karisan": [
@@ -1332,7 +1332,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Anlama dayalı bozukluk",
     "metin": "Bir sözcük cümleden çıkarıldığında anlam daralmıyorsa o sözcük fazladır. \"Buz gibi soğuk suda yıkandık\" cümlesine bakalım. Buz gibi sözü zaten çok soğuk demektir.\nSoğuk sözcüğü ikinci kez söylenmiş olur. Doğrusu \"Buz gibi suda yıkandık\" biçimidir. \"Kendi özgeçmişini anlattı\" cümlesinde de kendi sözcüğü fazladır, çünkü özgeçmiş zaten kişinin kendi geçmişidir.\n\"Yaya yürüdü\" ve \"geri iade etti\" sözleri de aynı hatayı taşır. Yürümek yaya olur, iade etmek geri vermektir. \"Yaklaşık on kişi kadar\" sözünde hem yaklaşık hem kadar kullanılmıştır.\nBirini atmak gerekir. Bu soruları çözmek için şıklardaki sözcüğü cümleden çıkarıp okuyun. Anlam aynı kalıyorsa doğru yere bastınız demektir. Anlam eksiliyorsa sözcük gereklidir.",
     "civi": "Buz gibi su zaten soğuktur, soğuk sözcüğü fazladan yüktür. Çıkarınca anlam değişmiyorsa sözcük gereksizdir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur5_1.webp"
    },
    {
     "no": 2,
@@ -1340,7 +1340,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sözcük seçimi",
     "metin": "Bazı sözcükler birbirine yakın durur, ama yerleri farklıdır. Sağlamak olumlu sonuçlar için kullanılır. \"Başarmamı sen sağladın\" diyebiliriz. \"Hata yapmamı sen sağladın\" diyemeyiz.\nKötü sonuçta neden olmak ya da yol açmak denir. Bunun tersi de yanlıştır. \"Başarılı olmasına neden oldu\" yerine \"başarılı olmasını sağladı\" denir. Şans ile olasılık da karıştırılır.\n\"Yağmur yağma şansı\" ifadesinde olasılık sözcüğü daha uygundur. \"Kaza geçirme şansı yüksek\" demek ise açıkça yanlıştır, çünkü şans iyi şeyler için söylenir. Azımsamak ile küçümsemek de farklıdır. Azımsamak sayıyla, küçümsemek değerle ilgilidir.\nEkili ile dikili sözcükleri de böyledir. Buğday ekilir, ağaç dikilir. Çekingen ile çekimser sözcükleri de ayrıdır. Çekingen utangaç demektir, çekimser ise oy kullanırken taraf tutmayan demektir.",
     "civi": "Sağlamak iyi sonuca, neden olmak kötü sonuca yakışır. Buğday ekilir, fidan dikilir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur5_2.webp"
    },
    {
     "no": 3,
@@ -1348,7 +1348,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Anlam belirsizliği",
     "metin": "Bir cümlede hem kesinlik hem olasılık bildiren söz bulunursa çelişki doğar. \"Kesinlikle gelebilir\" cümlesi böyledir. Kesinlikle sözü şüphe bırakmaz, gelebilir sözü ise şüphe taşır. \"Eminim belki unutmuştur\" cümlesinde de aynı hata vardır.\n\"Tam üç yıl kadar bekledi\" cümlesi de bozuktur, çünkü tam ile kadar birbirini yalanlar. İkinci sorun sözcüğün yeridir. \"Yeni işe başlayan memur geldi\" cümlesinde yeni olan iş midir, yoksa memur mu yeni başlamıştır? Doğrusu \"İşe yeni başlayan memur geldi\" biçimidir.\n\"Çok başım ağrıyor\" cümlesi de \"Başım çok ağrıyor\" olmalıdır. Zamir eksikliği de belirsizlik yaratır. \"Geldiğini duydum\" cümlesinde gelen sen misin, o mu belli değildir. Onun ya da senin sözcüğü eklenirse cümle düzelir.",
     "civi": "Kesinlikle ile belki aynı cümlede oturmaz. Sözcük, nitelediği sözcüğün hemen önünde durmalıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur5_3.webp"
    },
    {
     "no": 4,
@@ -1356,7 +1356,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yapıya dayalı bozukluk",
     "metin": "Bu hata en çok sıralı ve bağlı cümlelerde görülür. İki yüklem vardır, ama ortak sanılan öge yalnız birine uyar. \"Onu çok sever ve her gün telefon ederdi\" cümlesini inceleyelim. Onu sever doğrudur.\nOnu telefon ederdi ise yanlıştır, çünkü telefon etmek kime diye sorar. Doğrusu \"Onu çok sever ve ona her gün telefon ederdi\" olur. Burada dolaylı tümleç eksiktir. Özne de eksik olabilir.\n\"Herkes ona kızıyor, konuşmak istemiyordu\" cümlesinde ikinci yüklem herkes sözcüğüne uymaz. Hiç kimse konuşmak istemiyordu demek gerekir. Yüklem eksikliği de vardır. \"Yemekleri az, çayı hiç içmedi\" cümlesinde yemek içilmez.\nAz yedi eklenmelidir. Çözüm yolu her yüklemi ayrı ayrı sınamaktır. Baştaki ögeyi iki yüklemin önüne de koyun ve sesli okuyun. Uymayan yerde eksik öge vardır.",
     "civi": "Baştaki ögeyi her yüklemin önüne ayrı ayrı koyun. Uymadığı yerde bir öge eksiktir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur5_4.webp"
    },
    {
     "no": 5,
@@ -1364,7 +1364,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yapıya dayalı bozukluk",
     "metin": "Önce tekillik ve çoğulluk uyumuna bakalım. İnsan çoğul özneyse yüklem tekil de çoğul da olabilir. \"Çocuklar geldi\" ve \"Çocuklar geldiler\" doğrudur.\nHayvan, bitki ve cansız varlıklar çoğul özneyse yüklem tekil olur. \"Kuşlar uçtular\" yerine \"Kuşlar uçtu\" denir. Kişi uyumu da önemlidir. Öznede ben varsa yüklem biz olur.\n\"Ahmet ve ben gittim\" yanlıştır, doğrusu \"Ahmet ve ben gittik\" biçimidir. Öznede sen ve o varsa yüklem siz olur. Olumlu ve olumsuz uyum da vardır.\nHiçbiri ve hiç kimse sözleri olumsuz yüklem ister. Çatı uyuşmazlığında bir eylem etken, öbürü edilgen kalır. \"Kapıyı kapatıp gidildi\" cümlesi bozuktur. Ya \"Kapı kapatılıp gidildi\" ya da \"Kapıyı kapatıp gitti\" denmelidir.",
     "civi": "Kuşlar uçtu deriz, uçtular demeyiz. Ahmet ve ben varsa yüklem biz olur ve gittik deriz.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur5_5.webp"
    }
   ],
   "karisan": [
@@ -2003,7 +2003,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "10 Ağustos 1920",
     "metin": "Bu belge, Birinci Dünya Savaşı'ndan sonra Osmanlı Devleti'ne imzalatılan barış antlaşmasıdır. Antlaşma yurdu parçalıyordu. Doğu Trakya Yunanistan'a bırakılacak, İzmir'in yönetimi de ona verilecekti.\nDoğuda bir Ermenistan kurulacaktı. Boğazları uluslararası bir komisyon yönetecekti. Kapitülasyonlardan bütün müttefik devletler yararlanacaktı. Osmanlı ordusu da çok küçük bir kuvvete indirilecekti.\nFakat bu antlaşma hiç uygulanamadı. Çünkü Osmanlı anayasasına göre antlaşmayı Mebusan Meclisi'nin onaylaması gerekiyordu. Meclis ise kapalıydı.\nBu yüzden Sevr için ölü doğmuş antlaşma denir. Büyük Millet Meclisi de Sevr'i tanımadı ve imzalayanları vatan haini saydı. Sınavda Mondros ile Sevr karıştırılır. Mondros savaşı durduran bir ateşkestir, Sevr ise uygulanmayan bir barış antlaşmasıdır.",
     "civi": "Sevr ölü doğdu, çünkü onu onaylayacak bir meclis yoktu. Parçalanmış haritayı gördüğünüzde bu antlaşmanın hiç uygulanmadığını hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_3.webp"
    },
    {
     "no": 4,
@@ -2035,7 +2035,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "23 Ağustos - 13 Eylül 1921",
     "metin": "Temmuz 1921'de Kütahya ve Eskişehir Savaşları'nı kaybettik ve ordu Sakarya Irmağı'nın doğusuna çekildi. Meclis, 5 Ağustos 1921'de Mustafa Kemal Paşa'yı Başkomutan yaptı ve kendi yetkilerini geçici olarak ona verdi. Başkomutan, Tekâlif-i Milliye Emirleri'ni yayımladı.\nHalktan çorap, çarık, yiyecek ve taşıt gibi ihtiyaçlar istendi. Savaş yirmi iki gün yirmi iki gece sürdü. Başkomutan burada hattı müdafaa yoktur, sathı müdafaa vardır dedi.\nBununla bir çizginin değil, bütün vatanın savunulacağını anlattı. Zaferden sonra Meclis ona gazi unvanını ve mareşal rütbesini verdi. Sakarya, savunmadan taarruza geçtiğimiz dönüm noktasıdır. Ardından Kafkas cumhuriyetleriyle Kars, Fransa ile Ankara Antlaşması imzalandı.",
     "civi": "Sakarya'da son kez savunduk, bundan sonra taarruza hazırlandık. Irmağın kıyısındaki çorap ve çarık yığınını gördüğünüzde Tekâlif-i Milliye'yi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_7.webp"
    },
    {
     "no": 8,
@@ -2043,7 +2043,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "26 Ağustos - 9 Eylül 1922",
     "metin": "Ordumuz Sakarya'dan sonra yaklaşık bir yıl hazırlandı. Çünkü savunma yapan bir orduyu taarruz edebilecek güce çıkarmak zaman ister. Hazırlık büyük bir gizlilikle yürütüldü.\nTaarruz 26 Ağustos 1922 sabahı Afyon'daki Kocatepe'den başladı. Düşman birliklerinin büyük kısmı 30 Ağustos'ta Dumlupınar'da yok edildi. Bu savaşı Mustafa Kemal Paşa bizzat yönettiği için adı Başkomutanlık Meydan Savaşı'dır.\nBaşkomutan, ordulara ilk hedeflerinin Akdeniz olduğunu bildirdi. Ordumuz 9 Eylül'de İzmir'e girdi. Batı Anadolu kısa sürede bütünüyle kurtuldu.\nBu zafer, Kurtuluş Savaşı'nın silahlı dönemini bitirdi. Sınavda iki tarihe dikkat edin. 26 Ağustos taarruzun başladığı, 30 Ağustos ise kesin zaferin kazanıldığı gündür. Bu yüzden Zafer Bayramı'nı 30 Ağustos'ta kutlarız.",
     "civi": "Taarruz Kocatepe'de başladı, Dumlupınar'da kazanıldı ve İzmir'e ulaştı. Haşhaş tarlalarını gördüğünüzde Afyon'dan başlayan yürüyüşü hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_8.webp"
    }
   ],
   "karisan": [
@@ -2337,7 +2337,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "11 Ekim 1922",
     "metin": "Ordumuz İzmir'i kurtardıktan sonra Boğazlar'a yöneldi. İngilizlerle savaş ihtimali doğdu, ancak taraflar görüşmeyi seçti. Görüşmeler Marmara kıyısındaki Mudanya'da yapıldı ve bizi İsmet Paşa temsil etti. Yunanistan görüşmelere doğrudan katılmadı, adına İngiltere, Fransa ve İtalya konuştu.\nAntlaşma 11 Ekim 1922'de imzalandı. Bu antlaşmanın en önemli sonucu, Doğu Trakya'nın savaş yapılmadan geri alınmasıdır. Yunan askerleri bölgeyi on beş gün içinde boşalttı. İstanbul ve Boğazlar'ın yönetimi de Büyük Millet Meclisi Hükûmeti'ne bırakıldı.\nİtilaf askerleri ise barış imzalanana kadar İstanbul'da kalacaktı. Böylece Kurtuluş Savaşı'nın silahlı dönemi bitti ve diplomasi dönemi başladı. Sınavda Mondros ile Mudanya karıştırılır. Mondros bizi silahsız bıraktı, Mudanya ise zaferimizi belgeledi.",
     "civi": "Mudanya'da tek kurşun atılmadan Doğu Trakya geri alındı. Zeytin ağaçlarını ve sahildeki beyaz konağı gördüğünüzde bu kazancı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_1.webp"
    },
    {
     "no": 2,
@@ -2345,7 +2345,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1 Kasım 1922",
     "metin": "İtilaf Devletleri, Lozan'daki barış görüşmelerine hem Ankara'yı hem de İstanbul Hükûmeti'ni çağırdı. Amaçları iki taraf arasında ayrılık çıkarmak ve bundan yararlanmaktı. Büyük Millet Meclisi bu oyunu bozdu ve 1 Kasım 1922'de saltanatı kaldırdı. Önce saltanat ile halifelik birbirinden ayrıldı.\nSaltanat kalktı, halifelik ise o gün için sürdü. Böylece Osmanlı Devleti resmen sona erdi ve Lozan'a yalnız Ankara'nın temsilcileri gitti. Son padişah Vahdettin 17 Kasım 1922'de bir İngiliz gemisiyle yurttan ayrıldı. Meclis, onun yerine Abdülmecit Efendi'yi halife seçti.\nAbdülmecit Efendi'nin yönetim yetkisi yoktu. Bu adım, laikliğe ve Cumhuriyete giden yolun ilk büyük aşamasıdır. Sınavda sıralama sorulur. Önce saltanat, sonra Cumhuriyetin ilanı, en son halifeliğin kaldırılması gelir.",
     "civi": "Saltanat kalktı ki Lozan'a tek ses gitsin. Boğaz'dan uzaklaşan gemiyi gördüğünüzde son padişahın ayrılışını hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_2.webp"
    },
    {
     "no": 3,
@@ -2353,7 +2353,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "24 Temmuz 1923",
     "metin": "Görüşmeler 20 Kasım 1922'de İsviçre'de başladı ve Türk heyetine İsmet Paşa başkanlık etti. Ermeni yurdu ile kapitülasyonlar konusunda hiçbir taviz verilmeyecekti. Kapitülasyon, yabancılara tanınan ekonomik ve hukuki ayrıcalık demektir. Anlaşma sağlanamayınca görüşmeler 4 Şubat 1923'te kesildi, nisanda yeniden başladı.\nAntlaşma 24 Temmuz 1923'te imzalandı. Kapitülasyonlar bütünüyle kaldırıldı. Azınlıkların hepsi Türk vatandaşı sayıldı. Savaş tazminatına karşılık Karaağaç bize bırakıldı.\nBoğazlar ise başkanı Türk olan uluslararası bir komisyona verildi. Irak sınırı, yani Musul konusu çözülemedi ve sonraya kaldı. Lozan, yeni Türk devletinin bağımsızlığının bütün dünyaca tanındığı belgedir. Sevr'i geçersiz kılmıştır ve bugün de yürürlüktedir.",
     "civi": "Lozan'da kapitülasyon bitti, Musul ise çözülemeden kaldı. Alp Dağları'nın önündeki masayı gördüğünüzde bağımsızlığımızın tapusunu hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_3.webp"
    },
    {
     "no": 4,
@@ -2361,7 +2361,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "29 Ekim 1923",
     "metin": "Saltanat kalkmıştı, ancak devletin adı ve başkanı belli değildi. Ekim 1923'te bir hükûmet bunalımı çıktı, çünkü bakanları Meclis tek tek seçiyordu ve anlaşma sağlanamıyordu. Mustafa Kemal Paşa çözüm olarak anayasa değişikliği hazırladı. Cumhuriyet 29 Ekim 1923'te ilan edildi.\nDevletin adı Türkiye Cumhuriyeti oldu. Meclis, Mustafa Kemal Paşa'yı ilk Cumhurbaşkanı seçti. İlk Başbakan İsmet Paşa, Cumhuriyetin ilk Meclis Başkanı ise Fethi Bey oldu. Meclis hükûmeti sisteminden kabine sistemine geçildi.\nKabine sisteminde Cumhurbaşkanı başbakanı seçer, başbakan da bakanlarını belirler. Ankara ise Cumhuriyetten önce, 13 Ekim 1923'te başkent yapılmıştı. Sınavda bu sıra sorulur. Önce başkent belirlendi, on altı gün sonra Cumhuriyet ilan edildi.",
     "civi": "Önce başkent Ankara, sonra Cumhuriyet geldi. Ekim ayında atılan top seslerini duyduğunuzda iki tarihi sırasıyla hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_4.webp"
    },
    {
     "no": 5,
@@ -2369,7 +2369,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "3 Mart 1924",
     "metin": "Meclis aynı gün birkaç büyük adım attı ve bu adımların hepsi laik devlete hizmet etti. İlk adım halifeliğin kaldırılmasıdır. Osmanlı hanedanı da yurt dışına çıkarıldı.\nİkinci adım Tevhid-i Tedrisat Kanunu'dur, yani öğretimin birleştirilmesidir. Bu kanunla bütün okullar Millî Eğitim Bakanlığına bağlandı. Üçüncü adımda Şeriye ve Evkaf Vekâleti kaldırıldı. Bu bakanlığın din işlerini Diyanet İşleri Başkanlığı, vakıf işlerini Vakıflar Genel Müdürlüğü üstlendi.\nDördüncü adımda Erkân-ı Harbiye Vekâleti kaldırıldı ve yerine Genelkurmay Başkanlığı kuruldu. Böylece ordu hükûmetin içinden çıkarıldı ve siyasetten uzaklaştı. Sınavda bu kanunların aynı gün çıktığı sorulur. Medreseler de kısa süre sonra Tevhid-i Tedrisat Kanunu'na dayanılarak kapatıldı.",
     "civi": "3 Mart'ta dört kapı kapandı ve yerine dört yeni düzen geldi. Takvim yaprağı mart ayını gösterdiğinde halifeliği ve öğretim birliğini hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_5.webp"
    },
    {
     "no": 6,
@@ -2377,7 +2377,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1924 - 1930",
     "metin": "Cumhuriyetin ilk partisi Halk Fırkası'dır ve Mustafa Kemal Paşa tarafından 1923'te kuruldu. İlk muhalefet partisi ise Terakkiperver Cumhuriyet Fırkası'dır. Bu partiyi 1924'te Kâzım Karabekir, Rauf ve Ali Fuat gibi Millî Mücadele komutanları kurdu. 1925'te doğuda Şeyh Sait Ayaklanması çıktı.\nHükûmet, Takrir-i Sükûn Kanunu'nu çıkardı, yani huzuru sağlayan bir kanun getirdi. Parti bu ortamda kapatıldı. İkinci deneme 1930'da yapıldı. Fethi Bey, Mustafa Kemal Paşa'nın isteğiyle Serbest Cumhuriyet Fırkası'nı kurdu.\nRejim karşıtları partiye sızınca Fethi Bey partiyi kendisi kapattı. Kısa süre sonra Menemen Olayı yaşandı ve öğretmen Asteğmen Kubilay şehit edildi. Sınavda fark şudur. Birinci partiyi hükûmet, ikinci partiyi kendi kurucusu kapattı.",
     "civi": "Terakkiperver'i hükûmet, Serbest Fırka'yı kendi kurucusu kapattı. Çok partili düzene kalıcı geçiş için 1945'i beklemek gerekti.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata3_6.webp"
    }
   ],
   "karisan": [
@@ -2671,7 +2671,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1924 - 1937",
     "metin": "Osmanlı'da aynı konuya farklı mahkemeler farklı kurallarla bakıyordu. Cumhuriyet bu karışıklığa son verdi ve herkese aynı kanunu uyguladı. 1924 Anayasası 20 Nisan 1924'te kabul edildi. En önemli adım Türk Medeni Kanunu'dur.\nBu kanun 17 Şubat 1926'da kabul edildi ve İsviçre'den örnek alındı. Medeni Kanun evlenme, boşanma ve miras işlerini düzenler. Resmî nikâh zorunlu oldu, tek eşlilik esası geldi. Kadın mirasta ve tanıklıkta erkekle eşit oldu.\nCeza Kanunu İtalya'dan, Borçlar Kanunu yine İsviçre'den örnek alındı. Laiklik ise iki adımda yerleşti. 1928'de Anayasadan devletin dininin İslam olduğunu söyleyen ifade çıkarıldı. 5 Şubat 1937'de altı ilke Anayasaya girdi ve laiklik anayasal bir ilke oldu.",
     "civi": "Medeni Kanun İsviçre'den, Ceza Kanunu İtalya'dan geldi. Nikâh masasını gördüğünüzde İsviçre'yi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata4_1.webp"
    },
    {
     "no": 2,
@@ -2679,7 +2679,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1924 - 1933",
     "metin": "İlk adım 3 Mart 1924'te atıldı ve bütün okullar tek çatı altında toplandı. Büyük değişim ise harflerle geldi. Yeni Türk harfleri 1 Kasım 1928'de kabul edildi.\nYeni yazıyı halka öğretmek için Millet Mektepleri açıldı. Mustafa Kemal Paşa kara tahtanın başına geçti ve başöğretmen unvanını aldı. Sonra tarih ve dil çalışmaları başladı.\nTürk Tarih Kurumu 1931'de, Türk Dil Kurumu 1932'de kuruldu. Türk Tarih Kurumunun amacı, Türk tarihini kendi kaynaklarından araştırmaktır. Türk Dil Kurumunun amacı ise Türkçeyi sadeleştirmek ve zenginleştirmektir.\nİkisi de milliyetçilik ilkesiyle ilgilidir. 1933'te üniversite reformu yapıldı ve Darülfünun kapatılıp İstanbul Üniversitesi kuruldu. Sınavda kurumların yılları karıştırılır. Önce tarih, bir yıl sonra dil kurumu gelir.",
     "civi": "Harf 1928'de, tarih 1931'de, dil 1932'de geldi. Önce yazıyı öğrendik, sonra tarihimizi, en son dilimizi araştırdık.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata4_2.webp"
    },
    {
     "no": 3,
@@ -2687,7 +2687,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1925 - 1935",
     "metin": "Bu inkılapların amacı, toplumu çağdaş hayata uydurmak ve insanlar arasındaki ayrımları kaldırmaktı. Mustafa Kemal Paşa şapkayı halka ilk kez Kastamonu gezisinde tanıttı. Şapka Kanunu Kasım 1925'te çıktı. Aynı ay tekke, zaviye ve türbeler kapatıldı.\nAralık 1925'te ise miladi takvim ve uluslararası saat kabul edildi. 1931'de arşın ve okka bırakıldı, yerine metre ve kilogram geldi. Bu değişiklikler Batı ile ticareti kolaylaştırdı. Soyadı Kanunu 21 Haziran 1934'te kabul edildi.\nMeclis, Mustafa Kemal'e 24 Kasım 1934'te Atatürk soyadını verdi. Aynı ay ağa, paşa, hacı gibi lakap ve unvanlar kaldırıldı. Bu son adım halkçılıkla ilgilidir, çünkü insanları birbirine eşit kılar. 1935'te hafta tatili cumadan pazara alındı.",
     "civi": "Şapka Kastamonu'da tanıtıldı, aynı yıl takvim ve saat değişti. Sarımsak ve taş konakları gördüğünüzde Şapka İnkılabı'nı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata4_3.webp"
    },
    {
     "no": 4,
@@ -2695,7 +2695,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1926 - 1934",
     "metin": "Kadın haklarını iki grupta düşünmek gerekir. Birinci grup toplumsal haklardır ve bunları 1926'daki Medeni Kanun sağladı. Kadın evlenmede, boşanmada ve mirasta eşitlik kazandı. Ancak Medeni Kanun siyasi hak vermedi.\nSınavdaki en büyük tuzak budur. İkinci grup siyasi haklardır ve üç adımda geldi. Kadınlar 1930'da belediye seçimlerine katılma hakkını aldı. 1933'te köyde muhtar seçme ve seçilme hakkı tanındı.\n5 Aralık 1934'te ise milletvekili seçme ve seçilme hakkı verildi. Kadınlar bu hakkı 1935 seçiminde kullandı ve Meclise girdi. Türk kadını bu hakkı Fransa ve İtalya gibi birçok Avrupa ülkesinden önce elde etti. Siyasi hakların verilmesi hem cumhuriyetçilikle hem halkçılıkla ilgilidir.",
     "civi": "Kadın önce belediyede, sonra köyde, en son Mecliste söz sahibi oldu. Yıllar 1930, 1933 ve 1934 diye merdiven gibi yükselir.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata4_4.webp"
    },
    {
     "no": 5,
@@ -2703,7 +2703,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1923 - 1938",
     "metin": "Daha Cumhuriyet ilan edilmeden, Şubat 1923'te İzmir İktisat Kongresi toplandı. Kongrede Misak-ı İktisadi, yani ekonomi andı kabul edildi. Amaç, siyasi bağımsızlığı ekonomik bağımsızlıkla tamamlamaktı. 1925'te aşar vergisi kaldırıldı.\nAşar, köylünün ürününden onda bir alınan vergiydi. Bu adım halkçılıkla ilgilidir. Özel girişimi desteklemek için 1924'te İş Bankası kuruldu, 1927'de Teşvik-i Sanayi Kanunu çıkarıldı. Türk limanları arasında taşımacılık hakkı da yalnız Türk gemilerine verildi.\nBunu 1 Temmuz 1926'da yürürlüğe giren Kabotaj Kanunu sağladı. 1929 dünya bunalımı özel sektörü zora soktu. Devlet bu yüzden yatırımı kendisi üstlendi ve devletçilik uygulandı. Birinci Beş Yıllık Sanayi Planı yapıldı, Sümerbank, Etibank ve Maden Tetkik ve Arama Enstitüsü kuruldu.",
     "civi": "Aşar köylünün sırtından, kapitülasyon denizlerin üzerinden kalktı. 1 Temmuz'da limandaki bayraklı gemileri gördüğünüzde Kabotaj'ı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata4_5.webp"
    }
   ],
   "karisan": [
@@ -2997,7 +2997,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "Cumhuriyetçilik, devleti yönetenlerin millet tarafından seçilmesini savunur. Egemenlik bir kişiye ya da aileye değil, millete aittir. Bir insan babasından kalan tahta oturuyorsa orada cumhuriyet yoktur. Millet sandığa gidip yöneticisini seçiyorsa cumhuriyet vardır.\nBu ilkenin anahtar kelimeleri seçim, millî egemenlik, meclis ve anayasadır. Büyük Millet Meclisinin açılması, saltanatın kaldırılması ve Cumhuriyetin ilanı bu ilkeyle ilgilidir. Kadınlara siyasi hakların verilmesi ve siyasi partilerin kurulması da bu gruptadır. Sınavda cumhuriyetçilik ile halkçılık karıştırılır.\nSoruda yönetime katılmak anlatılıyorsa cevap cumhuriyetçiliktir. Soruda insanların kanun önünde eşit olması anlatılıyorsa cevap halkçılıktır. Bütünleyicisi millî egemenliktir. Millî egemenlik, son sözün millete ait olması demektir.",
     "civi": "Cumhuriyetçilik sandıkla başlar, çünkü yöneticiyi millet seçer. Seçim sandığını gördüğünüzde bu ilkeyi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_1.webp"
    },
    {
     "no": 2,
@@ -3005,7 +3005,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "Atatürk milliyetçiliği, aynı vatanda yaşayan insanları ortak bir bağda birleştirir. Bu bağ ortak dil, ortak tarih, ortak kültür ve birlikte yaşama isteğidir. Irka veya mezhebe dayanmaz.\nKendini Türk hisseden herkes bu milletin bir parçasıdır. Başka milletlerin haklarına da saygı duyar ve saldırgan değildir. Bu ilkenin anahtar kelimeleri millet, birlik, vatan ve dildir. Kurtuluş Savaşı'nın kazanılması, Misak-ı Millî ve kapitülasyonların kaldırılması bu ilkeyle ilgilidir.\nTürk Tarih Kurumu ile Türk Dil Kurumunun açılması da bu gruptadır. Kabotaj Kanunu da millî çıkarı koruduğu için milliyetçilikle bağlantılıdır. Bütünleyicisi millî birlik ve beraberlik ile millî bağımsızlıktır. Soruda dil, tarih veya vatan birliği geçiyorsa önce milliyetçiliği düşünün.",
     "civi": "Milliyetçilik soya değil, ortak dile, tarihe ve yaşama isteğine bakar. Aynı halayda el ele duran insanları gördüğünüzde bu ilkeyi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_2.webp"
    },
    {
     "no": 3,
@@ -3013,7 +3013,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "Halkçılık, kanun önünde herkesin eşit olmasını ister. Hiçbir kişiye, aileye veya sınıfa ayrıcalık tanımaz. Devletin hizmeti halkın tamamına ulaşmalıdır.\nBir köylü çocuğuyla bir paşa çocuğu aynı okula gidebiliyorsa bu halkçılıktır. Bu ilkenin anahtar kelimeleri eşitlik, adalet, dayanışma ve sosyal devlettir. Medeni Kanun'un kabulü, aşar vergisinin kaldırılması ve Soyadı Kanunu bu ilkeyle ilgilidir. Ağa ve paşa gibi unvanların kaldırılması ile Millet Mekteplerinin açılması da bu gruptadır.\nHalkçılık, cumhuriyetçilik ve milliyetçiliğin doğal sonucudur. Sınavda dikkat edilecek nokta şudur. Halkçılık yönetime katılmayı değil, hizmetten ve kanundan eşit yararlanmayı anlatır. Sınıf çatışmasını reddeder ve iş bölümüne dayalı dayanışmayı savunur.",
     "civi": "Halkçılık aynı sofraya oturmaktır, kimsenin sandalyesi öbüründen yüksek değildir. Uzun imece sofrasını gördüğünüzde eşitliği hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_3.webp"
    },
    {
     "no": 4,
@@ -3021,7 +3021,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "Devletçilik, ekonomik kalkınmada devletin de görev almasını savunur. Cumhuriyetin ilk yıllarında halkın elinde fabrika kuracak para yoktu. 1929 dünya bunalımı durumu daha da zorlaştırdı. Devlet bu yüzden fabrikayı, demir yolunu ve madeni kendisi işletti.\nAncak özel sektörü yasaklamadı. Bu nokta sınavda çok önemlidir. Devletçilik, özel girişimin gücünün yetmediği yere devletin girmesidir. Buna karma ekonomi denir.\nAnahtar kelimeleri yatırım, plan, fabrika ve bankadır. Birinci Beş Yıllık Sanayi Planı, Sümerbank ve Etibankın kurulması bu ilkeyle ilgilidir. İş Bankası ile Teşvik-i Sanayi Kanunu ise özel girişimi destekler, bu yüzden devletçiliğe örnek sayılmaz. Bu ilke Türkiye'nin kendi ihtiyacından doğmuştur ve başka bir ülkeden alınmamıştır.",
     "civi": "Özel girişimin gücü yetmeyince fabrikayı devlet kurdu. Nazilli'deki basma fabrikasını gördüğünüzde devletçiliği hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_4.webp"
    },
    {
     "no": 5,
@@ -3029,7 +3029,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "Laiklik, din işleri ile devlet işlerinin birbirinden ayrılmasıdır. Devlet kanun yaparken din kurallarını değil, aklı ve bilimi esas alır. Laiklik dinsizlik demek değildir.\nTam tersine, herkesin inancını ve ibadetini güvence altına alır. Devlet bütün inançlara eşit uzaklıkta durur ve kimseyi inancı yüzünden zorlamaz. Anahtar kelimeleri akıl, bilim, vicdan özgürlüğü ve hoşgörüdür.\nSaltanatın ve halifeliğin kaldırılması, Tevhid-i Tedrisat Kanunu ve Medeni Kanun bu ilkeyle ilgilidir. Tekke ve zaviyelerin kapatılması da bu gruptadır. Laiklik 1937'de Anayasaya girdi.\nBütünleyicisi akılcılık ve bilimselliktir. Sınavda Türk Dil Kurumu laiklikle ilişkilendirilirse yanılmayın. O kurumun temelinde milliyetçilik vardır. Halifelik ise doğrudan laiklikle ilgilidir.",
     "civi": "Laiklik inancı yasaklamaz, inancı herkes için güvenceye alır. Aynı sokakta yan yana duran ibadethaneleri gördüğünüzde bu ilkeyi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_5.webp"
    },
    {
     "no": 6,
@@ -3037,7 +3037,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Altı ilkeden biri",
     "metin": "İnkılapçılık, eskiyen ve ihtiyacı karşılamayan kurumları kaldırıp yerine yenisini koymaktır. Bu ilke yapılan inkılapları hem korur hem geliştirir. Yani bir defa değişip durmaz, çağa uymaya devam eder. Bu yüzden ona dinamik ilke denir.\nBir telefonun sürekli güncellenmesini düşünün. Güncellenmeyen telefon bir süre sonra iş göremez, devlet de böyledir. Anahtar kelimeleri çağdaşlaşma, yenilik, gelişme ve Batılılaşmadır. Harf İnkılabı, Şapka Kanunu ile takvim, saat ve ölçülerin değişmesi doğrudan bu ilkeyle ilgilidir.\nAslında bütün inkılaplar inkılapçılıkla bağlantılıdır. Bütünleyicisi çağdaşlaşma ve batılılaşmadır. Soruda durağan kalmamak, sürekli yenilenmek veya çağın gereğine uymak geçiyorsa cevap inkılapçılıktır. Bu ilke, öbür ilkelerin de donup kalmasını önler.",
     "civi": "İnkılapçılık durmayan bir saattir, çünkü çağ değiştikçe o da ilerler. Eski çarşıdaki saatçi dükkânını gördüğünüzde sürekli yenilenmeyi hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_6.webp"
    },
    {
     "no": 7,
@@ -3045,7 +3045,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Karışan ilkeler",
     "metin": "Altı ilke 5 Şubat 1937'de Anayasaya girdi. Bu ilkelerin yanında bütünleyici ilkeler vardır. Millî egemenlik, millî bağımsızlık, millî birlik ve beraberlik bunlardandır.\nYurtta sulh cihanda sulh, akılcılık ve bilimsellik, çağdaşlaşma ile insan sevgisi de bu gruptadır. Soruyu çözerken kendinize tek bir soru sorun. Metin ne istiyor? Millet yöneticisini seçiyorsa cumhuriyetçiliktir.\nOrtak dil ve tarih anlatılıyorsa milliyetçiliktir. Herkes eşit deniyorsa halkçılıktır. Devlet fabrika kuruyorsa devletçiliktir.\nDin ve devlet işleri ayrılıyorsa laikliktir. Sürekli yenilik isteniyorsa inkılapçılıktır. Bir inkılap birden çok ilkeyle ilgili olabilir. Böyle bir soruda öncelikle sözüne dikkat edin ve en doğrudan bağı seçin.",
     "civi": "Seçim, millet, eşitlik, fabrika, akıl ve yenilik kelimelerini sırayla ezberleyin. Her kelime, altı ilkeden birinin anahtarıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata5_7.webp"
    }
   ],
   "karisan": [
@@ -3339,7 +3339,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1923 - 1930",
     "metin": "İlk sorun nüfus değişimidir. Türkiye'deki Rumlar ile Yunanistan'daki Türkler yer değiştirecekti. İstanbul Rumları ile Batı Trakya Türkleri bu değişimin dışında tutuldu.\nYunanistan, İstanbul'da daha çok Rum bırakmak istediği için anlaşmazlık çıktı. Sorun 10 Haziran 1930'da imzalanan antlaşmayla çözüldü. İkinci sorun yabancı okullardır. Türkiye bu okulların tarih, coğrafya ve Türkçe derslerini Türk öğretmenlerle okutmasını istedi.\nFransa itiraz etti, ancak Türkiye bunu iç işi saydı ve geri adım atmadı. Üçüncü sorun Osmanlı borçlarıdır. Borçlar, Osmanlı'dan ayrılan devletlerle paylaşıldı.\nAlacaklıların başında Fransa geliyordu. Türkiye kendi payını taksitle ödedi ve son taksiti 1954'te bitirdi. Sınavda ülke eşleştirmesi sorulur. Nüfus değişimi Yunanistan'la, borç ve okul sorunu ise özellikle Fransa'yla yaşandı.",
     "civi": "Komşuyla nüfusu, Fransa'yla okulu ve borcu konuştuk. Göç sandıklarını gördüğünüzde Yunanistan'la yapılan nüfus değişimini hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_1.webp"
    },
    {
     "no": 2,
@@ -5571,7 +5571,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Madde 138 ve 141",
     "metin": "Kalın cam duvarın içindeki hâkim, dışarıdan etkilenmeden çalışmayı simgeler. Hâkim yalnız Anayasaya, kanuna ve hukuka bakar, sonra vicdani kanaatine göre hüküm verir. Duvarın dışındaki telefon, zarf ve megafon ona ulaşamaz.\nÇünkü hiçbir makam veya kişi hâkime emir ve talimat veremez, genelge gönderemez, tavsiyede bile bulunamaz. Görülmekte olan bir dava hakkında Mecliste soru sorulamaz ve görüşme yapılamaz. Karar çıktıktan sonra ise herkes ona uyar.\nYasama, yürütme ve idare, mahkeme kararını değiştiremez ve yerine getirilmesini geciktiremez. Duvarın cam olmasının da bir anlamı vardır. Duruşmalar kural olarak herkese açıktır, böylece adaletin nasıl dağıtıldığı görülür. Yalnız genel ahlak veya kamu güvenliği kesin olarak gerektirirse kapalı duruşma yapılır.",
     "civi": "Hâkim cam duvarın içindedir, dışarıdaki herkes onu görür ama kimse ona talimat veremez. Karar çıkınca bütün devlet o karara uyar.",
-    "gorsel": null
+    "gorsel": "tck/gk/any5_1.webp"
    },
    {
     "no": 2,
@@ -5998,7 +5998,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Çizelgeyle çözüm",
     "metin": "Bu sorular sınavda sık çıkar. Beş kişi beş güne yerleştirilir ve birkaç ipucu verilir. Çözüm akıldan değil, çizelgeden geçer.\nÖnce günleri yan yana yazın. Sonra kesin bilgiyi yerine koyun. \"Deniz çarşamba nöbetçidir\" bilgisi kesindir ve hemen yazılır. Ardından yan yana duran ikiliyi yerleştirin.\n\"Ahmet, Burak'tan hemen sonraki gün nöbetçidir\" bilgisi Burak ile Ahmet'i birbirine yapıştırır. Çarşamba dolu olduğu için bu ikili ya pazartesi salıya ya da perşembe cumaya sığar. En sona gevşek bilgiyi bırakın.\n\"Erhan, Cemal'den önce nöbetçidir\" bilgisi yalnız sırayı söyler, aranın kaç gün olduğunu söylemez. Hemen sonra ile sonra sözlerini karıştırmayın. Hemen sonra bitişik demektir. Sonra ise arada gün olabilir demektir.",
     "civi": "Önce kesin bilgiyi, sonra yapışık ikiliyi, en son gevşek bilgiyi yerleştirin. Hemen sonra bitişiktir, sonra ise araya boşluk bırakabilir.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh1_1.webp"
    },
    {
     "no": 2,
@@ -6006,7 +6006,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sıra kurma",
     "metin": "Bazı sorularda gün yazmaz, yalnız kim kimden önce diye söylenir. Bu durumda düz bir çizgi çekin ve adları soldan sağa dizin. Bir örnek yapalım.\nBeş kişi sırayla nöbet tutuyor. Ali, Veli'den hemen öncedir. Can en son kişidir.\nDeniz'in bir yanında Ali, öbür yanında Ece vardır. Can beşinci yere yazılır. Ali ile Veli yapışıktır. Deniz de Ali'ye yapışık olmalıdır.\nAli'nin sağında Veli durduğuna göre Deniz Ali'nin solunda kalır. Sıra Ece, Deniz, Ali, Veli, Can olur. İlk nöbetçi Ece'dir.\nYanında sözü bitişik demektir. Arasında sözü ise bitişik olmayı şart koşmaz ve hangisinin solda durduğunu söylemez. Öyle bir soruda iki olasılığı da deneyin. Boy, yaş ve puan sıralamaları da aynı çizgiyle çözülür.",
     "civi": "Bir çizgi çekin ve adları soldan sağa dizin. Arasında sözünü görünce iki yönü de deneyin.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh1_2.webp"
    },
    {
     "no": 3,
@@ -6014,7 +6014,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kuralla eleme",
     "metin": "Altı kişiden üç kişilik bir tim kurulur ve birkaç kural verilir. Bu soruda sıfırdan tim kurmaya çalışmayın. Şıklar zaten size beş hazır tim sunar. Her kuralı sırayla şıklara uygulayın ve uymayanı eleyin.\nÖrnek kurallar şunlar olsun. A ile B'den en az biri timde olacak. C ile D aynı timde bulunmayacak. E seçilirse F de seçilecek.\nBirinci kural, içinde ne A ne B olan şıkları siler. İkinci kural, C ile D'yi birlikte taşıyan şıkları siler. Üçüncü kural, E olup F olmayan şıkları siler. Geriye tek şık kalır.\nÜçüncü kuralın tersine dikkat edin. F'nin seçilmesi E'yi gerektirmez. Kural yalnız bir yöne çalışır. En az bir sözü ikisinin birden olmasına da izin verir.",
     "civi": "Tim kurmayın, kuralları sırayla uygulayıp şıkları eleyin. E gelince F gelir, ama F gelince E gelmek zorunda değildir.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh1_3.webp"
    },
    {
     "no": 4,
@@ -6022,7 +6022,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Koşullu önerme",
     "metin": "\"Alarm verilirse kapılar kilitlenir\" kuralını düşünelim. Alarm verildiyse kapıların kilitli olduğu kesindir. Kapılar kilitli değilse alarm verilmediği de kesindir.\nBuna kuralı tersinden ve olumsuz okumak denir. Ancak iki sonuç kesin değildir. Kapılar kilitliyse alarm verilmiştir diyemeyiz, çünkü kapı başka sebeple de kilitlenebilir. Alarm verilmediyse kapılar açıktır da diyemeyiz.\nKurallar zincir de olabilir. Alarm verilirse kapı kilitlenir, kapı kilitlenirse kimse çıkamaz. Biri çıkabildiyse kapı kilitli değildir.\nKapı kilitli değilse alarm da verilmemiştir. Zinciri sondan başa doğru olumsuz okuduk. Soru kesinlikle doğrudur diyorsa olabilecek şeyi değil, zorunlu olan şeyi seçin. Belki ile başlayan düşünceleri eleyin.",
     "civi": "Kuralı düz okuyun ya da tersinden olumsuz okuyun, yalnız bu ikisi kesindir. Dışarı çıkabilen varsa alarm verilmemiştir.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh1_4.webp"
    },
    {
     "no": 5,
@@ -6030,7 +6030,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Küme ilişkileri",
     "metin": "Bu soruları iç içe dairelerle çözeriz. \"Bütün komandolar askerdir\" cümlesinde komando dairesi asker dairesinin içindedir. Buradan bütün askerlerin komando olduğu çıkmaz.\n\"Bazı askerler dalgıçtır\" cümlesinde iki daire biraz kesişir. Bazı sözü en az bir tane demektir. \"Hiçbir er subay değildir\" cümlesinde iki daire birbirinden ayrıdır ve hiç değmez. Bunun tersi de doğrudur ve hiçbir subay er değildir.\nİki cümle birleşince dairelerin ortak yerine bakın. Bütün komandolar askerdir, Ali komandodur. Öyleyse Ali askerdir.\nBütün komandolar askerdir, Veli askerdir. Buradan Veli'nin komando olduğu çıkmaz. Bütün sözünü çürütmek için hiçbir demek gerekmez. \"Bütün askerler geldi\" cümlesini yalanlamak için gelmeyen bir asker yeterlidir.",
     "civi": "Bütün iç içe daire, bazı kesişen daire, hiçbir ayrı daire demektir. Bütün komandolar askerdir, ama her asker komando değildir.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh1_5.webp"
    }
   ],
   "karisan": [
@@ -6314,7 +6314,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kroki çizerek çözüm",
     "metin": "Bir tim birkaç dönüş yapar ve başlangıca göre nerede olduğu sorulur. Önce küçük bir pusula çizin. Üstü kuzey, altı güney, sağı doğu, solu batıdır.\nSonra her yürüyüşü ok olarak kâğıda koyun. Sağa dönmek saat yönünde dönmektir. Kuzeye bakan sağa dönerse doğuya, doğuya bakan sağa dönerse güneye bakar. Şimdi zıt yönleri birbirinden çıkarın.\nTim kuzeye 4, güneye 8 kilometre yürüdüyse sonuçta güneyde 4 kilometre uzaktadır. Ayrıca doğuya 3 kilometre gittiyse iki uzaklık dik bir köşe yapar. Kuş uçuşu uzaklığı üç dört beş kuralı verir.\nKenarlar 3 ve 4 ise köşeden köşeye uzaklık 5 olur. Kenarlar 6 ve 8 ise uzaklık 10 olur. Sonuçta tim güneydoğuda ve 5 kilometre uzaktadır. Son baktığı yön ile bulunduğu yönü karıştırmayın.",
     "civi": "Pusulayı çizin, zıt yönleri birbirinden çıkarın. Kenarlar üç ve dört ise kuş uçuşu uzaklık beştir.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh2_1.webp"
    },
    {
     "no": 2,
@@ -6322,7 +6322,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kuralı bulma",
     "metin": "Birkaç sayı verilir ve sıradaki sayı istenir. İlk iş, yan yana duran sayıların farkını yazmaktır. Dizi 3, 7, 11, 15 ise farklar hep 4 olur ve sıradaki sayı 19'dur.\nFarklar eşit değilse farkların kendi arasındaki düzene bakın. Dizi 2, 3, 5, 8, 12 ise farklar 1, 2, 3, 4 diye büyür ve sıradaki fark 5 olur. Cevap 17'dir.\nSayılar çok hızlı büyüyorsa çarpma düşünün. Dizi 3, 6, 12, 24 ise her sayı iki katına çıkar ve sıradaki 48'dir. Bazı dizilerde iki ayrı dizi iç içe durur.\nDizi 1, 10, 2, 20, 3, 30 ise tek sıradakiler ile çift sıradakileri ayrı okuyun. Kare sayıları da tanıyın. 1, 4, 9, 16, 25 dizisi sayıların kendisiyle çarpımıdır. Bulduğunuz kuralı bütün dizide sınamadan şık işaretlemeyin.",
     "civi": "Önce farklara, sonra katlara, en son iç içe dizilere bakın. Bulduğunuz kural bütün sayılara uymalıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh2_2.webp"
    },
    {
     "no": 3,
@@ -6330,7 +6330,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Günlük hesap",
     "metin": "Yüzde, yüz parçadan kaçını aldığımızı söyler. Bir sayının yüzde yirmisi beşte biridir. Yüzde yirmi beşi dörtte biri, yüzde ellisi yarısıdır.\n200 liralık üründe yüzde yirmi indirim varsa 40 lira düşer ve fiyat 160 lira olur. Arka arkaya gelen yüzdeler toplanmaz. Önce yüzde on artan, sonra yüzde on azalan 100 lira, 100 lirada kalmaz.\nÖnce 110 olur, sonra 11 lira azalır ve 99 olur. Doğru orantıda ikisi birlikte büyür. Üç ekmek 30 lira ise beş ekmek 50 liradır.\nTers orantıda biri büyürken öbürü küçülür. Altı işçi bir işi 10 günde bitiriyorsa toplam 60 günlük iş vardır. On iki işçi aynı işi 5 günde bitirir. İşçi sorularında önce toplam işi bulun, sonra kişi sayısına bölün.",
     "civi": "Arka arkaya gelen yüzdeler toplanmaz, sırayla uygulanır. İşçi artınca gün azalır, çünkü toplam iş aynı kalır.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh2_3.webp"
    },
    {
     "no": 4,
@@ -6338,7 +6338,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Fark ve hız",
     "metin": "Yaş sorularının altın kuralı, iki kişi arasındaki farkın hiç değişmemesidir. Baba 40, oğul 10 yaşındaysa fark 30'dur ve yıllar geçse de 30 kalır. Babanın yaşı oğlunun üç katı olduğunda fark iki kat eder.\nİki kat 30 ise oğul 15 yaşındadır. Demek ki 5 yıl sonra olacaktır. Yol sorularında ise üç bilgi vardır.\nYol, hız ile zamanın çarpımıdır. Saatte 80 kilometre giden araç 3 saatte 240 kilometre yol alır. İki araç birbirine doğru geliyorsa hızlar toplanır.\nAynı yöne gidiyorlarsa hızlar çıkarılır, çünkü arkadaki öndekine yavaş yavaş yaklaşır. Aralarında 300 kilometre olan ve 60 ile 90 hızla yaklaşan iki araç 2 saat sonra karşılaşır. Dakika ile saati karıştırmayın. Yarım saat 30 dakikadır ve hesapta 0,5 olarak yazılır.",
     "civi": "Yaş farkı hiç değişmez, bu yüzden önce farkı yazın. Karşılıklı gelen araçların hızı toplanır, aynı yöne gidenlerinki çıkarılır.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh2_4.webp"
    },
    {
     "no": 5,

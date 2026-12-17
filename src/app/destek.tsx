@@ -35,6 +35,9 @@ const DURUM_ETIKET: Record<DestekDurum, string> = {
   kapandi: 'Kapandı',
 };
 
+/** Dağlı zeminin parlak ufkunda yazı okunmuyordu (17 Ara): boş ekran yazısı koyu panelde durur. */
+const GECE_PANEL = { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', marginTop: Spacing.five, paddingHorizontal: Spacing.four, borderRadius: Radius.m, backgroundColor: 'rgba(3,47,69,0.92)' } as const;
+
 /** Destek / Taleplerim — tek ekranda üç görünüm: talep listesi · thread · yeni talep formu. */
 export default function DestekScreen() {
   const router = useRouter();
@@ -169,7 +172,7 @@ function ListeGorunum({
       </Pressable>
 
       {talepler === null ? null : talepler.length === 0 ? (
-        <View style={styles.bos}>
+        <View style={[styles.bos, gece && GECE_PANEL]}>
           <MaterialCommunityIcons
             name="lifebuoy"
             size={44}

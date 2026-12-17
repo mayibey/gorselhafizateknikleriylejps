@@ -2,7 +2,7 @@
 
 `npm run denetim` yazar, elle düzenleme.
 
-**Sonuç:** 1 sorun. 22 denetçinin 22 tanesi, kendisine bilerek sokulan hatayı yakaladı.
+**Sonuç:** sorun yok. 22 denetçinin 22 tanesi, kendisine bilerek sokulan hatayı yakaladı.
 
 | Denetim | Bakılan | Sorun |
 |---|---|---|
@@ -15,88 +15,45 @@
 | Ekranda yazan soru sayısı ile açılan soru sayısı aynı mı | 449 | yok |
 | Her kartın resmi, sesi ve patikadaki yeri var mı | 1504 | yok |
 | Genel kültür kartları, resimleri ve testleri birbirine bağlı mı | 627 | yok |
-| Mülakat sorularının örnek cevabı, sesi ve videosu yerinde mi | 7871 | yok |
+| Mülakat sorularının örnek cevabı, sesi ve videosu yerinde mi | 7906 | yok |
 | Sıfır ve ilerlemeli kullanıcı: telefon koduyla baştan sona | 1177 | yok |
 | Uygulama güncellenince eski telefondaki ilerleme duruyor, yeni içerik geliyor | 4 | yok |
 | Emirde (Ek-1) branşa yazılı, uygulamada olan kanun o branşta görünüyor | 97 | yok |
 | Tekrar aralıkları ve zayıf havuz kuralı değişmemiş | 10 | yok |
-| Düğmelerin götürdüğü her ekran gerçekten var mı | 279 | yok |
+| Düğmelerin götürdüğü her ekran gerçekten var mı | 278 | yok |
 | Ekran yazılarında yasak ifade ve gizli bilgi yok | 158 | yok |
 | Telefon ve tarayıcı veri katmanı aynı işlevleri sunuyor | 27 | yok |
 | Aramada her madde kendi adıyla bulunuyor, yanlış karta götürmüyor | 1088 | yok |
 | Soru ve açıklama ekrana yazılırken hiçbir kelime kaybolmuyor | 9251 | yok |
-| Er Meydanı: iki telefona aynı sorular geliyor, her kanunda yeterli soru var | 210 | 1 |
+| Er Meydanı: iki telefona aynı sorular geliyor, her kanunda yeterli soru var | 210 | yok |
 | Mülakat puanı: kendi örnek cevabımız yüksek, ilgisiz cevap düşük alıyor | 172 | yok |
 | Seri, belge, geri sayım, isim, telefon, şifre ve kanun adı hesapları | 1666 | yok |
 | Unutulmuş özellik bayrağı (ayrı betik) | 1 | yok |
 | Soru yazım standardı (ayrı betik) | 1 | yok |
 
 ## Sorunlar
-- Er Meydanı: iki telefona aynı sorular geliyor, her kanunda yeterli soru var: Taşınır Kültür ve Tabiat Varlıklarını Bulanlara, Haber Verenlere ve Yakalayan Kamu Görevlilerine Verilecek İkramiye ile İlgili Yönetmelik: düelloda 2 soru var
+- yok
 
 ## Kimsenin bakmadığı yerler
 
 ### Hiç gözle bakılmamış ekranlar
-- ara
-- er-meydani
-- index
-- mevzuat
-- sicil
-- tatbikat
-- +not-found
-- admin
-- akis
 - altin-ozet
-- arama
-- ayarlar
-- brans-sec
-- dereceli-kuyruk
-- destek
-- duyurular
-- egitim-plani
-- er-meydani-gecmis
-- er-meydani-lig
-- er-meydani-lobi
-- er-meydani-mac
 - er-meydani-oda
-- er-meydani-siralama
-- geri-bildirim
 - giris
-- kanun-sec
 - kitap
-- konu
 - masa
-- mulakat
 - oda/[kod]
 - onboarding
 - oyun/[kod]
-- patika
 - paywall
 - profil-detay
-- promo-kod
-- rutbe-sec
-- sifre-yenile
-- sifremi-unuttum
-- sinav
-- sonuclar
-- tanitim
-- telefon-giris
 - telegram-baglan
-- yasal
-- zayif-mevziler
-- zor-detay
 
 ### Bakıldıktan sonra değişmiş ekranlar
 - yok
 
 ### Otomatik ekran taramasında olmayan ekranlar
-- arama
-- dereceli-kuyruk
-- er-meydani-mac
-- er-meydani-oda
-- mulakat
 - oda/[kod]
-- onboarding
 - oyun/[kod]
 
 ### Hiçbir denetçinin çalıştırmadığı dosyalar

@@ -685,17 +685,20 @@ export default function KarargahScreen() {
               {/* 23 Ağu (başkan): başvuru tarihi satırı KALDIRILDI — başvuru dönemi bitti,
                   yer kaplıyordu. Kalan tek satır ortalı ve biraz iri. */}
               <AppText variant="kucuk" bold color="beyaz" numberOfLines={1} style={styles.sayacUstYazi}>
-                JSPS sınavına kalan süre
+                {kalanSn > 0 ? 'JSPS sınavına kalan süre' : 'Yeni sınav tarihi açıklanınca burada göreceksin'}
               </AppText>
-              <AppText
-                variant="dev"
-                bold
-                color="beyaz"
-                numberOfLines={1}
-                adjustsFontSizeToFit
-                style={styles.devTekSatir}>
-                {geriSayim}
-              </AppText>
+              {/* Sınav geçince "0 GÜN 00:00:00" yazıyordu (17 Ara). */}
+              {kalanSn > 0 ? (
+                <AppText
+                  variant="dev"
+                  bold
+                  color="beyaz"
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                  style={styles.devTekSatir}>
+                  {geriSayim}
+                </AppText>
+              ) : null}
             </View>
             )}
 

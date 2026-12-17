@@ -14,6 +14,9 @@ import { promoKodKullan } from '@/lib/promo';
 import { useUyelik } from '@/lib/uyelik-context';
 import { useNewUI } from '@/lib/yeni-ui';
 
+/** Dağlı zeminin parlak ufkunda yazı okunmuyordu (17 Ara): boş ekran yazısı koyu panelde durur. */
+const GECE_PANEL = { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', marginTop: Spacing.five, paddingHorizontal: Spacing.four, borderRadius: Radius.m, backgroundColor: 'rgba(3,47,69,0.92)' } as const;
+
 /** Promosyon kodu ekranı — kod gir → premium aç. Sunucu doğrular, başarılıysa üyelik yenilenir. */
 export default function PromoKodScreen() {
   const router = useRouter();
@@ -83,7 +86,7 @@ export default function PromoKodScreen() {
   if (!kullanici) {
     return (
       <Screen title="Promosyon Kodu" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
-        <View style={styles.merkez}>
+        <View style={[styles.merkez, gece && GECE_PANEL]}>
           <MaterialCommunityIcons
             name="account-lock-outline"
             size={56}
@@ -107,7 +110,7 @@ export default function PromoKodScreen() {
     const indirimMi = basari.tip === 'indirim';
     return (
       <Screen title="Promosyon Kodu" onGeri={() => router.back()} koyu={gece} kompaktBaslik={gece}>
-        <View style={styles.merkez}>
+        <View style={[styles.merkez, gece && GECE_PANEL]}>
           <MaterialCommunityIcons name="check-decagram" size={64} color={Palette.yesil} />
           <AppText variant="baslik" bold color={gece ? 'beyaz' : 'anaMetin'} style={styles.ortala}>
             {indirimMi ? `%${basari.yuzde} indirim tanımlandı` : 'Kod kabul edildi 🎖️'}

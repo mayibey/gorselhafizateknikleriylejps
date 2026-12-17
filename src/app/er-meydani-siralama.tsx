@@ -19,6 +19,9 @@ import {
   sikayetEt,
 } from '@/lib/er-meydani';
 
+/** Dağlı zeminin parlak ufkunda yazı okunmuyordu (17 Ara): boş ekran yazısı koyu panelde durur. */
+const GECE_PANEL = { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', marginTop: Spacing.five, paddingHorizontal: Spacing.four, borderRadius: Radius.m, backgroundColor: 'rgba(3,47,69,0.92)' } as const;
+
 /** ER MEYDANI — HAFTALIK SIRALAMA. İlk N + senin sıran + geçen haftanın şampiyonu. Pazartesi sıfırlanır. */
 export default function ErMeydaniSiralamaScreen() {
   // GECE TEMASI (bayraklı, 15 Ağu): yalnız başkan + Kemalettin. Bayrak kapalıysa
@@ -114,7 +117,7 @@ export default function ErMeydaniSiralamaScreen() {
       {liste === null ? (
         <ActivityIndicator color={gece ? Palette.kartMetinAcik : Palette.lacivert} style={styles.yukleniyor} />
       ) : liste.length === 0 ? (
-        <View style={styles.bos}>
+        <View style={[styles.bos, gece && GECE_PANEL]}>
           <MaterialCommunityIcons name="podium" size={44} color={gece ? Palette.kartMetinIkincil : Palette.solukMetin} />
           <AppText variant="govde" color={gece ? 'kartMetinIkincil' : 'solukMetin'} style={styles.ortala}>
             Bu hafta henüz kimse meydana çıkmadı. İlk sen ol — bir maç kazan, zirveye otur!

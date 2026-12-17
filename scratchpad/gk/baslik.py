@@ -17,7 +17,7 @@ for a in sys.argv[1:]:
     for y in ys:
         if y-y1>6: break
         y1=y
-    if y0<14: y0=0
+    if y0<71: y0=0
     h=y1-y0+1; renk=tuple(int(v) for v in np.median(k[y0+8:y1-8],axis=0)); d=ImageDraw.Draw(i); d.rectangle((0,y0,W,y1),fill=renk)
     n=len(s); pay=h*.11; kat=(h-2*pay)/n; b=int(min(kat*.86,H*.05))
     F=lambda t,b:next(ImageFont.truetype(INTER,z) for z in range(b,8,-1) if d.textlength(t,font=ImageFont.truetype(INTER,z))<=W*.94)
