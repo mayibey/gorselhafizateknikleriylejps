@@ -1,0 +1,116 @@
+# Jandarma kitabının kendi 3091 ve ses-gaz silahı bölümleri (@jandarma = o kitabın sürümü)
+[47-0@jandarma]
+B: Kararı veren makam
+H: Taşınmaza tecavüzün veya müdahalenin önlenmesine, taşınmaz **merkez ilçedeyse vali veya görevlendireceği vali yardımcısı**, diğer ilçelerdeyse **kaymakam** karar verir (m.2).
+N: Yeri geri almak için mahkemeye gitmeden mülkî amire başvurulabilir. Mülkî amir vali ve kaymakamdır.
+T: Kararı "sulh hukuk mahkemesinin" vereceği söylenir.
+[47-1@jandarma]
+H: Başvuruyu taşınmazın **zilyedi** yapar. **Köye ait** taşınmaz için köy halkından **herhangi biri** başvurabilir. **Kamuya ait** taşınmaz için ilgili idarenin yetkilisi başvurur; vali veya kaymakam tecavüzü öğrenirse soruşturmayı **kendiliğinden** de yaptırır (m.3).
+N: Zilyet, taşınmazı fiilen elinde bulunduran kişidir; malik olması gerekmez. Köyün merasına girilirse her köylü şikâyet edebilir.
+T: "Köy taşınmazı için yalnız muhtar başvurabilir" denir.
+[47-2@jandarma]
+H: Başvuru, tecavüzün öğrenilmesinden itibaren **60 gün** içinde ve her hâlde tecavüzün oluşundan itibaren **1 yıl** içinde yapılır. **Devletin hüküm ve tasarrufundaki yerler ile kamunun yararlandığı taşınmazlarda süre aranmaz** (m.4).
+N: Özel kişinin yerinde süreyi kaçıran, bu yoldan yararlanamaz. Kamu malında süre işlemez.
+O: Komşusunun tarlasını sürdüğünü öğrenip 3 ay bekleyen kişi 60 günlük süreyi kaçırmıştır, bu Kanuna göre başvuramaz.
+T: "Meraya tecavüzde de 1 yıl içinde başvurulmalıdır" denir.
+[47-3@jandarma]
+B: Soruşturma ve karar 15 günde biter
+H: Mülkî amir ya da görevlendireceği **bir veya birkaç memur** yerinde soruşturma yapar (m.5). Soruşturma **en geç 15 gün** içinde tamamlanır ve karara bağlanır (m.6).
+N: İşin uzamaması için süre kısa tutulmuştur ve inceleme taşınmazın başında yapılır.
+T: Süre "30 gün" olarak verilir.
+[47-4@jandarma]
+H: Karar **kesindir**, ancak **idari yargı yolu açıktır**. Açık yazı ve hesap hatalarını karar veren makam kendiliğinden düzeltir. Taşınmaz üzerinde **üstün bir hakkı olduğunu** söyleyenlerin yargı yoluna başvurması gerektiği kararda yazılır (m.7).
+N: Karar yalnız "yeri kim kullanıyordu" sorusunu çözer. "Yer kimin malı" sorusunu mahkeme çözer.
+T: "Karar taşınmazın mülkiyetini belirler" denir.
+[47-5@jandarma]
+H: Soruşturmanın ve kararın uygulanacağı yer, tarih ve saat taraflara **tebliğ edilir**. Mütecavize tebligat yapılamazsa bunlar **3 gün önceden** köyde veya beldede **ilan edilir**. Mütecaviz gelmezse işlem yokluğunda yapılır (m.8).
+N: Mütecavize, taşınmaza haksız olarak giren kişi denir. Onun gelmemesi işlemi durdurmaz.
+T: İlan süresi (3 gün) ile kararın uygulanma süresi (5 gün) karıştırılır.
+[47-6@jandarma]
+B: Karar 5 gün içinde uygulanır
+H: Kararı, yetkili amirin görevlendirdiği **infaz memuru** uygular ve taşınmazı o andaki durumuyla zilyedine teslim eder. Karar, infaz memuruna **geldiği tarihten itibaren en geç 5 gün** içinde yerine getirilir (m.9).
+N: Uygulamayı icra dairesi değil, mülkî amirin görevlendirdiği memur yapar.
+T: "Karar kesinleşince icra dairesi uygular" denir.
+[47-7@jandarma]
+H: Soruşturma yapılırken ve karar uygulanırken gerekli önlemleri, **mahallin en büyük mülkî idare amirinin yazılı emriyle** güvenlik kuvvetleri alır (m.9).
+N: Jandarma infaz memurunun yanında güvenliği sağlar.
+T: "Jandarma tecavüzü kendiliğinden önler" denir; yazılı emir gerekir.
+[47-8@jandarma]
+B: İkinci tecavüz suçtur
+H: Aynı taşınmaza **ikinci defa** tecavüz eden kişi, taşınmaz kamuya aitse **6 aydan 2 yıla kadar**, özel kişiye aitse **3 aydan 1 yıla kadar hapis** cezası alır. Suçu **silahlı bir kişi** veya silahsız da olsa **birden fazla kişi** işlerse ceza **bir kat** artırılır. Yeri **paylaşmak** amacıyla iki veya daha çok kişi birleşmişse ceza ayrıca **üçte bir**, içlerinden en az biri silahlıysa ayrıca **yarı** oranında artırılır (m.12, 15).
+N: İlk tecavüzde yer geri alınır. İkincisinde dosya adli makama gider ve hapis cezası söz konusu olur.
+O: Kaymakam kararıyla çıkarıldığı meraya yeniden giren kişi 6 aydan 2 yıla kadar hapis cezası alır.
+T: Kamu taşınmazı ile özel taşınmazın cezaları yer değiştirir.
+{47@jandarma}
+Köylerde tarla-mera-yol kavgalarının hukuki aracı; jandarma bu kararların infazında görev alır. Sorular: **kim karar verir** (vali/kaymakam), **başvuru süreleri** (60 gün / 1 yıl), **soruşturma 15 gün**, **infaz 5 gün**, **ikinci tecavüzün cezası**. => Köylerdeki tarla, mera ve yol anlaşmazlıklarında bu Kanun uygulanır ve jandarma kararların yerine getirilmesinde görev alır. Sorularda kararı kimin verdiği (vali veya kaymakam), başvuru süreleri (60 gün ve 1 yıl), soruşturmanın süresi (15 gün), kararın kaç günde uygulanacağı (5 gün) ve ikinci tecavüzün cezası sorulur.
+| İlan / tebliğ | İnfazdan en az 3 gün önce | => | Mütecavize tebligat yapılamazsa ilan | 3 gün önceden |
+| İnfaz | 5 gün | => | Kararın uygulanması | İnfaz memuruna geldiği tarihten itibaren en geç 5 gün |
+| Silahlı veya çok kişi | 1 kat artırım | => | Silahlı bir kişinin veya birden fazla kişinin işlemesi | Ceza bir kat artar |
+| Karar | Merkez ilçede vali/vali yrd., ilçelerde kaymakam | => | Karar | Merkez ilçede vali veya vali yardımcısı, diğer ilçelerde kaymakam |
+"Karar mülkiyeti belirler." → Yalnız **zilyetliği** (m.15). => "Karar mülkiyeti belirler." → Karar yalnız **zilyetliği** korur, mülkiyeti mahkeme belirler (m.7).
+"Jandarma kendiliğinden müdahale eder." → **Mülkî amirin yazılı emriyle** (m.10). => "Jandarma kendiliğinden müdahale eder." → **Mülkî amirin yazılı emriyle** önlem alır (m.9).
+[51-0@jandarma]
+B: Bakanlık, bilgi sistemi ve merkezî kayıt sistemi
+H: Bu Yönetmelikte "Bakanlık" denince **Sanayi ve Teknoloji Bakanlığı** anlaşılır. "Bilgi sistemi", bu **Bakanlığın oluşturduğu** yazılım altyapısıdır. "Merkezî kayıt sistemi" ise **İçişleri Bakanlığı** bünyesindeki veri tabanıdır (m.4).
+N: Üretimle ilgili kayıtlar Sanayi ve Teknoloji Bakanlığında, satış ve sahiplik kayıtları İçişleri Bakanlığındadır.
+T: "Bilgi sistemi İçişleri Bakanlığı bünyesindedir" denir; geçmiş sınavda soruldu.
+[51-1@jandarma]
+B: Kolluk birimi
+H: Kolluk birimi, illerde **il emniyet müdürlüğü ve il jandarma komutanlığı**, ilçelerde **ilçe emniyet müdürlüğü veya amirliği ile ilçe jandarma komutanlığıdır** (m.4).
+N: Kurusıkı silahın bildirim kartını jandarma da düzenler.
+T: "Kolluk birimi yalnız emniyet müdürlükleridir" denir.
+[51-2@jandarma]
+B: Sınıf, şekil ve tip
+H: **Sınıf**, silahın **çalışma prensibine** göre ayrılmasıdır (tek tek atım, yarı otomatik, tam otomatik). **Şekil**, **fişek beslemesine** göre ayrılmasıdır (şarjörlü, toplu, kırma). **Tip** ise namlu borusunun iç yapısına göre ayrılmasıdır (kapalı, pimli gibi) (m.4).
+N: Silahın nasıl çalıştığı sorulursa sınıf, fişeği nereden aldığı sorulursa şekil kastedilir.
+T: Şekil, "çalışma prensibine göre sınıflandırma" diye tanımlanır; bu tanım sınıfa aittir.
+[51-3@jandarma]
+H: Bu silahlar **6136 sayılı Kanuna tabi silah değildir**. Mermi çekirdeği, saçma veya katı cisim taşıyan fişekleri **atamayacak şekilde** yapılmıştır. Halk arasında **kurusıkı** diye anılır (m.4).
+N: Kurusıkı silah 6136 sayılı Kanuna değil 5729 sayılı Kanuna tabidir.
+T: "Kurusıkı silah 6136 sayılı Kanuna tabidir" denir.
+[51-4@jandarma]
+B: Aksam
+H: Gövde (çerçeve), namlu, kapak (sürgü), toplu tabancanın fişek haznesi, ateşleme tertibatı ve bunların yerine konabilen parçalar **aksamdır** (m.4).
+N: Aksam, silahın ana parçaları demektir.
+T: "Şarjör aksamdır" denir; tanımda şarjör sayılmamıştır.
+[51-5@jandarma]
+B: Satış yeri ve satışın bildirilmesi
+H: Bu silahları, mermi, av malzemesi veya yivsiz tüfek satmak için **ruhsat almış yerler** satar. Satıcı, sattığı silahın cinsini, çapını, seri numarasını ve alıcı bilgilerini **bir ay** içinde kolluğa bildirir. Merkezî kayıt sistemi kullanılmaya başlanınca bildirim **anında** yapılır. Ambalajda yasal uyarı ve kullanma kılavuzu bulunur (m.13).
+N: Kurusıkı silah markette değil, ruhsatlı av ve silah bayisinde satılır.
+T: "İnternetten serbestçe satılır" denir.
+[51-6@jandarma]
+B: Yetki belgesi 6 ay geçerlidir
+H: Satıcı, yalnız Kanundaki şartları taşıyanlara satış yapar. **Yetki belgesi 6 ay** geçerlidir ve **her belgeyle bir silah** alınır. Ülkemizde ikamet eden **yabancılara, turistlere, mültecilere**, şartlı mülteci ve ikincil koruma statüsü sahiplerine, insani ikamet izni sahiplerine ve **geçici koruma sağlananlara** satış yapılamaz (m.14).
+N: Yetki belgesi, silahı satın almadan önce alınan izindir.
+O: Geçici koruma altındaki bir kişi kurusıkı silah satın alamaz.
+T: "Bir yetki belgesiyle iki silah alınabilir" denir.
+[51-7@jandarma]
+B: Kurala aykırı satan bayinin belgesi
+H: Satıcı, şartları taşımayan veya yetki belgesi olmayan birine satış yaparsa **bayilik belgesi 5 yıl** süreyle iptal edilir (m.14).
+N: Bayilik belgesini İçişleri Bakanlığı verir.
+T: Süre "1 yıl" veya "süresiz" olarak verilir.
+[51-8@jandarma]
+B: Satın alma ve bildirim kartı
+H: Silah **yalnız dağıtıcıdan** ve **yetki belgesiyle** alınır. Alıcı, **fatura tarihinden itibaren bir ay** içinde faturası ve silahıyla **kolluk birimine** başvurur. Kolluk her silah için **bildirim kartı** düzenler (m.15).
+N: Önce yetki belgesi alınır, sonra dağıtıcıdan silah alınır, bir ay içinde kolluğa gidilir ve bildirim kartı orada verilir.
+O: Geçmiş sınavda satın almak isteyen kişinin hangi belgeyle nereye başvuracağı soruldu. Cevap: **yetki belgesiyle dağıtıcıya**.
+T: "Bildirim kartıyla dağıtıcıya başvurulur" denir; bildirim kartını kolluk satıştan sonra verir.
+[51-9@jandarma]
+B: Film, tiyatro ve törende kullanılacak silahlar
+H: Film, tiyatro, şenlik, kutlama ve tören gibi etkinliklerde kullanılacak silahlar için izni **Emniyet Genel Müdürlüğü** verir. Bunlarda genel satın alma şartları aranmaz ve bildirim kartı düzenlenmez. Süre sonunda silahlar MKE'de **imha edilmek üzere** Emniyet Genel Müdürlüğüne teslim edilir veya ihraç edilir (m.15/3).
+N: Dizi setinde kullanılan kurusıkı silahlar için ayrı kurallar vardır.
+T: "Tören silahları için de bildirim kartı düzenlenir" denir.
+[51-10@jandarma]
+B: Silahın nakledilmesi
+H: Silah, **fişekleri boşaltılmış** olarak, hemen kullanılamayacak şekilde **bir kutu içinde** ve **bildirim kartıyla** nakledilir. Bu şartlara uyulmazsa nakil **taşıma** sayılır. Satın almadan sonraki bir aylık sürede silah **faturasıyla** da nakledilebilir. Posta ve kargoyla gönderilebilir (m.17).
+N: Nakil, silahı bir yerden bir yere götürmektir. Taşıma ise kullanıma hazır hâlde üzerinde bulundurmaktır ve yasaktır.
+O: Belinde dolu kurusıkı silahla yakalanan kişi silahı taşımış sayılır.
+T: "Kurusıkı silah kargoyla gönderilemez" denir.
+[51-11@jandarma]
+B: Kuruluş izni ve prototip üretim izni
+H: Bu silahları üretecek kuruluş, **kuruluş iznini Sanayi ve Teknoloji Bakanlığından** alır. Kuruluş izninden sonra **2 yıl** içinde **prototip üretim izni** için başvurmazsa kuruluş izni geçersiz olur (m.4, m.6).
+N: Prototip, seri üretimden önce yapılan ilk örnektir.
+T: "Kuruluş iznini İçişleri Bakanlığı verir" denir ya da sürenin "1 yıl" olduğu söylenir.
+{51@jandarma}
+| Kuruluş izni → prototip başvurusu | 1 yıl | => | Kuruluş izninden sonra prototip üretim izni için başvuru | 2 yıl |
+| Şartsız satış → bayilik belgesi iptali | 5 yıl | => | Şartlara aykırı satışta bayilik belgesinin iptali | 5 yıl |

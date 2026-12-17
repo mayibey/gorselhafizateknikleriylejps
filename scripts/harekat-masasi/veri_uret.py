@@ -56,7 +56,9 @@ OWN = {'jandarma': 'ozet_J_jandarma.md', 'maliye': 'ozet_M_maliye.md', 'bakim': 
        'istihkam': 'ozet_IS_istihkam.md', 'personel': 'ozet_P_personel.md', 'havacilik': 'ozet_E_havacilik.md', 'mebs': 'ozet_D.md'}
 MUS = ['ozet_A.md', 'ozet_B.md', 'ozet_C.md', 'ozet_D.md']
 def bolumler(dosya):
-    yol = os.path.join(IC, dosya)
+    # 17 Ara: kitabın bastığı sade sürüm varsa O okunur ("Ne demek" açıklamaları yalnız orada; kart sayısı ve sırası birebir aynı)
+    yol = os.path.join(IC, dosya.replace('.md', '_sade.md'))
+    if not os.path.exists(yol): yol = os.path.join(IC, dosya)
     if not os.path.exists(yol): return []
     t = open(yol, encoding='utf-8').read()
     parcalar = re.split(r'(?m)^## ', t)[1:]

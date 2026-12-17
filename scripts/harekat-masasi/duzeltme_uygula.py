@@ -25,19 +25,22 @@ def eslesmeyenler(k):
                 if p > enp: enp, en = p, n
         if not (en and enp >= 2): out.append(zi)
     return out
-kartD, tzD = {}, {}
+# 17 Ara: tuzak kaydı sabit sıraya bağlı (tz_sira = bölümdeki tuzak satırının sırası; eski tuzak_index metin değişince kayıyordu).
+# kart_say: aynı mevzuatın branşa göre ayrı sürümleri var (75, 77, 98, 99); kayıt yalnız o kart sayısına sahip sürüme uygulanır.
+kartD, tzD, SAY = {}, {}, {}
 for d in D:
+    if 'kart_say' in d: SAY[d['kanun_id']] = d['kart_say']
     if 'kart_id' in d: kartD.setdefault((d['kanun_id'], d['kart_id']), {}).update(d.get('duzeltme') or {})
-    elif 'tuzak_index' in d: tzD[(d['kanun_id'], d['tuzak_index'])] = d.get('duzeltme') or {}
+    elif 'tz_sira' in d: tzD[(d['kanun_id'], d['tz_sira'])] = d.get('duzeltme') or {}
 uygulanan = set()
 for f in ([C] if C.endswith('.json') else sorted(glob.glob(os.path.join(C, 'veri2-*.json')))):
     V = json.load(open(f, encoding='utf-8')); degisti = False
     for k in V['kanun']:
-        es = eslesmeyenler(k)  # sil'den ÖNCE hesapla (denetim bu sırayla yapıldı)
+        if k['id'] in SAY and sum('e' not in n['i'] for n in k['n']) != SAY[k['id']]: continue
         sil = set()
         for (lid, ti), dz in tzD.items():
-            if lid != k['id'] or ti >= len(es): continue
-            zi = es[ti]
+            if lid != k['id'] or ti >= len(k['tz']): continue
+            zi = ti
             if dz.get('sil'): sil.add(zi)
             elif dz.get('karta_bagla'): k['tz'][zi]['bag'] = dz['karta_bagla']
             if 'dogru' in dz: k['tz'][zi]['d'] = dz['dogru']

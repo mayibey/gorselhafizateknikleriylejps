@@ -229,7 +229,7 @@ export default function MasaEkrani() {
               javaScriptEnabled
               setSupportMultipleWindows={false}
               allowsBackForwardNavigationGestures={false}
-              injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; ${MASA_TEMA_JS}`}
+              injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_UID = ${JSON.stringify(uid.current ?? '')}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; ${MASA_TEMA_JS}`}
               // Android'de ilk ekleme kaçarsa: sayfa yüklenince bir kez daha (ikinci kez çalışmaz).
               injectedJavaScript={MASA_TEMA_JS + KENAR_JS}
               onMessage={mesaj}
@@ -276,7 +276,7 @@ export default function MasaEkrani() {
           setSupportMultipleWindows={false}
           // Yerel geri hareketi KAPALI (pushState ile birlikte WKWebView ekranı donduruyordu); kenar kaydırmasını sayfa kendi algılar.
           allowsBackForwardNavigationGestures={false}
-          injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; true;`}
+          injectedJavaScriptBeforeContentLoaded={`window.MERKEZ_KAYIT = ${kayit}; window.MERKEZ_UID = ${JSON.stringify(uid.current ?? '')}; window.MERKEZ_PREMIUM = ${premium ? 'true' : 'false'}; true;`}
           onMessage={mesaj}
         />
       ) : (

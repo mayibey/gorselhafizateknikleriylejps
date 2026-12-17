@@ -55,7 +55,7 @@ BRANSLAR = {
 }
 if not SADECE_MUSTEREK and BRANS not in BRANSLAR:
     print('bilinmeyen brans:', BRANS, '- tanimli:', ', '.join(BRANSLAR)); raise SystemExit(1)
-MASA = 'C:/Users/GIGABYTE/OneDrive/Desktop/'
+MASA = 'D:/Mevzu/JSPS/altin-ozet-pdf/'  # basılan kitaplar (depo dışında)
 if SADECE_MUSTEREK: OUT = MASA + 'JSPS 2026 - ALTIN OZET (MUSTEREK).pdf'
 elif YALNIZ_BRANS: OUT = MASA + 'JSPS 2026 - ALTIN OZET (' + BRANSLAR[BRANS][1] + ').pdf'
 else: OUT = MASA + 'JSPS 2026 - ALTIN OZET (Musterek + ' + BRANSLAR[BRANS][1] + ').pdf'
