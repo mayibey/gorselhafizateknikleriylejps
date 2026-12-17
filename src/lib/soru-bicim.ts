@@ -141,9 +141,9 @@ export function soruAyir(metin: string): SoruBolum {
 export type VurguTur = 'soru' | 'olcu';
 export type VurguParca = { metin: string; tur?: VurguTur };
 const H = 'A-Za-zÇĞİÖŞÜçğıöşüâîûÂÎÛ';
-const SORU_KELIME = `hangisidir|hangisi|hangisinde|hangisine|hangisini|hangisiyle|hangileridir|hangileri|hangi|kaçtır|kaçıncı|kaç|kimdir|kime|kimin|kimler|nedir|ne kadardır|ne kadar|ne zaman|nerede|nereye`;
+const SORU_KELIME = `doğrudur|doğru olan|doğru verilmiştir|doğru|hangisidir|hangisi|hangisinde|hangisine|hangisini|hangisiyle|hangileridir|hangileri|hangi|kaçtır|kaçıncı|kaç|kimdir|kime|kimin|kimler|nedir|ne kadardır|ne kadar|ne zaman|nerede|nereye`;
 const BIRIM = `gün|ay|yıl|saat|dakika|hafta|kat|kişi|yaş|TL|lira|metre|km|gram|kilo`;
-const OLCU = `\\d+(?:[.,]\\d+)*(?:\\s?(?:${BIRIM})[${H}]*)?|%\\s?\\d+(?:[.,]\\d+)?|en az|en fazla|en çok|en geç|en erken|en uzun|en kısa|yalnızca|sadece|hariç|derhâl|derhal|birlikte|doğru olan|doğru|tamamı`;
+const OLCU = `\\d+(?:[.,]\\d+)*(?:\\s?(?:${BIRIM})[${H}]*)?|%\\s?\\d+(?:[.,]\\d+)?|en az|en fazla|en çok|en geç|en erken|en uzun|en kısa|yalnızca|sadece|hariç|derhâl|derhal|birlikte|tamamı`;
 const VURGU = new RegExp(`(^|[^${H}\\d])(${SORU_KELIME}|${OLCU})(?![${H}])`, 'g');
 const SORU_RE = new RegExp(`^(?:${SORU_KELIME})$`);
 

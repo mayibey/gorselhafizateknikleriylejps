@@ -55,12 +55,18 @@ export function SoruMetni({ metin, gece, yeni, ...rest }: AppTextProps & { metin
  */
 const YR = { kaynak: '#8A5A12', metin: '#1F2A22', soru: '#1F6B43', olcu: '#173B6B', olumsuz: '#A93226', govde: '#5E5A4E' };
 
-function Vurgulu({ metin, renk }: { metin: string; renk: string }) {
+/**
+ * soruRenk: soru sözünün rengi. Soru olumsuzsa ("hangisi yanlıştır") kırmızı, değilse ("hangileri doğrudur")
+ * yeşil (başkan, 17 Ara). Öncül ve gövdede soru sözü boyanmaz: "doğru" kelimesi cevabı ele vermesin.
+ */
+function Vurgulu({ metin, renk, soruRenk = YR.soru }: { metin: string; renk: string; soruRenk?: string | null }) {
   return (
     <Text style={{ color: renk }}>
       {vurguBol(metin).map((x, i) =>
-        x.tur ? (
-          <Text key={i} style={{ color: x.tur === 'soru' ? YR.soru : YR.olcu }}>
+        x.tur === 'soru' && soruRenk === null ? (
+          x.metin
+        ) : x.tur ? (
+          <Text key={i} style={{ color: x.tur === 'soru' ? soruRenk! : YR.olcu }}>
             {x.metin}
           </Text>
         ) : (
@@ -102,7 +108,7 @@ function OnculKutusu({ onculler }: { onculler: { no: string; metin: string }[] }
             </Text>
           </View>
           <Text style={o.metin}>
-            <Vurgulu metin={x.metin} renk={YR.metin} />
+            <Vurgulu metin={x.metin} renk={YR.metin} soruRenk={null} />
           </Text>
         </View>
       ))}
@@ -122,6 +128,7 @@ const o = StyleSheet.create({
 
 function YeniSoruMetni({ metin, ...rest }: AppTextProps & { metin: string }) {
   const { govdeKaynak, govde, soruKaynak, soru, sonra } = soruAyir(metin);
+  const ters = soru.some((p) => p.olumsuz);
   if (!soru.length) {
     const b = onculAyir(soruBicimle(metin));
     if (!b.onculler.length)
@@ -162,7 +169,7 @@ function YeniSoruMetni({ metin, ...rest }: AppTextProps & { metin: string }) {
             {p.metin}
           </Text>
         ) : (
-          <Vurgulu key={i} metin={p.metin} renk={YR.metin} />
+          <Vurgulu key={i} metin={p.metin} renk={YR.metin} soruRenk={ters ? YR.olumsuz : YR.soru} />
         ),
       )}
       {sn.once ? <Text style={{ color: YR.metin }}>{`\n${sn.once}`}</Text> : null}
@@ -172,7 +179,7 @@ function YeniSoruMetni({ metin, ...rest }: AppTextProps & { metin: string }) {
     return (
       <AppText {...rest}>
         {govdeKaynak ? <Text style={{ color: YR.kaynak }}>{govdeKaynak} </Text> : null}
-        {govde ? <Vurgulu metin={govde} renk={YR.govde} /> : null}
+        {govde ? <Vurgulu metin={govde} renk={YR.govde} soruRenk={null} /> : null}
         {govdeKaynak || govde ? '\n\n' : null}
         {soruKaynak ? <Text style={{ color: YR.kaynak }}>{soruKaynak} </Text> : null}
         {soru.map((p, i) =>
@@ -185,7 +192,7 @@ function YeniSoruMetni({ metin, ...rest }: AppTextProps & { metin: string }) {
               {p.metin}
             </Text>
           ) : (
-            <Vurgulu key={i} metin={p.metin} renk={YR.metin} />
+            <Vurgulu key={i} metin={p.metin} renk={YR.metin} soruRenk={ters ? YR.olumsuz : YR.soru} />
           ),
         )}
         {sonra ? <Text style={{ color: YR.metin }}>{`\n${sonra}`}</Text> : null}
@@ -196,13 +203,13 @@ function YeniSoruMetni({ metin, ...rest }: AppTextProps & { metin: string }) {
       {govdeKaynak || g.once ? (
         <AppText {...rest}>
           {govdeKaynak ? <Text style={{ color: YR.kaynak }}>{govdeKaynak} </Text> : null}
-          {g.once ? <Vurgulu metin={g.once} renk={YR.govde} /> : null}
+          {g.once ? <Vurgulu metin={g.once} renk={YR.govde} soruRenk={null} /> : null}
         </AppText>
       ) : null}
       {g.onculler.length ? <OnculKutusu onculler={g.onculler} /> : null}
       {g.sonra ? (
         <AppText {...rest}>
-          <Vurgulu metin={g.sonra} renk={YR.govde} />
+          <Vurgulu metin={g.sonra} renk={YR.govde} soruRenk={null} />
         </AppText>
       ) : null}
       {kok}
