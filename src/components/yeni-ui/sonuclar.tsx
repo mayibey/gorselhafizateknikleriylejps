@@ -15,7 +15,7 @@ import { o } from '@/lib/ekran-olcek';
 import { puanYaz } from '@/lib/sinav-sonuc';
 
 import { Bas, DurumKart, R, Yazi, golge } from './ortak';
-import { BosDurum, Cipler, YeniSayfa } from './parcalar';
+import { BosDurum, Cipler, Dugme, YeniSayfa } from './parcalar';
 
 export type SonuclarSekme = 'sonuclarim' | 'siralama';
 
@@ -168,12 +168,17 @@ export function YeniSonuclar(p: YeniSonuclarProps) {
       ) : p.liste.length === 0 ? (
         <BosDurum
           ikon="clipboard-text-clock-outline"
-          baslik="Henüz deneme çözmedin"
-          metin="Bir deneme bitirince sonucu buraya düşer. İstediğin zaman dönüp yanlışlarına bakabilirsin."
-          dugme={{ metin: 'Denemelere git', onPress: p.onDenemelere }}
+          baslik="Henüz hiç deneme çözmedin"
+          metin="Gerçek sınav gibi süreli bir deneme çöz. Bitirince puanın ve yanlışların burada durur, istediğin zaman dönüp bakarsın."
+          dugme={{ metin: 'Hemen deneme çöz', onPress: p.onDenemelere }}
         />
       ) : (
-        p.liste.map((x) => <SonucKarti key={x.yerelId} sonuc={x} p={p} acik={p.acik === x.yerelId} />)
+        <>
+          <Dugme tur="ikinci" ikon="clipboard-text-outline" metin="Yeni deneme çöz" onPress={p.onDenemelere} />
+          {p.liste.map((x) => (
+            <SonucKarti key={x.yerelId} sonuc={x} p={p} acik={p.acik === x.yerelId} />
+          ))}
+        </>
       )}
     </YeniSayfa>
   );

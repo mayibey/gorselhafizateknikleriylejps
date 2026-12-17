@@ -125,9 +125,9 @@ export default function SonuclarScreen() {
         ) : liste.length === 0 ? (
           <EmptyState
             ikon="clipboard-text-clock-outline"
-            baslik="Henüz deneme çözmedin"
-            aciklama="Bir deneme bitirince sonucu buraya düşer; istediğin zaman dönüp yanlışlarına bakabilirsin."
-            buton={{ etiket: 'Denemelere git', onPress: () => router.replace({ pathname: '/tatbikat', params: { mod: 'tatbikat' } }) }}
+            baslik="Henüz hiç deneme çözmedin"
+            aciklama="Gerçek sınav gibi süreli bir deneme çöz. Bitirince puanın ve yanlışların burada durur, istediğin zaman dönüp bakarsın."
+            buton={{ etiket: 'Hemen deneme çöz', onPress: () => router.replace({ pathname: '/tatbikat', params: { mod: 'tatbikat' } }) }}
           />
         ) : (
           liste.map((s) => (

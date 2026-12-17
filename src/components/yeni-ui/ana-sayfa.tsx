@@ -396,7 +396,7 @@ export function YeniAnaSayfa(p: YeniAnaSayfaProps) {
             renk={R.yesil}
             baslik="Son deneme"
             alt={sonDeneme ? `${sonDeneme.sonuc.dogru}/${sonDeneme.sonuc.toplam} doğru${sonDeneme.kanun ? `, en zayıf ${sonDeneme.kanun}` : ''}` : 'Henüz deneme çözmedin'}
-            onPress={() => router.push(sonDeneme ? '/sonuclar' : '/tatbikat')}
+            onPress={() => router.push('/sonuclar')}
           />
         </View>
       )}
