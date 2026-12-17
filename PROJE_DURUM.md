@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 📱 17 ARA SABAH 4: MÜLAKAT EKRANI SIĞDI + KONTROL USULÜ (5cf8e23)
+- Mülakat ana ekranı tek ekrana sığdı: komisyon resmi köşede, iki düğme yan yana, 10 konu iki sütun. **OTA GİTTİ** 1.0.48 grup 9f5ab00d (yalnız `mulakat` bayrağı olanlar). Emülatörde gerçek girişle görüldü.
+- **Başkan kararı:** her değişiklik sormadan başkan + ekibe (bayraklı) telefona gönderilir; herkese yine "yay" ile.
+- **Kontrol usulü:** ekranlar emülatörde yeni test hesabıyla (başkanın bayrakları) gezilir: `_emu_kur.mjs` → `_testapk.sh` → `scratchpad/acilis/mk/gez.py`. 58 ekran yeni temada, sorun yok. Küçük pürüz: oyunlarda bozuk davet bağlantısının uyarı başlığı "JavaScript" (düzeltilmedi).
+
 ## 🔥 17 ARA SABAH 3: YENİ AÇILIŞ EKRANI (yanan anka + imza yazısı + yükleniyor şeridi)
 - **Başkan onayladı ("Bu güzel oldu girişe koyalım").** Kıvılcımdan anka doğar, logoya oturur, kanat uçları yanar ve nefes alır; "JSPS yolculuğunda daima yanında" imza gibi yazılır (Damion fontu); altta şerit dolar. Arka planda bere, helikopter, gemi.
 - Günün ilk açılışı yaklaşık 6,5 sn, aynı gün sonrakiler 1,5 sn ya da uygulama hazır olana kadar; hazır haberi gelmezse 12 sn'de kalkar. Hareket azaltma açıksa duran logo.
