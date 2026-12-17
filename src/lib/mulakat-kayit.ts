@@ -1,6 +1,6 @@
 /**
  * MÜLAKAT HAZIRLIK KAYDI (16 Ara 2026): hangi mülakat + branş, çalışılan kartlar, prova puanları.
- * Yalnız cihazda durur; SRS, puan ve sicil etkilenmez.
+ * Telefonda durur; çalışma sayıları `mulakat-istatistik.ts` ile hesaba yazılır. SRS, puan ve sicil etkilenmez.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 

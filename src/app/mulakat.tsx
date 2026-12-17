@@ -32,6 +32,7 @@ import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
+import { cevapVerildi, mulakatBasladi, soruAcildi, useMulakatIstatistigi } from '@/lib/mulakat-istatistik';
 import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku, provaYaz, secimOku, secimYaz, tanitimOku, UCRETSIZ_PROVA, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import * as FileSystem from 'expo-file-system/legacy';
@@ -62,15 +63,27 @@ const BASKI = {
   emin: 'Emin misin? Bir daha düşün.',
   ters: 'Peki, tersini savunan birine ne dersin?',
 };
-function baskiSec(k: MulakatSorusu, x: CevapPuani | null): string {
+/**
+ * Açılıştan sonraki ek soru, söylenene göre seçilir (17 Ara, başkan: "işimde gücümdeyim dedim, anlattığın o işte payın neydi diye sordu").
+ * Kısa cevapta zor komisyon açmasını ister; kişi yaptığı bir işi anlatmadıysa o iş sorulmaz, yılını söylediyse yılı sorulmaz.
+ */
+function girisEkSec(soz: string, zor: boolean): string | undefined {
+  const m = soz.toLocaleLowerCase('tr');
+  if (soz && gercekKelimeler(soz).length < 15) return zor ? BASKI.kisa : undefined;
+  if (/projesi|operasyon|görev aldım|yürüttüm|kurdum|hazırladım|sorumluluğunu|ekibi yönet|düzenledim|geliştirdim/.test(m)) return GIRIS_TAKIP[1];
+  if (!soz || /yıl|sene/.test(m)) return GIRIS_TAKIP[2];
+  return GIRIS_TAKIP[0];
+}
+
+function baskiSec(k: MulakatSorusu, x: CevapPuani | null): string | undefined {
   if (!x || x.toplam === null || x.eksik.some((e) => e.startsWith('Cevabın kısa kaldı'))) return BASKI.kisa;
   if (x.eksik.some((e) => e.startsWith('Cevabın uzadı'))) return BASKI.uzun;
   if (k.noktalar.length > 0) return x.toplam < 70 ? BASKI.emin : (k.takip[0] ?? BASKI.emin);
   if (x.ekle.some((e) => e.startsWith('Yaşadığın bir olayı'))) return BASKI.ornek;
-  return k.takip[0] ?? BASKI.ters;
+  return k.takip[0]; // uygun ek soru yoksa zorla soru sorulmaz
 }
 
-const KOMISYON = require('../../assets/images/mulakat-komisyon.webp') as number;
+const KOMISYON = require('../../assets/images/mulakat-heyet.webp') as number;
 
 const geriDon = () => (router.canGoBack() ? router.back() : router.replace('/'));
 const anaya = () => (router.canGoBack() ? router.back() : router.replace('/mulakat'));
@@ -80,6 +93,7 @@ const konuOf = (k: Konu) => KONULAR.find((x) => x.k === k) ?? KONULAR[0];
 const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 
 export default function MulakatEkrani() {
+  useMulakatIstatistigi();
   const acik = useKisiselOzellik('mulakat');
   const { premium, yukleniyor } = useUyelik();
   const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string; giris?: string; calis?: string; konular?: string; gelisim?: string }>();
@@ -193,7 +207,7 @@ function SecimEkrani({ eski, onBitti }: { eski: Secim | null; onBitti: (s: Secim
 }
 
 /** Ana ekrandaki bir menü satırı (17 Ara, başkan: "menü gibi, başlık başlık olsun"). */
-function MenuSatiri({ no, ikon, baslik, alt, sag, onPress }: { no?: number; ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; baslik: string; alt: string; sag?: string; onPress: () => void }) {
+function MenuSatiri({ one, no, ikon, baslik, alt, sag, onPress }: { one?: boolean; no?: number; ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; baslik: string; alt: string; sag?: string; onPress: () => void }) {
   return (
     <Bas
       onPress={() => {
@@ -202,9 +216,9 @@ function MenuSatiri({ no, ikon, baslik, alt, sag, onPress }: { no?: number; ikon
       }}
       accessibilityRole="button"
       accessibilityLabel={`${no ? `${no}. adım, ` : ''}${baslik}. ${alt}`}
-      style={s.menuSatir}>
+      style={[s.menuSatir, one && s.menuSatirOne]}>
       <View style={s.menuIkon}>
-        <MaterialCommunityIcons name={ikon} size={24} color={R.altinKoyu} />
+        <MaterialCommunityIcons name={ikon} size={one ? 32 : 24} color={R.altinKoyu} />
         {no ? (
           <View style={s.menuNo}>
             <Yazi boyut={11} agirlik="cokKalin" renk={R.beyaz}>
@@ -214,10 +228,10 @@ function MenuSatiri({ no, ikon, baslik, alt, sag, onPress }: { no?: number; ikon
         ) : null}
       </View>
       <View style={s.esnek}>
-        <Yazi boyut={16} agirlik="cokKalin">
+        <Yazi boyut={one ? 19 : 16} agirlik="cokKalin">
           {baslik}
         </Yazi>
-        <Yazi boyut={13} renk={R.soluk}>
+        <Yazi boyut={one ? 14 : 13} renk={R.soluk}>
           {alt}
         </Yazi>
       </View>
@@ -276,6 +290,18 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
       </Bas>
 
+      <View style={s.gelisiyor} accessible>
+        <MaterialCommunityIcons name="hammer-wrench" size={30} color={R.altinKoyu} />
+        <View style={s.esnek}>
+          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu}>
+            Geliştirmelerimiz devam ediyor
+          </Yazi>
+          <Yazi boyut={14.5} agirlik="yari">
+            Bu bölümü en kısa sürede en mükemmel hâline ulaştıracağız. Gördüğün hatayı aşağıdan bize yaz.
+          </Yazi>
+        </View>
+      </View>
+
       {/* MÜLAKATA GİR üstte (17 Ara, başkan: "altta sönük kalmış, üstteki boşluğa dikkat çekecek şekilde koy") */}
       <Bas
         onPress={() => {
@@ -316,7 +342,11 @@ function AnaEkran({ secim }: { secim: Secim }) {
           alt="Bilgilerini yaz, komisyona kendini nasıl tanıtacağını öğren"
           onPress={() => router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1')}
         />
+      </View>
+      {/* 3 ve 4 ayrı kutularda, sorular en belirgini (17 Ara, başkan) */}
+      <View style={[s.menu, s.menuOne]}>
         <MenuSatiri
+          one
           no={3}
           ikon="format-list-bulleted"
           baslik="Sorular ve örnek cevaplar"
@@ -324,6 +354,8 @@ function AnaEkran({ secim }: { secim: Secim }) {
           sag={kilitli ? `${liste.length} soru` : `${biten}/${liste.length}`}
           onPress={() => router.push('/mulakat?konular=1')}
         />
+      </View>
+      <View style={s.menu}>
         <MenuSatiri
           no={4}
           ikon="chart-line"
@@ -784,6 +816,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     if (zor) sorulariHazirla(Object.values(BASKI));
     return () => zorKomisyon.ayarla(false);
   }, [zor]);
+  useEffect(() => void mulakatBasladi(!!zor), [zor]);
   const araya = (premium && !deneme) || !!zor;
   // CANLI SOHBET (başkan, 17 Ara): zor komisyonda tek dokunuşla başlar; soru biter bitmez dinler, susunca sıradakine geçer.
   // Puan ve örnek cevaplar en sonda topluca gösterilir; ek soru, verilen cevaba göre o an seçilir.
@@ -801,6 +834,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     kayit.current = { k: [...kayit.current.k, k], p: [...kayit.current.p, x] };
     gecler.current = [...gecler.current, gec];
     setSayi(kayit.current.k.length);
+    if (x) void cevapVerildi();
     return kayit.current.p;
   };
   const [ozel, setOzel] = useState<string | null>(null);
@@ -811,13 +845,12 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     const g = girisSorusu(secim.gecis, secim.brans, bransAdi(secim.brans));
     return ozel ? { ...g, ornek: ozel } : g;
   }, [secim, ozel]);
-  const girisEk = useMemo(() => GIRIS_TAKIP[Math.floor(Math.random() * GIRIS_TAKIP.length)], []);
   // "Komisyona sormak istediğin bir şey var mı?" sorusu kalktı (başkan, 17 Ara); mülakat kapanış sözüyle biter.
   const kapanis = null as MulakatSorusu | null;
   useEffect(() => {
     if (deneme) void denemeKullan();
     // GEÇ SES (başkan): bütün zarflar ve sesleri en başta hazırlanır; kişi kendini tanıtırken iner.
-    sorulariHazirla([giris.soru, ZARF_DAVETI, girisEk, ...(kapanis ? [kapanis.soru] : [])]);
+    sorulariHazirla([giris.soru, ZARF_DAVETI, ...GIRIS_TAKIP, ...(kapanis ? [kapanis.soru] : [])]);
     let iptal = false;
     void zarfDagit(secim, null, null, ZARF_SAYISI * 4).then((x) => {
       if (iptal) return;
@@ -827,9 +860,9 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     return () => {
       iptal = true;
     };
-  }, [deneme, secim, giris, girisEk, kapanis]);
+  }, [deneme, secim, giris, kapanis]);
   /** Ek soru varsa onu sor, yoksa doğrudan devam et. */
-  const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void, gec?: Promise<CevapPuani | null>, kesti?: boolean) => {
+  const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void, gec?: Promise<CevapPuani | null>, kesti?: boolean, soz?: string) => {
     const lp = kaydet(k, x, gec);
     // Hiç cevap yoksa ek soru sorulmaz ("Bu kadar mı?" boşluğa soruluyordu, başkan 17 Ara).
     if (!x) return devam(lp); // yazılı yolda da (Fırat 17 Ara: boş geçince "Bu kadar mı?" geliyordu)
@@ -838,7 +871,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     // Aynı mülakatta sorulmuş bir soru ek soru olarak yeniden gelmesin (17 Ara denetimi: "Kazanamazsan ne yaparsın?").
     const sorulan = new Set(kayit.current.k.map((q) => ekTemiz(q.soru)));
     const takip = k.takip.find((x) => !sorulan.has(ekTemiz(x)));
-    const t = zor ? (k.id === giris.id ? girisEk : baskiSec({ ...k, takip: takip ? [takip] : [] }, x)) : k.id === giris.id ? girisEk : takip;
+    const t = k.id === giris.id ? girisEkSec(soz ?? '', !!zor) : zor ? baskiSec({ ...k, takip: takip ? [takip] : [] }, x) : takip;
     // Baskı sorusunda örnek ve beklenen noktalar ilk sorununkidir: kişi cevabını toparlayıp yeniden anlatır.
     const baski = zor && Object.values(BASKI).includes(t ?? '');
     if (araya && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
@@ -897,7 +930,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
       />
     );
   if (adim === 'giris' && canli)
-    return <CanliKart key="giris" kart={giris} baslik="Zor komisyon" alt="Açılış sorusu" ilk onKapat={anaya} sert onBitti={(x, gec, kesti) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), gec, kesti)} />;
+    return <CanliKart key="giris" kart={giris} baslik="Zor komisyon" alt="Açılış sorusu" ilk onKapat={anaya} sert onBitti={(x, gec, kesti, soz) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), gec, kesti, soz)} />;
   if (adim === 'kapanis' && !kapanis) return <KapanisSozu zor={!!zor} onBitti={() => bitir(kayit.current.p)} />;
   if (adim === 'kapanis' && kapanis && canli)
     return <CanliKart key="kapanis" kart={kapanis} baslik="Zor komisyon" alt="Son soru" onKapat={anaya} onBitti={(x, gec) => bitir(kaydet(kapanis, x, gec))} />;
@@ -965,8 +998,8 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
       davet={tur === 0}
       canli={canli}
       onCevap={sonra}
-      // Son zarftan sonra ek soru ve kapanış sorusu gelebilir; "Mülakatı bitir" yalnız gerçekten biten yerde yazar (17 Ara başkan).
-      sonMetin={tur + 1 < ZARF_SAYISI ? 'Sıradaki zarf' : 'Devam'}
+      // Cevaptan sonra ek soru gelebilir; düğme olmayacak bir şey söylemesin (17 Ara başkan).
+      sonMetin="Devam"
     />
   );
 }
@@ -1320,6 +1353,8 @@ const dolguylaBitti = (m: string) => {
   return l.length > 0 && DOLGU.test(l[l.length - 1]);
 };
 /** Zor komisyon uzayan cevabı keser (sn): kısa soru / uzun soru. */
+/** Cevaptan sonra sıradaki soruya geçmeden önceki ara. */
+const GECIS_MS = 3500;
 const KES_SN = { kisa: 25, uzun: 40 };
 const kopyala = (l: string[]) =>
   Promise.all(
@@ -1354,7 +1389,7 @@ function NabizMik() {
   );
 }
 
-function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: { kart: MulakatSorusu; baslik: string; alt: string; onceki?: string; ilk?: boolean; sert?: boolean; onKapat: () => void; onBitti: (x: CevapPuani | null, gec?: Promise<CevapPuani | null>, kesti?: boolean) => void }) {
+function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: { kart: MulakatSorusu; baslik: string; alt: string; onceki?: string; ilk?: boolean; sert?: boolean; onKapat: () => void; onBitti: (x: CevapPuani | null, gec?: Promise<CevapPuani | null>, kesti?: boolean, soz?: string) => void }) {
   const kayit = useSesKaydi();
   const kayitRef = useRef(kayit);
   kayitRef.current = kayit;
@@ -1406,8 +1441,15 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
     }, sinir * 1000);
     return () => clearTimeout(z);
   }, [suruyor, gonderildi, sinir, kesSn]);
-  // Gönderilince "Cevabın alındı" 1,5 sn ekranda kalır; okunmadan sıradaki soruya geçmesin (17 Ara başkan).
-  const beklet = (f: () => void) => setTimeout(f, 1500);
+  // Gönderilince "Cevabın alındı" ekranda kalır; okunmadan sıradaki soruya geçmesin (17 Ara başkan).
+  const ekranda = useRef(true);
+  useEffect(() => {
+    ekranda.current = true;
+    return () => {
+      ekranda.current = false;
+    };
+  }, []);
+  const beklet = (f: () => void) => setTimeout(() => ekranda.current && f(), GECIS_MS);
   // Kayıt kapandı: telefonun puanı hemen, yapay zekânınki arkada.
   useEffect(() => {
     if (!gonderildi || bitti.current || kayit.durum === 'kayit') return;
@@ -1429,10 +1471,10 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
         .catch(() => ilkPuan);
       // Kopyalar bitmeden ekran kapanırsa asıl kayıt silinir; önce kopya, sonra sıradaki soru.
       void kopya.then(
-        () => beklet(() => onBitti(ilkPuan, gec, kesti.current)),
-        () => beklet(() => onBitti(ilkPuan, undefined, kesti.current)),
+        () => beklet(() => onBitti(ilkPuan, gec, kesti.current, metin)),
+        () => beklet(() => onBitti(ilkPuan, undefined, kesti.current, metin)),
       );
-    } else beklet(() => onBitti(ilkPuan, undefined, kesti.current));
+    } else beklet(() => onBitti(ilkPuan, undefined, kesti.current, metin));
   }, [gonderildi, kayit, metin, kart, dinleAcik, izin, onBitti]);
   // ERKEN GÖNDERME KİLİDİ (17 Ara, Bahattin): soru biter bitmez kayıt kendiliğinden başlıyor, "Cevap ver" düğmesi
   // aynı yerde "Yanıtını gönder"e dönüyor. İkinci dokunuş boş cevabı gönderip sıradaki soruya geçiriyordu.
@@ -1450,10 +1492,17 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
     if (suruyor) {
       setGonderildi(true);
       void kayit.bitir();
-    } else if (kayit.durum === 'hazir') setGonderildi(true);
-    else ac();
+    } else if (yarim) setGonderildi(true);
+    else {
+      // "Cevap ver" her zaman dinlemeyi başlatır; konuşulmamış kayıt asla gönderilmez (17 Ara, başkan).
+      acildi.current = true;
+      ses.sus();
+      void kayit.baslat(kelimeSay(metin) > 0);
+    }
   };
-  const yarim = kayit.kesildi && kayit.durum === 'hazir' && !gonderildi;
+  // Telefon dinlemeyi kendiliğinden kapattıysa (uygulamadan çıkıldı ya da uzun sessizlik) söylenenler durur, devam edilebilir.
+  const yarim = kayit.durum === 'hazir' && !gonderildi && kelimeSay(metin) > 0;
+  const duyulmadi = kayit.durum === 'hazir' && !gonderildi && kelimeSay(metin) === 0;
   return (
     <YeniSayfa
       baslik={baslik}
@@ -1497,6 +1546,14 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
           Bu gerçeğine en yakın mülakat. Bir kez başlat, gerisi akar. Komisyon düşünmeni beklemez: soru biter bitmez dinler, susunca sıradakine geçer, uzatırsan lafını keser. Puanın ve örnek cevaplar en sonda.
         </Yazi>
       ) : null}
+      {basladi && !suruyor && !gonderildi && !yarim && !kayit.hata ? (
+        <Kart style={s.mikKart}>
+          <MaterialCommunityIcons name={duyulmadi ? 'microphone-off' : ses.soruldu ? 'microphone' : 'account-voice'} size={34} color={R.altinKoyu} />
+          <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta} accessibilityLiveRegion="polite">
+            {duyulmadi ? 'Seni duyamadık. "Cevap ver"e dokun, yeniden dinleyelim.' : ses.soruldu ? 'Mikrofon açılıyor' : 'Komisyon soruyor. Soru bitince seni dinlemeye başlarız.'}
+          </Yazi>
+        </Kart>
+      ) : null}
       {suruyor ? (
         <Kart style={s.mikKart}>
           <NabizMik />
@@ -1518,7 +1575,10 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
       {gonderildi ? (
         <Kart style={s.mikKart}>
           <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta} accessibilityLiveRegion="polite">
-            {kesti.current ? 'Komisyon sözünü kesti, süre doldu' : 'Cevabın alındı'}
+            {kelimeSay(metin) === 0 && TANIMA_VAR ? 'Cevabını duyamadık' : kesti.current ? 'Süre doldu, komisyon sözünü kesti' : 'Cevabın alındı'}
+          </Yazi>
+          <Yazi boyut={14} renk={R.soluk} style={s.orta}>
+            Birazdan devam ediyoruz.
           </Yazi>
           {metin ? (
             <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]} numberOfLines={4}>
@@ -1533,7 +1593,7 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
             Konuşman yarıda kaldı
           </Yazi>
           <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
-            Uygulamadan çıktığın için kayıt durdu. Söylediklerin duruyor.
+            Dinleme durdu ama söylediklerin duruyor. Devam edebilir ya da böyle gönderebilirsin.
           </Yazi>
           <Dugme tur="ikinci" ikon="microphone" metin="Kaldığın yerden devam et" onPress={() => void kayit.baslat(true)} />
         </Kart>
@@ -1952,6 +2012,10 @@ function CevapDinle({ dosya }: { dosya: string }) {
 
 function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kilitli: boolean; calis: boolean }) {
   const kart = sorular(secim).find((k) => k.id === id);
+  const gorulen = kart && !kilitli && !calis ? kart.id : null;
+  useEffect(() => {
+    if (gorulen) void soruAcildi(gorulen);
+  }, [gorulen]);
   if (!kart) return <Redirect href="/mulakat" />;
   // ÖNCE CEVABI GÖR (17 Ara, başkan): soruya dokununca örnek cevap ve kuruluş açılır; komisyonla çalışmak isteğe bağlı.
   if (!calis || kilitli)
@@ -2143,6 +2207,9 @@ const s = StyleSheet.create({
   puanSatirIc: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   sesHata: { gap: 8, padding: 16, borderRadius: 18, backgroundColor: '#B3261E', borderWidth: 1, borderColor: '#8C1D18' },
   sesHataUst: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  menuSatirOne: { minHeight: 96, paddingVertical: 18 },
+  menuOne: { borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
+  gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 16, borderRadius: 20, borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
   menuIkon: { width: 40, alignItems: 'center' },
   menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },

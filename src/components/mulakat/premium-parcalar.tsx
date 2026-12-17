@@ -263,7 +263,7 @@ export function GelisimCizelgesi({ provalar, kilitli }: { provalar: Prova[]; kil
   );
 }
 
-const KOMISYON = require('../../../assets/images/mulakat-komisyon.webp');
+const KOMISYON = require('../../../assets/images/mulakat-heyet.webp');
 /** Premium mülakatta olanlar (17 Ara, başkan: "premium'da neler olduğunu görebilsinler"). Yalnız gerçekten olanı yaz. */
 export const PREMIUM_MULAKAT: { ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; ad: string; metin: string }[] = [
   { ikon: 'account-voice', ad: 'Komisyon araya girer', metin: 'Her cevabından sonra komisyon bir ek soru sorar. Gerçek mülakattaki gibi ezberin değil, hazırlığın ölçülür.' },

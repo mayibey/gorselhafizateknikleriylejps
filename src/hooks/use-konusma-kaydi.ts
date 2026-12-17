@@ -56,6 +56,11 @@ export function useKonusmaKaydi(): SesKaydi {
   const sure0 = useRef(0);
   const sonSaniye = useRef(0);
   const istenen = useRef(false);
+  /**
+   * Bu kayıt açıldı mı? Telefonun tanıma haberleri ORTAKTIR: önceki sorunun geç gelen "bitti" haberi yeni soruya da düşer.
+   * Bakılmazsa yeni soru konuşulmadan "cevaplanmış" sayılıyordu: dinlemiyor, "Cevap ver"e basınca geçiyordu (17 Ara, başkan).
+   */
+  const aktif = useRef(false);
   const cihazda = useRef(Platform.OS === 'ios');
   const ustUste = useRef(0);
   const mesgul = useRef(false);
@@ -93,16 +98,17 @@ export function useKonusmaKaydi(): SesKaydi {
     const abone = [
       M.addListener('result', (e) => {
         const t = e.results[0]?.transcript ?? '';
-        if (!t) return;
+        if (!t || !aktif.current) return;
         ustUste.current = 0;
         konusma.current = sonucEkle(konusma.current, t, e.isFinal);
         yaz();
       }),
       M.addListener('volumechange', (e) => {
+        if (!aktif.current) return;
         seviye.current.push({ t: Date.now() - kayma.current, v: e.value });
       }),
       M.addListener('audioend', (e) => {
-        if (e.uri) dosyalar.current = [...dosyalar.current, e.uri];
+        if (e.uri && aktif.current) dosyalar.current = [...dosyalar.current, e.uri];
       }),
       M.addListener('error', (e) => {
         if (!istenen.current || GECICI.has(e.error)) return;
@@ -120,6 +126,7 @@ export function useKonusmaKaydi(): SesKaydi {
         );
       }),
       M.addListener('end', () => {
+        if (!aktif.current) return;
         konusma.current = kapat(konusma.current);
         yaz();
         if (istenen.current && ustUste.current < 5) {
@@ -181,9 +188,11 @@ export function useKonusmaKaydi(): SesKaydi {
       istenen.current = true;
       setSaniye(sure0.current);
       setDurum('kayit');
+      aktif.current = true;
       ac();
     } catch {
       istenen.current = false;
+      aktif.current = false;
       setDurum('bos');
       setHata('Mikrofon açılamadı. Bir daha dene.');
     } finally {
