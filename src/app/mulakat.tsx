@@ -357,6 +357,9 @@ function GirisSecimi() {
     }, []),
   );
   const [tanit, setTanit] = useState(false);
+  const dinleAcik = useKisiselOzellik('mulakat-dinle');
+  const [izin, setIzin] = useDinletmeIzni();
+  const [izinSor, setIzinSor] = useState(false);
   const normal = () => {
     hafifDokun();
     if (!kilitli) return router.replace('/mulakat?zarf=1');
@@ -416,6 +419,36 @@ function GirisSecimi() {
           </Yazi>
         ) : null}
       </Bas>
+      {dinleAcik && !kilitli ? (
+        <View style={s.dinleAyar}>
+          <MaterialCommunityIcons name="robot-outline" size={24} color={R.altinKoyu} />
+          <View style={s.esnek}>
+            <Yazi boyut={15} agirlik="cokKalin">
+              Yapay zekâ değerlendirmesi
+            </Yazi>
+            <Yazi boyut={13} renk={R.soluk}>
+              {izin
+                ? 'Açık. Cevaplarını Google yapay zekâsı dinler, eksiklerini ayrıntılı yazar.'
+                : izin === false
+                  ? 'Kapalı. Puanını telefon hesaplar, değerlendirme daha kısa olur.'
+                  : 'İlk cevabından önce sorulacak.'}
+            </Yazi>
+          </View>
+          <Bas onPress={() => setIzinSor(true)} accessibilityRole="button" accessibilityLabel="Yapay zekâ değerlendirmesini değiştir" hitSlop={10}>
+            <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
+              {izin ? 'Kapat' : 'Aç'}
+            </Yazi>
+          </Bas>
+        </View>
+      ) : null}
+      <IzinPenceresi
+        acik={izinSor}
+        onKapat={() => setIzinSor(false)}
+        onSec={(v) => {
+          setIzinSor(false);
+          setIzin(v);
+        }}
+      />
       {kilitli ? <Dugme tur="sade" kucuk ikon="star-circle-outline" metin="Premium mülakatta neler var?" onPress={() => setTanit(true)} /> : null}
     </YeniSayfa>
   );
@@ -1029,12 +1062,12 @@ const sure = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, 
 
 function IzinPenceresi({ acik, onKapat, onSec, kapanmaz }: { acik: boolean; onKapat: () => void; onSec: (v: boolean) => void; kapanmaz?: boolean }) {
   return (
-    <Pencere acik={acik} onKapat={onKapat} kapanmaz={kapanmaz} baslik="Cevabını yapay zekâ dinlesin">
+    <Pencere acik={acik} onKapat={onKapat} kapanmaz={kapanmaz} baslik="Cevabını yapay zekâ da değerlendirsin mi?">
       <Yazi boyut={15} style={s.karneNeden}>
-        Sesli cevabın Google’ın yapay zekâsına gönderilir. Güçlü yanlarını, eksiklerini ve neyi eklemen gerektiğini söyler. Kaydını biz saklamayız.
+        Konuştuğun cevabı Google’ın yapay zekâsı dinler. Neyi iyi anlattığını, neyi eksik bıraktığını ve nasıl düzelteceğini yazar. Ses kaydın bizde saklanmaz.{'\n\n'}İstemezsen de mülakat yaparsın. O zaman puanını telefon kendisi hesaplar, değerlendirme daha kısa olur. Bu seçimi sonra Mülakata gir ekranından değiştirebilirsin.
       </Yazi>
-      <Dugme metin="İzin veriyorum" onPress={() => onSec(true)} />
-      <Dugme tur="sade" kucuk metin="İzin vermeden devam et" onPress={() => onSec(false)} />
+      <Dugme metin="Evet, değerlendirsin" onPress={() => onSec(true)} />
+      <Dugme tur="sade" kucuk metin="Hayır, gerek yok" onPress={() => onSec(false)} />
     </Pencere>
   );
 }
@@ -1090,15 +1123,8 @@ function KayitKarti({ kayit, dinleAcik, izin, onIzin, onBasla }: { kayit: SesKay
       ) : null}
       {kayit.dinlenir ? <DinleDugmesi kayit={kayit} /> : null}
       <Yazi boyut={13} renk={kayit.hata ? R.kirmiziKoyu : R.soluk} style={s.orta}>
-        {kayit.hata ?? (dinleAcik && izin ? 'Bitirince kaydın Google yapay zekâsına dinletilir, değerlendirmen birkaç saniyede çıkar. Kaydını biz saklamayız, telefonundaki de sorudan çıkınca silinir.' : 'Bitirince değerlendirmen hemen çıkar. Sesin bir yere gönderilmez, sorudan çıkınca silinir.')}
+        {kayit.hata ?? (dinleAcik && izin ? 'Cevabını gönderince yapay zekâ dinler, değerlendirmen birkaç saniyede çıkar.' : 'Cevabını gönderince puanın hemen çıkar. Sesin hiçbir yere gönderilmez.')}
       </Yazi>
-      {dinleAcik && izin != null && !suruyor ? (
-        <Bas onPress={() => setSor(true)} accessibilityRole="button" hitSlop={10} style={s.izinBag}>
-          <Yazi boyut={13.5} agirlik="kalin" renk={R.yesil}>
-            {izin ? 'Yapay zekâ dinlemesini kapat' : 'Yapay zekâ dinlesin, daha ayrıntılı değerlendirsin'}
-          </Yazi>
-        </Bas>
-      ) : null}
       <IzinPenceresi acik={sor} onKapat={() => setSor(false)} onSec={sec} />
     </Kart>
   );
@@ -1598,13 +1624,6 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               {kayit.hata}
             </Yazi>
           ) : null}
-          {tekDugme && !suruyor && dinleAcik && izin != null ? (
-            <Bas onPress={() => setIzinSor(true)} accessibilityRole="button" hitSlop={10} style={[s.izinBag, { alignSelf: 'center' }]}>
-              <Yazi boyut={13.5} agirlik="kalin" renk={R.yesil}>
-                {izin ? 'Yapay zekâ dinlemesini kapat' : 'Yapay zekâ dinlesin, daha ayrıntılı değerlendirsin'}
-              </Yazi>
-            </Bas>
-          ) : null}
           {tekDugme ? (
             <IzinPenceresi
               acik={izinSor}
@@ -1630,7 +1649,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           {kayit.durum === 'bos' && !yazdi ? (
             <Kart style={s.aralikli}>
               <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
-                Sistem neye bakacak?
+                Cevabında nelere bakılır?
               </Yazi>
               {BAKILAN.map((x) => (
                 <Madde key={x} metin={x} />
@@ -1912,6 +1931,7 @@ const s = StyleSheet.create({
   soruAlt: { marginTop: -6 },
   secenek: { gap: 8, padding: 16, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.kart, ...golge },
   secenekZor: { borderColor: '#E8B4AE' },
+  dinleAyar: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 16, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart },
   secenekUst: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   komisyonUst: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   komisyonKucuk: { width: 108, height: 64, borderRadius: 12 },

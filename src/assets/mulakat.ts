@@ -78,7 +78,7 @@ export const TURLER: { k: Tur; ad: string; ikon: 'account-tie-outline' | 'book-o
     hata: 'Ezberlenmiş metni tek tonda okumak. Komisyon araya girip soru sorduğunda ezber bozulur.',
   },
   {
-    k: 'metin', ad: 'Okuduğunu özetleme', ikon: 'book-open-page-variant-outline',
+    k: 'metin', ad: 'Parça okuma ve özetleme', ikon: 'book-open-page-variant-outline',
     istenen: 'Kısa bir parçayı okuyup ana fikrini kendi cümlelerinle anlatman.',
     yontem: ['Parçayı bir kez baştan sona oku.', 'Kendine "bu parça tek cümlede ne diyor?" diye sor.', 'Önce ana fikri, sonra iki destekleyici bilgiyi söyle.', 'Günlük hayattan ya da görevden bir örnekle bitir.'],
     hata: 'Parçadaki cümleleri sırayla tekrar etmek. Senden istenen özet ve yorumdur.',
