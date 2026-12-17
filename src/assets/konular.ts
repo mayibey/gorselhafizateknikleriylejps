@@ -1003,7 +1003,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sözcüğün anlamları",
     "metin": "Gerçek anlam, sözcüğün akla ilk gelen anlamıdır. \"Ocakta su kaynıyor\" cümlesinde kaynamak gerçek anlamdadır. Sözcük zamanla buna bağlı yeni anlamlar kazanabilir.\n\"Şişenin ağzı\" sözündeki ağız yan anlamdadır, çünkü biçim benzerliği sürer. Mecaz anlamda ise sözcük gerçek anlamından bütünüyle uzaklaşır. \"Bana çok soğuk davrandı\" cümlesinde hava ya da buz yoktur. Soğuk burada ilgisiz demektir.\nTerim anlam, bir bilim, sanat veya meslek dalına özgü anlamdır. \"Üçgenin iki kenarı eşittir\" cümlesinde kenar bir matematik terimidir. Doğru şıkkı bulmak için kendinize iki soru sorun.\nBu şeyi görebilir ya da dokunabilir miyim? Cevap evetse anlam çoğunlukla gerçektir. Bu söz yalnız bir meslekte mi böyle kullanılıyor? Cevap evetse sözcük terimdir.",
     "civi": "Elinizi yakan soğuk gerçektir, yüzünüze gülmeyen insanın soğukluğu mecazdır. Meslek dilindeki özel anlam ise terimdir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_1.webp"
    },
    {
     "no": 2,
@@ -3347,7 +3347,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "5 Haziran 1926",
     "metin": "Musul, Misak-ı Millî sınırları içindeydi ve petrol bakımından zengindi. İngiltere bu bölgeyi bırakmak istemedi. Lozan'da anlaşma sağlanamayınca konu iki ülkenin görüşmesine bırakıldı.\nİstanbul'da yapılan Haliç Konferansı'ndan da sonuç çıkmadı. Sorun Milletler Cemiyetine gitti. Türkiye o sırada bu kuruluşun üyesi değildi, İngiltere ise etkili bir üyeydi. Karar bu yüzden aleyhimize çıktı.\nAynı günlerde doğuda Şeyh Sait Ayaklanması yaşandı ve ordunun eli zayıfladı. Sonunda 5 Haziran 1926'da Ankara Antlaşması imzalandı. Musul, İngiliz yönetimindeki Irak'a kaldı.\nTürkiye'ye petrol gelirinin yüzde onu yirmi beş yıl süreyle verilecekti. Bugünkü Irak sınırımız bu antlaşmayla çizildi. Sınavda iki Ankara Antlaşması karıştırılır. 1921'deki Fransa ile, 1926'daki İngiltere ile yapıldı.",
     "civi": "Musul, Misak-ı Millî'den verilen bir tavizdir. Petrol kuyusunu gördüğünüzde İngiltere'yi ve 1926 yılını hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_2.webp"
    },
    {
     "no": 3,
@@ -3355,7 +3355,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1932 - 1934",
     "metin": "Türkiye dış politikada yurtta sulh cihanda sulh ilkesini izledi. Milletler Cemiyeti barışı korumak için kurulmuştu, bugünkü Birleşmiş Milletlere benzer. Türkiye bu kuruluşa kendisi başvurmadı, davet edildi ve 18 Temmuz 1932'de üye oldu. Bu davet, ülkemizin barışçı tutumuna duyulan güveni gösterir.\nO yıllarda Almanya ve İtalya yayılmaya hazırlanıyordu. Balkan ülkeleri sınırlarını korumak için birleşti. Balkan Antantı 9 Şubat 1934'te Atina'da imzalandı. Üyeleri Türkiye, Yunanistan, Romanya ve Yugoslavya'dır.\nBulgaristan komşularından toprak istediği için katılmadı. Arnavutluk da İtalya'nın etkisiyle dışarıda kaldı. Antant, batı sınırımızın güvenliğini sağladı. Sınavda genellikle üye olmayan ülke sorulur ve cevap Bulgaristan'dır.",
     "civi": "Balkan Antantı'nda Bulgaristan yoktur, çünkü komşularından toprak istiyordu. Antant batı sınırımızı, Sadabat ise doğu sınırımızı korudu.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_3.webp"
    },
    {
     "no": 4,
@@ -3363,7 +3363,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "20 Temmuz 1936",
     "metin": "Lozan, Boğazların yönetimini uluslararası bir komisyona vermişti ve burada asker bulundurmamız yasaktı. Bu durum egemenliğimizi sınırlıyordu. 1930'larda dünya silahlanmaya başladı.\nTürkiye bu değişikliği gösterdi ve sözleşmenin yeniden görüşülmesini istedi. İsteğini silahla değil, hukuk yoluyla dile getirdi. Montrö Sözleşmesi 20 Temmuz 1936'da imzalandı. Boğazlar Komisyonu kaldırıldı ve yetkileri Türkiye'ye geçti.\nTürkiye Boğazların iki yakasında asker bulundurma hakkı kazandı. Ticaret gemileri barış zamanında serbestçe geçecekti. Savaş gemilerinin geçişine ise sınırlama getirildi.\nTürkiye kendisi savaştaysa geçiş konusunda istediği gibi davranabilir. Böylece Lozan'daki eksik giderildi. Sınavda fark şöyle sorulur. Lozan'da Boğazlar komisyondadır, Montrö'de ise Türkiye'dedir.",
     "civi": "Lozan Boğazları komisyona, Montrö Türkiye'ye verdi. Kız Kulesi'nin önünden geçen gemileri gördüğünüzde bu anahtarı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_4.webp"
    },
    {
     "no": 5,
@@ -3371,7 +3371,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "8 Temmuz 1937",
     "metin": "Türkiye, batı sınırını Balkan Antantı ile güvenceye aldı. Sıra doğu sınırına geldi. O yıllarda İtalya Habeşistan'a saldırmıştı ve Orta Doğu ülkeleri de kaygılıydı. Türkiye, İran, Irak ve Afganistan bir araya geldi.\nPakt 8 Temmuz 1937'de Tahran'daki Sadabat Sarayı'nda imzalandı ve adını bu saraydan aldı. Üyeler birbirlerinin sınırlarına saygı göstermeyi ve birbirlerine saldırmamayı kabul etti. İç işlerine karışmamak da verilen sözler arasındaydı. Sınavda iki pakt birbirine karıştırılır.\nBalkan Antantı'nda Yunanistan, Romanya ve Yugoslavya vardır. Sadabat Paktı'nda ise İran, Irak ve Afganistan vardır. İkisinde de bulunan tek ülke Türkiye'dir. Suriye bu pakta katılmadı, çünkü o sırada Fransız yönetimindeydi ve bağımsız değildi.",
     "civi": "Sadabat doğu komşularını, Balkan Antantı batı komşularını topladı. İran halısını gördüğünüzde Sadabat Paktı'nı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_5.webp"
    },
    {
     "no": 6,
@@ -3379,7 +3379,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1921 - 1939",
     "metin": "Hatay, Misak-ı Millî içindeydi. 1921'de Fransa ile yapılan Ankara Antlaşması'nda sınırımızın dışında kaldı. Ancak bölgeye özel bir yönetim tanındı ve Türkçe resmî dil sayıldı.\nFransa 1936'da Suriye'den çekilmeye karar verince Hatay'ın geleceği yeniden gündeme geldi. Atatürk konuyu şahsi meselesi saydı ve hasta hâliyle güneye giderek kararlılığını gösterdi. 2 Eylül 1938'de bağımsız Hatay Devleti kuruldu.\nDevlet başkanlığına Tayfur Sökmen seçildi. Hatay Meclisi 1939'da Türkiye'ye katılma kararı aldı. Böylece bugünkü Suriye sınırımız tamamlandı.\nSınavda tarihe dikkat edin. Hatay Devleti Atatürk hayattayken kuruldu. Katılma ise onun ölümünden sonra, 1939'da gerçekleşti. Hatay, ana vatana barış yoluyla katılan topraktır.",
     "civi": "Hatay önce devlet oldu, bir yıl sonra ana vatana katıldı. Künefe tepsisini gördüğünüzde 1938 ve 1939 yıllarını sırayla hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata6_6.webp"
    }
   ],
   "karisan": [

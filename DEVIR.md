@@ -7,8 +7,8 @@
 - **Düzelen:** sorular yanlış kanunun kartına gidiyordu; 3091 üç branşta yoktu; eski temada okunmayan yazılar; "0 GÜN" sayacı; İngilizce hata sayfası.
 - **Notlar ve öneri listesi:** `docs/GECE_NOTLARI_17ARA.md`. Başkan bakacak, kendiliğinden başlama.
 - **Er Meydanı soru bankasını YENİLEME** (1.491 soru geride): iki sürüm aynı maçta farklı soru görür; herkes 1.0.48'e geçince.
-- **Resim:** 697 ve 700 numaralı ChatGPT sekmeleri çiziyor. `baslik.py` bandı artık en üstten başlatıyor (harf artığı kalmasın). ata2-2 ve muh2-5 yeniden çizilecek. Her resim harf harf okunmadan bağlanmaz (Ğ ve İ sık bozuk).
-- **Video:** 162/163 bağlı, premium olmayana kapalı.
+- **Resim:** ChatGPT günlük çizim hakkı doldu (17 Ara 17:39 sonrası devam). Atatürk konuları (ata2-2 hariç) bitti; kalanlar tur1-3, tur4-2, tarih, coğrafya, güncel; istekler `gk/_tumu.json` ve `_ters.json`da, sekmeler kapatıldı. `baslik.py` bandı artık en üstten başlatıyor (harf artığı kalmasın). ata2-2 ve muh2-5 yeniden çizilecek. Her resim harf harf okunmadan bağlanmaz (Ğ ve İ sık bozuk).
+- **Video:** 163/163 bağlı, premium olmayana kapalı.
 - **Tarayıcı dersi:** sayfa betiği çıktısı gizli veri filtresine takılırsa çıktıyı değiştirip aşmaya çalışma, o bilgisiz devam et.
 
 ## 🌙 17 ARA GECE 2: GENEL KÜLTÜR, 56 KART DÜZELTMESİ, MAĞAZALAR (523d764)
