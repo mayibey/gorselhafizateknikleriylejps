@@ -114,8 +114,8 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     guclu.length = 0;
     eksik.unshift('Örnek cevabı aynen söyledin. Komisyon ezberi hemen anlar; aynı fikri kendi cümlelerinle anlat.');
   }
-  // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40, 30'un altı en çok 60.
-  const tavan = kopya ? 20 : bilgi ? 100 : n < 15 ? 40 : n < 30 ? 60 : 100;
+  // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40.
+  const tavan = kopya ? 20 : bilgi ? 100 : n < 15 ? 40 : 100;
   const toplam = !yazili ? null : Math.min(tavan, Math.max(0, Math.round(oran * 100) - ceza));
   const soz =
     toplam === null
