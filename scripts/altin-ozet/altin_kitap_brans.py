@@ -69,6 +69,12 @@ def ici(t):
     t = re.sub(r'\((m\.[^)]{1,24}|Ek m\.[^)]{1,20}|Geçici m\.[^)]{1,20})\)', r'<span class="mad">\1</span>', t)
     return t
 
+def hukum_html(t):
+    """Üç ve daha çok cümlelik uzun hüküm paragraf değil, cümle cümle liste basılır (metin aynı)."""
+    c = re.split(r'(?<=[a-zçğıöşü)”"*])\.(?=\s+[*“"(]*[A-ZÇĞİÖŞÜ0-9])\s+', t.strip())
+    if len(c) < 3 or len(t) < 230 or any(x.count('**') % 2 or x.count('(') != x.count(')') for x in c): return ici(t)
+    return '<ul class="hl">' + ''.join(f'<li>{ici(x if x.endswith(".") else x + ".")}</li>' for x in c) + '</ul>'
+
 def nokta_html(l):
     """- ★ çıkmış **Başlık** — hüküm (m.x) · **Ne demek:** ... · *Örnek:* ... · *Tuzak:* ..."""
     ham = re.sub(r'^\s*[-*•]\s+', '', l)
@@ -99,7 +105,7 @@ def nokta_html(l):
         if etiket: h += f'<span class="rozet">{etiket}</span>'
         if bas: h += f'<span class="nbas">{ici(bas)}</span>'
         h += '</div>'
-    if govde: h += f'<div class="ng">{ici(" · ".join(govde))}</div>'
+    if govde: h += f'<div class="ng">{hukum_html(" · ".join(govde))}</div>'
     for y in yani: h += f'<div class="ny"><span class="et">NE DEMEK</span>{ici(y)}</div>'
     for o in ornek: h += f'<div class="no"><span class="et">ÖRNEK</span>{ici(o)}</div>'
     for t in tuzak: h += f'<div class="nt"><span class="et">TUZAK</span>{ici(t)}</div>'
@@ -273,6 +279,8 @@ ul, ol {{ margin: 1.5mm 0 2.5mm; padding-left: 5.5mm; }} li {{ margin: .9mm 0; }
 .nbas {{ font-weight: 800; color: #0B1F3A; font-size: 10.6pt; }}
 .rozet {{ display: inline-block; font-size: 7.2pt; font-weight: 800; border-radius: 1.5mm; padding: .2mm 1.6mm; color: #fff; background: #C00000; margin-right: 1.8mm; vertical-align: 1px; letter-spacing: .04em; }}
 .ng {{ font-size: 10pt; }}
+ul.hl {{ margin: 0.6mm 0 0.6mm 0; padding-left: 4.2mm; }}
+ul.hl li {{ margin: 0 0 0.7mm 0; }}
 .mad {{ color: #B88917; font-weight: 700; font-size: 9.2pt; white-space: nowrap; }}
 .ny, .no, .nt {{ font-size: 9.4pt; margin-top: 1.2mm; padding: 1.2mm 2mm; border-radius: 1.2mm; }}
 .ny {{ background: #EEF3F8; color: #173B6B; }}

@@ -64,3 +64,5 @@ for l,xs in metin.items():
         if (l,e) not in bulunan and (y=='-' and e in hep or y!='-' and y not in hep): print('METİN BULUNAMADI',l,e[:90]); yok.add(str(l))
 print('kart',len(kart),'uygulanan',len(yap),'YOK',sorted(yok)); 
 if yok: sys.exit(1)
+import subprocess
+if '--kuru' not in sys.argv: subprocess.run([sys.executable,'-X','utf8',os.path.join(os.path.dirname(os.path.abspath(__file__)),'kutu_dili.py'),'--yaz'],check=True,stdout=subprocess.DEVNULL)
