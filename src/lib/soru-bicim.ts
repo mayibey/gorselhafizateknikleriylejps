@@ -132,3 +132,30 @@ export function soruAyir(metin: string): SoruBolum {
   const [govdeKaynak, govdeGeri] = govde ? kaynakAyir(govde) : ['', ''];
   return { govdeKaynak, govde: govdeGeri, soruKaynak, soru: olumsuzBol(soruGeri), sonra };
 }
+
+/**
+ * YENİ TEMA VURGUSU (17 Ara, başkan: "sorular düz tek renk olmasın, mantıklı renklensin").
+ * Soru cümlesinin içinde: soru kelimesi (hangisidir, kaçtır…), sayı/süre (3 ay, %10, 5 yıl) ve
+ * sınır sözleri (en az, en fazla, sadece…) ayrılır. Olumsuz ve boşluk vurgusu ayrıca yapılır. Veriye dokunulmaz.
+ */
+export type VurguTur = 'soru' | 'olcu';
+export type VurguParca = { metin: string; tur?: VurguTur };
+const H = 'A-Za-zÇĞİÖŞÜçğıöşüâîûÂÎÛ';
+const SORU_KELIME = `hangisidir|hangisi|hangisinde|hangisine|hangisini|hangisiyle|hangileridir|hangileri|hangi|kaçtır|kaçıncı|kaç|kimdir|kime|kimin|kimler|nedir|ne kadardır|ne kadar|ne zaman|nerede|nereye`;
+const BIRIM = `gün|ay|yıl|saat|dakika|hafta|kat|kişi|yaş|TL|lira|metre|km|gram|kilo`;
+const OLCU = `\\d+(?:[.,]\\d+)*(?:\\s?(?:${BIRIM})[${H}]*)?|%\\s?\\d+(?:[.,]\\d+)?|en az|en fazla|en çok|en geç|en erken|en uzun|en kısa|yalnızca|sadece|hariç|derhâl|derhal|birlikte|doğru olan|doğru|tamamı`;
+const VURGU = new RegExp(`(^|[^${H}\\d])(${SORU_KELIME}|${OLCU})(?![${H}])`, 'g');
+const SORU_RE = new RegExp(`^(?:${SORU_KELIME})$`);
+
+export function vurguBol(s: string): VurguParca[] {
+  const out: VurguParca[] = [];
+  let son = 0;
+  for (const m of s.matchAll(VURGU)) {
+    const i = (m.index ?? 0) + m[1].length;
+    if (i > son) out.push({ metin: s.slice(son, i) });
+    out.push({ metin: m[2], tur: SORU_RE.test(m[2]) ? 'soru' : 'olcu' });
+    son = i + m[2].length;
+  }
+  if (son < s.length) out.push({ metin: s.slice(son) });
+  return out;
+}
