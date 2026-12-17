@@ -40,7 +40,8 @@ def telefon(ekran,sure,cik,alt,vid=None,vss=0,ses=None,sss=0):
 def dikey(src,ss,sure,cik,alt,alt_t=0.3,kirp=None):
     v=f"[0:v]{kirp+',' if kirp else ''}scale=1080:1920:flags=lanczos,fps=30[v];[v][1:v]overlay=enable='gte(t,{alt_t})'[o];[0:a]aresample=44100,apad[a]"
     f('-ss',str(ss),'-i',src,'-i',alt,'-filter_complex',v,'-map','[o]','-map','[a]','-t',str(sure),*A,cik)
-dikey('kekeme2.mp4',0,5.5,'s2.mp4','d2.png',0.3)
+# 17 Ara (başkan): odayı gösterme, yüze yaklaş; ışık evdeki sıcak ışığa yaklaşsın.
+dikey('kekeme2.mp4',0,5.5,'s2.mp4','d2.png',0.3,kirp='crop=480:853:96:40,eq=brightness=-0.03:saturation=0.95,colorbalance=rm=0.05:bm=-0.05,vignette=PI/4.5')
 dikey('acilma.mp4',0.4,3.2,'s3.mp4','d3.png',0.6)
 telefon(HAM+'16b-zayif.png',2.8,'s4.mp4','n2.png')
 dikey('acilma.mp4',3.8,3.6,'s5.mp4','n1.png',0.3)
@@ -49,7 +50,7 @@ telefon(HAM+'15-egitim.png',4.4,'s7.mp4','n3.png',vid='yarbay-soru-rutbeli.mp4',
 dikey('cevap1.mp4',0.8,6.9,'s8.mp4','n4.png',0.5)
 dikey('cevap2.mp4',0,8.0,'s9.mp4','n5.png',0.5)
 telefon(HAM+'17-iyi.png',3.2,'s10.mp4','n6.png')
-f('-i','p6.mp4','-f','lavfi','-t','3.6','-i','anullsrc=r=44100:cl=stereo','-filter_complex','[0:v]fps=30[o]','-map','[o]','-map','1:a','-t','3.6',*A,'s11.mp4')
+subprocess.run(['python','-X','utf8','kapanis.py'],check=True)  # hareketli kapanış -> s11.mp4
 L=['q1n.mp4','s2.mp4','s3.mp4','s4.mp4','s5.mp4','s6.mp4','s7.mp4','s8.mp4','s9.mp4','s10.mp4','s11.mp4']
 open('_liste4.txt','w').write(''.join(f"file {x}\n" for x in L))
 f('-f','concat','-safe','0','-i','_liste4.txt','-c','copy','_birlesik4.mp4')
