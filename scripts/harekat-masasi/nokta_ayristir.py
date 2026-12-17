@@ -27,12 +27,16 @@ def bolum(md, baslik_re):
 def noktalar(md, kid):
     out = []
     icerik = bolum(md, r'Altın noktalar')
+    sira = 0   # kart kimliği = eski sayaç. 17 Ara: "★ çıkmış (MEBS 2024) **…**" satırları eskiden hiç okunmuyordu (36 müşterek kart kayıptı);
+               # onlara ayrı kimlik ('12-4e1') verilir ki mevcut kimlikler, düzeltmeler ve kullanıcı ilerlemesi KAYMASIN.
     for satir in icerik.split('\n'):
         satir = satir.strip()
         if not satir.startswith('- '): continue
         govde = satir[2:]
         star = bool(re.match(r'★', govde))
         govde = re.sub(r'^★\s*(çıkmış|20\d\d(?:/\d+)?)?\s*', '', govde)
+        ek = re.match(r'\([^)]*\)\s*(?=\*\*)', govde)
+        if ek: govde = govde[ek.end():]
         mb = re.match(r'\*\*(.+?)\*\*\s*[—–-]\s*(.*)', govde, re.S)
         if not mb: continue
         baslik, kalan = mb.group(1).strip(), mb.group(2)
@@ -40,13 +44,15 @@ def noktalar(md, kid):
         hukum = parcalar[0]
         nd = o = t = ''
         for p in parcalar[1:]:
-            if '**Ne demek:**' in p: nd = p.split('**Ne demek:**', 1)[1]
-            elif '*Örnek:*' in p: o = p.split('*Örnek:*', 1)[1]
-            elif '*Tuzak:*' in p: t = p.split('*Tuzak:*', 1)[1]
+            if re.search(r'\*\*Ne demek[^*]*\*\*', p): nd = re.split(r'\*\*Ne demek[^*]*\*\*', p, maxsplit=1)[1]
+            elif re.search(r'\*Örnek[^*]*\*', p): o = re.split(r'\*Örnek[^*]*\*', p, maxsplit=1)[1]
+            elif re.search(r'\*Tuzak[^*]*\*', p): t = re.split(r'\*Tuzak[^*]*\*', p, maxsplit=1)[1]  # "*Tuzak (en sık):*" da okunur
         kalin = [temiz(x) for x in re.findall(r'\*\*(.+?)\*\*', hukum) if temiz(x)]
         mref = re.search(r'\((m\.[^)]+)\)\s*$', hukum.strip())
         kisa = (' · '.join(kalin) + (f' ({mref.group(1)})' if mref else '')) if kalin else ''
-        out.append({'i': f'{kid}-{len(out)}', 's': star, 'b': temiz(baslik), 'h': temiz(hukum), 'k': kisa,
+        if ek: ekn = sum(1 for x in out if x['i'].startswith(f'{kid}-{sira}e')) + 1; kim = f'{kid}-{sira}e{ekn}'
+        else: kim = f'{kid}-{sira}'; sira += 1
+        out.append({'i': kim, 's': star, 'b': temiz(baslik), 'h': temiz(hukum), 'k': kisa,
                     'nd': temiz(nd), 'o': temiz(o), 't': temiz(t), 'm': maddeler(hukum, kid)})
     return out
 

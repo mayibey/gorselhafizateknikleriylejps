@@ -1,0 +1,126 @@
+[42-0]
+B: Haşhaş ekilecek yerleri Cumhurbaşkanı belirler
+H: Haşhaş ekilecek, afyon ve kapsül üretilecek yerler her yıl **Cumhurbaşkanınca** tespit edilir. Karar en geç **1 Temmuz**'a kadar yayımlanır (m.2).
+N: Haşhaş her yerde serbestçe ekilemez. Nerelerde ekileceğine her yıl yeniden karar verilir.
+T: Yerleri "Tarım ve Orman Bakanlığının" belirleyeceği söylenir.
+[42-1]
+B: İzin belgesi
+H: İlan edilen yerlerde haşhaş ekecek kişi, ilgili kuruluştan **izin belgesi** almak zorundadır. Belge **bir üretim yılı** için geçerlidir ve **başkasına devredilemez** (m.2).
+N: Tarlanın ilan edilen bölgede olması yetmez. Çiftçi her yıl kendi adına yeni bir belge almalıdır.
+T: Belgenin birkaç yıl geçerli olduğu ya da devredilebileceği söylenir.
+[42-2]
+H: Ekim yapma, **tohumun toprağa ekilmesinden ürünün hasadına kadar** geçen sürenin tamamını kapsar (m.4).
+N: Yalnız tohum atmak değil, bitkiyi büyütmek ve sulamak da ekim sayılır. Bu süreçte yakalanan kişi ekim yapmış kabul edilir.
+T: Ekimin yalnız tohumun toprağa atıldığı an olduğu söylenir.
+[42-3]
+H: **İzinsiz** haşhaş eken kişi **1 yıldan 5 yıla kadar hapis** ve adli para cezası alır (m.4).
+N: Bu ceza, elinde hiç izin belgesi olmayan kişi içindir.
+O: İzin belgesi almadan tarlasına haşhaş eken çiftçi 1 yıldan 5 yıla kadar hapis cezasıyla karşılaşır.
+T: "6 aydan 3 yıla kadar" hapis cezası verilir; bu ceza, izni olduğu hâlde sınırı aşanlar içindir.
+[42-4]
+H: İzin belgesi olduğu hâlde **bilerek** belgede yazan alandan **fazla** veya **başka bir yerde** ekim yapan kişi **6 aydan 3 yıla kadar hapis** ve adli para cezası alır (m.4).
+N: Bu kişinin izni vardır ama iznin sınırını aşmıştır. Bu yüzden cezası hiç izni olmayandan hafiftir.
+T: İzinsiz ekenin cezası ile izin sınırını aşanın cezası yer değiştirir.
+[42-5]
+B: Ürünün eksik teslim edilmesi
+H: İzin belgesindeki miktardan **az** ham afyon veya kapsül teslim eden üreticiye, fiil suç oluşturmuyorsa **mahallî mülkî amir** idari para cezası verir. Ceza, eksik miktarın teslim anındaki baş alım fiyatının **iki mislidir** (m.4).
+N: Eksik teslim tek başına suç değil kabahattir, bu yüzden hapis değil idari para cezası verilir.
+T: Eksik teslimin hapis cezası gerektirdiği ya da cezayı mahkemenin vereceği söylenir.
+{42}
+Kısa kanun, iki soru tipi: **haşhaş ekimi** ile ilgili yetki (Cumhurbaşkanı, izin, 1 Temmuz) ve **cezalar** (izinsiz ekim 1-5 yıl, izinden fazla/farklı yer 6 ay-3 yıl, eksik teslim idari para cezası). => Kısa bir kanundur ve iki tür soru gelir. Birincisi **haşhaş ekiminde yetki** üzerinedir: ekilecek yerleri kim belirler, karar ne zamana kadar yayımlanır, izin belgesi ne kadar geçerlidir? İkincisi **cezalar** üzerinedir: izinsiz eken, izin sınırını aşan ve ürünü eksik teslim eden kişi hangi cezayı alır?
+| Eksik teslim | Eksik değerin 2 misli İPC (mülkî amir) | => | Eksik teslim | Eksik miktarın baş alım fiyatının iki misli idari para cezası |
+| Ekim yerleri ve kişileri | Cumhurbaşkanı | => | Ekim yapılacak yerler | Cumhurbaşkanı |
+| İzin, alım, kontrol | Toprak Mahsulleri Ofisi | => | İzin belgesi | İlgili kuruluş |
+"Haşhaş ekim yerlerini Tarım Bakanlığı belirler." → **Cumhurbaşkanı** (m.1). => "Haşhaş ekilecek yerleri Tarım ve Orman Bakanlığı belirler." → **Cumhurbaşkanı** belirler (m.2).
+"Ekim sadece tohum atma anıdır." → Tohumdan **hasada** kadar (m.2). => "Ekim yalnız tohumun atıldığı andır." → Tohumdan **hasada** kadar geçen sürenin tamamıdır (m.4).
+"İzinsiz ekim 6 ay-3 yıl." → **1-5 yıl**; izni aşan 6 ay-3 yıl (m.4). => "İzinsiz ekimin cezası 6 aydan 3 yıla kadar hapistir." → **1 yıldan 5 yıla kadar** hapistir; 6 ay-3 yıl, izin sınırını aşanın cezasıdır (m.4).
+"Eksik teslim edene hapis verilir." → **İdari para cezası** (2 misli, mülkî amir) (m.4). => "Eksik teslim edene hapis cezası verilir." → Mülkî amir, iki misli **idari para cezası** verir (m.4).
+[43-0]
+B: İl spor güvenlik kurulu
+H: İl spor güvenlik kuruluna **vali veya görevlendireceği vali yardımcısı** başkanlık eder. Kurulda belediye başkanlığı, **il jandarma komutanlığı**, il emniyet müdürlüğü, gençlik ve spor, sağlık ve millî eğitim müdürlükleri, ilgili federasyon ve amatör spor kulüpleri konfederasyonu temsilcileri, valinin belirleyeceği bir hukukçu ve stat güvenliğinden sorumlu yönetim kurulu üyeleri bulunur. İlçe kuruluna **kaymakam** başkanlık eder (m.4).
+N: Vali kurula kendisi başkanlık edebilir ya da bir vali yardımcısını görevlendirebilir. Jandarma bu kurulda temsil edilir.
+T: Başkanın "il emniyet müdürü" olduğu ya da jandarmanın kurulda yer almadığı söylenir.
+[43-1]
+B: Özel güvenlik görevlisi sayısını kurul belirler
+H: Spor kulüplerinin müsabaka ve seyir alanında bulunduracağı **özel güvenlik görevlilerinin sayısını ve görev yerlerini** il veya ilçe spor güvenlik kurulu belirler (m.7/4).
+N: Kulüp, kaç görevli çalıştıracağına tek başına karar veremez.
+T: Sayıyı kulübün veya federasyonun belirleyeceği söylenir.
+[43-2]
+H: Müsabakada görev yapacak özel güvenlik görevlilerinin kimlikleri, müsabakadan **en az 48 saat önce** kolluğa bildirilir (m.6).
+N: Kolluk, tribünde kimin görev yapacağını önceden bilmelidir.
+T: Süre "24 saat" olarak verilir.
+[43-3]
+B: Genel kolluk ile özel güvenlik birlikte görev yapar
+H: Kulüpler, **genel kolluk ile birlikte** görev yapmak üzere yeterli sayıda özel güvenlik görevlisi bulundurur (m.6/1). İkisi de **müsabaka güvenlik amirinin ve yardımcısının** emir ve denetiminde çalışır. Güvenlik amiri, tribünlerdeki genel kolluk sayısının artırılmasına her zaman karar verebilir (m.7/3).
+N: Tribündeki bütün güvenlik görevlileri aynı amire bağlıdır.
+T: Genel kolluğun tribüne giremeyeceği ya da özel güvenliğin kulüp başkanının emrinde çalıştığı söylenir.
+[43-4]
+H: Spor alanına girişte izleyicilerin üstü ve eşyası, **mülkî amirin yazılı emriyle** aranır. Aramayı genel kolluk görevlileri ve onların gözetiminde özel güvenlik görevlileri yapar. Teknik cihaz kullanılır, gerektiğinde elle de arama yapılır (m.12/2).
+N: Maç girişindeki arama için hâkim kararı beklenmez. Mülkî amirin yazılı emri yeterlidir.
+T: "Hâkim kararı gerekir" denir.
+[43-5]
+B: Müsabaka güvenlik amiri ve gözlemci
+H: **Müsabaka güvenlik amiri** veya yardımcısı, güvenlik önlemlerinin yürütülmesinde ilgili kişi ve kuruluşlar arasında **koordinasyonu** sağlar (m.7/1). Spor güvenlik birimi amiri ayrıca, futbolda en üst lig ile bir altındaki ligde her kulüp için bir kolluk görevlisini **gözlemci** olarak görevlendirir. Gözlemci, deplasman dâhil kulübün bütün maçlarında görev alır (m.7/2).
+N: Güvenlik amiri maçın güvenliğini yönetir. Gözlemci ise belirli bir kulübün maçlarını izleyen kolluk görevlisidir.
+T: Gözlemciyi federasyonun görevlendireceği ya da gözlemcinin yalnız iç saha maçlarında görev alacağı söylenir.
+[43-6]
+H: Müsabaka, seyir ve antrenman alanlarına ve taraftarların toplu yolculuk ettiği araçlara **ruhsatlı bile olsa ateşli silah** sokulamaz. Kesici, ezici, bereleyici ve delici aletler, patlayıcı, parlayıcı, yanıcı ve yakıcı maddeler ile uyuşturucu ve uyarıcı maddeler de yasaktır. **Alkollü içeceğin** sokulması, satılması ve kullanılmasıyla ilgili kuralları ise **federasyonlar** belirler (m.12/1).
+N: Silah ruhsatı, stada silahla girme hakkı vermez. Yasak yalnız stadı değil taraftar otobüsünü de kapsar.
+O: Ruhsatlı tabancasıyla maça gelen kişi silahıyla içeri alınmaz.
+T: "Ruhsatlı silahla girilebilir" denir.
+[43-7]
+B: Yasak madde satan seyyar satıcılar
+H: Kesici-delici alet, patlayıcı-yanıcı madde veya uyuşturucu-uyarıcı maddeyi spor alanında **seyyar olarak satan veya dağıtan** kişileri **genel kolluk görevlileri ve belediye zabıtası** bu alandan uzaklaştırmakla yükümlüdür (m.12/5).
+N: Bu görev hem kolluğa hem belediye zabıtasına verilmiştir.
+T: Görevin yalnız kolluğa ya da yalnız zabıtaya ait olduğu söylenir.
+{43}
+| İl spor güvenlik kurulu başkanı | Vali yardımcısı (ilçede kaymakam) | => | İl spor güvenlik kurulu başkanı | Vali veya görevlendireceği vali yardımcısı (ilçede kaymakam) |
+| Alan içi güvenlik | Özel güvenlik, genel kolluk gözetiminde | => | Tribündeki güvenlik görevlilerinin amiri | Müsabaka güvenlik amiri ve yardımcısı |
+| Müsabaka güvenlik amiri | Kolluk görevlendirir | => | Gözlemci kolluk görevlisi | Spor güvenlik birimi amiri görevlendirir |
+"İl spor güvenlik kuruluna vali başkanlık eder." → **Vali yardımcısı** (m.4). => "İl spor güvenlik kuruluna il emniyet müdürü başkanlık eder." → **Vali veya görevlendireceği vali yardımcısı** başkanlık eder (m.4).
+"Giriş araması için hâkim kararı gerekir." → **Mülkî amirin yazılı emri** (m.6). => "Giriş araması için hâkim kararı gerekir." → **Mülkî amirin yazılı emri** yeterlidir (m.12).
+[44-0]
+H: Uyuşturucu maddeler kolluk, gümrük, sağlık ve diğer görevli memurlarca **tutanakla** zapt edilir. Zapt edilen maddeyi **Cumhuriyet savcılığı** muhafaza altına alır (m.20).
+N: Zapt etmek, elkoymak demektir. Ele geçirilen uyuşturucu kolluğun deposunda değil savcılığın emanetinde bekler.
+T: "Jandarma kendi deposunda saklar" denir.
+[44-1]
+H: Zapt edilen uyuşturucunun müsaderesine **sulh ceza hâkimliği** karar verir. Müsadere edilen maddeler **mühürlü** olarak **mülkî amirliğe** teslim edilir (m.20).
+N: Müsadere, malın Devlete geçmesidir. Kararı hâkim verir, maddeyi mülkî amirlik teslim alır.
+T: Müsadereye mülkî amirin karar vereceği söylenir.
+[44-2]
+H: Müsaderesine karar verilen uyuşturucu bir heyet huzurunda imha edilir. Heyete **valinin görevlendireceği yetkili** başkanlık eder, **il savcısı veya yardımcısı** da nezaretçi olarak katılır (m.21).
+N: İmhayı tek bir görevli yapmaz. Başkanı vali belirler, savcı da işlemi gözetir.
+T: İmhanın kolluk amirinin kararıyla yapılacağı söylenir.
+[44-3]
+H: Lif, tohum, sap ve tıbbi ürün gibi amaçlarla kenevir yetiştirmek **Tarım ve Orman Bakanlığının iznine** tabidir. Amaç ne olursa olsun **izinsiz** kenevir yetiştirmek yasaktır (m.23).
+N: Kenevir ekmek tümüyle yasak değildir. İzin alan çiftçi kenevir yetiştirebilir.
+T: "Kenevir ekimi tamamen yasaktır" denir.
+[44-4]
+H: İzinsiz yetiştirilen kenevir, **ziraat mühendisinin** (yoksa ziraat teknisyeninin) raporu üzerine **mahallin en büyük mülkî amirinin emriyle** kolluk tarafından imha edilir. İmhada kullanılan araç ve gereç **Jandarma Genel Komutanlığı bütçesinden** sağlanır. Masraf ise izinsiz ekim yapandan **6183 sayılı Kanuna** göre tahsil edilir (m.23).
+N: Önce teknik rapor hazırlanır, sonra mülkî amir emir verir, kolluk da imhayı yapar.
+O: Bir köyde izinsiz kenevir tarlası bulunursa ziraat mühendisi rapor hazırlar, kaymakam emir verir ve jandarma tarlayı imha eder.
+T: "Masraf Hazineden karşılanır" denir; masrafı izinsiz eken kişi öder.
+[44-5]
+B: İzinsiz veya fazla ekim (adli para cezası)
+H: Esrar elde etme amacı **olmadan** izinsiz veya izin verilen alandan fazla kenevir eken kişiye **50 günden az olmamak** üzere adli para cezası verilir (m.23).
+N: Bu ceza, amacı esrar elde etmek olmayan kişi içindir.
+T: Bu fiil için de 4 yıldan 12 yıla kadar hapis cezası verileceği söylenir.
+[44-6]
+H: **Esrar elde etmek amacıyla** kenevir eken kişi **4 yıldan 12 yıla kadar hapis** ve **500 günden 10.000 güne kadar** adli para cezası alır. Bu ekimi **yalnız kendi kullanımı için** yapan kişinin cezası **1 yıldan 3 yıla kadar hapistir** (m.23).
+N: Kanun, esrarı yalnız kendi kullanımı için eken kişiye daha hafif ceza verir.
+T: Kendi kullanımı için ekene de 4 yıldan 12 yıla kadar ceza verileceği söylenir.
+[44-7]
+H: **Esrar elde etmek amacıyla kenevir ekme** suçunda CMK'nın **iletişimin denetlenmesi (m.135)** ve **teknik araçlarla izleme (m.140)** hükümleri uygulanabilir. Maddede gizli soruşturmacı hükmü sayılmamıştır (m.23).
+N: Bu suçta telefon dinlenebilir ve şüpheli teknik araçla izlenebilir. Madde, gizli soruşturmacı görevlendirilmesinden söz etmez.
+T: Listeye "gizli soruşturmacı" eklenir.
+{44}
+Eski tarihli ama güncel maddeleri sorulan bir kanun: m.20 **zapt ve imha usulü** (kim zapt eder, mühürlü teslim, imha heyeti), m.21 **kenevir ekimi** (Tarım ve Orman izni, izinsiz ekimin imhası) ve m.23 **kenevir cezaları** (4-12 yıl, kendi kullanımı 1-3 yıl). => Eski tarihli bir kanundur ama üç maddesinden hâlâ soru gelir. m.20'de uyuşturucuyu kimin zapt edeceği ve müsadere edilen maddenin nereye teslim edileceği, m.21'de **imha heyeti**, m.23'te ise **kenevir ekiminin izni, imhası ve cezaları** sorulur.
+| İzinsiz/fazla kenevir ekimi (esrar amacı yok) | ≥50 gün adli para cezası | => | İzinsiz veya fazla kenevir ekimi (esrar amacı yoksa) | En az 50 gün adli para cezası |
+| Esrar amaçlı ekim | 4-12 yıl + 500-10.000 gün APC | => | Esrar elde etmek amacıyla ekim | 4-12 yıl hapis ve 500-10.000 gün adli para cezası |
+| İmha | Vali'nin görevlendirdiği heyet, savcı nezaretinde | => | İmha | Başkanını valinin görevlendirdiği heyet, savcının nezaretinde |
+| İzinsiz kenevir imhası | Ziraat müh. raporu + mülkî amir emri + zabıta; araç-gereç JGK bütçesi | => | İzinsiz kenevirin imhası | Ziraat mühendisinin raporu ve mülkî amirin emriyle kolluk; araç-gereç Jandarma Genel Komutanlığı bütçesinden |
+"İmha kolluk amiri kararıyla yapılır." → Vali heyeti + **savcı nezareti** (m.20). => "İmha kolluk amirinin kararıyla yapılır." → Valinin görevlendirdiği yetkilinin başkanlığındaki heyet, **savcı nezaretinde** yapar (m.21).
+"Kenevir ekimi her hâlde yasaktır." → Tarım ve Orman **izniyle** mümkün (m.21). => "Kenevir ekimi her hâlde yasaktır." → Tarım ve Orman Bakanlığının **izniyle** mümkündür (m.23).
+"İmha masrafı hazineden karşılanır." → **Ekiciden** 6183'e göre tahsil (m.21). => "İmha masrafı Hazineden karşılanır." → Masraf **izinsiz ekim yapandan** 6183 sayılı Kanuna göre tahsil edilir (m.23).
+"Kendi kullanımı için ekim 4-12 yıl." → **1-3 yıl** (m.23). => "Kendi kullanımı için ekenin cezası 4 yıldan 12 yıla kadardır." → **1 yıldan 3 yıla kadardır** (m.23).
+"Gizli soruşturmacı uygulanır." → CMK **135 ve 140** uygulanır (m.23). => "Gizli soruşturmacı hükmü de sayılmıştır." → Maddede yalnız CMK **m.135 ve m.140** sayılmıştır (m.23).
