@@ -823,7 +823,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void, gec?: Promise<CevapPuani | null>, kesti?: boolean) => {
     const lp = kaydet(k, x, gec);
     // Hiç cevap yoksa ek soru sorulmaz ("Bu kadar mı?" boşluğa soruluyordu, başkan 17 Ara).
-    if (canli && !x) return devam(lp);
+    if (!x) return devam(lp); // yazılı yolda da (Fırat 17 Ara: boş geçince "Bu kadar mı?" geliyordu)
     // Zor komisyon lafını kestiyse: "Kısa kes. Bir cümleyle özetle."
     if (canli && kesti) return setEk({ kart: { ...ekKart(k, BASKI.uzun), ornek: k.ornek, noktalar: k.noktalar }, onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
     // Aynı mülakatta sorulmuş bir soru ek soru olarak yeniden gelmesin (17 Ara denetimi: "Kazanamazsan ne yaparsın?").
@@ -1108,12 +1108,15 @@ function BuyukSayac({ sn, calisiyor }: { sn: number; calisiyor: boolean }) {
 function Sayac({ sn, ad, calisiyor }: { sn: number; ad: string; calisiyor: boolean }) {
   const kalan = useSayac(sn, calisiyor);
   const bitti = kalan === 0;
+  useEffect(() => {
+    if (kalan === 10) hafifDokun(); // son 10 saniye: kısa titreşim
+  }, [kalan]);
   return (
     <View style={s.sayac} accessibilityLabel={`${ad}, ${kalan} saniye kaldı`}>
       <Yazi boyut={14} agirlik="kalin" renk={R.soluk} style={s.esnek}>
         {bitti ? 'Süre doldu, cümleni tamamla' : ad}
       </Yazi>
-      <Yazi boyut={26} agirlik="cokKalin" renk={bitti ? R.kirmiziKoyu : R.yesilKoyu} style={s.rakam}>
+      <Yazi boyut={26} agirlik="cokKalin" renk={kalan <= 10 ? R.kirmiziKoyu : R.yesilKoyu} style={s.rakam}>
         {Math.floor(kalan / 60)}:{String(kalan % 60).padStart(2, '0')}
       </Yazi>
     </View>
@@ -1373,7 +1376,7 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
     bitti.current = true;
     const olcum = kayit.olcum;
     const anlasildi = kayit.durum === 'hazir' && (!TANIMA_VAR || kelimeSay(metin) > 0);
-    const yerel = anlasildi ? cevabiPuanla(metin, kart.noktalar, olcum) : null;
+    const yerel = anlasildi ? cevabiPuanla(metin, kart.noktalar, olcum, kart.ornek) : null;
     const ilkPuan = yerel ? { ...yerel, karne: konusmaKarnesi(metin, olcum) } : null;
     const l = kayit.durum === 'hazir' ? kayit.dosyalar() : [];
     let gec: Promise<CevapPuani | null> | undefined;
@@ -1393,8 +1396,16 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
       );
     } else onBitti(ilkPuan, undefined, kesti.current);
   }, [gonderildi, kayit, metin, kart, dinleAcik, izin, onBitti]);
+  // ERKEN GÖNDERME KİLİDİ (17 Ara, Bahattin): soru biter bitmez kayıt kendiliğinden başlıyor, "Cevap ver" düğmesi
+  // aynı yerde "Yanıtını gönder"e dönüyor. İkinci dokunuş boş cevabı gönderip sıradaki soruya geçiriyordu.
+  // Kayıt 3 saniyeden yeniyse, ya da telefon sözü yazıya döküyorken tek kelime çıkmadıysa gönderilmez.
+  const [erkenUyari, setErkenUyari] = useState(false);
   const gonder = () => {
     hafifDokun();
+    if (suruyor && (kayit.saniye < 3 || (TANIMA_VAR && kelimeSay(metin) === 0 && kayit.saniye < 8))) {
+      setErkenUyari(true);
+      return;
+    }
     if (suruyor) {
       setGonderildi(true);
       void kayit.bitir();
@@ -1443,6 +1454,11 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
           <View style={[s.mik, s.mikKayit]}>
             <MaterialCommunityIcons name="microphone" size={38} color={R.beyaz} />
           </View>
+          {erkenUyari && kelimeSay(metin) === 0 ? (
+            <Yazi boyut={15} agirlik="cokKalin" renk={R.kirmiziKoyu} style={s.orta} accessibilityLiveRegion="polite">
+              Komisyon seni dinliyor. Önce cevabını söyle, bitince gönder.
+            </Yazi>
+          ) : null}
           <Yazi boyut={16} agirlik="cokKalin" renk={R.kirmiziKoyu} style={s.rakam}>
             {kesSn ? `Seni dinliyor ${sure(kayit.saniye)}` : `Seni dinliyor ${sure(kayit.saniye)} / ${sure(sinir)}`}
           </Yazi>
@@ -1539,7 +1555,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const dinleme = useDinleme(kart, kayit, dinletir);
   // Konuşma yazıya dökülebildiği hâlde tek söz çıkmadıysa ses ölçümüne güvenilmez: ortam gürültüsüne "akıcı konuştun" diyordu.
   const anlasildi = !TANIMA_VAR || kelimeSay(cevap) > 0;
-  const telefonPuani = useMemo(() => ((asama === 'kontrol' || aninda) && anlasildi ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum) : null), [asama, aninda, anlasildi, cevap, kart.noktalar, kayit.olcum]);
+  const telefonPuani = useMemo(() => ((asama === 'kontrol' || aninda) && anlasildi ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum, kart.ornek) : null), [asama, aninda, anlasildi, cevap, kart.noktalar, kart.ornek, kayit.olcum]);
   const dinleniyor = dinleme === 'bekliyor';
   const dinlendi = dinleme && dinleme !== 'bekliyor' ? dinleme : null;
   const puan = dinlendi ? (dinlendi.sessiz ? null : dinlendi.puan) : telefonPuani;
@@ -1594,6 +1610,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
       alt={alt}
       onGeri={onKapat}
       geriIkon="close"
+      sabitUst={asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu} /> : undefined}
       sag={asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
       altSabit={
         tekDugme && asama === 'anlat' ? (
@@ -1609,7 +1626,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           </View>
         ) : (
         <Dugme
-          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : aninda ? 'Örnek cevaba bak' : yazdi ? 'Cevabımı değerlendir' : 'Anlattım, örneğe bak'}
+          metin={asama === 'kontrol' ? sonMetin : asama === 'dusun' ? 'Hazırım, anlatıyorum' : aninda ? 'Örnek cevaba bak' : yazdi ? 'Cevabımı değerlendir' : 'Cevap vermeden geç'}
           sagIkon="chevron-right"
           onPress={() => {
             ses.sus();
@@ -1634,7 +1651,6 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           )}
         </Kart>
       </View>
-      {asama === 'anlat' && !aninda ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Sesli cevapla" calisiyor={ses.soruldu} /> : null}
       {kart.parca && asama === 'dusun' ? (
         <Kart style={s.aralikli}>
           <Yazi boyut={16} style={s.parca}>
@@ -1751,7 +1767,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               <Yazi boyut={14} style={s.metin}>
                 {TANIMA_VAR ? (yazdi ? 'Telefonun yanlış anladığı bir yer varsa dokunup düzelt, değerlendirmen de değişir.' : 'Ne dediğin anlaşılamadı. Yeniden anlat ya da cevabını buraya yaz.') : 'Kutuya dokun, klavyendeki mikrofon tuşuna bas ve cevabını söyle. Sözlerin yazıya dönüşür, eksik kalanları tek tek söyleriz. İstersen elle de yazabilirsin.'}
               </Yazi>
-              <Girdi cokSatir placeholder="Cevabın burada görünecek" value={cevap} onChangeText={setElle} />
+              <Girdi cokSatir placeholder="Cevabın burada görünecek" value={cevap} onChangeText={setElle} contextMenuHidden />
             </Kart>
           )}
         </>
@@ -1923,8 +1939,11 @@ function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kili
 }
 
 /** Prova soruları: muvazzaf formunda her başlıktan birer soru, kart çekilen mülakatta tek soru. */
+// Cevapsız ya da sesi anlaşılmayan soru 0 sayılır (17 Ara: dört soruyu boş geçip birini iyi cevaplayan 90 alıyordu).
+// Puansız (yalnız ses ölçümü olan) cevap hesaba girmez.
 const ortalama = (l: (CevapPuani | null)[]): number | null => {
-  const p = l.flatMap((x) => (x && x.toplam !== null ? [x.toplam] : []));
+  const p = l.flatMap((x) => (!x ? [0] : x.toplam !== null ? [x.toplam] : []));
+  if (!l.some((x) => x && x.toplam !== null)) return null;
   return p.length ? Math.round(p.reduce((a, b) => a + b, 0) / p.length) : null;
 };
 
@@ -1932,7 +1951,8 @@ const ortalama = (l: (CevapPuani | null)[]): number | null => {
 function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: MulakatSorusu[]; cevaplar: (CevapPuani | null)[]; zor?: boolean }) {
   const g = gecisOf(secim.gecis);
   const puan = ortalama(cevaplar);
-  const puanli = cevaplar.filter((x) => x && x.toplam !== null).length;
+  const puanli = cevaplar.filter((x) => !x || x.toplam !== null).length;
+  const bos = cevaplar.filter((x) => !x).length;
   const { premium } = useUyelik();
   const karne = karneTopla(cevaplar.map((x) => x?.karne));
   return (
@@ -1953,8 +1973,13 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
             {puan}
           </Yazi>
           <Yazi boyut={15} agirlik="kalin" style={s.orta}>
-            {puanli > 1 ? `Puanlanan ${puanli} cevabının ortalaması` : 'Cevabının puanı'}
+            {puanli > 1 ? `${puanli} sorunun ortalaması` : 'Cevabının puanı'}
           </Yazi>
+          {bos ? (
+            <Yazi boyut={13.5} agirlik="kalin" renk={R.kirmiziKoyu} style={s.orta}>
+              {bos} soru cevapsız kaldı ya da sesin anlaşılmadı, bunlar 0 sayıldı.
+            </Yazi>
+          ) : null}
         </Kart>
       )}
       <KonusmaKarnesiKart k={karne} kilitli={!premium} baslik="Bütün mülakatın konuşma karnesi" />
@@ -1975,7 +2000,7 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
             </View>
             {!c ? (
               <Yazi boyut={14} renk={R.soluk} style={s.karneNeden}>
-                Cevabını kaydetmedin, değerlendirilmedi.
+                Cevap alınamadı, bu soru 0 sayıldı.
               </Yazi>
             ) : duzelt.length === 0 ? (
               <Yazi boyut={14} renk={R.soluk} style={s.karneNeden}>

@@ -24,12 +24,23 @@ export type CevapPuani = {
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);
-const KARARSIZ = /(^| )(galiba|sanırım|herhalde|emin değilim|gibi bir şey)(?= |$)/g;
+const KARARSIZ = /(^| )(galiba|sanırım|herhalde|emin değilim|gibi bir şey|bilmiyorum|bilmem|ne bileyim)(?= |$)/g;
 const GEREKCE = /(çünkü|bu yüzden|bu nedenle|bundan dolayı|bu sebeple|nedeni|sebebi|sayesinde|dolayısıyla|amacıyla|([ıiuü](ğı|ği|ğu|ğü)|[dt][ıiuü]ğ[ıiuü]m|m[ae]k) için)/;
 const ORNEK = /(örneğin|mesela|örnek olarak|bir gün|geçen (yıl|sene|ay|hafta))/;
 /** Geçmiş zaman anlatımı (yaptım, gördüm) yaşanmış olaya işaret eder. */
 const YASANMIS = /[dt][ıiuü]m$/;
 const YASANMIS_DEGIL = new Set(['yardım', 'adım', 'tüm']);
+/** "Açmadım", "açardım" yaşanmış olay değildir (17 Ara: saçma cevap "örnek anlattın" sayılıyordu). */
+const YASANMIS_OLUMSUZ = /(m[ae][dt][ıiuü]m|[ae]r[dt][ıiuü]m|m[ae]z[dt][ıiuü]m)$/;
+/** Cevabın 4'lü kelime dizilerinin kaçı örnek cevapta da geçiyor (0-1). Kopya ve ezber okumayı yakalar. */
+function ornekBenzerligi(cevap: string[], ornek: string): number {
+  const o = kelimeler(ornek);
+  if (cevap.length < 8 || o.length < 8) return 0;
+  const dizi = (l: string[]) => l.slice(0, -3).map((_, i) => l.slice(i, i + 4).join(' '));
+  const oSet = new Set(dizi(o));
+  const c = dizi(cevap);
+  return c.filter((x) => oSet.has(x)).length / c.length;
+}
 
 const duz = (m: string) =>
   m.toLocaleLowerCase('tr').replace(/[’'`]/g, '').replace(/[^a-zçğıöşüâîû0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -39,7 +50,7 @@ const gecer = (metin: string, kok: string) => kok.split('|').some((k) => ` ${met
 const virgul = (n: number) => n.toFixed(1).replace('.', ',').replace(',0', '');
 
 /** Değerlendirecek bir şey yoksa (ne yazı ne ses ölçümü) null döner. */
-export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null): CevapPuani | null {
+export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null, ornek = ''): CevapPuani | null {
   const m = duz(cevap);
   const l = kelimeler(cevap);
   const n = l.length;
@@ -68,7 +79,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       ekle.push(...noktalar.filter((x) => !olan.includes(x)).map((x) => x.ad.charAt(0).toLocaleUpperCase('tr') + x.ad.slice(1)));
     } else {
       const gerekce = GEREKCE.test(`${m} `);
-      const ornek = ORNEK.test(m) || l.some((k) => YASANMIS.test(k) && !YASANMIS_DEGIL.has(k));
+      const ornek = ORNEK.test(m) || l.some((k) => YASANMIS.test(k) && !YASANMIS_OLUMSUZ.test(k) && !YASANMIS_DEGIL.has(k));
       if (gerekce) guclu.push('Söylediğini bir nedene bağladın.');
       else ekle.push('Neden böyle düşündüğünü söyle. Cümlene "çünkü" diyerek devam et.');
       if (ornek) guclu.push('Yaşadığın bir olayı ya da örneği anlattın.');
@@ -80,6 +91,9 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     else bak(n <= 220, 'Cevabının uzunluğu yerinde.', `Cevabın uzadı, ${n} kelime söyledin. Komisyon sözünü kesebilir.`, 10);
     const dolgu = l.filter((k) => DOLGU.has(k));
     bak(dolgu.length <= 1 || dolgu.length / n <= 0.03, 'Araya boş söz katmadan konuştun.', `${dolgu.length} kez boş söz kullandın: ${[...new Set(dolgu)].join(', ')}. O an bir nefes al, sus.`, 10);
+    // Aynı sözleri döndürüp durmak (17 Ara: "Açmam. Açmam gerekiyorsa..." 75 almıştı).
+    const kok = l.filter((k) => k.length > 2).map((k) => k.slice(0, 4));
+    if (kok.length >= 6 && new Set(kok).size / kok.length < 0.6) bak(false, '', 'Aynı sözleri tekrar edip durdun. Her cümlede yeni bir şey söyle.', 30);
     const kararsiz = [...new Set([...m.matchAll(KARARSIZ)].map((x) => x[2]))];
     if (kararsiz.length) bak(false, '', `Kararsız duran söz kullandın: ${kararsiz.join(', ')}. Emin olduğun kadarını söyle.`, 10);
   }
@@ -94,7 +108,15 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     guclu.length = 0;
     eksik.unshift('Beklenen noktaların hiçbirine değinmedin.');
   }
-  const toplam = !yazili ? null : Math.max(0, Math.round(oran * 100) - ceza);
+  // Kopya: örnek cevabı aynen okumak ya da yapıştırmak puan getirmez (komisyon ezberi hemen anlar).
+  const kopya = yazili && ornekBenzerligi(l, ornek) >= 0.5;
+  if (kopya) {
+    guclu.length = 0;
+    eksik.unshift('Örnek cevabı aynen söyledin. Komisyon ezberi hemen anlar; aynı fikri kendi cümlelerinle anlat.');
+  }
+  // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40, 30'un altı en çok 60.
+  const tavan = kopya ? 20 : bilgi ? 100 : n < 15 ? 40 : n < 30 ? 60 : 100;
+  const toplam = !yazili ? null : Math.min(tavan, Math.max(0, Math.round(oran * 100) - ceza));
   const soz =
     toplam === null
       ? eksik.length === 0 ? 'Akıcı konuştun.' : 'Önce bunları düzelt, sonra yeniden anlat.'
