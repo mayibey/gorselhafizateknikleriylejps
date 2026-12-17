@@ -1404,6 +1404,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   );
   // TEK DÜĞME (başkan, 17 Ara): "Cevap ver" → konuşurken kırmızı "Yanıtını gönder" → puan ve ders → altta "Tekrar dene" / "Devam".
   const tekDugme = KAYIT_VAR;
+  const premiumUye = useUyelik().premium;
   const [izinSor, setIzinSor] = useState(false);
   const suruyor = kayit.durum === 'kayit';
   const yarim = kayit.kesildi && kayit.durum === 'hazir';
@@ -1422,10 +1423,22 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
     void calisildiYaz(kart.id);
     setAsama('kontrol');
   };
+  const [tekrarKilit, setTekrarKilit] = useState(false);
   const tekrar = () => {
+    // TİCARİ YÖNLENDİRME (başkan, 17 Ara): "Tekrar dene" premium üyeye; üye değilse premium penceresi açılır.
+    if (!premiumUye) return setTekrarKilit(true);
     setAsama('anlat');
     konusBasla();
   };
+  // Düşük puan alan üye olmayana bir kez: "premium üyelerimiz tekrar deneyebiliyor".
+  const dusukGosterildi = useRef(false);
+  useEffect(() => {
+    if (!tekDugme || prova || premiumUye || asama !== 'kontrol' || dinleniyor || dusukGosterildi.current) return;
+    if (!puan || puan.toplam === null || puan.toplam >= 65) return;
+    dusukGosterildi.current = true;
+    const z = setTimeout(() => setTekrarKilit(true), 1200); // önce puanını görsün
+    return () => clearTimeout(z);
+  }, [tekDugme, prova, premiumUye, asama, dinleniyor, puan]);
   useEkranAcikTut(true, 'mulakat'); // anlatırken ekrana dokunulmaz, kapanmasın
   useMesgul(true, 'mulakat-soru'); // uygulamadan çıkıp dönünce güncelleme soruyu sıfırlamasın
   return (
@@ -1657,6 +1670,22 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
               <Madde key={x} no={i + 1} metin={x} />
             ))}
           </Kart>
+          <Pencere acik={tekrarKilit} onKapat={() => setTekrarKilit(false)} baslik="Tekrar dene premium üyelere özel">
+            <Yazi boyut={15} style={s.karneNeden}>
+              {puan && puan.toplam !== null && puan.toplam < 65
+                ? `Bu cevaptan ${puan.toplam} puan aldın. Premium üyelerimiz aynı soruyu, eksiklerini toparlayıp istedikleri kadar yeniden konuşabiliyor ve puanlarını yükseltebiliyor.`
+                : 'Premium üyelerimiz aynı soruyu, eksiklerini toparlayıp istedikleri kadar yeniden konuşabiliyor ve puanlarını yükseltebiliyor.'}
+            </Yazi>
+            <Dugme
+              metin="Premium'a geç"
+              ikon="lock-open-variant"
+              onPress={() => {
+                setTekrarKilit(false);
+                router.push('/paywall');
+              }}
+            />
+            <Dugme tur="sade" kucuk metin="Şimdi değil" onPress={() => setTekrarKilit(false)} />
+          </Pencere>
           {kart.takip.length > 0 ? (
             <>
               <Bolum ad={kart.takip.length > 1 ? 'Arkasından bunlar gelebilir' : 'Arkasından bu gelebilir'} />
