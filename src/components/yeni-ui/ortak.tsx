@@ -7,6 +7,7 @@ import { useRef, useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
   Animated,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -74,10 +75,15 @@ export function Yazi({
   agirlik = 'orta',
   renk = R.metin,
   style,
+  adjustsFontSizeToFit,
   ...rest
 }: TextProps & { boyut?: number; agirlik?: Agirlik; renk?: string; style?: StyleProp<TextStyle> }) {
+  // 17 Ara: iPhone'da sığdırma, genişliği sonradan belli olan kutularda (yan yana düğme, fiyat)
+  // yazıyı okunmayacak kadar küçültüyordu (ödeme ekranı "Geri yükle", ömür boyu fiyatı).
+  // iPhone'da kapalı: sığmayan yazı küçülmek yerine "…" ile kesilir.
   return (
     <Text
+      adjustsFontSizeToFit={Platform.OS === 'ios' ? false : adjustsFontSizeToFit}
       style={[{ fontSize: o(boyut), lineHeight: o(Math.round(boyut * 1.3)), color: renk, fontFamily: FONT[agirlik] }, agirlik === 'serif' && RAKAM, style]}
       {...rest}
     />
