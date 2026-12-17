@@ -1652,14 +1652,17 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
           {!tekDugme && aninda && !dinleniyor && puan ? <PuanKarti p={puan} /> : null}
           {!tekDugme && aninda && !dinleniyor ? <KonusmaKarnesiKart k={karne} kilitli={!premium} /> : null}
           {!tekDugme && aninda && !dinleniyor && !puan ? (
-            <Kart style={s.aralikli}>
-              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
-                Sesin net duyulmadı
+            <View style={s.sesHata} accessibilityRole="alert">
+              <View style={s.sesHataUst}>
+                <MaterialCommunityIcons name="microphone-off" size={24} color={R.beyaz} />
+                <Yazi boyut={17} agirlik="cokKalin" renk={R.beyaz}>
+                  Sesin net duyulmadı
+                </Yazi>
+              </View>
+              <Yazi boyut={14.5} renk={R.beyaz} style={s.karneNeden}>
+                Bu kayıttan puan çıkaramadık, cevabın değerlendirilmedi. Sessiz bir yerde, telefonu ağzına biraz yaklaştırıp yeniden anlat.
               </Yazi>
-              <Yazi boyut={14.5} style={s.karneNeden}>
-                Bu kayıttan değerlendirme çıkaramadık. Telefonu biraz yaklaştırıp yeniden anlat.
-              </Yazi>
-            </Kart>
+            </View>
           ) : null}
           {tekDugme && suruyor ? (
             <Kart style={s.mikKart}>
@@ -1763,14 +1766,17 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
             </Kart>
           ) : null}
           {tekDugme && !dinleniyor && !puan ? (
-            <Kart style={s.aralikli}>
-              <Yazi boyut={16} agirlik="cokKalin" renk={R.yesilKoyu}>
-                Sesin net duyulmadı
+            <View style={s.sesHata} accessibilityRole="alert">
+              <View style={s.sesHataUst}>
+                <MaterialCommunityIcons name="microphone-off" size={24} color={R.beyaz} />
+                <Yazi boyut={17} agirlik="cokKalin" renk={R.beyaz}>
+                  Sesin net duyulmadı
+                </Yazi>
+              </View>
+              <Yazi boyut={14.5} renk={R.beyaz} style={s.karneNeden}>
+                Bu kayıttan puan çıkaramadık, cevabın değerlendirilmedi. Sessiz bir yerde, telefonu ağzına biraz yaklaştırıp tekrar dene.
               </Yazi>
-              <Yazi boyut={14.5} style={s.karneNeden}>
-                Bu kayıttan değerlendirme çıkaramadık. Telefonu biraz yaklaştırıp tekrar dene.
-              </Yazi>
-            </Kart>
+            </View>
           ) : null}
           {/* Deneme mülakatında yok: komisyonda ikinci şans olmaz, puan dürüst kalsın. */}
           {!tekDugme && KAYIT_VAR && !prova ? (
@@ -2025,6 +2031,8 @@ const s = StyleSheet.create({
   menuSatir: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 68, paddingHorizontal: 14, paddingVertical: 12, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: R.kenar },
   olcut: { gap: 4, paddingHorizontal: 16, paddingVertical: 12 },
   puanSatirIc: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  sesHata: { gap: 8, padding: 16, borderRadius: 18, backgroundColor: '#B3261E', borderWidth: 1, borderColor: '#8C1D18' },
+  sesHataUst: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   menuIkon: { width: 40, alignItems: 'center' },
   menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },
