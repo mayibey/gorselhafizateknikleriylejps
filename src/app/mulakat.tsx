@@ -13,7 +13,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { type Href, Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Animated, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
@@ -259,22 +259,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   return (
     <YeniSayfa
       baslik="Mülakat Hazırlık"
-      onGeri={geriDon}
-      altSabit={
-        <View style={s.altKomisyon}>
-          <Image source={KOMISYON} style={s.altResim} contentFit="cover" contentPosition="top" accessible={false} />
-          <View style={s.esnek}>
-            <Dugme
-              metin="Mülakata gir"
-              ikon="play"
-              onPress={() => {
-                hafifDokun();
-                router.push('/mulakat?giris=1');
-              }}
-            />
-          </View>
-        </View>
-      }>
+      onGeri={geriDon}>
       <Bas
         onPress={() => {
           hafifDokun();
@@ -289,6 +274,29 @@ function AnaEkran({ secim }: { secim: Secim }) {
         <Yazi boyut={14} agirlik="kalin" renk={R.yesil}>
           Değiştir
         </Yazi>
+      </Bas>
+
+      {/* MÜLAKATA GİR üstte (17 Ara, başkan: "altta sönük kalmış, üstteki boşluğa dikkat çekecek şekilde koy") */}
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          router.push('/mulakat?giris=1');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel="Mülakata gir"
+        style={s.girKart}>
+        <Image source={KOMISYON} style={s.girResim} contentFit="cover" contentPosition="top" accessible={false} />
+        <View style={s.girIc}>
+          <Yazi boyut={19} agirlik="cokKalin" renk={R.yesilKoyu}>
+            Komisyon seni bekliyor
+          </Yazi>
+          <Yazi boyut={14} renk={R.soluk}>
+            Soru sesli sorulur, sen konuşarak cevap verirsin. Puanını ve eksiklerini hemen görürsün.
+          </Yazi>
+          <View pointerEvents="none">
+            <Dugme metin="Mülakata gir" ikon="play" onPress={() => {}} />
+          </View>
+        </View>
       </Bas>
 
       <Bolum ad="Hazırlık sırası" />
@@ -1301,7 +1309,15 @@ function DinleniyorKarti() {
 }
 
 /** Konuşmadan bu kadar süre yeni söz gelmezse cevap bitmiş sayılır. */
-const SUSMA_MS = 2500; // zor komisyon beklemez
+const SUSMA_MS = 4000; // zor komisyon beklemez ama düşünürken susanı da hemen kesmez (17 Ara başkan: "ııı dedim, kesti")
+// "Iıı, şey, yani" gibi dolgu sesleri söz sayılmaz: susunca gönderme yalnız gerçek kelimelerle çalışır,
+// son söz dolguysa kişi düşünüyordur, gönderilmez (süre dolunca yine gider).
+const DOLGU = /^(ı+|i+|e+|ee+|a+|aa+|hı+|hm+|mm+|ıh+|şey|yani|işte|hani|eee*|ııı*|öö+|ö+)$/;
+const gercekKelimeler = (m: string) => m.toLocaleLowerCase('tr').replace(/[^a-zçğıöşüâîû0-9\s]/g, ' ').split(/\s+/).filter((k) => k && !DOLGU.test(k));
+const dolguylaBitti = (m: string) => {
+  const l = m.toLocaleLowerCase('tr').replace(/[^a-zçğıöşüâîû0-9\s]/g, ' ').trim().split(/\s+/);
+  return l.length > 0 && DOLGU.test(l[l.length - 1]);
+};
 /** Zor komisyon uzayan cevabı keser (sn): kısa soru / uzun soru. */
 const KES_SN = { kisa: 25, uzun: 40 };
 const kopyala = (l: string[]) =>
@@ -1319,6 +1335,24 @@ const kopyaSil = (l: string[]) => l.forEach((u) => void FileSystem.deleteAsync(u
  * Kişi susunca ya da "Yanıtını gönder"e basınca cevap gider, sıradaki soru hemen gelir.
  * Telefonun puanı o an hesaplanır (ek soruyu o seçer); yapay zekâ değerlendirmesi arkada sürer, sonuçta beklenir.
  */
+/** Dinlerken atan kırmızı mikrofon (17 Ara, başkan: "dinlemeye devam ettiği belli olsun"). */
+function NabizMik() {
+  const n = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    const d = Animated.loop(Animated.timing(n, { toValue: 1, duration: 1300, easing: Easing.out(Easing.ease), useNativeDriver: true }));
+    d.start();
+    return () => d.stop();
+  }, [n]);
+  return (
+    <View style={s.nabizKutu} accessible accessibilityLabel="Seni dinliyor">
+      <Animated.View style={[s.nabizHalka, { opacity: n.interpolate({ inputRange: [0, 1], outputRange: [0.45, 0] }), transform: [{ scale: n.interpolate({ inputRange: [0, 1], outputRange: [1, 1.7] }) }] }]} />
+      <View style={[s.mik, s.mikKayit]}>
+        <MaterialCommunityIcons name="microphone" size={38} color={R.beyaz} />
+      </View>
+    </View>
+  );
+}
+
 function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: { kart: MulakatSorusu; baslik: string; alt: string; onceki?: string; ilk?: boolean; sert?: boolean; onKapat: () => void; onBitti: (x: CevapPuani | null, gec?: Promise<CevapPuani | null>, kesti?: boolean) => void }) {
   const kayit = useSesKaydi();
   const kayitRef = useRef(kayit);
@@ -1354,7 +1388,7 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
   }, [basladi, izinSor, ses.soruldu, kayit.durum, kayit.hata, ac]);
   // Susunca gönder: yeni söz gelmeden SUSMA_MS geçerse (en az 3 kelime söylenmişse).
   useEffect(() => {
-    if (!suruyor || gonderildi || !TANIMA_VAR || kelimeSay(metin) < 3) return;
+    if (!suruyor || gonderildi || !TANIMA_VAR || gercekKelimeler(metin).length < 4 || dolguylaBitti(metin)) return;
     const z = setTimeout(() => {
       setGonderildi(true);
       void kayitRef.current.bitir();
@@ -1371,6 +1405,8 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
     }, sinir * 1000);
     return () => clearTimeout(z);
   }, [suruyor, gonderildi, sinir, kesSn]);
+  // Gönderilince "Cevabın alındı" 1,5 sn ekranda kalır; okunmadan sıradaki soruya geçmesin (17 Ara başkan).
+  const beklet = (f: () => void) => setTimeout(f, 1500);
   // Kayıt kapandı: telefonun puanı hemen, yapay zekânınki arkada.
   useEffect(() => {
     if (!gonderildi || bitti.current || kayit.durum === 'kayit') return;
@@ -1392,18 +1428,21 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
         .catch(() => ilkPuan);
       // Kopyalar bitmeden ekran kapanırsa asıl kayıt silinir; önce kopya, sonra sıradaki soru.
       void kopya.then(
-        () => onBitti(ilkPuan, gec, kesti.current),
-        () => onBitti(ilkPuan, undefined, kesti.current),
+        () => beklet(() => onBitti(ilkPuan, gec, kesti.current)),
+        () => beklet(() => onBitti(ilkPuan, undefined, kesti.current)),
       );
-    } else onBitti(ilkPuan, undefined, kesti.current);
+    } else beklet(() => onBitti(ilkPuan, undefined, kesti.current));
   }, [gonderildi, kayit, metin, kart, dinleAcik, izin, onBitti]);
   // ERKEN GÖNDERME KİLİDİ (17 Ara, Bahattin): soru biter bitmez kayıt kendiliğinden başlıyor, "Cevap ver" düğmesi
   // aynı yerde "Yanıtını gönder"e dönüyor. İkinci dokunuş boş cevabı gönderip sıradaki soruya geçiriyordu.
   // Kayıt 3 saniyeden yeniyse, ya da telefon sözü yazıya döküyorken tek kelime çıkmadıysa gönderilmez.
   const [erkenUyari, setErkenUyari] = useState(false);
+  // 17 Ara (başkan): düğme dinleme başlar başlamaz basılabilir görünüyordu, yanlışlıkla gönderildi. Artık ilk saniyelerde
+  // ve konuşma duyulana kadar düğme soluk, üstünde "Seni dinliyor" yazar; basılamaz.
+  const erken = suruyor && (kayit.saniye < 5 || (TANIMA_VAR && kelimeSay(metin) < 2 && kayit.saniye < 12));
   const gonder = () => {
     hafifDokun();
-    if (suruyor && (kayit.saniye < 3 || (TANIMA_VAR && kelimeSay(metin) === 0 && kayit.saniye < 8))) {
+    if (suruyor && (kayit.saniye < 5 || (TANIMA_VAR && kelimeSay(metin) < 2 && kayit.saniye < 12))) {
       setErkenUyari(true);
       return;
     }
@@ -1431,6 +1470,8 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
           <Dugme metin="Mülakatı başlat" ikon="microphone" onPress={() => setBasladi(true)} />
         ) : gonderildi ? (
           <Dugme metin="Komisyon not alıyor" yukleniyor onPress={() => {}} />
+        ) : erken ? (
+          <Dugme tur="kirmizi" pasif metin="Seni dinliyor, konuş" ikon="microphone" onPress={() => setErkenUyari(true)} />
         ) : suruyor || yarim ? (
           <Dugme tur="kirmizi" metin="Yanıtını gönder" ikon="send" onPress={gonder} />
         ) : (
@@ -1457,9 +1498,7 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
       ) : null}
       {suruyor ? (
         <Kart style={s.mikKart}>
-          <View style={[s.mik, s.mikKayit]}>
-            <MaterialCommunityIcons name="microphone" size={38} color={R.beyaz} />
-          </View>
+          <NabizMik />
           {erkenUyari && kelimeSay(metin) === 0 ? (
             <Yazi boyut={15} agirlik="cokKalin" renk={R.kirmiziKoyu} style={s.orta} accessibilityLiveRegion="polite">
               Komisyon seni dinliyor. Önce cevabını söyle, bitince gönder.
@@ -1470,6 +1509,18 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
           </Yazi>
           {metin ? (
             <Yazi boyut={15} style={[s.orta, s.metin]}>
+              {metin}
+            </Yazi>
+          ) : null}
+        </Kart>
+      ) : null}
+      {gonderildi ? (
+        <Kart style={s.mikKart}>
+          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta} accessibilityLiveRegion="polite">
+            {kesti.current ? 'Komisyon sözünü kesti, süre doldu' : 'Cevabın alındı'}
+          </Yazi>
+          {metin ? (
+            <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]} numberOfLines={4}>
               {metin}
             </Yazi>
           ) : null}
@@ -2075,6 +2126,8 @@ const s = StyleSheet.create({
   halkaIc: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   izinBag: { minHeight: 32, justifyContent: 'center' },
   mikKart: { alignItems: 'center', gap: 8, paddingVertical: 18 },
+  nabizKutu: { width: 130, height: 130, alignItems: 'center', justifyContent: 'center', alignSelf: 'center' },
+  nabizHalka: { position: 'absolute', width: 76, height: 76, borderRadius: 38, backgroundColor: R.kirmizi },
   mik: { width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   mikKayit: { backgroundColor: R.kirmizi },
   puanUst: { alignItems: 'center', gap: 8, paddingBottom: 4 },
@@ -2092,6 +2145,9 @@ const s = StyleSheet.create({
   menuIkon: { width: 40, alignItems: 'center' },
   menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  girKart: { borderRadius: 20, borderWidth: 2, borderColor: R.yesil, backgroundColor: R.kart, overflow: 'hidden', ...golge },
+  girResim: { width: '100%', height: 150 },
+  girIc: { padding: 16, gap: 10 },
   altResim: { width: 74, height: 52, borderRadius: 10 },
   soruAlt: { marginTop: -6 },
   devamGor: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4, minHeight: 44, marginTop: -4 },
