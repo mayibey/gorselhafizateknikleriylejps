@@ -2,6 +2,14 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 17 ARA GECE: MÜLAKAT AÇIKLARI (Fırat + Bahattin) — OTA GİTTİ, yalnız ekip
+- Kök: Fırat'ın Android'i eski sürüm (1.0.46/47, mikrofon yok) → yazılı yol + telefonun basit puanı. Play 1.0.48 %20.
+- Bahattin (zor komisyon, ek sorudan sonra atlama): kayıt kendiliğinden başlıyor, aynı yerdeki düğme "Yanıtını gönder"e dönüyor; ikinci dokunuş boş gönderiyordu (güçlü tahmin, ekran kaydı yok). Düzeltme: kayıt <3 sn ya da söz yokken <8 sn gönderilmez, "Önce cevabını söyle" yazar.
+- Cevapsız soru 0 sayılır, sonuçta kırmızı satır; boş cevaba ek soru yok; puan: 15 kelime altı tavan 40, tekrar cezası, "açmadım" yaşanmış sayılmaz, örneği kopyalama 20, "bilmiyorum" kararsız; yapıştırma menüsü kapalı; sayaç üstte sabit, son 10 sn kırmızı + titreşim; boş kutuda düğme "Cevap vermeden geç".
+- RED: 15-30 kelime tavanı 60 → denetim kendi örnek cevaplarımızı 60'a düşürdüğünü yakaladı, kaldırıldı.
+- Commitler 933f697 + tavan düzeltmesi. OTA 1.0.48 65ce7839, 1.0.47 0111fdb2, 1.0.46 2d7b2084. Telefonda denenmedi.
+- Bekleyen: ana sayfa tasarımında başkan fikri ("bekle"); Play 1.0.48'i %100'e çıkarma kararı başkanda; yapay zekânın okunan örneğe verdiği puan ölçülmedi.
+
 ## 🔥 17 ARA AKŞAM: ZOR KOMİSYON + MÜLAKAT DENETİM DÜZELTMELERİ + PAZARLAMA HAZIRLIĞI (3700110 → son)
 - **Başkan emri (17 Ara):** "Eksik, yarım iş bırakma. Şu an yalnız ekip; herkese yayın yok. Yayında AI dinleme premiumda, ücretsiz 3 mülakat hakkı, zor komisyon yalnız premium, ücretsiz normalini görür."
 - **Zor komisyon (3700110):** `/mulakat?zarf=1&zor=1`, premium değilse kilitli düğme → ödeme ekranı. Masadaki kadın üye sorar (fotoğraf, videosu yok), 252 ses (Mia sesi `PdYVUd1CAGSXsTvZZTNn`, eleven_v3, ~5130 kredi; `scratchpad/mulakat-ses/uret_zor.py`, harita `src/assets/mulakat-sesleri-zor.ts`, kovada `mulakat/z*.mp3`). Süre 30/90/45 sn. Her cevaba baskı sorusu (`BASKI` + `baskiSec`: kısa→"Bu kadar mı", uzun→"Kısa kes", bilgi sorusu zayıf→"Emin misin", yoksa takip sorusu). Ek soru aynı mülakatta sorulmuş soruyu tekrar etmez (normal modda da).
