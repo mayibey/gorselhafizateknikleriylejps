@@ -16,7 +16,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Alfabe ve sesler",
     "metin": "Alfabemizde yirmi dokuz harf vardır. Bunların sekizi ünlü, yirmi biri ünsüzdür. Ünlüler a, e, ı, i, o, ö, u, ü harfleridir. Ünlüler tek başına söylenebilir.\nÜnsüzleri söylemek için ise bir ünlünün yardımı gerekir. Ünlüler önce kalın ve ince diye ayrılır. Kalın ünlüler a, ı, o, u harfleridir. İnce ünlüler e, i, ö, ü harfleridir.\nBir de ağzın biçimine bakılır. Düz ünlüler a, e, ı, i harfleridir. Yuvarlak ünlüler o, ö, u, ü harfleridir, çünkü söylerken dudak yuvarlaklaşır. Aynada o derseniz dudağınızın yuvarlandığını görürsünüz.\nÜnsüzler de sert ve yumuşak diye ikiye ayrılır. Sert ünsüzleri \"Fıstıkçı Şahap\" sözü ezberletir. Bu sözdeki f, s, t, k, ç, ş, h, p harfleri serttir. Bu ayrım, sonraki ses olaylarının hepsinde işimize yarar.",
     "civi": "Türkçede sekiz ünlü vardır ve bunlar kalın ile ince diye dörder dörder ayrılır. Fıstıkçı Şahap'ın tezgâhını gördüğünüzde sekiz sert ünsüzü hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_1.webp"
    },
    {
     "no": 2,
@@ -24,7 +24,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ünlü uyumları",
     "metin": "Büyük ünlü uyumu kalınlık ve inceliğe bakar. Sözcüğün ilk ünlüsü kalınsa öbürleri de kalın olur, inceyse öbürleri de ince olur. Yani a, ı, o, u bir takımdır, e, i, ö, ü öbür takımdır. Takımlar karışırsa uyum bozulur.\nÇocuklar ve gözlük sözcükleri uyar, kitap ve kalem sözcükleri uymaz. Küçük ünlü uyumu ise dudağın biçimine bakar. Düz ünlüden sonra yalnız düz ünlü gelir. Yuvarlak ünlüden sonra ya dar yuvarlak u, ü ya da düz geniş a, e gelir.\nYağmur ve çamur sözcükleri bu yüzden küçük uyuma aykırıdır, çünkü düz ünlüden sonra yuvarlak ünlü gelmiştir. Bazı ekler uyumu hiç dinlemez. Yeşilimtırak sözcüğündeki ek, sabahki sözcüğündeki ki ve koşarken sözcüğündeki ken böyledir. Tek heceli sözcükte ve birleşik sözcükte uyum aranmaz.",
     "civi": "Büyük uyum kalınla inceyi, küçük uyum düzle yuvarlağı ayırır. İki halat takımını gördüğünüzde takımlar karışınca uyumun bozulduğunu hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_2.webp"
    },
    {
     "no": 3,
@@ -32,7 +32,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ünlüyle ilgili ses olayları",
     "metin": "İki heceli bazı sözcükler ünlüyle başlayan ek alınca ikinci hecedeki dar ünlü düşer. Burun sözcüğü burnum olur, oğul sözcüğü oğlum olur. Ağız, omuz, alın ve şehir sözcükleri de böyle davranır.\nBuna ünlü düşmesi denir, hece düşmesi de denir. Kayıp sözcüğü ile olmak eylemi birleşince kaybolmak olur ve burada da ünlü düşer. Ünlü daralması ise yor ekiyle ilgilidir.\nSonu a veya e ile biten eyleme yor gelince o geniş ünlü daralır. Bekle eylemi bekliyor olur, anla eylemi anlıyor olur. Demek ve yemek eylemleri diyor ve yiyor biçimini alır.\nSoruyu çözmenin kolay yolu kökü bulmaktır. Kökte olan ünlü yok olduysa düşme vardır. Kökteki a veya e değişip ı, i, u, ü olduysa daralma vardır. Okuyor sözcüğünde daralma yoktur, çünkü kök zaten oku biçimindedir.",
     "civi": "Burun burnum olunca ünlü düşer, bekle bekliyor olunca ünlü daralır. Önce kökü yazın, sonra neyin değiştiğine bakın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_3.webp"
    },
    {
     "no": 4,
@@ -40,7 +40,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sert ünsüzün yumuşaması",
     "metin": "Sözcüğün sonunda p, ç, t, k harflerinden biri varsa ve sözcük ünlüyle başlayan ek alırsa bu sert harf yumuşar. Harf p ise b olur, ç ise c olur, t ise d olur, k ise ğ veya g olur. Kitap sözcüğü kitabım olur, ağaç sözcüğü ağacı olur.\nKanat sözcüğü kanadı olur, çocuk sözcüğü çocuğu olur. Renk sözcüğü rengi olur. Harflerin sırasını aklınızda tutmak için \"çok kitap\" diye değil, \"Pınar Çayı Taze Koyar\" diye söyleyin. Baş harfler p, ç, t, k olur.\nHer sözcük yumuşamaz. Tek heceli sözcüklerin çoğu direnir. Saç saçı, top topu, süt sütü olur.\nYabancı kökenli bazı sözcükler de yumuşamaz. Hukuk hukuku, sanat sanatı, millet milleti olur. Özel adlarda yumuşama söyleyişte kalır, yazıya geçmez. Zonguldak'ı biçiminde yazarız, ama yumuşatarak okuruz.",
     "civi": "Sonda p, ç, t, k varsa ve ünlü gelirse b, c, d, ğ olur. Pınar çayı taze koyar sözünü hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_4.webp"
    },
    {
     "no": 5,
@@ -48,7 +48,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sertleşme",
     "metin": "Buna ünsüz sertleşmesi de denir. Sözcüğün sonunda sert bir ünsüz varsa c, d, g ile başlayan ek de sertleşir. Harf c ise ç olur, d ise t olur, g ise k olur.\nKitap sözcüğüne da eki gelince kitapta olur. Ağaç sözcüğüne dan gelince ağaçtan olur. Süt sözcüğüne cü gelince sütçü olur. Seç eylemine gin gelince seçkin olur.\nSert ünsüzler yine Fıstıkçı Şahap sözündedir. Rakamların ve kısaltmaların ekinde de aynı kural işler. Saat beşte deriz, çünkü beş sözcüğü ş ile biter. Yılın 1940'ta biçiminde yazılması da bundandır, çünkü kırk sözcüğü k ile biter.\nYumuşama ile karıştırmayın. Yumuşamada sözcüğün son harfi değişir. Benzeşmede ise ekin ilk harfi değişir. Bu olay bitişik yazılan eklerde görülür, ayrı yazılan de sözcüğünde görülmez.",
     "civi": "Yumuşamada sözcüğün sonu, benzeşmede ekin başı değişir. Sütçü güğümünü gördüğünüzde süt ile cü ekinin sütçü olduğunu hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_5.webp"
    },
    {
     "no": 6,
@@ -56,7 +56,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Diğer ses olayları",
     "metin": "K ile biten bazı sözcükler cık veya al gibi bir ek alınca k düşer. Küçük sözcüğü küçücük olur, yüksek sözcüğü yükselmek olur, ufak sözcüğü ufacık olur. Buna ünsüz düşmesi denir. Ünsüz türemesinde ise tam tersi olur ve bir harf çoğalır.\nHis sözcüğü etmek ile birleşince hissetmek olur. Hak sözcüğü hakkım, zan sözcüğü zannetmek olur. Af sözcüğü de affetmek olur. Kaynaştırma, iki ünlü yan yana gelince araya harf girmesidir.\nBu harfler y, ş, s, n harfleridir ve \"yaşasın\" sözcüğü bunları ezberletir. Kapı sözcüğü kapıyı, iki sözcüğü ikişer, oda sözcüğü odası olur. Araba sözcüğü de arabanın olur. Soruda harf eksilmişse düşme, aynı harf ikilenmişse türeme, iki ünlünün arasına harf girmişse kaynaştırma vardır.",
     "civi": "Küçük küçücük olunca harf düşer, his hissetmek olunca harf türer. Kaynaştırma harflerini yaşasın sözcüğü saklar.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur1_6.webp"
    }
   ],
   "karisan": [
@@ -345,7 +345,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ayrı mı, bitişik mi",
     "metin": "Önce de ile başlayalım. Bağlaç olan de ayrı yazılır ve cümleden çıkarılınca anlam bozulmaz. \"Ben de geldim\" cümlesinden de çıkarılırsa \"Ben geldim\" kalır ve cümle yaşar.\nEk olan de bitişik yazılır ve yer bildirir. \"Evde kaldım\" cümlesinden de çıkarılırsa cümle bozulur. Bağlaç olan de hiçbir zaman te biçimine girmez. Ki için de benzer bir yol vardır.\nSözcüğe ler eki getirmeyi deneyin. Sözcük anlamlı kalıyorsa ki bitişiktir. \"Seninki güzel\" sözü \"seninkiler güzel\" olabilir, öyleyse ki ektir. \"Bekledim ki gelsin\" cümlesinde bekledim kiler denemez, bu yüzden ki ayrıdır.\nKalıplaşan bazı sözcüklerde bağlaç bitişir. Oysaki, mademki, hâlbuki, belki, çünkü ve sanki bunlardandır. Soru eki mi ise her zaman ayrı yazılır. Kendinden sonra gelen ek mi ile birleşir ve \"geliyor musun\" biçiminde yazılır.",
     "civi": "De cümleden çıkınca anlam yaşıyorsa ayrı, bozuluyorsa bitişik yazılır. Soru eki mi her zaman ayrı durur.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_1.webp"
    },
    {
     "no": 2,
@@ -353,7 +353,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Özel adlar ve unvanlar",
     "metin": "Cümle ve özel ad büyük harfle başlar. Özel adla birlikte kullanılan unvan da büyük harfle başlar. \"Mustafa Kemal Paşa\" ve \"Ahmet Bey\" böyledir.\nAkrabalık bildiren sözcük ise küçük yazılır. \"Ayşe teyze\" biçiminde yazarız. Böyle bir sözcük lakap olmuşsa büyük yazılır ve Nene Hatun buna örnektir. Yer adlarında ikinci sözcük bir dağ, göl veya deniz türüyse o da büyük yazılır.\nVan Gölü ve Ağrı Dağı bu yüzden böyle yazılır. Belirli bir tarih bildiren ay ve gün adları büyük harfle başlar. \"29 Ekim Perşembe\" yazarız, ama \"her ekim ayında\" derken küçük yazarız.\nYön adları bölge adının önündeyse büyüktür ve Doğu Anadolu buna örnektir. Adın sonundaysa küçüktür ve \"Türkiye'nin doğusu\" buna örnektir. Kurum adlarının her sözcüğü büyük başlar. Gezegen adı olarak Dünya, Güneş ve Ay da büyük yazılır.",
     "civi": "Yön adı bölgenin önündeyse büyük, arkasındaysa küçük yazılır. Belirli tarihteki ay ve gün adı da büyük harfle başlar.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_2.webp"
    },
    {
     "no": 3,
@@ -361,7 +361,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Bitişik mi, ayrı mı",
     "metin": "Etmek ve olmak eylemleri adla birleşince ses düşmesi ya da türemesi oluyorsa bitişik yazılır. Kaybolmak, sabretmek, affetmek ve hissetmek böyledir. Ses olayı yoksa ayrı yazılır.\nTerk etmek, yardım etmek ve fark etmek böyledir. Bilmek, vermek, kalmak, durmak, gelmek ve yazmak eylemleriyle kurulan tasvir eylemleri bitişiktir. Yapabilmek, gidivermek ve düşeyazmak bunlara örnektir. Anlamını tümüyle yitiren hayvan ve bitki adları da bitişiktir ve aslanağzı böyledir.\nSayılar yazıyla yazılınca her sözcük ayrı durur. Yüz yirmi beş biçiminde yazarız. Yalnız çek ve senette araya ekleme yapılmasın diye bitişik yazılır.\nÜleştirme sayıları rakamla değil yazıyla gösterilir. İkişer yazarız, 2'şer yazmayız. Sıra sayılarında nokta kullanılınca ek gelmez. Ya 5. yazılır ya da 5'inci yazılır.",
     "civi": "Ses olayı varsa bitişik, yoksa ayrı yazılır. Affetmek birleşir, terk etmek ayrı kalır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_3.webp"
    },
    {
     "no": 4,
@@ -369,7 +369,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sıralama ve ayırma",
     "metin": "Virgül, yan yana sıralanan eş görevli sözcükleri ayırır. \"Ekmek, peynir ve zeytin aldım\" cümlesinde görevi budur. Kısa sıralı cümleleri de virgül ayırır.\nUzun cümlede yüklemden uzak kalan özneyi belirtir. Seslenmeden sonra ve ara sözün başında ve sonunda da kullanılır. Anlam karışıklığını önlemek de virgülün işidir. \"Genç, doktora baktı\" ile \"Genç doktora baktı\" cümleleri aynı şeyi anlatmaz.\nNoktalı virgül ise daha güçlü bir ayırıcıdır. İçinde virgül bulunan grupları birbirinden ayırır. Erkek çocuklara Ali, Can; kız çocuklara Elif, Nur adı verilir dediğimizde iki grup ayrılmış olur.\nÖğeleri arasında virgül bulunan sıralı cümleleri de noktalı virgül ayırır. Sınavda iki işaretin görevi yan yana sorulur. Küçük parçalar için virgülü, büyük gruplar için noktalı virgülü düşünün. Ve, veya, ya da bağlaçlarından önce virgül konmaz.",
     "civi": "Virgül tek tek meyveleri, noktalı virgül meyve kasalarını ayırır. İçinde virgül olan grupları gördüğünüzde noktalı virgülü seçin.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_4.webp"
    },
    {
     "no": 5,
@@ -377,7 +377,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Açıklama, eksiltme, birleştirme",
     "metin": "İki nokta, kendisinden sonra açıklama ya da örnek geleceğini gösterir. Alıntı cümleden önce de konur. Kapıyı açıp \"Buyurun, içeride şunlar var\" demek gibidir. Üç nokta ise sözün bitmediğini anlatır.\nYarım bırakılan cümlenin sonuna konur. Örneklerin sürdüğünü gösterir. Alıntıda atlanan yeri de belirtir. Söylenmek istenmeyen kaba sözün yerine de geçer.\nKısa çizgi, satır sonuna sığmayan sözcüğü böler. İki şey arasındaki ilişkiyi de gösterir. Ankara ile İstanbul arasındaki yolu \"Ankara-İstanbul yolu\" diye yazarız. Ara sözü ayırmak için de kullanılır.\nEylem kökünün sonuna da gelir ve \"oku-\" biçiminde yazılır. Uzun çizgi konuşmaların başında durur. Eğik çizgi ise tarih, adres ve şiir dizelerini yan yana yazarken kullanılır. Soruda \"birazdan sayacağım\" anlamı varsa iki nokta, \"devamı var\" anlamı varsa üç nokta doğrudur.",
     "civi": "İki nokta açıklama kapısını açar, üç nokta sözü yarım bırakır. Biri başlatır, öbürü tamamlamaz.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_5.webp"
    },
    {
     "no": 6,
@@ -385,7 +385,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ekleri ve sözleri ayırma",
     "metin": "Kesme işareti özel ada gelen çekim ekini ayırır. Ankara'da, Atatürk'ün ve Türkiye'yi biçiminde yazarız. Kısaltma ve sayılara gelen ekler de ayrılır.\nTBMM'nin ve 1923'te buna örnektir. Özel ada gelen yapım eki ise ayrılmaz. Ankaralı, Türkçe ve Atatürkçülük böyledir. Yapım ekinden sonra gelen öbür ekler de ayrılmaz ve Türkçenin biçiminde yazılır.\nKurum, kuruluş ve iş yeri adlarına gelen ek de kesmeyle ayrılmaz. Millî Eğitim Bakanlığına biçiminde yazarız. Sınavda en çok bu kural unutulur. Tırnak, başkasından aynen alınan sözü gösterir.\nÖnemi belirtilmek istenen sözcük de tırnağa alınabilir. Alıntı cümlenin noktası tırnağın içinde kalır. Ayraç, cümlenin yapısına girmeyen açıklamayı içine alır. Cümleden ayraç içini çıkarsanız cümle yine ayakta kalır.",
     "civi": "Özel ada gelen çekim eki kesmeyle ayrılır, kurum adına gelen ek ayrılmaz. Ankara'da ayrılır, Millî Eğitim Bakanlığına bitişir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur2_6.webp"
    }
   ],
   "karisan": [
@@ -674,7 +674,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Temel öge",
     "metin": "Yüklem, cümlenin en temel ögesidir. Cümledeki işi, durumu veya yargıyı bildirir. Yüklem olmadan cümle kurulmaz.\nTek bir yüklem ise başlı başına cümle olabilir. \"Geldim\" dediğimizde karşımızdaki bizi anlar. Öge bulmaya her zaman yüklemden başlanır, çünkü öbür bütün sorular yükleme sorulur. Yüklem genellikle sondadır, ama her zaman sonda durmaz.\nYüklemi sonda olan cümleye kurallı cümle denir. \"Geçti buradan bir yolcu\" cümlesi ise devriktir, çünkü yüklem baştadır. Yüklem eylem olabilir, ad da olabilir.\n\"Hava soğuktu\" cümlesinin yüklemi soğuktu sözcüğüdür ve bu bir ad cümlesidir. Yüklem birden fazla sözcükten de oluşabilir. \"Bu iş gözümü korkuttu\" cümlesinde deyim bütün olarak yüklemdir ve bölünmez. Tamlamalar da bölünmeden alınır.",
     "civi": "Yüklem trenin lokomotifidir, çünkü bütün vagonlar ona bağlanır. Soruya yüklemi bularak başlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_1.webp"
    },
    {
     "no": 2,
@@ -682,7 +682,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kim, ne",
     "metin": "Özne, yüklemin bildirdiği işi yapan ya da o durumda bulunan ögedir. Bulmak için yükleme kim veya ne sorusu sorulur. \"Nöbetçi kapıyı açtı\" cümlesinde açan kim diye sorarız ve cevap nöbetçi olur.\nÖzne cümlede açıkça yazılıysa buna gerçek özne denir. Bazen özne yazılmaz ve yüklemin ekinden anlaşılır. \"Erken kalktık\" cümlesinde özne bizdir.\nBuna gizli özne denir. Bir de sözde özne vardır. İşi yapan belli değilse ve eylem edilgen ise işten etkilenen varlık özne yerine geçer.\n\"Kapı açıldı\" cümlesinde kapı sözde öznedir, çünkü kapı kendini açmamıştır. Özne hâl eki almaz, yani kapıyı veya kapıda biçimindeki sözcük özne olamaz. Sınavda nesne ile özne karıştırılır. Önce özneyi bulursanız nesneyi özne sanmazsınız.",
     "civi": "Kim açtı sorusunun cevabı öznedir. Kapı açıldı cümlesinde açan belli değildir, bu yüzden kapı sözde öznedir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_2.webp"
    },
    {
     "no": 3,
@@ -690,7 +690,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Neyi, kimi, ne",
     "metin": "Nesne, öznenin yaptığı işten etkilenen ögedir. İki çeşidi vardır. Belirtili nesne ı, i, u, ü ekini alır ve yükleme neyi veya kimi sorusu sorularak bulunur. \"Çocuk camı kırdı\" cümlesinde neyi kırdı diye sorarız ve cevap camı olur.\nBelirtisiz nesne ise ek almaz ve ne sorusuyla bulunur. \"Babam gazete okuyor\" cümlesinde ne okuyor diye sorarız ve cevap gazete olur. Burada bir tuzak vardır. Özne de ne sorusuna cevap verir.\nBu yüzden önce özneyi bulun, sonra nesneyi arayın. Her yüklem nesne almaz. Uyumak, gelmek ve gülmek eylemleri neyi sorusuna cevap vermez. Bunlara geçişsiz eylem denir.\nNesne alan eyleme ise geçişli denir. Ad cümlesinde de nesne aranmaz. Nesne ile dolaylı tümleci ekinden ayırabilirsiniz. Nesnenin eki yalnız ı, i, u, ü olur.",
     "civi": "Neyi kırdı sorusu belirtili nesneyi, ne okuyor sorusu belirtisiz nesneyi bulur. Önce özneyi ayırın, sonra nesneyi arayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_3.webp"
    },
    {
     "no": 4,
@@ -698,7 +698,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Nereye, nerede, nereden",
     "metin": "Buna yer tamlayıcısı da denir. İşin nereye yöneldiğini, nerede yapıldığını veya nereden çıktığını bildirir. Yükleme nereye, nerede, nereden, kime, kimde ve kimden soruları sorulur.\nBu ögenin belirgin bir işareti vardır. E, de veya den eklerinden birini alır. \"Otobüs garajdan çıktı\" cümlesinde garajdan dolaylı tümleçtir.\n\"Akıl akıldan üstündür\" cümlesinde de akıldan sözcüğü dolaylı tümleçtir. Bu ekleri alan her sözcük dolaylı tümleç değildir. \"Sevinçten ağladı\" cümlesinde niçin sorusunun cevabı verilir, bu yüzden sevinçten zarf tümlecidir.\nYön sözcüklerinde kural çok açıktır. İçeri, dışarı, aşağı ve yukarı sözcükleri ek almazsa zarf tümleci olur. \"İçeri girdi\" cümlesi böyledir. Ek alırsa dolaylı tümleç olur ve \"İçeriye girdi\" cümlesi buna örnektir.",
     "civi": "İçeri girdi cümlesinde zarf tümleci, içeriye girdi cümlesinde dolaylı tümleç vardır. Farkı yaratan şey küçük bir ektir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_4.webp"
    },
    {
     "no": 5,
@@ -706,7 +706,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Nasıl, ne zaman, niçin, ne kadar",
     "metin": "Zarf tümleci, yüklemin anlamını durum, zaman, sebep, miktar veya yön bakımından tamamlar. Yükleme nasıl, ne zaman, niçin ve ne kadar soruları sorulur. \"Koşarak geldi\" cümlesinde nasıl geldi diye sorarız ve cevap koşarak olur.\n\"Sabah yola çıktık\" cümlesinde ne zaman sorusunun cevabı sabahtır. \"Yorgunluktan uyuyakaldı\" cümlesinde niçin sorusunun cevabı yorgunluktandır. \"Çok çalıştı\" cümlesinde ise çok sözcüğü miktar bildirir.\nYön sözcükleri ek almadan kullanılırsa onlar da zarf tümleci olur. \"Yukarı çıktı\" cümlesi buna örnektir. Bir cümlede birden fazla zarf tümleci bulunabilir.\n\"Dün akşam sessizce ayrıldı\" cümlesinde iki tane vardır. Biri zamanı, öbürü durumu bildirir. Ekine değil, sorduğunuz sorunun cevabına bakın. Çünkü aynı ek bazen yer, bazen sebep anlatır.",
     "civi": "Nasıl, ne zaman, niçin ve ne kadar soruları zarf tümlecini bulur. Yer soruyorsanız dolaylı tümleci bulursunuz.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_5.webp"
    },
    {
     "no": 6,
@@ -714,7 +714,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Adım adım çözüm",
     "metin": "Önce yüklemi bulun. Sonra kim veya ne sorusuyla özneyi bulun. Üçüncü adımda neyi, kimi veya ne sorusuyla nesneyi arayın.\nDördüncü adımda nereye, nerede ve nereden sorularını sorun. En sonda nasıl, ne zaman ve niçin sorularını sorun. Bir örnek çözelim. \"Komutan dün birliği meydanda topladı\" cümlesinde yüklem topladı sözcüğüdür.\nToplayan komutandır, demek ki özne komutandır. Neyi topladı sorusunun cevabı birliği olur ve bu belirtili nesnedir. Nerede sorusunun cevabı meydanda olur ve bu dolaylı tümleçtir.\nNe zaman sorusunun cevabı dündür ve bu zarf tümlecidir. Tamlamaları ve deyimleri bölmeyin. \"Evin kapısı kırıldı\" cümlesinde özne yalnız kapı değildir, evin kapısı sözüdür. Şıkta sıralama istenirse ögeleri cümledeki yerlerine göre yazın.",
     "civi": "Yüklem, özne, nesne, yer, zaman sırasıyla sorun. Tamlamayı hiçbir zaman ortadan bölmeyin.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur3_6.webp"
    }
   ],
   "karisan": [
@@ -1011,7 +1011,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sözcükler arası ilişki",
     "metin": "Yazılışı farklı, anlamı aynı olan sözcüklere eş anlamlı ya da anlamdaş denir. Siyah ile kara, öğrenci ile talebe, yıl ile sene böyledir. Bunlar cümlede birbirinin yerine geçebilir.\nYakın anlamlı sözcükler ise birbirine benzer, ama tam aynı değildir. Bıkmak ile usanmak buna örnektir. Zıt anlamlı sözcükler birbirinin karşıtıdır. Uzun ile kısa, gelmek ile gitmek zıttır.\nBurada bir tuzak vardır. Olumsuzluk zıtlık değildir. Gelmek sözcüğünün zıttı gelmemek değil, gitmektir. Sesteş sözcüklerin yazılışı aynıdır, ama anlamları arasında hiçbir bağ yoktur.\nYüz sözcüğü hem sayı hem çehredir. Gül hem çiçektir hem gülmek eylemidir. Anlamlar arasında bir bağ varsa sözcük sesteş değildir. Kapının kolu ile insanın kolu arasında benzerlik bulunur, bu yüzden kol sesteş sayılmaz.",
     "civi": "Sesteş sözcüklerin yalnız yazılışı aynıdır, anlamları birbirine yabancıdır. Gelmek sözcüğünün zıttı gitmektir, gelmemek değildir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tur4_2.webp"
    },
    {
     "no": 3,
@@ -1995,7 +1995,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1920",
     "metin": "İstanbul Hükûmeti ve İtilaf Devletleri halkı Meclise karşı kışkırttı. Şeyhülislam, Millî Mücadele'ye katılanları suçlayan bir fetva yayımladı. Anzavur, Bolu ve Düzce ile Yozgat ayaklanmaları bu ortamda çıktı.\nÇerkez Ethem gibi bazı Kuvayımilliye komutanları da düzenli orduya katılmak istemedi ve başkaldırdı. Meclis bunlara karşı önemli önlemler aldı. İlk olarak Hıyanet-i Vataniye Kanunu'nu çıkardı, yani vatana ihaneti cezalandırdı. Sonra hızlı karar veren İstiklal Mahkemelerini kurdu.\nAnkara Müftüsü Rıfat Efendi, İstanbul'un fetvasına karşı bir fetva hazırladı. Doğru haberin halka ulaşmasını ise Anadolu Ajansı sağladı. Dikkat edin, Anadolu Ajansı Meclis açılmadan önce, 6 Nisan 1920'de kurulmuştur. Ayaklanmalar, düşmanla savaşan Meclise zaman ve güç kaybettirdi.",
     "civi": "Ankara ayaklanmalara kanunla, mahkemeyle, fetvayla ve haberle karşılık verdi. Telgraf makinesini gördüğünüzde Anadolu Ajansı'nı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/ata2_2.webp"
    },
    {
     "no": 3,
@@ -6346,7 +6346,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Örüntü yakalama",
     "metin": "Şifrede her harfin yerine başka bir harf ya da sayı gelir. Kuralı bulmak için alfabeyi yazın ve harflerin kaç sıra kaydığına bakın. KAR sözcüğü LBS olmuşsa her harf bir ileri kaymıştır.\nAynı kuralla BAL sözcüğü CBM olur. Türk alfabesinde Ç, Ğ, İ, Ö, Ş ve Ü harfleri olduğunu unutmayın. Takvim sorularında ise sihirli sayı yedidir, çünkü hafta yedi günde bir başa döner.\nBugün salı ise 7, 14 ve 21 gün sonra yine salıdır. 30 gün sonrasını bulmak için 30'u 7'ye bölün. Kalan 2 olur ve salıdan iki gün ileri sayılır.\nCevap perşembedir. Saat sorularında da aynı mantık işler. Saat on ikide bir başa döner. Kalanı bulun ve yalnız kalan kadar ilerleyin.",
     "civi": "Takvimde yediye bölün ve kalan kadar ilerleyin. Şifrede harfin alfabede kaç sıra kaydığını sayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/muh2_5.webp"
    }
   ],
   "karisan": [
@@ -6630,7 +6630,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "MÖ 209",
     "metin": "Tarihte bilinen ilk Türk devleti Asya Hun Devleti'dir. Bilinen ilk hükümdarı Teoman'dır. En parlak dönemini oğlu Mete Han yaşattı. Mete Han tahta MÖ 209 yılında çıktı.\nTürk Kara Kuvvetleri bu yılı kuruluş yılı sayar. Mete Han orduyu onlu sisteme göre düzenledi. On, yüz, bin ve on bin kişilik birlikler kurdu. Her birliğin başında bir komutan vardı.\nBugünkü manga, bölük ve tabur düzeni aynı mantığı taşır. Onlu sistem ordudan sonra başka devletlere de örnek oldu. Hunlar Çin'i baskı altına aldı ve vergiye bağladı. Çinliler, Türk akınlarını durdurmak için Çin Seddi'ni uzattı.\nAvrupa Hun Devleti'nin en ünlü hükümdarı ise Attila'dır. Attila, Avrupa'da Tanrı'nın kırbacı diye anıldı. Batıya göçen Hunlar Kavimler Göçü'nü başlattı. Bu göç, Roma'nın ikiye ayrılmasında etkili oldu.",
     "civi": "Mete Han MÖ 209'da tahta çıktı ve orduyu onlu sisteme göre kurdu. Onar onar dizilen çadırları gördüğünüzde Mete Han'ı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_1.webp"
    },
    {
     "no": 2,
@@ -6638,7 +6638,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "552 - 840",
     "metin": "Göktürkler, Türk adını devlet adı olarak kullanan ilk devlettir. Devleti 552 yılında Bumin Kağan kurdu. Yıkılıştan sonra devleti yeniden kuran Kutluk Kağan'dır.\nİkinci Göktürk Devleti döneminde Orhun Yazıtları dikildi. Bunlar Türk adının geçtiği ilk Türkçe metinlerdir. Yazıtlar Bilge Kağan, Kül Tigin ve Vezir Tonyukuk adına dikildi. Hükümdar bu taşlarda milletine hesap verir.\nYazıtları Danimarkalı Thomsen okudu. Uygurlar ise yerleşik hayata geçen ilk Türk topluluğu olarak bilinir. Bögü Kağan döneminde Mani dinini kabul ettiler.\nBu din et yemeyi ve savaşmayı hoş görmediği için savaşçı yönleri zayıfladı. Buna karşılık şehir kurdular, tarım ve ticaretle uğraştılar. Kâğıt ve hareketli harflerle kitap bastılar. Sınavda Göktürk denince yazıt, Uygur denince yerleşik hayat akla gelmelidir.",
     "civi": "Göktürkler taşa yazı yazdı, Uygurlar şehir kurup kitap bastı. Yüksek yazıtı gördüğünüzde Bilge Kağan'ı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_2.webp"
    },
    {
     "no": 3,
@@ -6646,7 +6646,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "751 - 1187",
     "metin": "751 yılında Araplar ile Çinliler arasında Talas Savaşı yapıldı. Karluk Türkleri Arapların yanında yer aldı ve savaş kazanıldı. Bu savaştan sonra Türkler kitleler hâlinde Müslüman olmaya başladı.\nKâğıt yapımı da Çin dışına bu olayla yayıldı. Orta Asya'da kurulan ilk Müslüman Türk devleti Karahanlılardır. Satuk Buğra Han İslamiyet'i kabul etti. Yusuf Has Hacip'in Kutadgu Bilig eseri bu dönemde yazıldı.\nKaşgarlı Mahmut da Divanü Lügati't-Türk adlı sözlüğü yazdı. Gaznelilerin en ünlü hükümdarı Sultan Mahmut'tur. Hindistan'a on yedi sefer yaptı ve İslamiyet'i orada yaydı.\nTarihte sultan unvanını kullanan ilk Türk hükümdarı sayılır. Mısır'da ise Tolunoğulları ve İhşidîler kuruldu. Karıştırmayın. Kutadgu Bilig devlet yönetimini, Divan ise Türkçeyi öğretir.",
     "civi": "Talas'tan sonra Türkler İslam'a girdi, Karahanlılar ilk Müslüman Türk devletlerini Orta Asya'da kurdu. Hindistan seferlerini gördüğünüzde Gazneli Mahmut'u hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_3.webp"
    },
    {
     "no": 4,
@@ -6654,7 +6654,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1040 - 1157",
     "metin": "Devletin adı Oğuz beylerinden Selçuk Bey'den gelir. Kurucuları Tuğrul ve Çağrı Beylerdir. 1040 yılında Dandanakan Savaşı'nda Gaznelileri yendiler ve devlet resmen kuruldu.\n1048'de Bizans'la yapılan ilk büyük savaş Pasinler Savaşı'dır. Tuğrul Bey, Bağdat'taki halifeyi Büveyhilerin baskısından kurtardı. Böylece İslam dünyasının siyasi liderliği Türklere geçti. Alparslan 1071'de Malazgirt'i kazandı.\nMelikşah döneminde devlet en geniş sınırlarına ulaştı. Bu dönemin büyük veziri Nizamülmülk'tür. Siyasetname adlı eseri yazdı ve Nizamiye Medreselerini açtı.\nİkta sistemini de yaygınlaştırdı. İkta, toprağın gelirini hizmet karşılığında askere bırakmaktır. Böylece hazineden para çıkmadan ordu beslenirdi. Devlet Sultan Sencer döneminde Katvan yenilgisiyle sarsıldı ve 1157'de yıkıldı.",
     "civi": "Dandanakan kuruluş, Pasinler Bizans'la ilk büyük savaş, Malazgirt Anadolu'nun kapısıdır. Bu üç savaşı 1040, 1048 ve 1071 diye sıralayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_4.webp"
    },
    {
     "no": 5,
@@ -6662,7 +6662,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "26 Ağustos 1071",
     "metin": "Savaş 26 Ağustos 1071'de Muş'un Malazgirt Ovası'nda yapıldı. Türk ordusunun başında Sultan Alparslan, Bizans ordusunun başında Romen Diyojen vardı. Bizans ordusu sayıca çok üstündü.\nAlparslan savaşa beyaz elbiseyle çıktı ve bunun kefeni olduğunu söyledi. Türkler hilal taktiğini uyguladı. Bu taktiğe Turan taktiği de denir. Merkezdeki birlik kaçıyor gibi geri çekildi.\nDüşman kovalarken iki yandaki kuvvetler kapandı ve onu çembere aldı. Bizans ordusundaki Uzlar ve Peçenekler karşılarındakilerin soydaşları olduğunu anladı. Saf değiştirip Selçuklulara katıldılar.\nSınavda bu bilgi doğrudan soruldu. İmparator esir düştü. Bu zaferle Anadolu'nun kapıları Türklere açıldı. Savaşın ardından Anadolu'da Danişmentliler, Saltuklular, Mengücekliler ve Artuklular gibi ilk beylikler kuruldu.",
     "civi": "Hilal iki ucundan kapandı, Uzlar ve Peçenekler soydaşlarının yanına geçti. Anadolu'nun kapısı 1071'de açıldı.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_5.webp"
    },
    {
     "no": 6,
@@ -6670,7 +6670,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1075 - 1308",
     "metin": "Devleti Kutalmışoğlu Süleyman Şah 1075'te İznik'te kurdu. Haçlılar İznik'i alınca başkent Konya oldu. 1176'da İkinci Kılıç Arslan, Bizans'ı Miryokefalon Savaşı'nda yendi.\nBu zafer Anadolu'nun Türk yurdu olduğunu kesinleştirdi. Malazgirt kapıyı açtı, Miryokefalon ise tapuyu verdi diye düşünün. Devletin en parlak dönemi Birinci Alâeddin Keykubat dönemidir. Yollara kervansaraylar yapıldı.\nTüccarın malı devlet güvencesine alındı ve zararı karşılandı. Bu uygulama sigortanın ilk örneklerinden sayılır. Sonra devlet zayıfladı ve 1240'ta Babai Ayaklanması çıktı.\n1243'te Moğollarla yapılan Kösedağ Savaşı kaybedildi. Anadolu Moğol baskısına girdi ve beylikler yeniden ortaya çıktı. Bu beyliklerden biri de Osmanlı Beyliği'dir. Sınavda Malazgirt, Miryokefalon ve Kösedağ savaşlarının sonuçları karşılaştırılır.",
     "civi": "Malazgirt kapıyı açtı, Miryokefalon tapuyu verdi, Kösedağ birliği bozdu. Kervansaray kapısını gördüğünüzde Alâeddin Keykubat'ı hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar1_6.webp"
    }
   ],
   "karisan": [
@@ -6959,7 +6959,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1299 - 1362",
     "metin": "Osmanlı Beyliği, Kayı boyundan gelir. Ertuğrul Gazi Söğüt ve Domaniç'e yerleşti. Beyliği 1299'da oğlu Osman Bey kurdu.\nOsmanlı, Bizans sınırında kurulduğu için genişleme yönü baştan belliydi. Sınırdaki Bizans beylerine tekfur denirdi ve bu sözcük sınavda soruldu. 1302'de Koyunhisar Savaşı ile Bizans ordusu ilk kez yenildi. Orhan Bey 1326'da Bursa'yı aldı ve başkent yaptı.\nİlk düzenli ordu olan yaya ve müsellem onun döneminde kuruldu. İlk medrese İznik'te açıldı. İlk divan da bu dönemde toplandı.\nKaresi Beyliği alınınca Osmanlı bir donanmaya kavuştu. 1353'te Çimpe Kalesi ile Rumeli'ye geçildi. Orhan Bey ilklerin beyidir diye aklınızda tutun. Ordu, medrese, divan ve Rumeli'ye geçiş hep onun dönemine rastlar.",
     "civi": "Osman Bey beyliği kurdu, Orhan Bey devletin ilklerini kurdu. Söğüt çınarını gördüğünüzde 1299 yılını hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar2_1.webp"
    },
    {
     "no": 2,
@@ -6967,7 +6967,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1362 - 1389",
     "metin": "Ona Hüdavendigâr da denir. Edirne bu dönemde alındı ve başkent oldu. 1364'te Sırpsındığı Savaşı yapıldı.\nBu, Osmanlı ile Haçlılar arasındaki ilk savaştır. Birinci Murat devletin temel kurumlarını geliştirdi. Pençik sistemiyle savaş esirlerinin beşte biri asker yapıldı. Yeniçeri Ocağı bu dönemde kuruldu.\nTımar sistemi düzenlendi ve Rumeli Beylerbeyliği oluşturuldu. 1389'da Birinci Kosova Savaşı'nda Haçlılar yenildi. Osmanlı'nın topu ilk kez bu savaşta kullandığı kabul edilir. Zaferden sonra savaş alanını gezen padişahı, Miloş Obiliç adlı bir Sırp şehit etti.\nSavaş alanında şehit düşen tek Osmanlı padişahı odur. Kosova ile Balkanlardaki Türk varlığı güçlendi. Sınavda şehit düşen padişah sorulursa cevabınız Birinci Murat olmalıdır. Yıldırım Bayezid ile karıştırmayın, çünkü o Ankara Savaşı'nda esir düştü.",
     "civi": "Birinci Murat Kosova'da şehit düştü, Yıldırım Bayezid Ankara'da esir düştü. Edirne'yi alan ve Yeniçeri Ocağını kuran da Birinci Murat'tır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar2_2.webp"
    },
    {
     "no": 3,
@@ -6975,7 +6975,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1389 - 1402",
     "metin": "Hızlı hareket ettiği için kendisine Yıldırım dendi. İstanbul'u kuşattı ve Anadolu Hisarı'nı yaptırdı. Anadolu beyliklerinin çoğunu alarak birliği büyük ölçüde sağladı.\n1396'da Niğbolu Savaşı'nda büyük bir Haçlı ordusunu yendi. Abbasi halifesi ona Sultan-ı İklim-i Rum unvanını verdi. Doğuda ise Timur güçlenmişti. Toprakları alınan Anadolu beyleri Timur'a sığındı.\n1402'de iki ordu Ankara'da, Çubuk Ovası'nda karşılaştı. Savaş sırasında bazı beylik askerleri Timur'un tarafına geçti. Osmanlı yenildi ve Yıldırım Bayezid esir düştü. Anadolu'da birlik bozuldu ve beylikler yeniden kuruldu.\nŞehzadeler on bir yıl taht için savaştı. Bu döneme Fetret Devri denir. Fetret Devri'nde Rumeli'de ciddi bir toprak kaybı olmadı. Bunun sebebi, Osmanlı'nın orada adil davranmış olmasıdır.",
     "civi": "Niğbolu zafer, Ankara yenilgidir. Ankara Savaşı'ndan sonra on bir yıl süren Fetret Devri başladı.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar2_3.webp"
    },
    {
     "no": 4,
@@ -6983,7 +6983,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1413 - 1451",
     "metin": "Çelebi Mehmet, kardeşleriyle olan mücadeleyi 1413'te kazandı. Fetret Devri'ni bitirdiği için devletin ikinci kurucusu sayılır. Döneminde Şeyh Bedrettin Ayaklanması çıktı ve bastırıldı. İlk deniz savaşı da Venediklilerle onun zamanında yapıldı ve kaybedildi.\nİkinci Murat 1444'te Haçlılarla Edirne Segedin Antlaşması'nı imzaladı ve tahtı oğlu Mehmet'e bıraktı. Haçlılar çocuk yaşta bir padişah görünce antlaşmayı bozdu. İkinci Murat yeniden ordunun başına geçti ve 1444'te Varna'yı kazandı. 1448'de ise İkinci Kosova Savaşı yapıldı.\nBu zaferden sonra Haçlılar saldırı gücünü kaybetti ve savunmaya geçti. Balkanlardaki Türk egemenliği kesinleşti. Sınavda iki Kosova karıştırılır. Birincisinde padişah şehit düştü, ikincisinde Haçlılar savunmaya geçti.",
     "civi": "Çelebi Mehmet dağılan devleti topladı, İkinci Murat Varna ve İkinci Kosova'yı kazandı. İkinci Kosova'dan sonra Haçlılar savunmaya çekildi.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar2_4.webp"
    },
    {
     "no": 5,
@@ -6991,7 +6991,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kuruluş kurumları",
     "metin": "Osmanlı, Balkanlarda aldığı yerlere Anadolu'dan Türk aileleri yerleştirdi. Buna iskân politikası denir. Amaç bölgeyi Türkleştirmek ve fethi kalıcı yapmaktı.\nGönderilen aileler bir süre vergi vermezdi. Yerli halkın dinine ve diline ise karışılmazdı. Bu hoşgörüye istimâlet politikası denir ve gönül alma anlamına gelir. Başkent zamanla batıya taşındı.\nSöğüt, Bursa ve Edirne'nin sırasıyla öne çıkması bundandır. Amaç devlet merkezini fetih bölgesine yaklaştırmaktı. Asker ihtiyacı için önce pençik, sonra devşirme sistemi kullanıldı.\nPençikte savaş esirleri, devşirmede Hristiyan ailelerin çocukları alınırdı. Tımarda ise toprağın geliri sipahiye verilirdi. Sipahi bu gelirle atlı asker beslerdi. Devlet hazineden para harcamadan ordu kurar, toprak da boş kalmazdı.",
     "civi": "İskân toprağa Türk aileyi, istimâlet gönüllere hoşgörüyü yerleştirir. Tımarda sipahi toprağın geliriyle atlı asker besler.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar2_5.webp"
    }
   ],
   "karisan": [
@@ -7280,7 +7280,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "29 Mayıs 1453",
     "metin": "İkinci Mehmet tahta geçince İstanbul'u almayı ilk hedefi yaptı. Önce Boğaz'ın en dar yerine Rumeli Hisarı'nı kurdurdu. Hisar, Anadolu Hisarı'nın tam karşısındadır.\nBöylece Karadeniz'den gelecek yardım kesildi. Surları yıkmak için Şahi adlı büyük toplar döktürüldü. Bizans ise Haliç'in ağzını zincirle kapattı. Bunun üzerine gemiler bir gecede karadan yürütülüp Haliç'e indirildi.\nKuşatma elli üç gün sürdü ve şehir 29 Mayıs 1453'te alındı. Bin yıllık Bizans İmparatorluğu sona erdi. İstanbul, Edirne'den sonra başkent oldu. Sultan Mehmet'e Fatih unvanı verildi.\nFethin dünya tarihi için de sonuçları oldu. Top, kalın surların işe yaramadığını gösterdi ve derebeylik düzeni zayıfladı. Orta Çağ'ın bitişi olarak kabul edildi. Fetihten hemen önceki başkent sorulursa cevap Edirne'dir.",
     "civi": "Rumeli Hisarı yolu kapattı, toplar suru yıktı, gemiler karadan yürüdü. Fetihten önceki başkent Edirne'ydi.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_1.webp"
    },
    {
     "no": 2,
@@ -7288,7 +7288,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1451 - 1481",
     "metin": "Fatih, Karadeniz'i Türk gölü yapmaya çalıştı. Amasra'yı Cenevizlilerden, Sinop'u Candaroğullarından aldı. 1461'de Trabzon Rum İmparatorluğu'na son verdi.\n1475'te Kırım'ın alınmasıyla Karadeniz büyük ölçüde Türk denetimine girdi. Doğuda Akkoyunlu hükümdarı Uzun Hasan güçlenmişti. Fatih onu 1473'te Otlukbeli Savaşı'nda yendi. Batıda Sırbistan, Mora, Bosna ve Arnavutluk alındı.\nBelgrad ise kuşatıldı ama alınamadı. Yönetimde merkez güçlendirildi. Kanunname-i Âli Osman adlı kanunlar yazıldı. Divana padişah yerine sadrazam başkanlık etmeye başladı.\nSahnıseman Medreseleri açıldı ve Topkapı Sarayı yapıldı. Enderun Mektebi geliştirildi. Enderun, devşirme çocuklarından devlet adamı yetiştiren saray okuludur. Venediklilere ise ilk kez kapitülasyon niteliğinde ayrıcalık tanındı.",
     "civi": "Amasra, Sinop, Trabzon ve Kırım alınınca Karadeniz Türk gölüne döndü. Otlukbeli'de yenilen Uzun Hasan'dır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_2.webp"
    },
    {
     "no": 3,
@@ -7296,7 +7296,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1512 - 1520",
     "metin": "Yavuz yalnız sekiz yıl hüküm sürdü, ama devletin topraklarını iki katından fazla büyüttü. Yönünü batıya değil, doğuya ve güneye çevirdi. Amacı İslam dünyasını tek çatı altında toplamaktı.\n1514'te Çaldıran Savaşı'nda Safevi hükümdarı Şah İsmail'i yendi. 1515'te Turnadağ Savaşı'yla Dulkadiroğulları Beyliği'ne son verdi. Böylece Anadolu'da Türk siyasi birliği kesin olarak sağlandı.\nSıra Memlüklere geldi. 1516'da Mercidabık Savaşı'yla Suriye ve Filistin alındı. 1517'de Ridaniye Savaşı'yla Mısır alındı ve Memlük Devleti yıkıldı.\nBu seferden sonra halifelik Osmanlı'ya geçti. Kutsal emanetler İstanbul'a getirildi. Baharat Yolu Osmanlı denetimine girdi. Yavuz hazineyi o kadar doldurdu ki ondan sonra uzun süre kapı onun mührüyle kapatıldı.",
     "civi": "Çaldıran İran'a, Turnadağ birliğe, Mercidabık Suriye'ye, Ridaniye Mısır'a bakar. Halifelik Ridaniye'den sonra Osmanlı'ya geçti.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_3.webp"
    },
    {
     "no": 4,
@@ -7304,7 +7304,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1520 - 1566",
     "metin": "Kanuni kırk altı yıl tahtta kaldı ve en uzun süre hüküm süren padişah oldu. 1521'de Fatih'in alamadığı Belgrad'ı aldı. 1522'de Rodos'u fethetti.\n1526'da Mohaç Savaşı'nda Macar ordusunu yaklaşık iki saatte yendi. 1529'da Viyana kuşatıldı, ama alınamadı. 1533'te Avusturya ile İstanbul Antlaşması imzalandı. Buna göre Avusturya arşidükü protokolde Osmanlı sadrazamına denk sayıldı.\n1535'te Fransa'ya kapitülasyonlar verildi. Amaç Avrupa'daki Hristiyan birliğini bölmekti. Doğuda Safevilerle 1555'te Amasya Antlaşması yapıldı. Bu, İran'la imzalanan ilk resmî antlaşmadır.\nDenizde Barbaros Hayrettin Paşa 1538'de Preveze'yi kazandı. Bu zaferle Akdeniz'de üstünlük Osmanlı'ya geçti. Deniz Kuvvetleri Günü bu zaferin tarihi olan 27 Eylül'de kutlanır. Kanuni, Zigetvar kuşatması sırasında öldü.",
     "civi": "Belgrad, Rodos, Mohaç ve Preveze Kanuni'nin zaferleridir. Amasya ise İran'la yapılan ilk resmî antlaşmadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_4.webp"
    },
    {
     "no": 5,
@@ -7312,7 +7312,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1565 - 1579",
     "metin": "Sokullu üç padişaha sadrazamlık yaptı. Bunlar Kanuni, İkinci Selim ve Üçüncü Murat'tır. 1571'de Kıbrıs Venediklilerden alındı.\nHaçlı donanması buna İnebahtı'da karşılık verdi ve Osmanlı donanmasını yaktı. Sokullu bu olaya ünlü bir sözle cevap verdi. Kıbrıs'ı almakla Venedik'in kolunu kestiklerini, onların ise yalnız sakalı tıraş ettiğini söyledi. Kesilen kol yerine gelmez, tıraş edilen sakal daha gür çıkar.\nDonanma bir kışta yeniden kuruldu. 1574'te Tunus kesin olarak alındı. 1578'de Vadi üs-Seyl Savaşı'yla Fas Osmanlı korumasına girdi.\nSokullu iki büyük kanal düşündü. Don ile Volga'yı birleştirmek ve Süveyş'i açmak istiyordu, ama ikisi de gerçekleşmedi. Sokullu 1579'da öldürüldü. Onun ölümü Yükselme Dönemi'nin sonu, Duraklama Dönemi'nin başı sayılır.",
     "civi": "Kıbrıs kesilen kol, İnebahtı tıraş edilen sakaldır. Sokullu'nun ölümüyle Duraklama Dönemi başladı.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_5.webp"
    },
    {
     "no": 6,
@@ -7320,7 +7320,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Divan ve toprak",
     "metin": "Devlet işleri Divan-ı Hümayun'da görüşülürdü. Bugünkü kabineye benzetebilirsiniz. Sadrazam padişahın vekiliydi ve mührünü taşırdı.\nKazasker adalet ve eğitim işlerine bakardı. Defterdar maliyeden sorumluydu. Nişancı padişahın tuğrasını çeker ve toprak kayıtlarını tutardı. Şeyhülislam ise yapılan işin dine uygunluğu hakkında fetva verirdi.\nYöneticiler üç sınıfa ayrılırdı. Seyfiye kılıç, yani askerlik ve yönetim sınıfıdır. İlmiye bilim, hukuk ve din sınıfıdır. Kalemiye ise yazı ve maliye sınıfıdır.\nHalka reaya denirdi. Millet sistemi, halkı etnik kökene göre değil dine göre gruplandırırdı. Toprakların çoğu devlete aitti ve bunlara miri arazi denirdi. Merkez ordusuna Kapıkulu, eyalet askerinin en kalabalık bölümüne tımarlı sipahi denirdi.",
     "civi": "Seyfiye kılıç, ilmiye kitap, kalemiye kalem sınıfıdır. Defterdar paraya, nişancı tuğraya, kazasker adalete bakar.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar3_6.webp"
    }
   ],
   "karisan": [
@@ -7609,7 +7609,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1579 - 1699",
     "metin": "Bu dönem Sokullu'nun ölümüyle başlar, Karlofça Antlaşması ile biter. 1606'da Avusturya ile Zitvatorok Antlaşması imzalandı. Avusturya arşidükü bu kez padişaha denk sayıldı.\nBöylece Kanuni döneminde kazanılan üstünlük sona erdi. 1639'da İran'la Kasrışirin Antlaşması yapıldı. Bugünkü Türkiye İran sınırı büyük ölçüde bu antlaşmayla çizildi. İçeride Celali Ayaklanmaları Anadolu'yu yordu.\nKöylü toprağını bırakıp şehre göçtü. Dördüncü Murat otoriteyi sert önlemlerle yeniden kurdu. Köprülü ailesinin sadrazamları da devleti bir süre toparladı. 1683'te İkinci Viyana Kuşatması başarısız oldu.\nArdından Kutsal İttifak devletleriyle uzun savaşlar yapıldı. 1699'da Karlofça Antlaşması imzalandı. Osmanlı ilk kez büyük çapta toprak kaybetti. Sınavda toprak kaybının başlangıcı sorulursa cevap Karlofça'dır.",
     "civi": "Kasrışirin İran sınırını çizdi, Karlofça ilk büyük toprak kaybını getirdi. Viyana'dan dönüş Duraklama'nın dönüm noktasıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_1.webp"
    },
    {
     "no": 2,
@@ -7617,7 +7617,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1699 - 1792",
     "metin": "Bu dönem Karlofça ile Yaş Antlaşması arasıdır. Osmanlı önce kaybettiği toprakları geri almak istedi. 1711'de Prut'ta Rusya'yı yendi.\n1718'de Pasarofça Antlaşması imzalandı ve Lale Devri başladı. Lale Devri 1730'da Patrona Halil Ayaklanması ile bitti. Bu devirde ilk Türk matbaası kuruldu. Matbaayı İbrahim Müteferrika ile Sait Efendi açtı.\n1774'te Rusya ile Küçük Kaynarca Antlaşması imzalandı. Kırım Osmanlı'dan ayrıldı ve Rusya Ortodoksları koruma bahanesiyle iç işlerimize karıştı. Osmanlı ilk kez savaş tazminatı ödedi.\n1792'de Yaş Antlaşması'yla Kırım'ın Rusya'ya ait olduğu kabul edildi. Üçüncü Selim, Nizam-ı Cedit adlı yeni bir ordu kurdu. Giderleri için İrad-ı Cedit hazinesini oluşturdu. Kabakçı Mustafa Ayaklanması bu yenilikleri sona erdirdi.",
     "civi": "Lale Devri Pasarofça ile başlar, Patrona Halil ile biter. Küçük Kaynarca Kırım'ı ayırdı, Yaş onu Rusya'ya bıraktı.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_2.webp"
    },
    {
     "no": 3,
@@ -7625,7 +7625,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1808 - 1839",
     "metin": "1808'de padişah ile taşradaki âyanlar arasında Sened-i İttifak imzalandı. Âyan, taşrada güç kazanmış yerel yöneticiye denir. Padişahın yetkisi ilk kez bir belgeyle sınırlandı.\nBu yüzden anayasal gelişmelerin başlangıcı sayılır. Sınavda bu bilgi doğrudan soruldu. 1826'da Yeniçeri Ocağı kaldırıldı. Bu olaya Vaka-i Hayriye, yani hayırlı olay denir.\nYerine Asakir-i Mansure-i Muhammediye adlı ordu kuruldu. İlk resmî gazete olan Takvim-i Vekayi çıkarıldı. İlköğretim İstanbul'da zorunlu tutuldu. Divan kaldırıldı ve bakanlıklar kuruldu.\nPosta teşkilatı açıldı, ilk nüfus sayımı yapıldı. Dışarıda ise 1829'da Edirne Antlaşması ile Yunanistan bağımsız oldu. Yunanistan, Osmanlı'dan ayrılıp bağımsızlığını kazanan ilk millettir. Mısır valisi Kavalalı Mehmet Ali Paşa da ayaklandı.",
     "civi": "Sened-i İttifak padişahın yetkisini ilk kez sınırladı. Yeniçeri Ocağının kaldırılmasına Vaka-i Hayriye denir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_3.webp"
    },
    {
     "no": 4,
@@ -7633,7 +7633,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1839 - 1876",
     "metin": "1839'da Mustafa Reşit Paşa, Gülhane Parkı'nda Tanzimat Fermanı'nı okudu. Padişah Abdülmecit'ti. Ferman herkesin can, mal ve namus güvenliğini güvence altına aldı.\nVergi ve askerlik düzene bağlandı. Kanunun padişahtan üstün olduğu ilk kez kabul edildi. 1856'da Islahat Fermanı ilan edildi. Bu ferman özellikle Müslüman olmayan halka yeni haklar tanıdı.\nHazırlanmasında Avrupa devletlerinin baskısı vardı. Aynı yıl Kırım Savaşı'nı bitiren Paris Antlaşması imzalandı. Osmanlı Avrupa devleti sayıldı. Osmanlı ilk dış borcu da Kırım Savaşı sırasında, 1854'te aldı.\n1876'da İkinci Abdülhamit, Kanun-i Esasi'yi ilan etti. Bu, ilk Türk anayasasıdır. Böylece Birinci Meşrutiyet başladı ve halk ilk kez yönetime katıldı. Sırayı 1808, 1839, 1856, 1876 diye ezberleyin.",
     "civi": "Tanzimat herkese güvence, Islahat özellikle gayrimüslimlere hak verdi. İlk anayasa 1876'daki Kanun-i Esasi'dir.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_4.webp"
    },
    {
     "no": 5,
@@ -7641,7 +7641,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1878 - 1913",
     "metin": "1877'de başlayan Osmanlı Rus Savaşı'na 93 Harbi denir. Gazi Osman Paşa Plevne'yi, Nene Hatun Erzurum'u savundu. Savaş sürerken İkinci Abdülhamit meclisi kapattı.\n1878'deki Berlin Antlaşması'yla Sırbistan, Karadağ ve Romanya bağımsız oldu. İttihat ve Terakki'nin baskısıyla 1908'de İkinci Meşrutiyet ilan edildi. 1909'da rejime karşı 31 Mart Olayı çıktı.\nAyaklanmayı Selanik'ten gelen Hareket Ordusu bastırdı. Mustafa Kemal bu orduda kurmay subaydı. 1911'de İtalya Trablusgarp'a saldırdı.\n1912'de Uşi Antlaşması imzalandı ve Rodos ile On İki Ada geçici olarak İtalya'ya bırakıldı. İtalya adaları bir daha geri vermedi. Balkan Savaşlarında ise Osmanlı, Midye Enez çizgisine kadar çekildi. Edirne İkinci Balkan Savaşı'nda geri alındı.",
     "civi": "Uşi ile On İki Ada geçici bırakıldı, ama geri alınamadı. 31 Mart Olayı'nı Hareket Ordusu bastırdı.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_5.webp"
    },
    {
     "no": 6,
@@ -7649,7 +7649,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "1915 - 1919",
     "metin": "Irak Cephesi'nde İngilizler Bağdat'a ilerliyordu. Türk ordusu onları Kut şehrinde kuşattı. 29 Nisan 1916'da General Townshend, binlerce askeriyle teslim oldu.\nBu zafere Kutü'l-Amare Zaferi denir. Halil Paşa bu yüzden Kut soyadını aldı. Hicaz Cephesi'nde ise Fahrettin Paşa Medine'yi savundu. Hem İngilizlere hem de Şerif Hüseyin'in isyancılarına karşı aylarca dayandı.\nAskerin yiyeceği tükenince çekirge yendiği anlatılır. Savaş bittiği hâlde şehri hemen teslim etmedi. Ona Medine Müdafii denir.\nİngilizler ise Çöl Kaplanı adını taktı. Kutsal emanetleri İstanbul'a göndererek korudu. Kafkas Cephesi'nde Sarıkamış, soğuğun düşmandan çok can aldığı yerdir. Sınavda cephe, komutan ve şehir eşleştirmesi istenir.",
     "civi": "Kut'ta Townshend teslim oldu, Medine'yi Fahrettin Paşa savundu. Irak'ı Halil Paşa, Hicaz'ı Çöl Kaplanı ile hatırlayın.",
-    "gorsel": null
+    "gorsel": "tck/gk/tar4_6.webp"
    }
   ],
   "karisan": [
@@ -7938,7 +7938,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Enlem ve boylam",
     "metin": "Buna mutlak konum da denir. Dünya üzerinde bir yerin enlem ve boylam dereceleriyle gösterilmesidir. Türkiye 36 ile 42 derece kuzey enlemleri arasındadır.\nBoylam olarak 26 ile 45 derece doğu boylamları arasında yer alır. Ekvator'un kuzeyinde olduğumuz için enlem kuzeydir. Greenwich'in doğusunda olduğumuz için boylam doğudur. Sınavda sayılar yer değiştirilerek tuzak kurulur.\nKüçük aralık olan 36 ile 42 enlemdir. Geniş aralık olan 26 ile 45 boylamdır. En doğu ile en batı arasında 19 boylam vardır. İki boylam arasında 4 dakika fark bulunur.\n19 ile 4 çarpılınca 76 dakikalık yerel saat farkı ortaya çıkar. Güneş Iğdır'da İzmir'den önce doğar. Güneyden kuzeye gidildikçe Güneş ışınları eğik gelir ve sıcaklık azalır. Türkiye orta kuşakta olduğu için dört mevsim belirgin yaşanır.",
     "civi": "Enlem 36 ile 42 kuzey, boylam 26 ile 45 doğudur. On dokuz boylam, 76 dakikalık saat farkı demektir.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_1.webp"
    },
    {
     "no": 2,
@@ -7946,7 +7946,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Jeopolitik önem",
     "metin": "Özel konum, bir yerin denizlere, komşulara, yollara ve kaynaklara göre durumudur. Türkiye Asya ile Avrupa arasında köprü gibidir. Üç tarafı denizlerle çevrilidir.\nİstanbul ve Çanakkale Boğazları Karadeniz'i Akdeniz'e bağlar. Enerji yolları da ülkemizden geçer. Azerbaycan doğal gazını Avrupa'ya taşıyan hat TANAP'tır.\nBakü-Tiflis-Ceyhan hattı ise petrol taşır. Sınavda bu iki hat karıştırılır. Sekiz kara komşumuz vardır.\nBunlar Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan yoluyla Azerbaycan, İran, Irak ve Suriye'dir. En uzun kara sınırımız Suriye ile, en kısa sınırımız Azerbaycan'ın Nahçıvan bölgesi iledir. Kıbrıs, Doğu Akdeniz'in güvenliği için doğal bir uçak gemisi sayılır. Yer altı kaynakları, iklim çeşitliliği ve dağlar da özel konumun sonucudur.",
     "civi": "TANAP doğal gaz, Bakü-Tiflis-Ceyhan petrol taşır. En uzun sınır Suriye, en kısa sınır Nahçıvan ile aramızdadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_2.webp"
    },
    {
     "no": 3,
@@ -7954,7 +7954,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Sıradağlar, volkanlar",
     "metin": "Kuzey Anadolu Dağları Karadeniz'e, Toroslar Akdeniz'e paralel uzanır. Bu yüzden kıyıdan içeri geçmek zordur ve geçitler önem kazanır. Zigana Geçidi Trabzon'u Gümüşhane'ye bağlar.\nGülek Boğazı, Adana ve Mersin yönünü Niğde üzerinden İç Anadolu'ya bağlar. Sertavul Geçidi Karaman ile Mersin arasındadır. Belen Geçidi ise Hatay'dadır ve Amanos Dağlarını aşar.\nEge'de dağlar kıyıya dik uzanır. Bu yüzden deniz etkisi içeriye sokulur ve kıyı girintili çıkıntılı olur. Dağların çoğu kıvrım ya da kırık yoluyla oluşmuştur.\nAğrı, Süphan, Nemrut, Erciyes ve Hasan Dağı ise volkaniktir. En yüksek dağımız 5137 metreyle Ağrı Dağı'dır. Uludağ volkanik değildir, derinlerde soğuyan mağmadan oluşmuştur. Sınavda Uludağ bu yüzden şaşırtıcı şık olarak verilir.",
     "civi": "Gülek Akdeniz'i İç Anadolu'ya, Zigana Trabzon'u Gümüşhane'ye bağlar. Ege'de dağlar kıyıya dik, Karadeniz ve Akdeniz'de paralel uzanır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_3.webp"
    },
    {
     "no": 4,
@@ -7962,7 +7962,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Düzlükler",
     "metin": "Ova, çevresine göre alçakta kalan düzlüktür. Plato ise akarsuların derin yardığı yüksek düzlüktür. Akarsuyun taşıdığı toprağı denizin kıyısında biriktirmesiyle delta ovası oluşur.\nKızılırmak Bafra'yı, Yeşilırmak Çarşamba'yı meydana getirmiştir. Seyhan ve Ceyhan Çukurova'yı, Göksu ise Silifke Ovası'nı oluşturmuştur. Menderes Nehri de Balat Ovası'nı yapmıştır.\nKonya Ovası eski bir göl tabanıdır ve en geniş ovamızdır. Iğdır Ovası çevresine göre alçakta kaldığı için Doğu Anadolu'da pamuk yetişen yerdir. Platolar en çok İç Anadolu'da bulunur.\nHaymana, Cihanbeyli, Obruk ve Bozok burada yer alır. Taşeli ve Teke platoları Akdeniz'dedir ve karstiktir. Erzurum Kars Platosu volkaniktir, yaz yağışı aldığı için çayırları gürdür ve büyükbaş hayvancılık yapılır. Çatalca Kocaeli Platosu ise sanayinin en yoğun olduğu yerdir.",
     "civi": "Bafra Kızılırmak'ın, Çarşamba Yeşilırmak'ın eseridir. Erzurum Kars Platosu'nda çayır gür, büyükbaş hayvancılık yaygındır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_4.webp"
    },
    {
     "no": 5,
@@ -7970,7 +7970,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Fırat, Dicle, Kızılırmak",
     "metin": "En uzun akarsuyumuz Kızılırmak'tır. Topraklarımızda doğar, topraklarımızda denize dökülür. Fırat ile Dicle ise ülkemizde doğar, Irak'ta birleşip Şattülarap adıyla Basra Körfezi'ne ulaşır.\nFırat üzerinde Keban, Karakaya ve Atatürk barajları vardır. Dicle üzerinde Ilısu Barajı bulunur. Çoruh Karadeniz'e Gürcistan'dan dökülür. Aras ve Kura ise Hazar Denizi'ne gider.\nMeriç ülkemize dışarıdan gelir ve Yunanistan ile sınır çizer. Akarsularımızın akışı düzensizdir, çünkü yağış mevsimlere göre değişir. Yatak eğimi ise fazladır, bu yüzden enerji üretmeye elverişlidir ama gemi taşımaya elverişli değildir.\nEn büyük gölümüz Van Gölü'dür. Önü lavla kapanmış bir set gölüdür ve suyu sodalıdır. En büyük tatlı su gölümüz Beyşehir'dir. Tuz Gölü ise sığdır ve tuz üretilir.",
     "civi": "Kızılırmak en uzun, Van en büyük göldür ve suyu sodalıdır. Keban, Karakaya ve Atatürk barajları Fırat üzerindedir.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_5.webp"
    },
    {
     "no": 6,
@@ -7978,7 +7978,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Hinterlant",
     "metin": "Bir limanın gelişmesi yalnız derin olmasına bağlı değildir. Arkasındaki bölgeyle bağlantısı daha önemlidir. Limanın hizmet verdiği bu art bölgeye hinterlant denir.\nİzmir, Mersin, İskenderun ve Samsun limanlarının hinterlandı geniştir. Çünkü iç bölgelere yol ve vadilerle kolayca bağlanırlar. Sinop ise Karadeniz'in en iyi doğal limanıdır, ama arkasındaki dağlar yolu keser. Bu yüzden hinterlandı dar kalmış ve gelişememiştir.\nBu bilgi sınavda doğrudan soruldu. Karadeniz ve Akdeniz'de kıyılar boyunadır, yani dağlar kıyıya paralel gider. Ege'de kıyı enine kıyıdır ve koylar, körfezler çoktur.\nİstanbul ile Çanakkale boğazları eski akarsu vadilerinin suyla dolmasıyla oluşmuştur. Buna ria tipi kıyı denir. Finike Kaş arasında ise kıyıya paralel dağ sıraları su altında kalmıştır. Buna Dalmaçya tipi denir.",
     "civi": "Sinop doğal limandır ama arkası dağdır, bu yüzden gelişememiştir. Hinterlant, limanın beslediği art bölgedir.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog1_6.webp"
    }
   ],
   "karisan": [
@@ -8267,7 +8267,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Akdeniz, Karadeniz, karasal",
     "metin": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Akdeniz ve Ege kıyılarında görülür. Yağış en çok kışın düşer.\nKaradeniz ikliminde her mevsim yağış vardır, kuraklık yaşanmaz. En çok yağış sonbahardadır. Rize ülkemizin en yağışlı ilidir. Karasal iklimde yazlar sıcak, kışlar soğuktur.\nGece ile gündüz, yaz ile kış arasındaki sıcaklık farkı büyüktür. İç Anadolu'da yağış en çok ilkbaharda düşer. Bu yağışlara kırkikindi yağmurları denir. Kars ve Ardahan çevresinde ise en çok yağış yazın görülür.\nMarmara'da iklim geçiş özelliği taşır. İklimi belirleyen başlıca etkenler enlem, yükselti, denize yakınlık ve dağların uzanışıdır. Dağlar kıyıya paralel olduğu için Karadeniz ile Akdeniz'in ılık havası içeriye giremez. İç Anadolu bu yüzden az yağış alır.",
     "civi": "Akdeniz kışın, Karadeniz her mevsim, İç Anadolu ilkbaharda yağış alır. Kars ve Ardahan çevresinde en çok yağış yazın düşer.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog2_1.webp"
    },
    {
     "no": 2,
@@ -8275,7 +8275,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Maki, bozkır, orman, çayır",
     "metin": "Bitki örtüsünü belirleyen en önemli etken iklimdir. Akdeniz ikliminin bitkisi makidir. Maki, yaz kuraklığına dayanan, kısa boylu ve her zaman yeşil kalan çalıdır.\nZeytin, defne, mersin ve kocayemiş bunlardandır. Karadeniz ikliminde bol yağış olduğu için gür ormanlar yetişir. Ormanın en çok olduğu bölge Karadeniz'dir. İç Anadolu'nun bitkisi bozkırdır ve buna step de denir.\nİlkbahar yağmuruyla yeşerir, yazın sıcakta kurur. Sınavda bu tanım verilip ad soruldu. Ormanların yok edilmesiyle oluşan bozkıra antropojen bozkır denir.\nMaki yok edilirse yerine garig gelir. Garig, makiden daha kısa ve seyrek çalılardır. Erzurum Kars çevresinde yaz yağışıyla gür çayırlar yetişir. Dağların yüksek kesiminde ağaç yetişmez ve orada alpin çayırlar bulunur.",
     "civi": "Maki Akdeniz'in, orman Karadeniz'in, bozkır İç Anadolu'nun örtüsüdür. Bozkır ilkbaharda yeşerir, yazın sararır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog2_2.webp"
    },
    {
     "no": 3,
@@ -8283,7 +8283,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yoğun ve seyrek yerler",
     "metin": "Nüfus ülkeye eşit dağılmamıştır. İklimin uygun, toprağın verimli, sanayinin gelişmiş olduğu yerlerde insan çoktur. İstanbul, İzmit ve Bursa çevresi bu yüzden kalabalıktır. Çukurova, Gediz ve Menderes ovaları da yoğundur.\nDağlık, kurak ve ulaşımı zor yerlerde ise nüfus seyrektir. Hakkâri çevresi, Taşeli ve Teke platoları, Tuz Gölü çevresi ve Yıldız Dağları böyledir. Toplam nüfusun yüz ölçüme bölünmesine aritmetik nüfus yoğunluğu denir. Tarımla uğraşan nüfusun tarım alanına bölünmesine ise tarımsal yoğunluk denir.\nBir ülkede doğan ve ölen sayısı arasındaki fark doğal nüfus artışını verir. Türkiye'de doğum oranı azalmaktadır ve nüfus yaşlanmaktadır. İlk nüfus sayımı Cumhuriyet döneminde 1927'de yapıldı. Adrese dayalı kayıt sistemine ise 2007'de geçildi.",
     "civi": "İş, düz ova ve ılıman iklim nüfusu çeker, dağ ve kuraklık iter. Cumhuriyet döneminin ilk nüfus sayımı 1927'de yapıldı.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog2_3.webp"
    },
    {
     "no": 4,
@@ -8291,7 +8291,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "İç göç, mevsimlik göç",
     "metin": "Ülke içinde yapılan göçe iç göç denir. Türkiye'de iç göç 1950'den sonra hızlandı. Tarlada makine kullanılınca köyde işsiz kalan insan şehre gitti.\nHastane, okul ve fabrika da şehri çekici kıldı. Miras yoluyla tarlanın küçülmesi de köyden itti. Böylece gecekondu, trafik ve altyapı sorunları doğdu. Mevsimlik göçte insanlar belirli bir süre için gider.\nPamuk toplamaya giden işçi buna örnektir. Dış göç ise başka ülkeye yapılır. 1961'den sonra Almanya'ya işçi gidişi en bilinen örneğidir.\nYetişmiş insanın yurt dışına gitmesine beyin göçü denir. Yerleşmede ise su çok belirleyicidir. Karadeniz'de su her yerde bulunduğu için evler dağınıktır. İç Anadolu'da su az olduğu için evler toplu bir arada kurulur.",
     "civi": "Tarlaya makine girince köyden şehre göç hızlandı. Suyun bol olduğu Karadeniz'de evler dağınık, kurak İç Anadolu'da evler topludur.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog2_4.webp"
    },
    {
     "no": 5,
@@ -8299,7 +8299,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Deprem, heyelan, çığ, erozyon",
     "metin": "Türkiye'nin büyük bölümü deprem bölgesidir. Üç ana fay kuşağı vardır. Kuzey Anadolu Fay Hattı, Doğu Anadolu Fay Hattı ve Batı Anadolu fayları bunlardır.\n17 Ağustos 1999 Gölcük depremi kuzeydeki hatta oldu. 6 Şubat 2023 Kahramanmaraş depremleri ise doğudaki hat üzerinde meydana geldi. Konya çevresi ile Taşeli, depremin az görüldüğü yerlerdendir.\nHeyelan, toprağın suya doyup yamaçtan kaymasıdır. En çok Doğu Karadeniz'de görülür, çünkü yağış ve eğim fazladır. Çığ, karın yamaçtan hızla kaymasıdır ve en çok Doğu Anadolu'da yaşanır.\nErozyon, verimli toprağın su ve rüzgârla taşınmasıdır. En iyi önlemi ağaç dikmek ve yamaçta tarlayı eğime dik sürmektir. Sel de eğimli ve ağaçsız yerlerde artar. Afetlerin yönetiminden sorumlu kurum AFAD'dır.",
     "civi": "Heyelan Karadeniz'de, çığ Doğu Anadolu'da sık görülür. Erozyona karşı en iyi siper ağaçtır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog2_5.webp"
    }
   ],
   "karisan": [
@@ -8588,7 +8588,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Ürün ve yetiştiği yer",
     "metin": "Her ürün kendi iklimini ister. Çay bol yağış ve ılık kış ister, bu yüzden Rize çevresinde yetişir. Fındık Karadeniz kıyısının ürünüdür ve Ordu ile Giresun öne çıkar.\nTürkiye fındık üretiminde dünyada ilk sıradadır. Zeytin Akdeniz ikliminin simgesidir ve Ege'de yaygındır. İncir Aydın'da, üzüm Manisa'da, kayısı Malatya'da ünlüdür.\nMuz soğuğa dayanamaz, bu yüzden Anamur ve Alanya çevresinde yetişir. Pamuk yazın kurak ve sıcak hava, yetişirken bol su ister. Çukurova, Ege ovaları ve Harran bu yüzden uygundur.\nBuğday en çok İç Anadolu'da ekilir. Şeker pancarı hemen her yerde yetişir, ama fabrikaya yakın ekilir, çünkü bekleyince bozulur. Pirinç çeltik tarlalarında, Meriç kıyısında ve Osmancık'ta yetişir. Gül Isparta'nın, haşhaş Afyonkarahisar'ın adıyla anılır.",
     "civi": "Çay Rize'nin, fındık Ordu ve Giresun'un, kayısı Malatya'nın ürünüdür. Muz soğuğu sevmediği için Anamur'da yetişir.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog3_1.webp"
    },
    {
     "no": 2,
@@ -8596,7 +8596,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Maden ve çıkarıldığı yer",
     "metin": "Türkiye'nin dünyada en güçlü olduğu maden bordur. Dünya bor rezervinin büyük bölümü ülkemizdedir. Balıkesir'de Bigadiç, Kütahya'da Emet, Eskişehir'de Kırka ve Bursa'da Kestelek önemli yataklardır.\nDemir Sivas Divriği'den çıkarılır. Demir çelik fabrikaları Karabük, Ereğli ve İskenderun'dadır. Krom paslanmaz çelik yapımında kullanılır. Elazığ Guleman ile Muğla Fethiye'den elde edilir.\nBakır Artvin Murgul'dan ve Kastamonu Küre'den çıkarılır. Taş kömürü Zonguldak'ta bulunur. Linyit ise ülkenin pek çok yerine dağılmıştır.\nEn büyük linyit yatağı Afşin Elbistan'dadır. Petrol Batman ve Adıyaman çevresinden, son yıllarda Şırnak Gabar'dan da çıkarılır. Lüle taşı Eskişehir'e, Oltu taşı Erzurum'a özgüdür. Sınavda maden ile il eşleştirmesi istenir.",
     "civi": "Bor Eskişehir ve Balıkesir'de, demir Divriği'de, taş kömürü Zonguldak'ta çıkar. Bor rezervinde dünyada ilk sıradayız.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog3_2.webp"
    },
    {
     "no": 3,
@@ -8604,7 +8604,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yenilenebilir ve tükenen",
     "metin": "Enerji kaynakları ikiye ayrılır. Kömür, petrol ve doğal gaz kullanıldıkça tükenir. Güneş, rüzgâr, su, jeotermal ve biyokütle ise yenilenir.\nYerin altından çıkan sıcak su ve buharla elektrik üretilmesine jeotermal enerji denir. Aydın, Denizli ve Manisa çevresinde yaygındır. Denizli Sarayköy ilk santralin bulunduğu yerdir. Ev ve sera ısıtmada da kullanılır.\nRüzgâr santralleri en çok Ege ve Marmara kıyılarındadır. İzmir, Balıkesir ve Çanakkale öne çıkar. Güneş enerjisinde en elverişli bölgeler Güneydoğu Anadolu ve Akdeniz'dir. Konya Karapınar'da büyük bir güneş santrali vardır.\nAkarsudan elde edilen enerjiye hidroelektrik denir. Fırat üzerindeki Atatürk Barajı bunun en büyük örneğidir. İlk nükleer santral ise Mersin Akkuyu'da kurulmaktadır. Karadeniz'deki Sakarya Gaz Sahası'nda da doğal gaz bulunmuştur.",
     "civi": "Jeotermal Aydın ve Denizli'de, rüzgâr Ege ve Marmara'da, güneş Karapınar'da öne çıkar. İlk nükleer santral Akkuyu'dadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog3_3.webp"
    },
    {
     "no": 4,
@@ -8612,7 +8612,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yedi bölgenin öne çıkan yönü",
     "metin": "Bölgeler 1941'de toplanan Birinci Coğrafya Kongresi'nde belirlendi. Marmara yüz ölçümünde sondan ikincidir, ama sanayi ve nüfusta birincidir. En küçük bölge Güneydoğu Anadolu'dur. En büyük bölge ise Doğu Anadolu'dur.\nOrtalama yükseltisi de en fazla olan yer orasıdır. Karadeniz en çok yağış alan ve ormanı en çok olan bölgedir. Ege'de dağlar denize dik uzandığı için deniz etkisi içerilere girer. Akdeniz'de seracılık ve turizm gelişmiştir.\nİç Anadolu tahıl ambarıdır ve küçükbaş hayvancılık yapılır. Güneydoğu Anadolu'da yaz kuraklığı çok şiddetlidir. Bu bölgede sulamayı yaygınlaştırmak için Güneydoğu Anadolu Projesi, kısaca GAP yapıldı. Van Gölü çevresinde, yükseltiye rağmen kışlar öbür yerlere göre ılıktır, çünkü göl soğuğu kırar.",
     "civi": "En büyük ve en yüksek bölge Doğu Anadolu, en küçük bölge Güneydoğu Anadolu'dur. Sanayi ve nüfusta Marmara birincidir.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog3_4.webp"
    },
    {
     "no": 5,
@@ -8620,7 +8620,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Yollar ve tesisler",
     "metin": "Türkiye'de yük ve yolcu en çok kara yoluyla taşınır. En ucuz yük taşımacılığı ise deniz yoluyla yapılır. Demir yolu yapımında Cumhuriyet'in ilk yıllarında büyük atılım oldu. Yer şekilleri doğu batı yönünde uzandığı için bu yönde yol yapmak daha kolaydır.\nKuzey güney yönünde ise geçit ve tünel gerekir. Ovit ve Yeni Zigana tünelleri bu yüzden açıldı. 2022'de açılan 1915 Çanakkale Köprüsü, orta açıklığı en uzun asma köprüdür. Orta açıklığı 2023 metredir ve bu sayı Cumhuriyet'in yüzüncü yılını simgeler.\nSanayi en çok Marmara'da toplanmıştır. Turizmde ise deniz, tarih ve kaplıca turizmi öne çıkar. Pamukkale travertenleri, Kapadokya peribacaları ve Göbeklitepe dünyaca bilinir. Göbeklitepe Şanlıurfa'dadır ve bilinen en eski tapınak alanı sayılır.",
     "civi": "1915 Çanakkale Köprüsü'nün orta açıklığı 2023 metredir. En çok kara yolu kullanılır, en ucuz yük deniz yoluyla taşınır.",
-    "gorsel": null
+    "gorsel": "tck/gk/cog3_5.webp"
    }
   ],
   "karisan": [
@@ -8909,7 +8909,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "KAAN, KIZILELMA, HÜRJET",
     "metin": "KAAN, Türkiye'nin ilk yerli muharip uçağıdır. Beşinci nesil olarak tasarlandı, yani radara yakalanması zordur. TUSAŞ tarafından geliştirildi ve ilk uçuşunu 21 Şubat 2024'te yaptı.\nİlk ihracat sözleşmesi 2025'te Endonezya ile imzalandı ve 48 uçağı kapsar. KIZILELMA ise insansız savaş uçağıdır. Baykar tarafından üretildi ve ilk uçuşunu 14 Aralık 2022'de yaptı. İlk üç uçak 19 Kasım 2026'da Türk Silahlı Kuvvetleri envanterine girdi.\nHÜRJET ise jet eğitim uçağıdır. Savaş pilotu olacak kişiler bununla yetişir. Sınavda üçü birbirine karıştırılır.\nİçinde pilot olan savaş uçağı KAAN'dır. Pilotsuz olan KIZILELMA'dır. Eğitim için olan HÜRJET'tir. HÜRKUŞ ise jet değil, pervaneli eğitim uçağıdır.",
     "civi": "KAAN pilotlu savaş uçağı, KIZILELMA insansız savaş uçağıdır. HÜRJET ise pilot yetiştiren jet eğitim uçağıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun1_1.webp"
    },
    {
     "no": 2,
@@ -8917,7 +8917,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "MİLGEM, TCG Anadolu",
     "metin": "Türkiye savaş gemisini kendi tasarlayıp yapan az sayıdaki ülkeden biridir. Bu çalışmanın adı MİLGEM, yani Millî Gemi projesidir. İlk gemiler Ada sınıfı korvetlerdi ve ilki TCG Heybeliada oldu.\nTCG İstanbul ise ilk yerli fırkateynimizdir ve Ocak 2024'te Deniz Kuvvetlerine teslim edildi. Fırkateyn, korvetten daha büyük ve daha güçlü silahlı gemidir. TCG Anadolu ise Türkiye'nin en büyük savaş gemisidir ve 2023'te hizmete girdi. Üzerinden insansız hava aracı kalkabildiği için dünyada ilk SİHA gemisi diye anılır.\nDenizaltıda ise Reis sınıfı öne çıkar. İlki olan TCG Piri Reis 2024'te hizmete girdi. Bu denizaltılar havadan bağımsız çalışan sistem sayesinde su altında uzun süre kalabilir. Gemi adının başındaki TCG harfleri Türkiye Cumhuriyeti Gemisi demektir.",
     "civi": "TCG İstanbul ilk yerli fırkateyn, TCG Anadolu en büyük savaş gemimizdir. İlk Reis sınıfı denizaltı TCG Piri Reis'tir.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun1_2.webp"
    },
    {
     "no": 3,
@@ -8925,7 +8925,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "HİSAR, SİPER, Çelik Kubbe",
     "metin": "Hava savunması, gelen uçağı, füzeyi ya da insansız aracı düşürmek için kurulur. Bu iş kat kat yapılır. En yakında KORKUT topu bulunur ve alçaktan uçan hedefi vurur. HİSAR-A alçak irtifada, HİSAR-O orta irtifada görev yapar.\nSİPER ise uzun menzilli ve yüksek irtifalı sistemdir. Sınavda SİPER'in ne olduğu soruldu. Cevap, uzun menzilli hava savunma sistemidir. Bütün bu katmanları radarlarla birlikte tek ağda toplayan yapıya Çelik Kubbe denir.\nYani Çelik Kubbe tek bir füze değildir, sistemlerin birlikte çalışmasıdır. Projenin kararı Ağustos 2024'te alındı. Karada ise yerli ana muharebe tankımız ALTAY'dır. ALTAY'ın ilk seri teslimatı 28 Ekim 2025'te yapıldı.",
     "civi": "HİSAR alçak ve orta irtifayı, SİPER uzun menzili korur. Hepsini tek ağda birleştiren yapı Çelik Kubbe'dir.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun1_3.webp"
    },
    {
     "no": 4,
@@ -8933,7 +8933,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "TÜRKSAT, İMECE, Göktürk",
     "metin": "Uydular görevine göre ikiye ayrılır. Haberleşme uydusu televizyon, internet ve telefon sinyali taşır. Gözlem uydusu ise yeryüzünün fotoğrafını çeker. TÜRKSAT 6A, ilk yerli haberleşme uydumuzdur.\n9 Temmuz 2024'te uzaya gönderildi ve 21 Nisan 2025'te hizmete girdi. İMECE ise gözlem uydusudur ve 2023'te fırlatıldı. Çok yüksek çözünürlüklü yerli kamera taşır. Göktürk-1 ve Göktürk-2 de gözlem uydularıdır ve keşif için kullanılır.\nHaberleşme uydusu dünyadan 36 bin kilometre uzakta durur ve hep aynı bölgeye bakar. Gözlem uydusu ise çok daha alçaktan geçer, çünkü yakından fotoğraf çekmesi gerekir. Uzay çalışmalarını yürüten kurum Türkiye Uzay Ajansı'dır. Bu kurum 2018'de kuruldu.",
     "civi": "TÜRKSAT 6A ilk yerli haberleşme uydumuzdur. İMECE ve Göktürk ise yeryüzünün fotoğrafını çeken gözlem uydularıdır.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun1_4.webp"
    },
    {
     "no": 5,
@@ -8941,7 +8941,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Gezeravcı ve Atasever",
     "metin": "Uzaya çıkan ilk Türk vatandaşı Alper Gezeravcı'dır. Kendisi Hava Kuvvetlerinde savaş pilotuydu. Türkiye saatiyle 19 Ocak 2024'te yola çıktı.\nUluslararası Uzay İstasyonu'na gitti ve orada 13 bilimsel deney yaptı. Uçuş Axiom-3 göreviyle yapıldı. İkinci isim Tuva Cihangir Atasever'dir.\nKendisi 8 Haziran 2024'te yörünge altı uçuş yaptı. Yörünge altı uçuş, uzayın sınırına çıkıp kısa sürede geri dönmektir. Yani uzay istasyonuna gitmedi.\nSınavda ikisinin sırası ve görevi karıştırılabilir. Gezeravcı istasyonda kaldı, Atasever kısa uçuş yaptı. Millî Uzay Programı 9 Şubat 2021'de açıklandı. Programın hedefleri arasında Ay'a ulaşmak da bulunur.",
     "civi": "Uzaya çıkan ilk Türk vatandaşı Alper Gezeravcı'dır ve istasyonda kaldı. Tuva Cihangir Atasever ise kısa süreli yörünge altı uçuş yaptı.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun1_5.webp"
    }
   ],
   "karisan": [
@@ -9230,7 +9230,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Güvenlik Konseyi ve veto",
     "metin": "Bu örgüt İkinci Dünya Savaşı'ndan sonra barışı korumak için kuruldu. Kuruluş tarihi 24 Ekim 1945'tir ve merkezi New York'tadır. Türkiye kurucu üyelerden biridir.\nBugün 193 üyesi vardır. En güçlü organı Güvenlik Konseyi'dir. Konseyin 15 üyesi bulunur. Bunların beşi daimi, onu geçicidir.\nDaimi üyeler ABD, Rusya, Çin, İngiltere ve Fransa'dır. Bu beş ülkenin veto hakkı vardır. Veto, tek bir ülkenin hayır demesiyle kararın çıkmamasıdır. Geçici üyeler ise iki yıl için seçilir ve veto hakları yoktur.\nSınavda Almanya ya da Japonya daimi üye gibi gösterilir. İkisi de daimi üye değildir. Türkiye, Dünya beşten büyüktür sözüyle bu yapının değişmesini istemektedir. Örgütün yargı organı olan Uluslararası Adalet Divanı ise Lahey'dedir.",
     "civi": "Veto hakkı olan beş ülke ABD, Rusya, Çin, İngiltere ve Fransa'dır. Geçici on üye iki yıl için seçilir ve veto edemez.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_1.webp"
    },
    {
     "no": 2,
@@ -9238,7 +9238,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Kuruluş, 5. madde, Ankara Zirvesi",
     "metin": "NATO bir savunma ittifakıdır ve 4 Nisan 1949'da kuruldu. Merkezi Brüksel'dedir. Türkiye 18 Şubat 1952'de Yunanistan ile birlikte üye oldu.\nÜyeliğimizde Kore Savaşı'na asker göndermemiz etkili oldu. Sınavda bu ilişki doğrudan soruldu. İttifakın en bilinen kuralı antlaşmanın beşinci maddesidir. Buna göre bir üyeye yapılan saldırı bütün üyelere yapılmış sayılır.\nBugün NATO'nun 32 üyesi vardır. Son katılan iki ülke Finlandiya ve İsveç'tir. Finlandiya 2023'te, İsveç 2024'te üye oldu.\nGenel Sekreter Mark Rutte'dir. NATO liderleri 7 ve 8 Temmuz 2026'da Ankara'da toplandı. Türkiye daha önce 2004'te İstanbul'da da ev sahipliği yapmıştı. Böylece ülkemiz ikinci kez ev sahibi oldu.",
     "civi": "Türkiye NATO'ya 1952'de, Kore Savaşı'nın ardından girdi. Son üye İsveç'tir ve 2026 zirvesi Ankara'da toplandı.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_2.webp"
    },
    {
     "no": 3,
@@ -9246,7 +9246,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Üyeler ve zirveler",
     "metin": "Türk dili konuşan ülkelerin iş birliği kurumudur. 2009'da imzalanan Nahçıvan Anlaşması ile kuruldu. İlk adı Türk Konseyi idi.\n2021'de İstanbul'daki zirvede bugünkü adını aldı. Genel sekreterliği İstanbul'dadır. Beş üyesi vardır. Bunlar Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan'dır.\nMacaristan, Türkmenistan ve Kuzey Kıbrıs Türk Cumhuriyeti gözlemcidir. Sınavda Tacikistan üye gibi gösterilir. Tacikistan üye değildir, çünkü halkı Farsçaya yakın bir dil konuşur.\nMacaristan da üye değil, gözlemcidir. On ikinci zirve 2025'te Azerbaycan'ın Gebele şehrinde yapıldı. On üçüncü zirve ise 29 ve 30 Ekim 2026'da Ankara'da toplandı. Ortak Türk alfabesi de bu çatı altında yürütülen çalışmalardandır.",
     "civi": "Beş üye Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan'dır. Macaristan üye değil gözlemcidir, merkez İstanbul'dadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_3.webp"
    },
    {
     "no": 4,
@@ -9254,7 +9254,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Avrupa Birliği ve Avrupa Konseyi",
     "metin": "Avrupa Birliği ekonomik ve siyasi bir birliktir. 27 üyesi vardır ve başlıca kurumları Brüksel'dedir. İngiltere 2020'de birlikten ayrıldı.\nBu ayrılığa Brexit denir. Türkiye üye değildir, aday ülkedir. Adaylığımız 1999'daki Helsinki Zirvesi'nde kabul edildi. Üyelik görüşmeleri 2005'te başladı.\nGümrük Birliği ise 1996'da yürürlüğe girdi. Avrupa Konseyi ise ayrı bir kurumdur. İnsan hakları ve demokrasi için 1949'da kuruldu ve merkezi Strazburg'dadır.\nTürkiye bu kurumun üyesidir. Avrupa İnsan Hakları Mahkemesi de Avrupa Konseyi'ne bağlıdır, Avrupa Birliği'ne bağlı değildir. Sınavda en sık bu fark sorulur. Kısacası birlikte adayız, konseyde üyeyiz.",
     "civi": "Türkiye Avrupa Birliği'nde aday, Avrupa Konseyi'nde üyedir. İnsan Hakları Mahkemesi Konsey'e bağlıdır ve Strazburg'dadır.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_4.webp"
    },
    {
     "no": 5,
@@ -9262,7 +9262,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "BRICS, G20, D-8",
     "metin": "BRICS adını ilk beş üyesinin baş harflerinden alır. Bunlar Brezilya, Rusya, Hindistan, Çin ve Güney Afrika'dır. Ocak 2024'te Mısır, Etiyopya, İran ve Birleşik Arap Emirlikleri de katıldı.\nSınavda bu katılım soruldu. Endonezya ise 2025'te üye oldu. Türkiye BRICS üyesi değildir.\nG20 ise dünyanın en büyük ekonomilerini toplayan gruptur ve Türkiye bunun üyesidir. 2015 zirvesi Antalya'da yapılmıştı. 2026 zirvesi ABD'nin Miami şehrinde toplandı.\nD-8 ise gelişmekte olan sekiz Müslüman ülkenin iş birliği için kuruldu. 1997'de İstanbul'da Türkiye'nin öncülüğünde doğdu. İslam İşbirliği Teşkilatı'nın merkezi Cidde'dedir ve 57 üyesi vardır. Petrol ihraç eden ülkelerin örgütü ise OPEC'tir.",
     "civi": "Türkiye G20 üyesidir ama BRICS üyesi değildir. BRICS'e 2024'te Mısır, Etiyopya, İran ve Birleşik Arap Emirlikleri katıldı.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_5.webp"
    },
    {
     "no": 6,
@@ -9270,7 +9270,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Paris Anlaşması, Antalya",
     "metin": "Kömür, petrol ve doğal gaz yakılınca havaya karbondioksit karışır. Bu gaz sera camı gibi ısıyı tutar ve dünya ısınır. Buna küresel ısınma denir.\nÜlkeler 2015'te Paris Anlaşması'nı kabul etti. Amaç, sıcaklık artışını 2 derecenin altında, mümkünse 1,5 derecede tutmaktır. Türkiye anlaşmayı 2021'de onayladı.\nÜlkemizin hedefi 2053'te net sıfır emisyondur. Net sıfır, havaya verilen gaz kadarının geri tutulması demektir. İklim konusunda her yıl toplanan konferansa kısaca COP denir.\nOtuz birincisi Kasım 2026'da Antalya'da yapıldı. Konferansın başkanlığını Türkiye, müzakerelerin başkanlığını Avustralya yürüttü. Ozon tabakasını koruyan belge ise Montreal Protokolü'dür. Paris Anlaşması ile karıştırılmamalıdır.",
     "civi": "COP31 Kasım 2026'da Antalya'da toplandı. Türkiye'nin net sıfır hedefi 2053'tür ve Paris Anlaşması'nı 2021'de onayladı.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun2_6.webp"
    }
   ],
   "karisan": [
@@ -9559,7 +9559,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Türkiye'den ödül alanlar",
     "metin": "Ödüller İsveçli bilim insanı Alfred Nobel'in vasiyetiyle 1901'den beri verilir. Fizik, kimya, tıp, edebiyat ve barış dallarında dağıtılır. Ekonomi ödülü 1969'da eklendi.\nBarış ödülü Norveç'in başkenti Oslo'da verilir. Öbürleri İsveç'in başkenti Stokholm'de verilir. Türkiye'den ilk ödülü Orhan Pamuk aldı. Pamuk, 2006'da edebiyat ödülünün sahibi oldu.\nAziz Sancar ise 2015'te kimya ödülünü kazandı. Hücrenin bozulan DNA'yı nasıl onardığını göstermişti. Daron Acemoğlu da 2024'te ekonomi ödülünü paylaştı.\nSınavda kişi ile dal eşleştirmesi istenir. 2026 Nobel Edebiyat Ödülü'nü Kanadalı Anne Carson aldı. Aynı yılın barış ödülü ise Güney Afrikalı hukukçu Navi Pillay'a verildi. Kendisi Birleşmiş Milletler İnsan Hakları Yüksek Komiserliği yapmıştı.",
     "civi": "Orhan Pamuk edebiyat, Aziz Sancar kimya, Daron Acemoğlu ekonomi ödülünü aldı. Barış ödülü Oslo'da, öbürleri Stokholm'de verilir.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun3_1.webp"
    },
    {
     "no": 2,
@@ -9567,7 +9567,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "UNESCO",
     "metin": "UNESCO, Birleşmiş Milletlerin eğitim, bilim ve kültür örgütüdür. Merkezi Paris'tedir. Korunması gereken yerleri Dünya Mirası Listesi'ne alır.\nListede Türkiye'den 22 yer vardır. Son giren yer Manisa'daki Sardes ve Bin Tepeler'dir. Burası 2025'te listeye alındı. Sardes, Lidya Krallığı'nın başkentiydi ve madenî para ilk kez Lidyalılar tarafından kullanıldı.\nGordion ise 2023'te girdi. Ankara Polatlı'dadır ve Frigya'nın başkentiydi. Göbeklitepe 2018'de listeye alındı ve Şanlıurfa'dadır. 2021'de ise Malatya'daki Arslantepe Höyüğü girdi.\nSınavda şehir ile uygarlık eşleştirmesi istenebilir. Her yıl bir şehir de Türk Dünyası Kültür Başkenti seçilir. 2026'da bu unvan Özbekistan'ın Andican şehrine verildi. 2027'nin kültür başkenti ise Kayseri'dir.",
     "civi": "Sardes Lidya'nın, Gordion Frigya'nın başkentidir. Sardes 2025'te listeye girdi ve Türkiye'nin Dünya Mirası sayısı 22 oldu.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun3_2.webp"
    },
    {
     "no": 3,
@@ -9575,7 +9575,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Dünya Kupası, voleybol, basketbol",
     "metin": "2026 Dünya Kupası ABD, Kanada ve Meksika'da oynandı. İlk kez üç ülke birlikte ev sahibi oldu ve ilk kez 48 takım katıldı. Finalde İspanya, Arjantin'i 1-0 yenerek şampiyon oldu.\nTürkiye 24 yıl aradan sonra kupaya katıldı ve gruptan çıkamadı. En iyi derecemiz 2002'deki dünya üçüncülüğüdür. Voleybolda kadın millî takımımıza Filenin Sultanları denir. Takım 2023'te Milletler Ligi ve Avrupa şampiyonu oldu.\n2025'te ise Dünya Şampiyonası'nda finale çıktı ve ikinci oldu. Erkek basketbol takımımız 2025 Avrupa Şampiyonası'nda finalde Almanya'ya yenildi ve gümüş madalya aldı. 2026 Kış Olimpiyatları İtalya'nın Milano ve Cortina şehirlerinde yapıldı. 2024 Yaz Olimpiyatları ise Paris'te düzenlenmişti.",
     "civi": "2026 Dünya Kupası'nı İspanya kazandı ve Türkiye 24 yıl sonra kupaya katıldı. Filenin Sultanları 2025'te dünya ikincisi oldu.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun3_3.webp"
    },
    {
     "no": 4,
@@ -9583,7 +9583,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Deniz yetki alanları",
     "metin": "Mavi Vatan, Türkiye'nin Karadeniz, Ege ve Akdeniz'deki deniz yetki alanlarını anlatan addır. Vatan savunmasının denizden başladığını söyler. Kıbrıs bu alanın tam ortasında önemli bir yerdedir. Kıbrıs Cumhuriyeti 1960'ta Türkler ve Rumların ortaklığıyla kuruldu.\nTürkiye, İngiltere ve Yunanistan garantör ülke oldu. 1974'te Yunanistan destekli bir darbe yapıldı. Türkiye garantörlük hakkını kullanarak 20 Temmuz 1974'te Kıbrıs Barış Harekâtı'nı başlattı. Kuzey Kıbrıs Türk Cumhuriyeti ise 15 Kasım 1983'te kuruldu.\nİlk cumhurbaşkanı Rauf Denktaş'tır. Türkiye, 2019'da Libya ile deniz yetki alanlarını belirleyen bir mutabakat imzaladı. Karasuyu, kıyı ülkesinin tam egemen olduğu deniz kuşağıdır. Münhasır ekonomik bölge ise balık ve petrol gibi kaynakları kullanma hakkı verir.",
     "civi": "Mavi Vatan denizdeki yetki alanlarımızın adıdır. Barış Harekâtı 1974'te yapıldı, Kuzey Kıbrıs Türk Cumhuriyeti 1983'te kuruldu.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun3_4.webp"
    },
    {
     "no": 5,
@@ -9591,7 +9591,7 @@ export const GENEL_KONU_LISTESI: GenelKonu[] = [
     "tarih": "Mikroçip, yapay zekâ",
     "metin": "Mikroçip, çok küçük bir yüzeye milyarlarca elektronik anahtar sığdıran parçadır. Telefon, araba ve füze onsuz çalışmaz. Bakır gibi iletken ya da cam gibi yalıtkan olmayan maddelerden yapılır.\nBunlara yarı iletken denir ve en bilineni silisyumdur. Yapay zekâ, bilgisayarın örneklerden öğrenip karar vermesidir. Siber güvenlik ise bilgisayar ve ağların saldırıdan korunmasıdır.\nTürkiye'de siber saldırılara karşı çalışan ekibin kısa adı USOM'dur. Siber Güvenlik Başkanlığı da 2025'te kuruldu. Blok zinciri, kayıtların birçok bilgisayarda aynı anda tutulmasıdır.\nBöylece kaydı gizlice değiştirmek zorlaşır. Türkiye'nin yerli elektrikli otomobili Togg'dur ve Bursa Gemlik'te üretilir. Beşinci nesil mobil iletişime ise 5G denir. Bu teknoloji veriyi çok daha hızlı taşır.",
     "civi": "Mikroçip yarı iletkenden yapılır ve en çok silisyum kullanılır. Yapay zekâ ise makinenin örneklerden öğrenmesidir.",
-    "gorsel": null
+    "gorsel": "tck/gk/gun3_5.webp"
    }
   ],
   "karisan": [
