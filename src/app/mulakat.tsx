@@ -35,9 +35,11 @@ import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku, provaYaz, secimOku, secimYaz, tanitimOku, UCRETSIZ_PROVA, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
 import * as FileSystem from 'expo-file-system/legacy';
+import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
+import { ORNEK_CEVAP_SESLERI } from '../assets/mulakat-cevap-sesleri';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
-import { sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
+import { soruSesiGetir, sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
 import { useMesgul } from '@/lib/mesgul';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
@@ -1767,6 +1769,30 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   );
 }
 
+/** ÖRNEK CEVABI DİNLE (17 Ara, başkan): örnek cevabı bir aday sesli anlatır. Ses kovadan iner. */
+function CevapDinle({ dosya }: { dosya: string }) {
+  const calar = useAudioPlayer(null);
+  const durum = useAudioPlayerStatus(calar);
+  const [yer, setYer] = useState<string | null>(null);
+  const [iniyor, setIniyor] = useState(false);
+  const caliyor = durum.playing;
+  const bas = async () => {
+    hafifDokun();
+    if (caliyor) return calar.pause();
+    let y = yer;
+    if (!y) {
+      setIniyor(true);
+      y = await soruSesiGetir(dosya);
+      setIniyor(false);
+      if (!y) return;
+      setYer(y);
+      calar.replace({ uri: y });
+    } else if (durum.didJustFinish || (durum.duration > 0 && durum.currentTime >= durum.duration - 0.2)) void calar.seekTo(0);
+    calar.play();
+  };
+  return <Dugme tur="ikinci" kucuk ikon={caliyor ? 'pause' : 'play'} metin={iniyor ? 'Ses hazırlanıyor' : caliyor ? 'Durdur' : 'Örnek cevabı dinle'} onPress={() => void bas()} />;
+}
+
 function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kilitli: boolean; calis: boolean }) {
   const kart = sorular(secim).find((k) => k.id === id);
   if (!kart) return <Redirect href="/mulakat" />;
@@ -1795,6 +1821,7 @@ function TekKart({ secim, id, kilitli, calis }: { secim: Secim; id: string; kili
           <Yazi boyut={15.5} style={s.parca} accessibilityLabel={kilitli ? 'Örnek cevap premium üyelere açık' : undefined}>
             {kilitli ? yildizla(kart.ornek) : kart.ornek}
           </Yazi>
+          {!kilitli && ORNEK_CEVAP_SESLERI[kart.id] ? <CevapDinle dosya={ORNEK_CEVAP_SESLERI[kart.id]} /> : null}
         </Kart>
         <Bolum ad="Cevabını böyle kur" />
         <Kart style={s.aralikli}>

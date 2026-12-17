@@ -1,0 +1,47 @@
+[
+ {
+  "id": "x-ms-neden",
+  "soru": "Neden muvazzaf subay olmak istiyorsun?",
+  "ornek": "Sözleşmeli subay olarak görev yaparken hem personel hem plan sorumluluğu aldım. Bu süre bana mesleği gerçekten tanıma fırsatı verdi ve kararım netleşti. Kısa süreli değil, uzun vadeli düşünerek çalışmak istiyorum. Başlattığım işin sonucunu görmek ve birlikte çalıştığım personeli yetiştirmek benim için önemli."
+ },
+ {
+  "id": "b-mebs-gorev",
+  "soru": "Branşının görevini, bilmeyen birine anlatır gibi anlat. (MEBS)",
+  "ornek": "MEBS branşında birliklerin muhabere ve bilgi sistemlerini kurup çalışır tutuyoruz. Haberleşme kesilirse emir de bilgi de yerine ulaşmaz. Ben de bu görevin içinde kendi sorumluluğumdaki işi eksiksiz yapmaya çalışıyorum."
+ },
+ {
+  "id": "x-ms-yetki",
+  "soru": "Aynı anda iki görev geldi ve personelin ikisine birden yetmiyor. Nasıl karar verirsin?",
+  "ornek": "Önce hangisinin insan hayatını ya da güvenliği ilgilendirdiğine bakarım, o iş öne geçer. Üstüme yalnız sorunu değil, önerimi de bildiririm. Personeli tecrübesine göre bölerim ve ikinci iş için gerçekçi bir saat veririm. Her ikisini yarım yapmaktansa birini tam yapıp öbürünü sıraya koymak daha doğrudur."
+ },
+ {
+  "id": "z-atasozu-1",
+  "soru": "\"Bir elin nesi var, iki elin sesi var\" ne anlatır?",
+  "ornek": "Tek başına yapılan işin sınırlı kaldığını, birlikte çalışınca sonucun büyüdüğünü anlatır. Bir arama görevinde tek kişi günlerce dolaşır, iyi dağılmış bir ekip aynı yeri birkaç saatte tarar. Ekip içinde herkes işini bilirse güç de artar."
+ },
+ {
+  "id": "z-inkilap-2",
+  "soru": "Milliyetçilik ilkesinden ne anlıyorsun?",
+  "ornek": "Atatürk milliyetçiliği, aynı vatanı ve ortak geleceği paylaşan insanları birleştirir. Soy ya da mezhep ayrımı yapmaz. \"Ne mutlu Türk’üm diyene\" sözü de bunu anlatır. Başka milletlere düşmanlık içermez."
+ },
+ {
+  "id": "z-kitap-1",
+  "soru": "En son hangi kitabı okudun? Ne anlatıyor?",
+  "ornek": "Sabahattin Ali’nin Kuyucaklı Yusuf romanını okudum. Anne ve babası öldürülen Yusuf’un, kasabadaki güçlü insanların haksızlıklarıyla mücadelesini anlatıyor. Adalet gecikince insanın nasıl çaresiz kaldığını düşündürdü."
+ },
+ {
+  "id": "g-siber",
+  "soru": "Siber güvenlik bir ülke için neden önemlidir?",
+  "ornek": "Bugün elektrik, bankacılık, hastane ve haberleşme sistemleri bilgisayarlarla çalışıyor. Bu sistemlere yapılan bir saldırı, silah kullanılmadan günlük hayatı durdurabilir. Bu yüzden siber güvenlik artık ülke güvenliğinin bir parçasıdır. İşin bir kısmı uzmanların görevi ama bir kısmı da bizim elimizde. Güçlü şifre kullanmak, tanımadığımız bağlantıyı açmamak ve görev bilgisini sosyal medyada paylaşmamak bunun başında gelir."
+ },
+ {
+  "id": "z-dusun-1",
+  "soru": "Batan bir gemide altı kişi var, filikada dört kişilik yer var. Nasıl karar verirsin?",
+  "ornek": "Önce herkesi kurtaracak bir yol ararım. Can yeleği, tahta ya da sırayla tutunma olabilir. Yol yoksa çocuklara ve yardıma muhtaç olanlara öncelik veririm ve kendimi son sıraya koyarım. Böyle bir kararı makama ya da paraya göre vermem."
+ },
+ {
+  "id": "z-kultur-1",
+  "soru": "Türkiye’nin kara komşuları hangileridir?",
+  "ornek": "Sekiz kara komşumuz var: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan , İran, Irak ve Suriye. En uzun kara sınırımız Suriye iledir."
+ }
+]
