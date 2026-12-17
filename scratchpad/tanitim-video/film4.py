@@ -41,7 +41,8 @@ def dikey(src,ss,sure,cik,alt,alt_t=0.3,kirp=None):
     v=f"[0:v]{kirp+',' if kirp else ''}scale=1080:1920:flags=lanczos,fps=30[v];[v][1:v]overlay=enable='gte(t,{alt_t})'[o];[0:a]aresample=44100,apad[a]"
     f('-ss',str(ss),'-i',src,'-i',alt,'-filter_complex',v,'-map','[o]','-map','[a]','-t',str(sure),*A,cik)
 # 17 Ara (başkan): odayı gösterme, yüze yaklaş; ışık evdeki sıcak ışığa yaklaşsın.
-dikey('kekeme2.mp4',0,5.5,'s2.mp4','d2.png',0.3,kirp='crop=480:853:96:40,eq=brightness=-0.03:saturation=0.95,colorbalance=rm=0.05:bm=-0.05,vignette=PI/4.5')
+dikey('kekeme2.mp4',0,6.3,'s2.mp4','d2.png',0.3,kirp='crop=480:853:96:40,eq=brightness=-0.03:saturation=0.95,colorbalance=rm=0.05:bm=-0.05,vignette=PI/4.5')
+subprocess.run(['python','-X','utf8','muhur.py'],check=True)  # 17 Ara: kekelemenin sonunda ELENDİN mührü
 dikey('acilma.mp4',0.4,3.2,'s3.mp4','d3.png',0.6)
 telefon(HAM+'16b-zayif.png',2.8,'s4.mp4','n2.png')
 dikey('acilma.mp4',3.8,3.6,'s5.mp4','n1.png',0.3)
