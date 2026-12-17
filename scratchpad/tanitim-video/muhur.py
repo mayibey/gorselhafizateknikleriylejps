@@ -33,6 +33,13 @@ for i,ad in enumerate(L):
     if dt<0.2:  # çarpma anında kısa beyaz parlama
         tuval=Image.blend(tuval,Image.new('RGBA',im.size,(255,255,255,255)),0.25*(1-dt/0.2))
     tuval.alpha_composite(mm,(540-mm.width//2+sx,860-mm.height//2+sy))
+    # 17 Ara (başkan): mühürden sonra ekran kararır; kenarlardan içe kapanan karanlık, sonunda tam siyah
+    son=(len(L)-1)/FPS; k=max(0,min(1,(dt-0.45)/(son-VUR-0.45)))
+    if k>0:
+        k=k*k*(3-2*k); kar=Image.new('L',im.size,0); r=int(1250*(1-k))+40
+        ImageDraw.Draw(kar).ellipse((540-r,860-int(r*1.3),540+r,860+int(r*1.3)),fill=255); kar=kar.filter(ImageFilter.GaussianBlur(160))
+        kar=kar.point(lambda v:int(v*(1-k)))
+        tuval=Image.composite(tuval,Image.new('RGBA',im.size,(0,0,0,255)),kar)
     tuval.convert('RGB').save('_muh/'+ad)
 # tok vuruş sesi: alçak gümleme + kısa çatırtı
 f('-f','lavfi','-i',"aevalsrc='0.9*sin(2*PI*55*t)*exp(-t*9)+0.5*sin(2*PI*110*t)*exp(-t*14)':s=44100:d=0.9",

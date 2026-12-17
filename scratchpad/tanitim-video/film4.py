@@ -43,7 +43,7 @@ def dikey(src,ss,sure,cik,alt,alt_t=0.3,kirp=None):
 # 17 Ara (başkan): odayı gösterme, yüze yaklaş; ışık evdeki sıcak ışığa yaklaşsın.
 dikey('kekeme2.mp4',0,6.3,'s2.mp4','d2.png',0.3,kirp='crop=480:853:96:40,eq=brightness=-0.03:saturation=0.95,colorbalance=rm=0.05:bm=-0.05,vignette=PI/4.5')
 subprocess.run(['python','-X','utf8','muhur.py'],check=True)  # 17 Ara: kekelemenin sonunda ELENDİN mührü
-dikey('acilma.mp4',0.4,3.2,'s3.mp4','d3.png',0.6)
+dikey('acilma.mp4',0.4,3.2,'s3.mp4','d3.png',0.6,kirp='fade=in:st=0:d=0.7')  # karanlıktan canlanır
 telefon(HAM+'16b-zayif.png',2.8,'s4.mp4','n2.png')
 dikey('acilma.mp4',3.8,3.6,'s5.mp4','n1.png',0.3)
 dikey('yarbay-soru-rutbeli.mp4',0,3.4,'s6.mp4','n3b.png',0.3,kirp='crop=405:720:462:0')
