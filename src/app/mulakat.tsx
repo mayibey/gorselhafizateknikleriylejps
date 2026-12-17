@@ -259,7 +259,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
               Komisyon sana sorsun
             </Yazi>
             <Yazi boyut={13} renk={R.soluk}>
-              Komisyon üyesi soruyu yüksek sesle sorar, sen de gerçek mülakattaki gibi konuşarak cevap verirsin. Açılış sorusu, üç zarf ve kapanış sorusu sorulur. Sonunda her cevabının puanını, neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.
+              Komisyon üyesi soruyu yüksek sesle sorar, sen de gerçek mülakattaki gibi konuşarak cevap verirsin. Açılış sorusu ve üç zarf sorulur. Her cevabından sonra puanını, neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.
             </Yazi>
           </View>
         </View>
@@ -279,7 +279,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
         />
         {!kilitli ? (
           <Yazi boyut={12.5} renk={R.soluk} style={s.orta}>
-            Zor komisyonda süre kısa, her cevabın arkasından baskı sorusu gelir.
+            Zor komisyon gerçeği gibi: düşünmeni beklemez, uzatırsan lafını keser, her cevabın arkasından sıkıştırır. Puanın en sonda.
           </Yazi>
         ) : null}
         {kilitli ? (
