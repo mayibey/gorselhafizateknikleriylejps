@@ -5,7 +5,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
   Modal,
@@ -54,6 +54,7 @@ export function YeniSayfa({
   altSabit,
   kaydir = true,
   ortala,
+  devam,
   children,
 }: {
   baslik?: string;
@@ -68,8 +69,17 @@ export function YeniSayfa({
   kaydir?: boolean;
   /** Kısa içerik dikeyde ortalansın. */
   ortala?: boolean;
+  /** Sayfa ekrana sığmıyorsa altta bu yazıyla küçük düğme çıkar, sona yaklaşınca kaybolur. */
+  devam?: string;
   children?: ReactNode;
 }) {
+  const kaydirRef = useRef<ScrollView>(null);
+  const olcu = useRef({ y: 0, pencere: 0, icerik: 0 });
+  const [devamVar, setDevamVar] = useState(false);
+  const devamBak = (yeni: Partial<{ y: number; pencere: number; icerik: number }>) => {
+    const x = Object.assign(olcu.current, yeni);
+    if (devam && x.pencere && x.icerik) setDevamVar(x.icerik - x.pencere - x.y > 48);
+  };
   const govde = [p.govde, ortala && p.ortala];
   const sayfa = (
     <SafeAreaView style={p.ekran} edges={altSabit ? ['top', 'left', 'right', 'bottom'] : ['top', 'left', 'right']}>
@@ -95,9 +105,38 @@ export function YeniSayfa({
         ) : null}
         {sabitUst ? <View style={p.sabitUst}>{sabitUst}</View> : null}
         {kaydir ? (
-          <ScrollView style={p.esnek} contentContainerStyle={p.kaydirIc} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
-            <View style={govde}>{children}</View>
-          </ScrollView>
+          <View style={p.esnek}>
+            <ScrollView
+              ref={kaydirRef}
+              style={p.esnek}
+              contentContainerStyle={p.kaydirIc}
+              keyboardShouldPersistTaps="handled"
+              showsVerticalScrollIndicator={!!devam}
+              scrollEventThrottle={64}
+              onScroll={devam ? (e) => devamBak({ y: e.nativeEvent.contentOffset.y }) : undefined}
+              onLayout={devam ? (e) => devamBak({ pencere: e.nativeEvent.layout.height }) : undefined}
+              onContentSizeChange={devam ? (_, h) => devamBak({ icerik: h }) : undefined}>
+              <View style={govde}>{children}</View>
+            </ScrollView>
+            {devam && devamVar ? (
+              <View pointerEvents="box-none" style={p.devamKap}>
+                <LinearGradient pointerEvents="none" colors={['rgba(247,243,234,0)', R.krem]} style={StyleSheet.absoluteFill} />
+                <Bas
+                  onPress={() => {
+                    hafifDokun();
+                    kaydirRef.current?.scrollTo({ y: olcu.current.y + olcu.current.pencere * 0.75, animated: true });
+                  }}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${devam}. Aşağı kaydır`}
+                  style={p.devamDugme}>
+                  <Yazi boyut={14} agirlik="kalin" renk={R.yesilKoyu}>
+                    {devam}
+                  </Yazi>
+                  <MaterialCommunityIcons name="chevron-double-down" size={o(20)} color={R.altinKoyu} />
+                </Bas>
+              </View>
+            ) : null}
+          </View>
         ) : (
           <View style={[govde, p.esnek, p.kenarOrta]}>{children}</View>
         )}
@@ -436,6 +475,18 @@ const p = StyleSheet.create({
   govde: { width: '100%', maxWidth: MaxContentWidth, paddingHorizontal: 16, paddingTop: 2, gap: 12 },
   kenarOrta: { alignSelf: 'center' },
   ortala: { flexGrow: 1, justifyContent: 'center' },
+  devamKap: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 104, justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 18 },
+  devamDugme: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    minHeight: 44,
+    paddingHorizontal: 18,
+    borderRadius: 22,
+    borderWidth: 1,
+    borderColor: R.altin,
+    backgroundColor: '#FFFCF5',
+  },
   altSabit: {
     width: '100%',
     maxWidth: MaxContentWidth,

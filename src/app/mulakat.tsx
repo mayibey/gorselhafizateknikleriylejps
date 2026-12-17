@@ -193,7 +193,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
   const [izin, setIzin] = useDinletmeIzni();
   const provaAdi = g.form === 'kart' ? 'Süreli prova' : 'Beş soruluk prova';
   return (
-    <YeniSayfa baslik="Mülakat Hazırlık" onGeri={geriDon}>
+    <YeniSayfa baslik="Mülakat Hazırlık" devam="Devamı aşağıda" onGeri={geriDon}>
       <IzinPenceresi
         acik={KAYIT_VAR && premium && dinleAcik && izin === null}
         kapanmaz
