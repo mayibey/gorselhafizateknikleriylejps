@@ -193,7 +193,7 @@ function SecimEkrani({ eski, onBitti }: { eski: Secim | null; onBitti: (s: Secim
 }
 
 /** Ana ekrandaki bir menü satırı (17 Ara, başkan: "menü gibi, başlık başlık olsun"). */
-function MenuSatiri({ ikon, baslik, alt, sag, onPress }: { ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; baslik: string; alt: string; sag?: string; onPress: () => void }) {
+function MenuSatiri({ no, ikon, baslik, alt, sag, onPress }: { no?: number; ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; baslik: string; alt: string; sag?: string; onPress: () => void }) {
   return (
     <Bas
       onPress={() => {
@@ -201,10 +201,17 @@ function MenuSatiri({ ikon, baslik, alt, sag, onPress }: { ikon: React.Component
         onPress();
       }}
       accessibilityRole="button"
-      accessibilityLabel={`${baslik}. ${alt}`}
+      accessibilityLabel={`${no ? `${no}. adım, ` : ''}${baslik}. ${alt}`}
       style={s.menuSatir}>
       <View style={s.menuIkon}>
         <MaterialCommunityIcons name={ikon} size={24} color={R.altinKoyu} />
+        {no ? (
+          <View style={s.menuNo}>
+            <Yazi boyut={11} agirlik="cokKalin" renk={R.beyaz}>
+              {no}
+            </Yazi>
+          </View>
+        ) : null}
       </View>
       <View style={s.esnek}>
         <Yazi boyut={16} agirlik="cokKalin">
@@ -250,7 +257,24 @@ function AnaEkran({ secim }: { secim: Secim }) {
   // MENÜ (17 Ara, başkan): açılışta pencere yok; üstte Mülakata gir, altında başlık başlık menü.
   // Sorular, gelişim, tanıtım metni ve "nasıl geçer" kendi ekranlarında açılır; ana ekran tek bakışta sığar.
   return (
-    <YeniSayfa baslik="Mülakat Hazırlık" onGeri={geriDon}>
+    <YeniSayfa
+      baslik="Mülakat Hazırlık"
+      onGeri={geriDon}
+      altSabit={
+        <View style={s.altKomisyon}>
+          <Image source={KOMISYON} style={s.altResim} contentFit="cover" contentPosition="top" accessible={false} />
+          <View style={s.esnek}>
+            <Dugme
+              metin="Mülakata gir"
+              ikon="play"
+              onPress={() => {
+                hafifDokun();
+                router.push('/mulakat?giris=1');
+              }}
+            />
+          </View>
+        </View>
+      }>
       <Bas
         onPress={() => {
           hafifDokun();
@@ -267,56 +291,38 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
       </Bas>
 
-      <View style={s.komisyon}>
-        <View style={s.komisyonUst}>
-          <Image source={KOMISYON} style={s.komisyonKucuk} contentFit="cover" contentPosition="top" accessible={false} />
-          <View style={s.komisyonYazi}>
-            <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityRole="header">
-              Komisyonun karşısına çık
-            </Yazi>
-            <Yazi boyut={13} renk={R.soluk}>
-              Komisyon soruyu sesli sorar, sen konuşarak cevap verirsin.
-            </Yazi>
-          </View>
-        </View>
-        <Dugme
-          metin="Mülakata gir"
-          ikon="play"
-          onPress={() => {
-            hafifDokun();
-            router.push('/mulakat?giris=1');
-          }}
-        />
-      </View>
-
-      <Bolum ad="Hazırlık" />
+      <Bolum ad="Hazırlık sırası" />
       <View style={s.menu}>
         <MenuSatiri
+          no={1}
+          ikon="clipboard-check-outline"
+          baslik="Mülakatta neye puan verilir?"
+          alt="Puan formu, geçme notu ve komisyonun dikkat ettiği şeyler"
+          sag={`Geçme ${g.gecme}`}
+          onPress={() => router.push('/mulakat?nasil=1')}
+        />
+        <MenuSatiri
+          no={2}
+          ikon={kilitli ? 'lock' : 'card-account-details-outline'}
+          baslik="Kendini tanıtma metnin"
+          alt="Bilgilerini yaz, komisyona kendini nasıl tanıtacağını öğren"
+          onPress={() => router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1')}
+        />
+        <MenuSatiri
+          no={3}
           ikon="format-list-bulleted"
           baslik="Sorular ve örnek cevaplar"
-          alt="Konu konu sorular. Örnek cevabı gör, istersen komisyonla çalış."
+          alt="Komisyonun sorabileceği sorular ve her birine örnek cevap"
           sag={kilitli ? `${liste.length} soru` : `${biten}/${liste.length}`}
           onPress={() => router.push('/mulakat?konular=1')}
         />
         <MenuSatiri
+          no={4}
           ikon="chart-line"
           baslik="Gelişimin"
-          alt={son ? 'Puanların, konuşma hızın ve zayıf yanların.' : 'İlk mülakatından sonra puanların burada görünür.'}
+          alt={son ? 'Mülakat puanların, konuşma hızın ve zayıf olduğun konular' : 'İlk mülakatını yapınca puanların burada görünür'}
           sag={son && son.puan != null ? `Son ${son.puan}` : undefined}
           onPress={() => router.push('/mulakat?gelisim=1')}
-        />
-        <MenuSatiri
-          ikon={kilitli ? 'lock' : 'card-account-details-outline'}
-          baslik="Sana özel tanıtım metni"
-          alt="Rütbeni ve görev yerini yaz, açılış cevabın hazırlansın."
-          onPress={() => router.push(kilitli ? '/paywall' : '/mulakat?tanitim=1')}
-        />
-        <MenuSatiri
-          ikon="information-outline"
-          baslik="Mülakat nasıl geçer?"
-          alt="Komisyon neye puan verir, mülakat nasıl ilerler."
-          sag={`Geçme notu ${g.gecme}`}
-          onPress={() => router.push('/mulakat?nasil=1')}
         />
       </View>
     </YeniSayfa>
@@ -330,9 +336,9 @@ function KonularEkrani({ secim }: { secim: Secim }) {
   const liste = useMemo(() => sorular(secim), [secim]);
   const calisilan = useCalisilan();
   return (
-    <YeniSayfa baslik="Sorular ve örnek cevaplar" alt="Konuyu seç" onGeri={anaya}>
+    <YeniSayfa baslik="Sorular ve örnek cevaplar" alt="Bir konu seç" onGeri={anaya}>
       <Yazi boyut={14} renk={R.soluk} style={s.metin}>
-        Her sorunun örnek cevabını gör, istersen komisyonla o soruyu çalış.
+        Bir soruya dokununca örnek cevabını görürsün. İstersen o soruyu komisyonun karşısında da çalışabilirsin.
       </Yazi>
       <View style={s.izgara}>
         {KONULAR.map((x) => {
@@ -506,36 +512,46 @@ function GirisSecimi() {
 }
 
 function NasilGecer({ secim }: { secim: Secim }) {
+  // 17 Ara, başkan: "nasıl geçer değil; nelere puan verilir, neler değerlendirilir belli olsun, ilk bunu görsün".
   const g = gecisOf(secim.gecis);
   return (
-    <YeniSayfa baslik="Mülakat nasıl geçer?" alt={g.kisa} onGeri={anaya}>
-      <Kart style={s.aralikli}>
-        {g.usul.map((x) => (
-          <Madde key={x} metin={x} />
-        ))}
-      </Kart>
+    <YeniSayfa baslik="Mülakatta neye puan verilir?" alt={g.kisa} onGeri={anaya}>
+      <Yazi boyut={14.5} renk={R.soluk} style={s.metin}>
+        Komisyon seni aşağıdaki başlıklardan puanlar. Toplam 100 puan üzerinden en az {g.gecme} alman gerekir. Her başlığın altında komisyonun neye baktığı yazıyor.
+      </Yazi>
       <Bolum ad="Puan formu" />
       <Kart style={s.listeKart}>
         {OLCUTLER[g.form].map((o, i) => (
-          <View key={o.k} style={[s.puanSatir, i > 0 && s.ustCizgi]}>
-            <Yazi boyut={15} agirlik="yari" style={s.esnek}>
-              {o.ad}
-            </Yazi>
-            <Yazi boyut={16} agirlik="cokKalin" renk={R.altinKoyu}>
-              {o.puan}
+          <View key={o.k} style={[s.olcut, i > 0 && s.ustCizgi]}>
+            <View style={s.puanSatirIc}>
+              <Yazi boyut={15.5} agirlik="kalin" style={s.esnek}>
+                {o.ad}
+              </Yazi>
+              <Yazi boyut={16} agirlik="cokKalin" renk={R.altinKoyu}>
+                {o.puan} puan
+              </Yazi>
+            </View>
+            <Yazi boyut={13.5} renk={R.soluk}>
+              {o.sor}
             </Yazi>
           </View>
         ))}
         <View style={[s.puanSatir, s.ustCizgi]}>
           <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu} style={s.esnek}>
-            Toplam 100, geçmek için en az {g.gecme}
+            Toplam 100 puan. Geçmek için en az {g.gecme} puan gerekir.
           </Yazi>
         </View>
       </Kart>
       <Yazi boyut={14} renk={R.soluk}>
         {g.agirlik}
       </Yazi>
-      <Bolum ad="Mülakat günü" />
+      <Bolum ad="Mülakat nasıl ilerler?" />
+      <Kart style={s.aralikli}>
+        {g.usul.map((x) => (
+          <Madde key={x} metin={x} />
+        ))}
+      </Kart>
+      <Bolum ad="Mülakat günü nelere dikkat etmelisin?" />
       <Kart style={s.aralikli}>
         {MULAKAT_GUNU.map((x) => (
           <Madde key={x} metin={x} />
@@ -615,7 +631,7 @@ function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim:
                 {kilitli ? yildizla(k.soru) : k.soru}
               </Yazi>
               <Yazi boyut={12.5} agirlik="kalin" renk={kilitli ? R.altinKoyu : R.yesil}>
-                {kilitli ? 'Örnek cevap premium üyelere açık' : 'Örnek cevabı gör, komisyonla çalış'}
+                {kilitli ? 'Örnek cevap premium üyelere açık' : 'Örnek cevabı görmek için dokun'}
               </Yazi>
             </View>
             <MaterialCommunityIcons name={kilitli ? 'lock' : tamam ? 'check-circle' : 'chevron-right'} size={kilitli ? 19 : 22} color={kilitli ? R.altinKoyu : tamam ? R.yesil : R.soluk} />
@@ -2006,7 +2022,12 @@ const s = StyleSheet.create({
   komisyon: { gap: 10, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   menu: { borderRadius: 20, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart, overflow: 'hidden', ...golge },
   menuSatir: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 68, paddingHorizontal: 14, paddingVertical: 12, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: R.kenar },
+  olcut: { gap: 4, paddingHorizontal: 16, paddingVertical: 12 },
+  puanSatirIc: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   menuIkon: { width: 40, alignItems: 'center' },
+  menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
+  altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  altResim: { width: 74, height: 52, borderRadius: 10 },
   soruAlt: { marginTop: -6 },
   devamGor: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4, minHeight: 44, marginTop: -4 },
   secenek: { gap: 8, padding: 16, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.kart, ...golge },

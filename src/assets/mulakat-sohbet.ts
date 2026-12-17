@@ -371,16 +371,96 @@ const cumle = (m: string) => {
   return x.split(' ').length >= 3 ? buyuk(nokta(x)) : '';
 };
 
-/** Formda alanın altına yazılacak uyarı; sorun yoksa null. */
-export function tanitimUyari(k: keyof TanitimBilgi, m: string): string | null {
-  if (!m.trim()) return null;
-  if (bosCevapMi(m)) return 'Bu cevap metne girmez. Bilmiyorsan boş bırak.';
-  if ((k === 'ozel' || k === 'neden') && m.trim().split(/\s+/).length < 3) return 'Bunu tam bir cümleyle yaz, yoksa metne girmez.';
-  if (k === 'yil' && !/^\d+$/.test(m.trim())) return 'Yalnız rakam yaz, örneğin 6.';
-  return null;
+// ---- SAÇMA GİRİŞ DENETİMİ (17 Ara, başkan: "ASD gibi saçma sapan şeyler de yazabilir, anlayan bir sistem kur") ----
+// Yapay zekâ yok; telefonda çalışan kurallar. Her alan kendi anlamına göre denetlenir:
+//  · klavye karalaması (asd, qwe, sdfg), aynı harf tekrarı (aaaa), ünlüsüz kelime (xvbn), 4+ ünsüz yan yana
+//  · alanın türüne uygunluk: rütbede rütbe kelimesi, okulda okul kelimesi, yılda 1-40 arası sayı...
+// Sorunlu alan metne GİRMEZ ve formda altına sebebi yazılır.
+const UNLU = /[aeıioöuüâîû]/i;
+const KLAVYE = ['qwertyuıopğü', 'asdfghjklşi', 'zxcvbnmöç', '1234567890'];
+const kucuk = (m: string) => m.toLocaleLowerCase('tr');
+/** Tek kelime karalama mı? */
+export function karalamaMi(kelime: string): boolean {
+  const w = kucuk(kelime).replace(/[^a-zçğıöşüâîû0-9]/g, '');
+  if (!w) return false;
+  if (/(.)\1\1/.test(w)) return true; // aaa
+  if (/^(..)\1{2,}/.test(w)) return true; // asasas
+  if (/[a-zçğıöşü]/.test(w) && w.length >= 2 && !UNLU.test(w)) return true; // ünlüsüz: xvb, sdfg
+  if (/[^aeıioöuüâîû\d]{4,}/.test(w)) return true; // 4+ ünsüz yan yana
+  if (w.length >= 3) {
+    for (const sira of KLAVYE) {
+      const ters = [...sira].reverse().join('');
+      if (sira.includes(w) || ters.includes(w)) return true; // asd, qwe, ytrewq
+      // kelimenin büyük kısmı klavye sırası mı (asdfk, qwer1)
+      for (let i = 0; i + 4 <= w.length; i++) if (sira.includes(w.slice(i, i + 4)) || ters.includes(w.slice(i, i + 4))) return true;
+    }
+  }
+  return false;
+}
+const kelimeler = (m: string) => temiz(m).split(/\s+/).filter(Boolean);
+/** Metnin kelimelerinin çoğu gerçek kelimeye benziyor mu? */
+const anlamliMi = (m: string, oran = 1) => {
+  const k = kelimeler(m).filter((x) => /[a-zçğıöşüâîû]/i.test(x));
+  if (!k.length) return false;
+  const iyi = k.filter((x) => !karalamaMi(x)).length;
+  return iyi / k.length >= oran;
+};
+const RUTBE_KELIME = /(astsubay|çavuş|cavus|çvş|başçavuş|onbaşı|uzman|erbaş|teğmen|tğm|yüzbaşı|yzb|binbaşı|yarbay|albay|subay|memur|sözleşmeli|er\b|jandarma|kd|ast\b|bçvş|ütğm|astğm|kıdemli)/i;
+const OKUL_KELIME = /(üniversite|üni\b|univ|lise|yüksekokul|myo|akademi|okul|fakülte|enstitü|meslek|harp|aöf|açıköğretim|açık öğretim|önlisans|ön lisans|lisans|koleji|kolej|imam hatip|anadolu|mesleki|bölümü)/i;
+const BIRLIK_KELIME = /(karakol|komutanl|bölük|tabur|alay|tugay|tümen|şube|müdürl|başkanl|merkez|ilçe|grup|tim|garnizon|okul|birli|karargâh|karargah|jandarma|sahil|istasyon|üs\b|filo|kışla|eğitim|lojistik|bakım|asayiş|trafik|komando|hudut|sınır|bölge)/i;
+
+export type AlanSonuc = { kullan: boolean; uyari: string | null };
+/** Bir alanın metne girip girmeyeceği ve formda altına yazılacak uyarı. */
+export function tanitimAlan(k: keyof TanitimBilgi, m: string): AlanSonuc {
+  const x = m.trim();
+  if (!x) return { kullan: false, uyari: null };
+  const red = (uyari: string): AlanSonuc => ({ kullan: false, uyari });
+  if (bosCevapMi(x)) return red('Bu cevap metne girmez. Bilmiyorsan boş bırak.');
+  switch (k) {
+    case 'yil': {
+      if (!/^\d+$/.test(x)) return red('Yalnız rakam yaz, örneğin 6.');
+      const n = Number(x);
+      return n >= 1 && n <= 40 ? { kullan: true, uyari: null } : red('1 ile 40 arasında bir sayı yaz.');
+    }
+    case 'rutbe':
+      if (!anlamliMi(rutbeYaz(x)) || !RUTBE_KELIME.test(kucuk(rutbeYaz(x)))) return red('Rütbeni tanıyamadık. Aşağıdan seç ya da tam yaz, örneğin Astsubay Kıdemli Çavuş.');
+      return { kullan: true, uyari: null };
+    case 'ad': {
+      const k2 = kelimeler(x);
+      if (/\d/.test(x) || k2.length < 2 || k2.length > 5 || k2.some((w) => w.replace(/[^a-zçğıöşüâîû]/gi, '').length < 2) || !anlamliMi(x))
+        return red('Adını ve soyadını yaz, örneğin Ahmet Yılmaz.');
+      return { kullan: true, uyari: null };
+    }
+    case 'okul':
+      if (!anlamliMi(okulYaz(x)) || !OKUL_KELIME.test(kucuk(okulYaz(x)))) return red('Okulunun adını tam yaz, örneğin Kocaeli Üniversitesi ya da Jandarma Astsubay Meslek Yüksekokulu.');
+      return { kullan: true, uyari: null };
+    case 'yer':
+      if (!anlamliMi(x)) return red('Görev yerini tanıyamadık. Birliğinin adını yaz, örneğin Uzunçiftlik Jandarma Karakol Komutanlığı.');
+      if (!BIRLIK_KELIME.test(kucuk(x))) return red('Yalnız il ya da ilçe adı yetmez. Birliğinin adını yaz, örneğin Kartepe İlçe Jandarma Komutanlığı.');
+      return { kullan: true, uyari: null };
+    case 'gorev':
+      if (!anlamliMi(gorevYaz(x)) || /\d{2,}/.test(x)) return red('Görevini tanıyamadık. Unvanını yaz, örneğin asayiş tim komutanı.');
+      return { kullan: true, uyari: null };
+    case 'ozel':
+    case 'neden':
+      if (!anlamliMi(x, 0.8)) return red('Bu yazı anlaşılmıyor, metne girmez. Ne yaptığını düz bir cümleyle anlat.');
+      if (kelimeler(x).length < 4) return red('Bunu en az birkaç kelimelik tam bir cümleyle yaz, yoksa metne girmez.');
+      return { kullan: true, uyari: null };
+  }
+  return { kullan: true, uyari: null };
+}
+export const tanitimUyari = (k: keyof TanitimBilgi, m: string) => tanitimAlan(k, m).uyari;
+/** Metne girecek hâli: sorunlu alanlar boşaltılır. */
+export function tanitimSuz(t: TanitimBilgi): TanitimBilgi {
+  const o = { ...t };
+  (Object.keys(o) as (keyof TanitimBilgi)[]).forEach((k) => {
+    if (!tanitimAlan(k, o[k]).kullan) o[k] = '';
+  });
+  return o;
 }
 
-export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string, brans?: string): string {
+export function ozelTanitim(ham: TanitimBilgi, gecis: Gecis, bransAd: string, brans?: string): string {
+  const t = tanitimSuz(ham);
   // Meslek branşı (tabip, eczacı...) subaydır; hedefi de subaylıktır.
   const h = brans && GIRIS_BRANS[brans]?.okul ? HEDEF['muv-sb'] : HEDEF[gecis];
   const okul = okulYaz(t.okul);
@@ -388,7 +468,7 @@ export function ozelTanitim(t: TanitimBilgi, gecis: Gecis, bransAd: string, bran
   const gorev = gorevYaz(t.gorev);
   const neden = cumle(t.neden);
   const p = [
-    `Komutanım, ben ${[rutbeYaz(t.rutbe), kelimeBuyuk(temiz(t.ad))].filter(Boolean).join(' ')}.`,
+    [rutbeYaz(t.rutbe), kelimeBuyuk(temiz(t.ad))].some(Boolean) ? `Komutanım, ben ${[rutbeYaz(t.rutbe), kelimeBuyuk(temiz(t.ad))].filter(Boolean).join(' ')}.` : 'Komutanım,',
     `Branşım ${bransAd}.`,
     okul ? `${okul} mezunuyum.` : '',
     /^\d+$/.test(t.yil.trim()) && Number(t.yil.trim()) > 0 ? `${Number(t.yil.trim())} yıldır görevdeyim.` : '',

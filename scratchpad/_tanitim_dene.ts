@@ -1,3 +1,5 @@
-import { ozelTanitim } from '../src/assets/mulakat-sohbet';
-console.log(ozelTanitim({ rutbe: 'Ast üst çvş', ad: 'Ahmet yılmaz', okul: 'Kocaeli üni', yil: '5', yer: 'Loser karakolu', gorev: 'asayiş tim k', ozel: 'Bilmiyom', neden: '' }, 'muv-sb' as any, 'MEBS'));
-console.log(ozelTanitim({ rutbe: 'Kd. Bçvş', ad: 'ayşe kaya', okul: 'yok', yil: 'on', yer: '', gorev: 'tim komutanı olarak', ozel: 'Kayıp çocuğu ekibimle sağ bulduk', neden: 'yok' }, 'muv-sb' as any, 'Jandarma'));
+import { ozelTanitim, tanitimAlan, karalamaMi } from '../src/assets/mulakat-sohbet';
+const D: [any, string][] = [['rutbe','asd'],['rutbe','Ast üst çvş'],['rutbe','Kd. Bçvş'],['ad','ASD'],['ad','Ahmet yılmaz'],['ad','asd fgh'],['ad','Ali Ak'],['okul','Kocaeli üni'],['okul','asdasd'],['okul','Kocaeli'],['yer','Loser karakolu'],['yer','Kocaeli'],['yer','qwe'],['gorev','asayiş tim k'],['gorev','sdfsdf'],['ozel','asd asd asd asd'],['ozel','Kayıp çocuğu ekibimle köyde sağ bulduk'],['yil','45'],['yil','on'],['neden','Bilmiyom'],['yer','Kartepe İlçe Jandarma Komutanlığı'],['okul','Jandarma Astsubay Meslek Yüksekokulu'],['ad','Mehmet Şükrü Öztürk'],['gorev','Elektronik bakım astsubayı'],['ozel','Strateji ve elektrik işlerinde birliğe destek verdim']];
+for (const [k,v] of D) console.log(k.padEnd(6), v.padEnd(42), JSON.stringify(tanitimAlan(k,v)));
+console.log(['Türkçe','Kırklareli','elektrik','strateji','İstanbul','Erzurum','Öztürk','Şükrü','Yıldırım'].map(w=>w+':'+karalamaMi(w)).join(' '));
+console.log(ozelTanitim({ rutbe: 'asd', ad: 'ASD', okul: 'asd', yil: '5', yer: 'asd', gorev: 'asd', ozel: 'asd', neden: '' }, 'muv-sb' as any, 'MEBS'));
