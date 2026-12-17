@@ -13,7 +13,7 @@
               "Kayıpta verilen belge (görev belgesi), eski kart iade edilmezse yeni kartın kayıp/çalıntı ücret belgesiyle teslimi ve disiplin soruşturmasının yalnız kusur şüphesinde açılması sorulur.",
               "Müstafiye verilen kart sorulur: mecburi hizmeti tamamlamış ama emeklilik hakkı olmayana kendisi ve eşi için günübirlik giriş kartı, tamamlamamışa hiçbir giriş kartı yoktur. Boşlukta 5434 sayılı Kanunun geçici 205. maddesi sorulur."],
   "akilda": ["Tek kişi, tek kart: birden çok hak sahipliği olan da asıl statüsüne göre tek kart alır; ötekiler özel durum hanesine yazılır.",
-             "Müstafi merdiveni: mecburi hizmet tamam, emeklilik yok → kendisi ve eşine günübirlik kart; mecburi hizmet eksik → kart yok.",
+             "Mecburi hizmetini tamamlayıp emekliliği hak etmeden istifa edene, kendisi ve eşi için günübirlik kart verilir. Mecburi hizmeti eksik olana kart verilmez.",
              "Asıl hak sahibi hakkını kaybederse ailenin tüm kartları geri alınır; yalnız bir aile ferdi kaybederse sadece onun kartı alınır."],
   "karis": [{"madde": "8", "neden": "Hak sahipliğini sürekli kaybettiren hâller orada sayılır; kart geri alınır, tekrar verilmez."},
             {"madde": "7", "neden": "Görevden uzaklaştırılmış ya da tutuklu iken emekli olana emekli kartı verilmez; suçsuzluk belgelenirse verilir."}],

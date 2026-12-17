@@ -40,7 +40,7 @@
   "sorulur": ["Tecavüzü muhtarın kime bildireceği sorulur: Bakanlık il veya ilçe müdürlüğüne. Başsavcılık, il özel idaresi, tapu müdürlüğü ve Ziraat Odası çeldiricidir.",
               "Kanun numaraları boşluk doldurmayla sorulur: 3091 sayılı Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun ve 2886 sayılı Devlet İhale Kanunu; numaraların yer değiştirdiği şık tuzaktır.",
               "Kart notuna göre bildirim zinciri atlanıp 'muhtar doğrudan tahliye eder' denir; muhtar bildirir, işlemi valilik ya da kaymakamlık yapar."],
-  "akilda": ["Bildirim zinciri: muhtar ya da belediye başkanı → Bakanlık il ya da ilçe müdürlüğü → valilik ya da kaymakamlık → 3091 ya da 2886.",
+  "akilda": ["Muhtar ya da belediye başkanı tecavüzü Bakanlığın il ya da ilçe müdürlüğüne bildirir. Müdürlük valiliğe ya da kaymakamlığa iletir, orada 3091 ya da 2886 sayılı Kanun uygulanır.",
              "3091 zilyedliğe tecavüzü önleme kanunu, 2886 Devlet İhale Kanunu (75'inci madde)."],
   "karis": [{"madde": "27", "neden": "Yasaklı yerde otlatma, sürme ve izinsiz inşaatta valilik 3091 ve TCK'ya göre işlem yapar."}],
   "kontrol": "Resmî metinle karşılaştırıldı (m.19)."},

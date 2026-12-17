@@ -211,7 +211,7 @@
   "baslik": "Tekrarda avcılık belgesinin iptali",
   "oz": "Avcılık belgesi; m.21'deki idarî para cezalı fiillerin, m.23'teki yasak yerde avlanmanın ve m.6'daki yasak araç ve usullerle avlanmanın tekrarında iptal edilir ve 2 yıl verilmez. Özel avlağı amacı dışında işletme tekrarlanırsa avlak kuruluş izni iptal edilir. Sürenin sonunda yeniden belge için cezaların ve tazminatın ödenmiş olması ve belge şartlarının yeniden sağlanması gerekir; yenilenen belgeden sonra tekrar edilirse bir daha belge verilmez.",
   "sorulur": ["Beklenen kalıp: tekrarın sonucu sorulur: avcılık belgesi iptal edilir ve 2 yıl verilmez; '1 yıl' ya da 'bir daha hiç verilmez' tuzaktır, kalıcı yasak ancak yenilenen belgeden sonraki tekrarda gelir."],
-  "akilda": ["Tekrar = belge iptali + 2 yıl bekleme; yenilenen belgeyle yine tekrar = bir daha belge yok.",
+  "akilda": ["Fiil tekrarlanırsa belge iptal edilir ve kişi 2 yıl bekler. Yenilenen belgeyle yine tekrar edene bir daha belge verilmez.",
              "2 yıl sonra kapı ancak borç kapanınca açılır: ceza ve tazminat ödenmiş olmalı."],
   "karis": [{"madde": "24", "neden": "m.24'teki cezalar 5 yıl içinde tekrarda 3 katına çıkar"},
             {"madde": "21", "neden": "ortamı zehirleyenin belgesi ilk seferde iptal edilir, bir daha verilmez"}],

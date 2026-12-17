@@ -15,7 +15,7 @@
               "'İmza sahibi'nin yalnız gerçek kişi olduğu sorulur; 'gerçek veya tüzel kişi' yanlıştır. 'Kurum' ibaresinin bugün hangi kurum olduğu da sorulur; şıktaki doğru cevap BTK'dır."],
   "akilda": ["Veri anahtardır, araç makinedir: oluşturma verisi gizli anahtar, doğrulama verisi açık anahtar; araçlar yazılım ya da donanım.",
              "Gizli anahtarla imzalarsın, açık anahtarla herkes doğrular.",
-             "Sertifika = doğrulama verisi + kimlik bilgisi. Zaman damgası = zaman tespiti. İmza sahibi = gerçek kişi."],
+             "Sertifika, doğrulama verisini kimlik bilgisine bağlar. Zaman damgası zamanı tespit eder. İmza sahibi gerçek kişidir."],
   "karis": [{"madde": "4", "neden": "Her elektronik imza güvenli değildir; güvenli imzanın unsurları m.4'te."}],
   "kontrol": "Resmî metinle karşılaştırıldı (m.3/a-j; 'Kurum' dipnotu 5809 sayılı Kanun m.65/3'e dayanıyor, BTK adı örnek sorudan)."},
  {"kanun_id": 14, "madde": "4",
@@ -34,7 +34,7 @@
   "sorulur": ["'Hangisi yanlıştır?' kalıbında doğru şıklar arasına 'elle atılan imzadan farklı hukuki sonuç doğurur' konur; doğrusu aynı sonucu doğurmasıdır.",
               "Olay sorusu: taşınmaz satışı gibi resmî şekle bağlı işlem e-imzayla yapılamaz; resmî şekle bağlı olmayan sözleşme ise ıslak imza olmadan da geçerlidir.",
               "Banka teminat mektubu tuzağı: 'güvenli e-imzayla hangisi yapılabilir?' sorusunda doğru cevap banka teminat mektubudur; yasak olan, bunlar ve sigorta kefalet senetleri dışındaki teminat sözleşmeleridir."],
-  "akilda": ["Güvenli e-imza = ıslak imza. İstisna: resmî şekle ya da özel merasime bağlı işlem (ör. taşınmaz satışı) e-imzayla olmaz.",
+  "akilda": ["Güvenli e-imza, elle atılan imzayla aynı sonucu doğurur. Resmî şekle ya da özel merasime bağlı işlemler, örneğin taşınmaz satışı, e-imzayla yapılamaz.",
              "Teminatta kural yasak, istisna iki belge: banka teminat mektubu ve Türkiye'de yerleşik sigorta şirketinin kefalet senedi e-imzayla yapılabilir."],
   "karis": [{"madde": "4", "neden": "Aynı sonucu doğuran yalnız güvenli e-imzadır; unsurları m.4'te."}],
   "kontrol": "Resmî metinle karşılaştırıldı (m.5). KART_CELISKI: 14-16 — kart 'banka teminat mektupları güvenli elektronik imza ile gerçekleştirilemez' diyor ve 'gerçekleştirilebilir' ifadesini yanlış şık sayıyor; resmî metinde banka teminat mektupları, Türkiye'de yerleşik sigorta şirketlerinin kefalet senetleriyle birlikte yasağın dışında tutulmuş, yani güvenli e-imzayla yapılabilir (örnek sorular ve kart 14-17'nin mantığı da böyle). Nasıl soruluyor notundaki 'banka teminat mektubu yapılabilir diye verilir' uyarısı da bu yönden resmî metne aykırı."}

@@ -41,7 +41,7 @@
   "sorulur": ["Ek tedbirlerden yanlış olanı sorulur; şıklara metinde olmayan bir çalışma yükümlülüğü ya da mahalli seçimleri erteleme gibi bir tedbir konur.",
               "Dernek durdurma ve işçi çıkarmayı erteleme süresi sorulur; doğrusu ikisinde de en çok 3 aydır, dernekte her dernek için ayrı karar gerekir.",
               "Sınır ötesi harekât sorulur; doğrusu valinin talebi üzerine ilgili komutanın, Genelkurmay kanalıyla ve her defasında Hükümetin müsaadesiyle planlayıp icra etmesidir."],
-  "akilda": ["Şiddet OHAL'i = m.9 + ek: sokağa çıkma, arama, kimlik, yayın, silah, toplantı. Afet OHAL'inde bunlar yoktur.",
+  "akilda": ["Şiddet nedeniyle ilan edilen OHAL'de m.9'a ek tedbirler alınır: sokağa çıkma, arama, kimlik, yayın, silah ve toplantı. Afet nedeniyle ilan edilen OHAL'de bunlar yoktur.",
              "3'ler: dernek 3 ay (her dernek ayrı karar), işçi çıkarma 3 ay. OHAL uzatması ise 4 ay (m.3)."],
   "karis": [{"madde": "9", "neden": "Afet ve salgın OHAL'inde sokağa çıkma, toplantı ve silah yasağı yoktur."},
             {"madde": "3", "neden": "OHAL süresi her defasında en çok 4 ay uzatılır; dernek durdurma 3 ay."}],

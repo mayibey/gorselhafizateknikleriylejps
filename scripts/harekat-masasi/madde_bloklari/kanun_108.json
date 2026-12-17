@@ -536,7 +536,7 @@
    "Hangi işaretli kıstasta belge eklenmesi gerektiği sorulur: (*) işareti; şıklarda (+), (-), (#), (!) yer değiştirir."
   ],
   "akilda": [
-   "Yıldız gördüysen kanıt ekle: (*) = belge şart.",
+   "(*) işaretli ölçüt seçilirse belge eklemek şarttır.",
    "Örneğin 'müstakil görev yapamaz(*)' ve 'sicil üstü olamaz(*)' işaretleri yıldızlıdır."
   ],
   "karis": [
@@ -558,7 +558,7 @@
    "Emsallerinin üstünde ağırlık sorulur: Üstün Başarılıda 7; altında 3, Başarılıda üstünde 5, altında 10."
   ],
   "akilda": [
-   "95 + 5 = 100: sicil üstü notu 95'lik, FYDT 5'lik; FYDT barajı 60.",
+   "Sicil üstünün notu 95, fiziki yeterlik notu (FYDT) 5 üzerindendir ve toplam 100 eder. FYDT'den en az 60 almak gerekir.",
    "Aralık alt sınırları 90-75-60: Yetersiz 60'ın altında kalır.",
    "%60 altı sicil notu kademe ilerlemesini keser, kurula gider."
   ],
@@ -743,7 +743,7 @@
    "Yeterliğin hangi esasla saptandığı sorulur; doğrusu terfi sırasına girilen yıllarda sicil notu ortalaması. Kıdem sırası, yaş, eğitim durumu ve kura çeldiricidir."
   ],
   "akilda": [
-   "Yeterlik = sicil notu ortalaması. Eşitlikte geriye doğru yürü: önce bulunduğun rütbe, sonra bir önceki rütbe."
+   "Yeterlik, sicil notlarının ortalamasıdır. Eşitlik olursa önce bulunulan rütbeye, sonra bir önceki rütbeye bakılır."
   ],
   "karis": [
    {
@@ -931,7 +931,7 @@
    "Öncüllü sorularda bu madde, sıhhi iznin bekleme süresinden sayılmadığı gibi yanlış öncüllerle birlikte verilir."
   ],
   "akilda": [
-   "Savaş takdirnamesi = 2 yıl kıdem, 1 defa, şartsız terfi."
+   "Savaş takdirnamesi 2 yıl kıdem kazandırır, 1 kez verilir ve şartsız terfi sağlar."
   ],
   "karis": [
    {
@@ -1229,7 +1229,7 @@
    "Sicil üstü sayısı sorulur: en az 2 farklı birinci, 2 farklı ikinci, toplam asgari 4 farklı sicil üstü."
   ],
   "akilda": [
-   "10 yılda 3 düşük not, 4 farklı göz (2 birinci + 2 ikinci sicil üstü) = yetersizlik.",
+   "10 yılda 3 düşük not, 4 farklı sicil üstünden (2 birinci ve 2 ikinci sicil üstü) gelirse yetersizlik oluşur.",
    "Haksızlık olmasın diye ilk iki düşük nottan sonra sicil üstleri değiştirilir."
   ],
   "karis": [
@@ -1478,7 +1478,7 @@
    "Lehe düzeltilenin terfisinin nasıl yapıldığı sorulur; doğrusu derhal. 'Bir yıl sonra', 'kurul kararıyla' ve 'talep üzerine' çeldiricidir."
   ],
   "akilda": [
-   "Lehe düzeltme = emsale yetiş: derhal terfi, emsalle aynı nasıp."
+   "Düzeltme kişinin lehineyse kişi hemen terfi eder ve emsaliyle aynı nasbı alır."
   ],
   "karis": [
    {
@@ -1615,7 +1615,7 @@
    "6 yıllık öğrenimde düşülen süre sorulur: çavuşlukta 2, kıdemli çavuşlukta 2 yıl; 3+1 ya da 1+2 şıkları tuzaktır."
   ],
   "akilda": [
-   "Çavuşluktan en fazla 2 yıl düşülür; fazlası kıdemli çavuşluğa taşar: 3→1, 4→2, 5→2+1, 6→2+2.",
+   "Çavuşluktan en çok 2 yıl düşülür, fazlası kıdemli çavuşluktan düşülür. 3 yıllık okul 1, 4 yıllık 2, 5 yıllık 2+1, 6 yıllık 2+2 yıl kazandırır.",
    "Öğrenim süresinden 2 çıkar, kalanı yaz: 3-2=1, 4-2=2, 5-2=3 (2+1), 6-2=4 (2+2)."
   ],
   "karis": [

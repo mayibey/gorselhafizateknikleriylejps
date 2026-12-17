@@ -4,6 +4,10 @@ const BRANS=window.BRANS||{slug:'mebs',ad:'MEBS'}; // hangi branşın sayfası (
    Giriş → Röntgen (direkt sorular) → Röntgen Sonucu (Hazırlık, kanun bazında, tip zaafı)
    Check-up (Müşterek/Branş listesi) → kanun → Check-up Analizi → Altın Özet (kayıtlı) ===== */
 const V=JSON.parse(document.getElementById('veri').textContent);
+// Gösterim: uzun tire ve "X = Y" düz yazıya çevrilir (veri aynı kalır)
+{const d=s=>typeof s==='string'?s.replace(/ — /g,': '):s;
+ V.kanun.forEach(k=>{(k.n||[]).forEach(n=>{n.b=d(n.b);});['sayi','makam'].forEach(a=>{if(Array.isArray(k[a]))k[a]=k[a].map(r=>Array.isArray(r)?r.map(d):r);});
+  if(k.md)k.md=k.md.replace(/\*\* (?:—|=) /g,':** ').replace(/ — /g,', ').replace(/(\S) = (?=\S)/g,'$1: ');});}
 const KANUN=V.kanun, BYID={}; KANUN.forEach(k=>{BYID[k.id]=k; k.q.forEach(q=>q.l=k.id);});
 const TUM={}; KANUN.forEach(k=>k.q.forEach(q=>TUM[q.i]=q));
 const $=s=>document.querySelector(s);
@@ -425,7 +429,7 @@ function vurgula(metin,yesil){ let h=esc(metin||'');
   if(kel.length){const re=new RegExp('(^|[^a-zçğıöşüâîû>])('+kel.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')([a-zçğıöşüâîû]*)','gi');
     h=h.replace(re,(t,a,b,c)=>a+'<b class="vYesil">'+b+c+'</b>');}
   // makam/onay anahtarları
-  h=h.replace(/(Cumhurbaşkanı(?:nın)? onayı(?:yla|na)?|kanunla|kanun ile|valinin|kaymakamın|İçişleri Bakan(?:ı|lığı)(?:nın)?)/gi,'<b class="vYesil">$1</b>');
+  h=h.replace(/(Cumhurbaşkanı(?:nın)? onayı(?:yla|na)?|kanunla|kanun ile|valinin|kaymakamın|İçişleri Bakan(?:ı|lığı)(?:nın)?)(?![a-zçğıöşüâîû])/gi,'<b class="vYesil">$1</b>');
   return h; }
 function yanlisOzet(id){ if(kilit('ozet'))return;
   iz(()=>yanlisOzet(id));

@@ -291,7 +291,7 @@
   "baslik": "Telefon, posta ve abonelik giderleri",
   "oz": "Tekel niteliğindeki telefon, teleks, faks hat ve abone giderleri ile telgraf ve posta pulunda, şehirlerarası görüşmelerin resmî-özel ayrımını gösteren ve daire amirince onanmış fatura bağlanır. Tekel niteliğinde olmayan ya da ihaleyle temin edilen hatlarda bu faturaya taahhüt dosyası eklenir. Televizyon, internet ve haber ajansı gibi bilgiye aboneliklerde taahhüt dosyası ve fatura bağlanır. Hakediş raporu hiçbirinde yoktur.",
   "sorulur": ["Çıkmış soru: tekel dışı telefon giderinde taahhüt dosyası ve onanmış fatura bağlanır. Tekelde yalnız onanmış fatura; şıklarda sözleşme, onay belgesi ve piyasa fiyat araştırması tutanağı oynatılır.", "'Hangisi yanlıştır' kalıbında haber ajansı aboneliğine muayene-kabul tutanağı ya da hakediş raporu eklenir; doğrusu taahhüt dosyası ve faturadır."],
-  "akilda": ["Tekel = tek belge (onanmış fatura); tekel dışı = taahhüt dosyası + onanmış fatura.", "Onanmış fatura: kullanıcının beyanına göre resmî-özel görüşme ayrımı yapılır, daire amiri onaylar."],
+  "akilda": ["Tekel malında tek belge olan onanmış fatura yeter. Tekel dışında taahhüt dosyası ile onanmış fatura birlikte aranır.", "Onanmış fatura: kullanıcının beyanına göre resmî-özel görüşme ayrımı yapılır, daire amiri onaylar."],
   "karis": [{"madde": "49", "neden": "Elektrik-su-doğalgazda tekelde düz fatura yeter; resmî-özel ayrımı ve amir onayı yok."}],
   "kontrol": "Resmî metinle karşılaştırıldı (m.43)."},
  {"kanun_id": 99, "madde": "44",

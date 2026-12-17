@@ -10,7 +10,7 @@
    "Sicil notu ortalaması yüzdeleri sorulabilir: yüzbaşıda %100-%70, albayda %100-%95-%90-%85-%70."
   ],
   "akilda": [
-   "Nasıp = saatin başladığı gün; kıdem = o günden beri geçen süre ya da aynı nasıplılar arasındaki sıra.",
+   "Nasıp rütbenin başladığı gündür. Kıdem, o günden beri geçen süredir ya da nasbı aynı olanlar arasındaki sıradır.",
    "Kontenjan general sayısından çıkar: general-amiral sayısı bölü bekleme süresi; Yüksek Askeri Şura değiştirebilir.",
    "İtibari rütbe yurt dışında geçici bir üst rütbedir, görev bitince biter."
   ],
@@ -173,7 +173,7 @@
   ],
   "akilda": [
    "Öğrenim kıdemi tavanı 3 yıl; üstün başarı kıdemiyle birlikte tavan 5 yıl (Ek 19).",
-   "Uzmanlık veya doktora 2, doçentlik +1 = 3. Kıdem için kapı %90 sicil.",
+   "Uzmanlık veya doktora 2 yıl, doçentlik 1 yıl kıdem verir ve toplam 3 yıl olur. Kıdem için sicil notu en az %90 olmalıdır.",
    "Kısa kurs (3 ay dahil daha az) başarısızlığında bekleme süresi uzamaz."
   ],
   "karis": [
@@ -461,7 +461,7 @@
    "İstiklal Madalyası hükümlerinin durumu sorulur; doğrusu 'saklıdır'. 'Yürürlükten kaldırılmıştır' ve 'yalnız subaylar için' çeldiricidir."
   ],
   "akilda": [
-   "Saklı = dokunulmamış, yürürlükte: İstiklal Madalyası hükümleri aynen geçerli."
+   "\"Saklıdır\" hükmün yürürlükte kaldığını anlatır. İstiklal Madalyası hükümleri aynen geçerlidir."
   ],
   "karis": [],
   "kontrol": "Resmî metinle karşılaştırıldı (m.201)."

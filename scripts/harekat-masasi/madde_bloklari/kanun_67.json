@@ -176,7 +176,7 @@
    "Beklenen kalıp: Bir sağır ve dilsizin yaşı verilip hangi yaş grubunun hükümlerine tabi olduğu sorulur; şıklarda 15, 18 ve 21 yaş sınırları kaydırılır."
   ],
   "akilda": [
-   "Her eşiğe 3 ekle: 12→15, 15→18, 18→21.",
+   "Çocukta yaş sınırları üçer yıl arayla gelir: 12, 15 ve 18. Sağır ve dilsizde her sınıra 3 eklenir ve sınırlar 15, 18 ve 21 olur.",
    "18 yaşını doldurmuş ama 21 yaşını doldurmamış sağır ve dilsiz, 15-18 yaş grubunun hükümleriyle değerlendirilir."
   ],
   "karis": [
@@ -575,7 +575,7 @@
    "Zamanaşımı işlemeyen suçlar sorulur: işkence, soykırım ve insanlığa karşı suç listededir; insan ticareti yanlış şıktır."
   ],
   "akilda": [
-   "İşkence = kamu görevlisi + onur kırıcı acı; eziyet = herkes. İşkenceye katılan sıradan kişi de kamu görevlisi gibi cezalandırılır.",
+   "İşkenceyi kamu görevlisi, onur kırıcı acı vererek işler. Eziyeti herkes işleyebilir. İşkenceye katılan sıradan kişi de kamu görevlisi gibi cezalandırılır.",
    "Üç “yok”: ihmalde indirim yok, zamanaşımı yok, iştirakçiye ayrıcalık yok.",
    "Ceza basamakları: temel 3-12, korunmasız ya da görevli mağdur 8-15, cinsel taciz 10-15; kadına karşı alt sınır 5."
   ],
@@ -808,7 +808,7 @@
    "Beklenen kalıp: Cebir suçunun cezasının nasıl belirlendiği sorulur; doğrusu kasten yaralama cezasının üçte birden yarıya kadar artırılmasıdır. Şıklarda artırım oranı ve dayanılan suç değiştirilir."
   ],
   "akilda": [
-   "Cebir = amaçlı yaralama: yaralama cezası + üçte birden yarıya kadar artırım.",
+   "Cebir, bir amaç için yaralamaktır. Yaralama cezası üçte birden yarıya kadar artırılır.",
    "Tehdit söze, cebir kaba kuvvete dayanır; ikisinde de kişinin iradesi bükülür."
   ],
   "karis": [
@@ -1265,7 +1265,7 @@
    "Mağduru ilaçla ya da başka bir vasıtayla bilinçsiz bırakıp malını almak sorulursa cevap yağmadır; bu durum da cebir sayılır."
   ],
   "akilda": [
-   "Hırsızlık + cebir ya da tehdit = yağma; ceza 1-3 yıldan 6-10 yıla sıçrar.",
+   "Hırsızlık cebir ya da tehditle yapılırsa yağma olur. Ceza 1-3 yıldan 6-10 yıla çıkar.",
    "Yağmada tehdit iki türlüdür: can, beden ya da cinsel dokunulmazlığa saldırı veya malvarlığına büyük zarar. Sair kötülük tehdidi yağma unsuru sayılmaz."
   ],
   "karis": [
@@ -1452,7 +1452,7 @@
    "Kendini polis ya da banka çalışanı tanıtarak yapılan telefon dolandırıcılığı sorulursa doğru cevap basit değil, nitelikli dolandırıcılıktır (m.158)."
   ],
   "akilda": [
-   "Dört halka: hile → aldatma → mağdurun zararı → failin yararı.",
+   "Dolandırıcılık dört aşamadan oluşur: fail hile yapar, mağdur aldanır, mağdur zarar görür ve fail yarar sağlar.",
    "Temel 1-5, nitelikli 3-10; ikisinde de 5 bin güne kadar adli para."
   ],
   "karis": [

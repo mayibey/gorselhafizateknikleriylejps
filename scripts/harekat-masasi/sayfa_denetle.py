@@ -30,7 +30,7 @@ with sync_playwright() as p:
         # sayfadaki veriden doğru şıkkı bilerek çözer: ilk `bos` boş, sonraki `yanlis` yanlış, kalanı doğru
         for i in range(n):
             kok = s.inner_text('.kok'); 
-            dg = s.evaluate("k=>{const V=window.__V||(window.__V=JSON.parse(document.getElementById('veri').textContent));const sk=[...document.querySelectorAll('.sik span:last-child')].map(x=>x.textContent);for(const a of V.kanun)for(const q of a.q)if(q.s.length===sk.length&&q.s.every((x,j)=>x===sk[j])&&q.k.slice(0,15).trim()===k.slice(0,15).trim())return q.d;return -1}", kok)
+            dg = s.evaluate("k=>{const duz=x=>x.replace(/[^\\p{L}\\p{N}]/gu,'').toLocaleLowerCase('tr');const V=window.__V||(window.__V=JSON.parse(document.getElementById('veri').textContent));const sk=[...document.querySelectorAll('.sik span:last-child')].map(x=>x.textContent);for(const a of V.kanun)for(const q of a.q)if(q.s.length===sk.length&&q.s.every((x,j)=>x===sk[j])&&duz(q.k)===duz(k))return q.d;return -1}", kok)
             if i == 0: ol('doğru şık verisi bulundu', dg >= 0)
             if i < bos: s.click('#snr')
             else: s.click(f'.sik >> nth={(dg + 1) % 4 if i < bos + yanlis else dg}')

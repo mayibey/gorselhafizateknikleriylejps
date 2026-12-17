@@ -170,7 +170,7 @@
    "Boşlukta satış şartı sorulur: antika silah 'izin vesikalarıyla' birlikte serbestçe satılır; noter, müze, bakanlık onayı çeldiricidir."
   ],
   "akilda": [
-   "Hatıra = kim verdi (devlet büyüğü, savaş). Antika = ne kadar eski ve nadir. Hediye ölçütü antikada değil hatırada aranır.",
+   "Hatıra silahta kimin verdiğine (devlet büyüğü, savaş), antika silahta ne kadar eski ve nadir olduğuna bakılır. Hediye ölçütü antikada değil hatırada aranır.",
    "Antika vitrinde durur, belde durmaz: izin sahibinde kalma ve nakil içindir, üstte taşımaya cevaz vermez.",
    "Görevden kalan kılıç ve meç evde izin belgesi istemez."
   ],
@@ -188,8 +188,8 @@
   ],
   "akilda": [
    "Beşin oyunu: kaçakçılıkta hapis 5 yıldan, adlî para 500 günden 5000 güne. Üst sınır 12 yıl.",
-   "Oran merdiveni: nitelikli silah ya da vahim miktar → yarı oranında; nitelikli silah vahim miktarda → 1 kat; örgüt → 1 kat.",
-   "Nitelikli silah = tüfek + donanımlı tabanca: tam otomatik, dürbünlü, susturuculu, hedef noktalayıcılı. Sade tabanca listede yok; o ancak miktar vahimse yarı oranında artırıma girer."
+   "Silah nitelikliyse ya da miktar vahimse ceza yarı oranında artar. Nitelikli silahın miktarı da vahimse 1 kat, suç örgütle işlenirse yine 1 kat artar.",
+   "Tüfek ile tam otomatik, dürbünlü, susturuculu veya hedef noktalayıcılı tabanca nitelikli silahtır. Sade tabanca listede yoktur, o ancak miktar vahimse yarı oranında artırıma girer."
   ],
   "karis": [
    {"madde": "13", "neden": "Satmak amacıyla bulunduran m.12'ye (5-12 yıl), satın alan ya da bulunduran m.13'e (2-4 yıl) girer."},
@@ -205,7 +205,7 @@
    "Yeni fıkralar da sorulabilir: ruhsat ve nakil aykırılığında hapis değil 10-25 bin TL idari para cezası verilir; yetki mahkemede değil mülki idare amirindedir."
   ],
   "akilda": [
-   "Ceza merdiveni: pek az mermi 6 aya kadar → evde tek silah 1-3 → genel 2-4 → nitelikli ya da vahim 5-8 yıl.",
+   "Cezalar hafiften ağıra şöyle sıralanır: pek az mermi için 6 aya kadar, evde tek silah için 1-3 yıl, genel hâlde 2-4 yıl, nitelikli ya da vahim hâlde 5-8 yıl.",
    "Satış amacı farkı: satmak için bulunduran m.12'de 5-12 yıl; satış amacı yoksa m.13'te 2-4 yıl.",
    "Takdir kimde? Pek az merminin vahim olup olmadığını mahkeme, idari para cezasını mülki idare amiri belirler."
   ],
@@ -241,7 +241,7 @@
   ],
   "akilda": [
    "Bıçakta iki kademe: satma, alma, taşıma, bulundurma 6 ay-1 yıl; yurda sokma ve yapma m.14'te 2-5 yıl.",
-   "Sırf saldırı = 3 ay, 'veya' ile: Kanuna tabi olmayan alet bile saldırı niyetiyle taşınırsa 3 aya kadar hapis veya adlî para.",
+   "Kanuna tabi olmayan alet bile yalnız saldırı niyetiyle taşınırsa 3 aya kadar hapis veya adlî para cezası verilir.",
    "Vahim bıçakta artırım aralıklıdır: yarıdan 1 katına kadar. Silah ve bıçak kaçakçılığında vahim miktar ise sabit 'yarı oranında'."
   ],
   "karis": [

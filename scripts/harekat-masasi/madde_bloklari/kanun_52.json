@@ -10,7 +10,7 @@
   ],
   "akilda": [
    "Üstünlük yasaktan muaf tutar, hak sıra verir: geçiş üstünlüğü kısıtlama ve yasaklara bağlı olmamak, geçiş hakkı yolu kullanmada önceliktir.",
-   "Geçiş yolu mülke açılan kapı, bağlantı yolu kavşak yakınında yolları bağlayan tek yönlü kısım; platform = taşıt yolu + yaya yolu ya da banket.",
+   "Geçiş yolu bir mülke açılan kapıdır. Bağlantı yolu kavşak yakınında yolları bağlayan tek yönlü kısımdır. Platform, taşıt yolu ile yaya yolundan ya da banketten oluşur.",
    "Durma zorunluluktan (kırmızı ışık, dur işareti), duraklama ihtiyaçtan (indirme, bindirme, yükleme) olur; parketme bunların dışında aracı bırakmaktır."
   ],
   "karis": [
@@ -316,7 +316,7 @@
    "Düdük anlamları çapraz sorulabilir: kısa düdük uyarı, uzun düdük DUR emridir."
   ],
   "akilda": [
-   "Kol yukarı = herkes dur; kol yana = önden ve arkadan gelen dur, kol hizasından gelen geç.",
+   "Görevlinin kolu yukarıdaysa herkes durur. Kolu yana açıksa önden ve arkadan gelen durur, kol hizasından gelen geçer.",
    "Düdük uzadıkça emir sertleşir: kısa düdük uyarı, uzun düdük DUR."
   ],
   "karis": [

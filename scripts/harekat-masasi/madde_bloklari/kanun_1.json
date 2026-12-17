@@ -119,8 +119,8 @@
    "Ceza kademeleri sorulur; yanlış öncülde ağırlaştırılmış müebbet aynen kalır ya da diğer suçlarda ceza “artırılır” diye yazılır."
   ],
   "akilda": [
-   "Kast = bil + iste. Olası kast = öngör ama yine de yap. Bilinçli taksir = öngör ama isteme.",
-   "Olası kastta ceza bir basamak iner: ağırlaştırılmış müebbet → müebbet → 20-25 yıl; diğerlerinde üçte birden yarıya indirim.",
+   "Kastta fail sonucu bilir ve ister. Olası kastta sonucu öngörür ama yine de yapar. Bilinçli taksirde sonucu öngörür ama istemez.",
+   "Olası kastta ceza bir basamak iner. Ağırlaştırılmış müebbet yerine müebbet, müebbet yerine 20-25 yıl verilir. Diğer cezalar üçte birden yarıya kadar indirilir.",
    "Ters ayna: olası kast cezayı indirir, bilinçli taksir artırır; oran ikisinde de üçte birden yarısına kadar (m.22)."
   ],
   "karis": [
@@ -169,7 +169,7 @@
   ],
   "akilda": [
    "Alt sınır taksir: ağır netice için en az taksir yeter; kast ya da olası kast aranmaz, kusur hiç yoksa sorumluluk da yok.",
-   "Formül: kastedilen netice + taksirle doğan daha ağır ya da başka netice = netice sebebiyle ağırlaşmış suç."
+   "Fail bir sonucu isteyip taksirle daha ağır ya da başka bir sonuca yol açarsa suç, netice sebebiyle ağırlaşmış olur."
   ],
   "karis": [
    {
@@ -305,7 +305,7 @@
   "akilda": [
    "Diğer hâllerde yardım edenin cezası yarıya iner, tavanı 8 yıl: “yarı ve sekiz” birlikte ezberlenir.",
    "Suç işleme kararını kuvvetlendirmek yardımdır; “azmettirme sayılır” şıkkı yanlıştır.",
-   "Liste kodu: teşvik et, yol göster, araç ver, kolaylaştır = yardım eden. Fiili birlikte yapan ise faildir (m.37)."
+   "Teşvik eden, yol gösteren, araç veren ve işi kolaylaştıran kişi yardım edendir. Fiili birlikte yapan ise faildir (m.37)."
   ],
   "karis": [
    {
@@ -429,7 +429,7 @@
    "Tek fiille birden çok farklı suç işleyenin nasıl cezalandırılacağı sorulur; doğrusu en ağır cezayı gerektiren suçtan cezalandırılmasıdır. Çeldiriciler “her suçtan ayrı ayrı”, “en hafif suçtan” ve “tek ceza dörtte bir artırılır”dır."
   ],
   "akilda": [
-   "Bir fiil + farklı suçlar = en ağır ceza. Bir fiil + aynı suç + birden çok kişi = zincirleme suç (m.43/2).",
+   "Tek fiille farklı suçlar işlenirse en ağır ceza verilir. Tek fiille aynı suç birden çok kişiye karşı işlenirse zincirleme suç hükmü uygulanır (m.43/2).",
    "Fikri içtimada artırım yok; en ağır suçun cezası tek başına verilir."
   ],
   "karis": [
@@ -466,7 +466,7 @@
    "Yanlış ifade sorusunda “suçun konusu yalnız paradır” şıkkı konur; madde “mal” der, para dışındaki mallar da zimmete konu olur."
   ],
   "akilda": [
-   "Ayırıcı kelimeler: zilyetlik = zimmet, icbar ya da ikna = irtikâp, iş karşılığı menfaat = rüşvet, nüfuz iddiası = nüfuz ticareti.",
+   "Ayırıcı kelimeleri öğren: zilyetlik zimmeti, icbar veya ikna irtikâbı, iş karşılığı menfaat rüşveti, nüfuz iddiası nüfuz ticaretini gösterir.",
    "Zimmette mal zaten görevlinin elindedir; hileyle örtülürse ceza yarı artar, geçici kullanıp iade niyetinde yarıya kadar inebilir."
   ],
   "karis": [
@@ -547,7 +547,7 @@
   "akilda": [
    "Merdiven aşağı iner: zorla (icbar) 5-10, hileyle (ikna) 3-5, hatadan yararlanarak 1-3 yıl.",
    "Haklı işi görülmeyecek korkusuyla kendini mecbur hissedip menfaat veren kişi varsa da icbar kabul edilir.",
-   "Ayırıcı kelimeler: zilyetlik = zimmet, icbar ya da ikna = irtikâp, iş karşılığı menfaat = rüşvet, nüfuz iddiası = nüfuz ticareti."
+   "Ayırıcı kelimeleri öğren: zilyetlik zimmeti, icbar veya ikna irtikâbı, iş karşılığı menfaat rüşveti, nüfuz iddiası nüfuz ticaretini gösterir."
   ],
   "karis": [
    {
@@ -642,7 +642,7 @@
    "Tuzak şıkta pişmanlığın yalnız indirim sağladığı yazılır ya da yabancı kamu görevlisine rüşvet verenin de yararlanacağı söylenir."
   ],
   "akilda": [
-   "Zamanlama her şeydir: resmî makamlar öğrenmeden teslim ya da ihbar = ceza yok. Öğrendikten sonra bu madde işlemez.",
+   "Zamana dikkat et. Resmî makamlar öğrenmeden teslim ya da ihbar edene ceza verilmez. Makamlar öğrendikten sonra bu madde uygulanmaz.",
    "Alan teslim eder, diğerleri haber verir. Zimmetteki indirimin aksine burada ceza tamamen kalkar (m.248)."
   ],
   "karis": [
@@ -670,7 +670,7 @@
   "akilda": [
    "Nüfuz ticareti “torpil satmak”tır: fail herkes olabilir, kamu görevlisiyse hapis yarı artar; işini gördüren de 1-3 yıl alır.",
    "Rüşvetle ortak kalıp: anlaşma tamamlanmış suç, ret yarı indirim, aracı müşterek fail. Fark: etkin pişmanlık maddesi yalnız rüşvet içindir (m.254).",
-   "Ayırıcı kelimeler: zilyetlik = zimmet, icbar ya da ikna = irtikâp, iş karşılığı menfaat = rüşvet, nüfuz iddiası = nüfuz ticareti."
+   "Ayırıcı kelimeleri öğren: zilyetlik zimmeti, icbar veya ikna irtikâbı, iş karşılığı menfaat rüşveti, nüfuz iddiası nüfuz ticaretini gösterir."
   ],
   "karis": [
    {
@@ -694,7 +694,7 @@
    "Olay sorusu: teslim olmuş kişiye görevin gerektirdiği ölçünün çok dışında vurup yaralayan görevliye de kasten yaralama hükümleri uygulanır; işkence ve eziyet şıkları çeldiricidir."
   ],
   "akilda": [
-   "Ölçüyü aşan kuvvet = kasten yaralama hükümleri. Görevi kötüye kullanma ya da işkence şıkkı çeldiricidir.",
+   "Zor kullanma yetkisinde ölçüyü aşan görevliye kasten yaralama hükümleri uygulanır. Şıklara çeldirici olarak görevi kötüye kullanma ya da işkence yazılır.",
    "Üç şart: zor kullanma yetkisi, görev sırasında olmak, görevin gerektirdiği ölçüyü aşmak."
   ],
   "karis": [
@@ -841,7 +841,7 @@
   ],
   "akilda": [
    "Elbisede üç şart birlikte aranır: yetkisiz, alenen, yanıltacak şekilde. Biri eksikse bu suç oluşmaz.",
-   "Kılıkla suç = üçte bir artırım; artırım elbise giyme fiilinin cezasına uygulanır."
+   "Kılıktan yararlanıp suç işleyenin cezası üçte bir artar. Artırım, elbiseyi giyme fiilinin cezasına uygulanır."
   ],
   "karis": [
    {
@@ -882,7 +882,7 @@
    "Artırım oranı sorulur: doğrusu üçte birdir; yarı, dörtte bir, bir kat ve “artırım yapılmaz” çeldiricidir. Şart cümlesi atılarak da yanlış şık kurulur."
   ],
   "akilda": [
-   "Görev aracıyla suç = üçte bir fazla ceza; ama suç tanımında kamu görevlisi sıfatı zaten varsa artırım yok."
+   "Görev aracıyla suç işleyenin cezası üçte bir artar. Suçun tanımında kamu görevlisi sıfatı zaten varsa artırım yapılmaz."
   ],
   "karis": [
    {
