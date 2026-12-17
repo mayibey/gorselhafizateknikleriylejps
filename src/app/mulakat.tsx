@@ -219,17 +219,22 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
       </Bas>
 
+      {/* SIĞDIRMA (17 Ara, başkan): resim küçük köşe resmi oldu, konular iki sütunlu kutu → ekran tek bakışta görünür. */}
       <View style={s.komisyon}>
-        <Image source={KOMISYON} style={s.komisyonResim} contentFit="cover" contentPosition="top" accessible={false} />
-        <View style={s.komisyonYazi}>
-          <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityRole="header">
-            Komisyon sana sorsun
-          </Yazi>
-          <Yazi boyut={13.5} renk={R.soluk}>
-            Soruyu sesli duyarsın, sesli cevaplarsın. Sistem güçlü ve eksik yanlarını söyler.
-          </Yazi>
-          <Dugme metin={kilitli ? "Premium'a geç" : 'Komisyonun karşısına çık'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => prova('/mulakat?zarf=1')} />
-          <Dugme tur="sade" kucuk ikon={kilitli ? 'lock' : 'timer-sand'} metin={provaAdi} onPress={() => prova('/mulakat?prova=1')} />
+        <View style={s.komisyonUst}>
+          <Image source={KOMISYON} style={s.komisyonKucuk} contentFit="cover" contentPosition="top" accessible={false} />
+          <View style={s.komisyonYazi}>
+            <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} accessibilityRole="header">
+              Komisyon sana sorsun
+            </Yazi>
+            <Yazi boyut={13} renk={R.soluk}>
+              Sesli sorar, sesli cevaplarsın. Güçlü ve eksik yanlarını söyler.
+            </Yazi>
+          </View>
+        </View>
+        <View style={s.ikili}>
+          <Dugme metin={kilitli ? "Premium'a geç" : 'Karşısına çık'} ikon={kilitli ? 'lock-open-variant' : 'play'} onPress={() => prova('/mulakat?zarf=1')} style={s.anaDugme} />
+          <Dugme tur="ikinci" kucuk ikon={kilitli ? 'lock' : 'timer-sand'} metin={provaAdi} onPress={() => prova('/mulakat?prova=1')} style={s.esnek} />
         </View>
       </View>
 
@@ -261,13 +266,8 @@ function AnaEkran({ secim }: { secim: Secim }) {
           </Bas>
         }
       />
-      {kilitli ? (
-        <Yazi boyut={14} renk={R.soluk} style={s.metin}>
-          Her sorunun örnek cevabı hazır. Premium üyeler hepsini açık görür.
-        </Yazi>
-      ) : null}
-      <Kart style={s.listeKart}>
-        {KONULAR.map((x, i) => {
+      <View style={s.izgara}>
+        {KONULAR.map((x) => {
           const bu = liste.filter((k) => k.konu === x.k);
           const biten = bu.filter((k) => calisilan.includes(k.id)).length;
           return (
@@ -279,28 +279,24 @@ function AnaEkran({ secim }: { secim: Secim }) {
               }}
               accessibilityRole="button"
               accessibilityLabel={kilitli ? `${x.ad}, ${bu.length} soru, premium'a özel` : `${x.ad}, ${bu.length} soru, ${biten} tamam`}
-              style={[s.satir, i > 0 && s.ustCizgi]}>
-              <MaterialCommunityIcons name={x.ikon} size={26} color={R.altinKoyu} />
+              style={s.kutu}>
+              <MaterialCommunityIcons name={x.ikon} size={22} color={R.altinKoyu} />
               <View style={s.esnek}>
-                <Yazi boyut={15.5} agirlik="kalin">
+                <Yazi boyut={13.5} agirlik="kalin" numberOfLines={2} style={s.kutuAd}>
                   {x.ad}
                 </Yazi>
-                <Yazi boyut={12.5} renk={R.soluk}>
-                  {x.alt}
-                </Yazi>
+                {biten === bu.length && !kilitli ? (
+                  <Yazi boyut={12} agirlik="yari" renk={R.yesil}>Tamam</Yazi>
+                ) : (
+                  <Yazi boyut={12} agirlik="yari" renk={R.soluk}>
+                    {kilitli ? `${bu.length} soru` : `${biten}/${bu.length}`}
+                  </Yazi>
+                )}
               </View>
-              {biten === bu.length && !kilitli ? (
-                <MaterialCommunityIcons name="check-circle" size={22} color={R.yesil} />
-              ) : (
-                <Yazi boyut={13.5} agirlik="yari" renk={R.soluk}>
-                  {kilitli ? `${bu.length} soru` : `${biten}/${bu.length}`}
-                </Yazi>
-              )}
-              <MaterialCommunityIcons name={kilitli ? 'lock' : 'chevron-right'} size={kilitli ? 19 : 22} color={kilitli ? R.altinKoyu : R.soluk} />
             </Bas>
           );
         })}
-      </Kart>
+      </View>
 
       {son ? (
         <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
@@ -1177,9 +1173,14 @@ const s = StyleSheet.create({
   cubukIc: { height: 7, borderRadius: 4 },
   olcum: { gap: 5 },
   resim: { width: '100%', aspectRatio: 1080 / 633, borderRadius: 20 },
-  komisyon: { borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
-  komisyonResim: { width: '100%', aspectRatio: 2.7, borderTopLeftRadius: 19, borderTopRightRadius: 19 },
-  komisyonYazi: { gap: 8, padding: 14, paddingBottom: 8 },
+  komisyon: { gap: 10, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
+  komisyonUst: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  komisyonKucuk: { width: 108, height: 64, borderRadius: 12 },
+  komisyonYazi: { flex: 1, gap: 3 },
+  izgara: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
+  kutu: { flexBasis: '46%', flexGrow: 1, minHeight: 62, flexDirection: 'row', alignItems: 'center', gap: 9, paddingHorizontal: 11, paddingVertical: 8, borderRadius: 16, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart, ...golge },
+  kutuAd: { lineHeight: 17 },
+  anaDugme: { flex: 1.25 },
   puanKart: { gap: 18 },
   yan: { flexDirection: 'row', gap: 9 },
   karne: { flexDirection: 'row', alignItems: 'center', gap: 12 },
