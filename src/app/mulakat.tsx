@@ -965,7 +965,8 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
       davet={tur === 0}
       canli={canli}
       onCevap={sonra}
-      sonMetin={tur + 1 < ZARF_SAYISI ? 'Sıradaki zarf' : 'Mülakatı bitir'}
+      // Son zarftan sonra ek soru ve kapanış sorusu gelebilir; "Mülakatı bitir" yalnız gerçekten biten yerde yazar (17 Ara başkan).
+      sonMetin={tur + 1 < ZARF_SAYISI ? 'Sıradaki zarf' : 'Devam'}
     />
   );
 }
