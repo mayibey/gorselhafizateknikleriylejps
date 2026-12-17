@@ -8,7 +8,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 const KEY = (ad: string) => `jsps.ipucu.${ad}`;
 
 /** Bilinen ipucu anahtarları (yazım hatasına karşı tek yer). */
-export type IpucuAd = 'kart-akisi' | 'sinav';
+export type IpucuAd = 'kart-akisi' | 'sinav' | 'deneme';
 
 /** Bu ipucu daha önce görüldü mü? (hata → görülmemiş say → ipucu yine çıkar, zarar yok) */
 export async function ipucuGoruldu(ad: IpucuAd): Promise<boolean> {

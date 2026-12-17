@@ -426,8 +426,22 @@ export default function SinavScreen() {
   // Bu sorunun seçili şıkkı (yoksa null). Önceki soruya dönünce o sorunun cevabı BURADAN gelir.
   const secilen = sorular && index < secimler.length ? secimler[index] : null;
 
+  // DENEME = GERÇEK SINAV (başkan, 17 Ara 2026): şık seçilince doğru cevap gösterilmez, sınav
+  // bitene kadar her soruya dönüp cevap değiştirilebilir, soru boş geçilebilir. Kanun testleri
+  // eskisi gibi: cevap anında görünür, geri dönünce yalnız verilen cevap görülür (değişmez).
+  const sinavModu = genelModu;
+
   function sec(i: number) {
-    if (!sorular || secilen !== null) return; // soru zaten cevaplandı → değiştirilemez (kilitli)
+    if (!sorular) return;
+    if (sinavModu) {
+      setSecimler((s) => {
+        const y = [...s];
+        y[index] = y[index] === i ? null : i; // aynı şıkka yeniden dokunmak işareti kaldırır
+        return y;
+      });
+      return;
+    }
+    if (secilen !== null) return; // soru zaten cevaplandı → değiştirilemez (kilitli)
     setSecimler((s) => {
       const y = [...s];
       y[index] = i;
@@ -438,7 +452,7 @@ export default function SinavScreen() {
   }
 
   function ileri() {
-    if (secilen === null) return; // cevaplanmadan ilerleme yok
+    if (!sinavModu && secilen === null) return; // testte cevaplanmadan ilerleme yok
     setIndex((i) => i + 1);
   }
 
@@ -460,10 +474,10 @@ export default function SinavScreen() {
 
   // İlk kez sınav açılınca bağlamsal ipucu göster (bir kez; sonra AsyncStorage'da işaretli).
   useEffect(() => {
-    void ipucuGoruldu('sinav').then((g) => {
+    void ipucuGoruldu(sinavModu ? 'deneme' : 'sinav').then((g) => {
       if (!g) setSinavIpucu(true);
     });
-  }, []);
+  }, [sinavModu]);
 
   // Sınav bitince skoru BİR KEZ kalıcı kaydet (kaydedildiRef guard; yukle'de sıfırlanır).
   // %100 ise: kayıttan SONRA sicil değerlendir → Takdir Belgesi kaydı düşer (idempotent).
@@ -471,6 +485,13 @@ export default function SinavScreen() {
     if (!bitti || !sorular || lawIdNum == null || kaydedildiRef.current) return;
     kaydedildiRef.current = true;
     void sinavIlerlemeSil(lawIdNum, testNum); // sınav bitti → "devam" kaydı temizlenir
+    if (sinavModu) {
+      // Denemede cevap değişebildiği için yanlışlar zayıf havuza sınav bitince, son cevaba göre düşer.
+      const yanlisSorular = sorular.filter((q, i) => secimler[i] != null && secimler[i] !== q.dogru);
+      void (async () => {
+        for (const q of yanlisSorular) await zayifaDusur(q);
+      })();
+    }
     const { dogru, toplam, puan, toplamPuan } = puanlaSinav(cevaplar, sorular, katsayi);
     // DENEME SONUCU (başkan, 23 Ağu): "hangi kanun maddesinde yanlış yapmış, kaç puan
     // almış görebilsin, sonuçlar bölümünde kalsın." Yanlışların TAMAMI künyesiyle
@@ -655,6 +676,7 @@ export default function SinavScreen() {
           onKart={() => kartaGit(soru!)}
           onGeri={geri}
           onIleri={ileri}
+          sinav={sinavModu}
         />
       ) : (
         <View style={styles.kolon}>
@@ -677,9 +699,9 @@ export default function SinavScreen() {
                   key={`${index}-${i}`}
                   harf={String.fromCharCode(65 + i)}
                   metin={metin}
-                  durum={secenekDurum(i, secilen, soru!.dogru)}
+                  durum={sinavModu ? (secilen === i ? 'secili' : 'notr') : secenekDurum(i, secilen, soru!.dogru)}
                   onPress={() => sec(i)}
-                  disabled={secilen !== null}
+                  disabled={!sinavModu && secilen !== null}
                 />
               ))}
             </View>
@@ -688,7 +710,7 @@ export default function SinavScreen() {
             {/* 16 Eyl (Ünal Kutlu önerisi, başkan onayı): cevaptan SONRA dayanak künyesi
                 ("5237 m.240") + "İlgili kartı çalış" düğmesi de burada; sınav sonunu beklemeden
                 yanlış yapılan maddeye gidilir. Cevaptan ÖNCE yine gösterilmez (23 Ağu kararı). */}
-            {secilen !== null && (soru!.aciklama || soru!.kaynak) ? (
+            {!sinavModu && secilen !== null && (soru!.aciklama || soru!.kaynak) ? (
               <View
                 style={[
                   styles.aciklama,
@@ -743,15 +765,15 @@ export default function SinavScreen() {
               </AppText>
             </Pressable>
             <Pressable
-              disabled={secilen === null}
+              disabled={!sinavModu && secilen === null}
               style={({ pressed }) => [
                 styles.sonraki,
-                secilen === null && styles.sonrakiPasif,
-                pressed && secilen !== null && styles.pressed,
+                !sinavModu && secilen === null && styles.sonrakiPasif,
+                pressed && (sinavModu || secilen !== null) && styles.pressed,
               ]}
               onPress={ileri}>
               <AppText variant="govde" color="beyaz" bold>
-                {index + 1 >= sorular.length ? 'Sonucu gör' : 'Sonraki'}
+                {index + 1 >= sorular.length ? (sinavModu ? 'Sınavı bitir' : 'Sonucu gör') : 'Sonraki'}
               </AppText>
             </Pressable>
           </View>
@@ -763,15 +785,23 @@ export default function SinavScreen() {
         <IpucuOverlay
           baslik="Sınav nasıl çözülür?"
           altyazi="Kısaca:"
-          maddeler={[
-            { ikon: 'gesture-tap', metin: 'Bir şık seç; doğru mu yanlış mı anında görünür, altında kısa açıklama çıkar.' },
-            { ikon: 'chevron-left', metin: '"Önceki" ile geri dönüp verdiğin cevapları görebilirsin.' },
-            { ikon: 'content-save-outline', metin: 'Yarıda bırakırsan kaldığın yerden devam edersin.' },
-            { ikon: 'medal-outline', metin: 'Tüm testleri %100 çözersen Takdir Belgesi kazanırsın.' },
-          ]}
+          maddeler={
+            sinavModu
+              ? [
+                  { ikon: 'gesture-tap', metin: 'Bir şık seç. Doğru cevap ve açıklamalar gerçek sınavdaki gibi sınav bitince görünür.' },
+                  { ikon: 'swap-horizontal', metin: '"Önceki" ile geri dönüp cevabını değiştirebilir, emin olmadığın soruyu boş geçebilirsin.' },
+                  { ikon: 'content-save-outline', metin: 'Yarıda bırakırsan kaldığın yerden devam edersin.' },
+                ]
+              : [
+                  { ikon: 'gesture-tap', metin: 'Bir şık seç; doğru mu yanlış mı anında görünür, altında kısa açıklama çıkar.' },
+                  { ikon: 'chevron-left', metin: '"Önceki" ile geri dönüp verdiğin cevapları görebilirsin.' },
+                  { ikon: 'content-save-outline', metin: 'Yarıda bırakırsan kaldığın yerden devam edersin.' },
+                  { ikon: 'medal-outline', metin: 'Tüm testleri %100 çözersen Takdir Belgesi kazanırsın.' },
+                ]
+          }
           onKapat={() => {
             setSinavIpucu(false);
-            void ipucuIsaretle('sinav');
+            void ipucuIsaretle(sinavModu ? 'deneme' : 'sinav');
           }}
         />
       ) : null}
@@ -779,7 +809,7 @@ export default function SinavScreen() {
   );
 }
 
-type SecenekDurum = 'notr' | 'dogru' | 'yanlis' | 'soluk';
+type SecenekDurum = 'notr' | 'dogru' | 'yanlis' | 'soluk' | 'secili';
 
 function secenekDurum(i: number, secilen: number | null, dogruIndex: number): SecenekDurum {
   if (secilen === null) return 'notr';
@@ -802,8 +832,8 @@ function Secenek({
   disabled: boolean;
 }) {
   const arka =
-    durum === 'dogru' ? DOGRU_YESIL : durum === 'yanlis' ? YANLIS_KIRMIZI : Palette.kartKremi;
-  const metinRenk = durum === 'dogru' || durum === 'yanlis' ? 'beyaz' : 'anaMetin';
+    durum === 'dogru' ? DOGRU_YESIL : durum === 'yanlis' ? YANLIS_KIRMIZI : durum === 'secili' ? Palette.lacivert2 : Palette.kartKremi;
+  const metinRenk = durum === 'dogru' || durum === 'yanlis' || durum === 'secili' ? 'beyaz' : 'anaMetin';
   return (
     <Pressable
       disabled={disabled}

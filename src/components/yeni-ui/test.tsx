@@ -21,7 +21,7 @@ import { Bas, golge, R, Yazi } from './ortak';
 /** Bu sayıya kadar ayrı yuvarlak, üstünde (80-100 soruluk deneme) bitişik ince dilimler. */
 const YUVARLAK_SINIR = 25;
 
-function Gidisat({ sorular, secimler, index }: { sorular: KartSoru[]; secimler: (number | null)[]; index: number }) {
+function Gidisat({ sorular, secimler, index, sinav }: { sorular: KartSoru[]; secimler: (number | null)[]; index: number; sinav: boolean }) {
   const yuvarlak = sorular.length <= YUVARLAK_SINIR;
   const cevapli = secimler.filter((x) => x !== null).length;
   const dogru = sorular.filter((q, i) => secimler[i] === q.dogru).length;
@@ -29,10 +29,11 @@ function Gidisat({ sorular, secimler, index }: { sorular: KartSoru[]; secimler: 
     <View
       style={yuvarlak ? s.yuvarlaklar : s.dilimler}
       accessible
-      accessibilityLabel={`${cevapli} soru cevaplandı, ${dogru} doğru, ${cevapli - dogru} yanlış`}>
+      accessibilityLabel={sinav ? `${sorular.length} sorunun ${cevapli} tanesi cevaplandı` : `${cevapli} soru cevaplandı, ${dogru} doğru, ${cevapli - dogru} yanlış`}>
       {sorular.map((q, i) => {
         const x = secimler[i] ?? null;
-        const renk = x === null ? null : x === q.dogru ? R.yesil : R.kirmizi;
+        // Denemede doğru/yanlış sınav bitene kadar belli olmaz: cevaplanan soru yalnız lacivert görünür.
+        const renk = x === null ? null : sinav ? R.yesilKoyu : x === q.dogru ? R.yesil : R.kirmizi;
         return yuvarlak ? (
           <View key={q.id + i} style={s.yuvaKap}>
             <View
@@ -56,6 +57,7 @@ export function YeniSoru({
   onKart,
   onGeri,
   onIleri,
+  sinav = false,
 }: {
   sorular: KartSoru[];
   secimler: (number | null)[];
@@ -66,12 +68,16 @@ export function YeniSoru({
   onKart: () => void;
   onGeri: () => void;
   onIleri: () => void;
+  /** Deneme: gerçek sınav gibi. Doğru cevap ve açıklama gösterilmez, cevap değiştirilebilir, soru boş geçilebilir. */
+  sinav?: boolean;
 }) {
   const yatay = useYatayEkran();
   const altKenar = useSafeAreaInsets().bottom; // ekranın altı buraya ait: çekmece rengi en alta kadar iner
   const soru = sorular[index];
   const secilen = secimler[index] ?? null;
-  const cevapli = secilen !== null;
+  // Çekmece (doğru/yanlış + açıklama) yalnız testte açılır; denemede sınav bitince sonuç ekranında görülür.
+  const cevapli = secilen !== null && !sinav;
+  const bos = secimler.filter((x) => x === null).length;
   const dogruMu = secilen === soru.dogru;
   const son = index + 1 >= sorular.length;
 
@@ -115,26 +121,41 @@ export function YeniSoru({
           Önceki
         </Yazi>
       </Bas>
-      <Bas
-        disabled={!cevapli}
-        onPress={() => {
-          hafifDokun();
-          onIleri();
-        }}
-        accessibilityRole="button"
-        accessibilityState={{ disabled: !cevapli }}
-        style={[s.dugme, s.sonraki, cevapli ? s.sonrakiAcik : s.pasif]}>
-        <Yazi boyut={15.5} agirlik="kalin" renk={cevapli ? (dogruMu ? R.yesilKoyu : R.kirmiziKoyu) : R.beyaz}>
-          {son ? 'Sonucu gör' : 'Sonraki'}
-        </Yazi>
-        <MaterialCommunityIcons name="chevron-right" size={22} color={cevapli ? (dogruMu ? R.yesilKoyu : R.kirmiziKoyu) : R.beyaz} />
-      </Bas>
+      {sinav ? (
+        <Bas
+          onPress={() => {
+            hafifDokun();
+            onIleri();
+          }}
+          accessibilityRole="button"
+          style={[s.dugme, s.sonraki]}>
+          <Yazi boyut={15.5} agirlik="kalin" renk={R.beyaz}>
+            {son ? 'Sınavı bitir' : secilen === null ? 'Boş geç' : 'Sonraki'}
+          </Yazi>
+          <MaterialCommunityIcons name={son ? 'flag-checkered' : 'chevron-right'} size={22} color={R.beyaz} />
+        </Bas>
+      ) : (
+        <Bas
+          disabled={!cevapli}
+          onPress={() => {
+            hafifDokun();
+            onIleri();
+          }}
+          accessibilityRole="button"
+          accessibilityState={{ disabled: !cevapli }}
+          style={[s.dugme, s.sonraki, cevapli ? s.sonrakiAcik : s.pasif]}>
+          <Yazi boyut={15.5} agirlik="kalin" renk={cevapli ? (dogruMu ? R.yesilKoyu : R.kirmiziKoyu) : R.beyaz}>
+            {son ? 'Sonucu gör' : 'Sonraki'}
+          </Yazi>
+          <MaterialCommunityIcons name="chevron-right" size={22} color={cevapli ? (dogruMu ? R.yesilKoyu : R.kirmiziKoyu) : R.beyaz} />
+        </Bas>
+      )}
     </View>
   );
 
   return (
     <View style={s.kok}>
-      <Gidisat sorular={sorular} secimler={secimler} index={index} />
+      <Gidisat sorular={sorular} secimler={secimler} index={index} sinav={sinav} />
       <ScrollView
         key={index}
         ref={kaydir}
@@ -152,8 +173,8 @@ export function YeniSoru({
             kartY.current = e.nativeEvent.layout.y;
           }}>
           {soru.siklar.map((metin, i) => {
-            const d = !cevapli ? 'bos' : i === soru.dogru ? 'dogru' : i === secilen ? 'yanlis' : 'soluk';
-            const renk = d === 'dogru' ? R.yesil : d === 'yanlis' ? R.kirmiziKoyu : R.metin;
+            const d = sinav ? (i === secilen ? 'secili' : 'bos') : !cevapli ? 'bos' : i === soru.dogru ? 'dogru' : i === secilen ? 'yanlis' : 'soluk';
+            const renk = d === 'dogru' ? R.yesil : d === 'yanlis' ? R.kirmiziKoyu : d === 'secili' ? R.yesilKoyu : R.metin;
             return (
               <View
                 key={i}
@@ -168,24 +189,28 @@ export function YeniSoru({
                     onSec(i);
                   }}
                   accessibilityRole="button"
-                  accessibilityLabel={`${String.fromCharCode(65 + i)} şıkkı: ${metin}${d === 'dogru' ? ', doğru cevap' : d === 'yanlis' ? ', senin cevabın, yanlış' : ''}`}
+                  accessibilityLabel={`${String.fromCharCode(65 + i)} şıkkı: ${metin}${d === 'dogru' ? ', doğru cevap' : d === 'yanlis' ? ', senin cevabın, yanlış' : d === 'secili' ? ', senin cevabın' : ''}`}
+                  accessibilityState={{ selected: d === 'secili' }}
                   style={[
                     s.sik,
                     i > 0 && s.sikCizgi,
                     d === 'dogru' && s.sikDogru,
                     d === 'yanlis' && s.sikYanlis,
                     d === 'soluk' && s.sikSoluk,
+                    d === 'secili' && s.sikSecili,
                   ]}>
                   <Yazi boyut={15.5} agirlik="cokKalin" renk={d === 'bos' || d === 'soluk' ? R.yesil : renk} style={s.harf}>
                     {String.fromCharCode(65 + i)}
                   </Yazi>
                   <View style={s.sikMetin}>
-                    <Yazi boyut={15} agirlik={d === 'dogru' || d === 'yanlis' ? 'kalin' : 'orta'} renk={renk}>
+                    <Yazi boyut={15} agirlik={d === 'dogru' || d === 'yanlis' || d === 'secili' ? 'kalin' : 'orta'} renk={renk}>
                       {metin}
                     </Yazi>
                   </View>
                   {d === 'dogru' || d === 'yanlis' ? (
                     <MaterialCommunityIcons name={d === 'dogru' ? 'check-circle' : 'close-circle'} size={22} color={renk} />
+                  ) : d === 'secili' ? (
+                    <MaterialCommunityIcons name="checkbox-marked-circle" size={22} color={renk} />
                   ) : null}
                 </Bas>
               </View>
@@ -235,7 +260,14 @@ export function YeniSoru({
           {gezinme}
         </Animated.View>
       ) : (
-        <View style={[s.altBos, { paddingBottom: 10 + altKenar }]}>{gezinme}</View>
+        <View style={[s.altBos, { paddingBottom: 10 + altKenar }]}>
+          {sinav && son && bos > 0 ? (
+            <Yazi boyut={13.5} agirlik="yari" renk={R.soluk} style={s.bosNot}>
+              {`${bos} soru boş. Bitirmeden önce "Önceki" ile dönüp cevaplayabilirsin.`}
+            </Yazi>
+          ) : null}
+          {gezinme}
+        </View>
       )}
     </View>
   );
@@ -258,6 +290,8 @@ const s = StyleSheet.create({
   sikDogru: { backgroundColor: '#E6F1E0', borderColor: R.yesil, borderTopColor: R.yesil, borderRadius: 12 },
   sikYanlis: { backgroundColor: R.pembe, borderColor: R.kirmizi, borderTopColor: R.kirmizi, borderRadius: 12 },
   sikSoluk: { opacity: 0.6 },
+  sikSecili: { backgroundColor: '#E4EEE6', borderColor: R.yesilKoyu, borderTopColor: R.yesilKoyu, borderRadius: 12 },
+  bosNot: { textAlign: 'center', marginBottom: 8 },
   harf: { minWidth: 20 },
   sikMetin: { flex: 1, minWidth: 0 },
   altBos: { paddingHorizontal: 14, paddingTop: 8, paddingBottom: 10 },
