@@ -2,6 +2,16 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🚀 17 ARA ~22:00: HERKESE YAYIN YAPILDI (başkan "herkese aç")
+- `surum_1048_herkes=1` (yeni tema + mülakat 1.0.48 paketlerinde herkese), `ozellik_herkes`e `mulakat-dinle` (sunucu üye olmayana 402 verir, telefon değerlendirmesi çıkar). Betik `scratchpad/herkese-ac-1048.mjs`.
+- Play 1.0.48 %20 → %100 (`scratchpad/play-1048-tam.mjs --gonder`, ölçüldü completed). App Store aşamalı yayın COMPLETE (`scratchpad/asc-1048-tam.mjs`).
+- ZORUNLU GÜNCELLEME AÇIK: `zorunlu_surum_ios` = `zorunlu_surum_android` = "1.0.48" (runtimeVersion'a bakar; 1.0.46/47'ye kapı kodu 16 Ara'dan beri OTA ile gidiyor). Son 30 gün: android 1.0.46 110 kişi, ios 1.0.47 139 kişi. 1.0.41 ve eskisi (3 kişi) kapıyı görmez. Geri almak: iki ayarı "0" yap. Telefonda denenmedi.
+- Gizlilik metni sitede zaten güncel (8b3d20d, Gemini cümlesi canlıda).
+- Bildir düğmeleri: mülakat (her soru, sonuç, ana ekran), Altın Özet kitabı, Eksik Taraması (fc4e4b2). MEB→MEBS düzeltmesi (`src/lib/konusma-metni.ts`), "Parçayı oku" listede yazmaz, genel kültür 172 ses (`konu-sesleri.ts`). OTA 1.0.48 a8443627, 1.0.47 170e1c4e, 1.0.46 e561b428.
+- Örnek cevap sesleri: `scratchpad/mulakat-ses/uret_cevap_tum.py` 172 soru üretiyor (arka planda), `yukle_tum.mjs` bitenleri yükler + `mulakat-cevap-sesleri.ts` yazar (tekrar çalıştırılabilir). 121 soru bağlandı (9ce5cbc), OTA 1e87404a… Kalan bitince: yukle_tum → tsc → commit → `ota-1048.sh`.
+- Instagram hikâyesi: `scratchpad/hikaye/mulakat-hikaye-gpt3.png` (ChatGPT, "BİR İLK: ... sesli mülakat sistemi"; "JSPS'de bir ilk" başkan düzeltti, başka uygulamada mülakat var).
+- ASKERİ HEYET VİDEOSU (başkan "3 numara iyi" = InfiniteTalk): Colab'de `scratchpad/mulakat-video/ek6.py` (albay resmi + 163 soru sesi, FusionX LoRA 8 adım, yoksa 40), parçalar `mulakat-gecici/parca-NN.zip`, bağlantı tazeleyici arka planda (`baglanti-tazele.mjs`). Videolar aynı adla (a*.mp4) kovaya yüklenince sivil videoların yerine geçer; önce süre/ses hizası ölç (isle.py eski videoda 0,25 sn kesiyordu, InfiniteTalk'ta ölçülmedi). Zor komisyon (yarbay, 252 ses) sonra.
+
 ## 17 ARA GECE: MÜLAKAT AÇIKLARI (Fırat + Bahattin) — OTA GİTTİ, yalnız ekip
 - Kök: Fırat'ın Android'i eski sürüm (1.0.46/47, mikrofon yok) → yazılı yol + telefonun basit puanı. Play 1.0.48 %20.
 - Bahattin (zor komisyon, ek sorudan sonra atlama): kayıt kendiliğinden başlıyor, aynı yerdeki düğme "Yanıtını gönder"e dönüyor; ikinci dokunuş boş gönderiyordu (güçlü tahmin, ekran kaydı yok). Düzeltme: kayıt <3 sn ya da söz yokken <8 sn gönderilmez, "Önce cevabını söyle" yazar.
