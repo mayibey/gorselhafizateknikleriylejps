@@ -11,6 +11,9 @@
 - Örnek cevap sesleri: `scratchpad/mulakat-ses/uret_cevap_tum.py` 172 soru üretiyor (arka planda), `yukle_tum.mjs` bitenleri yükler + `mulakat-cevap-sesleri.ts` yazar (tekrar çalıştırılabilir). 121 soru bağlandı (9ce5cbc), OTA 1e87404a… Kalan bitince: yukle_tum → tsc → commit → `ota-1048.sh`.
 - Instagram hikâyesi: `scratchpad/hikaye/mulakat-hikaye-gpt3.png` (ChatGPT, "BİR İLK: ... sesli mülakat sistemi"; "JSPS'de bir ilk" başkan düzeltti, başka uygulamada mülakat var).
 - ASKERİ HEYET VİDEOSU (başkan "3 numara iyi" = InfiniteTalk): Colab'de `scratchpad/mulakat-video/ek6.py` (albay resmi + 163 soru sesi, FusionX LoRA 8 adım, yoksa 40), parçalar `mulakat-gecici/parca-NN.zip`, bağlantı tazeleyici arka planda (`baglanti-tazele.mjs`). Videolar aynı adla (a*.mp4) kovaya yüklenince sivil videoların yerine geçer; önce süre/ses hizası ölç (isle.py eski videoda 0,25 sn kesiyordu, InfiniteTalk'ta ölçülmedi). Zor komisyon (yarbay, 252 ses) sonra.
+- 22:30 durum: Colab G4 (RTX PRO 6000) çalışıyor, video başına ~4-5 dk (163 için ~10-12 saat). Süre sesle aynı (fark <0,03 sn), kesme yok. `_ek6_al.mjs` arka planda 5 dk'da bir parçaları indirir, `web-askeri/`ye çevirir, kovaya `mulakat/<ad>.mp4` yükler + geri okuyup doğrular (kayıt `ek6-al.json`, günlük `_ek6_al.log`). Sivil videoların yedeği `web-sivil/`. Colab sekmesi açık kalmalı. Bittiğinde: Colab kapat, `gecici-sil.mjs`.
+- Örnek cevap 172/172 bağlandı (38d21cf), OTA ee974749 / f5b663e4 / 18dfae5e. Açık: b-mebs-gorev sesinde "MEBS" "Maps" gibi duyuluyor (whisper), yeniden üretilecek.
+- Duyuru GİTTİ (başkan "Gönder"): push 1027 ok 0 hata, uygulama içi duyuru ea7f2f42, Telegram Duyurular mesaj 2888 (görselli). Metinler `scratchpad/mulakat-duyuru-17ara.py`. E-posta altyapısı YOK, başkana soruldu.
 
 ## 17 ARA GECE: MÜLAKAT AÇIKLARI (Fırat + Bahattin) — OTA GİTTİ, yalnız ekip
 - Kök: Fırat'ın Android'i eski sürüm (1.0.46/47, mikrofon yok) → yazılı yol + telefonun basit puanı. Play 1.0.48 %20.
