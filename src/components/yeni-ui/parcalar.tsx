@@ -158,7 +158,7 @@ export function Kart({ children, style, vurgu }: { children?: ReactNode; style?:
   return <View style={[p.kart, vurgu && p.kartVurgu, style]}>{children}</View>;
 }
 
-/** Düğme. ana = koyu yeşil, ikinci = çerçeveli, altin = altın, tehlike = kırmızı yazı, sade = yalnız yazı. */
+/** Düğme. ana = koyu yeşil, kirmizi = dolu kırmızı (kayıt sürüyor), ikinci = çerçeveli, altin = altın, tehlike = kırmızı yazı, sade = yalnız yazı. */
 export function Dugme({
   metin,
   ikon,
@@ -173,14 +173,14 @@ export function Dugme({
   metin: string;
   ikon?: IkonAdi;
   sagIkon?: IkonAdi;
-  tur?: 'ana' | 'ikinci' | 'altin' | 'tehlike' | 'sade';
+  tur?: 'ana' | 'kirmizi' | 'ikinci' | 'altin' | 'tehlike' | 'sade';
   onPress: () => void;
   pasif?: boolean;
   yukleniyor?: boolean;
   kucuk?: boolean;
   style?: StyleProp<ViewStyle>;
 }) {
-  const renk = tur === 'ana' ? R.beyaz : tur === 'tehlike' ? R.kirmiziKoyu : R.yesilKoyu;
+  const renk = tur === 'ana' || tur === 'kirmizi' ? R.beyaz : tur === 'tehlike' ? R.kirmiziKoyu : R.yesilKoyu;
   const ic = (
     <>
       {yukleniyor ? <ActivityIndicator color={renk} /> : ikon ? <MaterialCommunityIcons name={ikon} size={o(kucuk ? 18 : 21)} color={renk} /> : null}
@@ -202,7 +202,7 @@ export function Dugme({
       accessibilityLabel={metin}
       accessibilityState={{ disabled: !!kapali, busy: !!yukleniyor }}
       style={[p.dugme, kucuk && p.dugmeKucuk, tur === 'ikinci' && p.dugmeIkinci, tur === 'altin' && p.dugmeAltin, tur === 'tehlike' && p.dugmeTehlike, pasif && p.pasif, style]}>
-      {tur === 'ana' ? <LinearGradient colors={['#2A7A50', R.yesilKoyu]} style={StyleSheet.absoluteFill} /> : null}
+      {tur === 'ana' ? <LinearGradient colors={['#2A7A50', R.yesilKoyu]} style={StyleSheet.absoluteFill} /> : tur === 'kirmizi' ? <LinearGradient colors={[R.kirmizi, R.kirmiziKoyu]} style={StyleSheet.absoluteFill} /> : null}
       {ic}
     </Bas>
   );

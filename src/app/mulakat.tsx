@@ -34,6 +34,7 @@ import { useBrans } from '@/lib/brans-context';
 import { hafifDokun } from '@/lib/dokunus';
 import { calisildiYaz, calisilanOku, denemeKullan, denemeSayisiOku, provalarOku, provaYaz, secimOku, secimYaz, tanitimOku, UCRETSIZ_PROVA, type Prova, type Secim } from '@/lib/mulakat-kayit';
 import { cevabiDinlet, type Dinleme } from '@/lib/mulakat-dinle';
+import * as FileSystem from 'expo-file-system/legacy';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
 import { cevabiPuanla, kelimeSay, type CevapPuani } from '@/lib/mulakat-puan';
 import { sorulariHazirla, zorKomisyon } from '@/lib/mulakat-ses';
@@ -630,15 +631,21 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     return () => zorKomisyon.ayarla(false);
   }, [zor]);
   const araya = (premium && !deneme) || !!zor;
-  const [adim, setAdim] = useState<'giris' | 'davet' | 'zarf' | 'kapanis'>('giris');
+  // CANLI SOHBET (başkan, 17 Ara): zor komisyonda tek dokunuşla başlar; soru biter bitmez dinler, susunca sıradakine geçer.
+  // Puan ve örnek cevaplar en sonda topluca gösterilir; ek soru, verilen cevaba göre o an seçilir.
+  const canli = !!zor && KAYIT_VAR;
+  const gecler = useRef<(Promise<CevapPuani | null> | undefined)[]>([]);
+  const [degerlendiriyor, setDegerlendiriyor] = useState(false);
+  const [adim, setAdim] = useState<'giris' | 'zarf' | 'kapanis'>('giris');
   const [tur, setTur] = useState(0);
   const [deste, setDeste] = useState<MulakatSorusu[] | null>(null);
   const kayit = useRef<{ k: MulakatSorusu[]; p: (CevapPuani | null)[] }>({ k: [], p: [] });
   const [, setSayi] = useState(0);
   const [bitti, setBitti] = useState(false);
-  const [ek, setEk] = useState<{ kart: MulakatSorusu; sonra: (lp: (CevapPuani | null)[]) => void } | null>(null);
-  const kaydet = (k: MulakatSorusu, x: CevapPuani | null) => {
+  const [ek, setEk] = useState<{ kart: MulakatSorusu; onceki: string; sonra: (lp: (CevapPuani | null)[]) => void } | null>(null);
+  const kaydet = (k: MulakatSorusu, x: CevapPuani | null, gec?: Promise<CevapPuani | null>) => {
     kayit.current = { k: [...kayit.current.k, k], p: [...kayit.current.p, x] };
+    gecler.current = [...gecler.current, gec];
     setSayi(kayit.current.k.length);
     return kayit.current.p;
   };
@@ -667,18 +674,28 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     };
   }, [deneme, secim, giris, girisEk, kapanis]);
   /** Ek soru varsa onu sor, yoksa doğrudan devam et. */
-  const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void) => {
-    const lp = kaydet(k, x);
+  const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void, gec?: Promise<CevapPuani | null>) => {
+    const lp = kaydet(k, x, gec);
     // Aynı mülakatta sorulmuş bir soru ek soru olarak yeniden gelmesin (17 Ara denetimi: "Kazanamazsan ne yaparsın?").
     const sorulan = new Set(kayit.current.k.map((q) => ekTemiz(q.soru)));
     const takip = k.takip.find((x) => !sorulan.has(ekTemiz(x)));
     const t = zor ? (k.id === giris.id ? girisEk : baskiSec({ ...k, takip: takip ? [takip] : [] }, x)) : k.id === giris.id ? girisEk : takip;
     // Baskı sorusunda örnek ve beklenen noktalar ilk sorununkidir: kişi cevabını toparlayıp yeniden anlatır.
     const baski = zor && Object.values(BASKI).includes(t ?? '');
-    if (araya && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), sonra: devam });
+    if (araya && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
     else devam(lp);
   };
-  const bitir = (lp: (CevapPuani | null)[]) => {
+  /** Canlıda yapay zekâ değerlendirmeleri arkada sürer; mülakat bitince hepsi beklenir, telefonun puanı yerine onlar yazılır. */
+  const bitir = (lp0: (CevapPuani | null)[]) => {
+    const bekleyen = gecler.current.some(Boolean);
+    if (!bekleyen) return bitir2(lp0);
+    setDegerlendiriyor(true);
+    void Promise.all(gecler.current.map((g, i) => (g ? g.catch(() => lp0[i] ?? null) : Promise.resolve(lp0[i] ?? null)))).then((son) => {
+      kayit.current = { ...kayit.current, p: son };
+      bitir2(son);
+    });
+  };
+  const bitir2 = (lp: (CevapPuani | null)[]) => {
     const p = ortalama(lp);
     const ks = kayit.current.k;
     const konular: Record<string, number[]> = {};
@@ -698,8 +715,31 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         zor: !!zor,
       });
     setBitti(true);
+    setDegerlendiriyor(false);
   };
+  if (degerlendiriyor) return <DegerlendirmeBekle />;
   if (bitti) return <ProvaSonucu secim={secim} deste={kayit.current.k} cevaplar={kayit.current.p} zor={!!zor} />;
+  if (ek && canli)
+    return (
+      <CanliKart
+        key={ek.kart.id}
+        kart={ek.kart}
+        baslik="Zor komisyon"
+        alt="Ek soru"
+        onceki={ek.onceki}
+        onKapat={anaya}
+        onBitti={(x, gec) => {
+          const lp = kaydet(ek.kart, x, gec);
+          const f = ek.sonra;
+          setEk(null);
+          f(lp);
+        }}
+      />
+    );
+  if (adim === 'giris' && canli)
+    return <CanliKart key="giris" kart={giris} baslik="Zor komisyon" alt="Açılış sorusu" ilk onKapat={anaya} onBitti={(x, gec) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), gec)} />;
+  if (adim === 'kapanis' && kapanis && canli)
+    return <CanliKart key="kapanis" kart={kapanis} baslik="Zor komisyon" alt="Son soru" onKapat={anaya} onBitti={(x, gec) => bitir(kaydet(kapanis, x, gec))} />;
   if (ek)
     return (
       <KartAkisi
@@ -726,10 +766,9 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         alt="Açılış sorusu"
         onKapat={anaya}
         sonMetin="Devam"
-        onBitti={(x) => ekSorVeyaDevam(giris, x, () => setAdim('davet'))}
+        onBitti={(x) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'))}
       />
     );
-  if (adim === 'davet') return <ZarfDaveti onDevam={() => setAdim('zarf')} />;
   if (adim === 'kapanis' && kapanis)
     return (
       <KartAkisi
@@ -742,12 +781,17 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         onBitti={(x) => bitir(kaydet(kapanis, x))}
       />
     );
-  const sonra = (k: MulakatSorusu, x: CevapPuani | null) =>
-    ekSorVeyaDevam(k, x, (lp) => {
-      if (tur + 1 < ZARF_SAYISI) setTur(tur + 1);
-      else if (kapanis) setAdim('kapanis');
-      else bitir(lp);
-    });
+  const sonra = (k: MulakatSorusu, x: CevapPuani | null, gec?: Promise<CevapPuani | null>) =>
+    ekSorVeyaDevam(
+      k,
+      x,
+      (lp) => {
+        if (tur + 1 < ZARF_SAYISI) setTur(tur + 1);
+        else if (kapanis) setAdim('kapanis');
+        else bitir(lp);
+      },
+      gec,
+    );
   return (
     <ZarfEkrani
       key={tur}
@@ -756,6 +800,8 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
       sayilmis
       hazir={deste ? deste.slice(tur * 4, tur * 4 + 4) : undefined}
       baslikAlt={`${tur + 1}. zarf, toplam ${ZARF_SAYISI}`}
+      davet={tur === 0}
+      canli={canli}
       onCevap={sonra}
       sonMetin={tur + 1 < ZARF_SAYISI ? 'Sıradaki zarf' : 'Son soruya geç'}
     />
@@ -763,38 +809,22 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
 }
 
 /** Komisyon üyesi "şimdi zarf çek" der (kayıtlı ses, aynı üye). */
-function ZarfDaveti({ onDevam }: { onDevam: () => void }) {
+/** Zarf ekranının üstü: komisyon üyesi "şimdi zarf çek" der (kayıtlı ses). Ayrı ekran ve "Zarflara geç" düğmesi yok (başkan, 17 Ara). */
+function ZarfDaveti() {
   const ses = useSoruSesi(ZARF_DAVETI);
   return (
-    <YeniSayfa
-      baslik={zorKomisyon.acik() ? 'Zor komisyon' : 'Komisyon'}
-      alt="Sıra zarfta"
-      onGeri={anaya}
-      geriIkon="close"
-      altSabit={
-        <Dugme
-          metin="Zarflara geç"
-          sagIkon="chevron-right"
-          onPress={() => {
-            ses.sus();
-            onDevam();
-          }}
-        />
-      }>
-      <KonusanUye yedek={false} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} />
+    <>
+      <KonusanUye yedek={false} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} kucuk />
       <Kart style={s.soruKart}>
-        <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
+        <Yazi boyut={18} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
           {ZARF_DAVETI}
         </Yazi>
       </Kart>
-      <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
-        Masada kapalı zarflar var. Birini seç, içindeki soruyu komisyon üyesi sana okusun.
-      </Yazi>
-    </YeniSayfa>
+    </>
   );
 }
 
-function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, sonMetin }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean; hazir?: MulakatSorusu[]; baslikAlt?: string; onCevap?: (k: MulakatSorusu, x: CevapPuani | null) => void; sonMetin?: string }) {
+function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, sonMetin, davet, canli }: { secim: Secim; konu: Konu | null; deneme?: boolean; sayilmis?: boolean; hazir?: MulakatSorusu[]; baslikAlt?: string; onCevap?: (k: MulakatSorusu, x: CevapPuani | null, gec?: Promise<CevapPuani | null>) => void; sonMetin?: string; davet?: boolean; canli?: boolean }) {
   const [zarflar, setZarflar] = useState<MulakatSorusu[]>(hazir ?? []);
   const [secili, setSecili] = useState<number | null>(null);
   const [acik, setAcik] = useState<MulakatSorusu | null>(null);
@@ -821,6 +851,15 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, 
     return () => clearTimeout(z);
   }, [secili, zarflar]);
 
+  // Canlı mülakatta kimse dokunmazsa komisyon bir zarf çeker (başkan: "benden hareket beklemesin").
+  useEffect(() => {
+    if (!canli || secili !== null || zarflar.length === 0) return;
+    const z = setTimeout(() => setSecili(Math.floor(Math.random() * zarflar.length)), davet ? 6000 : 3500);
+    return () => clearTimeout(z);
+  }, [canli, secili, zarflar, davet]);
+
+  if (acik && canli)
+    return <CanliKart key={acik.id} kart={acik} baslik="Zor komisyon" alt={baslikAlt ?? konuOf(acik.konu).ad} onKapat={anaya} onBitti={(x, gec) => onCevap?.(acik, x, gec)} />;
   if (acik)
     return (
       <KartAkisi
@@ -840,9 +879,10 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, 
       />
     );
   return (
-    <YeniSayfa baslik="Zarf çek" alt={baslikAlt ?? (konu ? konuOf(konu).ad : 'Bütün konulardan karışık')} onGeri={anaya} geriIkon="close" ortala>
+    <YeniSayfa baslik="Zarf çek" alt={baslikAlt ?? (konu ? konuOf(konu).ad : 'Bütün konulardan karışık')} onGeri={anaya} geriIkon="close" ortala={!davet}>
+      {davet ? <ZarfDaveti /> : null}
       <Yazi boyut={20} agirlik="serif" renk={R.yesilKoyu} style={s.orta}>
-        Bir zarf seç
+        {canli ? 'Bir zarf seç ya da komisyon çeksin' : 'Bir zarf seç'}
       </Yazi>
       <View style={s.zarflar}>
         {zarflar.map((k, i) => (
@@ -865,7 +905,9 @@ function ZarfEkrani({ secim, konu, deneme, sayilmis, hazir, baslikAlt, onCevap, 
         ))}
       </View>
       <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
-        Zarftaki soruyu komisyon üyesi sana okur. Gerçek mülakattaki gibi konuşarak cevap ver. Cevabın bitince neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.
+        {canli
+          ? 'Zarftaki soruyu komisyon üyesi okur, soru biter bitmez seni dinler. Puanın ve örnek cevaplar mülakatın sonunda.'
+          : 'Zarftaki soruyu komisyon üyesi sana okur. Gerçek mülakattaki gibi konuşarak cevap ver. Cevabın bitince neyi iyi anlattığını ve neyi eksik bıraktığını görürsün.'}
       </Yazi>
     </YeniSayfa>
   );
@@ -1099,6 +1141,192 @@ function DinleniyorKarti() {
         Birkaç saniye içinde değerlendirmen çıkar.
       </Yazi>
     </Kart>
+  );
+}
+
+/** Konuşmadan bu kadar süre yeni söz gelmezse cevap bitmiş sayılır. */
+const SUSMA_MS = 4000;
+const kopyala = (l: string[]) =>
+  Promise.all(
+    l.map(async (u, i) => {
+      const yeni = `${FileSystem.cacheDirectory}canli-${Date.now()}-${i}.${u.split('.').pop() ?? 'm4a'}`;
+      await FileSystem.copyAsync({ from: u, to: yeni });
+      return yeni;
+    }),
+  );
+const kopyaSil = (l: string[]) => l.forEach((u) => void FileSystem.deleteAsync(u, { idempotent: true }).catch(() => {}));
+
+/**
+ * CANLI SORU (zor komisyon, 17 Ara). Soru okunur, biter bitmez kayıt kendiliğinden başlar.
+ * Kişi susunca ya da "Yanıtını gönder"e basınca cevap gider, sıradaki soru hemen gelir.
+ * Telefonun puanı o an hesaplanır (ek soruyu o seçer); yapay zekâ değerlendirmesi arkada sürer, sonuçta beklenir.
+ */
+function CanliKart({ kart, baslik, alt, onceki, ilk, onKapat, onBitti }: { kart: MulakatSorusu; baslik: string; alt: string; onceki?: string; ilk?: boolean; onKapat: () => void; onBitti: (x: CevapPuani | null, gec?: Promise<CevapPuani | null>) => void }) {
+  const kayit = useSesKaydi();
+  const kayitRef = useRef(kayit);
+  kayitRef.current = kayit;
+  const ses = useSoruSesi(kart.soru);
+  const yatay = useYatayEkran();
+  const dinleAcik = useKisiselOzellik('mulakat-dinle');
+  const [izin, setIzin] = useDinletmeIzni();
+  const izinSor = dinleAcik && izin == null;
+  // İlk soruda bir kez "Başla" denir; sonraki sorularda dokunmadan akar.
+  const [basladi, setBasladi] = useState(!ilk);
+  const [gonderildi, setGonderildi] = useState(false);
+  const acildi = useRef(false);
+  const bitti = useRef(false);
+  const uzun = kart.konu === 'liderlik' || kart.konu === 'brans' || !!kart.parca;
+  const sinir = uzun ? ANLAT_SN() : KISA_SN();
+  useEkranAcikTut(true, 'mulakat');
+  useMesgul(true, 'mulakat-soru');
+  const suruyor = kayit.durum === 'kayit';
+  const metin = kayit.metin ?? '';
+  const ac = useCallback(() => {
+    if (acildi.current) return;
+    acildi.current = true;
+    ses.sus();
+    void kayit.baslat();
+  }, [ses, kayit]);
+  // Soru sesi bitince dinlemeye başla.
+  useEffect(() => {
+    if (basladi && !izinSor && ses.soruldu && kayit.durum === 'bos' && !kayit.hata) ac();
+  }, [basladi, izinSor, ses.soruldu, kayit.durum, kayit.hata, ac]);
+  // Susunca gönder: yeni söz gelmeden SUSMA_MS geçerse (en az 3 kelime söylenmişse).
+  useEffect(() => {
+    if (!suruyor || gonderildi || !TANIMA_VAR || kelimeSay(metin) < 3) return;
+    const z = setTimeout(() => {
+      setGonderildi(true);
+      void kayitRef.current.bitir();
+    }, SUSMA_MS);
+    return () => clearTimeout(z);
+  }, [suruyor, gonderildi, metin]);
+  // Süre dolunca gönder.
+  useEffect(() => {
+    if (!suruyor || gonderildi) return;
+    const z = setTimeout(() => {
+      setGonderildi(true);
+      void kayitRef.current.bitir();
+    }, sinir * 1000);
+    return () => clearTimeout(z);
+  }, [suruyor, gonderildi, sinir]);
+  // Kayıt kapandı: telefonun puanı hemen, yapay zekânınki arkada.
+  useEffect(() => {
+    if (!gonderildi || bitti.current || kayit.durum === 'kayit') return;
+    bitti.current = true;
+    const olcum = kayit.olcum;
+    const anlasildi = kayit.durum === 'hazir' && (!TANIMA_VAR || kelimeSay(metin) > 0);
+    const yerel = anlasildi ? cevabiPuanla(metin, kart.noktalar, olcum) : null;
+    const ilkPuan = yerel ? { ...yerel, karne: konusmaKarnesi(metin, olcum) } : null;
+    const l = kayit.durum === 'hazir' ? kayit.dosyalar() : [];
+    let gec: Promise<CevapPuani | null> | undefined;
+    if (dinleAcik && izin === true && l.length > 0) {
+      const kopya = kopyala(l);
+      gec = kopya
+        .then((k) =>
+          cevabiDinlet(kart, k)
+            .then((d) => (!d ? ilkPuan : d.sessiz ? null : { ...d.puan, karne: konusmaKarnesi(d.metin, olcum) }))
+            .finally(() => kopyaSil(k)),
+        )
+        .catch(() => ilkPuan);
+      // Kopyalar bitmeden ekran kapanırsa asıl kayıt silinir; önce kopya, sonra sıradaki soru.
+      void kopya.then(
+        () => onBitti(ilkPuan, gec),
+        () => onBitti(ilkPuan),
+      );
+    } else onBitti(ilkPuan);
+  }, [gonderildi, kayit, metin, kart, dinleAcik, izin, onBitti]);
+  const gonder = () => {
+    hafifDokun();
+    if (suruyor) {
+      setGonderildi(true);
+      void kayit.bitir();
+    } else if (kayit.durum === 'hazir') setGonderildi(true);
+    else ac();
+  };
+  const yarim = kayit.kesildi && kayit.durum === 'hazir' && !gonderildi;
+  return (
+    <YeniSayfa
+      baslik={baslik}
+      alt={alt}
+      onGeri={onKapat}
+      geriIkon="close"
+      sag={<YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
+      altSabit={
+        !basladi ? (
+          <Dugme metin="Mülakatı başlat" ikon="microphone" onPress={() => setBasladi(true)} />
+        ) : gonderildi ? (
+          <Dugme metin="Komisyon not alıyor" yukleniyor onPress={() => {}} />
+        ) : suruyor || yarim ? (
+          <Dugme tur="kirmizi" metin="Yanıtını gönder" ikon="send" onPress={gonder} />
+        ) : (
+          <Dugme metin="Cevap ver" ikon="microphone" onPress={gonder} />
+        )
+      }>
+      <View style={yatay ? s.yanYana : s.altAlta}>
+        <KonusanUye yedek={ses.yedek} video={ses.video} konum={ses.konum} konusuyor={ses.konusuyor} kucuk={yatay || suruyor} />
+        <Kart style={[s.soruKart, yatay && s.esnek]}>
+          {onceki ? (
+            <Yazi boyut={13} renk={R.soluk}>
+              {`Az önceki soru: ${onceki}`}
+            </Yazi>
+          ) : null}
+          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.soru}>
+            {kart.soru.replace('Parçayı oku. ', '')}
+          </Yazi>
+        </Kart>
+      </View>
+      {!basladi ? (
+        <Yazi boyut={14} renk={R.soluk} style={[s.orta, s.metin]}>
+          Bir kez başlat, gerisi sohbet gibi akar. Komisyon soruyu okur, biter bitmez seni dinler. Sustuğunda cevabın gider ve sıradaki soru gelir. Puanın ve örnek cevaplar en sonda.
+        </Yazi>
+      ) : null}
+      {suruyor ? (
+        <Kart style={s.mikKart}>
+          <View style={[s.mik, s.mikKayit]}>
+            <MaterialCommunityIcons name="microphone" size={38} color={R.beyaz} />
+          </View>
+          <Yazi boyut={16} agirlik="cokKalin" renk={R.kirmiziKoyu} style={s.rakam}>
+            {`Seni dinliyor ${sure(kayit.saniye)} / ${sure(sinir)}`}
+          </Yazi>
+          {metin ? (
+            <Yazi boyut={15} style={[s.orta, s.metin]}>
+              {metin}
+            </Yazi>
+          ) : null}
+        </Kart>
+      ) : null}
+      {yarim ? (
+        <Kart style={s.mikKart}>
+          <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
+            Konuşman yarıda kaldı
+          </Yazi>
+          <Yazi boyut={13.5} renk={R.soluk} style={s.orta}>
+            Uygulamadan çıktığın için kayıt durdu. Söylediklerin duruyor.
+          </Yazi>
+          <Dugme tur="ikinci" ikon="microphone" metin="Kaldığın yerden devam et" onPress={() => void kayit.baslat(true)} />
+        </Kart>
+      ) : null}
+      {kayit.hata ? (
+        <Yazi boyut={13.5} renk={R.kirmiziKoyu} style={s.orta}>
+          {kayit.hata}
+        </Yazi>
+      ) : null}
+      <IzinPenceresi acik={basladi && izinSor} kapanmaz onKapat={() => {}} onSec={(v) => setIzin(v)} />
+    </YeniSayfa>
+  );
+}
+
+function DegerlendirmeBekle() {
+  return (
+    <YeniSayfa baslik="Zor komisyon" alt="Mülakat bitti" onGeri={anaya} geriIkon="close" ortala>
+      <ActivityIndicator color={R.yesil} size="large" />
+      <Yazi boyut={18} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
+        Komisyon puanını hesaplıyor
+      </Yazi>
+      <Yazi boyut={14} renk={R.soluk} style={s.orta}>
+        Bütün cevapların birlikte değerlendiriliyor. Birkaç saniye sürer.
+      </Yazi>
+    </YeniSayfa>
   );
 }
 
@@ -1398,6 +1626,16 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
             ) : (
               duzelt.map((x) => <Madde key={x} metin={x} />)
             )}
+            {zor && k.ornek ? (
+              <View style={[s.ornekKutu]}>
+                <Yazi boyut={13} agirlik="cokKalin" renk={R.altinKoyu}>
+                  Örnek cevap
+                </Yazi>
+                <Yazi boyut={14} style={s.metin}>
+                  {k.ornek}
+                </Yazi>
+              </View>
+            ) : null}
           </Kart>
         );
       })}
@@ -1460,6 +1698,7 @@ const s = StyleSheet.create({
   sayac: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 4 },
   soruKart: { paddingVertical: 18 },
   ornek: { backgroundColor: R.sari, borderColor: R.sariKenar },
+  ornekKutu: { gap: 4, padding: 12, borderRadius: 14, backgroundColor: R.sari, borderWidth: 1, borderColor: R.sariKenar },
   ikili: { flexDirection: 'row', gap: 10 },
   sonuc: { alignItems: 'center', gap: 6, paddingVertical: 22 },
 });
