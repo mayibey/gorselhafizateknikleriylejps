@@ -2,6 +2,16 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🎤 18 ARA ÖĞLE: MÜLAKAT BÜYÜK DÜZELTME (dc05d8e, cff9a73) — OTA HERKESE GİTTİ
+- OTA: 1.0.48 1550d660, 1.0.47 f76468e4, 1.0.46 2b7e1a08 (başkan "gönder" dedi). Flow videoları herkese açık (ozellik_herkes mulakat-flow).
+- Dudak eşlemesi: ses videonun yüklenmesini bekler (≤1,5 sn), çalarken 4 Hz eşleme (uye-videosu.tsx). Emülatörde fark ≤0,1 sn, çoğu <0,05.
+- Tek zarf: kişi seçer (komisyon seçmez), premium 5 soru, ücretsiz toplam 6. İki üye sırayla sorar (mulakat-ses.ts uyeAta). Baskı sözleri yalnız yarbay kayıtlı.
+- "Bilmiyorum" → baskı yok; "bilmiyorum ama…" → "Bu kadar mı?"; küfür/cinsellik → MulakatSonlandi. Puan: mulakat-puan.ts durum alanı.
+- "Acele etme, biraz düşün istersen. Bildiğin bir şeyle bağlantı kurmaya çalış." (DUSUN_SOZU) KODDA HAZIR, SES/VİDEO KAYDI YOK → kapalı. Flow ile albay+yarbay kaydı üretilince kendiliğinden açılır (MULAKAT_SESLERI/MULAKAT_FLOW'a eklenmeli).
+- Yapay zekâ izni yalnız "Mülakata gir"de bir kez. Değerlendirme bitmeden Devam yok. Mülakat ekranlarında "Devamı aşağıda".
+- Sürüyor: 30 denemelik ajan iş akışı (wf_d0607d7d-099), kayıtlar D:/Mevzu/JSPS/_mulakat-test/deneme2/. Bitince bulguları düzelt + OTA.
+- REDDEDİLEN: komisyonun zarfı kendiliğinden çekmesi; her soruda zarf ekranı; her cevapta izin penceresi; "bilmiyorum"a "Bu kadar mı?".
+
 ## 🔎 18 ARA SABAH: FLOW VİDEOLARI DENETİMİ + EMÜLATÖR (6be18eb)
 - 499 video: boyut/karanlık kare/sıçrama/kadraj taraması temiz; orta kare paftaları gözle bakıldı (rütbe hep yerinde). 499 ses Whisper ile yeniden dinlendi: hepsi doğru soru; tek not "Laiklik" "layıklık" gibi okunuyor (f/g966cc554).
 - Emülatör (deneme paketi, video olay günlüğü `[uye-video]` logcat'te): normal mülakat 9 soru + zor komisyon 4 soru videoyla oynadı, hata yok.
