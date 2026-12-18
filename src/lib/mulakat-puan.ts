@@ -46,11 +46,18 @@ const duz = (m: string) =>
   m.toLocaleLowerCase('tr').replace(/[’'`]/g, '').replace(/[^a-zçğıöşüâîû0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
 const kelimeler = (m: string) => (duz(m) ? duz(m).split(' ') : []);
 export const kelimeSay = (m: string) => kelimeler(m).length;
-const gecer = (metin: string, kok: string) => kok.split('|').some((k) => ` ${metin} `.includes(` ${k}`));
+/**
+ * Ünsüz yumuşaması (18 Ara emülatör: "birliğini" "birlik" sayılmıyordu, doğru cevap 0 aldı): iki taraf da aynı biçime çevrilir.
+ */
+const yumusak = (m: string) => m.replace(/ğ/g, 'k').replace(/b/g, 'p').replace(/c/g, 'ç').replace(/d/g, 't');
+const gecer = (metin: string, kok: string) => kok.split('|').some((k) => ` ${yumusak(metin)} `.includes(` ${yumusak(k)}`));
+/** Konu bağı için sayılmayan sık sözler. */
+const BAG_DISI = new Set('bunu bunun için daha olan olarak gibi kadar ama veya şimdi sonra önce bence benim bana beni kendi kendimi kendime çünkü sadece hemen gerçek gerekir değil bütün herkes zaman şekilde nasıl neden niçin nedir nelerdir olur olursa ediyorum yaparım ederim ettim yaptım oldu olduğu olduğunu olmak etmek yapmak böyle şöyle diye ayrıca hiçbir hiç biri birini birinin birlikte sence senin seni sana yani zaten'.split(' '));
+const bagKoku = (m: string) => new Set(kelimeler(m).filter((w) => w.length >= 4 && !BAG_DISI.has(w)).map((w) => yumusak(w).slice(0, 4)));
 const virgul = (n: number) => n.toFixed(1).replace('.', ',').replace(',0', '');
 
 /** Değerlendirecek bir şey yoksa (ne yazı ne ses ölçümü) null döner. */
-export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null, ornek = ''): CevapPuani | null {
+export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null, ornek = '', soru = ''): CevapPuani | null {
   const m = duz(cevap);
   const l = kelimeler(cevap);
   const n = l.length;
@@ -114,14 +121,23 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     guclu.length = 0;
     eksik.unshift('Örnek cevabı aynen söyledin. Komisyon ezberi hemen anlar; aynı fikri kendi cümlelerinle anlat.');
   }
+  // KONU BAĞI (18 Ara, başkan: "alakasız cevap 100 alıyor"): kişisel soruda cevap soruyla ve örnek cevapla tek ortak
+  // kelime kökü bile taşımıyorsa en çok 50. Kaba bir ölçü: ilgisiz cevapların bir kısmını yakalar, doğru cevabı cezalandırmaz.
+  const ref = bagKoku(`${soru} ${ornek}`);
+  const bagsiz = yazili && !bilgi && !kopya && n >= 8 && ref.size >= 2 && ![...bagKoku(cevap)].some((k) => ref.has(k));
+  if (bagsiz) {
+    guclu.length = 0;
+    eksik.unshift('Cevabın soruyla bağı zayıf kaldı. İlk cümlede doğrudan sorulana cevap ver.');
+  }
   // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40.
-  const tavan = kopya ? 20 : bilgi ? 100 : n < 15 ? 40 : 100;
+  const tavan = kopya ? 20 : bilgi ? 100 : bagsiz ? 50 : n < 15 ? 40 : 100;
   const toplam = !yazili ? null : Math.min(tavan, Math.max(0, Math.round(oran * 100) - ceza));
   const soz =
     toplam === null
       ? eksik.length === 0 ? 'Akıcı konuştun.' : 'Önce bunları düzelt, sonra yeniden anlat.'
       : ilgisiz ? 'Cevabın sorunun konusuna değinmedi. Örneğe bak, sonra yeniden anlat.'
-      : !bilgi ? (toplam >= 85 ? 'Anlatışın iyi.' : toplam >= 60 ? 'Anlatışın fena değil, eksikleri tamamla.' : 'Anlatışını toparla, sonra yeniden anlat.')
+      : bagsiz ? 'Cevabın sorudan uzaklaştı. Soruyu yeniden dinle, doğrudan ona cevap ver.'
+      : !bilgi ? (toplam >= 95 ? 'Çok iyi anlattın. Komisyonun karşısında da böyle anlat.' : toplam >= 85 ? 'Anlatışın iyi.' : toplam >= 60 ? 'Anlatışın fena değil, eksikleri tamamla.' : 'Anlatışını toparla, sonra yeniden anlat.')
       : toplam >= 85 ? 'Çok iyi. Komisyonun karşısında da böyle anlat.' : toplam >= 65 ? 'İyi bir cevap, küçük eksikleri var.' : toplam >= 40 ? 'Temeli var, eksik kalanları tamamla.' : 'Örneğe bak, sonra yeniden anlat.';
   return { toplam, etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı', soz, guclu, eksik, ekle };
 }

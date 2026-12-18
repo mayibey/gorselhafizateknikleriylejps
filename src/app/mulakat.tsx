@@ -19,7 +19,7 @@ import Svg, { Circle } from 'react-native-svg';
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
 import { butunSorular, GIRIS_SORUSU, GIRIS_TAKIP, girisSorusu, KONULAR, ozelTanitim, ZARF_DAVETI, ZARFTAN_CIKMAZ, type Konu, type MulakatSorusu } from '../assets/mulakat-sohbet';
 import { KonusanUye } from '@/components/mulakat/konusan-uye';
-import { GelisimCizelgesi, KonusmaKarnesiKart, PremiumMulakatPenceresi } from '@/components/mulakat/premium-parcalar';
+import { GelisimCizelgesi, KonusmaKarnesiKart, PremiumMulakatPenceresi, PremiumSonucKarti } from '@/components/mulakat/premium-parcalar';
 import { TanitimFormu } from '@/components/mulakat/tanitim-formu';
 import { Bas, golge, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Bolum, Dugme, Girdi, Kart, Pencere, YeniSayfa, YuvarlakDugme } from '@/components/yeni-ui/parcalar';
@@ -781,6 +781,8 @@ async function zarfDagit(secim: Secim, konu: Konu | null, haric: string | null, 
  */
 /** Bir mülakatta çekilen zarf sayısı (17 Ara, başkan: "çok kısa sürdü, çok az soru sorduk"). */
 const ZARF_SAYISI = 3;
+/** Ücretsiz mülakatta komisyonun araya girdiği ek soru sayısı. */
+const UCRETSIZ_EK = 2;
 
 /** Ek sorudaki parantez içi ipucu seslendirilmez, örnek cevap olarak gösterilir. */
 const ekTemiz = (t: string) => t.replace(/\s*\([^)]*\)\s*$/, '');
@@ -819,6 +821,7 @@ function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
     ornek: ipucu ? `Beklenen bilgi: ${ipucu}.` : '',
     adimlar: ['Kısa ve doğrudan cevap ver.', 'Önceki cevabını tamamla, onunla çelişme.', 'Bilmediğin bir şeyi uydurma; bilmiyorsan bunu dürüstçe söyle.'],
     takip: [],
+    // İpucusuz ek soru ana sorudan farklı şey sorar (25 tanesi tek tek okundu); ana sorunun noktaları VERİLMEZ, konu bağı ölçülür.
     noktalar: ipucu ? ipucuNoktalari(ipucu) : [],
   };
 }
@@ -839,6 +842,8 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   }, [zor]);
   useEffect(() => void mulakatBasladi(!!zor), [zor]);
   const araya = (premium && !deneme) || !!zor;
+  // ÜCRETSİZ (18 Ara, başkan: "5-6 soru görebilsinler, bir şeye benzesin"): komisyon 2 kez araya girer; açılış + 3 zarf + 2 ek = 6 soru.
+  const ucretsizEk = useRef(araya ? 0 : UCRETSIZ_EK);
   // CANLI SOHBET (başkan, 17 Ara): zor komisyonda tek dokunuşla başlar; soru biter bitmez dinler, susunca sıradakine geçer.
   // Puan ve örnek cevaplar en sonda topluca gösterilir; ek soru, verilen cevaba göre o an seçilir.
   const canli = !!zor && KAYIT_VAR;
@@ -895,7 +900,9 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
     const t = k.id === giris.id ? girisEkSec(soz ?? '', !!zor) : zor ? baskiSec({ ...k, takip: takip ? [takip] : [] }, x) : takip;
     // Baskı sorusunda örnek ve beklenen noktalar ilk sorununkidir: kişi cevabını toparlayıp yeniden anlatır.
     const baski = zor && Object.values(BASKI).includes(t ?? '');
-    if (araya && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
+    const ekVar = !!t && (araya || ucretsizEk.current > 0);
+    if (ekVar && !araya) ucretsizEk.current -= 1;
+    if (ekVar && t) setEk({ kart: baski ? { ...ekKart(k, t), ornek: k.ornek, noktalar: k.noktalar } : ekKart(k, t), onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
     else devam(lp);
   };
   /** Canlıda yapay zekâ değerlendirmeleri arkada sürer; mülakat bitince hepsi beklenir, telefonun puanı yerine onlar yazılır. */
@@ -1480,7 +1487,7 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
     bitti.current = true;
     const olcum = kayit.olcum;
     const anlasildi = kayit.durum === 'hazir' && (!TANIMA_VAR || kelimeSay(metin) > 0);
-    const yerel = anlasildi ? cevabiPuanla(metin, kart.noktalar, olcum, kart.ornek) : null;
+    const yerel = anlasildi ? cevabiPuanla(metin, kart.noktalar, olcum, kart.ornek, kart.soru) : null;
     const ilkPuan = yerel ? { ...yerel, karne: konusmaKarnesi(metin, olcum) } : null;
     const l = kayit.durum === 'hazir' ? kayit.dosyalar() : [];
     let gec: Promise<CevapPuani | null> | undefined;
@@ -1697,7 +1704,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti }: { k
   const dinleme = useDinleme(kart, kayit, dinletir);
   // Konuşma yazıya dökülebildiği hâlde tek söz çıkmadıysa ses ölçümüne güvenilmez: ortam gürültüsüne "akıcı konuştun" diyordu.
   const anlasildi = !TANIMA_VAR || kelimeSay(cevap) > 0;
-  const telefonPuani = useMemo(() => ((asama === 'kontrol' || aninda) && anlasildi ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum, kart.ornek) : null), [asama, aninda, anlasildi, cevap, kart.noktalar, kart.ornek, kayit.olcum]);
+  const telefonPuani = useMemo(() => ((asama === 'kontrol' || aninda) && anlasildi ? cevabiPuanla(cevap, kart.noktalar, kayit.olcum, kart.ornek, kart.soru) : null), [asama, aninda, anlasildi, cevap, kart.noktalar, kart.ornek, kart.soru, kayit.olcum]);
   const dinleniyor = dinleme === 'bekliyor';
   const dinlendi = dinleme && dinleme !== 'bekliyor' ? dinleme : null;
   const puan = dinlendi ? (dinlendi.sessiz ? null : dinlendi.puan) : telefonPuani;
@@ -2143,6 +2150,12 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
   const bos = cevaplar.filter((x) => !x).length;
   const { premium } = useUyelik();
   const karne = karneTopla(cevaplar.map((x) => x?.karne));
+  const [kalanHak, setKalanHak] = useState<number | null>(null);
+  useEffect(() => {
+    if (!premium) void denemeSayisiOku().then((d) => setKalanHak(Math.max(0, UCRETSIZ_PROVA - d)));
+  }, [premium]);
+  // En düşük puanlı soru: premium kartında onun örnek cevabı anılır.
+  const zayifI = cevaplar.reduce<number>((en, x, i) => ((x?.toplam ?? 0) < (cevaplar[en]?.toplam ?? 0) ? i : en), 0);
   return (
     <YeniSayfa
       key="sonuc"
@@ -2170,6 +2183,7 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
           ) : null}
         </Kart>
       )}
+      {premium ? null : <PremiumSonucKarti soruSayisi={deste.length} zayif={deste[zayifI] ? deste[zayifI].soru.replace('Parçayı oku. ', '') : null} kalanHak={kalanHak} />}
       <KonusmaKarnesiKart k={karne} kilitli={!premium} baslik="Bütün mülakatın konuşma karnesi" />
       {deste.map((k, i) => {
         const c = cevaplar[i];
@@ -2197,6 +2211,19 @@ function ProvaSonucu({ secim, deste, cevaplar, zor }: { secim: Secim; deste: Mul
             ) : (
               duzelt.map((x) => <Madde key={x} metin={x} />)
             )}
+            {!premium && !zor && k.ornek ? (
+              <View style={[s.ornekKutu]}>
+                <Yazi boyut={13} agirlik="cokKalin" renk={R.altinKoyu}>
+                  Örnek cevaptan
+                </Yazi>
+                <Yazi boyut={14} style={s.metin}>
+                  {`${(k.ornek.match(/^[^.!?]*[.!?]/)?.[0] ?? k.ornek.slice(0, 90)).trim()} …`}
+                </Yazi>
+                <Yazi boyut={12.5} agirlik="kalin" renk={R.soluk}>
+                  Devamı ve cevabı kurma adımları premium'da.
+                </Yazi>
+              </View>
+            ) : null}
             {zor && k.ornek ? (
               <View style={[s.ornekKutu]}>
                 <Yazi boyut={13} agirlik="cokKalin" renk={R.altinKoyu}>

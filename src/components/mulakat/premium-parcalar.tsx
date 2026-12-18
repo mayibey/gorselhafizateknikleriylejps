@@ -333,8 +333,51 @@ export function PremiumMulakatPenceresi({ acik, onKapat }: { acik: boolean; onKa
   );
 }
 
+/**
+ * ÜCRETSİZ MÜLAKAT SONUCU (18 Ara, başkan: "niye premium'a geçsin, sonucu cezbedecek şeyler olsun").
+ * Bu mülakatta neyin kapalı kaldığını kişinin kendi sonucuna göre söyler. Yalnız gerçekten olanı yaz.
+ */
+export function PremiumSonucKarti({ soruSayisi, zayif, kalanHak }: { soruSayisi: number; zayif: string | null; kalanHak: number | null }) {
+  const maddeler = [
+    { ikon: 'account-voice' as const, metin: `Bu mülakatta ${soruSayisi} soru sordu. Premium'da komisyon her cevabının arkasından ek soru sorar, mülakat gerçeği gibi uzar.` },
+    { ikon: 'fire' as const, metin: 'Zor komisyonda yarbay sorar: süre kısadır, uzatırsan lafını keser, "Emin misin?" diye sıkıştırır.' },
+    { ikon: 'book-open-variant' as const, metin: zayif ? `"${zayif}" sorusunun örnek cevabını ve cevabı kurma adımlarını görürsün.` : 'Her sorunun örnek cevabını ve cevabı kurma adımlarını görürsün.' },
+    { ikon: 'microphone-variant' as const, metin: 'Konuşma karnende hızını, "şey, yani" sayını ve sustuğun yerleri görürsün.' },
+    { ikon: 'infinity' as const, metin: 'Hak sınırı yok, istediğin kadar komisyonun karşısına geçersin.' },
+  ];
+  return (
+    <Kart style={[s.kart, s.davet]}>
+      <View style={s.baslik}>
+        <MaterialCommunityIcons name="star-circle" size={24} color={R.altinKoyu} />
+        <Yazi boyut={17} agirlik="cokKalin" renk={R.yesilKoyu} style={s.esnek}>
+          Gerçek mülakata premium'la hazırlan
+        </Yazi>
+      </View>
+      <View style={s.liste}>
+        {maddeler.map((x) => (
+          <View key={x.ikon} style={s.satir}>
+            <View style={s.ikonKap}>
+              <MaterialCommunityIcons name={x.ikon} size={18} color={R.altinKoyu} />
+            </View>
+            <Yazi boyut={14} style={s.esnek}>
+              {x.metin}
+            </Yazi>
+          </View>
+        ))}
+      </View>
+      <Dugme metin="Premium'a geç" ikon="lock-open-variant" onPress={() => premiumaGit('sonuc-ekrani')} />
+      {kalanHak !== null ? (
+        <Yazi boyut={13} renk={R.soluk} style={s.orta}>
+          {kalanHak > 0 ? `Ücretsiz mülakat hakkın: ${kalanHak}` : 'Ücretsiz mülakat hakkın bitti.'}
+        </Yazi>
+      ) : null}
+    </Kart>
+  );
+}
+
 const s = StyleSheet.create({
   kart: { gap: 12 },
+  davet: { borderWidth: 1.5, borderColor: R.sariKenar, backgroundColor: R.sari },
   esnek: { flex: 1 },
   orta: { textAlign: 'center' },
   rakam: { fontVariant: ['tabular-nums'] },
