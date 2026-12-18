@@ -35,7 +35,9 @@ export function konusmaKarnesi(metin: string, olcum: SesOlcumu | null): KonusmaK
   const l = kelimeler(metin);
   if (l.length < 3 && !olcum) return null;
   const say = new Map<string, number>();
-  for (const k of l) {
+  for (let i = 0; i < l.length; i++) {
+    const k = l[i];
+    if (k === 'şey' && /^(bir|her|hiçbir|başka|o|bu|şu|tek|aynı)$/.test(l[i - 1] ?? '')) continue; // "bir şey" dolgu değil
     const d = DOLGU[k];
     if (d) say.set(d, (say.get(d) ?? 0) + 1);
   }

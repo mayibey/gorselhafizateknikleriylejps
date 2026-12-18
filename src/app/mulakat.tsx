@@ -13,7 +13,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { type Href, Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Animated, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Animated, BackHandler, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
 import { GECISLER, MULAKAT_GUNU, OLCUTLER, TURLER, type Gecis } from '../assets/mulakat';
@@ -74,7 +74,7 @@ const BASKI = {
  */
 function girisEkSec(soz: string, zor: boolean): string | undefined {
   const m = soz.toLocaleLowerCase('tr');
-  if (soz && gercekKelimeler(soz).length < 15) return zor ? BASKI.kisa : undefined;
+  if (zor && soz && gercekKelimeler(soz).length < 15) return BASKI.kisa;
   if (/projesi|operasyon|görev aldım|yürüttüm|kurdum|hazırladım|sorumluluğunu|ekibi yönet|düzenledim|geliştirdim/.test(m)) return GIRIS_TAKIP[1];
   if (!soz || /yıl|sene/.test(m)) return GIRIS_TAKIP[2];
   return GIRIS_TAKIP[0];
@@ -571,7 +571,7 @@ function GirisSecimi() {
           <MaterialCommunityIcons name={kilitli ? 'lock' : 'chevron-right'} size={24} color={R.altinKoyu} />
         </View>
         <Yazi boyut={14} style={s.metin}>
-          Düşünmeni beklemez, uzatırsan lafını keser, her cevabın arkasından sıkıştırır. Puanını en sonda topluca görürsün.
+          Düşünmeni beklemez, uzatırsan lafını keser, zayıf cevabın arkasından sıkıştırır. Puanını en sonda topluca görürsün.
         </Yazi>
         {kilitli ? (
           <Yazi boyut={13} agirlik="yari" renk={R.altinKoyu}>
@@ -912,9 +912,21 @@ function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
  */
 function KomisyonAkisi(p: { secim: Secim; deneme?: boolean; zor?: boolean }) {
   const [sor, setSor] = useState(false);
+  // Mülakat bitince (sonuç ekranı) geri tuşu onaysız çıkar; sürerken onay sorulur (30 deneme: Android geri tuşu onayı atlıyordu).
+  const bitti = useRef(false);
+  useFocusEffect(
+    useCallback(() => {
+      const a = BackHandler.addEventListener('hardwareBackPress', () => {
+        if (bitti.current) return false;
+        setSor(true);
+        return true;
+      });
+      return () => a.remove();
+    }, []),
+  );
   return (
     <>
-      <KomisyonIc {...p} cik={() => setSor(true)} />
+      <KomisyonIc {...p} cik={() => setSor(true)} onBitti={() => (bitti.current = true)} />
       <Pencere acik={sor} onKapat={() => setSor(false)} orta baslik="Mülakattan çıkmak istiyor musun?">
         <Yazi boyut={15} renk={R.metin} style={s.metin}>
           Çıkarsan bu mülakatta verdiğin cevaplar ve puanın kaybolur.
@@ -931,7 +943,7 @@ function KomisyonAkisi(p: { secim: Secim; deneme?: boolean; zor?: boolean }) {
   );
 }
 
-function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolean; zor?: boolean; cik: () => void }) {
+function KomisyonIc({ secim, deneme, zor, cik, onBitti }: { secim: Secim; deneme?: boolean; zor?: boolean; cik: () => void; onBitti: () => void }) {
   const { premium } = useUyelik();
   // Zor komisyon: ses, yüz ve süreler ilk çizimden önce ayarlanır; akıştan çıkınca normale döner.
   useState(() => zorKomisyon.ayarla(!!zor));
@@ -971,7 +983,9 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
       return true;
     }
     uyarildi.current = true;
-    setEk({ kart: { ...k, id: `uyari-${k.id}` }, onceki, sonra: devam, alt: 'Uyarı: ciddi bir cevap bekleniyor' });
+    // Komisyon uyarı sözünü söyler (kayıtlı ses), ekranda aynı soru durur.
+    uyeAta(UYARI_SOZU, uyeGetir(k.soru));
+    setEk({ kart: { ...k, id: `uyari-${k.id}` }, onceki: '', sonra: devam, alt: 'Uyarı: ciddi bir cevap bekleniyor' });
     return true;
   };
   const kaydet = (k: MulakatSorusu, x: CevapPuani | null, gec?: Promise<CevapPuani | null>) => {
@@ -1002,6 +1016,8 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
     });
   uyeAta(giris.soru, bas);
   uyeAta(ZARF_DAVETI, bas);
+  uyeAta(zor ? 'Tamam. Teşekkürler, çıkabilirsin.' : 'Teşekkür ederiz, mülakatımız bitti. Başarılar, çıkabilirsin.', bas);
+  uyeAta(SONLANDI_SOZU, bas);
   GIRIS_TAKIP.forEach((t) => uyeAta(t, obur(bas)));
   if (deste) desteUyeleri(deste);
   // "Komisyona sormak istediğin bir şey var mı?" sorusu kalktı (başkan, 17 Ara); mülakat kapanış sözüyle biter.
@@ -1042,9 +1058,9 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
       return devam(lp);
     }
     // "Bilmiyorum ama ..." deyip bir şey eklemeye çalışana: "Bu kadar mı? Biraz daha açar mısın?" (yarbay sorar).
-    if (x?.durum === 'deniyor' && !k.id.startsWith('ek-') && (araya || ucretsizEk.current > 0)) {
+    if (x?.durum === 'deniyor' && !k.id.startsWith('ek-') && !kayit.current.k.some((q) => q.soru === BASKI.kisa) && (araya || (ucretsizEk.current > 0 && !(adim === 'sorular' && sira >= N)))) {
       if (!araya) ucretsizEk.current -= 1;
-      uyeAta(BASKI.kisa, 'yarbay');
+      uyeAta(BASKI.kisa, obur(uyeGetir(k.soru))); // 18 Ara: albay için de kaydedildi
       return setEk({ kart: { ...ekKart(k, BASKI.kisa), ornek: k.ornek, noktalar: k.noktalar }, onceki: k.soru.replace('Parçayı oku. ', ''), sonra: devam });
     }
     // Hiç cevap yoksa ek soru sorulmaz ("Bu kadar mı?" boşluğa soruluyordu, başkan 17 Ara).
@@ -1054,7 +1070,9 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
     // Aynı mülakatta sorulmuş bir soru ek soru olarak yeniden gelmesin (17 Ara denetimi: "Kazanamazsan ne yaparsın?").
     const sorulan = new Set(kayit.current.k.map((q) => ekTemiz(q.soru)));
     const takip = k.takip.find((x) => !sorulan.has(ekTemiz(x)));
-    const t = k.id === giris.id ? girisEkSec(soz ?? '', !!zor) : zor ? baskiSec({ ...k, takip: takip ? [takip] : [] }, x) : takip;
+    const t0 = k.id === giris.id ? girisEkSec(soz ?? '', !!zor) : zor ? baskiSec({ ...k, takip: takip ? [takip] : [] }, x) : takip;
+    // Aynı baskı sözü bir mülakatta bir kez sorulur (30 deneme: "Bu kadar mı?" üst üste geliyordu).
+    const t = t0 && sorulan.has(ekTemiz(t0)) ? undefined : t0;
     // Baskı sorusunda örnek ve beklenen noktalar ilk sorununkidir: kişi cevabını toparlayıp yeniden anlatır.
     const baski = zor && Object.values(BASKI).includes(t ?? '');
     // Ücretsizde ek sorunun yerine gelen fazladan zarf sorusundan sonra ek soru sorulmaz (toplam 6 soruyu geçmesin).
@@ -1096,6 +1114,7 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
     setBitti(true);
     setDegerlendiriyor(false);
   };
+  if (bitti || sonlandi) onBitti();
   if (degerlendiriyor) return <DegerlendirmeBekle />;
   if (sonlandi && !bitti) return <MulakatSonlandi zor={!!zor} onSonuc={() => bitir(kayit.current.p)} />;
   if (bitti) return <ProvaSonucu secim={secim} deste={kayit.current.k} cevaplar={kayit.current.p} zor={!!zor} />;
@@ -1150,7 +1169,7 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
         alt="Açılış sorusu"
         onKapat={cik}
         sonMetin="Devam"
-        onBitti={(x) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'))}
+        onBitti={(x, soz) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), undefined, undefined, soz)}
       />
     );
   if (adim === 'kapanis' && kapanis)
@@ -1203,9 +1222,14 @@ function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolea
 }
 
 /** Uygunsuz cevaptan sonra: komisyon mülakatı bitirir (18 Ara, başkan: "kötüye kullanımı anlayan bir sistem"). */
+/** Komisyonun sözleri (18 Ara, Flow ile iki üyeye de kaydedildi). */
+const SONLANDI_SOZU = 'Bu cevap mülakatın ciddiyetine uymuyor. Mülakatı burada bitiriyoruz, çıkabilirsin.';
+const UYARI_SOZU = 'Bu cevap mülakatın ciddiyetine uymuyor. Soruyu bir kez daha soruyorum, ciddi cevap ver.';
 function MulakatSonlandi({ zor, onSonuc }: { zor: boolean; onSonuc: () => void }) {
+  const ses = useSoruSesi(SONLANDI_SOZU);
   return (
-    <MSayfa baslik={zor ? 'Zor komisyon' : 'Komisyon'} alt="Mülakat sona erdi" onGeri={anaya} geriIkon="close" ortala altSabit={<Dugme metin="Sonucumu gör" sagIkon="chevron-right" onPress={onSonuc} />}>
+    <MSayfa baslik={zor ? 'Zor komisyon' : 'Komisyon'} alt="Mülakat sona erdi" onGeri={anaya} geriIkon="close" ortala altSabit={<Dugme metin="Sonucumu gör" sagIkon="chevron-right" onPress={() => { ses.sus(); onSonuc(); }} />}>
+      <KonusanUye yedek={false} video={ses.video} konum={ses.konum} onVideoHazir={ses.videoHazir} yarbay={ses.yarbay} konusuyor={ses.konusuyor} kucuk />
       <MaterialCommunityIcons name="alert-octagon-outline" size={56} color={R.kirmizi} style={s.ortaIkon} />
       <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
         Komisyon mülakatı bitirdi
@@ -1606,7 +1630,8 @@ function CanliKart({ kart, baslik, alt, onceki, ilk, sert, onKapat, onBitti }: {
   const kayit = useSesKaydi();
   const kayitRef = useRef(kayit);
   kayitRef.current = kayit;
-  const ses = useSoruSesi(kart.soru);
+  // Uyarı kartında komisyon önce uyarır (kayıtlı söz); ekranda cevaplanacak soru durur.
+  const ses = useSoruSesi(kart.id.startsWith('uyari-') ? UYARI_SOZU : kart.soru);
   const yatay = useYatayEkran();
   const dinleAcik = useKisiselOzellik('mulakat-dinle');
   const [izin] = useDinletmeIzni();
@@ -1883,12 +1908,13 @@ const ornekBasi = (t: string) => {
   return m.length < t.length ? `${m.replace(/[.,;:!?]$/, '')} …` : m;
 };
 
-function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornekKisa, mulakatta }: { kart: MulakatSorusu; prova?: boolean; baslik: string; alt: string; onKapat: () => void; sonMetin: string; onBitti: (puan: CevapPuani | null) => void; /** Ücretsiz mülakatta örnek cevabın yalnız başı görünür. */ ornekKisa?: boolean; /** Komisyon mülakatının içinde. */ mulakatta?: boolean }) {
+function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornekKisa, mulakatta }: { kart: MulakatSorusu; prova?: boolean; baslik: string; alt: string; onKapat: () => void; sonMetin: string; onBitti: (puan: CevapPuani | null, soz?: string) => void; /** Ücretsiz mülakatta örnek cevabın yalnız başı görünür. */ ornekKisa?: boolean; /** Komisyon mülakatının içinde. */ mulakatta?: boolean }) {
   const [asama, setAsama] = useState<Asama>(prova || kart.parca ? 'dusun' : 'anlat');
   const kayit = useSesKaydi();
   const [elle, setElle] = useState<string | null>(null); // elle düzeltilen cevap, konuşmanın yazısından önce gelir
   const cevap = elle ?? kayit.metin ?? '';
-  const ses = useSoruSesi(kart.soru);
+  // Uyarı kartında komisyon önce uyarır (kayıtlı söz); ekranda cevaplanacak soru durur.
+  const ses = useSoruSesi(kart.id.startsWith('uyari-') ? UYARI_SOZU : kart.soru);
   const yatay = useYatayEkran();
   const kisaEkran = useWindowDimensions().height < 700;
   const uzun = !kart.id.startsWith('ek-') && (prova || !!kart.parca || kart.konu === 'liderlik' || kart.konu === 'brans');
@@ -2000,7 +2026,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
           <View style={s.ikili}>
             {/* Değerlendirme çıkmadan geçilemez (18 Ara, başkan: "sonuç görülmeden devam aktif olmasın"). */}
             <Dugme tur="ikinci" ikon="microphone" metin="Tekrar dene" pasif={dinleniyor} onPress={tekrar} style={s.esnek} />
-            <Dugme metin={sonMetin} sagIkon="chevron-right" yukleniyor={dinleniyor} onPress={() => !dinleniyor && onBitti(puan ? { ...puan, karne, durum: puan.durum ?? telefonPuani?.durum } : null)} style={s.esnek} />
+            <Dugme metin={sonMetin} sagIkon="chevron-right" yukleniyor={dinleniyor} onPress={() => !dinleniyor && onBitti(puan ? { ...puan, karne, durum: puan.durum ?? telefonPuani?.durum } : null, cevap)} style={s.esnek} />
           </View>
         ) : (
         <Dugme
@@ -2013,7 +2039,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
               void kayit.bitir();
               void calisildiYaz(kart.id);
               setAsama('kontrol');
-            } else if (!dinleniyor) onBitti(puan ? { ...puan, karne, durum: puan.durum ?? telefonPuani?.durum } : null);
+            } else if (!dinleniyor) onBitti(puan ? { ...puan, karne, durum: puan.durum ?? telefonPuani?.durum } : null, cevap);
           }}
         />
         )

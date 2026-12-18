@@ -85,6 +85,10 @@ export function KonusmaKarnesiKart({ k, kilitli, baslik = 'Konuşma karnesi' }: 
                 </Yazi>
               </View>
             ))
+          ) : k.sure === null && k.uzunSusma === null ? (
+            <Yazi boyut={14} renk={R.soluk}>
+              Sesin ölçülemedi, bu yüzden konuşma hızı ve susma hakkında bir şey söyleyemiyoruz.
+            </Yazi>
           ) : (
             <Yazi boyut={14} renk={R.yesil} agirlik="kalin">
               Akıcı ve anlaşılır bir hızla konuştun.
@@ -270,7 +274,7 @@ const KOMISYON = require('../../../assets/images/mulakat-heyet.webp');
 /** Premium mülakatta olanlar (17 Ara, başkan: "premium'da neler olduğunu görebilsinler"). Yalnız gerçekten olanı yaz. */
 export const PREMIUM_MULAKAT: { ikon: React.ComponentProps<typeof MaterialCommunityIcons>['name']; ad: string; metin: string }[] = [
   { ikon: 'account-voice', ad: 'Komisyon araya girer', metin: 'Her cevabından sonra komisyon bir ek soru sorar. Gerçek mülakattaki gibi ezberin değil, hazırlığın ölçülür.' },
-  { ikon: 'fire', ad: 'Zor komisyon', metin: 'Masadaki başka üye sorar. Süre kısadır, her cevabının arkasından "Emin misin?", "Somut bir örnek ver" gibi baskı sorusu gelir.' },
+  { ikon: 'fire', ad: 'Zor komisyon', metin: 'Kadın üye başkanlık eder. Süre kısadır, zayıf cevabın arkasından "Emin misin?", "Somut bir örnek ver" gibi baskı sorusu gelir.' },
   { ikon: 'microphone-variant', ad: 'Konuşma karnesi', metin: 'Ne kadar hızlı konuştuğunu, kaç kez "şey, yani, ııı" dediğini ve ne kadar sustuğunu görürsün.' },
   { ikon: 'card-account-details-outline', ad: 'Sana özel tanıtım metni', metin: 'Rütbeni, görev yerini ve öne çıkan işini yaz; açılış cevabın sana göre hazırlansın.' },
   { ikon: 'chart-bar', ad: 'Gelişim çizelgesi', metin: 'Her mülakatının puanı çizelgede birikir, en zayıf başlığın gösterilir.' },
@@ -341,7 +345,7 @@ export function PremiumMulakatPenceresi({ acik, onKapat }: { acik: boolean; onKa
  */
 export function PremiumSonucKarti({ soruSayisi, zayif, kalanHak }: { soruSayisi: number; zayif: string | null; kalanHak: number | null }) {
   const maddeler = [
-    { ikon: 'account-voice' as const, metin: `Bu mülakatta ${soruSayisi} soru sordu. Premium'da komisyon her cevabının arkasından ek soru sorar, mülakat gerçeği gibi uzar.` },
+    { ikon: 'account-voice' as const, metin: `Bu mülakatta ${soruSayisi} soru sordu. Premium'da komisyon gerektiğinde her sorunun arkasından ek soru sorar, mülakat gerçeği gibi uzar.` },
     { ikon: 'fire' as const, metin: 'Zor komisyonda yarbay sorar: süre kısadır, uzatırsan lafını keser, "Emin misin?" diye sıkıştırır.' },
     { ikon: 'book-open-variant' as const, metin: zayif ? `"${zayif}" sorusunun örnek cevabını ve cevabı kurma adımlarını görürsün.` : 'Her sorunun örnek cevabını ve cevabı kurma adımlarını görürsün.' },
     { ikon: 'microphone-variant' as const, metin: 'Konuşma karnende hızını, "şey, yani" sayını ve sustuğun yerleri görürsün.' },

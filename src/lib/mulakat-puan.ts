@@ -82,6 +82,8 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
   const l = kelimeler(cevap);
   const n = l.length;
   const bilgi = noktalar.length > 0;
+  // "Kısa kes. Bir cümleyle özetle." diyen komisyona kısa cevap vermek doğrudur; kısalık cezası uygulanmaz.
+  const ozetIstendi = soru.startsWith('Kısa kes');
   const ekleBilgi = noktalar.map((x) => x.ad.charAt(0).toLocaleUpperCase('tr') + x.ad.slice(1));
   if (n > 0 && UYGUNSUZ.test(m))
     return {
@@ -99,7 +101,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı',
       soz: bilgi ? 'Bilmediğini dürüstçe söyledin. Bu soruyu örnek cevaptan çalış.' : 'Bu soruya cevap vermedin. Örnek cevaba bak, kendi cümlelerinle hazırla.',
       guclu: ['Bilmediğin bir şeyi uydurmadın.'],
-      eksik: ['Soruya cevap vermedin. Komisyonda boş geçilen soru puan kaybettirir.'],
+      eksik: [bilgi ? 'Bu soruyu bilmediğini söyledin. Komisyonda bilinmeyen soru puan kaybettirir; örnek cevaptan çalış.' : 'Bu soruya bir şey anlatmadın. Kişisel soruda komisyon mutlaka bir cevap bekler.'],
       ekle: ekleBilgi,
       durum: 'bilmiyor',
     };
@@ -136,9 +138,10 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       // Kısa ve doğru cevapta ikisi birden gerekmez (kendi örneklerimizle ölçüldü); hiçbiri yoksa puan düşer.
       if (!gerekce && !ornek) ceza += 15;
     }
-    if (n < 15) bak(false, '', `Cevabın kısa kaldı, ${n} kelime söyledin.`, bilgi ? 10 : 25);
+    if (n < 15 && !ozetIstendi) bak(false, '', `Cevabın kısa kaldı, ${n} kelime söyledin.`, bilgi ? 10 : 25);
     else bak(n <= 220, 'Cevabının uzunluğu yerinde.', `Cevabın uzadı, ${n} kelime söyledin. Komisyon sözünü kesebilir.`, 10);
-    const dolgu = l.filter((k) => DOLGU.has(k));
+    // "bir şey", "her şey", "hiçbir şey" içindeki "şey" dolgu değildir.
+    const dolgu = l.filter((k, i) => DOLGU.has(k) && !(k === 'şey' && /^(bir|her|hiçbir|başka|o|bu|şu|tek|aynı)$/.test(l[i - 1] ?? '')));
     bak(dolgu.length <= 1 || dolgu.length / n <= 0.03, 'Araya boş söz katmadan konuştun.', `${dolgu.length} kez boş söz kullandın: ${[...new Set(dolgu)].join(', ')}. O an bir nefes al, sus.`, 10);
     // Aynı sözleri döndürüp durmak (17 Ara: "Açmam. Açmam gerekiyorsa..." 75 almıştı).
     const kok = l.filter((k) => k.length > 2).map((k) => k.slice(0, 4));
@@ -147,7 +150,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     if (kararsiz.length) bak(false, '', `Kararsız duran söz kullandın: ${kararsiz.join(', ')}. Emin olduğun kadarını söyle.`, 10);
   }
   if (olcum) {
-    if (!yazili) bak(olcum.konusma >= 15, `${Math.round(olcum.konusma)} saniye konuştun, süren yerinde.`, `${Math.round(olcum.konusma)} saniye konuştun, kısa kaldı. En az iki üç cümle kur.`, 0);
+    if (!yazili && !ozetIstendi) bak(olcum.konusma >= 15, `${Math.round(olcum.konusma)} saniye konuştun, süren yerinde.`, `${Math.round(olcum.konusma)} saniye konuştun, kısa kaldı. En az iki üç cümle kur.`, 0);
     if (olcum.baslama >= 5) bak(false, '', `Söze başlaman ${virgul(olcum.baslama)} saniye sürdü. İlk cümlede doğrudan cevabı ver.`, 5);
     bak(olcum.duraklama === 0, 'Uzun uzun susmadan konuştun.', `Konuşurken ${olcum.duraklama} kez uzun sustun, en uzunu ${virgul(olcum.enUzun)} saniye.`, 10);
   }
@@ -173,7 +176,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
   }
   // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40.
   // 18 Ara deneme: zincir yüzünden kısa ve bağsız cevap 50 alıyordu (kısa cevap tavanı 40'tan yüksek). En düşük tavan geçerli.
-  const tavan = kopya ? 20 : bilgi ? 100 : Math.min(bagsiz ? 50 : 100, n < 15 ? 40 : 100);
+  const tavan = kopya ? 20 : bilgi ? 100 : Math.min(bagsiz ? 50 : 100, n < 15 && !ozetIstendi ? 40 : 100);
   const toplam = !yazili ? null : Math.min(tavan, Math.max(0, Math.round(oran * 100) - ceza));
   const soz =
     toplam === null

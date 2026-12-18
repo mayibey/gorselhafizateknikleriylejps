@@ -247,4 +247,10 @@ export const MULAKAT_SESLERI: Record<string, string> = {
   "\"Horozu çok olan köyün sabahı geç olur\" ne anlatır?": 'acdc2355e',
   "\"Ayağını yorganına göre uzat\" ne anlatır?": 'a96215f41',
   "Devriye sırasında yaralıların olduğu bir trafik kazasıyla karşılaştın. Ekibin küçük, çevrede kalabalık toplanıyor. Ne yaparsın?": 'ab26409e9',
+  // 18 Ara: komisyon sözleri (yalnız Flow kaydı var, f/g)
+  "Bu kadar mı? Biraz daha açar mısın?": 'a013b5893',
+  "Teşekkür ederiz, mülakatımız bitti. Başarılar, çıkabilirsin.": 'ad1b6e239',
+  "Bu cevap mülakatın ciddiyetine uymuyor. Mülakatı burada bitiriyoruz, çıkabilirsin.": 'a304d4b53',
+  "Bu cevap mülakatın ciddiyetine uymuyor. Soruyu bir kez daha soruyorum, ciddi cevap ver.": 'a5517cf72',
+  "Acele etme, biraz düşün istersen. Bildiğin bir şeyle bağlantı kurmaya çalış.": 'aaeaca866',
 };

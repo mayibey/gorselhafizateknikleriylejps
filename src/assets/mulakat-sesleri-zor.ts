@@ -252,4 +252,9 @@ export const MULAKAT_SESLERI_ZOR: Record<string, string> = {
   "Kısa kes. Bir cümleyle özetle.": 'zec79fcf3',
   "Emin misin? Bir daha düşün.": 'z51fe8b13',
   "Peki, tersini savunan birine ne dersin?": 'z59ae4dba',
+  // 18 Ara: komisyon sözleri (yalnız Flow kaydı var, f/g)
+  "Tamam. Teşekkürler, çıkabilirsin.": 'zdf8c861d',
+  "Bu cevap mülakatın ciddiyetine uymuyor. Mülakatı burada bitiriyoruz, çıkabilirsin.": 'z304d4b53',
+  "Bu cevap mülakatın ciddiyetine uymuyor. Soruyu bir kez daha soruyorum, ciddi cevap ver.": 'z5517cf72',
+  "Acele etme, biraz düşün istersen. Bildiğin bir şeyle bağlantı kurmaya çalış.": 'zaeaca866',
 };
