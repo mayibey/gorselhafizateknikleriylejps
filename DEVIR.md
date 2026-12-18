@@ -2,6 +2,11 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 📼 18 ARA: MÜLAKAT VİDEOSU TELEFONA İNER, ŞİFRELİ (4ad8111, OTA herkese)
+- Başkan iPhone 5G'de "görüntü dondu, ses devam etti". Neden: video akışla oynuyordu, ses önden inmişti.
+- Artık video da önden iner (mulakat-ses.ts videoGetir, tek tek sırayla), diskte cacheDirectory/mulakat/<dosya>.mv AES şifreli; oynarken data → sayfada Blob. Yerel açılmazsa sayfa akış adresine geçer; akışta 0,75 sn takılınca sesin yerine atlar.
+- Emülatörde ölçüldü (internet kapalı, yeniden açılış). iPhone'da ÖLÇÜLMEDİ: başkandan dönüş bekleniyor.
+
 ## 🎤 18 ARA ÖĞLEDEN SONRA: MÜLAKAT 30 DENEME DÜZELTMELERİ + KOMİSYON SÖZLERİ (4950524, d5c40c4)
 - Başkan kararları: X ve Android geri tuşunda çıkış onayı; uygunsuz cevapta ilk sefer uyarı (aynı soru yeniden, komisyon uyarı sözünü söyler), ikincisinde mülakat biter; üye sırası OLDUĞU GİBİ KALSIN (aynı üye üst üste sorabilir, düzeltme).
 - Flow'da 9 yeni kayıt (albay f013b5893 fd1b6e239 f304d4b53 f5517cf72 faeaca866, yarbay gdf8c861d g304d4b53 g5517cf72 gaeaca866): kapanış, bitirme, uyarı, "Acele etme…", albay "Bu kadar mı?". 210 kredi. Kovada + mulakat-flow.ts + ses haritalarında (a/z önekli anahtar).
