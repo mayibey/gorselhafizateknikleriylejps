@@ -2,6 +2,15 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🎤 18 ARA ÖĞLEDEN SONRA: MÜLAKAT 30 DENEME DÜZELTMELERİ + KOMİSYON SÖZLERİ (4950524, d5c40c4)
+- Başkan kararları: X ve Android geri tuşunda çıkış onayı; uygunsuz cevapta ilk sefer uyarı (aynı soru yeniden, komisyon uyarı sözünü söyler), ikincisinde mülakat biter; üye sırası OLDUĞU GİBİ KALSIN (aynı üye üst üste sorabilir, düzeltme).
+- Flow'da 9 yeni kayıt (albay f013b5893 fd1b6e239 f304d4b53 f5517cf72 faeaca866, yarbay gdf8c861d g304d4b53 g5517cf72 gaeaca866): kapanış, bitirme, uyarı, "Acele etme…", albay "Bu kadar mı?". 210 kredi. Kovada + mulakat-flow.ts + ses haritalarında (a/z önekli anahtar).
+- Emülatörde ölçüldü: uyarı → aynı soru → ikinci uygunsuzda bitirme ekranı albay videosuyla (dudak farkı ≤0,05 sn), X onayı, geri tuşu onayı, "bilmiyorum" yeni metni.
+- 30 deneme (wf_d0607d7d-099) bitti: 47 risk, 3 grubun çapraz kararları. Düzeltilenler: yukarıdakiler + karne ölçümsüzken "akıcı" demiyor, "bir şey" dolgu değil, "Kısa kes" baskısında kısalık cezası yok, aynı baskı bir kez, açılış ek sorusu cevaba bakıyor, ücretsiz 6 soru sınırı "bilmiyorum ama" yolunda da korunuyor.
+- AÇIK KALANLAR (küçük): ikinci uygunsuz cevabın puan ekranında hâlâ "Bir kez daha olursa" yazıyor; çıkış onayı açıkken süre akıyor; iç soru kimliği hata bildir formunda görünüyor; konu bağı denetimi kaba; bozuk ses dosyası uyarısız sessiz geçiyor; zarf sayacı paydası küçülebiliyor. Ayrıntı: işin çıktısı journal.jsonl (subagents/workflows/wf_d0607d7d-099).
+- video-tani bayrağı (Kemalettin + başkan) hâlâ açık; kayıt gelmedi, Kemalettin "sorun yok" dedi → birkaç gün sonra kapat.
+- Deneme sunucusu yeni Flow dosyalarını _mulakat-test/icerik/mulakat/ altından verir; yeni kayıt eklenince oraya da kopyala.
+
 ## 🎤 18 ARA ÖĞLE: MÜLAKAT BÜYÜK DÜZELTME (dc05d8e, cff9a73) — OTA HERKESE GİTTİ
 - OTA: 1.0.48 1550d660, 1.0.47 f76468e4, 1.0.46 2b7e1a08 (başkan "gönder" dedi). Flow videoları herkese açık (ozellik_herkes mulakat-flow).
 - Dudak eşlemesi: ses videonun yüklenmesini bekler (≤1,5 sn), çalarken 4 Hz eşleme (uye-videosu.tsx). Emülatörde fark ≤0,1 sn, çoğu <0,05.

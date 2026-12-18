@@ -4,6 +4,11 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🎤 18 ARA ÖĞLEDEN SONRA: MÜLAKAT KOMİSYON SÖZLERİ + 30 DENEME DÜZELTMELERİ (4950524, d5c40c4)
+- 10:00 bildirimi 1029 cihaza gitti ("Mülakata hazır mısın? Hemen Dene."). Kemalettin'in video sorunu (yavaş ağda play() reddi) 73e2822 ile çözüldü.
+- X/geri tuşunda çıkış onayı; uygunsuz cevapta uyarı sonra bitirme; 9 yeni Flow kaydı (kapanış, uyarı, bitirme, düşün, albay "Bu kadar mı?").
+- 30 deneme bulgularından 10'u düzeltildi; açık kalan küçükler DEVIR.md'de.
+
 ## 🔎 18 ARA SABAH: FLOW VİDEOLARI DENETİMİ + EMÜLATÖR (6be18eb)
 - 499 video: boyut/karanlık kare/sıçrama/kadraj taraması temiz; orta kare paftaları gözle bakıldı (rütbe hep yerinde). 499 ses Whisper ile yeniden dinlendi: hepsi doğru soru; tek not "Laiklik" "layıklık" gibi okunuyor (f/g966cc554).
 - Emülatör (deneme paketi, video olay günlüğü `[uye-video]` logcat'te): normal mülakat 9 soru + zor komisyon 4 soru videoyla oynadı, hata yok.
