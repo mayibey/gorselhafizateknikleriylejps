@@ -11,6 +11,7 @@ EAS_NO_VCS=1 TMPDIR=D:/Mevzu/ortak/easbuild-tmp NODE_OPTIONS="--max-old-space-si
   eas update --branch production --message "$1" --non-interactive --clear-cache > scratchpad/ota-1048.log 2>&1 || { tail -5 scratchpad/ota-1048.log; }
 grep -E "Runtime version|Update group ID|Platform" scratchpad/ota-1048.log | head -6
 npm run icerik:tam >/dev/null
-sed -i "s/^MESAJ=.*/MESAJ=\"$1\"/" scratchpad/ota-eski-runtime.sh
+# 18 Ara: mesajda "/" olunca sed bozuluyordu, eski sürümlere gitmiyordu.
+MSG="${1//|/-}"; sed -i "s|^MESAJ=.*|MESAJ=\"$MSG\"|" scratchpad/ota-eski-runtime.sh
 bash scratchpad/ota-eski-runtime.sh | grep -E "===|group ID"
 echo BITTI
