@@ -291,17 +291,26 @@ function AnaEkran({ secim }: { secim: Secim }) {
         </Yazi>
       </Bas>
 
-      <View style={s.gelisiyor} accessible>
-        <MaterialCommunityIcons name="hammer-wrench" size={30} color={R.altinKoyu} />
+      {/* 18 Ara (başkan): küçük, kibar, dokununca öneri/hata yazma açılır. Metin başkanın seçtiği 3. seçenek, aynen. */}
+      <Bas
+        onPress={() => {
+          hafifDokun();
+          bildir('Mülakat bölümü', 'Genel');
+        }}
+        accessibilityRole="button"
+        accessibilityLabel="Desteğiniz için teşekkür ederiz. Öneri ya da hata bildirmek için açın."
+        style={s.gelisiyor}>
+        <MaterialCommunityIcons name="message-text-outline" size={22} color={R.altinKoyu} />
         <View style={s.esnek}>
-          <Yazi boyut={20} agirlik="cokKalin" renk={R.yesilKoyu}>
-            Geliştirmelerimiz devam ediyor
+          <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
+            Desteğiniz için teşekkür ederiz
           </Yazi>
-          <Yazi boyut={14.5} agirlik="yari">
-            Bu bölümü en kısa sürede en mükemmel hâline ulaştıracağız. Gördüğün hatayı aşağıdan bize yaz.
+          <Yazi boyut={13} renk={R.soluk}>
+            Bu bölüm yeni ve sürekli gelişiyor. Önerilerinizi ve gördüğünüz hataları paylaşırsanız uygulamayı birlikte daha iyi hâle getirebiliriz.
           </Yazi>
         </View>
-      </View>
+        <MaterialCommunityIcons name="chevron-right" size={20} color={R.altinKoyu} />
+      </Bas>
 
       {/* MÜLAKATA GİR üstte (17 Ara, başkan: "altta sönük kalmış, üstteki boşluğa dikkat çekecek şekilde koy") */}
       <Bas
@@ -2285,7 +2294,7 @@ const s = StyleSheet.create({
   sesHataUst: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   menuSatirOne: { minHeight: 96, paddingVertical: 18 },
   menuOne: { borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
-  gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 16, borderRadius: 20, borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
+  gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari },
   menuIkon: { width: 40, alignItems: 'center' },
   menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },
