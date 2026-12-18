@@ -45,7 +45,7 @@ import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { ORNEK_CEVAP_SESLERI } from '../assets/mulakat-cevap-sesleri';
 import { karneTopla, konusmaKarnesi } from '@/lib/mulakat-karne';
 import { bilmiyorMu, cevabiPuanla, kelimeSay, type CevapPuani, type Nokta } from '@/lib/mulakat-puan';
-import { soruDosyasi, soruSesiGetir, sorulariHazirla, uyeAta, uyeGetir, uyeleriSil, zorKomisyon, type Uye } from '@/lib/mulakat-ses';
+import { ikiUyeHazirla, soruDosyasi, soruSesiGetir, sorulariHazirla, uyeAta, uyeGetir, uyeleriSil, zorKomisyon, type Uye } from '@/lib/mulakat-ses';
 import { useMesgul } from '@/lib/mesgul';
 import { useKisiselOzellik } from '@/lib/ozellik';
 import { useUyelik } from '@/lib/uyelik-context';
@@ -1030,6 +1030,8 @@ function KomisyonIc({ secim, deneme, zor, cik, onBitti }: { secim: Secim; deneme
     }
     // GEÇ SES (başkan): bütün zarflar ve sesleri en başta hazırlanır; kişi kendini tanıtırken iner.
     sorulariHazirla([giris.soru, ZARF_DAVETI, ...GIRIS_TAKIP, ...(kapanis ? [kapanis.soru] : [])]);
+    // Komisyon sözleri (kapanış, uyarı, bitirme, düşün, "Bu kadar mı?") iki üyenin kaydıyla da önden iner.
+    ikiUyeHazirla([KAPANIS_SOZU.normal, KAPANIS_SOZU.zor, UYARI_SOZU, SONLANDI_SOZU, DUSUN_SOZU, BASKI.kisa]);
     let iptal = false;
     void zarfDagit(secim, null, null, ZARF_SECENEK * ZARF_KAPASITE).then((x) => {
       if (iptal) return;

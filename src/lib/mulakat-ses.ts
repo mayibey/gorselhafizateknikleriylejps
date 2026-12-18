@@ -10,7 +10,9 @@ import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
 import { MULAKAT_SESLERI_ZOR } from '../assets/mulakat-sesleri-zor';
 import { MULAKAT_FLOW } from '../assets/mulakat-flow';
 import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
+import { icerikAnahtari } from '@/lib/cihaz-anahtar';
 import { imzaliDinle, imzaliUnut } from '@/lib/imzali-cache';
+import { aesCoz, aesSifrele, b64ToBytes, bytesToB64 } from '@/lib/sifreleme';
 import { ozellikBellekte } from '@/lib/ozellik';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
@@ -120,12 +122,112 @@ export function soruSesiGetir(dosya: string): Promise<string | null> {
   return yeni;
 }
 
+/*
+ * VİDEO TELEFONA İNER, ŞİFRELİ DURUR (18 Ara, başkan iPhone: "görüntü dondu ama ses devam etti, kalıcı çözelim").
+ * Video internetten akarak oynuyordu; ağ bir an takılınca görüntü donuyor, önceden inmiş ses sürüyordu.
+ * Artık video da sesle birlikte önden iner. Diskte AES ile şifreli durur (anahtar telefonun güvenli kasasında),
+ * oynarken bellekte açılır ve sayfaya veri olarak verilir: oynatma sırasında ağ hiç kullanılmaz.
+ * İnmemiş videoda eski yol (imzalı adresten akış) yedek olarak kalır.
+ */
+const videoBellek = new Map<string, string>(); // dosya -> data:video/mp4;base64,...
+const VIDEO_MAX = 40; // ~8 MB
+const videoInen = new Map<string, Promise<string | null>>();
+
+function bellegeKoy(d: string, veri: string) {
+  videoBellek.delete(d);
+  videoBellek.set(d, veri);
+  if (videoBellek.size > VIDEO_MAX) {
+    const eski = videoBellek.keys().next().value;
+    if (eski) videoBellek.delete(eski);
+  }
+}
+
+async function videoIndir(d: string): Promise<string | null> {
+  if (Platform.OS === 'web') return null;
+  const sifreli = `${KLASOR}${d}.mv`;
+  try {
+    const key = await icerikAnahtari();
+    const var_ = await FileSystem.getInfoAsync(sifreli);
+    if (var_.exists && var_.size > 2000) {
+      const b64 = await FileSystem.readAsStringAsync(sifreli, { encoding: FileSystem.EncodingType.Base64 });
+      return `data:video/mp4;base64,${bytesToB64(aesCoz(b64ToBytes(b64), key))}`;
+    }
+    await FileSystem.makeDirectoryAsync(KLASOR, { intermediates: true }).catch(() => {});
+    const yol = `mulakat/${d}.mp4`;
+    for (let i = 0; i < 2; i++) {
+      const u = await adres(yol, 8000);
+      if (!u) return null;
+      const gecici = `${KLASOR}${d}.part`;
+      const x = await FileSystem.downloadAsync(u, gecici).catch(() => null);
+      if (x?.status === 200) {
+        const duz = await FileSystem.readAsStringAsync(gecici, { encoding: FileSystem.EncodingType.Base64 });
+        await FileSystem.deleteAsync(gecici, { idempotent: true }).catch(() => {});
+        if (duz.length < 2000) return null;
+        // Düz dosya diskte kalmaz; şifrelisi yazılır.
+        await FileSystem.writeAsStringAsync(sifreli, bytesToB64(aesSifrele(b64ToBytes(duz), key)), { encoding: FileSystem.EncodingType.Base64 }).catch(() => {});
+        return `data:video/mp4;base64,${duz}`;
+      }
+      await FileSystem.deleteAsync(gecici, { idempotent: true }).catch(() => {});
+      imzaliUnut(yol);
+    }
+  } catch {
+    // akışa düşülür
+  }
+  return null;
+}
+
+/** Bellekte açılmış video hazırsa hemen döner. */
+export const videoHazirMi = (d: string): string | null => {
+  const v = videoBellek.get(d);
+  if (v) bellegeKoy(d, v);
+  return v ?? null;
+};
+
+/** Videoyu indirir (ya da şifreli dosyadan açar); olmazsa null. Aynı anda tek iş: arayüz donmasın. */
+let sira: Promise<unknown> = Promise.resolve();
+export function videoGetir(d: string): Promise<string | null> {
+  const h = videoBellek.get(d);
+  if (h) return Promise.resolve(h);
+  const eski = videoInen.get(d);
+  if (eski) return eski;
+  const yeni = sira
+    .catch(() => {})
+    .then(() => new Promise((r) => setTimeout(r, 0))) // işler arasında arayüze nefes
+    .then(() => videoIndir(d))
+    .then((v) => {
+      videoInen.delete(d);
+      if (v) bellegeKoy(d, v);
+      return v;
+    });
+  sira = yeni;
+  videoInen.set(d, yeni);
+  return yeni;
+}
+
 /** Birazdan sorulacak sorular. */
 export function sorulariHazirla(sorular: string[]): void {
   for (const s of sorular) {
     const d = soruDosyasi(s);
     if (!d) continue;
     void soruSesiGetir(d);
-    if (videoVarMi(d)) kovaSesKaynak(`mulakat/${d}.mp4`);
+    if (videoVarMi(d)) {
+      kovaSesKaynak(`mulakat/${d}.mp4`); // akış yedeği için adres de hazır olsun
+      void videoGetir(d);
+    }
+  }
+}
+
+/** İki üyenin de söyleyebileceği komisyon sözleri (uyarı, kapanış…): ikisinin kaydı da önden iner. */
+export function ikiUyeHazirla(sozler: string[]): void {
+  for (const s of sozler) {
+    const k = sade(s);
+    const d = MULAKAT_SESLERI[k] ?? MULAKAT_SESLERI_ZOR[k];
+    if (!d || !flowAcik()) continue;
+    for (const on of ['f', 'g']) {
+      const x = on + d.slice(1);
+      if (!MULAKAT_FLOW.has(x)) continue;
+      void soruSesiGetir(x);
+      void videoGetir(x);
+    }
   }
 }

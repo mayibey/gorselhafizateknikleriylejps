@@ -4,11 +4,11 @@
  */
 import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import * as Speech from 'expo-speech';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
-import { soruDosyasi, soruSesiGetir, soruSesiHazirMi, videoVarMi, yarbayDosyasi } from '@/lib/mulakat-ses';
+import { soruDosyasi, soruSesiGetir, soruSesiHazirMi, videoGetir, videoHazirMi, videoVarMi, yarbayDosyasi } from '@/lib/mulakat-ses';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
 /** Hazır ses bu sürede inmezse telefonun sesi okur. */
@@ -61,7 +61,41 @@ function useKovaAdresi(yol: string | null): string | null {
 export function useSoruSesi(soru: string): SoruSesi {
   const dosya = soruDosyasi(soru);
   const videoYol = dosya && videoVarMi(dosya) ? `mulakat/${dosya}.mp4` : null;
-  const video = useKovaAdresi(videoYol);
+  // Önce telefona inmiş video (ağsız oynar); 3 sn'de inmezse imzalı adresten akış yedeği.
+  const [yerel, setYerel] = useState<string | null>(() => (dosya && videoYol ? videoHazirMi(dosya) : null));
+  const [akisa, setAkisa] = useState(false);
+  useEffect(() => {
+    setAkisa(false);
+    if (!dosya || !videoYol) return setYerel(null);
+    const h = videoHazirMi(dosya);
+    setYerel(h);
+    if (h) return;
+    let iptal = false;
+    let akista = false;
+    const z = setTimeout(() => {
+      akista = true;
+      if (!iptal) setAkisa(true);
+    }, 3000);
+    void videoGetir(dosya).then((v) => {
+      if (iptal || akista) return; // akış başladıysa sonradan inen kopyaya geçilmez (video baştan başlardı)
+      clearTimeout(z);
+      if (v) setYerel(v);
+      else setAkisa(true);
+    });
+    return () => {
+      iptal = true;
+      clearTimeout(z);
+    };
+  }, [dosya, videoYol]);
+  const akisAdresi = useKovaAdresi(videoYol && akisa && !yerel ? videoYol : null);
+  // Yerel videonun yanında akış adresi de gider: sayfa yerel kopyayı açamazsa (ör. eski iPhone) akışa geçer.
+  // Adres sonradan gelse de değer değişmez (değişse video baştan yüklenirdi).
+  const yerelVideo = useMemo(() => {
+    if (!yerel || !videoYol) return null;
+    const k = kovaSesKaynak(videoYol);
+    return `${yerel}\n${k && typeof k !== 'number' ? k.uri : ''}`;
+  }, [yerel, videoYol]);
+  const video = yerelVideo ?? akisAdresi;
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);
   const [acik, setAcik] = useState(true);
