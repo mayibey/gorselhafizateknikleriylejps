@@ -25,15 +25,31 @@ const hazir = new Map<string, string>();
 let zor = false;
 export const zorKomisyon = { acik: () => zor, ayarla: (v: boolean) => void (zor = v) };
 
+/**
+ * İKİ ÜYE (18 Ara, başkan: "hep albay soruyor, kadın da gelsin, tek kişi sormasın"): mülakat akışı her soruya
+ * soracak üyeyi atar. Atanmamışsa normal komisyonda albay, zorda yarbay sorar. 247 sorunun ikisi de kayıtlı.
+ */
+export type Uye = 'albay' | 'yarbay';
+const uyeler = new Map<string, Uye>();
+const sade = (soru: string) => soru.replace(/ \([^)]*\)$/, '');
+export const uyeAta = (soru: string, u: Uye) => void uyeler.set(sade(soru), u);
+export const uyeleriSil = () => uyeler.clear();
+export const uyeGetir = (soru: string): Uye => uyeler.get(sade(soru)) ?? (zor ? 'yarbay' : 'albay');
+
 // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
 export const soruDosyasi = (soru: string): string | undefined => {
-  const k = soru.replace(/ \([^)]*\)$/, '');
-  const d = (zor ? MULAKAT_SESLERI_ZOR[k] : undefined) ?? MULAKAT_SESLERI[k];
+  const k = sade(soru);
+  const yarbay = (uyeler.get(k) ?? (zor ? 'yarbay' : 'albay')) === 'yarbay';
+  const d = (yarbay ? MULAKAT_SESLERI_ZOR[k] : undefined) ?? MULAKAT_SESLERI[k] ?? MULAKAT_SESLERI_ZOR[k];
   if (!d || !flowAcik()) return d;
-  // FLOW (18 Ara): ses ve video aynı kayıttan; albay a→f, yarbay z→g. Hazır değilse eski ses kalır.
-  const f = (d[0] === 'z' ? 'g' : 'f') + d.slice(1);
-  return MULAKAT_FLOW.has(f) ? f : d;
+  // FLOW (18 Ara): ses ve video aynı kayıttan; albay f, yarbay g. İstenen üyenin kaydı yoksa öteki sorar.
+  const iste = (yarbay ? 'g' : 'f') + d.slice(1);
+  const obur = (yarbay ? 'f' : 'g') + d.slice(1);
+  return MULAKAT_FLOW.has(iste) ? iste : MULAKAT_FLOW.has(obur) ? obur : d;
 };
+
+/** Bu dosyayı yarbay (kadın üye) mı sorar? */
+export const yarbayDosyasi = (d: string | undefined) => !!d && (d[0] === 'g' || d[0] === 'z');
 
 /** Flow videoları bayrağı (önce başkan ve ekip). Mülakat ekranı açılırken bayrak çözülür. */
 export const flowAcik = () => ozellikBellekte('mulakat-flow');

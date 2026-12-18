@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
-import { soruDosyasi, soruSesiGetir, soruSesiHazirMi, videoVarMi } from '@/lib/mulakat-ses';
+import { soruDosyasi, soruSesiGetir, soruSesiHazirMi, videoVarMi, yarbayDosyasi } from '@/lib/mulakat-ses';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
 /** Hazır ses bu sürede inmezse telefonun sesi okur. */
@@ -31,6 +31,8 @@ export type SoruSesi = {
   konum: () => number;
   /** Video oynamaya hazır olunca çağrılır (KonusanUye); ses videoyu bekler ki dudaklar sese uysun. */
   videoHazir: () => void;
+  /** Soruyu yarbay (kadın üye) soruyor; yüz buna göre seçilir. */
+  yarbay: boolean;
 };
 
 /** Ses, videonun yüklenmesini en çok bu kadar bekler; video sonra gelirse sese yetişir. */
@@ -184,5 +186,6 @@ export function useSoruSesi(soru: string): SoruSesi {
     video,
     konum: () => calar.currentTime,
     videoHazir,
+    yarbay: yarbayDosyasi(dosya),
   };
 }

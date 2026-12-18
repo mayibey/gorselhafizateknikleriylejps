@@ -18,7 +18,7 @@ const YEDEK = require('../../../assets/images/mulakat-yarbay.webp');
 const FLOW_ANA = require('../../../assets/images/mulakat-albay-flow.webp');
 const FLOW_YEDEK = require('../../../assets/images/mulakat-yarbay-flow.webp');
 
-export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir }: { yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number; /** Video oynamaya hazır; ses bunu bekler. Video gösterilmeyecekse hemen çağrılır. */ onVideoHazir?: () => void }) {
+export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir, yarbay }: { /** Soruyu yarbay soruyor (iki üye sırayla sorar). */ yarbay?: boolean; yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number; /** Video oynamaya hazır; ses bunu bekler. Video gösterilmeyecekse hemen çağrılır. */ onVideoHazir?: () => void }) {
   const [nefes] = useState(() => new Animated.Value(0));
   const [duragan, setDuragan] = useState(false);
   useEffect(() => {
@@ -38,7 +38,7 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir
   }, [duragan, nefes]);
 
   // Zor komisyonda soruyu yarbay sorar; videosu varsa onda da oynar.
-  const kadin = yedek || zorKomisyon.acik();
+  const kadin = yedek || (yarbay ?? zorKomisyon.acik());
   const flow = flowAcik();
   const u = kadin ? (flow ? FLOW_YEDEK : YEDEK) : flow ? FLOW_ANA : ANA;
   const videoVar = !!video && !yedek && !duragan && Platform.OS !== 'web';

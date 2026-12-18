@@ -128,13 +128,13 @@ export function TanitimFormu({
         : RUTBE_SECENEK.astsubay;
   if (mod === "yukleniyor")
     return (
-      <YeniSayfa baslik="Kendini tanıtma metnin" onGeri={() => router.back()}>
+      <YeniSayfa devam="Devamı aşağıda" baslik="Kendini tanıtma metnin" onGeri={() => router.back()}>
         {null}
       </YeniSayfa>
     );
   if (mod === "metin")
     return (
-      <YeniSayfa
+      <YeniSayfa devam="Devamı aşağıda"
         key="metin"
         baslik="Kendini tanıtma metnin"
         alt="Komisyona kendini böyle tanıt"
@@ -177,7 +177,7 @@ export function TanitimFormu({
       </YeniSayfa>
     );
   return (
-    <YeniSayfa
+    <YeniSayfa devam="Devamı aşağıda"
       key="form"
       baslik="Kendini tanıtma metnin"
       alt="Bilgilerini yaz"

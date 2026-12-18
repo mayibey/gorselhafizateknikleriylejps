@@ -25,7 +25,8 @@ export type CevapPuani = {
    * 18 Ara (başkan): "bilmiyorum" diyene "Bu kadar mı? Biraz daha açar mısın?" sorulmaz; uygunsuz ya da dalga geçen
    * cevapta komisyon mülakatı bitirir. Akış bu işarete bakar.
    */
-  durum?: 'bilmiyor' | 'uygunsuz';
+  /** deniyor: "bilmiyorum" dedi ama bir şeyler eklemeye çalıştı; komisyon "biraz daha açar mısın" der. */
+  durum?: 'bilmiyor' | 'uygunsuz' | 'deniyor';
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);
@@ -67,7 +68,12 @@ const UYGUNSUZ = /(^| )(amk|aq|amına|amina|amcık|amcik|siktir\S*|sikerim|sikey
 const BILMIYOR = /(^| )(bilmiyor\S*|bilemiyor\S*|hatırlamıyor\S*|hatırlayamıyor\S*|aklıma gelmiyor|fikrim yok|bilgim yok|bilmem|emin değilim|pas|pas geçiyorum|cevap veremeyeceğim|cevap veremem)(?= |$)/;
 
 /** Kısa "bilmiyorum, hatırlamıyorum, pas" cevabı. */
-export const bilmiyorMu = (m: string) => kelimeler(m).length > 0 && kelimeler(m).length <= 8 && BILMIYOR.test(duz(m));
+export const bilmiyorMu = (m: string) => kelimeler(m).length > 0 && kelimeler(m).length <= 8 && BILMIYOR.test(duz(m)) && bilmiyorSonrasi(m).length < 2;
+/** "Bilmiyorum" ve nezaket sözleri çıkınca kalan kelimeler: iki ve fazlası, kişinin bir şey söylemeye çalıştığını gösterir. */
+const BOS_SOZ = new Set('bilmiyorum bilmiyorum bilemiyorum hatırlamıyorum hatırlayamıyorum aklıma gelmiyor fikrim yok bilgim yok bir bilmem emin değilim pas geçiyorum cevap veremeyeceğim veremem komutanım komutan efendim açıkçası maalesef şu an şuan bunu bu konuyu konuda konuyla ben de ki ama yani şey işte hani tam olarak pek'.split(' '));
+const bilmiyorSonrasi = (m: string) => kelimeler(m).filter((w) => !BOS_SOZ.has(w) && !/^(bilmiyor|bilemiyor|hatırla|emin)/.test(w));
+/** "Bilmiyorum ama ..." deyip bir şey eklemeye çalışan. */
+export const deniyorMu = (m: string) => BILMIYOR.test(duz(m)) && bilmiyorSonrasi(m).length >= 2 && kelimeler(m).length <= 25;
 
 /** Değerlendirecek bir şey yoksa (ne yazı ne ses ölçümü) null döner. */
 export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null, ornek = '', soru = ''): CevapPuani | null {
@@ -96,6 +102,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       ekle: ekleBilgi,
       durum: 'bilmiyor',
     };
+  const deniyor = deniyorMu(cevap);
   // Bilgi sorusuna tek sözle de doğru cevap verilebilir ("Ağrı Dağı").
   const yazili = n >= (bilgi ? 1 : 3);
   if (!yazili && !olcum) return null;
@@ -173,5 +180,5 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
       : bagsiz ? 'Cevabın sorudan uzaklaştı. Soruyu yeniden dinle, doğrudan ona cevap ver.'
       : !bilgi ? (toplam >= 95 ? 'Çok iyi anlattın. Komisyonun karşısında da böyle anlat.' : toplam >= 85 ? 'Anlatışın iyi.' : toplam >= 60 ? 'Anlatışın fena değil, eksikleri tamamla.' : 'Anlatışını toparla, sonra yeniden anlat.')
       : toplam >= 85 ? 'Çok iyi. Komisyonun karşısında da böyle anlat.' : toplam >= 65 ? 'İyi bir cevap, küçük eksikleri var.' : toplam >= 40 ? 'Temeli var, eksik kalanları tamamla.' : 'Örneğe bak, sonra yeniden anlat.';
-  return { toplam, etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı', soz, guclu, eksik, ekle };
+  return { toplam, etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı', soz, guclu, eksik, ekle, ...(deniyor ? { durum: 'deniyor' as const } : {}) };
 }
