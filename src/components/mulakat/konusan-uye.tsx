@@ -4,12 +4,13 @@
  * Konuşan videosu hazırsa soru sorulurken resmin üstünde o oynar (uye-videosu.tsx); başkan bu videoyu beğendi.
  * "Hareketi azalt" açıksa tamamen durağandır.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, Platform, StyleSheet, View } from 'react-native';
 
 import { UyeVideosu } from '@/components/mulakat/uye-videosu';
 import { R } from '@/components/yeni-ui/ortak';
 import { flowAcik, zorKomisyon } from '@/lib/mulakat-ses';
+import { taniAcik, taniBasla, taniEkle, taniGonder, type Tani } from '@/lib/video-tani';
 
 // 17 Ara (başkan): soruları videodaki rütbeli yüzler sorar; albay normal, yarbay zor komisyonda.
 const ANA = require('../../../assets/images/mulakat-albay.webp');
@@ -42,6 +43,15 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir
   const flow = flowAcik();
   const u = kadin ? (flow ? FLOW_YEDEK : YEDEK) : flow ? FLOW_ANA : ANA;
   const videoVar = !!video && !yedek && !duragan && Platform.OS !== 'web';
+  // Tanı (yalnız ekip, 'video-tani' bayrağı): bu kartın video durumu.
+  const tani = useRef<Tani | null>(taniAcik() ? taniBasla() : null);
+  useEffect(() => {
+    taniEkle(tani.current, `durum kadin=${kadin} flow=${flow} yedek=${yedek} duragan=${duragan} video=${video ? video.split('?')[0].slice(-16) : 'YOK'}`);
+  }, [kadin, flow, yedek, duragan, video]);
+  useEffect(() => {
+    taniEkle(tani.current, `konusuyor=${konusuyor}`);
+  }, [konusuyor]);
+  useEffect(() => () => taniGonder(tani.current, 'konusan-uye'), []);
   // Video gösterilmeyecekse ses onu beklemesin.
   useEffect(() => {
     if (!videoVar) onVideoHazir?.();
@@ -54,7 +64,7 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir
       {/* Nefes katmanının dışında: video kendi hareketini taşır, büyüyüp küçülmesin. */}
       {videoVar && video ? (
         <View style={s.resim} pointerEvents="none">
-          <UyeVideosu key={video} url={video} oynuyor={konusuyor} konum={konum} onYuklendi={onVideoHazir} />
+          <UyeVideosu key={video} url={video} oynuyor={konusuyor} konum={konum} onYuklendi={onVideoHazir} onOlay={(m) => taniEkle(tani.current, m)} />
         </View>
       ) : null}
     </View>

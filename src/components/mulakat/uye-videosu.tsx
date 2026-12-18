@@ -17,7 +17,7 @@ const sayfa = (url: string, gunluk: boolean) => `<!doctype html><html><head><met
 var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postMessage(m)},yk=false;v.muted=true;
 function yuklendi(){if(!yk&&v.readyState>=3){yk=true;h('yuklendi')}}
 function hedef(k,t){return k+Math.max(0,Date.now()-t)/1000}
-function basla(k,t){v.playbackRate=1;try{v.currentTime=hedef(k,t)}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){h('son')})}
+function basla(k,t){v.playbackRate=1;try{v.currentTime=hedef(k,t)}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(e){h('red:'+(e&&e.name)+' rs'+v.readyState+' ns'+v.networkState);h('son')})}
 function es(k,t){if(v.paused||v.ended)return;var f=hedef(k,t)-v.currentTime;${gunluk ? "h('fark:'+f.toFixed(3));" : ''}if(Math.abs(f)>0.25){try{v.currentTime=hedef(k,t)}catch(e){}v.playbackRate=1}else if(Math.abs(f)>0.04){v.playbackRate=f>0?1.12:0.9}else v.playbackRate=1}
 function dur(){v.pause();v.playbackRate=1;h('son')}
 v.addEventListener('timeupdate',function(){if(!v.paused&&v.currentTime>0)h('oynuyor')});
@@ -26,16 +26,19 @@ v.addEventListener('ended',function(){h('son')});v.addEventListener('error',func
 try{v.load()}catch(e){}h('hazir');setTimeout(function(){h('hazir')},300);yuklendi();
 </script></body></html>`;
 
-export function UyeVideosu({ url, oynuyor, konum, onYuklendi }: { url: string; oynuyor: boolean; /** Sesin o anki yeri, saniye. */ konum: () => number; /** Video oynamaya hazır (ses bunu bekler). */ onYuklendi?: () => void }) {
+export function UyeVideosu({ url, oynuyor, konum, onYuklendi, onOlay }: { /** Tanı için sayfa olayları. */ onOlay?: (m: string) => void; url: string; oynuyor: boolean; /** Sesin o anki yeri, saniye. */ konum: () => number; /** Video oynamaya hazır (ses bunu bekler). */ onYuklendi?: () => void }) {
   const web = useRef<WebView>(null);
   const [hazir, setHazir] = useState(false);
   const [gorunur] = useState(() => new Animated.Value(0));
   const kaynak = useMemo(() => ({ html: sayfa(url, GUNLUK), baseUrl: '' }), [url]);
   const konumRef = useRef(konum);
   const yukRef = useRef(onYuklendi);
+  const onOlayRef = useRef(onOlay);
+  const ilkOynuyor = useRef(false);
   useEffect(() => {
     konumRef.current = konum;
     yukRef.current = onYuklendi;
+    onOlayRef.current = onOlay;
   });
   const yer = () => `${Math.max(0, konumRef.current() || 0).toFixed(3)},${Date.now()}`;
   useEffect(() => {
@@ -60,13 +63,25 @@ export function UyeVideosu({ url, oynuyor, konum, onYuklendi }: { url: string; o
         onMessage={(e) => {
           const m = e.nativeEvent.data;
           if (GUNLUK) console.warn('[uye-video]', m, url.slice(-30));
+          if (m !== 'oynuyor' && !m.startsWith('fark:')) onOlayRef.current?.(m);
           // Sayfadan gelen her haber sayfanın çalıştığını gösterir; ilk "hazir" haberi bazen köprü kurulmadan gidip kayboluyor (18 Ara emülatör).
           setHazir(true);
           if (m === 'yuklendi') yukRef.current?.();
           else if (m === 'hazir' || m.startsWith('fark:')) return;
-          else goster(m === 'oynuyor' ? 1 : 0);
+          else {
+            if (m === 'oynuyor' && !ilkOynuyor.current) {
+              ilkOynuyor.current = true;
+              onOlayRef.current?.('ilk-oynuyor');
+            }
+            goster(m === 'oynuyor' ? 1 : 0);
+          }
         }}
-        onError={() => yukRef.current?.()}
+        onError={(e) => {
+          onOlayRef.current?.(`webview-hata ${e.nativeEvent.description ?? ''}`.slice(0, 120));
+          yukRef.current?.();
+        }}
+        onRenderProcessGone={() => onOlayRef.current?.('render-sureci-oldu')}
+        onContentProcessDidTerminate={() => onOlayRef.current?.('icerik-sureci-oldu')}
         allowsInlineMediaPlayback
         mediaPlaybackRequiresUserAction={false}
         scrollEnabled={false}
