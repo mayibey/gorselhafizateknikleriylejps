@@ -2,6 +2,12 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🎬 18 ARA SABAH: FLOW VİDEOLARI BAĞLANDI (5393ae6, bayraklı)
+- Flow ile 499 soru hazır ve kovada: albay 247 (`mulakat/f<id>`), yarbay/zor 252 (`mulakat/g<id>`). Liste `scratchpad/mulakat-video/flow/yuklenen.json`, üretim betiği `flow/isle.py`. Kalan Flow kredisi 1.604.
+- Uygulama: `mulakat-flow` bayrağı açıksa `soruDosyasi` a→f, z→g verir (`src/assets/mulakat-flow.ts`); duran yüz resmi video son karesinden (`assets/images/mulakat-*-flow.webp`). Bayrak 6 hesapta (başkan + ekip, ozellik_kisi; yedek `scratchpad/_ozellik_kisi-yedek-18ara.json`).
+- OTA: 1.0.48 b6bcad81, 1.0.47 05a579fc, 1.0.46 f1f48133. Telefonda DOĞRULANMADI. Herkese açmak: "yay" → ozellik_herkes'e `mulakat-flow`.
+- Bilinen: Flow kameraları klip klip biraz farklı, video başlarken küçük kayma olabilir. Ek soru/kapanış sözleri eski seste kaldı (Flow yalnız soruları kapsıyor).
+
 ## 🧪 18 ARA GECE: EMÜLATÖRDE MÜLAKAT DENEMESİ + DÜZELTMELER (3fd6048, OTA herkese)
 - Emülatörde mikrofon yok: deneme paketine sahte konuşma tanıma (`src/lib/sahte-tanima.ts`, yalnız `_testapk.sh`'te `EXPO_PUBLIC_SAHTE_TANIMA=1`). Konuşma = `D:/Mevzu/JSPS/_mulakat-test/kuyruk.txt`'e cümle yazmak; deneme sunucusu `/sahte-konusma` verir. Emülatör `-no-audio` ile açılır.
 - Normal + zor mülakat baştan sona denendi, ücretsiz kullanıcı (3 hak, zor kilitli, premium sayfası) denendi.
