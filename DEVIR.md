@@ -6,6 +6,8 @@
 - Başkan iPhone 5G'de "görüntü dondu, ses devam etti". Neden: video akışla oynuyordu, ses önden inmişti.
 - Artık video da önden iner (mulakat-ses.ts videoGetir, tek tek sırayla), diskte cacheDirectory/mulakat/<dosya>.mv AES şifreli; oynarken data → sayfada Blob. Yerel açılmazsa sayfa akış adresine geçer; akışta 0,75 sn takılınca sesin yerine atlar.
 - Emülatörde ölçüldü (internet kapalı, yeniden açılış). iPhone'da ÖLÇÜLMEDİ: başkandan dönüş bekleniyor.
+- db99d86 (OTA herkese): başkan iPhone'da yine "ses önce, adam donuyor". Kök: ses önce başlıyordu, 0,25 sn sapmada video atlatılıyordu; tam kare 2 sn'de bir olduğundan iPhone her atlamada donuyordu (döngü). Artık ses videonun "yuklendi" haberini bekler (≤5 sn), ikisi birlikte baştan başlar, eşleme hızla (0,8-1,25), atlama yalnız >1,5 sn ve 3 sn'de bir. Emülatörde fark 0,01-0,09, atlama yok. REDDEDİLEN: sesi videonun yerine atlatarak başlatmak (ses geç kaldı, fark 0,3 sn).
+- Hâlâ donarsa sıradaki adım: videoları her 0,5 sn'de tam kareyle yeniden kodlamak (isle.py, -g 12) ya da sesi videonun içine gömmek (iOS ses oturumu riski).
 
 ## 🎤 18 ARA ÖĞLEDEN SONRA: MÜLAKAT 30 DENEME DÜZELTMELERİ + KOMİSYON SÖZLERİ (4950524, d5c40c4)
 - Başkan kararları: X ve Android geri tuşunda çıkış onayı; uygunsuz cevapta ilk sefer uyarı (aynı soru yeniden, komisyon uyarı sözünü söyler), ikincisinde mülakat biter; üye sırası OLDUĞU GİBİ KALSIN (aynı üye üst üste sorabilir, düzeltme).
