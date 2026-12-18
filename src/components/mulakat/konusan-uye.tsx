@@ -19,7 +19,7 @@ const YEDEK = require('../../../assets/images/mulakat-yarbay.webp');
 const FLOW_ANA = require('../../../assets/images/mulakat-albay-flow.webp');
 const FLOW_YEDEK = require('../../../assets/images/mulakat-yarbay-flow.webp');
 
-export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir, yarbay }: { /** Soruyu yarbay soruyor (iki üye sırayla sorar). */ yarbay?: boolean; yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number; /** Video oynamaya hazır; ses bunu bekler. Video gösterilmeyecekse hemen çağrılır. */ onVideoHazir?: () => void }) {
+export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir, yarbay }: { /** Soruyu yarbay soruyor (iki üye sırayla sorar). */ yarbay?: boolean; yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number; /** Video oynamaya hazır; ses bunu bekler. Video gösterilmeyecekse hemen çağrılır. */ onVideoHazir?: (sn?: number) => void }) {
   const [nefes] = useState(() => new Animated.Value(0));
   const [duragan, setDuragan] = useState(false);
   useEffect(() => {
@@ -53,9 +53,11 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir
   }, [konusuyor]);
   useEffect(() => () => taniGonder(tani.current, 'konusan-uye'), []);
   // Video gösterilmeyecekse ses onu beklemesin.
+  // Ses, soru başlarken (konusuyor) videoyu bekler; video yoksa hemen bırakılır.
   useEffect(() => {
-    if (!videoVar) onVideoHazir?.();
-  }, [videoVar, onVideoHazir]);
+    // Video henüz inmediyse (adres yok) beklenir: hook 3 sn'de akışa geçer, ses en çok 5 sn bekler.
+    if (yedek || duragan || Platform.OS === 'web') onVideoHazir?.();
+  }, [yedek, duragan, onVideoHazir]);
   return (
     <View style={[s.kap, kucuk && s.kucuk]} accessible accessibilityLabel={konusuyor ? 'Komisyon üyesi soruyu soruyor' : 'Komisyon üyesi seni dinliyor'}>
       <Animated.View style={[s.resim, { transform: [{ scale: nefes.interpolate({ inputRange: [0, 1], outputRange: [1, 1.012] }) }] }]}>

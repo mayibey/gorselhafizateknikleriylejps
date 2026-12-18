@@ -30,13 +30,13 @@ export type SoruSesi = {
   /** Çalan sesin yeri, saniye. */
   konum: () => number;
   /** Video oynamaya hazır olunca çağrılır (KonusanUye); ses videoyu bekler ki dudaklar sese uysun. */
-  videoHazir: () => void;
+  videoHazir: (sn?: number) => void;
   /** Soruyu yarbay (kadın üye) soruyor; yüz buna göre seçilir. */
   yarbay: boolean;
 };
 
 /** Ses, videonun yüklenmesini en çok bu kadar bekler; video sonra gelirse sese yetişir. */
-const VIDEO_BEKLE_MS = 1500;
+const VIDEO_BEKLE_MS = 5000;
 
 /** Kovadaki dosyanın adresi; imzalı adres gelince dolar. */
 function useKovaAdresi(yol: string | null): string | null {
@@ -105,15 +105,15 @@ export function useSoruSesi(soru: string): SoruSesi {
   const no = useRef(0);
   const temizle = useRef<(() => void) | null>(null);
   const videoYuklu = useRef(!videoYol);
-  const videoBekleyen = useRef<(() => void) | null>(null);
+  const videoBekleyen = useRef<((sn?: number) => void) | null>(null);
   useEffect(() => {
     videoYuklu.current = !videoYol;
   }, [videoYol]);
-  const videoHazir = useCallback(() => {
+  const videoHazir = useCallback((sn?: number) => {
     videoYuklu.current = true;
     const f = videoBekleyen.current;
     videoBekleyen.current = null;
-    f?.();
+    f?.(sn);
   }, []);
 
   const durdur = useCallback(() => {
@@ -171,7 +171,10 @@ export function useSoruSesi(soru: string): SoruSesi {
         setTur('hazir');
         calar.play();
       };
-      if (videoYuklu.current) return oynat();
+      // HAZIR OLMADAN BAŞLAMAZ (18 Ara, başkan iPhone: "ses önce geliyor, görüntü sonra, donuyor"): video telefonda
+      // oynamaya hazır olana kadar (UyeVideosu 'yuklendi') ses de başlamaz, en çok 5 sn beklenir. Hazır olunca ses çalar,
+      // video aynı anda baştan oynar (atlamadan); küçük fark hızla kapanır. Videosu olmayan soruda ses hemen çalar.
+      if (!videoYol || videoYuklu.current) return oynat();
       videoBekleyen.current = oynat;
       bekle = setTimeout(oynat, VIDEO_BEKLE_MS);
     };
@@ -218,7 +221,8 @@ export function useSoruSesi(soru: string): SoruSesi {
     sus,
     acKapa,
     video,
-    konum: () => calar.currentTime,
+    // Ses henüz çalmıyorsa -1: video sese göre ayarlanmaz.
+    konum: () => (calar.playing ? calar.currentTime : -1),
     videoHazir,
     yarbay: yarbayDosyasi(dosya),
   };

@@ -11,6 +11,9 @@
  * 3) (18 Ara, Kemalettin gerçek Android: "bir soruda kadın, öbüründe erkek resim olarak kalıyor") Yavaş ağda video
  *    yüklenirken play() reddedilince video bir daha denenmiyor, resim kalıyordu. Artık ses çaldıkça, video
  *    durmuşsa ve oynayacak kadar indiyse yeniden başlatılır.
+ * 5) (18 Ara öğlen, başkan iPhone: "ses önce geliyor, adam donuyor, bekliyor") Videolarda tam kare 2 sn'de bir;
+ *    iPhone her atlamada donuyordu, sapma büyüyünce yine atlanıyordu. Artık önce video başlar, ilk karesi ilerleyince
+ *    ses girer ('basladi'); eşleme hızla yapılır (0,8-1,25), atlama yalnız 1,5 sn'den büyük sapmada, 3 sn'de bir.
  * 4) (18 Ara, başkan iPhone: "görüntü dondu, ses devam etti") Video artık telefona önden iner ve sayfaya veri olarak
  *    verilir (lib/mulakat-ses.ts videoGetir); ağ yoktur, donmaz. Akış yedeğinde video ilerlemez görünürse
  *    (0,75 sn aynı karede) sesin yerine atlayıp yeniden başlatılır.
@@ -20,25 +23,26 @@ import { Animated, StyleSheet } from 'react-native';
 import { WebView } from 'react-native-webview';
 
 const sayfa = (url: string, gunluk: boolean) => `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;background:transparent;overflow:hidden}video{width:100%;height:100%;object-fit:cover;display:block}</style></head><body><video id="v" muted playsinline webkit-playsinline preload="auto" disablepictureinpicture></video><script>
-var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postMessage(m)},yk=false,ist=false,son=-1,ayni=0;v.muted=true;
+var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postMessage(m)},yk=false,ist=false,bekle=false,sonAtla=0;v.muted=true;
 var K=${JSON.stringify(url)},Y='',n=K.indexOf('\\n');if(n>=0){Y=K.slice(n+1);K=K.slice(0,n)}
 function yedege(){if(!Y)return;h('yedege');var y=Y;Y='';v.src=y;try{v.load()}catch(e){}}
 if(K.indexOf('data:')===0){try{var b=atob(K.slice(K.indexOf(',')+1)),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);b=null;v.src=URL.createObjectURL(new Blob([a],{type:'video/mp4'}));h('yerel')}catch(e){h('yerel-hata');Y=Y||K;yedege()}}else v.src=K;K=null;
 function yuklendi(){if(!yk&&v.readyState>=3){yk=true;h('yuklendi')}}
 function hedef(k,t){return k+Math.max(0,Date.now()-t)/1000}
 function oyna(){var p=v.play();if(p&&p.catch)p.catch(function(e){h('red:'+(e&&e.name)+' rs'+v.readyState+' ns'+v.networkState)})}
-function basla(k,t){ist=true;v.playbackRate=1;try{v.currentTime=hedef(k,t)}catch(e){}oyna()}
-function es(k,t){if(!ist||v.ended)return;if(v.paused){if(v.readyState>=2){try{v.currentTime=hedef(k,t)}catch(e){}oyna()}return}
-if(v.currentTime===son){if(++ayni>=3){ayni=0;h('takildi rs'+v.readyState);try{v.currentTime=hedef(k,t)}catch(e){}oyna()}}else{ayni=0;son=v.currentTime}
-var f=hedef(k,t)-v.currentTime;${gunluk ? "h('fark:'+f.toFixed(3));" : ''}if(Math.abs(f)>0.25){try{v.currentTime=hedef(k,t)}catch(e){}v.playbackRate=1}else if(Math.abs(f)>0.04){v.playbackRate=f>0?1.12:0.9}else v.playbackRate=1}
-function dur(){ist=false;v.pause();v.playbackRate=1;h('son')}
-v.addEventListener('timeupdate',function(){if(!v.paused&&v.currentTime>0)h('oynuyor')});
+function basla(k,t){if(ist&&!v.paused&&!v.ended)return;ist=true;bekle=true;v.playbackRate=1;var h0=k<0?0:hedef(k,t);if(h0<0.6)h0=0;if(v.ended||Math.abs(v.currentTime-h0)>0.6){try{v.currentTime=h0}catch(e){}}oyna()}
+function es(k,t){if(!ist||v.ended||k<0.05)return;if(v.paused){if(v.readyState>=2)oyna();return}
+var f=hedef(k,t)-v.currentTime;${gunluk ? "h('fark:'+f.toFixed(3));" : ''}
+if(Math.abs(f)>1.5&&Date.now()-sonAtla>3000){sonAtla=Date.now();try{v.currentTime=hedef(k,t)}catch(e){}v.playbackRate=1}
+else if(Math.abs(f)>0.04){v.playbackRate=f>0?(f>0.4?1.25:1.1):(f<-0.4?0.8:0.9)}else v.playbackRate=1}
+function dur(){ist=false;bekle=false;v.pause();v.playbackRate=1;h('son')}
+v.addEventListener('timeupdate',function(){if(!v.paused&&v.currentTime>0){if(bekle){bekle=false;h('basladi:'+v.currentTime.toFixed(3))}h('oynuyor')}});
 v.addEventListener('canplay',yuklendi);v.addEventListener('canplaythrough',yuklendi);v.addEventListener('loadeddata',yuklendi);
 v.addEventListener('ended',function(){h('son')});v.addEventListener('error',function(){h('hata:'+(v.error?v.error.code:'?'));yedege()});
 try{v.load()}catch(e){}h('hazir');setTimeout(function(){h('hazir')},300);yuklendi();
 </script></body></html>`;
 
-export function UyeVideosu({ url, oynuyor, konum, onYuklendi, onOlay }: { /** Tanı için sayfa olayları. */ onOlay?: (m: string) => void; url: string; oynuyor: boolean; /** Sesin o anki yeri, saniye. */ konum: () => number; /** Video oynamaya hazır (ses bunu bekler). */ onYuklendi?: () => void }) {
+export function UyeVideosu({ url, oynuyor, konum, onYuklendi, onOlay }: { /** Tanı için sayfa olayları. */ onOlay?: (m: string) => void; url: string; oynuyor: boolean; /** Sesin o anki yeri, saniye. */ konum: () => number; /** Video oynamaya başladı; sn videonun yeri (ses oradan girer). */ onYuklendi?: (sn?: number) => void }) {
   const web = useRef<WebView>(null);
   const [hazir, setHazir] = useState(false);
   const [gorunur] = useState(() => new Animated.Value(0));
@@ -78,7 +82,9 @@ export function UyeVideosu({ url, oynuyor, konum, onYuklendi, onOlay }: { /** Ta
           if (m !== 'oynuyor' && !m.startsWith('fark:')) onOlayRef.current?.(m);
           // Sayfadan gelen her haber sayfanın çalıştığını gösterir; ilk "hazir" haberi bazen köprü kurulmadan gidip kayboluyor (18 Ara emülatör).
           setHazir(true);
-          if (m === 'yuklendi') yukRef.current?.();
+          // Ses, video gerçekten oynamaya başlayınca girer; video açılamazsa beklemez.
+          if (m === 'yuklendi' || m.startsWith('hata:')) yukRef.current?.();
+          if (m === 'yuklendi' || m.startsWith('basladi')) return;
           else if (m === 'hazir' || m === 'yerel' || m === 'yedege' || m.startsWith('fark:') || m.startsWith('takildi')) return;
           else {
             if (m === 'oynuyor' && !ilkOynuyor.current) {
