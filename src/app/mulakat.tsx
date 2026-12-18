@@ -907,7 +907,31 @@ function ekKart(k: MulakatSorusu, t: string): MulakatSorusu {
  * TEK TİP MÜLAKAT (17 Ara). Açılış, tek zarf (içinde 5 soru, ücretsizde 3), kapanış; sonunda karne.
  * EK SORU (premium, 17 Ara, başkan): her cevaptan sonra komisyon araya girip bir ek soru sorar, gerçek mülakattaki gibi.
  */
-function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean; zor?: boolean }) {
+/**
+ * X İLE ÇIKIŞ ONAYI (18 Ara, başkan kararı): mülakatın ortasında X'e basan aday cevaplarını sorulmadan kaybediyordu.
+ */
+function KomisyonAkisi(p: { secim: Secim; deneme?: boolean; zor?: boolean }) {
+  const [sor, setSor] = useState(false);
+  return (
+    <>
+      <KomisyonIc {...p} cik={() => setSor(true)} />
+      <Pencere acik={sor} onKapat={() => setSor(false)} orta baslik="Mülakattan çıkmak istiyor musun?">
+        <Yazi boyut={15} renk={R.metin} style={s.metin}>
+          Çıkarsan bu mülakatta verdiğin cevaplar ve puanın kaybolur.
+        </Yazi>
+        <View style={s.ikili}>
+          <Dugme tur="ikinci" metin="Çık" onPress={() => {
+            setSor(false);
+            anaya();
+          }} style={s.esnek} />
+          <Dugme metin="Devam et" onPress={() => setSor(false)} style={s.esnek} />
+        </View>
+      </Pencere>
+    </>
+  );
+}
+
+function KomisyonIc({ secim, deneme, zor, cik }: { secim: Secim; deneme?: boolean; zor?: boolean; cik: () => void }) {
   const { premium } = useUyelik();
   // Zor komisyon: ses, yüz ve süreler ilk çizimden önce ayarlanır; akıştan çıkınca normale döner.
   useState(() => zorKomisyon.ayarla(!!zor));
@@ -937,7 +961,19 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   const kayit = useRef<{ k: MulakatSorusu[]; p: (CevapPuani | null)[] }>({ k: [], p: [] });
   const [, setSayi] = useState(0);
   const [bitti, setBitti] = useState(false);
-  const [ek, setEk] = useState<{ kart: MulakatSorusu; onceki: string; sonra: (lp: (CevapPuani | null)[]) => void } | null>(null);
+  const [ek, setEk] = useState<{ kart: MulakatSorusu; onceki: string; sonra: (lp: (CevapPuani | null)[]) => void; alt?: string } | null>(null);
+  // UYGUNSUZ CEVAP (18 Ara, başkan kararı): ilk seferde komisyon uyarır, aynı soru yeniden sorulur; ikincisinde mülakat biter.
+  const uyarildi = useRef(false);
+  const uygunsuzsa = (x: CevapPuani | null, k: MulakatSorusu, onceki: string, devam: (lp: (CevapPuani | null)[]) => void): boolean => {
+    if (x?.durum !== 'uygunsuz') return false;
+    if (uyarildi.current) {
+      setSonlandi(true);
+      return true;
+    }
+    uyarildi.current = true;
+    setEk({ kart: { ...k, id: `uyari-${k.id}` }, onceki, sonra: devam, alt: 'Uyarı: ciddi bir cevap bekleniyor' });
+    return true;
+  };
   const kaydet = (k: MulakatSorusu, x: CevapPuani | null, gec?: Promise<CevapPuani | null>) => {
     kayit.current = { k: [...kayit.current.k, k], p: [...kayit.current.p, x] };
     gecler.current = [...gecler.current, gec];
@@ -993,7 +1029,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   /** Ek soru varsa onu sor, yoksa doğrudan devam et. */
   const ekSorVeyaDevam = (k: MulakatSorusu, x: CevapPuani | null, devam: (lp: (CevapPuani | null)[]) => void, gec?: Promise<CevapPuani | null>, kesti?: boolean, soz?: string) => {
     const lp = kaydet(k, x, gec);
-    if (x?.durum === 'uygunsuz') return setSonlandi(true);
+    if (uygunsuzsa(x, k, '', devam)) return;
     // "Bilmiyorum" diyene "Bu kadar mı?" sorulmaz (18 Ara, başkan). Mülakatta bir kez, kaydı varsa komisyon rahatlatır:
     // "Acele etme, biraz düşün istersen." Kişi yine bilmiyorsa sıradaki soruya geçilir.
     if (x?.durum === 'bilmiyor') {
@@ -1069,38 +1105,38 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         key={ek.kart.id}
         kart={ek.kart}
         baslik="Zor komisyon"
-        alt="Ek soru"
-        onceki={ek.onceki}
-        onKapat={anaya}
+        alt={ek.alt ?? 'Ek soru'}
+        onceki={ek.onceki || undefined}
+        onKapat={cik}
         sert
         onBitti={(x, gec) => {
           const lp = kaydet(ek.kart, x, gec);
           const f = ek.sonra;
           setEk(null);
-          if (x?.durum === 'uygunsuz') return setSonlandi(true);
+          if (uygunsuzsa(x, ek.kart, ek.onceki, f)) return;
           f(lp);
         }}
       />
     );
   if (adim === 'giris' && canli)
-    return <CanliKart key="giris" kart={giris} baslik="Zor komisyon" alt="Açılış sorusu" ilk onKapat={anaya} sert onBitti={(x, gec, kesti, soz) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), gec, kesti, soz)} />;
+    return <CanliKart key="giris" kart={giris} baslik="Zor komisyon" alt="Açılış sorusu" ilk onKapat={cik} sert onBitti={(x, gec, kesti, soz) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'), gec, kesti, soz)} />;
   if (adim === 'kapanis' && !kapanis) return <KapanisSozu zor={!!zor} onBitti={() => bitir(kayit.current.p)} />;
   if (adim === 'kapanis' && kapanis && canli)
-    return <CanliKart key="kapanis" kart={kapanis} baslik="Zor komisyon" alt="Son soru" onKapat={anaya} onBitti={(x, gec) => bitir(kaydet(kapanis, x, gec))} />;
+    return <CanliKart key="kapanis" kart={kapanis} baslik="Zor komisyon" alt="Son soru" onKapat={cik} onBitti={(x, gec) => bitir(kaydet(kapanis, x, gec))} />;
   if (ek)
     return (
       <KartAkisi mulakatta ornekKisa={!premium}
         key={ek.kart.id}
         kart={ek.kart}
         baslik={zor ? 'Zor komisyon' : 'Komisyon'}
-        alt="Ek soru"
-        onKapat={anaya}
+        alt={ek.alt ?? 'Ek soru'}
+        onKapat={cik}
         sonMetin="Devam"
         onBitti={(x) => {
           const lp = kaydet(ek.kart, x);
           const f = ek.sonra;
           setEk(null);
-          if (x?.durum === 'uygunsuz') return setSonlandi(true);
+          if (uygunsuzsa(x, ek.kart, ek.onceki, f)) return;
           f(lp);
         }}
       />
@@ -1112,7 +1148,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         kart={giris}
         baslik={zor ? 'Zor komisyon' : 'Komisyon'}
         alt="Açılış sorusu"
-        onKapat={anaya}
+        onKapat={cik}
         sonMetin="Devam"
         onBitti={(x) => ekSorVeyaDevam(giris, x, () => setAdim('zarf'))}
       />
@@ -1124,7 +1160,7 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
         kart={kapanis}
         baslik={zor ? 'Zor komisyon' : 'Komisyon'}
         alt="Son soru"
-        onKapat={anaya}
+        onKapat={cik}
         sonMetin="Mülakatı bitir"
         onBitti={(x) => bitir(kaydet(kapanis, x))}
       />
@@ -1162,8 +1198,8 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   const sonra = (x: CevapPuani | null, gec?: Promise<CevapPuani | null>, kesti?: boolean) =>
     ekSorVeyaDevam(q, x, () => (sira + 1 < hedef() ? setSira(sira + 1) : setAdim('kapanis')), gec, kesti);
   const altYazi = `${zarfNo + 1}. zarf, soru ${sira + 1}/${Math.max(sira + 1, hedef())}`;
-  if (canli) return <CanliKart key={q.id} kart={q} baslik="Zor komisyon" alt={altYazi} sert onKapat={anaya} onBitti={(x, gec, kesti) => sonra(x, gec, kesti)} />;
-  return <KartAkisi mulakatta ornekKisa={!premium} key={q.id} kart={q} baslik="Komisyon" alt={altYazi} onKapat={anaya} sonMetin="Devam" onBitti={(x) => sonra(x)} />;
+  if (canli) return <CanliKart key={q.id} kart={q} baslik="Zor komisyon" alt={altYazi} sert onKapat={cik} onBitti={(x, gec, kesti) => sonra(x, gec, kesti)} />;
+  return <KartAkisi mulakatta ornekKisa={!premium} key={q.id} kart={q} baslik="Komisyon" alt={altYazi} onKapat={cik} sonMetin="Devam" onBitti={(x) => sonra(x)} />;
 }
 
 /** Uygunsuz cevaptan sonra: komisyon mülakatı bitirir (18 Ara, başkan: "kötüye kullanımı anlayan bir sistem"). */

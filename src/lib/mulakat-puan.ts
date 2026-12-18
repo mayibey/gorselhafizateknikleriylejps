@@ -87,7 +87,7 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     return {
       toplam: 0,
       etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı',
-      soz: 'Bu cevap mülakatın ciddiyetine uymuyor. Gerçek komisyon böyle bir cevapta seni doğrudan eler.',
+      soz: 'Bu cevap mülakatın ciddiyetine uymuyor. Gerçek komisyon böyle bir cevapta adayı eleyebilir. Bir kez daha olursa mülakat biter.',
       guclu: [],
       eksik: ['Uygunsuz ya da şaka yollu bir söz kullandın. Komisyonun karşısında her cevap ciddi ve saygılı olmalı.'],
       ekle: ekleBilgi,
