@@ -8,8 +8,10 @@ import { Platform } from 'react-native';
 
 import { MULAKAT_SESLERI } from '../assets/mulakat-sesleri';
 import { MULAKAT_SESLERI_ZOR } from '../assets/mulakat-sesleri-zor';
+import { MULAKAT_FLOW } from '../assets/mulakat-flow';
 import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
 import { imzaliDinle, imzaliUnut } from '@/lib/imzali-cache';
+import { ozellikBellekte } from '@/lib/ozellik';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
 const KLASOR = `${FileSystem.cacheDirectory ?? ''}mulakat/`;
@@ -26,8 +28,18 @@ export const zorKomisyon = { acik: () => zor, ayarla: (v: boolean) => void (zor 
 // Branşa göre değişen soruların sonundaki "(Jandarma)" okunmaz, ses ortaktır.
 export const soruDosyasi = (soru: string): string | undefined => {
   const k = soru.replace(/ \([^)]*\)$/, '');
-  return (zor ? MULAKAT_SESLERI_ZOR[k] : undefined) ?? MULAKAT_SESLERI[k];
+  const d = (zor ? MULAKAT_SESLERI_ZOR[k] : undefined) ?? MULAKAT_SESLERI[k];
+  if (!d || !flowAcik()) return d;
+  // FLOW (18 Ara): ses ve video aynı kayıttan; albay a→f, yarbay z→g. Hazır değilse eski ses kalır.
+  const f = (d[0] === 'z' ? 'g' : 'f') + d.slice(1);
+  return MULAKAT_FLOW.has(f) ? f : d;
 };
+
+/** Flow videoları bayrağı (önce başkan ve ekip). Mülakat ekranı açılırken bayrak çözülür. */
+export const flowAcik = () => ozellikBellekte('mulakat-flow');
+
+/** Bu dosyanın konuşan videosu var mı? */
+export const videoVarMi = (d: string) => MULAKAT_VIDEOLARI.has(d) || MULAKAT_FLOW.has(d);
 
 /** Kovadaki yolun adresi; gelmezse null. */
 function adres(yol: string, ms: number): Promise<string | null> {
@@ -98,6 +110,6 @@ export function sorulariHazirla(sorular: string[]): void {
     const d = soruDosyasi(s);
     if (!d) continue;
     void soruSesiGetir(d);
-    if (MULAKAT_VIDEOLARI.has(d)) kovaSesKaynak(`mulakat/${d}.mp4`);
+    if (videoVarMi(d)) kovaSesKaynak(`mulakat/${d}.mp4`);
   }
 }

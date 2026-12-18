@@ -6,10 +6,9 @@ import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { MULAKAT_VIDEOLARI } from '../assets/mulakat-videolari';
 import { imzaliDinle } from '@/lib/imzali-cache';
 import { sesAcikOku, sesAcikYaz } from '@/lib/mulakat-kayit';
-import { soruDosyasi, soruSesiGetir, soruSesiHazirMi } from '@/lib/mulakat-ses';
+import { soruDosyasi, soruSesiGetir, soruSesiHazirMi, videoVarMi } from '@/lib/mulakat-ses';
 import { kovaSesKaynak } from '@/lib/ses-kaynak';
 
 /** Hazır ses bu sürede inmezse telefonun sesi okur. */
@@ -54,7 +53,7 @@ function useKovaAdresi(yol: string | null): string | null {
 
 export function useSoruSesi(soru: string): SoruSesi {
   const dosya = soruDosyasi(soru);
-  const videoYol = dosya && MULAKAT_VIDEOLARI.has(dosya) ? `mulakat/${dosya}.mp4` : null;
+  const videoYol = dosya && videoVarMi(dosya) ? `mulakat/${dosya}.mp4` : null;
   const video = useKovaAdresi(videoYol);
   const calar = useAudioPlayer(null);
   const calma = useAudioPlayerStatus(calar);

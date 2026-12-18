@@ -95,6 +95,7 @@ const gecisOf = (k: Gecis) => GECISLER.find((g) => g.k === k) ?? GECISLER[0];
 export default function MulakatEkrani() {
   useMulakatIstatistigi();
   const acik = useKisiselOzellik('mulakat');
+  useKisiselOzellik('mulakat-flow'); // Flow videoları bayrağı ses ve yüz seçiminden önce çözülsün
   const { premium, yukleniyor } = useUyelik();
   const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string; giris?: string; calis?: string; konular?: string; gelisim?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);

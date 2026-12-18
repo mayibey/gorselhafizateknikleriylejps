@@ -9,11 +9,14 @@ import { AccessibilityInfo, Animated, Easing, Platform, StyleSheet, View } from 
 
 import { UyeVideosu } from '@/components/mulakat/uye-videosu';
 import { R } from '@/components/yeni-ui/ortak';
-import { zorKomisyon } from '@/lib/mulakat-ses';
+import { flowAcik, zorKomisyon } from '@/lib/mulakat-ses';
 
 // 17 Ara (başkan): soruları videodaki rütbeli yüzler sorar; albay normal, yarbay zor komisyonda.
 const ANA = require('../../../assets/images/mulakat-albay.webp');
 const YEDEK = require('../../../assets/images/mulakat-yarbay.webp');
+// 18 Ara: Flow videolarının son karesinden; video başlarken yüz yerinden oynamasın.
+const FLOW_ANA = require('../../../assets/images/mulakat-albay-flow.webp');
+const FLOW_YEDEK = require('../../../assets/images/mulakat-yarbay-flow.webp');
 
 export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number }) {
   const [nefes] = useState(() => new Animated.Value(0));
@@ -36,7 +39,8 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: b
 
   // Zor komisyonda soruyu yarbay sorar; videosu varsa onda da oynar.
   const kadin = yedek || zorKomisyon.acik();
-  const u = kadin ? YEDEK : ANA;
+  const flow = flowAcik();
+  const u = kadin ? (flow ? FLOW_YEDEK : YEDEK) : flow ? FLOW_ANA : ANA;
   return (
     <View style={[s.kap, kucuk && s.kucuk]} accessible accessibilityLabel={konusuyor ? 'Komisyon üyesi soruyu soruyor' : 'Komisyon üyesi seni dinliyor'}>
       <Animated.View style={[s.resim, { transform: [{ scale: nefes.interpolate({ inputRange: [0, 1], outputRange: [1, 1.012] }) }] }]}>
