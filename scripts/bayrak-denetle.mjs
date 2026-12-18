@@ -26,7 +26,7 @@ const KASITLI_KAPALI = {
   'yatay': 'YATAY KULLANIM (16 Ara 2026, başkan) — 1.0.48 yerel parçasını ister; ÖNCE BAŞKAN DENEYECEK, "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir.',
   'yeni-logo': 'YENİ LOGO açılış/güncelleme ekranları (16 Ara 2026) — "yay" gelince ozellik_herkes dizisine eklenir.',
   'teshis': 'Mikrofon hatasının gerçek nedenini yazar; yalnız başkan, herkese AÇILMAZ.',
-  'mulakat-flow': 'FLOW VİDEOLARI (18 Ara 2026): soruları albay/yarbay videosu sorar. Önce başkan + ekip; "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir.',
+  'mulakat-flow': 'FLOW VİDEOLARI (18 Ara 2026): soruları albay/yarbay videosu sorar. 18 Ara 2026 başkan "yayınla" dedi, HERKESE AÇIK: sunucudan (uygulama_ayar.ozellik_herkes).',
   'yeni-acik-tema': 'YENİ AÇIK TEMA (13 Ara 2026, başkan) — açık zemin, cam kartlar, renkli karolar; Ana Sayfa, Ders & Test, Oyunlar, Profil ve yüzen alt bar. YALNIZ BAŞKANIN HESABINDA; başka hiç kimse görmeyecek. Herkese açmak yalnız açık "yay" onayıyla.',
   'giris-kutular': 'GİRİŞ KUTULARI (11 Ara 2026, başkan) — ana sayfada satırlar + iki büyük kutu yerine eşit kutular (Ders & Test, Deneme, Oyun, Altın Özet, Eksik Taraması, Zorlandığın Kartlar); Mevzuat sekmesi "Ders & Test". ÖNCE BAŞKAN DENEYECEK; "yay" gelince ozellik_herkes.',
   'sade-adlar': 'SADE ADLAR (11 Ara 2026, başkan) — askerî adlar sadeleşti (Ana Sayfa, Profil, Denemeler, Zorlandığın Kartlar, Eksik Taraması, Buradan Başla, Bugünün Hedefi…), Mevzuat düğmesi "Testler · 2/12", Er Meydanı ligi gizli, ödül-ceza sicilinden ceza kalktı. ÖNCE BAŞKAN DENEYECEK; "yay" gelince uygulama_ayar.ozellik_herkes dizisine eklenir.',
