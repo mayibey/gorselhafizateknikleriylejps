@@ -12,7 +12,7 @@ var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postM
 function basla(k){try{v.currentTime=k}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){h('son')})}
 function dur(){v.pause();h('son')}
 v.addEventListener('timeupdate',function(){if(!v.paused&&v.currentTime>0)h('oynuyor')});
-v.addEventListener('ended',function(){h('son')});v.addEventListener('error',function(){h('son')});h('hazir');
+v.addEventListener('ended',function(){h('son')});v.addEventListener('error',function(){h('hata:'+(v.error?v.error.code:'?'))});h('hazir');
 </script></body></html>`;
 
 export function UyeVideosu({ url, oynuyor, konum }: { url: string; oynuyor: boolean; /** Sesin o anki yeri, saniye. */ konum: () => number }) {
@@ -42,6 +42,7 @@ export function UyeVideosu({ url, oynuyor, konum }: { url: string; oynuyor: bool
         originWhitelist={['*']}
         onMessage={(e) => {
           const m = e.nativeEvent.data;
+          if (GUNLUK) console.warn('[uye-video]', m, url.slice(-30));
           if (m === 'hazir') setHazir(true);
           else goster(m === 'oynuyor' ? 1 : 0);
         }}
@@ -50,10 +51,14 @@ export function UyeVideosu({ url, oynuyor, konum }: { url: string; oynuyor: bool
         scrollEnabled={false}
         mixedContentMode="compatibility"
         androidLayerType="hardware"
+        webviewDebuggingEnabled={GUNLUK}
         style={s.web}
       />
     </Animated.View>
   );
 }
+
+// Deneme paketinde (emülatör) video olayları günlüğe yazılır; mağaza paketinde kapalı.
+const GUNLUK = process.env.EXPO_PUBLIC_SAHTE_TANIMA === '1';
 
 const s = StyleSheet.create({ web: { flex: 1, backgroundColor: 'transparent' } });
