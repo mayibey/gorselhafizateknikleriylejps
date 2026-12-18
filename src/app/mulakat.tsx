@@ -237,10 +237,10 @@ function MenuSatiri({ one, no, ikon, baslik, alt, sag, onPress }: { one?: boolea
         ) : null}
       </View>
       <View style={s.esnek}>
-        <Yazi boyut={one ? 19 : 16} agirlik="cokKalin">
+        <Yazi boyut={one ? 18 : 16} agirlik="cokKalin">
           {baslik}
         </Yazi>
-        <Yazi boyut={one ? 14 : 13} renk={R.soluk}>
+        <Yazi boyut={13} renk={R.soluk}>
           {alt}
         </Yazi>
       </View>
@@ -328,7 +328,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
           <Yazi boyut={15} agirlik="cokKalin" renk={R.yesilKoyu}>
             Desteğiniz için teşekkür ederiz
           </Yazi>
-          <Yazi boyut={13} renk={R.soluk}>
+          <Yazi boyut={12.5} renk={R.soluk}>
             Bu bölüm yeni ve sürekli gelişiyor. Önerilerinizi ve gördüğünüz hataları paylaşırsanız uygulamayı birlikte daha iyi hâle getirebiliriz.
           </Yazi>
         </View>
@@ -350,7 +350,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
             Komisyon seni bekliyor
           </Yazi>
           <Yazi boyut={14} renk={R.soluk}>
-            Soru sesli sorulur, sen konuşarak cevap verirsin. Puanını ve eksiklerini hemen görürsün.
+            Soru sesli sorulur, sen konuşarak cevap verirsin.
           </Yazi>
           <View pointerEvents="none">
             <Dugme metin="Mülakata gir" ikon="play" onPress={() => {}} />
@@ -364,8 +364,7 @@ function AnaEkran({ secim }: { secim: Secim }) {
           no={1}
           ikon="clipboard-check-outline"
           baslik="Mülakatta neye puan verilir?"
-          alt="Puan formu, geçme notu ve komisyonun dikkat ettiği şeyler"
-          sag={`Geçme ${g.gecme}`}
+          alt={`Puan formu, geçme notu (${g.gecme}) ve komisyonun dikkat ettiği şeyler`}
           onPress={() => router.push('/mulakat?nasil=1')}
         />
         <MenuSatiri
@@ -2522,20 +2521,21 @@ const s = StyleSheet.create({
   resim: { width: '100%', aspectRatio: 1080 / 633, borderRadius: 20 },
   komisyon: { gap: 10, padding: 12, borderRadius: 20, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari, ...golge },
   menu: { borderRadius: 20, borderWidth: 1, borderColor: R.kenar, backgroundColor: R.kart, overflow: 'hidden', ...golge },
-  menuSatir: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 68, paddingHorizontal: 14, paddingVertical: 12, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: R.kenar },
+  menuSatir: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 60, paddingHorizontal: 14, paddingVertical: 9, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: R.kenar },
   olcut: { gap: 4, paddingHorizontal: 16, paddingVertical: 12 },
   puanSatirIc: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   sesHata: { gap: 8, padding: 16, borderRadius: 18, backgroundColor: '#B3261E', borderWidth: 1, borderColor: '#8C1D18' },
   sesHataUst: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  menuSatirOne: { minHeight: 96, paddingVertical: 18 },
+  menuSatirOne: { minHeight: 80, paddingVertical: 12 },
   menuOne: { borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
-  gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari },
+  gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 7, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari },
   menuIkon: { width: 40, alignItems: 'center' },
   menuNo: { position: 'absolute', top: -8, right: -2, minWidth: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center', backgroundColor: R.yesil },
   altKomisyon: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   girKart: { borderRadius: 20, borderWidth: 2, borderColor: R.yesil, backgroundColor: R.kart, overflow: 'hidden', ...golge },
-  girResim: { width: '100%', height: 150 },
-  girIc: { padding: 16, gap: 10 },
+  // 18 Ara (başkan): "Sorular ve örnek cevaplar" ilk ekrana sığsın diye resim ve boşluklar küçüldü (150 → 104).
+  girResim: { width: '100%', height: 104 },
+  girIc: { paddingHorizontal: 16, paddingTop: 10, paddingBottom: 12, gap: 6 },
   altResim: { width: 74, height: 52, borderRadius: 10 },
   soruAlt: { marginTop: -6 },
   devamGor: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4, minHeight: 44, marginTop: -4 },
