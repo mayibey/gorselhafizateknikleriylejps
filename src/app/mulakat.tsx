@@ -32,7 +32,7 @@ import { SecimIzgara, SecimKarti } from '@/components/yeni-ui/secim';
 import { SEED_BRANCHES } from '@/db/seed';
 import { useDinletmeIzni } from '@/hooks/use-dinletme-izni';
 import { useEkranAcikTut } from '@/hooks/use-ekran-acik-tut';
-import { KAYIT_VAR, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
+import { KAYIT_VAR, mikrofonIzniIste, useSesKaydi, type SesKaydi } from '@/hooks/use-ses-kaydi';
 import { TANIMA_VAR } from '@/hooks/use-konusma-kaydi';
 import { useSoruSesi } from '@/hooks/use-soru-sesi';
 import { useBrans } from '@/lib/brans-context';
@@ -461,8 +461,22 @@ function GelisimEkrani({ secim }: { secim: Secim }) {
     }, [secim.gecis]),
   );
   return (
-    <MSayfa baslik="Gelişimin" onGeri={anaya}>
-      <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
+    <MSayfa baslik="Gelişimin" onGeri={anaya} ortala={provalar.length === 0}>
+      {provalar.length === 0 ? (
+        // 18 Ara (Kemalettin): hiç mülakat yokken sayfa bomboş görünüyordu.
+        <>
+          <MaterialCommunityIcons name="chart-line" size={48} color={R.altinKoyu} style={s.ortaIkon} />
+          <Yazi boyut={18} agirlik="cokKalin" renk={R.yesilKoyu} style={s.orta}>
+            Henüz bir mülakat bitirmedin
+          </Yazi>
+          <Yazi boyut={14.5} renk={R.soluk} style={[s.orta, s.metin]}>
+            İlk mülakatını bitirdiğinde puanların, hangi konuda güçlü olduğun ve zamanla nasıl ilerlediğin burada görünür.
+          </Yazi>
+          <Dugme metin="Mülakata gir" ikon="play" onPress={() => router.push('/mulakat?giris=1')} />
+        </>
+      ) : (
+        <GelisimCizelgesi provalar={provalar} kilitli={kilitli} />
+      )}
     </MSayfa>
   );
 }
@@ -490,7 +504,10 @@ function GirisSecimi() {
   const [izinSor, setIzinSor] = useState(false);
   // YAPAY ZEKÂ İZNİ BİR KEZ (18 Ara, başkan: "her cevapta sorma, girişte bir kere al"): ilk girişte sorulur, sonra mülakat başlar.
   const [bekleyen, setBekleyen] = useState<Href | null>(null);
-  const gir = (h: Href) => {
+  // MİKROFON İZNİ ÖNCEDEN (18 Ara, Kemalettin): izin penceresi ilk cevapta açılınca süreden 15-20 sn gidiyordu.
+  // Mülakat başlamadan, "Mülakata gir"de istenir; telefon daha önce sorduysa pencere çıkmaz.
+  const gir = async (h: Href) => {
+    await mikrofonIzniIste();
     if (dinleAcik && !kilitli && izin === null) {
       setBekleyen(h);
       setIzinSor(true);
@@ -500,15 +517,15 @@ function GirisSecimi() {
   };
   const normal = () => {
     hafifDokun();
-    if (!kilitli) return gir('/mulakat?zarf=1' as Href);
+    if (!kilitli) return void gir('/mulakat?zarf=1' as Href);
     if (kalan === 0) return premiumaGit('deneme-bitti');
     // Hak, zarf seçilince ya da mülakat başlayınca düşer; ekranı açıp çıkan hak kaybetmez.
-    router.replace('/mulakat?zarf=1&deneme=1' as Href);
+    void gir('/mulakat?zarf=1&deneme=1' as Href);
   };
   const zor = () => {
     hafifDokun();
     if (kilitli) return premiumaGit('zor-komisyon');
-    gir('/mulakat?zarf=1&zor=1' as Href);
+    void gir('/mulakat?zarf=1&zor=1' as Href);
   };
   return (
     <MSayfa baslik="Mülakata gir" alt="Nasıl bir komisyon istersin?" onGeri={anaya}>
