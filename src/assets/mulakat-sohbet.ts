@@ -328,7 +328,8 @@ export function girisSorusu(gecis: Gecis, brans: string, bransAd: string): Mulak
     ornek: `Komutanım, ben ${r.rutbe} Ahmet Yılmaz, branşım ${bransAd}. ${okul} Şu an ${b.yer} ${rol ? `${rol} ` : ''}görev yapıyorum. Geçen yıl birliğimde yapılan denetimde sorumlu olduğum işin hazırlığını ekibimle ben yürüttüm ve eksiksiz tamamladık. Bu görevde ekip içinde sorumluluk almayı ve zor şartlarda sakin kalmayı öğrendim. Kendimi geliştirmeye devam etmek ve daha fazla sorumluluk almak için ${hd} olmak istiyorum. (Kendi rütbeni, görev yerini ve görevini söyle.)`,
     noktalar: [
       { ad: 'adını söylemek', kok: 'ad|ben |ismim' },
-      { ad: 'branşını söylemek', kok: 'branş' },
+      // Branşın adını söyleyen de branşını söylemiş olur (18 Ara: "jandarma uzman çavuşuyum" eksik sayılıyordu).
+      { ad: 'branşını söylemek', kok: ['branş', ...bransAd.toLocaleLowerCase('tr').split(/[^a-zçğıöşüâîû]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 6))].join('|') },
       { ad: 'görevinden söz etmek', kok: 'görev' },
       { ad: 'neden istediğini söylemek', kok: 'iste|isti|amac|amaç|hedef' },
     ],

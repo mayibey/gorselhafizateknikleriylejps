@@ -18,7 +18,7 @@ const YEDEK = require('../../../assets/images/mulakat-yarbay.webp');
 const FLOW_ANA = require('../../../assets/images/mulakat-albay-flow.webp');
 const FLOW_YEDEK = require('../../../assets/images/mulakat-yarbay-flow.webp');
 
-export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number }) {
+export function KonusanUye({ yedek, konusuyor, kucuk, video, konum, onVideoHazir }: { yedek: boolean; konusuyor: boolean; kucuk?: boolean; video: string | null; konum: () => number; /** Video oynamaya hazır; ses bunu bekler. Video gösterilmeyecekse hemen çağrılır. */ onVideoHazir?: () => void }) {
   const [nefes] = useState(() => new Animated.Value(0));
   const [duragan, setDuragan] = useState(false);
   useEffect(() => {
@@ -41,15 +41,20 @@ export function KonusanUye({ yedek, konusuyor, kucuk, video, konum }: { yedek: b
   const kadin = yedek || zorKomisyon.acik();
   const flow = flowAcik();
   const u = kadin ? (flow ? FLOW_YEDEK : YEDEK) : flow ? FLOW_ANA : ANA;
+  const videoVar = !!video && !yedek && !duragan && Platform.OS !== 'web';
+  // Video gösterilmeyecekse ses onu beklemesin.
+  useEffect(() => {
+    if (!videoVar) onVideoHazir?.();
+  }, [videoVar, onVideoHazir]);
   return (
     <View style={[s.kap, kucuk && s.kucuk]} accessible accessibilityLabel={konusuyor ? 'Komisyon üyesi soruyu soruyor' : 'Komisyon üyesi seni dinliyor'}>
       <Animated.View style={[s.resim, { transform: [{ scale: nefes.interpolate({ inputRange: [0, 1], outputRange: [1, 1.012] }) }] }]}>
         <Animated.Image source={u} style={s.kat} resizeMode="cover" fadeDuration={0} />
       </Animated.View>
       {/* Nefes katmanının dışında: video kendi hareketini taşır, büyüyüp küçülmesin. */}
-      {video && !yedek && !duragan && Platform.OS !== 'web' ? (
+      {videoVar && video ? (
         <View style={s.resim} pointerEvents="none">
-          <UyeVideosu key={video} url={video} oynuyor={konusuyor} konum={konum} />
+          <UyeVideosu key={video} url={video} oynuyor={konusuyor} konum={konum} onYuklendi={onVideoHazir} />
         </View>
       ) : null}
     </View>

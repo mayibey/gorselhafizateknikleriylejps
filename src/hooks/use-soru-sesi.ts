@@ -29,7 +29,12 @@ export type SoruSesi = {
   video: string | null;
   /** Çalan sesin yeri, saniye. */
   konum: () => number;
+  /** Video oynamaya hazır olunca çağrılır (KonusanUye); ses videoyu bekler ki dudaklar sese uysun. */
+  videoHazir: () => void;
 };
+
+/** Ses, videonun yüklenmesini en çok bu kadar bekler; video sonra gelirse sese yetişir. */
+const VIDEO_BEKLE_MS = 1500;
 
 /** Kovadaki dosyanın adresi; imzalı adres gelince dolar. */
 function useKovaAdresi(yol: string | null): string | null {
@@ -63,6 +68,17 @@ export function useSoruSesi(soru: string): SoruSesi {
   const [soruldu, setSoruldu] = useState(false);
   const no = useRef(0);
   const temizle = useRef<(() => void) | null>(null);
+  const videoYuklu = useRef(!videoYol);
+  const videoBekleyen = useRef<(() => void) | null>(null);
+  useEffect(() => {
+    videoYuklu.current = !videoYol;
+  }, [videoYol]);
+  const videoHazir = useCallback(() => {
+    videoYuklu.current = true;
+    const f = videoBekleyen.current;
+    videoBekleyen.current = null;
+    f?.();
+  }, []);
 
   const durdur = useCallback(() => {
     no.current += 1;
@@ -101,16 +117,27 @@ export function useSoruSesi(soru: string): SoruSesi {
       if (t !== no.current) return;
       temizle.current?.();
       // Ses çalmaz ya da bitiş haberi gelmezse takılma.
-      const z = setTimeout(bit, 6000 + soru.length * 120);
+      const z = setTimeout(bit, 6000 + soru.length * 120 + VIDEO_BEKLE_MS);
       const bitis = calar.addListener('playbackStatusUpdate', (d) => d.didJustFinish && bit());
+      let bekle: ReturnType<typeof setTimeout> | undefined;
       temizle.current = () => {
         clearTimeout(z);
+        clearTimeout(bekle);
+        videoBekleyen.current = null;
         bitis.remove();
       };
       setYedek(false);
-      setTur('hazir');
-      calar.replace({ uri: u });
-      calar.play();
+      calar.replace({ uri: u }); // ses şimdiden yüklensin, video hazır olunca hemen başlasın
+      const oynat = () => {
+        if (t !== no.current) return;
+        clearTimeout(bekle);
+        videoBekleyen.current = null;
+        setTur('hazir');
+        calar.play();
+      };
+      if (videoYuklu.current) return oynat();
+      videoBekleyen.current = oynat;
+      bekle = setTimeout(oynat, VIDEO_BEKLE_MS);
     };
     const hazir = soruSesiHazirMi(dosya);
     if (hazir) return cal(hazir);
@@ -156,5 +183,6 @@ export function useSoruSesi(soru: string): SoruSesi {
     acKapa,
     video,
     konum: () => calar.currentTime,
+    videoHazir,
   };
 }

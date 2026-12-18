@@ -21,6 +21,11 @@ export type CevapPuani = {
   dinlendi?: boolean;
   /** Konuşma karnesi (premium'da gösterilir). */
   karne?: KonusmaKarnesi | null;
+  /**
+   * 18 Ara (başkan): "bilmiyorum" diyene "Bu kadar mı? Biraz daha açar mısın?" sorulmaz; uygunsuz ya da dalga geçen
+   * cevapta komisyon mülakatı bitirir. Akış bu işarete bakar.
+   */
+  durum?: 'bilmiyor' | 'uygunsuz';
 };
 
 const DOLGU = new Set(['şey', 'yani', 'işte', 'hani', 'falan', 'filan', 'ııı', 'ıı', 'eee', 'ee', 'ımm', 'hmm']);
@@ -28,10 +33,10 @@ const KARARSIZ = /(^| )(galiba|sanırım|herhalde|emin değilim|gibi bir şey|bi
 const GEREKCE = /(çünkü|bu yüzden|bu nedenle|bundan dolayı|bu sebeple|nedeni|sebebi|sayesinde|dolayısıyla|amacıyla|([ıiuü](ğı|ği|ğu|ğü)|[dt][ıiuü]ğ[ıiuü]m|m[ae]k) için)/;
 const ORNEK = /(örneğin|mesela|örnek olarak|bir gün|geçen (yıl|sene|ay|hafta))/;
 /** Geçmiş zaman anlatımı (yaptım, gördüm) yaşanmış olaya işaret eder. */
-const YASANMIS = /[dt][ıiuü]m$/;
-const YASANMIS_DEGIL = new Set(['yardım', 'adım', 'tüm']);
+const YASANMIS = /[dt][ıiuü][mk]$/; // yaptım, taşıdık (18 Ara: çoğul anlatım sayılmıyordu)
+const YASANMIS_DEGIL = new Set(['yardım', 'adım', 'tüm', 'artık', 'dik', 'tık', 'üstündük']);
 /** "Açmadım", "açardım" yaşanmış olay değildir (17 Ara: saçma cevap "örnek anlattın" sayılıyordu). */
-const YASANMIS_OLUMSUZ = /(m[ae][dt][ıiuü]m|[ae]r[dt][ıiuü]m|m[ae]z[dt][ıiuü]m)$/;
+const YASANMIS_OLUMSUZ = /(m[ae][dt][ıiuü][mk]|[ae]r[dt][ıiuü][mk]|m[ae]z[dt][ıiuü][mk])$/;
 /** Cevabın 4'lü kelime dizilerinin kaçı örnek cevapta da geçiyor (0-1). Kopya ve ezber okumayı yakalar. */
 function ornekBenzerligi(cevap: string[], ornek: string): number {
   const o = kelimeler(ornek);
@@ -56,12 +61,41 @@ const BAG_DISI = new Set('bunu bunun için daha olan olarak gibi kadar ama veya 
 const bagKoku = (m: string) => new Set(kelimeler(m).filter((w) => w.length >= 4 && !BAG_DISI.has(w)).map((w) => yumusak(w).slice(0, 4)));
 const virgul = (n: number) => n.toFixed(1).replace('.', ',').replace(',0', '');
 
+/** Küfür, cinsellik, hakaret. Kelime başından aranır ("götür", "sikke" gibi masum sözler tutulmaz). */
+const UYGUNSUZ = /(^| )(amk|aq|amına|amina|amcık|amcik|siktir\S*|sikerim|sikeyim|sikiş\S*|sikis\S*|sikt\S*|sikim\S*|orospu\S*|piç|pic|yarra\S*|taşak\S*|taşşak\S*|tasak\S*|göt|götü|götün|götünü|götten|seks\S*|sex|sevişme\S*|sevişti\S*|porno\S*|kaltak\S*|ibne\S*|pezevenk\S*|gavat\S*|kerhane\S*|fahişe\S*|şerefsiz\S*|şerefsız|puşt\S*|yavşak\S*|gerizekalı\S*|salak mısın|mal mısın|dalga geçiyorum|şaka yapıyorum)(?= |$)/;
+/** Cevap yerine "bilmiyorum" ya da "geç" demek. Kısa cevapta aranır; uzun cevabın içindeki "bilmiyorum" sayılmaz. */
+const BILMIYOR = /(^| )(bilmiyor\S*|bilemiyor\S*|hatırlamıyor\S*|hatırlayamıyor\S*|aklıma gelmiyor|fikrim yok|bilgim yok|bilmem|emin değilim|pas|pas geçiyorum|cevap veremeyeceğim|cevap veremem)(?= |$)/;
+
+/** Kısa "bilmiyorum, hatırlamıyorum, pas" cevabı. */
+export const bilmiyorMu = (m: string) => kelimeler(m).length > 0 && kelimeler(m).length <= 8 && BILMIYOR.test(duz(m));
+
 /** Değerlendirecek bir şey yoksa (ne yazı ne ses ölçümü) null döner. */
 export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu | null, ornek = '', soru = ''): CevapPuani | null {
   const m = duz(cevap);
   const l = kelimeler(cevap);
   const n = l.length;
   const bilgi = noktalar.length > 0;
+  const ekleBilgi = noktalar.map((x) => x.ad.charAt(0).toLocaleUpperCase('tr') + x.ad.slice(1));
+  if (n > 0 && UYGUNSUZ.test(m))
+    return {
+      toplam: 0,
+      etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı',
+      soz: 'Bu cevap mülakatın ciddiyetine uymuyor. Gerçek komisyon böyle bir cevapta seni doğrudan eler.',
+      guclu: [],
+      eksik: ['Uygunsuz ya da şaka yollu bir söz kullandın. Komisyonun karşısında her cevap ciddi ve saygılı olmalı.'],
+      ekle: ekleBilgi,
+      durum: 'uygunsuz',
+    };
+  if (bilmiyorMu(cevap))
+    return {
+      toplam: 0,
+      etiket: bilgi ? 'Cevap puanı' : 'Anlatım puanı',
+      soz: bilgi ? 'Bilmediğini dürüstçe söyledin. Bu soruyu örnek cevaptan çalış.' : 'Bu soruya cevap vermedin. Örnek cevaba bak, kendi cümlelerinle hazırla.',
+      guclu: ['Bilmediğin bir şeyi uydurmadın.'],
+      eksik: ['Soruya cevap vermedin. Komisyonda boş geçilen soru puan kaybettirir.'],
+      ekle: ekleBilgi,
+      durum: 'bilmiyor',
+    };
   // Bilgi sorusuna tek sözle de doğru cevap verilebilir ("Ağrı Dağı").
   const yazili = n >= (bilgi ? 1 : 3);
   if (!yazili && !olcum) return null;
