@@ -4,6 +4,12 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🔎 18 ARA SABAH: FLOW VİDEOLARI DENETİMİ + EMÜLATÖR (6be18eb)
+- 499 video: boyut/karanlık kare/sıçrama/kadraj taraması temiz; orta kare paftaları gözle bakıldı (rütbe hep yerinde). 499 ses Whisper ile yeniden dinlendi: hepsi doğru soru; tek not "Laiklik" "layıklık" gibi okunuyor (f/g966cc554).
+- Emülatör (deneme paketi, video olay günlüğü `[uye-video]` logcat'te): normal mülakat 9 soru + zor komisyon 4 soru videoyla oynadı, hata yok.
+- AÇIK BULGULAR (başkan kararı bekliyor): 1) bilgi sorusunun ek sorusu ("Bunun ırkçılıktan farkı nedir?" gibi, sohbet.ts 3. eleman, ipucu yok) anlatım puanı alıyor, konu dışı cevap 100; 2) "Milliyetçilik" sorusunda anlamca doğru ama farklı kelimeli cevap 0 ("hiçbirine değinmedin"). İkisi de telefon puanı; yapay zekâ değerlendirmesi açık premiumda Gemini bakar. Emülatörde ses kaydı olmadığı için yapay zekâ yolu denenemedi.
+- Ücretsiz mülakat = açılış + tek zarf, sonra ana sayfa (mulakat.tsx ZarfEkrani `deneme`). 17 Ara: Mustafa Keleş, Alihan Kaymaz, Ali Haydar Güngör denedi.
+
 ## 🎬 18 ARA SABAH: FLOW VİDEOLARI BAĞLANDI (5393ae6, bayraklı)
 - Flow ile 499 soru hazır ve kovada: albay 247 (`mulakat/f<id>`), yarbay/zor 252 (`mulakat/g<id>`). Liste `scratchpad/mulakat-video/flow/yuklenen.json`, üretim betiği `flow/isle.py`. Kalan Flow kredisi 1.604.
 - Uygulama: `mulakat-flow` bayrağı açıksa `soruDosyasi` a→f, z→g verir (`src/assets/mulakat-flow.ts`); duran yüz resmi video son karesinden (`assets/images/mulakat-*-flow.webp`). Bayrak 6 hesapta (başkan + ekip, ozellik_kisi; yedek `scratchpad/_ozellik_kisi-yedek-18ara.json`).
