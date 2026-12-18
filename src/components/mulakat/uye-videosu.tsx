@@ -8,18 +8,22 @@
  * 1) Ses, video oynamaya hazır olunca (en çok 1,5 sn beklenir) başlar (use-soru-sesi.ts).
  * 2) Ses çalarken saniyede dört kez sesin yeri videoya gönderilir; video 0,25 sn'den fazla saparsa o yere atlar,
  *    küçük sapmayı hızını biraz değiştirerek kapatır. Ses ve video aynı kayıttan kesildi, sıfırda hizalı.
+ * 3) (18 Ara, Kemalettin gerçek Android: "bir soruda kadın, öbüründe erkek resim olarak kalıyor") Yavaş ağda video
+ *    yüklenirken play() reddedilince video bir daha denenmiyor, resim kalıyordu. Artık ses çaldıkça, video
+ *    durmuşsa ve oynayacak kadar indiyse yeniden başlatılır.
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, StyleSheet } from 'react-native';
 import { WebView } from 'react-native-webview';
 
 const sayfa = (url: string, gunluk: boolean) => `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;background:transparent;overflow:hidden}video{width:100%;height:100%;object-fit:cover;display:block}</style></head><body><video id="v" muted playsinline webkit-playsinline preload="auto" disablepictureinpicture src="${url.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"></video><script>
-var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postMessage(m)},yk=false;v.muted=true;
+var v=document.getElementById('v'),h=function(m){window.ReactNativeWebView.postMessage(m)},yk=false,ist=false;v.muted=true;
 function yuklendi(){if(!yk&&v.readyState>=3){yk=true;h('yuklendi')}}
 function hedef(k,t){return k+Math.max(0,Date.now()-t)/1000}
-function basla(k,t){v.playbackRate=1;try{v.currentTime=hedef(k,t)}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(e){h('red:'+(e&&e.name)+' rs'+v.readyState+' ns'+v.networkState);h('son')})}
-function es(k,t){if(v.paused||v.ended)return;var f=hedef(k,t)-v.currentTime;${gunluk ? "h('fark:'+f.toFixed(3));" : ''}if(Math.abs(f)>0.25){try{v.currentTime=hedef(k,t)}catch(e){}v.playbackRate=1}else if(Math.abs(f)>0.04){v.playbackRate=f>0?1.12:0.9}else v.playbackRate=1}
-function dur(){v.pause();v.playbackRate=1;h('son')}
+function oyna(){var p=v.play();if(p&&p.catch)p.catch(function(e){h('red:'+(e&&e.name)+' rs'+v.readyState+' ns'+v.networkState)})}
+function basla(k,t){ist=true;v.playbackRate=1;try{v.currentTime=hedef(k,t)}catch(e){}oyna()}
+function es(k,t){if(!ist||v.ended)return;if(v.paused){if(v.readyState>=2){try{v.currentTime=hedef(k,t)}catch(e){}oyna()}return}var f=hedef(k,t)-v.currentTime;${gunluk ? "h('fark:'+f.toFixed(3));" : ''}if(Math.abs(f)>0.25){try{v.currentTime=hedef(k,t)}catch(e){}v.playbackRate=1}else if(Math.abs(f)>0.04){v.playbackRate=f>0?1.12:0.9}else v.playbackRate=1}
+function dur(){ist=false;v.pause();v.playbackRate=1;h('son')}
 v.addEventListener('timeupdate',function(){if(!v.paused&&v.currentTime>0)h('oynuyor')});
 v.addEventListener('canplay',yuklendi);v.addEventListener('canplaythrough',yuklendi);v.addEventListener('loadeddata',yuklendi);
 v.addEventListener('ended',function(){h('son')});v.addEventListener('error',function(){h('hata:'+(v.error?v.error.code:'?'))});

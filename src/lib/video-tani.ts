@@ -16,8 +16,14 @@ export const taniEkle = (t: Tani | null, m: string) => {
 };
 export function taniGonder(t: Tani | null, baslik: string) {
   if (!t || !supabase || !taniAcik()) return;
-  void supabase
+  const sb = supabase;
+  // 18 Ara: tablo yalnız kendi kimliğiyle yazmaya izin veriyor; user_id yoksa satır reddediliyordu.
+  void sb.auth.getSession().then(({ data }) => {
+    const uid = data.session?.user.id;
+    if (!uid) return;
+    return sb
     .from('geri_bildirim')
-    .insert({ tip: 'diger', mesaj: `${Platform.OS} ${String(Platform.Version)} | ${baslik}\n${t.olaylar.join('\n')}`.slice(0, 3900), card_id: null, madde_no: '', baslik: 'video-tani', kanun: 'mulakat' })
+    .insert({ user_id: uid, tip: 'diger', mesaj: `${Platform.OS} ${String(Platform.Version)} | ${baslik}\n${t.olaylar.join('\n')}`.slice(0, 3900), card_id: null, madde_no: '', baslik: 'video-tani', kanun: 'mulakat' })
     .then(() => {}, () => {});
+  });
 }
