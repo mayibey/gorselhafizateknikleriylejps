@@ -13,7 +13,7 @@
 - Emülatörde ölçüldü: uyarı → aynı soru → ikinci uygunsuzda bitirme ekranı albay videosuyla (dudak farkı ≤0,05 sn), X onayı, geri tuşu onayı, "bilmiyorum" yeni metni.
 - 30 deneme (wf_d0607d7d-099) bitti: 47 risk, 3 grubun çapraz kararları. Düzeltilenler: yukarıdakiler + karne ölçümsüzken "akıcı" demiyor, "bir şey" dolgu değil, "Kısa kes" baskısında kısalık cezası yok, aynı baskı bir kez, açılış ek sorusu cevaba bakıyor, ücretsiz 6 soru sınırı "bilmiyorum ama" yolunda da korunuyor.
 - AÇIK KALANLAR (küçük): ikinci uygunsuz cevabın puan ekranında hâlâ "Bir kez daha olursa" yazıyor; çıkış onayı açıkken süre akıyor; iç soru kimliği hata bildir formunda görünüyor; konu bağı denetimi kaba; bozuk ses dosyası uyarısız sessiz geçiyor; zarf sayacı paydası küçülebiliyor. Ayrıntı: işin çıktısı journal.jsonl (subagents/workflows/wf_d0607d7d-099).
-- video-tani bayrağı (Kemalettin + başkan) hâlâ açık; kayıt gelmedi, Kemalettin "sorun yok" dedi → birkaç gün sonra kapat.
+- video-tani bayrağı 18 Ara KAPATILDI (Telegram'a geri bildirim diye düşüyordu; başkanın 12:20 kaydı akışta takılmayı doğruladı).
 - Deneme sunucusu yeni Flow dosyalarını _mulakat-test/icerik/mulakat/ altından verir; yeni kayıt eklenince oraya da kopyala.
 
 ## 🎤 18 ARA ÖĞLE: MÜLAKAT BÜYÜK DÜZELTME (dc05d8e, cff9a73) — OTA HERKESE GİTTİ
