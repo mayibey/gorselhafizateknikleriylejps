@@ -9,6 +9,7 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
+import { GECISLER } from '../../assets/mulakat';
 import { KONULAR } from '../../assets/mulakat-sohbet';
 import { Bas, R, Yazi } from '@/components/yeni-ui/ortak';
 import { Dugme, Kart, Pencere } from '@/components/yeni-ui/parcalar';
@@ -101,7 +102,6 @@ export function KonusmaKarnesiKart({ k, kilitli, baslik = 'Konuşma karnesi' }: 
 const konuAdi = (k: string) => KONULAR.find((x) => x.k === k)?.ad ?? k;
 
 /** Son mülakat puanları çubuk çizelge + en zayıf başlık. */
-const GECME = 70;
 const tarihKisa = (t: string) => `${t.slice(8, 10)}.${t.slice(5, 7)}`;
 
 /** Küçük ölçü kutusu: büyük rakam, altında ad. */
@@ -128,6 +128,8 @@ function GelisimOlcu({ ad, deger, renk, alt }: { ad: string; deger: string; renk
  * Üstte son/ortalama/en iyi, ortada geçme çizgili puan çizelgesi, altta açılır zayıf başlıklar.
  */
 export function GelisimCizelgesi({ provalar, kilitli }: { provalar: Prova[]; kilitli: boolean }) {
+  // 18 Ara deneme: geçme notu sabit 70 yazılıydı; astsubaylığa ve subaylığa geçişte 60.
+  const GECME = GECISLER.find((g) => g.k === provalar[0]?.gecis)?.gecme ?? 70;
   const [acik, setAcik] = useState<string | null>(null);
   if (!provalar.length) return null;
   const son10 = provalar.slice(0, 10);

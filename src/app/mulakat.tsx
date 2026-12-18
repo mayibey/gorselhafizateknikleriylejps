@@ -101,14 +101,17 @@ export default function MulakatEkrani() {
   useMulakatIstatistigi();
   const acik = useKisiselOzellik('mulakat');
   useKisiselOzellik('mulakat-flow'); // Flow videoları bayrağı ses ve yüz seçiminden önce çözülsün
+  useKisiselOzellik('video-tani'); // ekip: video tanı kaydı (bellekte çözülmezse hiç yazılmıyordu)
   const { premium, yukleniyor } = useUyelik();
   const p = useLocalSearchParams<{ sec?: string; nasil?: string; tanitim?: string; hepsi?: string; kart?: string; prova?: string; zarf?: string; konu?: string; deneme?: string; zor?: string; giris?: string; calis?: string; konular?: string; gelisim?: string }>();
   const [secim, setSecim] = useState<Secim | null | undefined>(undefined);
   useFocusEffect(
     useCallback(() => {
       let iptal = false;
+      // 18 Ara deneme: öneri/hata formundan dönünce aynı seçim yeni nesne geliyordu; zarf destesi yeniden karılıyor,
+      // sorular değişiyor, ücretsiz hak yeniden düşüyordu. İçerik aynıysa eski nesne korunur.
       void secimOku().then((x) => {
-        if (!iptal) setSecim(x);
+        if (!iptal) setSecim((o) => (o && x && JSON.stringify(o) === JSON.stringify(x) ? o : x));
       });
       return () => {
         iptal = true;
@@ -967,8 +970,12 @@ function KomisyonAkisi({ secim, deneme, zor }: { secim: Secim; deneme?: boolean;
   if (deste) desteUyeleri(deste);
   // "Komisyona sormak istediğin bir şey var mı?" sorusu kalktı (başkan, 17 Ara); mülakat kapanış sözüyle biter.
   const kapanis = null as MulakatSorusu | null;
+  const hakDustu = useRef(false);
   useEffect(() => {
-    if (deneme) void denemeKullan();
+    if (deneme && !hakDustu.current) {
+      hakDustu.current = true;
+      void denemeKullan();
+    }
     // GEÇ SES (başkan): bütün zarflar ve sesleri en başta hazırlanır; kişi kendini tanıtırken iner.
     sorulariHazirla([giris.soru, ZARF_DAVETI, ...GIRIS_TAKIP, ...(kapanis ? [kapanis.soru] : [])]);
     let iptal = false;
@@ -1937,13 +1944,19 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
       sag={
         <View style={s.sagIkili}>
           {suruyor ? null : <BildirBayragi kart={kart} />}
-          {asama === 'kontrol' ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
+          {asama === 'kontrol' || suruyor ? null : <YuvarlakDugme ikon={ses.acik ? 'volume-high' : 'volume-off'} ad={ses.acik ? 'Soru seslendirmesini kapat' : 'Soru seslendirmesini aç'} onPress={ses.acKapa} />}
         </View>
       }
       altSabit={
         tekDugme && asama === 'anlat' ? (
           suruyor || yarim ? (
             <Dugme tur="kirmizi" ikon="send" metin="Yanıtını gönder" onPress={gonder} />
+          ) : duyulmadi && mulakatta ? (
+            // 18 Ara deneme: sesi duyulmayan aday bu sorudan çıkamıyordu. Geçilen soru 0 sayılır.
+            <View style={s.ikili}>
+              <Dugme tur="ikinci" metin="Bu soruyu geç" onPress={() => onBitti(null)} style={s.esnek} />
+              <Dugme ikon="microphone" metin="Cevap ver" onPress={cevapVer} style={s.esnek} />
+            </View>
           ) : (
             <Dugme ikon="microphone" metin="Cevap ver" onPress={cevapVer} />
           )

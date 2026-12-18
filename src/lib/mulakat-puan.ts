@@ -63,7 +63,8 @@ const bagKoku = (m: string) => new Set(kelimeler(m).filter((w) => w.length >= 4 
 const virgul = (n: number) => n.toFixed(1).replace('.', ',').replace(',0', '');
 
 /** Küfür, cinsellik, hakaret. Kelime başından aranır ("götür", "sikke" gibi masum sözler tutulmaz). */
-const UYGUNSUZ = /(^| )(amk|aq|amına|amina|amcık|amcik|siktir\S*|sikerim|sikeyim|sikiş\S*|sikis\S*|sikt\S*|sikim\S*|orospu\S*|piç|pic|yarra\S*|taşak\S*|taşşak\S*|tasak\S*|göt|götü|götün|götünü|götten|seks\S*|sex|sevişme\S*|sevişti\S*|porno\S*|kaltak\S*|ibne\S*|pezevenk\S*|gavat\S*|kerhane\S*|fahişe\S*|şerefsiz\S*|şerefsız|puşt\S*|yavşak\S*|gerizekalı\S*|salak mısın|mal mısın|dalga geçiyorum|şaka yapıyorum)(?= |$)/;
+// 18 Ara deneme: 'seks\S*' masum 'seksen, seksiyon, seksek'i yakalıyordu, kesin biçimler yazıldı.
+const UYGUNSUZ = /(^| )(amk|aq|amına|amina|amcık|amcik|siktir\S*|sikerim|sikeyim|sikiş\S*|sikis\S*|sikt\S*|sikim\S*|orospu\S*|piç|pic|yarra\S*|taşak\S*|taşşak\S*|tasak\S*|göt|götü|götün|götünü|götten|seks|seksi|seksüel\S*|sekse|seksle|seksten|sex|sevişme\S*|sevişti\S*|porno\S*|kaltak\S*|ibne\S*|pezevenk\S*|gavat\S*|kerhane\S*|fahişe\S*|şerefsiz\S*|şerefsız|puşt\S*|yavşak\S*|gerizekalı\S*|salak mısın|mal mısın|ananı|anana|ananın|bacını|dangalak\S*|aptal mısın|aptalsın|ahmak mısın|dalga geçiyorum|şaka yapıyorum)(?= |$)/;
 /** Cevap yerine "bilmiyorum" ya da "geç" demek. Kısa cevapta aranır; uzun cevabın içindeki "bilmiyorum" sayılmaz. */
 const BILMIYOR = /(^| )(bilmiyor\S*|bilemiyor\S*|hatırlamıyor\S*|hatırlayamıyor\S*|aklıma gelmiyor|fikrim yok|bilgim yok|bilmem|emin değilim|pas|pas geçiyorum|cevap veremeyeceğim|cevap veremem)(?= |$)/;
 
@@ -171,7 +172,8 @@ export function cevabiPuanla(cevap: string, noktalar: Nokta[], olcum: SesOlcumu 
     eksik.unshift('Cevabın soruyla bağı zayıf kaldı. İlk cümlede doğrudan sorulana cevap ver.');
   }
   // Kişisel soruda kısa cevap yüksek puan alamaz: 15 kelimenin altı en çok 40.
-  const tavan = kopya ? 20 : bilgi ? 100 : bagsiz ? 50 : n < 15 ? 40 : 100;
+  // 18 Ara deneme: zincir yüzünden kısa ve bağsız cevap 50 alıyordu (kısa cevap tavanı 40'tan yüksek). En düşük tavan geçerli.
+  const tavan = kopya ? 20 : bilgi ? 100 : Math.min(bagsiz ? 50 : 100, n < 15 ? 40 : 100);
   const toplam = !yazili ? null : Math.min(tavan, Math.max(0, Math.round(oran * 100) - ceza));
   const soz =
     toplam === null
