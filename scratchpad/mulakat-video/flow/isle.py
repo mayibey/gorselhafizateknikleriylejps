@@ -16,7 +16,7 @@ def esle(a,ma,b,mb,thr):
     A,i=cv2.estimateAffinePartial2D(np.float32([k1[x.queryIdx].pt for x in iyi]),np.float32([k2[x.trainIdx].pt for x in iyi]),method=cv2.RANSAC,ransacReprojThreshold=thr)
     return A,int(i.sum()) if i is not None else 0
 sade0=lambda s:re.sub(r'[^a-zçğıöşü0-9 ]','',__import__('unicodedata').normalize('NFC',s).replace('İ','i').replace('I','ı').lower().replace('â','a').replace('î','i').replace('û','u'))
-ES={'hiper sonik':'hipersonik','typhoon':'tayfun','blok4':'blok dört','muazzaf':'muvazzaf','assubay':'astsubay','layıklık':'laiklik','zeka':'zekâ'}
+ES={'togg':'tok','on iki ada':'12 ada','montrö boğazlar':'montreboğazlar','hiper sonik':'hipersonik','typhoon':'tayfun','blok4':'blok dört','muazzaf':'muvazzaf','assubay':'astsubay','layıklık':'laiklik','zeka':'zekâ'}
 SAY=dict(zip('0 1 2 3 4 5 6 7 8 9 10'.split(),'sıfır bir iki üç dört beş altı yedi sekiz dokuz on'.split()))
 def sade(s):
     s=sade0(s)
