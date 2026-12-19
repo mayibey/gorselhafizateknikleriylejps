@@ -2,6 +2,13 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🗂 19 ARA ÖĞLE: SUEM 2020 GRUBUNDAN 51 SORU DAHA (3232b3b + ef düzeltme, OTA herkese)
+- Başkanın Brave'inde WhatsApp açık: Brave'i `--remote-debugging-port=9222 --restore-last-session` ile aç, playwright connectOverCDP. Mesajı `[data-pre-plain-text]` ile oku; brave-wa profili GİRİŞSİZ.
+- 51 soru + 11 ek soru `_ekle_wa.py` ile konuların sonuna. Flow: 26 video (804 kredinin 780'i), 1'i süzgece takıldı (Atatürk/Mustafa Kemal adı geçen video). Muş-Bitlis, Atatürk doğum, Gazze (Whisper "Gazete" duydu, şüpheli) ElevenLabs ile (72 kredi).
+- Tüm medya indirme: anahtar = tek indirme düğmeli ata öğenin ilk img src'si; konum anahtarı sanal listede çakışır.
+- isle.py ES: togg→tok, montrö boğazlar, on iki ada→12 ada. Yarbay videosu YOK (kredi bitti): zor komisyonda bu soruları albay sorar.
+- Yayın denetçisi örnek cevabın kendi puan noktalarından 67 aldığını yakaladı → cevap düzeltildi. Yeni soru eklerken örnek cevap HER noktayı karşılamalı.
+
 ## 🗂 19 ARA: GEÇEN YIL SORULAN SORULAR (c87e90f, OTA herkese)
 - Adayların iki not listesinden 17 soru + 7 ek soru `mulakat-sohbet.ts` konularının SONUNA eklendi (kimlikler sıraya bağlı, araya ekleme). `GECEN_YIL` kümesi → listede "Geçen yıl soruldu" etiketi.
 - Flow (660 kredi civarı): albay 24/24, yarbay 20/24. Yarbayda eksik: İzmir’in işgali + Mustafa Kemal (video indirilemedi), Nusret ve milletvekili (takılma şüphesi, silindi). Eksiklerde zor komisyonda albay sorar.

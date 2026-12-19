@@ -4,6 +4,9 @@
 > **KURAL: Her iş/düzeltme sonrası bu dosya güncellenir (farz).** Ne yapıldı, hangi commit, yeni karar/sorun eklenir.
 > Son güncelleme: 17 Aralık 2026 (denetim + ekran turu). Önceki: 6 Aralık 2026 (OTA GİTTİ 1.0.47 e2944f08 + 1.0.46 987bdf13: 9237 soru, 32 deneme, ekran görüntüsü düzeltmesi d869893; başkan "gönder" dedi)
 >
+## 🗂 19 ARA ÖĞLE: MÜLAKATA SUEM 2020 GRUBUNDAN 51 SORU (3232b3b, OTA c2d3a51b herkese)
+- WhatsApp grubunda paylaşılan geçen yıl sorulan sorular; 59'u albay videolu, 3'ü sesli. Toplam soru 138 → 189 civarı (ölçülmedi, ekranda bakılmadı). Emülatörde DENENMEDİ; kovaya yükleme geri indirilerek doğrulandı.
+
 ## 🗂 19 ARA: MÜLAKAT GEÇEN YIL SORULARI + BAŞTAN BAŞLA + ANA EKRAN SIĞDIRMA
 - 1fdac74: ana ekranda "Sorular ve örnek cevaplar" ilk ekrana sığdı. e7c3b31: konuşurken "Baştan başla" (Fırat). c87e90f: geçen yıl sorulan 17 soru + 7 ek soru, etiketli, albay 24/24 + yarbay 20/24 Flow videosu. Hepsi OTA ile herkese gitti; emülatörde ölçüldü, iPhone'da ölçülmedi.
 - İkinci mülakat bildirimi 1033 cihaza gitti ("Komisyonun karşısına ilk kez orada çıkma").
