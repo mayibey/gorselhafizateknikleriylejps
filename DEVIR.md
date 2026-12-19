@@ -2,6 +2,14 @@
 
 > Yeni konuşma bunu İLK iş olarak okur. Kalıp: D:\Mevzu\ortak\karargah\DEVIR_KALIBI.md
 
+## 🗂 19 ARA: GEÇEN YIL SORULAN SORULAR (c87e90f, OTA herkese)
+- Adayların iki not listesinden 17 soru + 7 ek soru `mulakat-sohbet.ts` konularının SONUNA eklendi (kimlikler sıraya bağlı, araya ekleme). `GECEN_YIL` kümesi → listede "Geçen yıl soruldu" etiketi.
+- Flow (660 kredi civarı): albay 24/24, yarbay 20/24. Yarbayda eksik: İzmir’in işgali + Mustafa Kemal (video indirilemedi), Nusret ve milletvekili (takılma şüphesi, silindi). Eksiklerde zor komisyonda albay sorar.
+- Flow "tanınmış kişi" süzgeci "Savunma sanayiinde yerli üretim" + "etik dışı" çiftini iki kez engelledi; tek tek istenince geçti. isle.py ES'ye hiper sonik/typhoon/blok4 eklendi.
+- Tüm medya sayfası sanal liste: indirirken kaydırma konumuna göre tıkla, Türkçe adlı ("Kadın_…") dosyayı ham_zor'a elle kopyala.
+- Fırat talebi (e7c3b31): konuşurken "Baştan başla" (yalnız normal mülakat). "Bu soruyu geç" yalnız ses duyulmayınca çıkar, 0 puan.
+- Ekip: alan adı gözcüsü (mevzu.com.tr askıda, 20 Ara’da askı bitiyor, değişince Telegram). mevzu.com alınmayacak (başkan).
+
 ## 📼 18 ARA: MÜLAKAT VİDEOSU TELEFONA İNER, ŞİFRELİ (4ad8111, OTA herkese)
 - Başkan iPhone 5G'de "görüntü dondu, ses devam etti". Neden: video akışla oynuyordu, ses önden inmişti.
 - Artık video da önden iner (mulakat-ses.ts videoGetir, tek tek sırayla), diskte cacheDirectory/mulakat/<dosya>.mv AES şifreli; oynarken data → sayfada Blob. Yerel açılmazsa sayfa akış adresine geçer; akışta 0,75 sn takılınca sesin yerine atlar.
