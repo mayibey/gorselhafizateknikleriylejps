@@ -1952,9 +1952,13 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
   // söz varsa cevap gönderilmiş sayılır, yoksa "duyamadık" yazılır.
   const [duyulmadi, setDuyulmadi] = useState(false);
   const oncekiDurum = useRef(kayit.durum);
+  // BAŞTAN BAŞLA (19 Ara, Fırat: "o soru için süre tekrar başlasın"): konuşurken kayıt silinir, süre yeniden başlar.
+  const bastan = useRef(false);
+  const [sureTur, setSureTur] = useState(0);
   useEffect(() => {
     const o = oncekiDurum.current;
     oncekiDurum.current = kayit.durum;
+    if (bastan.current) return; // baştan başlarken kayıt durması cevap sayılmaz
     if (!tekDugme || asama !== 'anlat' || o !== 'kayit' || kayit.durum !== 'hazir' || kayit.kesildi) return;
     if (kelimeSay(kayit.metin ?? '') > 0) {
       void calisildiYaz(kart.id);
@@ -1977,6 +1981,18 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
     void kayit.bitir();
     void calisildiYaz(kart.id);
     setAsama('kontrol');
+  };
+  const bastanBasla = () => {
+    hafifDokun();
+    bastan.current = true;
+    setSureTur((x) => x + 1);
+    void kayit
+      .bitir()
+      .catch(() => {})
+      .then(() => {
+        bastan.current = false;
+        konusBasla();
+      });
   };
   const [tekrarKilit, setTekrarKilit] = useState(false);
   const tekrar = () => {
@@ -2003,7 +2019,7 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
       alt={alt}
       onGeri={onKapat}
       geriIkon="close"
-      sabitUst={asama === 'anlat' && (tekDugme || !aninda) ? <Sayac key="a" sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu && !izinSor && !aciliyor} konusuyor={kayit.durum === 'kayit'} /> : undefined}
+      sabitUst={asama === 'anlat' && (tekDugme || !aninda) ? <Sayac key={`a${sureTur}`} sn={uzun ? ANLAT_SN() : KISA_SN()} ad="Kalan süre" calisiyor={ses.soruldu && !izinSor && !aciliyor} konusuyor={kayit.durum === 'kayit'} /> : undefined}
       sag={
         <View style={s.sagIkili}>
           {suruyor ? null : <BildirBayragi kart={kart} />}
@@ -2013,7 +2029,10 @@ function KartAkisi({ kart, prova, baslik, alt, onKapat, sonMetin, onBitti, ornek
       altSabit={
         tekDugme && asama === 'anlat' ? (
           suruyor || yarim ? (
-            <Dugme tur="kirmizi" ikon="send" metin="Yanıtını gönder" onPress={gonder} />
+            <View style={s.ikili}>
+              <Dugme tur="ikinci" ikon="restart" metin="Baştan başla" onPress={bastanBasla} style={s.esnek} />
+              <Dugme tur="kirmizi" ikon="send" metin="Yanıtını gönder" onPress={gonder} style={s.esnek} />
+            </View>
           ) : duyulmadi && mulakatta ? (
             // 18 Ara deneme: sesi duyulmayan aday bu sorudan çıkamıyordu. Geçilen soru 0 sayılır.
             <View style={s.ikili}>
