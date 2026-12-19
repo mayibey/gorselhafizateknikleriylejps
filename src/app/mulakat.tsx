@@ -737,6 +737,15 @@ function SoruListesi({ secim, liste, calisilan, kilitli: tumuKilitli }: { secim:
             accessibilityLabel={kilitli ? `${i + 1}. soru, premium üyelere açık` : `${k.soru}${tamam ? ', çalışıldı' : ''}. Örnek cevabı görmek için dokun`}
             style={[s.satir, i > 0 && s.ustCizgi]}>
             <View style={s.esnek}>
+              {k.gecenYil ? (
+                // 19 Ara (başkan): adayların geçen yılın mülakatında sorulduğunu bildirdiği sorular.
+                <View style={s.gecenYil}>
+                  <MaterialCommunityIcons name="history" size={13} color={R.altinKoyu} />
+                  <Yazi boyut={11.5} agirlik="cokKalin" renk={R.altinKoyu}>
+                    Geçen yıl soruldu
+                  </Yazi>
+                </View>
+              ) : null}
               <Yazi boyut={15} agirlik="yari" renk={kilitli ? R.soluk : R.metin}>
                 {kilitli ? yildizla(parcasiz(k.soru)) : parcasiz(k.soru)}
               </Yazi>
@@ -2545,6 +2554,7 @@ const s = StyleSheet.create({
   puanSatirIc: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   sesHata: { gap: 8, padding: 16, borderRadius: 18, backgroundColor: '#B3261E', borderWidth: 1, borderColor: '#8C1D18' },
   sesHataUst: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  gecenYil: { flexDirection: 'row', alignItems: 'center', gap: 4, alignSelf: 'flex-start', backgroundColor: R.altinZemin, borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2, marginBottom: 3 },
   menuSatirOne: { minHeight: 80, paddingVertical: 12 },
   menuOne: { borderWidth: 2, borderColor: R.altinKoyu, backgroundColor: R.sari },
   gelisiyor: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 7, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: R.sariKenar, backgroundColor: R.sari },

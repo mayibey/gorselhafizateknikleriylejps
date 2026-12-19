@@ -2,7 +2,8 @@
  * MÜLAKAT "ZARF ÇEK" SORULARI (16 Ara 2026, başkan): komisyonun adayı tanımak ve nasıl düşündüğünü
  * görmek için sorabileceği sorular. Silah, menzil, teçhizat gibi teknik askerî bilgi sorusu YAZILMAZ.
  * Konu türleri açık kaynaktan (docs/MULAKAT_ARASTIRMA.md 7. bölüm), soru ve cevaplar bizim yazımımız;
- * çıkmış soru DEĞİLDİR, öyle yazılmaz.
+ * çıkmış soru DEĞİLDİR, öyle yazılmaz. İSTİSNA (19 Ara, başkan): GECEN_YIL'daki sorular adayların geçen yılın
+ * mülakatında sorulduğunu bildirdiği sorulardır; cevapları yine bizim yazımımız.
  */
 import type { Nokta } from '../lib/mulakat-puan';
 import { kartlar, type Gecis, type Kart, type Tur } from './mulakat';
@@ -47,7 +48,10 @@ export const KONULAR: {
   },
   {
     k: 'liderlik', ad: 'Olay ve liderlik soruları', uzun: 'Olay ve liderlik soruları', alt: 'Bir olay anlatılır, senin ne yapacağın sorulur', ikon: 'compass-outline', tur: 'liderlik',
-    adimlar: ['Önce can güvenliğini sağla.', 'Durumu anla ve üstüne bildir.', 'Görev dağıt, kimin ne yapacağını söyle.', 'Sonucu takip et.'], sorular: [],
+    adimlar: ['Önce can güvenliğini sağla.', 'Durumu anla ve üstüne bildir.', 'Görev dağıt, kimin ne yapacağını söyle.', 'Sonucu takip et.'],
+    sorular: [
+      ['Gerçek lider kimdir? Lokomotif lider ne demek?', 'Gerçek lider, rütbesiyle değil davranışıyla örnek olan kişidir. Kurala önce kendisi uyar, disiplinlidir ve astları onu örnek alır. Lokomotif lider ise trenin lokomotifi gibi önde gider ve ekibini arkasından çeker. Zor işte ilk o başlar, ekibine “yapın” demek yerine “yapalım” der.', 'Sen nasıl bir lider olmak istiyorsun?'],
+    ],
   },
   {
     k: 'ozet', ad: 'Parça okuma ve özetleme', uzun: 'Parça okuma ve özetleme', alt: 'Kısa bir metni okur, kendi cümlelerinle anlatırsın', ikon: 'book-open-page-variant-outline', tur: 'metin',
@@ -78,6 +82,9 @@ export const KONULAR: {
       ['Atasözü ile deyim arasındaki fark nedir?', 'Atasözü öğüt verir ve çoğunlukla tam bir cümledir. "Damlaya damlaya göl olur" buna örnektir. Deyim ise öğüt vermez, bir durumu anlatır. "Kulak misafiri olmak" bir deyimdir.', 'Bir deyim söyleyip cümle içinde kullanır mısın?'],
       ['"Ateşten gömlek" deyimi ne anlama gelir?', 'Çok zor ve acı veren bir durumu anlatır. Halide Edip Adıvar, Millî Mücadele yıllarını anlattığı romanına "Ateşten Gömlek" adını vermiştir. O günlerin ağırlığını iyi anlatan bir deyimdir.'],
       ['"Pireyi deve yapmak" ne anlama gelir?', 'Küçük bir olayı büyütmek demektir. İki arkadaş arasındaki basit bir yanlış anlamayı kavgaya çevirmek buna örnektir. Böyle durumda önce olayı gerçek boyutuyla görmek gerekir.'],
+      ['"Sakınılan göze çöp batar" ne anlatır?', 'Bir şeyi zarar görmesin diye çok korursak, beklenmedik bir anda o şeyin başına iş gelebileceğini anlatır. Aşırı korumanın her şeyi önleyemeyeceğini söyler. Örneğin en çok özen gösterdiğimiz araç, en dikkatsiz olduğumuz gün arıza yapabilir.'],
+      ['"Ağır taş yerinden oynamaz" ne anlatır?', 'Değerli ve ağırbaşlı insan, bulunduğu yerde değer görür ve kolay kolay yerinden oynamaz. Küçük şeylerle sözünden ve tavrından dönmez. Bir birlikte işini iyi yapan, sözüne güvenilen personel de böyledir, herkes ona güvenir.'],
+      ['"İp inceldiği yerden kopar" ne anlatır?', 'Her şeyin bir dayanma sınırı olduğunu anlatır. Sorun en zayıf noktadan patlar ya da gerginlik son sınıra gelince iş kopma noktasına varır. Bu yüzden zayıf noktayı önceden görüp güçlendirmek gerekir.'],
     ],
   },
   {
@@ -101,6 +108,9 @@ export const KONULAR: {
       ['Misak-ı Millî nedir?', 'Millî Ant demektir. Son Osmanlı Mebusan Meclisi 28 Ocak 1920’de kabul etti. Türk yurdunun sınırlarını ve tam bağımsızlık isteğini açıkladı. Millî Mücadele’nin hedefini gösteren temel belgedir.'],
       ['Lozan Antlaşması neden önemlidir?', '24 Temmuz 1923’te imzalandı ve yeni Türk devletinin bağımsızlığı dünyaca tanındı. Kapitülasyonlar kaldırıldı. Savaş meydanındaki başarımız masada da kabul edildi ve Sevr’in yerini bu antlaşma aldı.'],
       ['Atatürk’ün hangi özelliği seni en çok etkiliyor?', 'En zor günde bile umudunu kaybetmemesi ve hazırlıklı olması beni etkiliyor. Samsun’a çıktığında elinde büyük bir ordu yoktu ama ne yapacağını biliyordu. Okumaya verdiği önemi de örnek alıyorum.', 'Nutuk hangi olayla başlar? (19 Mayıs 1919, Samsun’a çıkış)'],
+      ['Hasan Tahsin kimdir, neden önemlidir?', 'Hasan Tahsin bir gazeteciydi, asıl adı Osman Nevres’tir. 15 Mayıs 1919’da Yunan askerleri İzmir’e çıkarken onlara ilk kurşunu o sıktı ve orada şehit edildi. Bu kurşun, işgale karşı silahlı direnişin ilk işareti sayılır. Bana göre önemi şu: Ordu dağıtılmışken bir sivil bile vatanını savunmaktan geri durmadı.', 'İzmir’in işgali Millî Mücadele’yi nasıl etkiledi?'],
+      ['Sivas Kongresi’nde manda ve himaye hakkında ne karar alındı?', 'Sivas Kongresi 4-11 Eylül 1919’da toplandı ve manda ile himayenin kabul edilemeyeceğine karar verdi. Yani hiçbir devletin koruması ya da yönetimi altına girilmeyecekti. Ayrıca bütün cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirildi. Bu karar, tam bağımsızlık fikrinin açıkça ortaya konmasıdır.'],
+      ['Cumhuriyetçilik ilkesi doğrultusunda yapılan inkılaplar nelerdir?', 'Önce 1 Kasım 1922’de saltanat kaldırıldı, böylece yönetimin bir aileye ait olması sona erdi. Sonra 29 Ekim 1923’te Cumhuriyet ilan edildi. 3 Mart 1924’te de halifelik kaldırıldı. Bu üç adımın ortak noktası, egemenliğin kişiye değil millete ait olmasıdır.'],
     ],
   },
   {
@@ -133,6 +143,9 @@ export const KONULAR: {
       ['NATO Zirvesi’nin Ankara’da yapılması neden önemliydi?', 'Zirve 7-8 Temmuz 2026’da Ankara’da toplandı. Üye ülkeler, birine yapılan saldırının hepsine yapılmış sayılacağını söyleyen 5. maddeye bağlılıklarını yineledi. Ev sahipliği, Türkiye’nin ittifaktaki yerini ve güvenlik konusundaki ağırlığını gösterdi.', 'NATO’ya ne zaman üye olduk? (1952)'],
       ['Antalya’daki iklim konferansı (COP31) hakkında ne biliyorsun?', 'Birleşmiş Milletler’in iklim konferansı Kasım 2026’da Antalya’da yapıldı. İklim değişikliğine uyum ve finansman gibi konularda bazı kararlar alındı ama ortak siyasi metinde anlaşma sağlanamadı. Bence bu, ülkelerin ekonomik çıkarlarını uzlaştırmanın ne kadar zor olduğunu gösteriyor.', 'Sen günlük hayatında çevre için ne yapıyorsun?'],
       ['Gündemden bir haber seç ve yorumla.', 'Son dönemde takip ettiğim haber, 6 Şubat depremlerinden sonra yapılan kalıcı konutların hak sahiplerine teslim edilmesi. Haberi resmî kaynaklardan ve güvendiğim haber kuruluşlarından takip ettim. Bu konuyu önemsiyorum, çünkü afetten sonra insanların yeniden düzenli bir hayata dönmesi bölgenin huzurunu da güvenliğini de doğrudan etkiliyor. Bence buradan çıkan ders, binaların depreme dayanıklı yapılmasının ve denetimin ne kadar önemli olduğu. (Mülakattan önceki günlerde kendi seçtiğin güncel bir haberle çalış.)', 'Bu haberi nereden okudun?'],
+      ['Hipersonik füze nedir? Tayfun Blok-4 hakkında ne biliyorsun?', 'Hipersonik füze, ses hızının en az beş katı hızla giden füzedir. Hem çok hızlı gittiği hem de yolunu değiştirebildiği için önlenmesi zordur. Tayfun Blok-4, Roketsan’ın geliştirdiği ve 2025’te tanıtılan bir füzedir, hipersonik olarak tanıtıldı. Bu, Türkiye’nin bu teknolojiyi kendi imkânlarıyla üretebildiğini gösteriyor.'],
+      ['KAAN ve Kızılelma nedir?', 'KAAN, TUSAŞ’ın geliştirdiği ilk millî savaş uçağımızdır ve ilk uçuşunu 21 Şubat 2024’te yaptı. Kızılelma ise Baykar’ın geliştirdiği insansız savaş uçağıdır, ilk uçuşunu 14 Aralık 2022’de yaptı. İkisi de savunma sanayiinde dışa bağımlılığı azaltıyor.', 'Savunma sanayiinde yerli üretim neden önemlidir?'],
+      ['Yapay zekâ nedir?', 'Yapay zekâ, bilgisayarların insan gibi öğrenmesini, sorun çözmesini ve karar vermesini sağlayan teknolojidir. Çok sayıda veriden öğrenir. Telefondaki sesli asistan, çeviri programları ve plaka tanıma sistemleri buna örnektir. Doğru kullanılırsa işimizi kolaylaştırır, ama verdiği bilgiyi kontrol etmek gerekir.'],
     ],
   },
   {
@@ -151,6 +164,7 @@ export const KONULAR: {
       ['Bir günlüğüne görünmez olsan ne yapardın?', 'Merak ettiğim yerleri gezerdim. Ama başkasının evine ya da özeline girmezdim. Bence bu sorunun asıl konusu, insanın kimse görmezken nasıl davrandığı. Ben görünürken yapmayacağım şeyi görünmezken de yapmam.'],
       ['Hayatında tek bir şeyi geri alabilsen neyi geri alırdın? Neden?', 'Gençken kaybettiğim zamanı geri almak isterdim. Daha çok okur, bir dil öğrenirdim. Yine de hatalarımın beni bugüne getirdiğini düşünüyorum. Bugün o eksiği kapatmaya çalışıyorum.'],
       ['Mülakatın sonunda komisyona sormak istediğin bir şey var mı?', 'Beni dinlediğiniz için teşekkür ederim. Yeni görevimde ilk aylarda en çok hangi konuda kendimi geliştirmemi önerirsiniz? Bunu bilmek hazırlığıma yardımcı olur.'],
+      ['Etik nedir? Ahlaktan farkı var mı?', 'Etik, doğru ile yanlışı, iyi ile kötüyü ayırmamıza yol gösteren ilkelerdir. Ahlak bir toplumda yaşayan değerlerdir, etik ise bu değerleri düşünür ve meslekler için kurala döker. Örneğin kamu görevlisinin tarafsız olması, görevini kişisel çıkarı için kullanmaması ve hediye kabul etmemesi meslek etiğidir.', 'Görevde etik dışı bir davranış görürsen ne yaparsın?'],
     ],
   },
   {
@@ -171,6 +185,12 @@ export const KONULAR: {
       ['Jandarma hangi bakanlığa bağlıdır?', 'İçişleri Bakanlığı’na bağlıdır. 2016’daki düzenlemeyle Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı doğrudan bu bakanlığa bağlandı. Jandarma genel olarak polis görev alanı dışında kalan yerlerde görev yapar.'],
       ['NATO nedir, Türkiye ne zaman üye oldu?', 'Kuzey Atlantik Antlaşması Örgütü’dür ve üyelerinin ortak savunması için 1949’da kuruldu. Türkiye 1952’de üye oldu. Beşinci maddeye göre bir üyeye yapılan silahlı saldırı hepsine yapılmış sayılır.'],
       ['Kıbrıs Barış Harekâtı neden yapıldı?', 'Adada 1974’te yapılan darbe Kıbrıs Türklerinin can güvenliğini tehlikeye attı ve adayı Yunanistan’a bağlama amacı taşıyordu. Türkiye garantör devlet olarak 20 Temmuz 1974’te harekâtı başlattı. Harekâtın parolası "Ayşe tatile çıksın" cümlesiyle bilinir.'],
+      ['Trablusgarp Savaşı nedir?', '1911’de İtalya, Osmanlı’nın Kuzey Afrika’daki son toprağı olan Trablusgarp’a saldırdı. Osmanlı karadan ve denizden asker gönderemedi. Mustafa Kemal gibi subaylar gönüllü olarak gidip yerel halkı örgütledi, Mustafa Kemal Tobruk’ta başarı kazandı. Balkan Savaşı çıkınca 1912’de Uşi Antlaşması imzalandı ve Trablusgarp İtalya’ya bırakıldı. Bu antlaşmayla On İki Ada da geçici olarak İtalya’ya bırakıldı.', 'Mustafa Kemal bu savaşta ne yaptı?'],
+      ['Osmanlı Devleti Birinci Dünya Savaşı’na neden girdi?', 'Osmanlı, Balkan Savaşları’nda kaybettiği toprakları geri almak ve yalnız kalmamak için 2 Ağustos 1914’te Almanya ile ittifak yaptı. Almanya da Osmanlı’nın savaşa girmesini istiyordu, çünkü yeni cepheler açılırsa İngiltere ile Rusya’nın gücü bölünecekti. Boğazlar kapanınca Rusya’ya Akdeniz’den yardım ulaşamayacaktı. Yavuz ve Midilli gemilerinin Karadeniz’de Rus limanlarını bombalamasıyla Osmanlı savaşa girmiş oldu.', 'Çanakkale’de İtilaf devletleri neyi amaçlıyordu?'],
+      ['Çanakkale Savaşı’nda Seyit Onbaşı ne yaptı?', '18 Mart 1915’te Mecidiye Tabyası’nda mermiyi topa taşıyan vinç bozuldu. Seyit Onbaşı yaklaşık 276 kilogramlık mermiyi sırtlayıp topa yerleştirdi. Anlatılana göre bu atış Ocean zırhlısını vurdu. Aynı gün Nusret mayın gemisinin daha önce döktüğü mayınlar da düşman gemilerini batırdı ve Çanakkale Boğazı geçilemedi.', 'Nusret mayın gemisi ne yaptı?'],
+      ['Kabotaj Kanunu nedir?', 'Kabotaj, bir ülkenin kendi limanları arasında yük ve yolcu taşıma hakkıdır. 1 Temmuz 1926’da yürürlüğe giren Kabotaj Kanunu ile bu hak yalnız Türk bayraklı gemilere verildi. Daha önce kapitülasyonlar yüzünden yabancı gemiler de bu işi yapıyordu. Bu yüzden her yıl 1 Temmuz’u Denizcilik ve Kabotaj Bayramı olarak kutluyoruz.'],
+      ['Seçimlerde kimler oy kullanamaz?', 'Anayasa’ya göre 18 yaşını dolduran her Türk vatandaşı oy kullanabilir. Silah altındaki er ve erbaşlar, askerî öğrenciler oy kullanamaz. Ceza infaz kurumundaki hükümlüler de oy kullanamaz, yalnız taksirli suçtan hüküm giyenler bunun dışındadır.'],
+      ['Kimler milletvekili seçilebilir?', 'Anayasa’ya göre 18 yaşını dolduran her Türk milletvekili seçilebilir. Ama en az ilkokul mezunu olmak, kısıtlı olmamak ve askerlik görevini yapmış olmak gerekir. Bazı suçlardan hüküm giyenler aday olamaz. Subay, astsubay ve diğer kamu görevlileri görevinden çekilmeden aday olamaz.'],
     ],
   },
 ];
@@ -244,6 +264,24 @@ const NOKTALAR: Record<string, string> = {
   'l-anlasmazlik': 'ikisini de dinlemek:dinle|konuş;taraf tutmamak:taraf|eşit|adil|ayrı ayrı;göreve etkisini anlatmak:göreve|görevi aksat|güvenli|etkile;takip etmek ya da bildirmek:takip|bildir|izle',
   'l-afet': 'kendi ekibinin güvenliği:ekib|sağlam|ekibin güven;bilgi toplamak:muhtar|köylü|halk|bilgi|öğren;öncelikli kişiler:yaşlı|hasta|çocuk;ekibi bölmek:ikişer|ayır|görevlendir|görev dağıt|böl;haberleşme:telsiz|haber|bildir',
   'l-hata': 'hatayı kabul etmek:hata|yanlış|kabul;hemen düzeltmek:düzelt|değiştir|durdur;üste bildirmek:bildir|üst|amir;ders çıkarmak:ders|öğren|bir daha|tekrar|gözden kaçır',
+  // 19 Ara: geçen yıl sorulan sorular
+  'z-inkilap-18': 'ilk kurşun:kurşun|ateş;İzmir’in işgali:izmir|işgal|yunan;15 Mayıs 1919:1919|mayıs;gazeteci:gazeteci',
+  'z-inkilap-19': 'manda ve himaye reddi:manda|himaye|kabul edilemez|reddet;tam bağımsızlık:bağımsız;cemiyetlerin birleşmesi:birleş|müdafaa|cemiyet;1919:1919|eylül',
+  'z-inkilap-20': 'saltanatın kaldırılması:saltanat;Cumhuriyetin ilanı:cumhuriyet|1923;halifeliğin kaldırılması:halife|hilafet;egemenliğin millete ait olması:egemenli|millet',
+  'z-kultur-15': 'İtalya’nın saldırısı:italya;Mustafa Kemal ve Tobruk:mustafa kemal|tobruk|gönüllü;Uşi Antlaşması:uşi|ouchy|antlaşma;Kuzey Afrika’daki son toprak:son toprak|afrika|libya',
+  'z-kultur-16': 'Almanya ile ittifak:almanya|ittifak;kaybedilen toprakları geri almak:toprak|balkan|geri al;yeni cepheler:cephe;Rusya’ya yardımı kesmek:rusya|boğaz',
+  'z-kultur-17': 'mermiyi sırtlamak:mermi|sırt|taşı|kaldır;18 Mart 1915:18 mart|1915;Ocean zırhlısı:ocean|zırhlı|gemi;Nusret ve mayınlar:nusret|mayın',
+  'z-kultur-18': 'limanlar arası taşıma:liman|taşı;Türk bayraklı gemiler:türk bayrak|türk gemi;1 Temmuz 1926:1926|temmuz;kapitülasyonlar:kapitülasyon|yabancı',
+  'z-kultur-19': '18 yaş:18|on sekiz;er ve erbaşlar:er|erbaş|silah altı;askerî öğrenciler:öğrenci;hükümlüler:hükümlü|cezaevi|infaz',
+  'z-kultur-20': '18 yaş:18|on sekiz;ilkokul mezunu:ilkokul|okul;askerlik görevi:askerlik;görevden çekilmek:çekil|istifa',
+  'z-guncel-13': 'ses hızının beş katı:ses hız|beş kat|5 kat|mach;önlenmesi zor:önlen|yakalan|zor;Tayfun ve Roketsan:tayfun|roketsan;yerli üretim:yerli|kendi|millî|milli',
+  'z-guncel-14': 'KAAN savaş uçağı:kaan|savaş uçağı|muharip;TUSAŞ:tusaş;Kızılelma insansız:kızılelma|insansız;Baykar:baykar',
+  'z-guncel-15': 'öğrenen bilgisayar:bilgisayar|makine|öğren;veriden öğrenmek:veri;örnek vermek:asistan|çeviri|örne;kontrol etmek:kontrol|denetle',
+  'z-atasozu-22': 'aşırı koruma:koru|sakın|özen;beklenmedik zarar:zarar|başına|beklenmedik',
+  'z-atasozu-23': 'değerli kişi:değerli|ağırbaşlı|ciddi;yerinden ve sözünden oynamamak:oynamaz|dönmez|yerinden|sözünden',
+  'z-atasozu-24': 'dayanma sınırı:sınır|dayan;en zayıf nokta:zayıf|ince;önceden önlem:önceden|önlem|güçlendir',
+  'z-dusun-13': 'doğru ve yanlış:doğru|yanlış|iyi|kötü;ahlaktan farkı:ahlak;meslek etiği:meslek|kamu görevli|tarafsız',
+  'z-liderlik-1': 'örnek olmak:örnek;kurala önce uymak:kural|disiplin;önde gitmek:önde|öncü|lokomotif|ilk;ekibi peşinden götürmek:ekib|arkası|peşinden|yapalım',
 };
 const noktalar = (id: string): Nokta[] =>
   (NOKTALAR[id]?.split(';') ?? []).map((x) => {
@@ -253,7 +291,28 @@ const noktalar = (id: string): Nokta[] =>
 
 const HEDEF: Record<Gecis, string> = { 'uzman-asb': 'astsubay', 'asb-sb': 'subay', 'muv-asb': 'muvazzaf astsubay', 'muv-sb': 'muvazzaf subay' };
 
-export type MulakatSorusu = Kart & { konu: Konu; noktalar: Nokta[] };
+export type MulakatSorusu = Kart & { konu: Konu; noktalar: Nokta[]; /** Adaylar geçen yılın mülakatında sorulduğunu bildirdi. */ gecenYil?: boolean };
+
+/** 19 Ara (başkan): adayların geçen yıl sorulduğunu bildirdiği sorular. */
+const GECEN_YIL = new Set<string>([
+  'Hasan Tahsin kimdir, neden önemlidir?',
+  'Sivas Kongresi’nde manda ve himaye hakkında ne karar alındı?',
+  'Cumhuriyetçilik ilkesi doğrultusunda yapılan inkılaplar nelerdir?',
+  'Trablusgarp Savaşı nedir?',
+  'Osmanlı Devleti Birinci Dünya Savaşı’na neden girdi?',
+  'Çanakkale Savaşı’nda Seyit Onbaşı ne yaptı?',
+  'Kabotaj Kanunu nedir?',
+  'Seçimlerde kimler oy kullanamaz?',
+  'Kimler milletvekili seçilebilir?',
+  'Hipersonik füze nedir? Tayfun Blok-4 hakkında ne biliyorsun?',
+  'KAAN ve Kızılelma nedir?',
+  'Yapay zekâ nedir?',
+  '"Sakınılan göze çöp batar" ne anlatır?',
+  '"Ağır taş yerinden oynamaz" ne anlatır?',
+  '"İp inceldiği yerden kopar" ne anlatır?',
+  'Etik nedir? Ahlaktan farkı var mı?',
+  'Gerçek lider kimdir? Lokomotif lider ne demek?',
+]);
 
 /** Geçiş ve branş kartının konusu. */
 function kartKonusu(k: Kart): Konu {
@@ -272,7 +331,7 @@ export function butunSorular(gecis: Gecis, brans: string, bransAd: string): Mula
     ...b.sorular.map(([soru, ornek, takip], i) => ({
       id: `z-${b.k}-${i + 1}`, konu: b.k, tur: b.tur, soru: yerlestir(soru), ornek: yerlestir(ornek), adimlar: b.adimlar, takip: takip ? [takip] : [],
     })),
-  ]).map((k) => ({ ...k, noktalar: noktalar(k.id) }));
+  ]).map((k) => ({ ...k, noktalar: noktalar(k.id), ...(GECEN_YIL.has(k.soru) ? { gecenYil: true } : {}) }));
 }
 
 /**
